@@ -1,0 +1,152 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+  a4paper,
+  titlepage]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setsansfont[]{DejaVu Sans}
+  \setmonofont[]{DejaVu Sans Mono}
+  \setmathfont[]{DejaVu Math TeX Gyre}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\babelprovide[main,import]{american}
+\ifPDFTeX
+\else
+\babelfont{rm}[]{DejaVu Serif}
+\fi
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\usepackage{mathtools}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily WITNESS STATE THEORY}
+\fancyhead[R]{\small\sffamily Chapter 11}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{4em}
+\allowdisplaybreaks[2]
+\usepackage{xurl}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Witness State Theory},
+  pdfauthor={Hugh Armstrong},
+  pdflang={en-US},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Witness State Theory}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{String Theory --- Chapter 11 Verification Appendix: the DUO zero-consistency pass, Sections 11.6.28--11.6.109}
+\author{Hugh Armstrong}
+\date{December 2026}
+
+\begin{document}
+\renewcommand{\_}{\textunderscore\allowbreak}
+\maketitle
+{\setcounter{tocdepth}{2}\begingroup\footnotesize\tableofcontents\endgroup\clearpage}
+
+% WST-APPENDIX-BODY-BEGIN
+\subsection{11.6.28 The DUO zero-consistency pass: convention pinned, audit opened}
+
+Sections 11.6.22--11.6.27 typed the book's fences, recursion, assumptions, empirical requirements, theory branches and working state. This subsection executes the first slice of the remaining book-pass obligation in the operational register: the DUO zero-consistency pass directed by Hugh on 2026-12-14 and registered as axiom-witness record (vi) in Section 11.6.24. The suite \texttt{verify\_zero\_consistency.py} (record format \texttt{wst-zero-consistency-v1}) checks every statement below.
+
+\textbf{Definition 11.12 (the display convention, pinned).} A \emph{count rendering} is the display form of a nonnegative integer magnitude in the book's own notation. (i) A positive magnitude renders as its bijective base-ten word over the alphabet 1--9, A, where A carries the value ten: the rendering is the unique word whose digit-values, read in place, sum to the magnitude, and it contains no zero digit by construction. (ii) The empty magnitude renders as the typed empty-magnitude record of its carrier --- serialized \texttt{ADD\_ID:<carrier-id>} in a wire record, printed as the carrier's typed identity symbol in prose --- never as a digit. (iii) A signed value renders as a sign tag (\texttt{POS} / \texttt{NEG}) together with the rendering of its magnitude; the empty magnitude carries no sign tag, because the typed identity record is already complete. This pins the signed-value display convention the Rev 43 review triage left open: sign is a tag on a magnitude rendering, not a digit, and the identity is a record, not a signed rendering. (iv) Not counts: section and equation labels, bibliographic dates, and physical constants quoted from the literature are labelled external strings, not the book's own numerals; they are classified, not rendered.
+
+\textbf{Proposition 11.6as (the audit, first slice).} \emph{The pass's audit classifies every occurrence of the zero digit in the eleven chapter sources into exactly three classes --- label (inside a section- or equation-label token), external (inside a dated, bibliographic or literature-quoted string), and residual (the book's own notation: decoded-layer identities, explanatory numerals, and count renderings not yet converted) --- and its first mechanical inventory, run over the Rev 44 working copy after the Chapter 1 licence revocation below, counts 488A digit occurrences in total, of which 866 are label-class and 3A24 (in the rendering of Definition 11.12) are residual-and-external awaiting per-occurrence classification. The one occurrence class that was a licence rather than an occurrence --- the decoded-layer permission stated in Section 1.2.1, under which the ordinary decoded glyph for the additive identity ``denotes that same identity in this decoded mathematical layer'' as a two-layer presentation --- is revoked in Rev 44: Section 1.2.1 now states the scope decision, demotes the WST1 \texttt{DEC} profile to a labelled external wire profile, and points here. The pass is NOT complete: the residual class is inventoried, not yet swept, and no chapter is claimed consistent until its residual count renders as the empty-magnitude record.}
+
+\emph{Proof.} The rendering of Definition 11.12 is a bijection between positive magnitudes and words over the pinned alphabet (the digit recursion is injective and surjective onto positive magnitudes; the suite checks the round trip on the first 19999 magnitudes and that no rendered word in that range contains the zero digit, with ten rendering as A and 4022 as 3A22). The inventory is a mechanical count over the chapter sources by the suite's own classifier: label-class occurrences are those inside a dotted label token; the total and label counts are recomputed from the sources the suite can locate, and the residual is their difference, so the inventory cannot drift silently from the text it describes --- a later sweep changes the recorded counts, and the suite's honest record must change with them. The licence revocation is a text fact, checked by the presence of the revocation statement in Section 1.2.1 in both formats and the absence of the revoked two-layer sentence. $\square$
+
+\emph{Status.} Zero-consistency pass, first slice, mechanically checked (checks in \texttt{verify\_zero\_consistency.py}, local run; declared-environment rerun queued with the Rev 44 gate): a \texttt{wst-zero-consistency-v1} record may assert this slice only with \texttt{pass\_complete}, \texttt{residual\_swept}, \texttt{chapter1\_licence\_retained} and \texttt{zero\_digit\_in\_any\_rendering} all false, and with the inventory counts exactly as recomputed. What remains, in order: per-occurrence classification of the residual-and-external class (external strings are labelled, not rewritten); conversion of the book's own residual notation chapter by chapter, each conversion re-running the inventory; and the lab-page rendering, which follows the same convention. The operational register's \texttt{zero-consistency-pass} obligation stays \texttt{open} until the residual class is empty of the book's own notation.
+
+\subsection{11.6.29 Zero-consistency pass, second slice: Chapter 9 classified per occurrence}
+
+The first slice (Section 11.6.28) inventoried the residual-and-external class; this slice begins its per-occurrence classification with Chapter 9, the chapter with the smallest residual. The suite \texttt{verify\_zero\_consistency\_ch9.py} (record format \texttt{wst-zero-consistency-ch9-v1}) checks every statement below, recomputing the classification from the chapter source by deterministic context rules, so no occurrence is unclassified and none is counted twice.
+
+\textbf{Proposition 11.6at (the Chapter 9 classification).} \emph{Chapter 9 carries 71 zero-digit occurrences in total, of which 4 are label-class and 67 are residual. Every residual occurrence falls in exactly one of eleven subclasses. The external subclasses, labelled strings that are classified and not rewritten, carry 2A occurrences in the rendering of Definition 11.12: identifier hashes 16, job identifiers A, exit-code receipt literals 2, the front-matter date year 1, and a cross-reference token to the following chapter 1. The book's own subclasses, which form the conversion queue for the sweep, carry 37 occurrences: inequality endpoints and positivity statements 8, subscript indices naming initial terms 8, decimal denominators of the worked scalar example 6, summation and product lower limits 5, limit targets 5, and vanishing equations --- the kernel and projection laws of the graded complex --- 5. Classification is not conversion: no occurrence classified here has been rewritten, Chapter 9 is not yet claimed consistent, and the pass is not complete.}
+
+\emph{Proof.} The classification is mechanical: the suite recomputes Chapter 9's total and label counts from the source, applies its context rules to each residual occurrence in order --- external identifiers and dated or receipt strings first, then the mathematical contexts (subscript token, limit, summation limit, vanishing equation, bound or positivity, decimal example) --- and checks that the eleven subclass counts match the source exactly and sum to the residual, with the unclassified count rendering as the empty-magnitude record. This section's own text carries no zero digit, so recording the slice does not perturb the first slice's global inventory. $\square$
+
+\emph{Status.} Zero-consistency pass, second slice, mechanically checked (checks in \texttt{verify\_zero\_consistency\_ch9.py}, local run; declared-environment rerun queued with the Rev 44 gate): a \texttt{wst-zero-consistency-ch9-v1} record may assert this slice only with \texttt{ch9\_converted}, \texttt{pass\_complete} and \texttt{external\_rewritten} all false, and with every subclass count exactly as recomputed. What remains, in the order stated in Section 11.6.28: per-occurrence classification of the remaining chapters' residual class; conversion of the book's own residual notation chapter by chapter, Chapter 9's 37 book-own occurrences first in that queue, each conversion re-running the inventory; and the lab-page rendering. The operational register's \texttt{zero-consistency-pass} obligation stays \texttt{open}.
+
+\subsection{11.6.30 Zero-consistency pass, third slice: Chapter 2 classified per occurrence}
+
+The second slice classified Chapter 9; this slice classifies Chapter 2, the chapter with the next-smallest residual. The suite \texttt{verify\_zero\_consistency\_ch2.py} (record format \texttt{wst-zero-consistency-ch2-v1}) checks every statement below, recomputing the classification from the chapter source by deterministic context rules, so no occurrence is unclassified and none is counted twice.
+
+\textbf{Proposition 11.6au (the Chapter 2 classification).} \emph{Chapter 2 carries 167 zero-digit occurrences in total, of which 68 are label-class and 99 are residual. Every residual occurrence falls in exactly one of five subclasses. The external subclasses, labelled strings that are classified and not rewritten, carry 27 occurrences: the Witness Contract archive hash 4, the front-matter date year 1, and bibliography reference strings --- version tokens, arXiv identifiers and file names in the reference list --- 22. The book's own subclasses, which join the conversion queue for the sweep, carry 72 occurrences: prose mathematics --- positivity statements, integral lower limits and interval endpoints --- 18, and zero literals inside the chapter's fenced Python listing --- matrix entries, empty values and vanishing assertions --- 54. Classification is not conversion: no occurrence classified here has been rewritten, Chapter 2 is not yet claimed consistent, and the pass is not complete.}
+
+\emph{Proof.} The classification is mechanical: the suite recomputes Chapter 2's total, label and residual counts from the source, applies its context rules to each residual occurrence in order --- the archive hash first, then reference-list strings and the front-matter date token, then fenced-code literals, then the remaining prose mathematics --- and checks that the five subclass counts match the source exactly and sum to the residual, with the unclassified count rendering as the empty-magnitude record. This section's body text carries no zero digit; its heading carries exactly one, inside its own label token, so recording the slice raises the first slice's global total and label counts by one each --- the total now rendering as 4891 and the label count as 867 in the convention of Definition 11.12 --- while the global residual is unchanged, still rendering as 3A24. $\square$
+
+\emph{Status.} Zero-consistency pass, third slice, mechanically checked (checks in \texttt{verify\_zero\_consistency\_ch2.py}, local run; declared-environment rerun queued with the Rev 44 gate): a \texttt{wst-zero-consistency-ch2-v1} record may assert this slice only with \texttt{ch2\_converted}, \texttt{pass\_complete} and \texttt{external\_rewritten} all false, and with every subclass count exactly as recomputed. What remains, in the order stated in Section 11.6.28: per-occurrence classification of the remaining chapters' residual class, Chapter 1 next; conversion of the book's own residual notation chapter by chapter, each conversion re-running the inventory; and the lab-page rendering. The operational register's \texttt{zero-consistency-pass} obligation stays \texttt{open}.
+
+\subsection{11.6.31 Zero-consistency pass, fourth slice: Chapter 1 classified per occurrence}
+
+The third slice classified Chapter 2; this slice classifies Chapter 1, the chapter with the next-smallest residual. The suite \texttt{verify\_zero\_consistency\_ch1.py} (record format \texttt{wst-zero-consistency-ch1-v1}) checks every statement below, recomputing the classification from the chapter source by deterministic context rules, so no occurrence is unclassified and none is counted twice.
+
+\textbf{Proposition 11.6av (the Chapter 1 classification).} \emph{Chapter 1 carries 133 zero-digit occurrences in total, of which 32 are label-class and A1 are residual, the residual rendering in the bijective convention of Definition 11.12. Every residual occurrence falls in exactly one of five subclasses. The external subclasses, labelled strings that are classified and not rewritten, carry 35 occurrences: bibliography reference strings --- versioned file names, arXiv identifiers, publication years and page tokens in the reference list --- 26, the signed unity-baseline wire profile name in the typed-interface examples, its fenced listings and its glossary 7, and date tokens --- the front-matter date year and the dated scope-decision token in the licence text --- 2. The book's own subclasses, which join the conversion queue for the sweep, carry 66 occurrences: prose mathematics --- vanishing products, de

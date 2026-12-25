@@ -1,0 +1,125 @@
+ verification scripts test finite exact instances of the codec, complex, charge lattice, duality and recurrent estimates, symbolic derivatives, and numerical modular transformations. The suite checks an explicit mathematical domain with rational radii and bounded integer charges, rather than asserting truth for all inputs from a passing loop. The analytic proofs establish the corresponding general statements subject to their assumptions. The environment record distinguishes exact rational and symbolic tests, high-precision numerical checks, and unexecuted formalization.
+
+\section{9.6 Unified working glossary and proposition guide}\label{unified-working-glossary-and-proposition-guide}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Symbol or role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Meaning and source
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(W,\mathfrak W\) & Physical witness core and typed envelope; Chapter 1 \\
+NC, EG, LV & Non-collapse, evidence gap and layered verification; §1.1.3 \\
+\(E,D\) & Encoding and inverse on realized carriers; §1.2, §9.1 \\
+\(\mathsf Z_X\) & Additive identity in carrier \(X\), not absence; §1.1.3 \\
+REF, VAC & Stationary grade and occupied vacuum, distinct roles \\
+\(Q,H(Q)\) & BRST differential and physical cohomology; Chapters 2--4, 6 \\
+\(P,h\) & Certified projection and contracting homotopy; §2.7, §9.3 \\
+\(\Gamma,\mathcal N\) & Integration chain and normalization witness; Chapter 5 \\
+GSO, NS, R & Projection and fermion spin sectors; Chapter 6 \\
+\(n,w,R,\alpha'\) & KK charge, winding, circle radius, string scale squared; Chapter 7 \\
+\(\rho,\phi_9,\varphi\) & Log radius, shifted dilaton, canonical radion; Chapter 8 \\
+B, S, D & Exact benchmark, proposed vacuum selection, proposed EFT dynamics \\
+\(\mu\) & Extra EFT mass parameter, not part of the exact SCFT \\
+\(\widetilde W,\mathcal E\) & Recurrent reconstruction and independent evidence, not physical fields \\
+\(q,\varepsilon_n\) & In §9.2 only: contraction factor and certified update error \\
+\end{longtable}
+
+The separate \texttt{INDEX.md} enumerates all numbered propositions and equation identifiers mechanically from the nine manuscripts. It is an editorial navigation aid, not an assertion that every statement is independently proved by a computer. The index uses the equation and proposition identifiers of this book.
+
+\subsection{9.6.1 Primitive evidence categories}\label{primitive-evidence-categories}
+
+The following are the operational meanings used in this book. Administrative statuses describe evidence handling, not new physical variables.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Category
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Meaning
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{zero} & Additive identity in a specified carrier. \\
+\texttt{absence} & Expected object or record not present. \\
+\texttt{unknown} & Claim or value not established. \\
+\texttt{invalid} & Fails a declared formation or admissibility condition. \\
+\texttt{empty} & A realized collection with no members. \\
+\texttt{null} & A carrier-specific degeneracy, such as zero norm; not necessarily the zero vector. \\
+\texttt{computational\_evidence} & Result of an identified computation, with its scope. \\
+\texttt{theorem} & Statement established by a proof under declared hypotheses. \\
+\texttt{conjectural} & Proposed but not established. \\
+\texttt{self\_trained} & Record produced by a self-training procedure; not independent evidence. \\
+\texttt{authoritative} & Accepted under a declared authority and scope; not automatically mathematical truth. \\
+\texttt{audit\_only} & Retained for inspection, not used as an active premise without justification. \\
+\texttt{active} & Currently used in a declared process. \\
+\texttt{observation} & Recorded measurement with protocol and uncertainty. \\
+\texttt{proof} & Derivation with specified premises and rules. \\
+\texttt{explanation} & Account of a result or mechanism; not necessarily a proof. \\
+\texttt{fact} & Established claim within a stated evidential scope. \\
+\texttt{policy\_approval} & Permission under a policy, not physical evidence. \\
+\texttt{human\_attestation} & Human assertion or confirmation with provenance. \\
+\texttt{synthetic\_witness} & Constructed example or record, distinguished from observed evidence. \\
+\texttt{activation\_witness} & Record of a declared activation event; not evidence of truth by itself. \\
+\end{longtable}
+
+\section{9.7 What a fundamental completion would still require}\label{what-a-fundamental-completion-would-still-require}
+
+The circle benchmark is a positive existence example in the standard Type II moduli family. The proposed effective law D has a fixed action, a locally stable radion direction with a massless shifted dilaton, a conditional measurable pole and a duality-even potential. It is not yet a consistent new perturbative string theory. In particular the extra potential is incompatible with leaving the entire supersymmetric flat-moduli family unmodified. A successful completion must specify the modified underlying background or worldsheet degrees of freedom and demonstrate the following linked results, rather than importing the benchmark proofs by analogy.
+
+First, derive the effective potential (or another specified potential with a distinguishable prediction) from a full action and state what replaces the unbroken supersymmetry. Demonstrate Weyl invariance, BRST nilpotency, physical positivity and level matching on that action; the linearized spacetime scalar pole alone cannot determine a BRST spectrum. Second, compute the changed vertex algebra, sewing and genus-one measure with all required additional sectors, checking that poles are physical and their residues satisfy Ward identities. Third, establish radiative stability and an appropriate low-energy limit with controlled errors; compactify the remaining dimensions and derive a specified matter/probe sector before comparing with existing experiments. Fourth, derive the duality and strong-coupling behavior of the \emph{modified} theory. Finally, if a replacement for the Born rule or an emergent gravity claim is intended, state its exact dynamics and probability rule, and show that the standard limit is recovered. Neither of these last claims follows from mathematical record reconstruction.
+
+A failure to find a completion is not a proof that none exists. A positive completion must not be asserted until its action and carrier are fixed and its tests passed; a general impossibility theorem would likewise require explicit assumptions and a proof. The distinction is the central application of NC, EG and LV to the research program itself. This book develops the program with one exact example, a separately testable effective hypothesis, continuum reconstruction theorems and an auditable implementation boundary. It does not close all of fundamental physics.
+
+\section{9.8 Computational verification summary}\label{computational-verification-summary}
+
+The included Python checks are finite conformance tests. Exact arithmetic and symbolic identities are distinguished from numerical sampling. They do not prove arbitrary continuum dynamics.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Suite
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Check scope
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Status
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Chapter 1 & Exact codec, certificate and 529 complex-component pairs; 11 malformed records rejected & PASS --- finite checks \\
+Chapter 2 & Worldline and finite BRST tests & PASS --- finite checks \\
+Chapter 3 & Finite oscillator and constraint tests; trial coefficients algebra only & PASS --- finite checks \\
+Chapter 4 & Ten CFT groups, including exact tail bound & PASS --- finite checks \\
+Chapter 5 & Nine amplitude and regulator groups & PASS --- finite checks \\
+Chapter 6 & Finite graded, GSO and modular checks & PASS --- finite checks \\
+Chapter 7 & Nine duality groups, including high-precision samples & PASS --- finite checks \\
+Chapter 8 & Charge lattice, cocycle, potential, modular and residue checks & PASS --- finite checks \\
+Chapter 9 & Exact recurrent paths and projection matrices & PASS --- finite checks \\
+Evidence interface and review regressions & Rational proof checker, invalid certificates, exact modular and lapse-coordinate tests & PASS --- finite checks \\
+Effective analytic fragment & Integral enclosures, altered records, collar and charge-gas identities & PASS --- finite checks of the stated formulas \\
+Typed wire and extensions & 236 numeric round trips; 57,364 exact operations; 1,125 integral enclosures; graded contraction, two-form, scalar cut and rate checks & PASS --- finite checks of the stated formulas \\
+Physical cuts and capstone & Zero-mode ranks, transverse projector, modular blocks, source balance and full amplitude record & PASS --- scoped exact and numerical checks \\
+Weyl consistency and resonance & Scalar anomaly algebra, compact normalization, first-pole residue, thermal moment and joint Hessian & PASS --- finite formula checks \\
+Composed string-rate witness & Exact graph replay, dependency and interval validation; partial absorptive spectrum and control-model checks & PASS --- scoped deterministic graph and formula checks \\
+Lean core & Selected algebraic definitions and typed grammar fragment in source & Compiled and verified --- Lean 4.35.0 / Mathlib 56a00585 on prod4, exit code 0; covers the formalized statements only \\
+\end{longtable}
+
+The additional typed-wire and analytic/rate verifier checks exact record round-trips and rejection, rational-function enclosure fields, graded tensor contraction and the stated linearized, scalar-cut and kinetic identities. Its test results and scope accompany the book. The scripts and logs do not establish string-level completion. Chapter 10 has a complete continuum amplitude record, with explicit cut, zero-mode and modular tests. A separate suite checks the scalar Weyl-coefficient algebra, circle normalization, first-pole residue, thermal moment and competing-source Hessian; Chapter 11 adds a composed physical rate record and a partial absorptive operator; there are two hundred fifteen Python suites in total. The algebraic no-ghost result applies to the regular relative critical carrier (Chapter 3), and the tensor retraction applies to the doubly relative closed complex (Chapter 4). Neither claim extends automatically to exceptional or semirelative cohomology; Section 10.2 derives these additional complexes for the specified flat bosonic carrier.
+
+\end{document}

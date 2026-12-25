@@ -1,0 +1,7 @@
+duration_failure_replay_audit.state: failed=24
+faculty_attempt.outcome: completed=19234, blocked=1290, unknown=777
+faculty_replay_audit.state: router_reconcile_required=959
+inconclusive_search_replay_audit.state: failed=9
+method.state: completed=48706, blocked_router=18969, failed=6, router_reconcile_required=1
+method_cost.outcome: completed=37717, failed=1555
+web_failure_replay_audit.state: failed=400

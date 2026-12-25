@@ -1,0 +1,5 @@
+Python 3.13.15 (python:3.13-slim container on prod4, 2026-12-09 confirmation rerun; the Rev 13 declaration read 3.13.5 — patch-level delta recorded here)
+SymPy 1.14.0
+mpmath 1.3.0
+NumPy 2.3.5 — required (verify_capstone.py imports numpy; verify_composed_witness.py depends on it); pin set from the 2026-12-09 prod4 confirmation rerun of all 29 suites (all clean; see rev-campaign STATE.md)
+Lean: Lean 4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 — all five formal sources compile rc 0 on prod4 in the side tree wst435/proj435 (job 20261210T033607Z-b5aaab4099, 2026-12-09; T3.10 port, one fix: le_or_lt -> le_or_gt in GeneralCompositionKernel.lean). Superseded pin: Lean 4.19.0, Mathlib c44e0c8ee63c (job 20261210T001610Z-c086d14676).

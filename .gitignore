@@ -1,0 +1,54 @@
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.ssh/
+# Python / numerical tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+# Lean build dependencies and artifacts
+.lake/
+*.olean
+*.ilean
+# TeX generated intermediates (PDF releases are intentionally tracked)
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+# Local scratch and tool output; canonical evidence belongs in revisions/
+.tmp/
+.tmp-*/
+tmp/
+scratch/
+build/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Consolidation (Hugh, Dec 25, 2026) ---
+# Labs and corpus stores are housed in this tree but not packaged yet.
+/labs/
+/corpus/
+# Gate runtime trees: extracted packages, shard outputs, receipts in bulk.
+/campaign/orch*/
+# Transfer bundles and local databases are not source.
+*.tar.gz
+*.sqlite
+*.sqlite3

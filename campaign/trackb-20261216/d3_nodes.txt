@@ -1,0 +1,14 @@
+faculty_attempt by node x outcome (ALL):
+  (null) | blocked = 1225
+  (null) | unknown = 652
+  tbi-production-3 | completed = 8217
+  tbi-production-3 | unknown = 51
+  tbi-production-3 | blocked = 32
+  vm1.theblobinc.com | completed = 11027
+  vm1.theblobinc.com | unknown = 71
+  vm1.theblobinc.com | blocked = 34
+LAST 24h:
+  (null) | blocked = 304
+  (null) | unknown = 1
+  tbi-production-3 | completed = 636
+  vm1.theblobinc.com | completed = 2248

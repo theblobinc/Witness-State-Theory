@@ -1,0 +1,1082 @@
+{
+  "scope": "Named complete manuscript ZIPs and valid numbered source/receipt TAR.GZ bundles, through Rev 57; transfer fragments excluded; original source dirs untouched",
+  "candidate_directories": [
+    "orch51",
+    "orch52",
+    "orch53",
+    "orch54",
+    "orch55",
+    "orch56",
+    "orch57",
+    "orch58",
+    "rev50fix",
+    "wst-rev13",
+    "wst-rev39",
+    "wst-rev40"
+  ],
+  "entries": [
+    {
+      "revision": 14,
+      "kind": "slim",
+      "path": "revisions/rev14/source-bundles/slim14b.tar.gz",
+      "size": 112852,
+      "sha256": "1f21c577a2fc3f7ee8e7fc5f12ac1a7fca411adb23b3019b7a243eb69e5027c8",
+      "sources": [
+        "wst-rev13/slim14b.tar.gz"
+      ]
+    },
+    {
+      "revision": 15,
+      "kind": "slim",
+      "path": "revisions/rev15/source-bundles/slim15.tar.gz",
+      "size": 159461,
+      "sha256": "81c241b7e80145519b7f8de1f95811592d4a77b77551fded975ed2b0f26bd11b",
+      "sources": [
+        "wst-rev13/slim15.tar.gz"
+      ]
+    },
+    {
+      "revision": 15,
+      "kind": "tex",
+      "path": "revisions/rev15/source-bundles/tex15.tar.gz",
+      "size": 77537,
+      "sha256": "27f7d32a3be1667102f802e9ec3521befb01f9986ae7dca8467deb309d79aaef",
+      "sources": [
+        "wst-rev13/tex15.tar.gz"
+      ]
+    },
+    {
+      "revision": 16,
+      "kind": "slim",
+      "path": "revisions/rev16/source-bundles/slim16.tar.gz",
+      "size": 118745,
+      "sha256": "54ff1bf021f4fbcc29154d7029e894ec3162e6e4f0bb515278c5e617d5c3c9cf",
+      "sources": [
+        "wst-rev13/slim16.tar.gz"
+      ]
+    },
+    {
+      "revision": 16,
+      "kind": "tex",
+      "path": "revisions/rev16/source-bundles/tex16.tar.gz",
+      "size": 85330,
+      "sha256": "4cfd940002edbc68328ca4a508ff6dd16777fc180ecf72b4d1cdb69630a05d20",
+      "sources": [
+        "wst-rev13/tex16.tar.gz"
+      ]
+    },
+    {
+      "revision": 17,
+      "kind": "slim",
+      "path": "revisions/rev17/source-bundles/slim17.tar.gz",
+      "size": 194410,
+      "sha256": "6b89596f9a4cb11d8742e65ce3bb25d941ba0f4fb430e875fcd6ea1a59a7d90f",
+      "sources": [
+        "wst-rev13/slim17.tar.gz"
+      ]
+    },
+    {
+      "revision": 17,
+      "kind": "tex",
+      "path": "revisions/rev17/source-bundles/tex17.tar.gz",
+      "size": 93635,
+      "sha256": "c71e732bb960ace2d2fc037407e6b18fa0dd20787e0992505c74b1b6b3f19cff",
+      "sources": [
+        "wst-rev13/tex17.tar.gz"
+      ]
+    },
+    {
+      "revision": 18,
+      "kind": "slim",
+      "path": "revisions/rev18/source-bundles/slim18.tar.gz",
+      "size": 212815,
+      "sha256": "ad416c3ed315576222f309ba4c86fddda5f1a93c815ba89510bcbe927ac0dd42",
+      "sources": [
+        "wst-rev13/slim18.tar.gz"
+      ]
+    },
+    {
+      "revision": 18,
+      "kind": "tex",
+      "path": "revisions/rev18/source-bundles/tex18.tar.gz",
+      "size": 102245,
+      "sha256": "64a2d4bf317a98b808f30de8b4e0d1eb0f9a29f77c3a693cb21720b2ae7cc3df",
+      "sources": [
+        "wst-rev13/tex18.tar.gz"
+      ]
+    },
+    {
+      "revision": 19,
+      "kind": "slim",
+      "path": "revisions/rev19/source-bundles/slim19.tar.gz",
+      "size": 181961,
+      "sha256": "709754e4458003162b7b51b348701f8919d70c2c62b65f8d79be8236a5480952",
+      "sources": [
+        "wst-rev13/slim19.tar.gz"
+      ]
+    },
+    {
+      "revision": 19,
+      "kind": "tex",
+      "path": "revisions/rev19/source-bundles/tex19.tar.gz",
+      "size": 111377,
+      "sha256": "ccaaa2cdf76cf8b5b33abbcf3cff34e8fc31d5ef6a92e6b2c4913039ab3b2ba1",
+      "sources": [
+        "wst-rev13/tex19.tar.gz"
+      ]
+    },
+    {
+      "revision": 20,
+      "kind": "slim",
+      "path": "revisions/rev20/source-bundles/slim20.tar.gz",
+      "size": 202290,
+      "sha256": "8b54a87044eb05619b661b8f06bb190c925bece3ec28c957f5efad48d5a26fca",
+      "sources": [
+        "wst-rev13/slim20.tar.gz"
+      ]
+    },
+    {
+      "revision": 20,
+      "kind": "tex",
+      "path": "revisions/rev20/source-bundles/tex20.tar.gz",
+      "size": 120032,
+      "sha256": "d73ac2615580ea0d82fcc2fba9142e821d951188937504d181d5e223f094ef6e",
+      "sources": [
+        "wst-rev13/tex20.tar.gz"
+      ]
+    },
+    {
+      "revision": 21,
+      "kind": "slim",
+      "path": "revisions/rev21/source-bundles/slim21.tar.gz",
+      "size": 1250656,
+      "sha256": "515362b72b7bbc85505832411b1fff7500a64d5c2027bd6cd63bc5e6854791ff",
+      "sources": [
+        "wst-rev13/slim21.tar.gz"
+      ]
+    },
+    {
+      "revision": 21,
+      "kind": "tex",
+      "path": "revisions/rev21/source-bundles/tex21.tar.gz",
+      "size": 127041,
+      "sha256": "3311c520d33e7447cc2472920d12bf2798f1ce6752e1266eacac97bc28bf6686",
+      "sources": [
+        "wst-rev13/tex21.tar.gz"
+      ]
+    },
+    {
+      "revision": 22,
+      "kind": "slim",
+      "path": "revisions/rev22/source-bundles/slim22.tar.gz",
+      "size": 297068,
+      "sha256": "fa26c752edc73fadbdf927878b6d0c39cbdf4f4187ce20326e6c362144184147",
+      "sources": [
+        "wst-rev13/slim22.tar.gz"
+      ]
+    },
+    {
+      "revision": 22,
+      "kind": "tex",
+      "path": "revisions/rev22/source-bundles/tex22.tar.gz",
+      "size": 133959,
+      "sha256": "4d94038ff547b6114ab61040ca43e00af5f5c7e58e395df4202eb0c9e66d2198",
+      "sources": [
+        "wst-rev13/tex22.tar.gz"
+      ]
+    },
+    {
+      "revision": 23,
+      "kind": "slim",
+      "path": "revisions/rev23/source-bundles/slim23.tar.gz",
+      "size": 246208,
+      "sha256": "929723b00dc55067cb4dabc1badc03c0d66f2b8aed234204f86bbe73f50dae84",
+      "sources": [
+        "wst-rev13/slim23.tar.gz"
+      ]
+    },
+    {
+      "revision": 23,
+      "kind": "tex",
+      "path": "revisions/rev23/source-bundles/tex23.tar.gz",
+      "size": 140987,
+      "sha256": "017e1683e13c75b488a3fff1687ebe2ce5a7dee0d4da0154779f72ce1debb847",
+      "sources": [
+        "wst-rev13/tex23.tar.gz"
+      ]
+    },
+    {
+      "revision": 24,
+      "kind": "slim",
+      "path": "revisions/rev24/source-bundles/slim24.tar.gz",
+      "size": 275566,
+      "sha256": "302fabd5c8868ac433e2a08ec0cea9c72f2ac589232a7ff031d5543770de88ad",
+      "sources": [
+        "wst-rev13/slim24.tar.gz"
+      ]
+    },
+    {
+      "revision": 24,
+      "kind": "tex",
+      "path": "revisions/rev24/source-bundles/tex24.tar.gz",
+      "size": 148065,
+      "sha256": "b120a203ea2fda5fbab5421178282388502d91d34cd5e96cf40eddfbc122e077",
+      "sources": [
+        "wst-rev13/tex24.tar.gz"
+      ]
+    },
+    {
+      "revision": 25,
+      "kind": "slim",
+      "path": "revisions/rev25/source-bundles/slim25.tar.gz",
+      "size": 221274,
+      "sha256": "1fdfb11e0c6e7ec3ba666c5bd2a95e69ea8889e8538f7128958a0e2dd25fffaa",
+      "sources": [
+        "wst-rev13/slim25.tar.gz"
+      ]
+    },
+    {
+      "revision": 25,
+      "kind": "tex",
+      "path": "revisions/rev25/source-bundles/tex25.tar.gz",
+      "size": 154135,
+      "sha256": "c99c06b8c99216d6004ce9f3c30de401c38e04f656a1755c3509f6120e0b04df",
+      "sources": [
+        "wst-rev13/tex25.tar.gz"
+      ]
+    },
+    {
+      "revision": 26,
+      "kind": "slim",
+      "path": "revisions/rev26/source-bundles/slim26.tar.gz",
+      "size": 411407,
+      "sha256": "a773b2743a54950bf63ba9480714db6c88d81b7ec96dc7e11075bab0c44e2203",
+      "sources": [
+        "wst-rev13/slim26.tar.gz"
+      ]
+    },
+    {
+      "revision": 26,
+      "kind": "tex",
+      "path": "revisions/rev26/source-bundles/tex26.tar.gz",
+      "size": 159468,
+      "sha256": "d2372b849ecec1df94fa6a5c95957ec1b4ebc817bda03e47c082f2c05427314a",
+      "sources": [
+        "wst-rev13/tex26.tar.gz"
+      ]
+    },
+    {
+      "revision": 27,
+      "kind": "slim",
+      "path": "revisions/rev27/source-bundles/slim27.tar.gz",
+      "size": 445516,
+      "sha256": "f91f955afe3601e490fe91eb94d46dc3c5b181d5cc4200b189af3a2389e5bda1",
+      "sources": [
+        "wst-rev13/slim27.tar.gz"
+      ]
+    },
+    {
+      "revision": 27,
+      "kind": "tex",
+      "path": "revisions/rev27/source-bundles/tex27.tar.gz",
+      "size": 165006,
+      "sha256": "6db5160c095da5e733859dcaab29dd79dbc15db24cb02a1e005f3d000bb60aa9",
+      "sources": [
+        "wst-rev13/tex27.tar.gz"
+      ]
+    },
+    {
+      "revision": 28,
+      "kind": "slim",
+      "path": "revisions/rev28/source-bundles/slim28.tar.gz",
+      "size": 382059,
+      "sha256": "072ac13819291c18b224c914848d852982d9f2d372712a2944ea828dc42e46b0",
+      "sources": [
+        "wst-rev13/slim28.tar.gz"
+      ]
+    },
+    {
+      "revision": 28,
+      "kind": "tex",
+      "path": "revisions/rev28/source-bundles/tex28.tar.gz",
+      "size": 173223,
+      "sha256": "ae55b7630697f5c87d28625170624429d227fde4c105c120765b8083ec89481b",
+      "sources": [
+        "wst-rev13/tex28.tar.gz"
+      ]
+    },
+    {
+      "revision": 29,
+      "kind": "slim",
+      "path": "revisions/rev29/source-bundles/slim29.tar.gz",
+      "size": 526069,
+      "sha256": "f284d18a0e5c015e972a073c90eb50d3f83b1069ad54c7a260a477d97d497b92",
+      "sources": [
+        "wst-rev13/slim29.tar.gz"
+      ]
+    },
+    {
+      "revision": 29,
+      "kind": "tex",
+      "path": "revisions/rev29/source-bundles/tex29.tar.gz",
+      "size": 180427,
+      "sha256": "f3a37c27ea683a039423dc86934ff19b56aec3a6325f2019970db4c69cf5bd56",
+      "sources": [
+        "wst-rev13/tex29.tar.gz"
+      ]
+    },
+    {
+      "revision": 30,
+      "kind": "slim",
+      "path": "revisions/rev30/source-bundles/slim30.tar.gz",
+      "size": 553338,
+      "sha256": "3ce3e45a71f29df374a899900543b9e98b3a78189582fefe031298b2cffe3289",
+      "sources": [
+        "wst-rev13/slim30.tar.gz"
+      ]
+    },
+    {
+      "revision": 30,
+      "kind": "tex",
+      "path": "revisions/rev30/source-bundles/tex30.tar.gz",
+      "size": 187555,
+      "sha256": "eb4b8f335966335d82961a475535d806e1b46980160d1305a73d9f288f908304",
+      "sources": [
+        "wst-rev13/tex30.tar.gz"
+      ]
+    },
+    {
+      "revision": 31,
+      "kind": "slim",
+      "path": "revisions/rev31/source-bundles/slim31.tar.gz",
+      "size": 461460,
+      "sha256": "d715bf72886c5ca144e395575e4602701f55f14abfc6358eb24299c0ef9dc41d",
+      "sources": [
+        "wst-rev13/slim31.tar.gz"
+      ]
+    },
+    {
+      "revision": 31,
+      "kind": "tex",
+      "path": "revisions/rev31/source-bundles/tex31.tar.gz",
+      "size": 193135,
+      "sha256": "c052f0ac6930d691cd572c9e3f2bda9c7816b6502338b8e79bdcf94a70e3b3a4",
+      "sources": [
+        "wst-rev13/tex31.tar.gz"
+      ]
+    },
+    {
+      "revision": 32,
+      "kind": "slim",
+      "path": "revisions/rev32/source-bundles/slim32.tar.gz",
+      "size": 631983,
+      "sha256": "7831543aeb06acd00a4e6747cf403d7ee9ef8393de32c90a92723dd2bd4a8b5f",
+      "sources": [
+        "wst-rev13/slim32.tar.gz"
+      ]
+    },
+    {
+      "revision": 32,
+      "kind": "tex",
+      "path": "revisions/rev32/source-bundles/tex32.tar.gz",
+      "size": 198168,
+      "sha256": "bb62a11ae5924316d86384ce0293145b49af65abf5b4134ed944c4237ebb14b8",
+      "sources": [
+        "wst-rev13/tex32.tar.gz"
+      ]
+    },
+    {
+      "revision": 33,
+      "kind": "slim",
+      "path": "revisions/rev33/source-bundles/slim33.tar.gz",
+      "size": 679710,
+      "sha256": "d39cd8faddbc5a4afeab0db2be98eb98447ece46ca9c6fc3e1250e8f79568a1b",
+      "sources": [
+        "wst-rev13/slim33.tar.gz"
+      ]
+    },
+    {
+      "revision": 33,
+      "kind": "tex",
+      "path": "revisions/rev33/source-bundles/tex33.tar.gz",
+      "size": 203137,
+      "sha256": "ae8b13551353143ba3777c36311a29bc77baf8df13e3d5bc3f17ab43ef7e9bdd",
+      "sources": [
+        "wst-rev13/tex33.tar.gz"
+      ]
+    },
+    {
+      "revision": 34,
+      "kind": "slim",
+      "path": "revisions/rev34/source-bundles/slim34.tar.gz",
+      "size": 526805,
+      "sha256": "14375136232f35c66c0f8479c2e6723becc3cefb0cd5c434cf24e1f82ccc5691",
+      "sources": [
+        "wst-rev13/slim34.tar.gz"
+      ]
+    },
+    {
+      "revision": 34,
+      "kind": "tex",
+      "path": "revisions/rev34/source-bundles/tex34.tar.gz",
+      "size": 104568,
+      "sha256": "3678e95317908f8e712f35f38f5f83db243f3797b4be8b9e3b714a121da1482b",
+      "sources": [
+        "wst-rev13/tex34.tar.gz"
+      ]
+    },
+    {
+      "revision": 35,
+      "kind": "slim",
+      "path": "revisions/rev35/source-bundles/slim35.tar.gz",
+      "size": 735651,
+      "sha256": "dcbe28a12a437125ae6c17a541214a08aaf443736c0438c28da131d1039e418a",
+      "sources": [
+        "wst-rev13/slim35.tar.gz"
+      ]
+    },
+    {
+      "revision": 35,
+      "kind": "tex",
+      "path": "revisions/rev35/source-bundles/tex35.tar.gz",
+      "size": 104722,
+      "sha256": "e7507f7a02dd1276528b865cc4e9aa5abff32eb7ff87dcdd6414842434b663e2",
+      "sources": [
+        "wst-rev13/tex35.tar.gz"
+      ]
+    },
+    {
+      "revision": 36,
+      "kind": "slim",
+      "path": "revisions/rev36/source-bundles/slim36.tar.gz",
+      "size": 360448,
+      "sha256": "89def7fbd040fde1f52ce709b6eb9bcc8ba81a8615ac4c7082ab62e8d5ab904f",
+      "sources": [
+        "wst-rev13/slim36.tar.gz"
+      ]
+    },
+    {
+      "revision": 36,
+      "kind": "tex",
+      "path": "revisions/rev36/source-bundles/tex36.tar.gz",
+      "size": 108173,
+      "sha256": "5261f87fc4f9f11a125f58f0140e49465c36c5449eb3d4d7f123a90277b11ed4",
+      "sources": [
+        "wst-rev13/tex36.tar.gz"
+      ]
+    },
+    {
+      "revision": 37,
+      "kind": "slim",
+      "path": "revisions/rev37/source-bundles/slim37.tar.gz",
+      "size": 370599,
+      "sha256": "2c1d6b4be0eb06cd740452163cf2cf65192de8b3a5025fd776b01220d30f0d59",
+      "sources": [
+        "wst-rev13/slim37.tar.gz"
+      ]
+    },
+    {
+      "revision": 37,
+      "kind": "tex",
+      "path": "revisions/rev37/source-bundles/tex37.tar.gz",
+      "size": 108639,
+      "sha256": "7c0d8c52aa4edeb570edfc3715ab3896aee2258681b89c1d46f829a25fd70a48",
+      "sources": [
+        "wst-rev13/tex37.tar.gz"
+      ]
+    },
+    {
+      "revision": 38,
+      "kind": "slim",
+      "path": "revisions/rev38/source-bundles/slim38.tar.gz",
+      "size": 382203,
+      "sha256": "674ce2e02866977108628c2c737bed59156755cb1366c7900ee6c0a6ec015d15",
+      "sources": [
+        "wst-rev13/slim38.tar.gz"
+      ]
+    },
+    {
+      "revision": 38,
+      "kind": "tex",
+      "path": "revisions/rev38/source-bundles/tex38.tar.gz",
+      "size": 109232,
+      "sha256": "dc6c101f6b3d25c7c2b62a5bb09ce00086dd517bd86f34fd15f676adf3a58424",
+      "sources": [
+        "wst-rev13/tex38.tar.gz"
+      ]
+    },
+    {
+      "revision": 39,
+      "kind": "slim",
+      "path": "revisions/rev39/source-bundles/slim39.tar.gz",
+      "size": 395009,
+      "sha256": "678057ba3824d6d99810e2ad7e9c043bca0b58e7759d68f744ce4591f3952abd",
+      "sources": [
+        "wst-rev13/slim39.tar.gz"
+      ]
+    },
+    {
+      "revision": 39,
+      "kind": "tex",
+      "path": "revisions/rev39/source-bundles/tex39.tar.gz",
+      "size": 109491,
+      "sha256": "92b8fa385bea9a49fb499edf80d042a97eb510d3483899910d880ef4b8eb24b3",
+      "sources": [
+        "wst-rev13/tex39.tar.gz"
+      ]
+    },
+    {
+      "revision": 40,
+      "kind": "chsrc",
+      "path": "revisions/rev40/source-bundles/chsrc40.tar.gz",
+      "size": 297558,
+      "sha256": "8d8577fe137d3beeb2de8fae2fe804d3ddf7c60980cfc28ed063a54de91a289e",
+      "sources": [
+        "wst-rev13/chsrc40.tar.gz"
+      ]
+    },
+    {
+      "revision": 40,
+      "kind": "slim",
+      "path": "revisions/rev40/source-bundles/slim40.tar.gz",
+      "size": 410943,
+      "sha256": "9f4bf8b514861b63fdbfe92dc90f2a2a2775d142d95e93f5027fbd043625228e",
+      "sources": [
+        "wst-rev13/slim40.tar.gz"
+      ]
+    },
+    {
+      "revision": 40,
+      "kind": "tex",
+      "path": "revisions/rev40/source-bundles/tex40re.tar.gz",
+      "size": 116782,
+      "sha256": "5163899d59df80af96dd1476f213fe8d1900fa6494f8a8db6bc268afd4a88493",
+      "sources": [
+        "wst-rev13/tex40re.tar.gz"
+      ]
+    },
+    {
+      "revision": 41,
+      "kind": "slim",
+      "path": "revisions/rev41/source-bundles/slim41.tar.gz",
+      "size": 1742116,
+      "sha256": "32cb4ae94f1ed9819d0304fdffc89cd8c24fdd57dc66f73454ad8e55bb17af26",
+      "sources": [
+        "wst-rev13/slim41.tar.gz"
+      ]
+    },
+    {
+      "revision": 42,
+      "kind": "slim",
+      "path": "revisions/rev42/source-bundles/slim42.tar.gz",
+      "size": 1849775,
+      "sha256": "62ea611125d2f081c40abb4340e784ef5fb49a82485a94f7c6e7b3c1aadcfa59",
+      "sources": [
+        "wst-rev13/slim42.tar.gz"
+      ]
+    },
+    {
+      "revision": 43,
+      "kind": "manuscript",
+      "path": "revisions/rev43/Witness_State_Theory_Rev43_Manuscript.zip",
+      "size": 10153949,
+      "sha256": "449eff1f8c3c9d0f435a72bf7e2bd3d76d1ed422d52dc9850ead2aaaf2396c5c",
+      "sources": [
+        "orch51/release/Witness_State_Theory_Rev43_Manuscript.zip",
+        "orch52/release/Witness_State_Theory_Rev43_Manuscript.zip",
+        "orch53/release/Witness_State_Theory_Rev43_Manuscript.zip",
+        "orch54/release/Witness_State_Theory_Rev43_Manuscript.zip",
+        "orch55/release/Witness_State_Theory_Rev43_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev43_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev43_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 43,
+      "kind": "receipts",
+      "path": "revisions/rev43/source-bundles/receipts43.tar.gz",
+      "size": 4652,
+      "sha256": "fc622f0fd63f90799a166d6678db373f912a64addc872c26e6e0ace415389238",
+      "sources": [
+        "wst-rev13/receipts43.tar.gz"
+      ]
+    },
+    {
+      "revision": 43,
+      "kind": "slim",
+      "path": "revisions/rev43/source-bundles/slim43.tar.gz",
+      "size": 1437485,
+      "sha256": "e1eba19d693542540c6c7be09550a6210abc586c44759c583643af33f585fc62",
+      "sources": [
+        "wst-rev13/slim43.tar.gz"
+      ]
+    },
+    {
+      "revision": 44,
+      "kind": "assets",
+      "path": "revisions/rev44/source-bundles/assets44.tar.gz",
+      "size": 861685,
+      "sha256": "75e0e3b768c66d1a78e7af124155ed430552bf70fec3e5535ea5889048fb967d",
+      "sources": [
+        "wst-rev13/assets44.tar.gz"
+      ]
+    },
+    {
+      "revision": 44,
+      "kind": "receipts",
+      "path": "revisions/rev44/source-bundles/receipts44.tar.gz",
+      "size": 6417,
+      "sha256": "7dcdb8bd147770ed7544ea44076f7f1b871ac99bcefb3b1f3e4b546a14ef1352",
+      "sources": [
+        "wst-rev13/receipts44.tar.gz"
+      ]
+    },
+    {
+      "revision": 44,
+      "kind": "slim",
+      "path": "revisions/rev44/source-bundles/slim44.tar.gz",
+      "size": 1773230,
+      "sha256": "d6a55d56edc410dccce918ab1f12fd8ecd24d56b145cec86f1c8104b94f3dd4e",
+      "sources": [
+        "wst-rev13/slim44.tar.gz"
+      ]
+    },
+    {
+      "revision": 44,
+      "kind": "slim",
+      "path": "revisions/rev44/source-bundles/slim44b.tar.gz",
+      "size": 10848139,
+      "sha256": "e881fc4430891f32d8f8a1d761558a07f2cf108930942e292175d83d7400faca",
+      "sources": [
+        "wst-rev13/slim44b.tar.gz"
+      ]
+    },
+    {
+      "revision": 44,
+      "kind": "tex",
+      "path": "revisions/rev44/source-bundles/tex44.tar.gz",
+      "size": 580619,
+      "sha256": "d21618d999911dfafd299e6f3f1baa1185737d91e0009e3931cb55026dad8d44",
+      "sources": [
+        "wst-rev13/tex44.tar.gz"
+      ]
+    },
+    {
+      "revision": 45,
+      "kind": "receipts",
+      "path": "revisions/rev45/source-bundles/receipts45.tar.gz",
+      "size": 6618,
+      "sha256": "71f5d1c6b59c1a3bd4b593062acb70bf9def6aabba452ab81247cdaa2e855006",
+      "sources": [
+        "wst-rev13/receipts45.tar.gz"
+      ]
+    },
+    {
+      "revision": 45,
+      "kind": "slim",
+      "path": "revisions/rev45/source-bundles/slim45.tar.gz",
+      "size": 2149281,
+      "sha256": "18753483eedea7e0e6fb81cef3894751a9b8df21334e5c5acb1cda130b902f84",
+      "sources": [
+        "wst-rev13/slim45.tar.gz"
+      ]
+    },
+    {
+      "revision": 45,
+      "kind": "tex",
+      "path": "revisions/rev45/source-bundles/tex45.tar.gz",
+      "size": 237567,
+      "sha256": "61eb1e76ef3e7e29709adb8292e33c9690da95c1a49ad2abacefa5226f8939d8",
+      "sources": [
+        "wst-rev13/tex45.tar.gz"
+      ]
+    },
+    {
+      "revision": 46,
+      "kind": "slim",
+      "path": "revisions/rev46/source-bundles/slim46.tar.gz",
+      "size": 12086707,
+      "sha256": "ce9baae0c6d564079220600acc8df1704282f480f4b607234da73d4e16fe8d38",
+      "sources": [
+        "wst-rev13/slim46.tar.gz"
+      ]
+    },
+    {
+      "revision": 46,
+      "kind": "tex",
+      "path": "revisions/rev46/source-bundles/tex46.tar.gz",
+      "size": 245001,
+      "sha256": "1bf692db57671ef09b3b2587e122b2f7fcbac90e7b22594085bc9419fc3b9bf3",
+      "sources": [
+        "wst-rev13/tex46.tar.gz"
+      ]
+    },
+    {
+      "revision": 47,
+      "kind": "slim",
+      "path": "revisions/rev47/source-bundles/slim47.tar.gz",
+      "size": 12120435,
+      "sha256": "be38892cee938b8afc4c40611ba9251eb23f6aa3cf220ee9503bec7435df4b6e",
+      "sources": [
+        "wst-rev13/slim47.tar.gz"
+      ]
+    },
+    {
+      "revision": 47,
+      "kind": "tex",
+      "path": "revisions/rev47/source-bundles/tex47.tar.gz",
+      "size": 252946,
+      "sha256": "8d635db8a84b92f6f29b7e1758d1d3b112bdee8d0cdd9e0a4e3901110113844f",
+      "sources": [
+        "wst-rev13/tex47.tar.gz"
+      ]
+    },
+    {
+      "revision": 47,
+      "kind": "tex",
+      "path": "revisions/rev47/source-bundles/tex47b.tar.gz",
+      "size": 252943,
+      "sha256": "8815f9ad0e153d65c1741851b9a730a4d52c3083238222895a06c754c06f0dcc",
+      "sources": [
+        "wst-rev13/tex47b.tar.gz"
+      ]
+    },
+    {
+      "revision": 48,
+      "kind": "slim",
+      "path": "revisions/rev48/source-bundles/slim48.tar.gz",
+      "size": 2420417,
+      "sha256": "6466c54dcf3df6d329618a47843462a2c16ab13e4e2e8394014c181bdccc7604",
+      "sources": [
+        "wst-rev13/slim48.tar.gz"
+      ]
+    },
+    {
+      "revision": 48,
+      "kind": "tex",
+      "path": "revisions/rev48/source-bundles/tex48.tar.gz",
+      "size": 262097,
+      "sha256": "8b94c5009064776d46c830dc5d8f912a541a1d4bb0c844d4da0cceb9e2c2822b",
+      "sources": [
+        "wst-rev13/tex48.tar.gz"
+      ]
+    },
+    {
+      "revision": 49,
+      "kind": "manuscript",
+      "path": "revisions/rev49/Witness_State_Theory_Rev49_Manuscript.zip",
+      "size": 12465890,
+      "sha256": "b97b5ebd9cdb1406ea8cf7bf4e1b6255381b1d74b616a5978cf2b13b292f7f5b",
+      "sources": [
+        "orch54/release/Witness_State_Theory_Rev49_Manuscript.zip",
+        "orch55/release/Witness_State_Theory_Rev49_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev49_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev49_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 49,
+      "kind": "slim",
+      "path": "revisions/rev49/source-bundles/slim49.tar.gz",
+      "size": 12565879,
+      "sha256": "dcae3dd1f89d05e593ee37d8df7e9a4c4ae4a4d95fa61a1ee9e5166c002a8ac4",
+      "sources": [
+        "wst-rev13/slim49.tar.gz"
+      ]
+    },
+    {
+      "revision": 49,
+      "kind": "tex",
+      "path": "revisions/rev49/source-bundles/tex49.tar.gz",
+      "size": 270571,
+      "sha256": "94b257d621389b7b65647a8e1a4369cdd3a1143c693c6e059f178f6e09da73c8",
+      "sources": [
+        "wst-rev13/tex49.tar.gz"
+      ]
+    },
+    {
+      "revision": 50,
+      "kind": "manuscript",
+      "path": "revisions/rev50/Witness_State_Theory_Rev50_Manuscript.zip",
+      "size": 12783040,
+      "sha256": "8d58399f8ba545731b9e2ec8ecefdd2bb0e56993a91b77e33bd3d975c0f5378c",
+      "sources": [
+        "orch54/release/Witness_State_Theory_Rev50_Manuscript.zip",
+        "orch55/release/Witness_State_Theory_Rev50_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev50_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev50_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 50,
+      "kind": "remed",
+      "path": "revisions/rev50/source-bundles/remed50.tar.gz",
+      "size": 124022,
+      "sha256": "f8e3f2c22d6e5b6ac1992bd61bfa0efa5a5d05239755b9f9460fa0b0ea4a684f",
+      "sources": [
+        "wst-rev13/remed50.tar.gz"
+      ]
+    },
+    {
+      "revision": 50,
+      "kind": "slim",
+      "path": "revisions/rev50/source-bundles/slim50.tar.gz",
+      "size": 16168754,
+      "sha256": "351b1b9867014696e0316424fdfad73d4ecafd51a92f844054c99adbdc387fd1",
+      "sources": [
+        "wst-rev13/slim50.tar.gz"
+      ]
+    },
+    {
+      "revision": 50,
+      "kind": "tex",
+      "path": "revisions/rev50/source-bundles/tex50.tar.gz",
+      "size": 280741,
+      "sha256": "d65c65da1f3711fe988aa021c1f0cace9fbd5fc0545b05b17a72f09e388ed405",
+      "sources": [
+        "wst-rev13/tex50.tar.gz"
+      ]
+    },
+    {
+      "revision": 50,
+      "kind": "tex",
+      "path": "revisions/rev50/source-bundles/tex50c.tar.gz",
+      "size": 297428,
+      "sha256": "3ec98c80d96cfeba9eb728d2b36b126e98379d449143ac93dbfed1154d54add2",
+      "sources": [
+        "wst-rev13/tex50c.tar.gz"
+      ]
+    },
+    {
+      "revision": 51,
+      "kind": "manuscript",
+      "path": "revisions/rev51/Witness_State_Theory_Rev51_Manuscript.zip",
+      "size": 13006288,
+      "sha256": "ac5a1025c979dc63fc606ba5c1657d411d9acb9ffc6d12c876777b219e7202a9",
+      "sources": [
+        "orch51/release/Witness_State_Theory_Rev51_Manuscript.zip",
+        "orch51/release/Witness_State_Theory_Rev51_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 51,
+      "kind": "receipts",
+      "path": "revisions/rev51/source-bundles/receipts51.tar.gz",
+      "size": 18860,
+      "sha256": "15421565bdfedf19e6126c1bc24a024e8a421c93660668e99ffb398cae741fb8",
+      "sources": [
+        "orch51/out/receipts51.tar.gz"
+      ]
+    },
+    {
+      "revision": 51,
+      "kind": "manuscript",
+      "path": "revisions/rev51/variants/927eb81c9659-Witness_State_Theory_Rev51_Manuscript.zip",
+      "size": 13006284,
+      "sha256": "927eb81c9659ef09bb245d8c0246df74cdc17be5b249ae4c6cf5916799269323",
+      "sources": [
+        "orch54/release/Witness_State_Theory_Rev51_Manuscript.zip",
+        "orch55/release/Witness_State_Theory_Rev51_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev51_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev51_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 52,
+      "kind": "manuscript",
+      "path": "revisions/rev52/Witness_State_Theory_Rev52_Manuscript.zip",
+      "size": 13177659,
+      "sha256": "1457a0243df04414261854cbcea8e70a7ab5bb48bee6d9f0b59b01760c0987b8",
+      "sources": [
+        "orch52/release/Witness_State_Theory_Rev52_Manuscript.zip",
+        "orch52/release/Witness_State_Theory_Rev52_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 52,
+      "kind": "receipts",
+      "path": "revisions/rev52/source-bundles/receipts52.tar.gz",
+      "size": 19346,
+      "sha256": "35f70c174627281ace547d4d4b468af4c15251954ebdba4e96e138531700dd50",
+      "sources": [
+        "orch52/out/receipts52.tar.gz"
+      ]
+    },
+    {
+      "revision": 52,
+      "kind": "manuscript",
+      "path": "revisions/rev52/variants/4d867158bf44-Witness_State_Theory_Rev52_Manuscript.zip",
+      "size": 13177658,
+      "sha256": "4d867158bf4402791dc382d4a21d25a00fabe093cbc1cb7003389a3e7b76e1ac",
+      "sources": [
+        "orch54/release/Witness_State_Theory_Rev52_Manuscript.zip",
+        "orch55/release/Witness_State_Theory_Rev52_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev52_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev52_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 53,
+      "kind": "manuscript",
+      "path": "revisions/rev53/Witness_State_Theory_Rev53_Manuscript.zip",
+      "size": 13406166,
+      "sha256": "abf3fd8505d4500ad21a8b8a33a0b904e246c3449e5facbff3b49cd965ee233a",
+      "sources": [
+        "orch53/release/Witness_State_Theory_Rev53_Manuscript.zip",
+        "orch53/release/Witness_State_Theory_Rev53_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 53,
+      "kind": "receipts",
+      "path": "revisions/rev53/source-bundles/receipts53.tar.gz",
+      "size": 20267,
+      "sha256": "85978d24669a3a473517d66abdc388e2d34e55449cdb89d946848019ee292003",
+      "sources": [
+        "orch53/out/receipts53.tar.gz"
+      ]
+    },
+    {
+      "revision": 53,
+      "kind": "manuscript",
+      "path": "revisions/rev53/variants/c18f3a8dd3db-Witness_State_Theory_Rev53_Manuscript.zip",
+      "size": 13406169,
+      "sha256": "c18f3a8dd3dba6c85ad47fe5aa4565246031764ba59307921d522849c0ef5f00",
+      "sources": [
+        "orch54/release/Witness_State_Theory_Rev53_Manuscript.zip",
+        "orch55/release/Witness_State_Theory_Rev53_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev53_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev53_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 54,
+      "kind": "manuscript",
+      "path": "revisions/rev54/Witness_State_Theory_Rev54_Manuscript.zip",
+      "size": 13672656,
+      "sha256": "ba0223ef40e4076287d869fa3263256b1d307e5ea6d6d5c96c3941cb2bab0421",
+      "sources": [
+        "orch54/release/Witness_State_Theory_Rev54_Manuscript.zip",
+        "orch54/release/Witness_State_Theory_Rev54_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 54,
+      "kind": "receipts",
+      "path": "revisions/rev54/source-bundles/receipts54.tar.gz",
+      "size": 21538,
+      "sha256": "4f990c4c924b6e10ecd8b816b10df1a5ab5dd4beefa22c00d1a8b088ba606a28",
+      "sources": [
+        "orch54/out/receipts54.tar.gz"
+      ]
+    },
+    {
+      "revision": 54,
+      "kind": "manuscript",
+      "path": "revisions/rev54/variants/2d130cf0ecfa-Witness_State_Theory_Rev54_Manuscript.zip",
+      "size": 13672656,
+      "sha256": "2d130cf0ecfa7a2b1147d1e23c1df0a8e0255c81d7932e0f36807dcaee738478",
+      "sources": [
+        "orch55/release/Witness_State_Theory_Rev54_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev54_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev54_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 55,
+      "kind": "manuscript",
+      "path": "revisions/rev55/Witness_State_Theory_Rev55_Manuscript.zip",
+      "size": 13934721,
+      "sha256": "eabb4dc087e63fae85f13f51e2a836803e550416e559578d6646cc9624bad24b",
+      "sources": [
+        "orch55/release/Witness_State_Theory_Rev55_Manuscript.zip",
+        "orch55/release/Witness_State_Theory_Rev55_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 55,
+      "kind": "receipts",
+      "path": "revisions/rev55/source-bundles/receipts55.tar.gz",
+      "size": 22475,
+      "sha256": "db6bee8cd7861df7eb163359e1b6fe09e5a11a6774637c45ec35cb9cd171c2dd",
+      "sources": [
+        "orch55/out/receipts55.tar.gz"
+      ]
+    },
+    {
+      "revision": 55,
+      "kind": "manuscript",
+      "path": "revisions/rev55/variants/12d1a69f37e7-Witness_State_Theory_Rev55_Manuscript.zip",
+      "size": 13934721,
+      "sha256": "12d1a69f37e703ca5577dae258aad388d5bc91b09e2eb06d063d3e4eb4d4e5a6",
+      "sources": [
+        "orch56/release/Witness_State_Theory_Rev55_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev55_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 56,
+      "kind": "manuscript",
+      "path": "revisions/rev56/Witness_State_Theory_Rev56_Manuscript.zip",
+      "size": 14192847,
+      "sha256": "a24f7d321d3544fc54e14176b1ec9b0df08614308168973f8e3b5d94822d0567",
+      "sources": [
+        "orch56/release/Witness_State_Theory_Rev56_Manuscript.zip",
+        "orch56/release/Witness_State_Theory_Rev56_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 56,
+      "kind": "receipts",
+      "path": "revisions/rev56/source-bundles/receipts56.tar.gz",
+      "size": 22822,
+      "sha256": "9f7a09ed8d71a438af446d9bca5cd24c756b93cb58641371844d1c1cb92017bc",
+      "sources": [
+        "orch56/out/receipts56.tar.gz"
+      ]
+    },
+    {
+      "revision": 56,
+      "kind": "manuscript",
+      "path": "revisions/rev56/variants/57f012b4d1fe-Witness_State_Theory_Rev56_Manuscript.zip",
+      "size": 14192850,
+      "sha256": "57f012b4d1fe65937dc3dd612e2b620db9a98603fa28cdd959d69d7ef2ffb086",
+      "sources": [
+        "orch57/release/Witness_State_Theory_Rev56_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 57,
+      "kind": "manuscript",
+      "path": "revisions/rev57/Witness_State_Theory_Rev57_Manuscript.zip",
+      "size": 14460909,
+      "sha256": "b3dd052e4d3e4aa69def911eaf076d69543c683c50261cc2b15831d971b9add4",
+      "sources": [
+        "orch57/release/Witness_State_Theory_Rev57_Manuscript.zip",
+        "orch57/release/Witness_State_Theory_Rev57_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 57,
+      "kind": "receipts",
+      "path": "revisions/rev57/source-bundles/receipts57.tar.gz",
+      "size": 23568,
+      "sha256": "0af5d22179bb4d3e39d643a7b98f62b9822576557213cafa1ac5bb7bc01fb2cd",
+      "sources": [
+        "orch57/out/receipts57.tar.gz"
+      ]
+    }
+  ],
+  "skipped": [],
+  "direct_source_snapshots": [
+    {
+      "revision": 13,
+      "path": "revisions/rev13/manuscript",
+      "source": "wst-rev13/pkg",
+      "file_count": 82,
+      "chapter_manifest_matches": 11,
+      "chapter_manifest_absent": 11,
+      "chapter_manifest_differences": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "detail": "NEW_N=187/187 NEW_NONZERO=1; TeX NOT run",
+ "driver_pid": 3605992,
+ "env": null,
+ "error": "suites_completed_with_nonzero",
+ "new_n": 187,
+ "new_nonzero": 1,
+ "phase": "error",
+ "procs": 0,
+ "staging": {
+  "fm40_bin": false,
+  "r40tex_parts": 0
+ },
+ "started_at": "2026-12-12T17:03:58.777376+00:00",
+ "tex": null,
+ "total": 187,
+ "updated_at": "2026-12-12T20:16:06.463527+00:00"
+}

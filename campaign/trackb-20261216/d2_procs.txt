@@ -1,0 +1,11 @@
+/usr/bin/python3 -B /datastore4/xavi-wg/xavi-meta-recurrence-loop/faculty_enrichment_v1.py 
+bash -c for p in /proc/[0-9]*/cmdline; do tr '\0' ' ' < $p 2>/dev/null | grep -E 'faculty|frontier|capacity|router' | head -c 300; echo; done | grep -v '^$' | head -20 
+bash -c for p in /proc/[0-9]*/cmdline; do tr '\0' ' ' < $p 2>/dev/null | grep -E 'faculty|frontier|capacity|router' | head -c 300; echo; done | grep -v '^$' | head -20 
+/usr/bin/conmon --api-version 1 -c 2a70621425d16f9caa2d9785805d71ec9b4b2dd775322139bdada0dbf121e984 -u 2a70621425d16f9caa2d9785805d71ec9b4b2dd775322139bdada0dbf121e984 -r /usr/bin/crun -b /home/tbi/.local/share/containers/storage/overlay-containers/2a70621425d16f9caa2d9785805d71ec9b4b2dd775322139bda
+/usr/bin/conmon --api-version 1 -c 65b205ca4984919a0316b7b54cd825eed9bdcf960a042422c48e99c82005d807 -u 65b205ca4984919a0316b7b54cd825eed9bdcf960a042422c48e99c82005d807 -r /usr/bin/crun -b /home/tbi/.local/share/containers/storage/overlay-containers/65b205ca4984919a0316b7b54cd825eed9bdcf960a042422c48
+/usr/bin/conmon --api-version 1 -c 2bbc9599b1d7610b5bcc651778d3d099cedcb1177342e947f2a7232fed0286b2 -u 2bbc9599b1d7610b5bcc651778d3d099cedcb1177342e947f2a7232fed0286b2 -r /usr/bin/crun -b /home/tbi/.local/share/containers/storage/overlay-containers/2bbc9599b1d7610b5bcc651778d3d099cedcb1177342e947f2a
+/coredns -conf /router-dns/Corefile 
+/usr/bin/python3 /datastore4/xavi-wg/ops/xavi-document-v1/worker.py /datastore4/xavi-wg/xavi-router/state/document-service/worker.sock 
+/usr/bin/podman run --rm --name xavi-router-capacity-watch-v1 --pull=never --network=none --read-only --userns=keep-id --user=1000:1000 --cap-drop=all --security-opt=no-new-privileges --memory=96m --pids-limit=32 -v /datastore2/xavi-wg/ops_agent/wg_router_capacity_publish_v1.py:/app/wg_router_capaci
+/usr/bin/conmon --api-version 1 -c 7feee55876b085bb816c8363578ef08344bfe2a72cb326b06ef1461c8c7ce740 -u 7feee55876b085bb816c8363578ef08344bfe2a72cb326b06ef1461c8c7ce740 -r /usr/bin/crun -b /home/tbi/.local/share/containers/storage/overlay-containers/7feee55876b085bb816c8363578ef08344bfe2a72cb326b06ef
+python -B /app/wg_router_capacity_watch_v1.py 

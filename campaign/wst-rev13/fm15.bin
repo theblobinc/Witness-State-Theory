@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{fontspec}
+\pagestyle{empty}
+\begin{document}
+\begin{center}
+\vspace*{3cm}
+{\LARGE Witness State Theory\par}
+\vspace{0.6cm}
+{\large Mathematical Foundations and String Physics\par}
+\vspace{1.2cm}
+{Hugh Armstrong\par}
+\vspace{0.4cm}
+{December 2026\par}
+\end{center}
+\newpage
+\section*{Contents}
+Chapter opening pages in the collected PDF
+
+\begin{tabbing}
+\hspace{1.2cm} \= \kill
+1. \> Physical states and their witnesses \dotfill 3\\
+2. \> The relativistic particle \dotfill 45\\
+3. \> The free relativistic string \dotfill 88\\
+4. \> Conformal field theory on the worldsheet \dotfill 138\\
+5. \> String perturbation theory \dotfill 186\\
+6. \> The superstring \dotfill 234\\
+7. \> Introduction to string dualities \dotfill 281\\
+8. \> A dynamical radius witness and a postulated effective extension \dotfill 322\\
+9. \> Reconstruction convergence and formal foundations \dotfill 341\\
+10. \> Physical cuts, zero modes, worldsheet renormalization and evidence \dotfill 351\\
+11. \> Composed evidence, resonance decay and dynamical obstructions \dotfill 374\\
+\end{tabbing}
+
+\subsection*{Scope of the work}
+The witness framework supplies typed records, scoped evidence and compositional
+inference with a replayable string-rate enclosure. The established string benchmarks
+and physical cut reductions have declared hypotheses. A partial massive-level decay
+operator and the shifted thermal limit do not fix the inclusive resonance rate for the
+actual spectrum; in the registered one-pole model the rate is now computed and
+enclosed, and the datum still missing for the spectrum is named exactly (the level's
+one-loop self-energy, real and absorptive parts together). The balanced-radius ansatz
+remains a trial hypothesis with an exact, mechanically checked exclusion rule, now
+extended to general probe pairs; no microscopic mechanism for it is claimed. No flat
+leaf for the circle theory exists in the registered anchor class, and the canonical
+wrapped-brane candidate is shown to lie outside it. The closed Type II steps, the
+heterotic/Type I steps and the two-loop derivation steps are sharpened and separated,
+with one finite-model substep closed in each family; none is claimed complete. The
+zero-type fragment is extended by powers and conditional composition, with
+differentiation excluded at order zero. The finite composition and zero-type fragments
+are formalized in Lean and compile under Lean 4.35.0 / Mathlib 56a00585, and all
+thirty-six verification suites pass in the declared environment. No independent
+all-genus string-loop proof, new empirical law or microscopic joint vacuum is claimed.
+\end{document}

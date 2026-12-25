@@ -1,0 +1,1 @@
+faculty_batch_v1.py backup=yes   has min(3,int(v['advisory_cpu_threads'])   has max_jobs=6   has max_jobs=6): faculty_enrichment_v1.py backup=yes   has max_jobs=6   has min(6,sum(

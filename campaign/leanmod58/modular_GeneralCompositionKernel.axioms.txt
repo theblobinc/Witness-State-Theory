@@ -1,0 +1,39 @@
+/datastore2/xavi-wg/math/wst435/proj435/formal435mod_audit/Audit_GeneralCompositionKernel.lean:110:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/datastore2/xavi-wg/math/wst435/proj435/formal435mod_audit/Audit_GeneralCompositionKernel.lean:112:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/datastore2/xavi-wg/math/wst435/proj435/formal435mod_audit/Audit_GeneralCompositionKernel.lean:114:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/datastore2/xavi-wg/math/wst435/proj435/formal435mod_audit/Audit_GeneralCompositionKernel.lean:125:12: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/datastore2/xavi-wg/math/wst435/proj435/formal435mod_audit/Audit_GeneralCompositionKernel.lean:160:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'WitnessGeneralComposition.add_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.mul_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.square_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.recip_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.intersect_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.scale_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.exact_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.conj_sound' does not depend on any axioms
+'WitnessGeneralComposition.excludes_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessGeneralComposition.expr_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

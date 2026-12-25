@@ -1,0 +1,50 @@
+--- parent/Witness_State_Theory_Chapter_5.md
++++ Witness_State_Theory_Chapter_5.md
+@@ -293,6 +293,16 @@
+ 
+ At the locus the ghost anomaly cancels; if $D<26$ the required gradient is spacelike in the declared Lorentzian target signature. If $D>26$ it is timelike. The agreement of the leading beta equations with the exact stress central charge is an independent structural check. A nonconstant dilaton means the local coupling grows in some direction and a weak genus expansion need not be uniform. Exact conformal symmetry of the worldsheet and convergence of a spacetime scattering problem remain distinct claims. The constant expectation value controls the genus weight (5.1), rather than serving as another independent coupling once $\Phi_*$ has been specified.
+ 
++## 5.4.5 Independent linearized two-form worldsheet calculation
++
++The full curved-background two-form coefficient in (5.7) is not derived by the target action alone. A direct check of its normalization is available at first order in a weak two-form on flat target space with constant dilaton. Use free matter with $X^\mu(z,\bar z)X^\nu(0)\sim-(\alpha'/2)\eta^{\mu\nu}\log|z|^2$ and the antisymmetric perturbing operator $V=b_{\mu\nu}:\partial X^\mu\bar\partial X^\nu e^{ikX}:$, $b_{\mu\nu}=-b_{\nu\mu}$. At this linear order, different Fourier modes decouple. The holomorphic stress tensor $T=-:\partial X\cdot\partial X:/\alpha'$ yields the double-pole weight $1+\alpha' k^2/4$ by one contraction with the derivative and two contractions with the exponential. A contraction with the derivative and one with the exponential yields the cubic pole $-i\alpha' k^\mu b_{\mu\nu}:\bar\partial X^\nu e^{ikX}:/2$, using $\partial X(z)\partial X(w)\sim-\alpha'/[2(z-w)^2]$ and $\partial X(z)e^{ikX(w)}\sim-i\alpha' k e^{ikX(w)}/[2(z-w)]$. The antiholomorphic result is the corresponding right-index condition. The simple pole is the appropriate derivative of $V$. Thus in transverse gauge $k^\mu b_{\mu\nu}=0$ the operator has weights $(1+\alpha'k^2/4,1+\alpha'k^2/4)$.
++
++For the dimensionless coefficient with renormalization scale chosen as inverse worldsheet length, the linear beta coefficient is $(\Delta-2)b=\alpha'k^2 b/2$. Equivalently, contracting the free short-distance fluctuations of $B(X+\xi)$ in a logarithmic momentum shell gives the Taylor contribution proportional to $\alpha'\partial^2 B/2$ to the coarse-grained coupling; differentiating with respect to the inverse-length scale reverses that sign. These two statements use the same scale convention. In position space the beta coefficient on the transverse representative is $-\alpha'\partial^2 B_{\mu\nu}/2$. For a generic polarization the gauge-invariant completion is obtained directly from $H=dB$:
++
++$$\partial^\rho H_{\rho\mu\nu}=\partial^2 B_{\mu\nu}-\partial_\mu\partial^\rho B_{\rho\nu}+\partial_\nu\partial^\rho B_{\rho\mu}.$$
++
++This combination vanishes for a pure gauge $B=d\Lambda$. At non-null momentum one can use the gauge freedom to reach the transverse representative; at null momentum use the cubic-pole closure conditions rather than dividing by $k^2$. The linear gauge-invariant two-derivative coefficient $-\alpha'\partial^\rho H_{\rho\mu\nu}/2$ therefore reproduces (5.7) for flat constant-dilaton backgrounds at first order in $B$. It is an independent free-worldsheet perturbation calculation, not the full nonlinear curved sigma-model loop computation. Terms involving curvature, nonconstant dilaton, higher powers of background fields and higher orders in $\alpha'$ are not derived here.
++
+ # 5.5 One-loop amplitudes
+ 
+ Lecture locus [1], section 5.5, pp. 185–209.
+@@ -484,6 +494,30 @@
+ $$ \int_{[-1/2,-a_y]\cup[a_y,1/2]} e^{2\pi inx}dx=-\frac{\sin(2\pi n a_y)}{\pi n}.\tag{5.48}$$
+ 
+ This follows by subtracting the excluded central interval from the full period. At $y=\sqrt{15}/4$, $a_y=1/4$, and $n=1$ the value is $-1/\pi$, not the neutral number. The reference mode $n=0$ instead integrates to the width $1-2a_y$. Replacing a torus integral by a global level-matched strip projection is therefore not an equivalent domain operation. Level matching in the long-tube cusp remains correct. This demonstrates how a genuine exact result can be misapplied by dropping its domain witness.
++
++## 5.6.4 A Lorentzian two-particle cut in the neutral scalar subtheory
++
++A pole residue at tree level is not a loop unitarity calculation. As an explicit comparison target for the neutral effective law of Chapter 8, freeze the spacetime metric and shifted dilaton and retain one real canonical scalar of mass $m>0$ with interaction $-\lambda_4\varphi^4/4!$ in nine spacetime dimensions. For D at its local minimum, $m=\mu$ and $\lambda_4=16\mu^2\kappa_9^2$. This is an isolated scalar perturbation calculation: it omits graviton and dilaton exchange, charged string states, higher vertices (which can supply local real terms at this order), and string loop effects. Its coupling has mass dimension minus five. Work at energies within the assumed effective theory and with the usual Feynman boundary prescription.
++
++In a mostly-plus convention let $s=-(p_1+p_2)^2$, with $s>4m^2$ on the physical cut, and $v=\sqrt{1-4m^2/s}$. The tree invariant amplitude is $\mathcal M_0=-\lambda_4$. Normalize one-particle states by the measure $d^{d-1}p/[(2\pi)^{d-1}2E_p]$. The labeled two-particle phase space follows by integrating the spatial delta function and then the energy delta function in the center-of-mass frame:
++
++$$\Phi_2^{(d)}(s)=\frac{\Omega_{d-2}}{(2\pi)^{d-2}}\int_0^\infty\frac{p^{d-2}\,dp}{4E_p^2}\delta(\sqrt{s}-2E_p)=\frac{\Omega_{d-2}}{(2\pi)^{d-2}}\frac{p_*^{d-3}}{4\sqrt{s}},\quad p_*=\frac{\sqrt{s}}2v.$$
++
++Here $\Omega_j=2\pi^{(j+1)/2}/\Gamma((j+1)/2)$ is the area of the unit $j$-sphere. At $d=9$, $\Omega_7=\pi^4/3$, so $\Phi_2^{(9)}=s^{5/2}v^6/(98304\pi^3)$. The identical intermediate particles give an additional completeness factor $1/2!$, not a second factor in the labeled measure.
++
++Independently compute the discontinuity of the bubble. With the invariant amplitude convention above and the graph symmetry factor separated, Feynman parameterization, a shift of loop momentum, and the Euclidean radial integral continued from dimensions where it converges give the scalar bubble
++
++$$B_d(s)=\frac{\Gamma(2-d/2)}{(4\pi)^{d/2}}\int_0^1 [m^2-sx(1-x)-i0]^{d/2-2}\,dx.$$
++
++For example the radial integral is obtained from $A^{-2}=\int_0^\infty t e^{-tA}dt$ and $\int d^dl\,e^{-tl^2}/(2\pi)^d=(4\pi t)^{-d/2}$. In the effective theory real local subtraction terms may change the real part, but not this discontinuity. At $d=9$, $\Gamma(-5/2)=-8\sqrt\pi/15$ and the power of a negative argument on the lower bank is $-i$ times its positive magnitude to power $5/2$. Only $x\in[(1-v)/2,(1+v)/2]$ contributes. With $x=(1+vy)/2$ the integral of this magnitude is
++
++$$\frac v2\left(\frac{sv^2}4\right)^{5/2}\int_{-1}^{1}(1-y^2)^{5/2}dy=\frac{5\pi s^{5/2}v^6}{1024}.$$
++
++Hence $\operatorname{Im}B_9(s)=s^{5/2}v^6/(196608\pi^3)=\Phi_2^{(9)}(s)/2$, and it is zero below threshold. In forward elastic kinematics the crossed channels have $t=0$ and $u=4m^2-s\le0$; their bubbles have no physical two-particle cut. The one-loop forward amplitude has absorptive part from $\lambda_4^2 B_9(s)/2$. Consequently
++
++$$2\operatorname{Im}\mathcal M_{1,\rm forward}=\lambda_4^2\operatorname{Im}B_9(s)=\frac{1}{2!}\int d\Phi_2^{(9)}|\mathcal M_0|^2.$$
++
++The sign is positive, the dimensions on both sides are mass to power minus five, and the absorptive part vanishes with the correct threshold power. This verifies the order-$\lambda_4^2$ optical theorem for the stated scalar contact contribution, using an actual Lorentzian discontinuity, rather than merely a factorization residue. The relation is the ordinary perturbative consequence of $S^\dagger S=1$, with $S=1+iT$ giving $-i(T-T^\dagger)=T^\dagger T$. No claim of full string unitarity follows: the required string sum over physical intermediate states, moduli continuation, and global higher-genus integration remain separate obligations. The fixed-metric scalar result is not the absorptive part of the full dynamical D action.
+ 
+ # 5.7 Gauge fixing and channel factorization in detail
+ 

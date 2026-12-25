@@ -1,0 +1,46 @@
+recent BLOCKED attempts:
+  2026-12-16 22:58:26 [(null)] distilbert_mnli :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:58:02 [(null)] smolvlm2_256m_video :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:57:36 [(null)] edge_facebook_detr_resnet_101_dc5 :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:55:43 [(null)] edge_microsoft_florence_2_base :: CalledProcessError
+  2026-12-16 22:55:17 [(null)] edge_microsoft_speecht5_asr :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:54:39 [(null)] florence2_base_ft :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:52:47 [(null)] edge_hustvl_yolos_base :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:52:24 [(null)] witness_nli_entailment_leomaurodesenv_nli_minilm2_l6_h768_jailbreakv_28k_augmented :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:51:31 [(null)] edge_microsoft_conditional_detr_resnet_50 :: HTTPError:503:backend_http_503,runtime_http_500
+  2026-12-16 22:48:33 [(null)] witness_nli_entailment_dleemiller_ettinx_nli_s :: HTTPError:503:backend_http_503,runtime_http_500
+last12h attempts by hour/node/outcome:
+  10h vm1.theblobinc.com completed=4
+  11h (null) blocked=17
+  11h (null) unknown=1
+  11h vm1.theblobinc.com completed=159
+  12h (null) blocked=17
+  12h vm1.theblobinc.com completed=168
+  13h (null) blocked=23
+  13h vm1.theblobinc.com completed=181
+  14h (null) blocked=24
+  14h vm1.theblobinc.com completed=170
+  15h (null) blocked=18
+  15h tbi-production-3 completed=41
+  15h vm1.theblobinc.com completed=154
+  16h (null) blocked=22
+  16h tbi-production-3 completed=89
+  16h vm1.theblobinc.com completed=137
+  17h (null) blocked=21
+  17h tbi-production-3 completed=89
+  17h vm1.theblobinc.com completed=136
+  18h (null) blocked=19
+  18h tbi-production-3 completed=86
+  18h vm1.theblobinc.com completed=124
+  19h (null) blocked=20
+  19h tbi-production-3 completed=106
+  19h vm1.theblobinc.com completed=122
+  20h (null) blocked=16
+  20h tbi-production-3 completed=90
+  20h vm1.theblobinc.com completed=136
+  21h (null) blocked=24
+  21h tbi-production-3 completed=61
+  21h vm1.theblobinc.com completed=157
+  22h (null) blocked=37
+  22h tbi-production-3 completed=74
+  22h vm1.theblobinc.com completed=139

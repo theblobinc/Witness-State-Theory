@@ -1,0 +1,5 @@
+# Structural preservation and verification
+
+All 446 equation tags, all displayed Markdown math blocks, all fenced code blocks, all 45 proposition identifiers, and all eleven illustration files are preserved. Four chapters (1, 2, 6, 8) received targeted prose and heading edits; the five other chapters retain byte-identical Markdown, LaTeX and PDF files. The exercise identifiers (not equation identifiers) were remapped in Chapter 2. The combined PDF has 341 pages and 382 navigation bookmarks, with unchanged chapter opening pages. The original two front-matter pages are retained.
+
+All eleven Python verification scripts were rerun and returned exit status zero; the scripts themselves are unchanged. Rebuilt four affected PDFs with XeLaTeX, three passes for Chapter 2 and two for the others. Rendered and inspected a montage of all 19 changed-text pages, with selected pages inspected at larger scale. A minor inherited bibliography overfull warning (0.7212 pt) remains in Chapter 6; no clipping observed on the inspected changed pages. This is a targeted editorial revision, not an independent proof audit. Lean remains uncompiled.

@@ -1,0 +1,5 @@
+Python 3.13.5
+SymPy 1.14.0
+mpmath 1.3.0
+NumPy — required (verify_capstone.py imports numpy; verify_composed_witness.py depends on it); version pin PENDING: to be set from the confirmation rerun in this declared environment on prod4 (Rev 14 staged, unverified)
+Lean: not compiled in this release

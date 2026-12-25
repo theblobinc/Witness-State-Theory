@@ -1,0 +1,153 @@
+n\mathbb Z\). For non-neutral \(k\), direct integration of the phase yields \((e^{2\pi ik}-1)/(2\pi ik)=\mathsf Z_{\mathbb C}\). At the reference grade, the integrand is identically unity and its normalized integral equals unity. If the sum of weights is non-neutral, the length integral can be regular there even at matched grade. This supplies separate witnesses of level matching and mass shell; it does not authorize a global twist projection on a curved modular domain.
+
+\textbf{Residue cancellation.} At \(b=2\) the explicit recurrence gives two non-neutral coefficients and all subsequent coefficients neutral. The scalar slice has exactly the two poles of \(1/a-1/(a+1)\). A witness claiming that a higher string level is absent fails the scope test: this is one amplitude and kinematic slice, not the physical Hilbert space. At \(a=b=1/2\) the independently computed enclosure (1.42) provides an exact rational verification target.
+
+\textbf{Arithmetic round-trip and baseline leakage.} In the nonnegative unity-baseline profile, payloads two and three encode as three and four. Transported addition returns six, whose decoded payload is five. Ordinary addition of codewords gives seven, which decodes to six if treated as the output codeword, or to the erroneous payload seven if consumed directly by a parent. Those are distinct implementation mistakes; neither is the correct result. In the signed profile \((-3)+3\) transports to \texttt{ADD\_ID:R}, not an absent record. Componentwise tensor encoding preserves the null momentum calculation. The abstract algebraic transport identity follows from Proposition 1.3. Correctness of a particular implementation requires an independent proof or checked certificate for its specified input and output; these examples alone do not provide a universal implementation warranty.
+
+\textbf{Temporal gap.} Suppose a clock expects five distinct ticks and observes the first, second and fifth. The third has an explicit missing-source record; the fourth has no record. There are three observations, one typed absence and one unresolved gap. The canonical timeline remains five expected tick positions; it is not proof of five physical observations. A reconstructed trajectory must identify the interpolation model and uncertainty at the missing samples.
+
+\textbf{Omitted intermediate path.} In the toy complex of (1.7), the full differential squares to the neutral endomorphism. A grade-preserving projection deleting \(w\) has non-neutral defect on \(u\). Verify the defect algebraically, then restore the missing direction and verify cancellation. This distinguishes an actual anomaly from a representation defect. A cohomology certificate must verify the homotopy identity and physical pairing, not only the squared operator.
+
+For each calculation, a conforming physics witness has the following minimum contents. This is a proposed WST conformance profile drawing on {[}C1--C7{]}; it is not a claim of passing all contract runtime gates.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Verification layer
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Required record
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Domain & Carrier, metric/signature, units, branch, assumptions, boundary conditions. \\
+Representation & Canonical identity mode, numeric/notation profile, occupied reference and explicit absence tags. \\
+Admissibility & Constraints, actual domain of each inverse or operation, allowed equivalences. \\
+Transformation & Source and target, explicit map, preserved quantities, known loss, proof status. \\
+Reconstruction & Inverse or preimage when applicable; quotient pairing or error bounds for reductions. \\
+Replay & Inputs, ordered operations, regulator, precision, exact checks, independent reference where available. \\
+Status & Separate proof, computation, physical observation, inherited law and conjecture; no automatic promotion. \\
+\end{longtable}
+
+\subsection{1.10.1 An effective continuum evidence fragment}\label{an-effective-continuum-evidence-fragment}
+
+The abstract semantics of Section 1.1.5 applies to real-valued functions through their ordinary mathematical interpretation, not through an arbitrary checker name. Here is a restricted analytic inference system with a terminating rational checker. Its judgment is an enclosure of a Riemann integral on a compact rational interval. A record specifies the function expression, interval, partition, derivative bound and enclosure. Use the grammar of polynomials \(p(x)=\sum_{j=\mathsf Z_{\mathbb N}}^d a_jx^j\) with rational coefficients, rational \(a<b\), and positive integer \(N\). The interpreted function is the ordinary real polynomial. For \(M=\max(|a|,|b|)\) a valid derivative bound is \(L=\sum_{j=1}^d j|a_j|M^{j-1}\), where \(M^{\mathsf Z_{\mathbb N}}=1\). The mean-value theorem establishes \(|p(x)-p(y)|\le L|x-y|\) on this interval. With \(h=(b-a)/N\), set \(m_i=a+(i+1/2)h\) and \(S=h\sum_{i=\mathsf Z_{\mathbb N}}^{N-1}p(m_i)\).
+
+\textbf{Proposition 1.5 (effective integral enclosure).} On the declared polynomial carrier the exact rational record \((a_j,a,b,N,L,S,e)\), with \(e=L(b-a)^2/(4N)\), establishes
+
+\[S-e\le\int_a^b p(x)\,dx\le S+e.\tag{1.48}\]
+
+\emph{Proof.} On cell \(i\) the pointwise error is bounded by \(L|x-m_i|\). Its integral is at most \(Lh^2/4\). Sum the \(N\) bounds and use the triangle inequality. All record fields can be recomputed using terminating rational operations; the checker rejects any mismatched field, malformed type or domain. The analytic soundness step is the mean-value theorem and integration of the pointwise inequality; it is not inferred from successful samples. For any rational tolerance \(\epsilon>\mathsf Z_{\mathbb R}\), choosing \(N>L(b-a)^2/(4\epsilon)\) yields \(e<\epsilon\). This gives effective convergence in the ordinary absolute-value metric, not a metric defined by pulling back a code. \(\square\)
+
+For example, \(p(x)=x^2\), \([a,b]=[\mathsf Z_{\mathbb R},1]\), \(N=4\) gives \(L=2\), \(S=21/64\), \(e=1/8\), enclosing \(1/3\). This deliberately loose certificate is independently replayable. The checker may accept an enclosure wider than needed; it may not accept a false equality merely because the interval contains a proposed number. The claim kind is an inequality, not exact evaluation. The same proof extends conditionally to a differentiable function supplied with a separately justified derivative bound and rational point enclosures: add \(h\sum_i\delta_i\) for point errors \(\delta_i\). No automatic procedure for arbitrary analytic functions or unbounded domains is asserted. For an improper integral, an independently proved tail bound must be added to the compact-interval enclosure. Unsupported continuum proof methods remain unknown to this checker. The accompanying analytic-fragment verifier tests the exact polynomial certificates, not the validity of all analytic derivations.
+
+\subsection{1.10.2 Rational-function integration with a checked nonvanishing denominator}\label{rational-function-integration-with-a-checked-nonvanishing-denominator}
+
+An integral certificate for a polynomial does not automatically extend through division: a pole between sample points can invalidate the integral. Here is a larger decidable certificate fragment that checks the missing denominator obligation. Let \(p,q\) be rational polynomials on a compact rational interval \([a,b]\), \(a<b\). Use a uniform partition into \(N\) cells of width \(h=(b-a)/N\) and midpoints \(m_i\). Compute global rational bounds \(P\ge |p|\), \(P_1\ge |p'|\), \(Q_1\ge |q'|\) from the absolute coefficient sums at \(M=\max(|a|,|b|)\) as in Section 1.10.1 (for the zeroth derivative use \(\sum_j|a_j|M^j\)).
+
+Define the verified margin and midpoint rule by
+
+\[\eta=\min_i |q(m_i)|-Q_1h/2,\qquad S=h\sum_i\frac{p(m_i)}{q(m_i)}.\]
+
+Require \(\eta>\mathsf Z_{\mathbb R}\) \emph{before} forming the quotients. For every point in cell \(i\), the reverse triangle inequality and the mean-value theorem give \(|q(x)|\ge |q(m_i)|-Q_1h/2\ge\eta\). Thus the integrand is differentiable everywhere on the interval, and
+
+\[\left|\left(\frac pq\right)'\right|\le \frac{P_1}{\eta}+\frac{P Q_1}{\eta^2}=L_f.\]
+
+Integration of the midpoint pointwise error as in Proposition 1.5 proves the enclosure
+
+\[S-\frac{L_f(b-a)^2}{4N}\le\int_a^b\frac{p(x)}{q(x)}\,dx\le S+\frac{L_f(b-a)^2}{4N}.\]
+
+The certificate includes both coefficient lists, \(a,b,N,\eta,L_f,S\) and the error radius. Every field is recomputed in rational arithmetic and bound to that same input. Rejection of a nonpositive margin establishes only that this certificate failed; it does not establish that the denominator has a zero. Conversely, if \(q\) has no zero on \([a,b]\), compactness gives a true lower bound \(m=\min |q|>\mathsf Z_{\mathbb R}\). For all sufficiently large \(N\), \(Q_1h/2<m/2\), so the checked margin exceeds \(m/2\). The resulting \(L_f\) is uniformly bounded and the enclosure width tends to zero. Doubling \(N\) therefore terminates for every positive requested rational tolerance on this promised domain. If a zero is present, the checker cannot falsely accept a positive margin; a search without a resource bound need not terminate. This is effective convergence in the ordinary real metric without assuming the unknown integral value. The claim is an enclosure, not an exact evaluation or a decision procedure for general improper integrals.
+
+For \(p=1\), \(q=1+x\) on \([\mathsf Z_{\mathbb R},1]\) with \(N=2\), \(Q_1=1\), \(\eta=1\), \(S=24/35\), \(L_f=1\), and the error radius is \(1/8\). The interval contains \(\log 2\); no transcendental comparison is needed by the checker. For \(q=x-1/2\) on the same interval the computed margin cannot be positive at any partition, even when no midpoint hits the pole. A valid certificate records a justified inequality for the entire domain, not merely a collection of sampled nonzero denominators.
+
+\section{1.11 Equation and source concordance}\label{equation-and-source-concordance}
+
+The source concordance below identifies the subject locations in the external lecture {[}1{]}. It is a navigation aid, not an independent audit of every printed source equation.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+External lecture reference {[}1{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Subject location
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Sec. 1.1; Eqs. (1.1--1.3) & Quantum and gravity motivations, normalized functional, saddle and loop hierarchy, Einstein action and low-energy matching. \\
+Sec. 1.1.3; Eqs. (1.4--1.9) & Planck units by dimensional analysis and both Compton conventions. \\
+Sec. 1.2; Eqs. (1.10--1.15) & String scale, open/closed configurations, Regge trajectories, polarization quotient and low-energy fields. \\
+Sec. 1.2; Eqs. (1.16--1.19) & Local/smeared tadpoles, radial behavior, Schwinger parameter, cutoff bound and degeneration test. \\
+Figs. 1.1--1.3 & Two structural diagrams retaining the endpoint, closed-emission and tadpole configurations. \\
+Secs. 1.3--1.5 & Course sequence and reading guide. \\
+\end{longtable}
+
+\subsection{1.11.1 Contract source concordance}\label{contract-source-concordance}
+
+The related Witness Contract specification is identified in the bibliography. File digests and historical source provenance are recorded in the separate release records. A digest is not a proof of mathematical equality or physical truth.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Contract reference
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source provisions used
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sections
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+C1 & Four pillars; evidence grammar and claim classes; pragmatic scope; replay manifest and verification grammar & 1.1, 1.3, 1.7, 1.10 \\
+C2 & CanonicalMathObject, AmbientContext, special states, equality modes, MathBridgeRecord, computation/notation profiles & 1.1--1.3, 1.5--1.7 \\
+C3 & Twenty-one primitive categories; non-collapse, evidence gap, layered verification & 1.1, 1.3, 1.5, 1.7--1.10 \\
+C4 & Four-layer model, bijective numeration, positive baseline, transported operations, decoded child interface, limitations & 1.2, 1.5--1.7, 1.10 \\
+C5 & Typed baseline integration and evidence emission & 1.2, 1.7, 1.10 \\
+C6 & TemporalWitness, AbsenceWitness, gap accounting, decay intent & 1.3, 1.10 \\
+C7 & Separation of canonical, recurrent and attestation layers; producer/verifier boundary & 1.3, 1.8 \\
+\end{longtable}
+
+The signed, complex, distribution, tensor, graded and Hilbert-space profiles, bridge and quotient propositions, conformance profile and prospective dynamics are mathematical constructions and applications of the witness framework. They are not quotations of a completed physics standard. The mathematical canon and non-collapse provisions are used in their relevant mathematical scope. The external specification and its formal models have not been independently audited in full.
+
+\section{1.12 References}\label{references}
+
+\subsection{1.12.1 Pinned Witness Contract sources}\label{pinned-witness-contract-sources}
+
+All internal paths below are relative to the root directory of the supplied Witness Contract v1.6 Draft 5.3.18 archive.
+
+{[}C1{]} H. Armstrong, \emph{Four Pillar Corpus Map v1.0}, \nolinkurl{complete_corpus/FOUR_PILLAR_CORPUS_MAP_v1_0.md}; \emph{Syntax of Evidence Contract v1.0}, \nolinkurl{authority/syntax_of_evidence_contract_v1_0.md}; \emph{Pragmatics of Authority Contract v1.0}, \nolinkurl{authority/pragmatics_of_authority_contract_v1_0.md}; \emph{Semiotics of Replay Contract v1.0}, \nolinkurl{authority/semiotics_of_replay_contract_v1_0.md}.
+
+{[}C2{]} H. Armstrong, \emph{Duotronic Mathematical Canon Contract v1.0}, \nolinkurl{duotronic_mathematical_canon_contract_v1_0.md}.
+
+{[}C3{]} H. Armstrong, \emph{Metaphysics of Non-Collapse Contract v1.0}, \nolinkurl{authority/metaphysics_of_non_collapse_contract_v1_0.md}.
+
+{[}C4{]} H. Armstrong, \emph{Duotronic Positive-Baseline Polygonal Computation: A Rigorous Framework for Bijective Symbol Systems, Recursive Hexagonal Aggregation, and Always-On Physical Encoding}, v1.2, \nolinkurl{mathematics/Duotronic_Positive_Baseline_Polygonal_Computation_v1.2.md}, especially Sections 2--6, 9, 12 and 14.
+
+{[}C5{]} H. Armstrong, \emph{Positive-Baseline Polygonal Witness Integration Profile v1.0}, \nolinkurl{mathematics/positive_baseline_witness_integration_profile_v1_0.md}.
+
+{[}C6{]} H. Armstrong, \emph{Duotronic Temporal Witness and Absence Profile v1.0}, \nolinkurl{duotronic_temporal_witness_and_absence_profile_v1_0.md}.
+
+{[}C7{]} H. Armstrong, \emph{Research alignment}, \nolinkurl{RESEARCH_ALIGNMENT.md}.
+
+\subsection{1.12.2 Physical and mathematical references}\label{physical-and-mathematical-references}
+
+The bibliography identifies scientific background and related project manuscripts. Citation does not imply an independent review of every external publication.
+
+{[}1{]} C. Maccaferri, F. Marino and B. Valsesia, \emph{Introduction to String Theory}, arXiv:2311.18111v2 {[}hep-th{]}, 14 January 2024. \url{https://arxiv.org/abs/2311.18111v2}.
+
+{[}2{]} H. Armstrong, \emph{Duotronics Unity-Bijective Autonomous Discovery, Recurrent Memory, Exact Sieve, and Certified Computation Reference Specification}, DUO-Math 14.1, project manuscript, especially U and Sections 2, 3, 14, 20H and 20AC.
+
+{[}3{]} J. Polchinski, Dirichlet Branes and Ramond--Ramond Charges, \emph{Phys. Rev.~Lett.} \textbf{75} (1995), 4724--4727. \url{https://doi.org/10.1103/PhysRevLett.75.4724}.
+
+{

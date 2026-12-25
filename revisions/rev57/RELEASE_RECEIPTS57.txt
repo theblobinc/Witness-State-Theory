@@ -1,0 +1,9 @@
+WST Rev 57 — prod4 assembly receipts (orch57)
+tally: 442/442 effective suites rc 0 (total 475, excluded ['verify_census_binding_rev54.py', 'verify_census_binding_rev55.py', 'verify_census_binding_rev56.py', 'verify_census_registration_rev55.py', 'verify_census_supersession_rev56.py', 'verify_census_supersession_rev57.py', 'verify_claim_census_rev51.py', 'verify_claim_census_rev51_v2.py', 'verify_claim_census_rev52.py', 'verify_claim_census_rev53.py', 'verify_compression_inventory_rev51.py', 'verify_gate_supersession_rev51.py', 'verify_gate_supersession_rev55.py', 'verify_gate_supersession_rev56.py', 'verify_global_page_map_rev51.py', 'verify_mutation_testing_rev51.py', 'verify_mutation_testing_rev51_v2.py', 'verify_mutation_testing_rev52.py', 'verify_mutation_testing_rev53.py', 'verify_mutation_testing_rev54.py', 'verify_mutation_testing_rev55.py', 'verify_mutation_testing_rev56.py', 'verify_page_map_rev53.py', 'verify_page_map_rev54.py', 'verify_page_map_rev55.py', 'verify_page_map_rev56.py', 'verify_scope_regeneration_rev51.py', 'verify_scope_regeneration_rev52.py', 'verify_scope_regeneration_rev53.py', 'verify_scope_regeneration_rev54.py', 'verify_scope_regeneration_rev55.py', 'verify_scope_regeneration_rev56.py', 'verify_zero_consistency_ch11_rev55_batch.py'])
+lean: 7/7 rc 0
+census: 206 nodes (PROVED 51, FINITE-CHECKED 116, CONDITIONAL 23, IMPORTED 14, OPEN 2)
+frontmatter: 5 pp; openings [6, 79, 122, 172, 220, 268, 315, 356, 380, 391, 414]; appendix 676
+combined PDF: 793 pp sha256 49d8e4c8b312ad02d8004df1a02eb3a4120b81eee3797d62b95dacdf077bd655
+manuscript zip: sha256 b3dd052e4d3e4aa69def911eaf076d69543c683c50261cc2b15831d971b9add4 members 965
+SHA256SUMS entries verified: 1686
+page map: total 793 pp, sections located 130, pending 0, toc_discrepancies 0

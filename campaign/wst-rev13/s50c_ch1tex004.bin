@@ -1,0 +1,138 @@
+a power of \(\hbar^{-1}\); the graph has \(\hbar^{I-V}=\hbar^{L-1}\), hence relative loop suppression \(\hbar^L\) with respect to tree order. A witness carries the regulator, perturbative order, renormalization conditions, external normalizations and actual graph. Renormalizable models absorb divergences into finitely many independent defining parameters; in asymptotically free models the running coupling decreases at high energies and may become strong in the infrared. Both statements have model-specific hypotheses.
+
+\subsection{1.4.3 Perturbatively invisible contributions}\label{perturbatively-invisible-contributions}
+
+For positive Euclidean action difference \(A\) and positive \(\hbar\) a saddle may contribute \(e^{-A/\hbar}\). For each nonnegative integer \(N\),
+
+\[\lim_{\hbar\downarrow\mathsf Z_{\mathbb R}}\hbar^{-N}e^{-A/\hbar}=\mathsf Z_{\mathbb R}.\tag{1.14}\]
+
+Set \(y=A/\hbar\); the expression is \(A^{-N}y^Ne^{-y}\) and tends to the additive identity by exponential dominance. Nevertheless it is strictly positive at finite positive \(\hbar\). Thus the formal asymptotic series is neutral while the function need not be. The fluctuation determinant, phase and contour coefficient determine whether a particular saddle contributes. Instantons exemplify this difference. An absent saddle, a contribution beyond all orders and a coefficient proved to be neutral are distinct witnesses. Adding terms to a formal loop series does not establish its nonperturbative completion.
+
+\subsection{1.4.4 Einstein gravity as effective field theory}\label{einstein-gravity-as-effective-field-theory}
+
+Take natural units \(\hbar=c=1\) (decoded values), mostly-plus signature and four target coordinates with time first. Set \(\kappa^2=8\pi G\). The Einstein--Hilbert action with cosmological constant is
+
+\[S_{\rm EH}=\frac1{2\kappa^2}\int d^4x\sqrt{-g}(R-2\Lambda).\tag{1.15}\]
+
+The identity \(\delta\sqrt{-g}=-\tfrac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}\) follows from the determinant variation. Variation of \(R\) gives \(R_{\mu\nu}\delta g^{\mu\nu}\) plus a divergence. With appropriate boundary conditions or boundary terms and the stress tensor defined by \(\delta S_m=-\tfrac12\int\sqrt{-g}T_{\mu\nu}\delta g^{\mu\nu}\), stationarity gives
+
+\[R_{\mu\nu}-\tfrac12g_{\mu\nu}R+\Lambda g_{\mu\nu}=\kappa^2T_{\mu\nu}.\tag{1.16}\]
+
+The contracted Bianchi identity and metric compatibility imply \(\nabla^\mu T_{\mu\nu}=\mathsf Z_{\mathrm{Ten}}\). The matter-free condition \(T=\mathsf Z_{\mathrm{Ten}}\) is compatible with nontrivial Weyl curvature and, when applicable, a cosmological term. The tensor witness records the field, metric, units and boundary conditions. A concrete tensor implementation must separately establish that its encoding, decoding and operations preserve the declared origin, metric signature and equations (1.15--1.16).
+
+In four dimensions \(R\) has mass dimension two and the volume dimension minus four, so \(\kappa\) has inverse-mass dimension. Expanding \(g=\eta+\kappa h\) yields a gauge-fixed quadratic kinetic term of the form \((\partial h)^2\). An \(r\)-graviton Einstein vertex has two derivatives and coefficient scaling as \(\kappa^{r-2}\). The superficial ultraviolet degree of a graph made of Einstein vertices is
+
+\[\omega=4L-2I+2V=2+2L.\tag{1.17}\]
+
+Substitute \(I=L+V-1\). Symmetries and on-shell cancellations may improve the estimate. Pure four-dimensional gravity has the familiar one-loop on-shell cancellation about Ricci-flat backgrounds; the two-loop cubic-curvature divergence requires an additional term {[}16{]}. A generally covariant operator \(\nabla^m R^p\) has engineering dimension \(m+2p\), and its coefficient scales as \(\kappa^{m+2p-4}\) if no other scale is used. Field redefinitions and total derivatives can relate bases. At fixed derivative order and momenta small compared with the matching scale, only finitely many coefficients are needed {[}15{]}. This is a low-energy statement, not a proof of ultraviolet completion.
+
+As a separate illustration, a heavy exchange of mass \(M_W\) yields \(g^2/(M_W^2-p^2)\) in a declared momentum convention. For \(|p^2|\ll M_W^2\), expand the geometric series to get
+
+\[\frac{g^2}{M_W^2-p^2}=\frac{g^2}{M_W^2}\left(1+\frac{p^2}{M_W^2}+O\!\left(\frac{(p^2)^2}{M_W^4}\right)\right).\]
+
+The leading contact term and higher derivatives illustrate matching: a low-energy description may discard massive propagating carriers yet retain their influence in Wilson coefficients. The corresponding witness is a reduction with a regime and error estimate, not an isomorphism of full theories.
+
+\subsection{1.4.5 Planck scales and localization}\label{planck-scales-and-localization}
+
+Restore \(c\) and \(\hbar\). The dimensional exponents of \(G^a\hbar^bc^e\) are given by the product
+
+\[M^{-a+b}L^{3a+2b+e}T^{-2a-b-e}.\]
+
+For a length, the mass and time exponents must equal their additive identities, giving \(b=a\) and \(e=-3a\); the length exponent is then \(2a=1\). Repeating for mass and time yields
+
+\[\ell_P=\sqrt{\frac{G\hbar}{c^3}},\quad m_P=\sqrt{\frac{\hbar c}{G}},\quad t_P=\sqrt{\frac{G\hbar}{c^5}}=\ell_P/c.\tag{1.18}\]
+
+Their approximate conventional SI magnitudes are \(1.6\times A^{-35}\) m, \(2.2\times A^{-8}\) kg and \(5.4\times A^{-44}\) s; \(m_Pc^2\simeq1.2\times A^{19}\) GeV. These are rounded physical values with units, quoted from the literature and rendered in the book's convention. The reduced Compton length is \(\overline\lambda_C=\hbar/(mc)\) and the four-dimensional Schwarzschild radius is \(r_s=2Gm/c^2\). At \(m=m_P\) the two are \(\ell_P\) and \(2\ell_P\). The unreduced wavelength is \(2\pi\overline\lambda_C\) so \(r_s=\lambda_C/\pi\) at \(m_P\). Exact equality of the reduced Compton length and Schwarzschild radius gives \(m=m_P/\sqrt2\), both lengths \(\sqrt2\ell_P\). The normalization dependence is explicit, and the dimensional estimates are not universal operational lower bounds on measurable distances. Quantum localization and gravitational backreaction must be considered jointly for sufficiently concentrated energy.
+
+\section{1.5 The extended object and its observable spectrum}\label{the-extended-object-and-its-observable-spectrum}
+
+Source coverage: {[}1{]}, Chapter 1, Section 1.2, pp.~5--A. The following discussion uses a flat target for explicit spectra, with general metric notation for the classical embedding.
+
+\subsection{1.5.1 Tension, embedding and endpoint data}\label{tension-embedding-and-endpoint-data}
+
+In natural units the fundamental string tension and length are
+
+\[T_s=\frac1{2\pi\alpha'},\qquad \ell_s=\sqrt{\alpha'}.\tag{1.19}\]
+
+The Regge slope \(\alpha'\) has length-squared dimension, and \(T_s\) has mass-squared dimension. The relation between \(\ell_s\) and \(\ell_P\) depends on the gravitational coupling, dimension and compactification data. For a static straight segment of rest length \(L\), the energy is \(T_s L\). The length measured on a chosen simultaneity slice may transform under boosts; the tension is a parameter of the invariant action. Let the target manifold \(M\) be time oriented, and \(X:\Sigma\to M\) be a map of the two-dimensional worldsheet. The local coordinate pair \((\tau,\sigma)\) denotes temporal and spatial worldsheet roles; it does not imply a preferred target inertial frame. The induced metric is
+
+\[\gamma_{ab}=\partial_a X^\mu G_{\mu\nu}(X)\partial_b X^\nu.\]
+
+On the timelike, nondegenerate branch the Nambu--Goto action is
+
+\[S_{\rm NG}=-T_s\int_\Sigma d^2\xi\,\sqrt{-\det\gamma}.\tag{1.20}\]
+
+Under a worldsheet coordinate change the induced metric transforms as a covariant two-tensor. If \(J\) is the Jacobian of old coordinates with respect to new coordinates, then \(\det\widetilde\gamma=(\det J)^2\det\gamma\). The square root contributes \(|\det J|\) and the integration measure compensates it. Thus two coordinate histories represent the same action on the appropriate domain. The witness bridge retains the map, boundary and orientation rather than merely comparing action values; two inequivalent histories can have the same action.
+
+For a static straight string in a flat orthonormal chart take \(X^{\mathrm t}=\tau\), \(X^{\mathrm s_1}=\sigma\), with other coordinates fixed and \(\sigma\) traversing length \(L\). Then \(\gamma=\operatorname{diag}(-1,1)\) and the action is \(-T_s L\int d\tau\). The static energy is \(T_s L\). This example is not an assertion that all oscillating worldsheets are planar.
+
+Introduce an independent Lorentzian worldsheet metric \(h_{ab}\). The Polyakov action is
+
+\[S_{\rm P}=-\frac{T_s}{2}\int_\Sigma d^2\xi\sqrt{-h}\,h^{ab}\gamma_{ab}.\tag{1.21}\]
+
+Varying \(h^{ab}\) and using the determinant derivative gives
+
+\[\gamma_{ab}-\tfrac12h_{ab}h^{cd}\gamma_{cd}=\mathsf Z_{T^*\Sigma\otimes T^*\Sigma}.\tag{1.22}\]
+
+Write \(\lambda=\tfrac12 h^{cd}\gamma_{cd}\); on the nondegenerate branch, \(\gamma=\lambda h\). For \(\lambda>\mathsf Z_{\mathbb R}\), \(\sqrt{-\det\gamma}=\lambda\sqrt{-h}\) and substitution yields (1.20). On the other sign branch the square root contains \(|\lambda|\); equivalence is not asserted without an appropriate branch choice. Degenerate induced metrics require separate treatment. Under Weyl rescaling \(h_{ab}\mapsto e^{2\omega}h_{ab}\) in two dimensions, \(\sqrt{-h}h^{ab}\) is invariant. This is classical Weyl invariance, distinct from the quantum anomaly condition below.
+
+In a flat background varying \(X\) gives the bulk equation \(\partial_a(\sqrt{-h}h^{ab}\partial_b X^\mu)=\mathsf Z_{\mathrm{Fld}}\), and the boundary term is proportional to \(\int_{\partial\Sigma} ds\, n^a\partial_aX_\mu\,\delta X^\mu\) with the corresponding induced measure and normal. A Neumann direction satisfies \(n^a\partial_aX^\mu=\mathsf Z_{\mathrm{Fld}}\); a Dirichlet direction instead fixes the endpoint variation \(\delta X^\mu=\mathsf Z_{\mathrm{Fld}}\). The boundary profile specifies which coordinates obey which condition. An absent endpoint is not a Dirichlet endpoint; a closed spatial slice is periodic and has no such boundary.
+
+A D-brane specifies admissible endpoint positions and tangential directions. The two ends may lie on distinct branes; open string fluctuations along the brane and transverse modes encode different fields. Branes can emit or absorb closed strings and act as sources of the associated closed fields {[}3,5,6{]}. A confining gauge flux tube may also have approximately linear energy for large separation, leading to an effective string description. Holographic dualities such as Maldacena's example {[}17{]} concern specific systems and limits. The existence of a flux tube is not a proof that the microscopic theories are identical.
+
+\textbf{Figure 1.1 (structural diagram).} The three elementary spatial configurations, presented schematically in source-compatible text:
+
+\begin{verbatim}
+Closed string          Brane emission           Open endpoints
+    .----.                   .--.             |             |
+   /      \                 (    )            | o~~~~~~~~~o |
+   \      /                  '--'             | A         B |
+    '----'                     ~              |             |
+                         ======o======
+\end{verbatim}
+
+The closed curve is a spatial slice, the emitted curve depicts a closed channel attached to a brane interaction, and the open curve terminates at specified branes. A full worldsheet describes their histories; the drawing does not specify a metric or interaction normalization.
+
+\subsection{1.5.2 Center motion, oscillator grades and mass shell}\label{center-motion-oscillator-grades-and-mass-shell}
+
+For a flat, noncompact direction in a periodic closed string, separate the affine center motion and nonstationary Fourier modes. In a convention with \(\sigma\) of period \(\pi\) one can write the solution to the conformal-gauge free wave equation as
+
+\[\begin{aligned}
+X^\mu(\tau,\sigma)={}&x^\mu+2\alpha'p^\mu\tau\\
+&+i\sqrt{\frac{\alpha'}2}\sum_{n\in\mathbb Z\setminus\{\mathsf Z_{\mathbb Z}\}}\frac1n\left(\alpha_n^\mu e^{-2in(\tau-\sigma)}+\widetilde\alpha_n^\mu e^{-2in(\tau+\sigma)}\right).
+\end{aligned}\]
+
+Here the momentum term and position are the stationary data; the inverse grade only acts on the explicitly non-neutral oscillator grades. For real classical coordinates the negative-grade coefficients are complex conjugates of the corresponding positive-grade coefficients. Quantization adds the oscillator algebra, its representation and constraint quotient (Chapter 3). A periodic Fourier series with a reference coefficient is not a collection with an omitted entry. For a compact coordinate there may also be winding, which must be retained rather than forced into the noncompact expansion.
+
+Let \(N=\sum_{n\geq1}nN_n\) be the weighted excitation number, where \(N_n\) counts occupations. The vacuum may have neutral excitation number while being an occupied quantum state. A witness numeral for each positive grade uses (1.3), the stationary mode is \texttt{REF}, and the state grade itself uses the signed or neutral profile of Section 1.2. At a fixed finite excitation level, partitions of that level constrain the possible creation modes. For open strings boundary reflection leaves a single oscillator tower; closed strings carry two towers.
+
+In the flat uncompactified critical bosonic model the physical mass formulas are
+
+\[\begin{aligned}
+\alpha' M_{\rm open}^2&=N-1,\\
+\alpha' M_{\rm closed}^2&=4(N_L-1)=4(N_R-1).
+\end{aligned}\tag{1.23}\]
+
+For the open string the stationary Virasoro generator in the matter representation is \(L_{\mathsf{REF}}=\alpha'p^2+N\); for the closed left half it is \(\alpha'p^2/4+N_L\). Enforcing stationary weight one in each applicable half and setting \(M^2=-p^2\) derives (1.23). Level matching follows by subtracting the two closed conditions. The intercept and normalization are not adjustable properties of a storage encoding. The constraint, normal ordering, matter content and consistency determine them.
+
+For clarity the transport of the open mass formula is explicitly
+
+\[\widehat M^2=\widehat{\operatorname{div}}\bigl(\widehat{\operatorname{sub}}(E(N),E(1)),E(\alpha')\bigr).\tag{1.24}\]
+
+At grade \texttt{REF} the decoded numerator is minus one; at positive grade one it is the typed additive identity; at grade two it is positive one. The signed encoding preserves the tachyonic, massless and massive cases. Positive codewords cannot be compared by ordinary order unless the code profile preserves the relevant ordering; the sign and decoded value determine the physical inequality.
+
+For the critical bosonic open string, at level \(N\) the highest first-row spin on the leading Regge trajectory is \(N\), corresponding to the symmetric combination of \(N\) lowest-grade vector creators after physical projection. A matched closed level \(N\) has leading rank \(2N\). Lower-spin components can occur at the same mass. The mass value alone cannot identify the state or determine multiplicity.
+
+For parallel flat branes separated by transverse displacement \(Y=y_B-y_A\), the static solution is \(X^\perp(\sigma)=y_A+\sigma Y/\pi\) for an interval from the declared origin to \(\pi\). The stationary gradient contributes \(T_s^2\|Y\|^2\) to the mass-squared:
+
+\[M^2=\frac{N-1}{\alpha'}+\frac{\|Y\|^2}{(2\pi\alpha')^2}.\tag{1.25}\]
+
+An endpoint witness retains the ordered brane labels \(A,B\). Coincident branes have neutral separation but retain distinct Chan--Paton labels, so the mass formula cannot reconstruct endpoint identity. The elementary matrices obey \(E_{ij}E_{kl}=\delta_{jk}E_{il}\), where \(\delta_{jk}\) is the scalar unit if \(j=k\) and the additive identity otherwise. The equation preserves the orientation and compatibility of endpoint concatenation. The product of the wrong ordered endpoints vanishes as a calculated matrix, not an absent input. This is another direct application of non-collapse.
+
+\subsection{1.5.3 Representative-independent massless spectrum}\label{representative-independent-massless-spectrum}
+
+Fix non-neutral null momentum \(p\) in Minkowski spacetime with dimension \(d\geq3\). For the open massless vector the polarization carrier is
+
+\[V_p=\{\epsilon:p\cdot\epsilon=\mathsf Z_{\mathbb C}\}/\{\lambda p:\lambda\in\mathbb C\}.\tag{1.26}\]
+
+The shift preserves transversality because \(p^2=\mathsf Z_{\mathbb R}\). Choose an auxiliary null vector \(q\) with \(p\cdot q\ne\mathsf Z_{\mathbb 

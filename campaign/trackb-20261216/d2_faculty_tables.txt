@@ -1,0 +1,4 @@
+faculty_attempt cols: method_id,facet,model_id,started_ms,finished_ms,outcome,detail,route_node,artifact,input_sha256
+  rows=21301
+faculty_replay_audit cols: id,state,attempts,error,updated_ms,method_id,facet,model_id,started_ms,finished_ms,outcome,detail,route_node,artifact,input_sha256
+  rows=959

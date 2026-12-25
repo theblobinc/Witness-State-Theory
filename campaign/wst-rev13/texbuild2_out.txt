@@ -1,0 +1,8 @@
+/usr/local/share/fonts/texgyredejavu-math.otf: TeX Gyre DejaVu Math:style=Regular
+/usr/local/texlive/2026/texmf-dist/fonts/opentype/public/tex-gyre-math/texgyredejavu-math.otf: TeX Gyre DejaVu Math:style=Regular
+CH8_RC=1
+Output written on Witness_State_Theory_Chapter_8.pdf (19 pages).
+22
+CH11_RC=1
+Output written on Witness_State_Theory_Chapter_11.pdf (31 pages).
+22

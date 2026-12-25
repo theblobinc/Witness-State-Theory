@@ -1,0 +1,168 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+  a4paper,
+  titlepage]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setsansfont[]{DejaVu Sans}
+  \setmonofont[]{DejaVu Sans Mono}
+  \setmathfont[]{DejaVu Math TeX Gyre}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\babelprovide[main,import]{american}
+\ifPDFTeX
+\else
+\babelfont{rm}[]{DejaVu Serif}
+\fi
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\usepackage{mathtools}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily WITNESS STATE THEORY}
+\fancyhead[R]{\small\sffamily Chapter 11}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{4em}
+\allowdisplaybreaks[2]
+\usepackage{xurl}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Witness State Theory},
+  pdfauthor={Hugh Armstrong},
+  pdflang={en-US},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Witness State Theory}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{String Theory --- Chapter 11: Composed evidence, resonance decay and dynamical obstructions}
+\author{Hugh Armstrong}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+{\setcounter{tocdepth}{2}\begingroup\footnotesize\tableofcontents\endgroup\clearpage}
+\textbf{Purpose and scope.} The mathematical witness apparatus must distinguish a constraint on admissible evidence from a new law of nature. This chapter develops a compositional inference fragment, applies it to a physical string rate, computes an absorptive contribution of the first massive level, and isolates restrictions on microscopic stabilization. The radius ansatz S and the neutral potential D are retained as clearly identified trial hypotheses. The chapter also constructs a tree-level interaction identity and the open string field theory tachyon-vacuum homotopy. No new microscopic vacuum of the circle or independent fundamental witness law is asserted.
+
+\section{11.1 Compositional evidence for quantitative claims}\label{compositional-evidence-for-quantitative-claims}
+
+\subsection{11.1.1 Scoped judgments, dependencies and acceptance}\label{scoped-judgments-dependencies-and-acceptance}
+
+Let an interpretation \(\mathfrak M\) consist of the specified carrier, domains, parameters, observables and trusted mathematical rules. A context \(\Gamma\) fixes the observable definitions and domain hypotheses, not merely a human-readable title. Write \(\Gamma\vdash o\in I\) for the assertion that the real observable \(o\) lies in the closed rational interval \(I=[l,u]\) under every interpretation satisfying \(\Gamma\). The scope includes units, external state labels, approximation order and pole prescription whenever applicable. A dimensionless normalization of a physical quantity is a distinct observable and is not a unit conversion inferred from equal strings.
+
+An evidence graph is a finite directed acyclic graph with ordered incoming edges. Each node contains a rule identifier, references to antecedents, a claim with its exact context and a rule-specific payload. A leaf may be an exact rational constant, or the result of a terminating scoped analytic checker. For this fragment an accepted leaf is sound by the mathematical theorem declared for its rule. A leaf that calls an untrusted checker or that lacks a satisfied side condition has status unknown, not accepted. For a graph with shared dependencies the same checked node is reused; it does not become two independent observations. The evidence family \(\Pi\) of Section 1.1.5 can contain the graph and the root claim; its replay record names the grammar, rules, and executable checker. Acceptance is recomputation, not a vote over claimed statuses.
+
+For addition and multiplication the real interval operations are
+
+\[[l,u]+[a,b]=[l+a,u+b],\qquad [l,u][a,b]=[\min(la,lb,ua,ub),\max(la,lb,ua,ub)].\tag{11.1}\]
+
+For \(0\notin[a,b]\), inversion gives \([1/b,1/a]\), and multiplication by this interval encloses division. If the denominator interval contains zero the rule cannot be used, even if a separate argument could prove the observable nonzero. For a nonnegative interval the square rule is \([l^2,u^2]\); for a nonpositive interval it is \([u^2,l^2]\); for an interval straddling zero it is \([0,\max(l^2,u^2)]\). Taking a root claim to be the intersection of two bounds for the \emph{same} observable in the \emph{same} context is valid if the intersection is nonempty. An empty intersection means the accepted assumptions or implementation are inconsistent; it is not a certificate of arbitrary physical conclusions.
+
+A transport rule requires a declared, verified relation between the source and target observable; for instance a unit conversion by a positive exact constant \(c\) maps \([l,u]\) to \([cl,cu]\). A bijection between record types alone cannot transport an inequality. A conjunction rule may combine distinct claims in a common context (or a context whose hypotheses entail both), but neither implication nor independence is inferred from the existence of two records. A general analytic continuation rule does not exist in this fragment: agreement within a finite real interval error does not bound a continued value. For example \(f_N(z)=\epsilon z^N\) obeys \(|f_N(x)|\le\epsilon\) for \(|x|\le1\), yet \(f_N(2)=\epsilon2^N\). Continuation requires a separately justified analytic operator norm or analytic-domain bound, plus a prescription for poles. The graph must record that hypothesis as a dependency.
+
+\textbf{Proposition 11.1 (sound scoped composition).} Suppose each admitted leaf rule is sound in its declared context, each internal node is accepted only after its typed inputs and side conditions have been validated, and its rule is one of the interval, conjunction, or verified transport rules above. Every accepted root is true in every interpretation satisfying its declared context. This includes approximate interval conclusions, not claims of exact equality unless the interval is a singleton.
+
+\emph{Proof.} Order the finite acyclic graph topologically. Soundness of the leaves is an input. Assume all the antecedent claims of a node hold. For addition, the least and greatest sums are endpoint sums; multiplication is bilinear and its extrema over a rectangle occur at corners. Inversion is decreasing on each connected interval not containing zero. The square extrema follow from monotonicity on each half-line. Intersection and conjunction follow from both premises; verified transport follows by its stated map. Each rule therefore preserves truth in the context, and induction gives the root. A shared ancestor is used as the same proposition throughout, so no independence premise was used. This is a soundness result relative to the trusted leaf semantics, not a proof of the analytic leaf theorem by the graph itself. \(\square\)
+
+A bounded graph format also admits a terminating validator: process a node only after all preceding required nodes, check exact scope, validate its rule and recompute its interval, then compare the declared conclusion. Reject forward references, extra or missing fields, cycles, mismatched observables and forged endpoints. A resource policy may reject excessively large records; rejection of a valid but unsupported argument is not falsification of its conclusion. A checker is incomplete by design for analytic methods outside the registered fragment.
+
+\subsection{11.1.2 Statistical statements and declared loss}\label{statistical-statements-and-declared-loss}
+
+The interval in an exact analytic judgment has deterministic coverage, whereas a statistical interval must name a probability space or sampling model. Let events \(E_j\) mean that their individual interval claims cover their observables, and suppose under one declared joint model \(\Pr(E_j^c)\le\epsilon_j\). The union bound gives
+
+\[\Pr\left(\bigcap_{j=1}^m E_j\right)\ge1-\sum_{j=1}^m\epsilon_j.\tag{11.2}\]
+
+On this intersection the deterministic composition rules apply. Thus a composed claim has failure probability at most \(\min(1,\sum_j\epsilon_j)\) over its distinct statistical leaves. If a leaf is reused in a graph, the same event is counted once. To prove the formula, the indicator of a union is bounded by the sum of its indicators; take expectations. No independence is needed. Multiplication of confidence levels, by contrast, needs independence or a justified conditional model. Neither a posterior probability nor a frequentist coverage guarantee may be reinterpreted as the other. This establishes a semantics for declared loss in a common probability model; the executable fragment below uses deterministic rational enclosures only and does not verify experimental likelihoods or implement statistical inference.
+
+\subsection{11.1.3 Zero types: typed vanishing data and the collapse map}\label{zero-types-typed-vanishing-data-and-the-collapse-map}
+
+The non-collapse discipline of Section 1.1.3 has so far been enforced at the level of carriers: the additive identity of one carrier is not the additive identity of another, and \(\mathsf Z_V\), \(\mathsf Z_{\mathbb R}\) and \(\mathsf Z_{\mathrm{Op}}\) are distinct tokens. That is not the only collapse the formalism must refuse. Numerical evaluation at a point identifies every quantity that vanishes there, whatever the manner of its vanishing. This section names the data that evaluation discards. The definitions are the foundation for the no-collapse soundness criterion of the composition fragment: a derivation step is typed by what it does to vanishing data, not only by the values it equates.
+
+\textbf{Definition 11.1 (zero type of a scalar germ).} Let \(f\) be a germ at a point \(p\) of a one-dimensional domain, analytic, meromorphic or \(C^\infty\) as declared in the context \(\Gamma\), and not identically zero on any neighbourhood of \(p\) unless the last case below applies. The \emph{zero type} of \(f\) at \(p\), written \(\operatorname{ZT}_p(f)\), is:
+
+\begin{itemize}
+\item
+  \(\mathtt{nonvanishing}\), with the value \(f(p)\ne0\) recorded, if \(f(p)\ne0\) (order \(0\));
+\item
+  the pair \((n,c_n)\), with \(n\ge1\) an integer and \(c_n\ne0\), if \(f\) vanishes to exact finite order \(n\) at \(p\): the first \(n-1\) derivatives vanish at \(p\) and \(c_n=f^{(n)}(p)/n!\) is the \emph{leading jet coefficient}. In several variables \(c_n\) is replaced by the leading homogeneous polynomial of degree \(n\) in the Taylor expansion. The sign or phase of \(c_n\) is part of the type: \(x\) and \(-x\) have different zero types at \(0\);
+\item
+  the pair \((n,c_n)\) with \(n\le-1\) if \(f\) is meromorphic with a pole of order \(-n\) at \(p\) and leading Laurent coefficient \(c_n\); for \(n=-1\), \(c_{-1}\) is the residue. A pole is a typed vanishing of \(1/f\), not an absence of data;
+\item
+  \(\mathtt{flat}\), with the declared rate data (for example the scale in \(e^{-1/x^2}\) at \(0\)), if \(f\) is \(C^\infty\), vanishes at \(p\), and every derivative vanishes there while \(f\) is not identically zero nearby. A flat germ is assigned no finite order; assigning it one would be a collapse of exactly the kind this section exists to prevent;
+\item
+  \(\mathtt{identically\ zero}\) (order \(\infty\)) if \(f\) vanishes on a whole neighbourhood of \(p\). This type is distinct from every finite order and from \(\mathtt{flat}\).
+\end{itemize}
+
+When \(\Gamma\) declares a factorization \(f=\prod_i f_i^{k_i}\), the zero type carries in addition the \emph{factor attribution}: the multiset of pairs (factor identifier, \(k_i\operatorname{ord}_p f_i\)). Attribution records \emph{which} factor vanishes, and is part of the type, not a comment on it.
+
+\textbf{Definition 11.2 (collapse map, zero-type map, and their fibres).} Two maps act on germs at \(p\), and they must not be conflated. The \emph{collapse map} is evaluation, \(\kappa_p(f)=f(p)\), and more generally any map that factors through numerical values alone. The \emph{zero-type map} is \(\operatorname{ZT}_p\) of Definition 11.1. Their domains already differ: \(\kappa_p\) is defined only where a finite value exists, so for a meromorphic germ with a pole at \(p\) it is \emph{partial} --- it has no finite value there (the Lean kernel of Section 11.1.6 represents this as a partial collapsed value, absent at pole types) --- whereas \(\operatorname{ZT}_p\) is defined at poles as well, by the Laurent data of Definition 11.1. Adjoining an extended value, \(\hat\kappa_p(f)=\infty\) at a pole, makes evaluation total but restores nothing: every pole type, e.g. \((-1,1)\), \((-1,2)\) and \((-2,1)\), is sent to the same \(\infty\), so the extension is itself a collapse.
+
+The fibre \(\kappa_p^{-1}(0)\) is a set of \emph{germs} --- the germs vanishing at \(p\) --- not a set of types. The zero-type map partitions this fibre into type classes: the finite-order classes \((n,c_n)\), \(n\ge1\), the \(\mathtt{flat}\) class (split further by its declared rate data), and the \(\mathtt{identically\ zero}\) class. A type class is in general not a single germ: \(x+x^2\) and \(x+x^3\) at \(0\) are distinct germs with the same zero type \((1,1)\). The two maps induce two equivalence relations on germs, \(f\sim_\kappa g\) iff \(\kappa_p(f)=\kappa_p(g)\) (both sides defined) and \(f\sim_{\mathrm{ZT}} g\) iff \(\operatorname{ZT}_p(f)=\operatorname{ZT}_p(g)\), and they sit in a strict chain of refinements, \[\text{same germ}\ \Longrightarrow\ \sim_{\mathrm{ZT}}\ \Longrightarrow\ \sim_\kappa,\] neither implication reversible. The second holds because a nonvanishing type records the value \(f(p)\) itself and every vanishing or flat type has value \(0\); it fails conversely since \(x\) and \(x^2\) are \(\sim_\kappa\) but not \(\sim_{\mathrm{ZT}}\), and the first fails conversely by the \(x+x^2\) / \(x+x^3\) pair above. ``Same zero type'' is therefore strictly weaker than ``same germ'' and strictly stronger than ``same value'': equality \(\kappa_p(f)=\kappa_p(g)\) carries no information about whether \(\operatorname{ZT}_p(f)=\operatorname{ZT}_p(g)\), and equality of zero types licenses type-level conclusions, never germ-level ones. The witness discipline treats \(\kappa_p\) as a named, lossy operation: a step that applies it must declare the loss, exactly as a statistical

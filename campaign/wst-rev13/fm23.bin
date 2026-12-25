@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{fontspec}
+\pagestyle{empty}
+\begin{document}
+\begin{center}
+\vspace*{3cm}
+{\LARGE Witness State Theory\par}
+\vspace{0.6cm}
+{\large Mathematical Foundations and String Physics\par}
+\vspace{1.2cm}
+{Hugh Armstrong\par}
+\vspace{0.4cm}
+{December 2026\par}
+\end{center}
+\newpage
+\section*{Contents}
+Chapter opening pages in the collected PDF
+
+\begin{tabbing}
+\hspace{1.2cm} \= \kill
+1. \> Physical states and their witnesses \dotfill 3\\
+2. \> The relativistic particle \dotfill 45\\
+3. \> The free relativistic string \dotfill 88\\
+4. \> Conformal field theory on the worldsheet \dotfill 138\\
+5. \> String perturbation theory \dotfill 186\\
+6. \> The superstring \dotfill 234\\
+7. \> Introduction to string dualities \dotfill 281\\
+8. \> A dynamical radius witness and a postulated effective extension \dotfill 322\\
+9. \> Reconstruction convergence and formal foundations \dotfill 346\\
+10. \> Physical cuts, zero modes, worldsheet renormalization and evidence \dotfill 356\\
+11. \> Composed evidence, resonance decay and dynamical obstructions \dotfill 379\\
+\end{tabbing}
+
+\subsection*{Scope of the work}
+The witness framework supplies typed records, scoped evidence and compositional
+inference with a replayable string-rate enclosure. The established string benchmarks
+and physical cut reductions have declared hypotheses. A partial massive-level decay
+operator and the shifted thermal limit do not fix the inclusive resonance rate for the
+actual spectrum; in the registered one-pole model the rate is computed and enclosed,
+and it is proved that no finite list of moments determines the level's self-energy.
+In this revision the Sigma record's dependence on the closed Type II fence is made
+componentwise: labels and basis transport need no carrier identification, while
+shifts and residues each need exactly M1, and transporting a bypass output is M1.
+The balanced-radius ansatz remains a trial hypothesis with an exact, mechanically
+checked exclusion rule; a radius dynamics following the moving minimum is registered
+and proved convergent at positive densities when the bath scales are common, and in
+this revision the relaxation step's missing datum is typed completely: a timescale
+record has three fields (relaxation time, step interval, discretisation prescription),
+the pair (tau, h) alone gives three distinct steps under the three standard
+prescriptions, and the timescale and bath-ratio records are proved independent.
+The instanton prefactor for the wrapped D0 at the self-dual radius has its zero-mode
+normalisation discharged by stipulation (Convention UJ, unit Jacobian) and five
+candidate fluctuation operators computed exactly under zeta regularisation; in this
+revision the identification record's type is completed to seven necessary fields ---
+named source, background, operator shape, operator scale, mode index range, mode
+multiplicity, zeta prescription --- and no record is supplied: supplying one requires
+the external fluctuation computation itself, admitted only as a cited trusted leaf.
+The closed Type II, heterotic/Type I and two-loop step families receive a ninth pass:
+the heterotic quintuple profile distinguishes the two lattices where pair and squared
+profiles collapse, A3's finite sequence is injective to nine stacks, A5's symmetric
+algebra is blind at every degree up to 12, D1's polarisation is extended to dimension 8,
+and D4's scheme group is exhausted in dimension 4, so an absolute two-loop coefficient
+now requires a scheme group with nontrivial joint orthogonal complement. The finite
+composition and zero-type fragments compile under Lean 4.35.0 / Mathlib 56a00585, and
+all eighty-four verification suites pass in the declared environment. No independent
+all-genus string-loop proof, new empirical law or microscopic joint vacuum is claimed.
+\end{document}

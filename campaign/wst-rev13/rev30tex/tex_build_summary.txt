@@ -1,0 +1,11 @@
+sed: preserving permissions for ‘./sed2OP2lh’: Invalid argument
+CH8_RC=0 P1=0 PAGES= ERRS=0 SHA=ddf7a130959a4aa0 BYTES=202760
+sed: preserving permissions for ‘./sed8ZeFUP’: Invalid argument
+CH9_RC=0 P1=0 PAGES= ERRS=0 SHA=8c615c571f32b0bd BYTES=84909
+sed: preserving permissions for ‘./sed5yIn82’: Invalid argument
+CH11_RC=0 P1=0 PAGES= ERRS=0 SHA=4bf5db789b134faf BYTES=901871
+CH8_NCHUNKS=226
+CH9_NCHUNKS=95
+split: output file suffixes exhausted
+CH11_NCHUNKS=1000
+TEX_DONE

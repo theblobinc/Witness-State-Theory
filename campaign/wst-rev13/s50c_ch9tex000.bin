@@ -1,0 +1,172 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+  a4paper,
+  titlepage]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setsansfont[]{DejaVu Sans}
+  \setmonofont[]{DejaVu Sans Mono}
+  \setmathfont[]{DejaVu Math TeX Gyre}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\babelprovide[main,import]{american}
+\ifPDFTeX
+\else
+\babelfont{rm}[]{DejaVu Serif}
+\fi
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\usepackage{mathtools}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily WITNESS STATE THEORY}
+\fancyhead[R]{\small\sffamily Chapter 9}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{4em}
+\allowdisplaybreaks[2]
+\usepackage{xurl}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Witness State Theory},
+  pdfauthor={Hugh Armstrong},
+  pdflang={en-US},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Witness State Theory}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{String Theory --- Chapter 9: Reconstruction convergence and formal foundations}
+\author{Hugh Armstrong}
+\date{December 2026}
+
+\begin{document}
+\renewcommand{\_}{\textunderscore\allowbreak}
+\maketitle
+{\setcounter{tocdepth}{2}\begingroup\footnotesize\tableofcontents\endgroup\clearpage}
+\textbf{Purpose.} Chapter 8 gives a concrete string benchmark and a distinct effective hypothesis. This chapter closes a separate gap: what a recurrent reconstruction can certify, and when. It adds general mathematical proofs rather than promoting a finite conformance test to a theorem. A proof-assistant source accompanies the book; it is compiled and verified under the current pin (Lean 4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679) on prod4 (see \texttt{formal/STATUS.md}). The definitions are a restricted mathematical interface, not a formalization of all of Type II string theory or the full Witness Contract.
+
+\section{9.1 The witness core as a mathematical interface}\label{the-witness-core-as-a-mathematical-interface}
+
+Retain \(W=(\mathcal D,x,A,\sim,O,\Pi)\) from Chapter 1. For the mathematical interface fix a carrier \(X\), a subset \(S=\{x:A(x)\}\), an equivalence relation on \(S\), an observable \(O:S\to Y\) and evidence of its invariance. A witness record is meaningful only with these types and its hypotheses. The evidence language, scope and acceptance semantics are defined in Section 1.1.5; an arbitrary annotation is not an accepted proof. A canonical code is an element of a second carrier \(C\) together with an explicit inverse pair \(E:S\to C\), \(D:C\to S\). We use equality on a canonical carrier only when the declared equivalence warrants it. If \(E\) has merely a left inverse, then it is injective on \(S\) but it need not be surjective onto a larger set of syntactically possible records. For that situation replace \(C\) by its realized image or declare a validity predicate on \(C\).
+
+A map \(F:S_1\times\cdots\times S_k\to S_o\) on its declared domain is transported as
+
+\[\widehat F(c_1,\ldots,c_k)=E_o(F(D_1c_1,\ldots,D_kc_k)).\tag{9.1}\]
+
+\textbf{Proposition 9.1 (typed composition and quotient).} If each \(D_iE_i=I\) and \(E_iD_i=I\) on the realized carriers, then every well-typed finite composition of transported maps decodes to the original composition. If \(O\) is constant on equivalence classes, it factors uniquely through the quotient.
+
+\emph{Proof.} For one operation, \(D_o\widehat F=F(D_1,\ldots,D_k)\) by the first inverse identity. Induction on the finite expression tree cancels each internal pair \(D_iE_i\). For quotient descent define \(\bar O([x])=O(x)\); invariance establishes well-definedness. Every quotient class has a representative, so any second descended map agreeing on the quotient projection agrees everywhere. Conversely descent implies invariance. This establishes exact arithmetic transport, not a dynamical modification. Limits need the topological argument below, not an infinite application of syntactic cancellation. \(\square\)
+
+For graded vector spaces the operations include linear combinations and the differential, provided the types carry the correct grades. A code for an exact vector is not interchangeable with a finite approximation to that vector. If a real, complex or operator code is partial, the admissibility of every operation must be checked on its actual domain. The finite complex rational-component codec in Chapter 1 is an instance of the realized-carrier construction, not a finite encoding of all analytic complex numbers.
+
+\section{9.2 A convergence theorem with residual bounds}\label{a-convergence-theorem-with-residual-bounds}
+
+Fix a nonempty complete metric space \((X,d)\) and a reconstruction map \(T:X\to X\) such that \(d(Tx,Ty)\le qd(x,y)\) for a \textbf{declared} constant \(\mathsf Z_{\mathbb R}\le q<1\). The mathematical point of this condition is contraction of the decoded states, not monotonic improvement of their hashes. Suppose the implemented iteration gives \(x_{k+1}\) with a certified error \(d(x_{k+1},Tx_k)\le\varepsilon_k\). The error could come from a finite tail bound, arithmetic enclosure, truncation, or an explicitly bounded approximate solver. A self-reported success bit is not such a certificate.
+
+\textbf{Proposition 9.2 (inexact recurrent reconstruction).} Under these hypotheses there is a unique \(x_*\) with \(Tx_*=x_*\). For any initial point and any finite step \(n\),
+
+\[d(x_n,x_*)\le q^n d(x_{\mathsf Z_{\mathbb N}},x_*)+\sum_{j=\mathsf Z_{\mathbb N}}^{n-1}q^{n-1-j}\varepsilon_j.\tag{9.2}\]
+
+If \(\varepsilon_n\to\mathsf Z_{\mathbb R}\) then \(x_n\to x_*\); if \(\varepsilon_n\le\varepsilon\) uniformly then \(\limsup d(x_n,x_*)\le\varepsilon/(1-q)\). Also every candidate \(y\) with a certified fixed-point residual \(d(y,Ty)\le\delta\) satisfies
+
+\[d(y,x_*)\le\frac{\delta}{1-q}.\tag{9.3}\]
+
+\emph{Proof.} For the exact sequence \(z_{k+1}=Tz_k\), consecutive distances are bounded by \(q^kd(z_1,z_{\mathsf Z_{\mathbb N}})\). For \(m>n\) the triangle inequality and geometric sum give \(d(z_n,z_m)\le q^nd(z_1,z_{\mathsf Z_{\mathbb N}})/(1-q)\). Completeness yields a limit \(x_*\). Lipschitz continuity gives \(Tx_*=x_*\). Any two fixed points have distance bounded by \(q\) times their distance, hence coincide. For the inexact sequence apply the triangle inequality and contraction to get \(d(x_{k+1},x_*)\le\varepsilon_k+q d(x_k,x_*)\). Induction gives (9.2). If the errors are bounded by \(\varepsilon\), the finite sum is at most \(\varepsilon(1-q^n)/(1-q)\). If the errors tend to zero, split the sum at a fixed \(J\): the finitely many early terms tend to zero, and the late terms are bounded by \(\sup_{j\ge J}\varepsilon_j/(1-q)\), which tends to zero with \(J\). Finally \(d(y,x_*)\le d(y,Ty)+d(Ty,Tx_*)\le\delta+q d(y,x_*)\), which proves (9.3). \(\square\)
+
+\textbf{Corollary.} An observable \(O\) with Lipschitz constant \(L_O\) on the same domain has output error at most \(L_O\) times the right side of (9.2) or (9.3). A discontinuous decision rule, including a sector switch at a threshold, needs additional separation from its discontinuity; the same estimate cannot be applied automatically.
+
+Under reversible encoding, define \(\widehat d(c,c')=d(Dc,Dc')\). This makes \(E\) an isometry onto the realized code carrier, so completeness and the bounds are transported exactly. If the practical code stores only intervals, a sound decoder must be set-valued or use an enclosure rather than pretending to be an exact inverse. The certificate must then include how enclosure widths and rounding contribute to \(\varepsilon_n\).
+
+A useful weaker statement does not assume a contraction: if a sequence in a complete metric space has \(d(x_{n+1},x_n)\le a_n\) with \(\sum a_n<\infty\), it converges and the tail error is bounded by \(\sum_{j\ge n}a_j\). This follows from the same triangle inequality and completeness. It does not show a fixed point, uniqueness, or physical correctness. The evidence remains conditional on an independent admissibility check and the preservation of the intended observable.
+
+\subsection{9.2.1 Variable coefficients: the product--sum form}\label{variable-coefficients-the-product-sum-form}
+
+Proposition 9.2 uses one contraction factor for every step. Reconstruction in practice has a factor per step --- the decoded map, the enclosure, or the solver changes --- and the R-WST register (Section 11.6.22) needs the residual sequence itself stated as a typed record: not merely that the per-step errors vanish, but at what recorded rate. A nonnegative sequence \((\varepsilon_n)\) is a \emph{typed vanishing sequence} when \(\varepsilon_n\to \mathsf Z_{\mathbb R}\) and its vanishing is carried by its \emph{tail datum} \(E_J=\sup_{j\ge J}\varepsilon_j\), a nonincreasing sequence with \(E_J\to \mathsf Z_{\mathbb R}\); two typed vanishing sequences with different tail data are different witness data, and the theorem below is stated against the tail datum, not against the bare assertion of vanishing.
+
+\textbf{Proposition 9.2a (variable-coefficient convergence).} \emph{Let \(e_n\ge \mathsf Z_{\mathbb R}\) satisfy \(e_{n+1}\le q_n e_n+\varepsilon_n\) with \(\mathsf Z_{\mathbb R}\le q_n\le q\) for a declared uniform constant \(q<1\), and let \((\varepsilon_n)\) be a typed vanishing sequence. Then, with empty products read as \(1\),}
+\[e_n\;\le\;\Bigl(\prod_{k=\mathsf Z_{\mathbb N}}^{n-1}q_k\Bigr)e_{\mathsf Z_{\mathbb N}}+\sum_{j=\mathsf Z_{\mathbb N}}^{n-1}\Bigl(\prod_{k=j+1}^{n-1}q_k\Bigr)\varepsilon_j\;\le\;q^n e_{\mathsf Z_{\mathbb N}}+\sum_{j=\mathsf Z_{\mathbb N}}^{n-1}q^{\,n-1-j}\varepsilon_j,\tag{9.2a}\]
+\emph{and \(\limsup_n e_n\le E_J/(1-q)\) for every \(J\), hence \(e_n\to \mathsf Z_{\mathbb R}\). If instead only \(\varepsilon_n\le\varepsilon\) uniformly, the conclusion is \(\limsup_n e_n\le\varepsilon/(1-q)\). Constant coefficients \(q_n=q\) recover (9.2) exactly, since every product is then a power. Both hypotheses are load-bearing: (i) with no uniform \(q<1\) the conclusion fails --- \(q_n=1-2^{-(n+2)}\), \(\varepsilon_n\) the identically vanishing sequence, and equality in the recurrence with \(e_{\mathsf Z_{\mathbb N}}=1\) give \(e_n=\prod_{k<n}(1-2^{-(k+2)})\ge 1-\sum_{k<n}2^{-(k+2)}>1/2\) for all \(n\), by the product inequality \(\prod(1-a_k)\ge 1-\sum a_k\) for \(\mathsf Z_{\mathbb R}\le a_k\le 1\): the infinite sum \(\sum_{k\ge \mathsf Z_{\mathbb N}}2^{-(k+2)}\) equals \(1/2\) exactly, and only its finite partial sums are strictly below \(1/2\) --- the inequality consumes a finite partial sum, which is where the strictness lives --- although every \(q_n<1\); (ii) with \((\varepsilon_n)\) not vanishing the conclusion fails --- constant \(\varepsilon_n=\varepsilon>\mathsf Z_{\mathbb R}\) and constant \(q_n=q\) solve exactly to \(e_n=q^ne_{\mathsf Z_{\mathbb N}}+\varepsilon(1-q^n)/(1-q)\to\varepsilon/(1-q)>\mathsf Z_{\mathbb R}\).}
+
+\emph{Proof.} Unrolling the recurrence by induction gives the first inequality of (9.2a): the step multiplies the accumulated bound by \(q_n\) and adds \(\varepsilon_n\), which is exactly the product--sum recursion, and the \(\le\) form is preserved because all terms are nonnegative. Bounding each product of length \(m\) by \(q^m\) gives the second inequality. For the tail statement split the sum at \(J\): the finitely many terms with \(j<J\) carry a product of length at least \(n-J\), hence a factor \(\le q^{\,n-J}\) times a fixed finite sum, and vanish as \(n\to\infty\); the terms with \(j\ge J\) are bounded by \(E_J\sum_{m\ge \mathsf Z_{\mathbb N}}q^m=E_J/(1-q)\) after the uniform bound. Letting first \(n\to\infty\) and then \(J\to\infty\) through the tail datum gives \(e_n\to \mathsf Z_{\mathbb R}\). The two sharpness examples are the displayed computations. \(\square\)
+
+Applied to Proposition 9.2 with \(e_n=d(x_n,x_*)\), the \(q_n\) are per-step contraction factors of a step-dependent reconstruction and the \(\varepsilon_n\) are its certified per-step errors: the convergence certificate is then the pair (uniform bound, tail datum), and a certificate carrying only one of the two is, by (i) and (ii), not a certificate. The suite \texttt{verify\_variable\_coefficient\_convergence.py} checks the product--sum expansion, the uniform bound, the constant-coefficient recovery of (9.2), the finite tail bound, and both sharpness examples in exact rational arithmetic (1,169 checks), and accepts only records carrying both hypotheses at exactly this strength.
+
+One hypothesis is used silently in that application and is recorded here: the target \(x_*\) is the same at every step. For step-dependent maps \(T_n\) whose fixed points move, the error recurrence acquires the target drift \(d(x_{*,n+1}, x_{*,n})\) as an additional residual term, and a certificate that omits the drift certifies nothing: alternating the constant maps to \(1\) and to \(-1\) gives contraction factor \(\mathsf Z_{\mathbb R}\) at every step, yet the iterates oscillate and approach neither target. This does not contradict Proposition 9.2a, whose recurrence is stated against one fixed target; it marks the boundary of its application --- a step-dependent reconstruction must either share a common target across steps or carry the drift inside its residual sequence \((\varepsilon_n)\).
+
+\section{9.3 Quotient reconstruction for constraint complexes}\label{quotient-reconstruction-for-constraint-complexes}
+
+Let \(V^k\) be a graded Hilbert complex with bounded differentials \(Q_k:V^k\to V^{k+1}\) satisfying \(Q_{k+1}Q_k=\mathsf Z_{\operatorname{End}(V)}\). Assume the images used for the quotient are closed. Put \(Z^k=\ker Q_k\), \(B^k=\operatorname{im}Q_{k-1}\) and \(H^k=Z^k/B^k\). The quotient norm is the distance to the closed boundary subspace. In particular a sequence of exact states can only converge to an exact state in this norm under the closed-image hypothesis. Without it the quotient may be non-Hausdorff; finite matrix ranks cannot certify closed image in the continuum.
+
+Let a bounded idempotent \(P:V\to V\) and bounded degree-minus-one map \(h\) satisfy, on the declared complex,
+
+\[P^2=P,\quad QP=PQ=\mathsf Z_{\operatorname{End}(V)},\quad I-P=Qh+hQ.\tag{9.4}\]
+
+\textbf{Proposition 9.3 (certified representative).} 

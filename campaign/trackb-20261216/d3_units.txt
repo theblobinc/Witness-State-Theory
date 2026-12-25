@@ -1,0 +1,20 @@
+system units matching (21):
+srv-xavi\x2drecurrence\x2dvm1\x2dprepare.mount loaded active mounted Dedicated Xavi recurrence VM1 preparation exchange
+srv-xavi\x2drouter\x2dstorage.mount loaded active mounted /srv/xavi-router-storage
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-model\x2dorchestrator\x2doverride-router-0.mount loaded activ
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-node\x2denroll\x2dtoken-router-4.mount loaded active mounted 
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-observer\x2dcatalog\x2doverride-router-5.mount loaded active 
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-router\x2dplacement\x2doverrides-router-10.mount loaded activ
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-router\x2dplacement\x2doverrides-router-6.mount loaded active
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-router\x2dplacement\x2doverrides-router-7.mount loaded active
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-router\x2dplacement\x2doverrides-router-8.mount loaded active
+var-lib-kubelet-pods-de2ce70a\x2dbfad\x2d4415\x2db9c7\x2dd24432b6c75d-volume\x2dsubpaths-router\x2dplacement\x2doverrides-router-9.mount loaded active
+● wg-rnn-router-canary.service not-found inactive dead wg-rnn-router-canary.service
+xavi-router-storage-nfs.service loaded active exited Xavi Router persistent storage on production-3
+dm-event.socket loaded active listening Device-mapper event daemon FIFOs
+lvm2-lvmpolld.socket loaded active listening LVM2 poll daemon socket
+systemd-fsckd.socket loaded active listening fsck to fsckd communication Socket
+systemd-initctl.socket loaded active listening initctl Compatibility Named Pipe
+systemd-rfkill.socket loaded active listening Load/Save RF Kill Switch Status /dev/rfkill Watch
+systemd-sysext.socket loaded active listening System Extension Image Management (Varlink)
+timers matching (0):

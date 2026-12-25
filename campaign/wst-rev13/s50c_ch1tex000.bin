@@ -1,0 +1,222 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+  a4paper,
+  titlepage]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setsansfont[]{DejaVu Sans}
+  \setmonofont[]{DejaVu Sans Mono}
+  \setmathfont[]{DejaVu Math TeX Gyre}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\babelprovide[main,import]{american}
+\ifPDFTeX
+\else
+\babelfont{rm}[]{DejaVu Serif}
+\fi
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\usepackage{mathtools}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily WITNESS STATE THEORY}
+\fancyhead[R]{\small\sffamily Chapter 1}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{4em}
+\allowdisplaybreaks[2]
+\usepackage{xurl}
+\usepackage{etoolbox}
+\usepackage{fvextra}
+\AtBeginEnvironment{longtable}{\small}
+\fvset{breaklines=true,fontsize=\small,breakanywhere=true}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\small}
+\usepackage{float}
+\makeatletter
+\def\fps@figure{H}
+\makeatother
+\renewcommand{\thefigure}{1.\arabic{figure}}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Witness State Theory},
+  pdfauthor={Hugh Armstrong},
+  pdflang={en-US},
+  colorlinks=true,
+  linkcolor={black},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Witness State Theory}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{String Theory --- Chapter 1: Physical states and their witnesses}
+\author{Hugh Armstrong}
+\date{December 2026}
+
+\begin{document}
+\renewcommand{\_}{\textunderscore\allowbreak}
+\maketitle
+{\setcounter{tocdepth}{2}\begingroup\footnotesize\tableofcontents\endgroup\clearpage}
+\textbf{Foundational chapter.} Typed mathematical identity, bijective numeration, witness-preserving reduction, relativistic time, quantum fields, gravity, relativistic strings and scattering amplitudes with explicit bounds.
+
+\textbf{Scope.} The mathematical framework specifies typed witnesses, their admissible transformations and evidence. The compatibility sector uses conventional physical dynamics; additional physical hypotheses are distinguished from mathematical theorems and finite checks. The witness arithmetic is reversible on its declared carriers; it does not eliminate the mathematical additive identity or physical vacuum. No experimental confirmation of independent witness dynamics is asserted. The mathematical witness obligations are defined in Chapter 1; the related Witness Contract {[}C1--C7{]} is cited as background.
+
+A physical prediction specifies not only an observable but also the conditions under which that observable exists. The same worldsheet admits multiple coordinate descriptions, the same physical polarization may have multiple representatives, and one amplitude may be assembled through different intermediate channels. An admissible transformation relates those descriptions without identifying information that the transformation has not been shown to preserve.
+
+The central distinction is between a state, a representation of that state, a claim about the state and evidence for the claim. A graviton has neutral mass-squared, a non-neutral state vector and a polarization class subject to gauge equivalence. Those statements can simultaneously hold. A zero-norm vector in an indefinite space can be non-neutral; a vacuum is an occupied state; a missing observation says neither that a vacuum exists nor that a scalar has its additive identity. The theory must retain these distinctions even when their conventional formulas contain the same numeral.
+
+Witness State Theory (WST), in the sense defined in this chapter, is a typed, compositional mathematical framework for constructing, comparing and verifying physical-state descriptions. Its compatibility sector lifts established dynamics into an explicitly witnessed representation. A possible extension in which witness relations enter the dynamical law is a separate research problem, subject to the constraints developed in Section 1.8.
+
+Throughout, \textbf{contract} refers to the mathematical and epistemic requirements of the pinned project specification {[}C1--C7{]}; \textbf{inherited} means a result of conventional mathematics or physics {[}1--18{]}; \textbf{proposition} identifies a result proved in this chapter under stated assumptions; \textbf{hypothesis} identifies a proposed change not established by those results. An evidence label is not a proof by itself.
+
+\section{1.1 The witness object and its four foundations}\label{the-witness-object-and-its-four-foundations}
+
+\subsection{1.1.1 From mathematical objects to physical witnesses}\label{from-mathematical-objects-to-physical-witnesses}
+
+Let \(\mathcal D\) be an ambient mathematical domain with a declared coefficient field, topology or measurable structure where required, signature, units, conventions and assumptions. Let \(X_{\mathcal D}\) be its carrier of representatives. An admissibility predicate \(A\) selects a subset \(S=\{x\in X_{\mathcal D}:A(x)\}\). A relation \(\sim\) on \(S\) declares which representatives are physically equivalent for a stated purpose. The physical observable is a map \(O:S\to Y\) into its declared output carrier. Let \(\Pi\) be a typed evidence record (defined in Section 1.1.5) for claims about admissibility, relations and observable values. The witness is the following physical-state record:
+
+\[W=(\mathcal D,x,A,\sim,O,\Pi).\tag{1.1}\]
+
+The record is supplemented by a typed envelope
+
+\[\mathfrak W=(W,\mathcal C,\mathcal N,\mathcal B,\mathcal T,\mathcal E,\mathcal R).\tag{1.2}\]
+
+Here \(\mathcal C\) is canonical object identity and ambient context; \(\mathcal N\) is a notation and arithmetic profile; \(\mathcal B\) is a family of declared mathematical bridges; \(\mathcal T\) is a temporal profile when relevant; \(\mathcal E\) contains claim types, scope and evidence status; \(\mathcal R\) supplies replay assumptions and verification procedures. Optional fields have an explicit typed absence, not an arbitrary neutral scalar. Equation (1.2) is a proposed physics-facing profile of the contract, not a claim that the contract has already standardized this exact tuple. The six-component core remains recoverable by projection.
+
+The CanonicalMathObject and AmbientContext records of {[}C2{]} distinguish the canonical payload from its notation, normalizer, serializer, assumptions, construction witnesses and source witnesses. We use that separation here: canonical identity must be independent of display-only notation under a declared equality rule. A digest is useful for matching serialized records but is not a proof of equality of mathematical or physical objects. In particular a normalizer must not identify gauge orbits, isomorphism classes or analytic functions merely because two finite fingerprints agree.
+
+For a polarization witness the domain specifies the metric and momentum shell; the representative contains momentum and polarization; admissibility contains the transversality equation; equivalence specifies permitted longitudinal shifts; the observable could be a scattering matrix element; evidence contains the explicit gauge shift or the proof of its decoupling. The notation layer may change, the physical domain need not.
+
+\textbf{Proposition 1.1 (observable descent).} If \(\sim\) is an equivalence relation on \(S\), the map \(O\) descends uniquely to \(\overline O:S/\sim\to Y\) precisely when \(x\sim y\) implies \(O(x)=O(y)\).
+
+\emph{Proof.} If \(O=\overline O\circ\pi\), equal classes have equal output. Conversely define \(\overline O([x])=O(x)\). The assumption makes this independent of the representative; surjectivity of the quotient map \(\pi\) establishes uniqueness. This does not make \(O\) injective: equal outputs alone do not establish equivalent states. The domain and the declared relation determine the quotient.
+
+\subsection{1.1.2 The four pillars as mathematical obligations}\label{the-four-pillars-as-mathematical-obligations}
+
+The Four Pillar Corpus Map {[}C1{]} organizes the contract under Syntax of Evidence, Pragmatics of Authority, Semiotics of Replay and Metaphysics of Non-Collapse. Their use in this chapter is a physics adaptation, not the identification of administrative authority with physical causation.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Pillar
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Obligation in a physical-state calculation
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Syntax of Evidence & Form a typed statement with explicit premises, operations, carriers and conclusion. An inference records its rule and premise witnesses. \\
+Pragmatics of Authority & Declare assumptions, applicable approximation, regime and strength of claim. A computed result cannot become a theorem or observation by relabeling. \\
+Semiotics of Replay & Preserve conventions, units, initial/boundary conditions, branch, regulator, algorithms, error bounds and criteria needed to repeat the result. \\
+Metaphysics of Non-Collapse & Preserve distinctions between semantic, mathematical and evidential states; require justification for any identified equivalence or status transition. \\
+\end{longtable}
+
+For instance, a local equation of motion, a physical mass-shell restriction and an experimental statement about the spectrum occupy distinct claim types. A proof of one is not necessarily evidence of another. A conjunction of two claims records both premises; its truth conditions and domain must be stated. The original contract includes policy and delegation machinery: its mathematical adaptation uses admissibility, proof obligations and scope, not software permissions as laws of nature.
+
+\subsection{1.1.3 Non-collapse axioms and neutral roles}\label{non-collapse-axioms-and-neutral-roles}
+
+The contract {[}C3{]} names twenty-one primitive categories, including \texttt{zero}, \texttt{absence}, \texttt{unknown}, \texttt{invalid}, \texttt{empty}, \texttt{null}, \texttt{computational\_evidence}, \texttt{theorem}, \texttt{conjectural}, \texttt{self\_trained}, \texttt{authoritative}, \texttt{audit\_only}, \texttt{active}, \texttt{observation}, \texttt{proof}, \texttt{explanation}, \texttt{fact}, \texttt{policy\_approval}, \texttt{human\_attestation}, \texttt{synthetic\_witness} and \texttt{activation\_witness}. Its three axioms forbid unlicensed category mergers, promotion by repetition and promotion without layered verification. The following physical formulation instantiates those rules.
+
+\textbf{NC --- non-collapse.} Distinct typed predicates, carriers or evidence categories remain distinguishable unless an explicit bridge states the identification and verifies its scope. A quotient may identify representatives by a proved relation; it must not erase the distinction between the quotient class and a representative.
+
+\textbf{EG --- evidence gap.} Repeating a claim or recomputing an identical expression with identical assumptions does not by itself justify a stronger epistemic status. Any promotion requires a new applicable verification or evidence record, such as a proof, independent check or observation with calibration.
+
+\textbf{LV --- layered verification.} A claim must pass formation, scope/admissibility, replay and non-collapse checks appropriate to its asserted strength. Passing those checks is not a universal truth oracle; a mathematical theorem still needs a proof and a physical assertion requires relevant physical evidence.
+
+These are requirements on the construction and interpretation of witnesses. They are not axioms about wavefunction collapse or additional forces.
+
+A single notation profile applies throughout this book. For any declared additive carrier \(X\), \(\mathsf Z_X\) is its additive identity, and \(\widehat{\mathsf Z}_X=E_X(\mathsf Z_X)\) is its encoded identity. The subscript is mandatory for a witness-neutral symbol; there is no untyped witness token. A conventional decoded identity glyph of the DEC profile (including the reference subscript in \(L_{\mathsf Z_{\mathbb N}}\)) is allowed only as an ordinary mathematical constant or label, not as a serialized witness or an evidence status. The unit is \(\mathsf U_K\) for scalars or \(\mathsf I_V\) for an identity map; \(\mathsf I\) is the identity on the stated operator domain. Write \(\operatorname{NullNorm}(v)\) for \(\langle v,v\rangle=\mathsf Z_{\mathbb R}\) in a Hermitian pairing, not \(v=\mathsf Z_V\). More general bilinear pairings use their declared scalar carrier.
+
+The following table is normative for the physics profile in this book. It is a specialization of the contract, not a claim that the archive already standardizes these physics spellings. A short carrier name is a typed alias for the domain declared in the calculation; the machine record retains its full type, grading, units and source/target spaces.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Mathematical or record role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Canonical notation / serialization
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Integer scalar & \(\mathsf Z_{\mathbb Z}\); \texttt{ADD\_ID:Z} \\
+Rational scalar & \(\mathsf Z_{\mathbb Q}\); \texttt{ADD\_ID:Q} \\
+Real scalar & \(\mathsf Z_{\mathbb R}\); \texttt{ADD\_ID:R} \\
+Complex scalar & \(\mathsf Z_{\mathbb C}\); \texttt{ADD\_ID:C} \\
+General coefficient carrier & \(\mathsf Z_K\); \texttt{ADD\_ID:\textless{}carrier-id\textgreater{}} with a declared \(K\) \\
+Vector or state & \(\mathsf Z_V\); full vector-space identifier required \\
+Operator or graded linear map & \(\mathsf Z_{\mathrm{Op}}\); domain, codomain and degree required \\
+More explicit operator carrier & \(\mathsf Z_{\operatorname{Hom}(V,W)}\) or \(\mathsf Z_{\o

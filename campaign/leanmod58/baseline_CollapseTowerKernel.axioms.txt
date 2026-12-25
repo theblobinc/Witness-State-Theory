@@ -1,0 +1,21 @@
+'WitnessStateTheory.prodFact_nil' does not depend on any axioms
+'WitnessStateTheory.prodFact_cons' depends on axioms: [propext]
+'WitnessStateTheory.prodFact_pos' depends on axioms: [propext, Quot.sound]
+'WitnessStateTheory.genericFibre_pos' does not depend on any axioms
+'WitnessStateTheory.genericFibre_succ' depends on axioms: [propext]
+'WitnessStateTheory.fibreWithSums_nil' depends on axioms: [propext]
+'WitnessStateTheory.fibreWithSums_cons' depends on axioms: [propext]
+'WitnessStateTheory.fibreWithSums_pos' depends on axioms: [propext, Quot.sound]
+'WitnessStateTheory.fibre_mul_functionCount' depends on axioms: [propext]
+'WitnessStateTheory.recordCount_mul' depends on axioms: [propext]
+'WitnessStateTheory.channelCount_nil' does not depend on any axioms
+'WitnessStateTheory.channelCount_cons' depends on axioms: [propext]
+'WitnessStateTheory.channelCount_single' depends on axioms: [propext]
+'WitnessStateTheory.channelCount_pos' depends on axioms: [propext, Quot.sound]
+'WitnessStateTheory.zetaZero_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessStateTheory.zetaZero_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessStateTheory.zetaZero_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessStateTheory.zetaZero_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessStateTheory.detPerturbed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessStateTheory.detPerturbed_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessStateTheory.detPerturbed_add' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,44 @@
+{
+ "Audit_CollapseTowerKernel.lean": {
+  "rc": 0,
+  "secs": 12.75,
+  "axiom_reports": 18,
+  "sorryAx": false
+ },
+ "Audit_CompositionKernel.lean": {
+  "rc": 0,
+  "secs": 12.66,
+  "axiom_reports": 4,
+  "sorryAx": false
+ },
+ "Audit_GeneralCompositionKernel.lean": {
+  "rc": 0,
+  "secs": 14.53,
+  "axiom_reports": 9,
+  "sorryAx": false
+ },
+ "Audit_VirasoroBRSTKernel.lean": {
+  "rc": 0,
+  "secs": 13.49,
+  "axiom_reports": 15,
+  "sorryAx": false
+ },
+ "Audit_WireKernel.lean": {
+  "rc": 0,
+  "secs": 2.97,
+  "axiom_reports": 0,
+  "sorryAx": false
+ },
+ "Audit_WitnessCore.lean": {
+  "rc": 0,
+  "secs": 10.9,
+  "axiom_reports": 6,
+  "sorryAx": false
+ },
+ "Audit_ZeroTypeKernel.lean": {
+  "rc": 0,
+  "secs": 12.47,
+  "axiom_reports": 22,
+  "sorryAx": false
+ }
+}

@@ -1,0 +1,1 @@
+POST /v1/infer {} -> HTTP 422 {"detail":[{"type":"missing","loc":["body","model"],"msg":"Field required","input":{}}]}

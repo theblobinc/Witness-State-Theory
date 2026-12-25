@@ -1,0 +1,5 @@
+'WSTWire.rejects_negative_zero' does not depend on any axioms
+'WSTWire.admits_canonical_zero' does not depend on any axioms
+'WSTWire.rejects_reducible_zero' does not depend on any axioms
+'WSTWire.status_not_rational' does not depend on any axioms
+'WSTWire.decode_lift' does not depend on any axioms

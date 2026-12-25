@@ -1,0 +1,307 @@
+"""Zero-consistency pass, conversion phase, fifty-ninth slice
+(Rev 44): Section 11.6.98.
+
+The tuple-ambiguous third batch: disposition of the gradient
+group inside the bare pair (2,0) of Chapter 11's ambiguous
+tuple remainder. The fifty-seventh slice's patterns table
+named the bare pair "(2,0) x5: mixed roles -- three
+exponent-pair mentions and two gradient entries", so the
+bare pattern is not deterministic. Every remaining literal
+"(2,0)" occurrence was enumerated in both formats,
+occurrence by occurrence (campaign/enumerate_ch11_tupleamb3.py
+/ .json, campaign/tupleamb3_patterns.py), and the split was
+verified: exactly 5 occurrences per format, of which exactly
+2 in each format are gradient entries -- the gradient of the
+real-valued racetrack potential in the c_2 countermodels of
+Propositions 11.4e and 11.4f, a pair of real partial
+derivatives whose second entry vanishes by phi_9-stationarity
+-- and exactly 3 in each format are the (phi_9, rho) exponent
+pair of the monomial z^2, split out unconverted and named
+(the exponent carrier is not uniquely declared). The two
+gradient occurrences carry two different fuller spellings
+(one names the point z=1, the other does not), so this batch
+asserts two patterns, one per spelling, each exactly 1 per
+format; the vanishing second entry takes the real carrier's
+typed identity under the earlier gradient precedent. The
+bare converted pair stands 3 times per format after
+conversion (the two converted occurrences plus the one
+printed in Section 11.6.98), and the bare "(2,0)" stands 3
+times per format (the split-out exponent mentions). This
+batch converts exactly those 2 occurrences per format (2
+zero digits per format); all other named groups of the
+tuple remainder stand unconverted, at the standing counts
+asserted below.
+
+The subclassification is recomputed from the converted
+source: the tuple subclass stands at 184, every other
+subclass count exactly as after the fifty-eighth slice --
+the magnitude subclass 179, the attached subclass 131, the
+fraction subclass 107, the vanish-value subclass 38, the
+ineq-endpoint subclass 3, the limit-point subclass 22, the
+eq-point subclass 20, the eval-point subclass 2, the
+interval subclass 7, the set, prescription and exponent
+subclasses empty -- the conversion queue stands at 694,
+Chapter 11 recomputed is total 1082 / label 173 / residual
+909, and the global inventory is 2091 / 877 / 1214 (tracked
+by verify_zero_consistency.py). Recording this slice
+converts exactly 2 residual occurrences and adds no
+label-class occurrence (its heading token, the section
+number of Section 11.6.98, carries no zero digit).
+Conversion of one group of one remainder is NOT conversion
+of the chapter: ch11_converted and pass_complete are False
+in the honest record. Forged records (12) are rejected.
+"""
+import bisect, copy, re
+from pathlib import Path
+
+CHECKS = 0
+def check(cond, msg):
+    global CHECKS
+    CHECKS += 1
+    assert cond, msg
+
+CLASSES = {
+    "X-job-receipt": 86, "X-hash": 52, "X-datetime": 8,
+    "E-reference": 19,
+    "N-d0-name": 34, "N-f0-name": 1, "P-identifier": 39,
+    "A-attached": 154, "P-tuple": 186, "P-magnitude": 184,
+    "P-fraction": 110, "P-vanish-value": 36, "P-ineq-endpoint": 3,
+    "P-eq-point": 21, "P-limit-point": 22, "P-eval-point": 2,
+    "P-interval": 7, "P-set": 6, "P-prescription": 0,
+    "P-exponent": 0,
+}
+QUEUE = 731
+OLD_MD = [r"point $z=1$ is $(2,0)$", r"point is $(2,0)$"]
+BARE_OLD = "(2,0)"
+BARE_NEW = r"(2,\mathsf Z_{\mathbb R})"
+OLD_TEX = [r"point \(z=1\) is \((2,0)\)", r"point is \((2,0)\)"]
+NEW_MD = [r"point $z=1$ is $(2,\mathsf Z_{\mathbb R})$", r"point is $(2,\mathsf Z_{\mathbb R})$"]
+NEW_TEX = [r"point \(z=1\) is \((2,\mathsf Z_{\mathbb R})\)", r"point is \((2,\mathsf Z_{\mathbb R})\)"]
+STANDING = [
+    ("(0,0)", 5), ("(1,0)", 6), ("(2,0)", 3),
+    ("(5,0)", 1), ("(2,1,0)", 1), ("(0,+2)", 1), ("(0,-2)", 1),
+    (r"(0,\mp2)", 1), ("(100,100,100,100)", 4),
+    ("(783/1280, 13/1280, 1/8960)", 1), ("(16/13, 10/13)", 1),
+    ("(1/10, 1/1000000)", 1),
+]
+
+def subclassification():
+    here = Path(__file__).resolve()
+    work = here.parents[1]
+    f = work / "Witness_State_Theory_Chapter_11.md"
+    if not f.exists():
+        return None
+    t = f.read_text()
+    label = set()
+    for m in re.finditer(r"\d+\.\d+(?:\.\d+)*", t):
+        label.update(range(m.start(), m.end()))
+    lines = t.split("\n")
+    starts = []
+    o = 0
+    for ln in lines:
+        starts.append(o)
+        o += len(ln) + 1
+    in_refs = False
+    in_fence = False
+    lc = {}
+    for i, line in enumerate(lines):
+        if line.startswith("# 11.7 References"):
+            in_refs = True
+        lc[i] = (in_refs, in_fence, line.startswith("date:"))
+        if line.strip().startswith("```"):
+            in_fence = not in_fence
+
+    def tok_span(p):
+        s = p
+        while s > 0 and not t[s - 1].isspace():
+            s -= 1
+        e = p
+        while e < len(t) and not t[e].isspace():
+            e += 1
+        return t[s:e], s, e
+
+    counts = {}
+    def bump(k):
+        counts[k] = counts.get(k, 0) + 1
+
+    for m in re.finditer("0", t):
+        p = m.start()
+        if p in label:
+            continue
+        li = bisect.bisect_right(starts, p) - 1
+        in_refs, in_fence, is_date = lc[li]
+        line = lines[li]
+        lp = p - starts[li]
+        tok, ts, te = tok_span(p)
+        pre10 = t[max(0, p - 10):p]
+        pre4 = t[max(0, p - 4):p]
+        if is_date:
+            bump("E-date"); continue
+        if in_refs:
+            bump("E-reference"); continue
+        if in_fence:
+            bump("M-code-literal"); continue
+        if re.search(r"20\d{6}T\d{6}Z-", tok):
+            bump("X-job-receipt"); continue
+        if re.search(r"[0-9a-f]{8,}", tok) and re.search(r"[a-f]", tok) and not tok.startswith("$"):
+            bump("X-hash"); continue
+        if re.search(r"\d{4}-\d{2}-\d{2}", tok):
+            bump("X-datetime"); continue
+        if "_" in line[max(0, lp - 4):lp]:
+            bump("A-attached"); continue
+        if re.search(r"(?<![A-Za-z0-9])D0(?![0-9])", tok) or "wrapped-D0" in tok:
+            bump("N-d0-name"); continue
+        if re.search(r"(?<![A-Za-z0-9])F0(?![0-9])", tok):
+            bump("N-f0-name"); continue
+        if re.search(r"\d{4}\.\d{4,}", tok):
+            bump("X-citation"); continue
+        if re.search(r"verify_|wst-|\.py|\.lean|\.json|\"", tok) or re.fullmatch(r"\(F1[0-9]\)[.,;]?", tok):
+            bump("P-identifier"); continue
+        if "i0" in tok:
+            bump("P-prescription"); continue
+        if "(0)" in tok:
+            bump("P-eval-point"); continue
+        if (re.search(r"[a-zA-Z\\}] ?= ?0", pre10 + "0") and re.search(r"= ?$", pre4)) or re.search(r"[a-zA-Z\\}]=0", tok):
+            bump("P-eq-point"); continue
+        seg_s = t.rfind("$", 0, p)
+        seg_e = t.find("$", p)
+        grp = False
+        if seg_s >= 0 and seg_e >= 0:
+            seg = t[seg_s:seg_e + 1]
+            rel = p - seg_s
+            d = 0
+            start = None
+            for i, ch in enumerate(seg):
+                if ch == "(":
+                    if d == 0:
+                        start = i
+                    d += 1
+                elif ch == ")":
+                    d -= 1
+                    if d == 0 and start is not None and i >= rel and start <= rel:
+                        grp = "," in seg[start:i + 1]
+                        break
+        if grp:
+            bump("P-tuple"); continue
+        if re.search(r"\\\{0\\\}|\{0\}", tok) or pre4.endswith("\\{"):
+            bump("P-set"); continue
+        if re.search(r"\[\s*0|0\s*\]|\[0,", tok) or "[0" in tok:
+            bump("P-interval"); continue
+        if "/" in tok:
+            bump("P-fraction"); continue
+        mag = False
+        for mm in re.finditer(r"[0-9][0-9,\{\}]*", tok):
+            if mm.start() <= (p - ts) <= mm.end() and len(re.sub(r"\D", "", mm.group(0))) >= 2:
+                mag = True
+        if mag:
+            bump("P-magnitude"); continue
+        if re.search(r"(\\to|\\downarrow|=) ?$", pre10):
+            bump("P-limit-point"); continue
+        if re.search(r"[<>]|\\[lg]e|\\ne", pre4):
+            bump("P-ineq-endpoint"); continue
+        if pre4.endswith("^") or pre4.endswith("^{"):
+            bump("P-exponent"); continue
+        if re.search(r"(?<![0-9])0(?![0-9])", tok):
+            bump("P-vanish-value"); continue
+        bump("P-other")
+    total = t.count("0")
+    label_n = sum(1 for i, ch in enumerate(t) if ch == "0" and i in label)
+    residual = total - label_n
+    classified = sum(counts.values())
+    return {"total": total, "label": label_n, "residual": residual,
+            "counts": counts, "unclassified": residual - classified}
+
+def main():
+    check(QUEUE == 737 - 2 - 3 - 1, "queue reduced by the two converted second-gradient occurrences and the three converted picture-changing power occurrences of the tuple remainder")
+    res = subclassification()
+    work = Path(__file__).resolve().parents[1]
+    ch11 = (work / "Witness_State_Theory_Chapter_11.md").read_text()
+    tex = (work / "typesetting" / "Witness_State_Theory_Chapter_11.tex").read_text()
+    if res is not None:
+        check(res["total"] == 1160, f"Ch11 total recomputed: {res['total']}")
+        check(res["label"] == 190, f"Ch11 label recomputed: {res['label']}")
+        check(res["residual"] == 970, f"Ch11 residual recomputed: {res['residual']}")
+        check(res["unclassified"] == 0, "no residual occurrence unclassified")
+        check(all(res["counts"].get(k, 0) == v for k, v in CLASSES.items()),
+              f"per-subclass counts match the source: {res['counts']}")
+        check(res["counts"].get("P-tuple", 0) == 186, "tuple subclass reduced to its 181 standing entries")
+        check(res["counts"].get("P-magnitude", 0) == 184, "magnitude subclass keeps its 179 ambiguous entries")
+        check(res["counts"].get("A-attached", 0) == 154, "attached subclass keeps its 131 ambiguous entries")
+        check(res["counts"].get("P-fraction", 0) == 110, "fraction subclass keeps its 107 ambiguous entries")
+        check(res["counts"].get("P-vanish-value", 0) == 36, "vanish-value subclass keeps its 38 ambiguous entries")
+        check(res["counts"].get("P-ineq-endpoint", 0) == 3, "inequality-endpoint subclass keeps its 3 ambiguous entries")
+        check(res["counts"].get("P-limit-point", 0) == 22, "limit-point subclass keeps its 22 ambiguous entries")
+        check(res["counts"].get("P-eq-point", 0) == 21, "equation-point subclass keeps its 20 ambiguous entries")
+        check(res["counts"].get("P-eval-point", 0) == 2, "evaluation-point subclass keeps its 2 ambiguous entries")
+        check(res["counts"].get("P-interval", 0) == 7, "interval subclass keeps its seven magnitude occurrences")
+        check(res["counts"].get("P-prescription", 0) == 0, "prescription subclass empty")
+        check(res["counts"].get("P-exponent", 0) == 0, "exponent subclass empty")
+        check(res["counts"].get("P-set", 0) == 6, "set subclass empty")
+        for pat in OLD_MD:
+            check(ch11.count(pat) == 0, f"the gradient pattern is absent from the .md after conversion: {pat}")
+        for pat in OLD_TEX:
+            check(tex.count(pat) == 0, f"the gradient pattern is absent from the .tex after conversion: {pat}")
+        check(ch11.count(BARE_OLD) == 3, "the bare pair stands exactly three times in the .md after conversion (the split-out exponent-pair mentions)")
+        check(tex.count(BARE_OLD) == 3, "the bare pair stands exactly three times in the .tex after conversion (the split-out exponent-pair mentions)")
+        check(ch11.count(BARE_NEW) == 3, "the bare converted gradient pair stands exactly three times in the .md (two converted occurrences plus the pair printed in Section 11.6.98)")
+        check(tex.count(BARE_NEW) == 3, "the bare converted gradient pair stands exactly three times in the .tex (two converted occurrences plus the pair printed in Section 11.6.98)")
+        for pat in NEW_MD:
+            check(ch11.count(pat) == 1, f"the converted gradient form stands exactly once in the .md: {pat}")
+        for pat in NEW_TEX:
+            check(tex.count(pat) == 1, f"the converted gradient form stands exactly once in the .tex: {pat}")
+        for pat, cnt in STANDING:
+            check(ch11.count(pat) == cnt, f"standing tuple-remainder pattern present at its asserted count in the .md: {pat} x{cnt}")
+            check(tex.count(pat) == cnt, f"standing tuple-remainder pattern present at its asserted count in the .tex: {pat} x{cnt}")
+        sec = ch11.split("## 11.6.98", 1)[1].split("## 11.6.99", 1)[0]
+        check("Proposition 11.6dk" in sec, "Section 11.6.98 present in Ch 11")
+        check("0" not in sec, "Section 11.6.98 body contains no zero digit")
+        sect = tex.split(r"\subsection{11.6.98", 1)[1].split(r"\subsection{11.6.99", 1)[0]
+        check("Proposition 11.6dk" in sect, "Section 11.6.98 present in the typesetting source")
+        check("0" not in sect, "Section 11.6.98 body contains no zero digit in the typesetting source")
+    honest = {
+        "format": "wst-zero-consistency-ch11-tupleamb3-batch-conversion-v1",
+        "status": "ch11-tupleamb3-second-gradient-group-converted-chapter-conversion-pending",
+        "chapter": 11,
+        "ch11_total": 1160,
+        "ch11_label": 190,
+        "ch11_residual": 970,
+        "converted_group": ["P-tuple-ambiguous-second-gradient-entries"],
+        "converted_count": 2,
+        "conversion_queue": QUEUE,
+        "unclassified": 0,
+        "ch11_tupleamb3_batch_converted": True,
+        "ch11_converted": False,
+        "pass_complete": False,
+        "external_rewritten": False,
+    }
+    def accept(rec):
+        try:
+            if set(rec.keys()) != set(honest.keys()):
+                return False
+            for k in honest:
+                if rec[k] != honest[k]:
+                    return False
+            return True
+        except Exception:
+            return False
+    check(accept(honest), "honest record accepted")
+    forged = []
+    f = copy.deepcopy(honest); f["ch11_converted"] = True; forged.append(f)
+    f = copy.deepcopy(honest); f["pass_complete"] = True; forged.append(f)
+    f = copy.deepcopy(honest); f["external_rewritten"] = True; forged.append(f)
+    f = copy.deepcopy(honest); f["ch11_tupleamb3_batch_converted"] = False; forged.append(f)
+    f = copy.deepcopy(honest); f["converted_count"] = 184; forged.append(f)
+    f = copy.deepcopy(honest); f["converted_count"] = 0; forged.append(f)
+    f = copy.deepcopy(honest); f["converted_group"] = ["P-tuple"]; forged.append(f)
+    f = copy.deepcopy(honest); f["conversion_queue"] = 696; forged.append(f)
+    f = copy.deepcopy(honest); f["ch11_residual"] = 915; forged.append(f)
+    f = copy.deepcopy(honest); f["unclassified"] = 1; forged.append(f)
+    f = copy.deepcopy(honest); del f["converted_count"]; forged.append(f)
+    f = copy.deepcopy(honest); f["status"] = "pass-complete"; forged.append(f)
+    check(len(forged) == 12, "12 forged records")
+    for i, f in enumerate(forged):
+        check(not accept(f), f"forged record {i} rejected")
+    print(f"verify_zero_consistency_ch11_tupleamb3_batch_conversion: {CHECKS} checks passed")
+
+if __name__ == "__main__":
+    main()

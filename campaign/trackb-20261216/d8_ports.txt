@@ -1,0 +1,1 @@
+prod4 listeners of interest: LISTEN 0      128                                 127.0.0.1:18205      0.0.0.0:*           LISTEN 0      128                                 127.0.0.1:18218      0.0.0.0:*           all listeners count: 60

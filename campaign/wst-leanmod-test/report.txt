@@ -1,0 +1,30 @@
+PROJECT_NOT_FOUND
+WST435_TOP ['clone.log', 'elan435.log', 'formal16.tar.gz', 'formal435.tar.gz', 'formal435.tar.gz.backup-dev-rpc-7e4e77c3036b447d87d854ebef8a5165', 'grh-lean', 'proj435', 'r16zt000.bin', 'r40vb.bin']
+WST435_CANDS []
+PROJECT_NOT_FOUND
+WST435_TOP ['clone.log', 'elan435.log', 'formal16.tar.gz', 'formal435.tar.gz', 'formal435.tar.gz.backup-dev-rpc-7e4e77c3036b447d87d854ebef8a5165', 'grh-lean', 'proj435', 'r16zt000.bin', 'r40vb.bin']
+PROJ435_TOP ['.lake', 'Wst.lean', 'formal16', 'formal435', 'lake-manifest.json', 'lakefile.lean', 'lean-toolchain', 'setupB.log']
+PROJ435_PACKAGES ['Cli', 'LeanSearchClient', 'Qq', 'aesop', 'batteries', 'importGraph', 'mathlib', 'plausible', 'proofwidgets']
+WST435_CANDS ['/datastore2/xavi-wg/math/wst435/proj435']
+PROJECT /datastore2/xavi-wg/math/wst435/proj435
+BASE WitnessCore rc 0 secs 13.7 theorems 9 sorry 0 src /datastore2/xavi-wg/math/orch53/pkg/formal/WitnessCore.lean err 
+TRY WitnessCore C1 rc 0 secs 8.3 err 
+DONE WitnessCore WINNER C1 secs 8.3 baseline_secs 13.7 imports=import Mathlib.Tactic
+BASE ZeroTypeKernel rc 0 secs 16.2 theorems 22 sorry 0 src /datastore2/xavi-wg/math/orch53/pkg/formal/ZeroTypeKernel.lean err 
+TRY ZeroTypeKernel C1 rc 0 secs 12.8 err 
+DONE ZeroTypeKernel WINNER C1 secs 12.8 baseline_secs 16.2 imports=import Mathlib.Tactic
+BASE GeneralCompositionKernel rc 0 secs 15.1 theorems 10 sorry 0 src /datastore2/xavi-wg/math/orch53/pkg/formal/GeneralCompositionKernel.lean err /datastore2/xavi-wg/math/wst-leanmod-test/GeneralCompositionKernel_base.lean:110:22: warning: `if_pos` has been deprecat
+TRY GeneralCompositionKernel C1 rc 0 secs 8.5 err /datastore2/xavi-wg/math/wst-leanmod-test/GeneralCompositionKernel_C1.lean:110:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead  Hint: Repla
+DONE GeneralCompositionKernel WINNER C1 secs 8.5 baseline_secs 15.1 imports=import Mathlib.Tactic
+BASE VirasoroBRSTKernel rc 0 secs 13.9 theorems 15 sorry 1 src /datastore2/xavi-wg/math/orch53/pkg/formal/VirasoroBRSTKernel.lean err /datastore2/xavi-wg/math/wst-leanmod-test/VirasoroBRSTKernel_base.lean:48:0: warning: automatically included section var
+TRY VirasoroBRSTKernel C1 rc 0 secs 7.8 err /datastore2/xavi-wg/math/wst-leanmod-test/VirasoroBRSTKernel_C1.lean:48:0: warning: automatically included section variable(s) unused in theorem `WitnessStateTh
+DONE VirasoroBRSTKernel WINNER C1 secs 7.8 baseline_secs 13.9 imports=import Mathlib.Tactic
+BASE CollapseTowerKernel rc 0 secs 13.0 theorems 21 sorry 1 src /datastore2/xavi-wg/math/orch53/pkg/formal/CollapseTowerKernel.lean err 
+TRY CollapseTowerKernel C1 rc 0 secs 7.5 err 
+DONE CollapseTowerKernel WINNER C1 secs 7.5 baseline_secs 13.0 imports=import Mathlib.Tactic
+BASE CompositionKernel rc 0 secs 11.0 theorems 4 sorry 0 src /datastore2/xavi-wg/math/orch53/pkg/formal/CompositionKernel.lean err 
+TRY CompositionKernel C1 rc 0 secs 7.6 err 
+DONE CompositionKernel WINNER C1 secs 7.6 baseline_secs 11.0 imports=import Mathlib.Tactic
+BASE WireKernel rc 0 secs 3.3 theorems 5 sorry 0 src /datastore2/xavi-wg/math/orch53/pkg/formal/WireKernel.lean err 
+DONE WireKernel ALREADY_NARROW baseline_rc 0
+ALL_DONE elapsed 147.2

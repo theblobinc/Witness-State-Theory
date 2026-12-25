@@ -1,0 +1,3 @@
+verify_zero_consistency_ch11_magamb_batch_conversion.py
+verify_zero_consistency_ch11_rev47new_batch_conversion.py
+verify_bundle_completeness.py

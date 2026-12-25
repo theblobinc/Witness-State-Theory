@@ -1,0 +1,10 @@
+sed: preserving permissions for ‘./sedcsKH4e’: Invalid argument
+CH8_RC=0 P1=0 PAGES= ERRS=0 SHA=20e3f1fb7ae1ee1d BYTES=162398
+sed: preserving permissions for ‘./sednVckoC’: Invalid argument
+CH9_RC=0 P1=0 PAGES= ERRS=0 SHA=660a7c840d88f894 BYTES=85936
+sed: preserving permissions for ‘./sedCqmHij’: Invalid argument
+CH11_RC=0 P1=0 PAGES= ERRS=0 SHA=66d01e1973f7089b BYTES=357960
+CH8_NCHUNKS=181
+CH9_NCHUNKS=96
+CH11_NCHUNKS=399
+TEX_DONE

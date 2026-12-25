@@ -1,0 +1,305 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+  a4paper,
+  titlepage]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setsansfont[]{DejaVu Sans}
+  \setmonofont[]{DejaVu Sans Mono}
+  \setmathfont[]{TeX Gyre DejaVu Math}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=25mm]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\babelprovide[main,import]{american}
+\ifPDFTeX
+\else
+\babelfont{rm}[]{DejaVu Serif}
+\fi
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\usepackage{mathtools}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily WITNESS STATE THEORY}
+\fancyhead[R]{\small\sffamily Chapter 9}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{4em}
+\allowdisplaybreaks[2]
+\usepackage{xurl}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Witness State Theory},
+  pdfauthor={Hugh Armstrong},
+  pdflang={en-US},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Witness State Theory}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{String Theory --- Chapter 9: Reconstruction convergence and formal foundations}
+\author{Hugh Armstrong}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+{\setcounter{tocdepth}{2}\begingroup\footnotesize\tableofcontents\endgroup\clearpage}
+\textbf{Purpose.} Chapter 8 gives a concrete string benchmark and a distinct effective hypothesis. This chapter closes a separate gap: what a recurrent reconstruction can certify, and when. It adds general mathematical proofs rather than promoting a finite conformance test to a theorem. A proof-assistant source accompanies the book; it is uncompiled and unverified. The definitions are a restricted mathematical interface, not a formalization of all of Type II string theory or the full Witness Contract.
+
+\section{9.1 The witness core as a mathematical interface}\label{the-witness-core-as-a-mathematical-interface}
+
+Retain \(W=(\mathcal D,x,A,\sim,O,\Pi)\) from Chapter 1. For the mathematical interface fix a carrier \(X\), a subset \(S=\{x:A(x)\}\), an equivalence relation on \(S\), an observable \(O:S\to Y\) and evidence of its invariance. A witness record is meaningful only with these types and its hypotheses. The evidence language, scope and acceptance semantics are defined in Section 1.1.5; an arbitrary annotation is not an accepted proof. A canonical code is an element of a second carrier \(C\) together with an explicit inverse pair \(E:S\to C\), \(D:C\to S\). We use equality on a canonical carrier only when the declared equivalence warrants it. If \(E\) has merely a left inverse, then it is injective on \(S\) but it need not be surjective onto a larger set of syntactically possible records. For that situation replace \(C\) by its realized image or declare a validity predicate on \(C\).
+
+A map \(F:S_1\times\cdots\times S_k\to S_o\) on its declared domain is transported as
+
+\[\widehat F(c_1,\ldots,c_k)=E_o(F(D_1c_1,\ldots,D_kc_k)).\tag{9.1}\]
+
+\textbf{Proposition 9.1 (typed composition and quotient).} If each \(D_iE_i=I\) and \(E_iD_i=I\) on the realized carriers, then every well-typed finite composition of transported maps decodes to the original composition. If \(O\) is constant on equivalence classes, it factors uniquely through the quotient.
+
+\emph{Proof.} For one operation, \(D_o\widehat F=F(D_1,\ldots,D_k)\) by the first inverse identity. Induction on the finite expression tree cancels each internal pair \(D_iE_i\). For quotient descent define \(\bar O([x])=O(x)\); invariance establishes well-definedness. Every quotient class has a representative, so any second descended map agreeing on the quotient projection agrees everywhere. Conversely descent implies invariance. This establishes exact arithmetic transport, not a dynamical modification. Limits need the topological argument below, not an infinite application of syntactic cancellation. \(\square\)
+
+For graded vector spaces the operations include linear combinations and the differential, provided the types carry the correct grades. A code for an exact vector is not interchangeable with a finite approximation to that vector. If a real, complex or operator code is partial, the admissibility of every operation must be checked on its actual domain. The finite complex rational-component codec in Chapter 1 is an instance of the realized-carrier construction, not a finite encoding of all analytic complex numbers.
+
+\section{9.2 A convergence theorem with residual bounds}\label{a-convergence-theorem-with-residual-bounds}
+
+Fix a nonempty complete metric space \((X,d)\) and a reconstruction map \(T:X\to X\) such that \(d(Tx,Ty)\le qd(x,y)\) for a \textbf{declared} constant \(0\le q<1\). The mathematical point of this condition is contraction of the decoded states, not monotonic improvement of their hashes. Suppose the implemented iteration gives \(x_{k+1}\) with a certified error \(d(x_{k+1},Tx_k)\le\varepsilon_k\). The error could come from a finite tail bound, arithmetic enclosure, truncation, or an explicitly bounded approximate solver. A self-reported success bit is not such a certificate.
+
+\textbf{Proposition 9.2 (inexact recurrent reconstruction).} Under these hypotheses there is a unique \(x_*\) with \(Tx_*=x_*\). For any initial point and any finite step \(n\),
+
+\[d(x_n,x_*)\le q^n d(x_0,x_*)+\sum_{j=0}^{n-1}q^{n-1-j}\varepsilon_j.\tag{9.2}\]
+
+If \(\varepsilon_n\to0\) then \(x_n\to x_*\); if \(\varepsilon_n\le\varepsilon\) uniformly then \(\limsup d(x_n,x_*)\le\varepsilon/(1-q)\). Also every candidate \(y\) with a certified fixed-point residual \(d(y,Ty)\le\delta\) satisfies
+
+\[d(y,x_*)\le\frac{\delta}{1-q}.\tag{9.3}\]
+
+\emph{Proof.} For the exact sequence \(z_{k+1}=Tz_k\), consecutive distances are bounded by \(q^kd(z_1,z_0)\). For \(m>n\) the triangle inequality and geometric sum give \(d(z_n,z_m)\le q^nd(z_1,z_0)/(1-q)\). Completeness yields a limit \(x_*\). Lipschitz continuity gives \(Tx_*=x_*\). Any two fixed points have distance bounded by \(q\) times their distance, hence coincide. For the inexact sequence apply the triangle inequality and contraction to get \(d(x_{k+1},x_*)\le\varepsilon_k+q d(x_k,x_*)\). Induction gives (9.2). If the errors are bounded by \(\varepsilon\), the finite sum is at most \(\varepsilon(1-q^n)/(1-q)\). If the errors tend to zero, split the sum at a fixed \(J\): the finitely many early terms tend to zero, and the late terms are bounded by \(\sup_{j\ge J}\varepsilon_j/(1-q)\), which tends to zero with \(J\). Finally \(d(y,x_*)\le d(y,Ty)+d(Ty,Tx_*)\le\delta+q d(y,x_*)\), which proves (9.3). \(\square\)
+
+\textbf{Corollary.} An observable \(O\) with Lipschitz constant \(L_O\) on the same domain has output error at most \(L_O\) times the right side of (9.2) or (9.3). A discontinuous decision rule, including a sector switch at a threshold, needs additional separation from its discontinuity; the same estimate cannot be applied automatically.
+
+Under reversible encoding, define \(\widehat d(c,c')=d(Dc,Dc')\). This makes \(E\) an isometry onto the realized code carrier, so completeness and the bounds are transported exactly. If the practical code stores only intervals, a sound decoder must be set-valued or use an enclosure rather than pretending to be an exact inverse. The certificate must then include how enclosure widths and rounding contribute to \(\varepsilon_n\).
+
+A useful weaker statement does not assume a contraction: if a sequence in a complete metric space has \(d(x_{n+1},x_n)\le a_n\) with \(\sum a_n<\infty\), it converges and the tail error is bounded by \(\sum_{j\ge n}a_j\). This follows from the same triangle inequality and completeness. It does not show a fixed point, uniqueness, or physical correctness. The evidence remains conditional on an independent admissibility check and the preservation of the intended observable.
+
+\section{9.3 Quotient reconstruction for constraint complexes}\label{quotient-reconstruction-for-constraint-complexes}
+
+Let \(V^k\) be a graded Hilbert complex with bounded differentials \(Q_k:V^k\to V^{k+1}\) satisfying \(Q_{k+1}Q_k=0\). Assume the images used for the quotient are closed. Put \(Z^k=\ker Q_k\), \(B^k=\operatorname{im}Q_{k-1}\) and \(H^k=Z^k/B^k\). The quotient norm is the distance to the closed boundary subspace. In particular a sequence of exact states can only converge to an exact state in this norm under the closed-image hypothesis. Without it the quotient may be non-Hausdorff; finite matrix ranks cannot certify closed image in the continuum.
+
+Let a bounded idempotent \(P:V\to V\) and bounded degree-minus-one map \(h\) satisfy, on the declared complex,
+
+\[P^2=P,\quad QP=PQ=0,\quad I-P=Qh+hQ.\tag{9.4}\]
+
+\textbf{Proposition 9.3 (certified representative).} For a closed \(x\), \(Px\) is closed, \(x-Px=Qhx\) is exact, and \(P\) sends every exact state to the neutral vector. The map \([x]\mapsto Px\) is a linear isomorphism from cohomology to \(\operatorname{im}P\) in each grade. With the quotient norm it is bounded by \(\|P\|\) and its inverse has norm at most one.
+
+\emph{Proof.} For a cycle apply (9.4), using \(Qx=0\). If \(x\) changes by \(Qy\), its projected representative does not change because \(PQ=0\). If \(Px=0\), the same identity shows that \(x\) is exact. Every point of the image is closed and fixed by \(P\). These facts establish a well-defined bijection. For each boundary \(b\), \(Px=P(x-b)\) implies \(\|Px\|\le\|P\|\|x-b\|\); taking the infimum proves boundedness. The inverse maps a representative \(z\in\operatorname{im}P\) to its class, which has norm at most \(\|z\|\). \(\square\)
+
+For an approximate state \(x\) (not necessarily closed), the same identity yields \(x-Px-Qhx=hQx\) and the certificate
+
+\[\|x-Px-Qhx\|\le\|h\|\|Qx\|.\tag{9.5}\]
+
+This does not declare \(x\) physical; it supplies the error in a projected reconstruction and records the nonzero constraint residual. To recover an actual closed class one needs the projection and the hypotheses in (9.4). If a finite implementation uses maps with defects, those defects must be included: for \(D=I-P-Qh-hQ\) the corresponding bound is \(\|h\|\|Qx\|+\|D\|\|x\|\). Approximate nilpotency and approximate idempotence do not become exact by applying this bound.
+
+Physical BRST complexes can have indefinite kinematic pairings and unbounded operators. The Hilbert metric, closed ranges and bounded homotopy assumed here are additional analytic hypotheses; the theorem is not an automatic proof of the full continuum BRST reduction of all chapters. In the free string's regular lightcone sector positivity is supplied by the conventional physical quotient, not by replacing its kinematic ghost pairing with an arbitrary positive norm. The relation to Chapter 2's finite reduction is precise: a finite exact certificate implies (9.4) on that finite complex, while extending it to a completion requires uniform operator and domain control.
+
+\section{9.4 A worked exact recurrence and an adversarial example}\label{a-worked-exact-recurrence-and-an-adversarial-example}
+
+Consider the scalar reconstruction on the interval \([-1,1]\), with \(T(x)=x/3+1/3\), fixed point \(x_*=1/2\). Take \(x_0=0\) and the exact update \(x_{k+1}=T(x_k)\); then \(x_k=(1-3^{-k})/2\). The residual is \(|x_k-Tx_k|=3^{-k}/3\). Formula (9.3) gives precisely \(3^{-k}/2\), the actual error. This is a case where the certificate is sharp. With additive implementation error at most \(1/1000\) per update, the asymptotic error is at most \(3/2000\), regardless of the signs of those errors, if the iterates remain in the declared domain. For an implementation that might leave the interval, use the same map on the complete real line or enforce a justified admissibility operation.
+
+Contrast the map \(T(x)=-x\) on the real line. Its Lipschitz constant is one, it has a unique fixed point at zero, and an exact recurrent sequence starting at one alternates between one and minus one without convergence. Its per-step implementation error \(\varepsilon_k\) is zero; its fixed-point residual is \(|x_k-Tx_k|=2\) at every step. This counterexample shows why replay verification, even when exact, does not establish convergence without a contractive or other suitable analytic mechanism.
+
+For a field-theory witness a useful route is to combine a certified approximation of the physical map with an appropriate norm and a proved stability estimate. Chapter 8's compact lattice tail (8.15) is one explicit example of a certificate for an infinite sum, not a general contraction theorem for the physical path integral. No claim is made that all gravitational or string dynamics satisfy a contraction; reversible unitary dynamics ordinarily preserve distance rather than contracting it.
+
+\section{9.5 Proof-assistant interface and actual verification boundary}\label{proof-assistant-interface-and-actual-verification-boundary}
+
+The accompanying \texttt{formal/WitnessCore.lean} supplies a Lean 4 core with definitions of an encoded carrier, transported unary and binary maps, preservation of composition, quotient descent and a finite abstract formulation of cycle/boundary projection. It is deliberately kept independent of the external contract's software schema. The text of Propositions 9.1--9.3 is the mathematical argument; the Lean source covers selected algebraic statements from 9.1 and 9.3, not the analytic convergence theorem or the full worldsheet BRST complex. The Lean source is uncompiled and unverified; Lean, Lake and Mathlib are not available in the local build environment. Its toolchain must be validated separately. No theorem is described as machine-checked solely because Lean source exists.
+
+The Python verification scripts test finite exact instances of the codec, complex, charge lattice, duality and recurrent estimates, symbolic derivatives, and numerical modular transformations. The suite checks an explicit mathematical domain with rational radii and bounded integer charges, rather than asserting truth for all inputs from a passing loop. The analytic proofs establish the corresponding general statements subject to their assumptions. The environment record distinguishes exact rational and symbolic tests, high-precision numerical checks, and unexecuted formalization.
+
+\section{9.6 Unified working glossary and proposition guide}\label{unified-working-glossary-and-proposition-guide}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Symbol or role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Meaning and source
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(W,\mathfrak W\) & Physical witness core and typed envelope; Chapter 1 \\
+NC, EG, LV & Non-collapse, evidence gap and layered verification; §1.1.3 \\
+\(E,D\) & Encoding and inverse on realized carriers; §1.2, §9.1 \\
+\(\mathsf Z_X\) & Additive identity in carrier \(X\), not absence; §1.1.3 \\
+REF, VAC & Stationary grade and occupied vacuum, distinct roles \\
+\(Q,H(Q)\) & BRST differential and physical cohomology; Chapters 2--4, 6 \\
+\(P,h\) & Certified projection and contracting homotopy; §2.7, §9.3 \\
+\(\Gamma,\mathcal N\) & Integration chain and normalization witness; Chapter 5 \\
+GSO, NS, R & Projection and fermion spin sectors; Chapter 6 \\
+\(n,w,R,\alpha'\) & KK charge, winding, circle radius, string scale squared; Chapter 7 \\
+\(\rho,\phi_9,\varphi\) & Log radius, shifted dilaton, canonical radion; Chapter 8 \\
+B, S, D & Exact benchmark, proposed vacuum selection, proposed EFT dynamics \\
+\(\mu\) & Extra EFT mass parameter, not part of the exact SCFT \\
+\(\widetilde W,\mathcal E\) & Recurrent reconstruction and independent evidence, not physical fields \\
+\(q,\varepsilon_n\) & In §9.2 only: contraction factor and certified update error \\
+\end{longtable}
+
+The separate \texttt{INDEX.md} enumerates all numbered propositions and equation identifiers mechanically from the nine manuscripts. It is an editorial navigation aid, not an assertion that every statement is independently proved by a computer. The index uses the equation and proposition identifiers of this book.
+
+\subsection{9.6.1 Primitive evidence categories}\label{primitive-evidence-categories}
+
+The following are the operational meanings used in this book. Administrative statuses describe evidence handling, not new physical variables.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Category
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Meaning
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{zero} & Additive identity in a specified carrier. \\
+\texttt{absence} & Expected object or record not present. \\
+\texttt{unknown} & Claim or value not established. \\
+\texttt{invalid} & Fails a declared formation or admissibility condition. \\
+\texttt{empty} & A realized collection with no members. \\
+\texttt{null} & A carrier-specific degeneracy, such as zero norm; not necessarily the zero vector. \\
+\texttt{computational\_evidence} & Result of an identified computation, with its scope. \\
+\texttt{theorem} & Statement established by a proof under declared hypotheses. \\
+\texttt{conjectural} & Proposed but not established. \\
+\texttt{self\_trained} & Record produced by a self-training procedure; not independent evidence. \\
+\texttt{authoritative} & Accepted under a declared authority and scope; not automatically mathematical truth. \\
+\texttt{audit\_only} & Retained for inspection, not used as an active premise without justification. \\
+\texttt{active} & Currently used in a declared process. \\
+\texttt{observation} & Recorded measurement with protocol and uncertainty. \\
+\texttt{proof} & Derivation with specified premises and rules. \\
+\texttt{explanation} & Account of a result or mechanism; not necessarily a proof. \\
+\texttt{fact} & Established claim within a stated evidential scope. \\
+\texttt{policy\_approval} & Permission under a policy, not physical evidence. \\
+\texttt{human\_attestation} & Human assertion or confirmation with provenance. \\
+\texttt{synthetic\_witness} & Constructed example or record, distinguished from observed evidence. \\
+\texttt{activation\_witness} & Record of a declared activation event; not evidence of truth by itself. \\
+\end{longtable}
+
+\section{9.7 What a fundamental completion would still require}\label{what-a-fundamental-completion-would-still-require}
+
+The circle benchmark is a positive existence example in the standard Type II moduli family. The proposed effective law D has a fixed action, a locally stable radion direction with a massless shifted dilaton, a conditional measurable pole and a duality-even potential. It is not yet a consistent new perturbative string theory. In particular the extra potential is incompatible with leaving the entire supersymmetric flat-moduli family unmodified. A successful completion must specify the modified underlying background or worldsheet degrees of freedom and demonstrate the following linked results, rather than importing the benchmark proofs by analogy.
+
+First, derive the effective potential (or another specified potential with a distinguishable prediction) from a full action and state what replaces the unbroken supersymmetry. Demonstrate Weyl invariance, BRST nilpotency, physical positivity and level matching on that action; the linearized spacetime scalar pole alone cannot determine a BRST spectrum. Second, compute the changed vertex algebra, sewing and genus-one measure with all required additional sectors, checking that poles are physical and their residues satisfy Ward identities. Third, establish radiative stability and an appropriate low-energy limit with controlled errors; compactify the remaining dimensions and derive a specified matter/probe sector before comparing with existing experiments. Fourth, derive the duality and strong-coupling behavior of the \emph{modified} theory. Finally, if a replacement for the Born rule or an emergent gravity claim is intended, state its exact dynamics and probability rule, and show that the standard limit is recovered. Neither of these last claims follows from mathematical record reconstruction.
+
+A failure to find a completion is not a proof that none exists. A positive completion must not be asserted until its action and carrier are fixed and its tests passed; a general impossibility theorem would likewise require explicit assumptions and a proof. The distinction is the central application of NC, EG and LV to the research program itself. This book develops the program with one exact example, a separately testable effective hypothesis, continuum reconstruction theorems and an auditable implementation boundary. It does not close all of fundamental physics.
+
+\section{9.8 Computational verification summary}\label{computational-verification-summary}
+
+The included Python checks are finite conformance tests. Exact arithmetic and symbolic identities are distinguished from numerical sampling. They do not prove arbitrary continuum dynamics.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Suite
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Check scope
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Status
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Chapter 1 & Exact codec, certificate and 529 complex-component pairs; 11 malformed records rejected & PASS --- finite checks \\
+Chapter 2 & Worldline and finite BRST tests & PASS --- finite checks \\
+Chapter 3 & Finite oscillator and constraint tests; trial coefficients algebra only & PASS --- finite checks \\
+Chapter 4 & Ten CFT groups, including exact tail bound & PASS --- finite checks \\
+Chapter 5 & Nine amplitude and regulator groups & PASS --- finite checks \\
+Chapter 6 & Finite graded, GSO and modular checks & PASS --- finite checks \\
+Chapter 7 & Nine duality groups, including high-precision samples & PASS --- finite checks \\
+Chapter 8 & Charge lattice, cocycle, potential, modular and residue checks & PASS --- finite checks \\
+Chapter 9 & Exact recurrent paths and projection matrices & PASS --- finite checks \\
+Evidence interface and review regressions & Rational proof checker, invalid certificates, exact modular and lapse-coordinate tests & PASS --- finite checks \\
+Effective analytic fragment & Integral enclosures, altered records, collar and charge-gas identities & PASS --- finite checks of the stated formulas \\
+Typed wire and extensions & 236 numeric round trips; 57,364 exact operations; 1,125 integral enclosures; graded contraction, two-form, scalar cut and rate checks & PASS --- finite checks of the stated formulas \\
+Physical cuts and capstone & Zero-mode ranks, transverse projector, modular blocks, source balance and full amplitude record & PASS --- scoped exact and numerical checks \\
+Weyl consistency and resonance & Scalar anomaly algebra, compact normalization, first-pole residue, thermal moment and joint Hessian & PASS --- finite formula checks \\
+Composed string-rate witness & Exact graph replay, dependency and interval validation; partial absorptive spectrum and control-model checks & PASS --- scoped deterministic graph and formula checks \\
+Lean core & Selected algebraic definitions and typed grammar fragment in source & Uncompiled; not verified \\
+\end{longtable}
+
+The additional typed-wire and analytic/rate verifier checks exact record round-trips and rejection, rational-function enclosure fields, graded tensor contraction and the stated linearized, scalar-cut and kinetic identities. Its test results and scope accompany the book. The scripts and logs do not establish string-level completion. Chapter 10 has a complete continuum amplitude record, with explicit cut, zero-mode and modular tests. A separate suite checks the scalar Weyl-coefficient algebra, circle normalization, first-pole residue, thermal moment and competing-source Hessian; Chapter 11 adds a composed physical rate record and a partial absorptive operator; there are one hundred fifty-six Python suites in total. The algebraic no-ghost result applies to the regular relative critical carrier (Chapter 3), and the tensor retraction applies to the doubly relative closed complex (Chapter 4). Neither claim extends automatically to exceptional or semirelative cohomology; Section 10.2 derives these additional complexes for the specified flat bosonic carrier.
+
+\end{document}

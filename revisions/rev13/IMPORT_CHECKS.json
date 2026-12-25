@@ -1,0 +1,592 @@
+{
+  "revision": 13,
+  "source": "wst-rev13/pkg",
+  "files": [
+    {
+      "path": "revisions/rev13/manuscript/CHANGELOG.md",
+      "archive": "wst-rev13/pkg",
+      "member": "CHANGELOG.md",
+      "sha256": "edfb6c61c70a356774924873fb71ab1a7552beeb7c0049629c5f66c2d140d1c5"
+    },
+    {
+      "path": "revisions/rev13/manuscript/INDEX.md",
+      "archive": "wst-rev13/pkg",
+      "member": "INDEX.md",
+      "sha256": "3e407ee8de130fa2039299e465cfb5f64e1871b073019a4a3cb8c6836e8d62af"
+    },
+    {
+      "path": "revisions/rev13/manuscript/README.md",
+      "archive": "wst-rev13/pkg",
+      "member": "README.md",
+      "sha256": "0920be04e6d7a99025aafd9df737a34cecf4ae9bccd3e368407dd7e874fedef6"
+    },
+    {
+      "path": "revisions/rev13/manuscript/SHA256SUMS.txt",
+      "archive": "wst-rev13/pkg",
+      "member": "SHA256SUMS.txt",
+      "sha256": "900d2fcff52fff4ba9eb61b0d9ab0c90bb21c2f8071ddb9c3d7daa73a51a2758"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_1.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_1.md",
+      "sha256": "4a1d05db16e4cd1606e21564cb281518315590dea14527b6b2d0708c9ff65312"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_10.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_10.md",
+      "sha256": "edb70971a367e522ff06139276920021fa2f5ee21c453bdd260419f43a5196de"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_11.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_11.md",
+      "sha256": "a04c6f883854687917253f521f18194e5ddb2e0c673c9a8a985407cde4345de8"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_2.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_2.md",
+      "sha256": "de23c48b7859b4f21b3f0865723d667edc6138e37de358dd2c169eb73e8e939a"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_3.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_3.md",
+      "sha256": "0c088d11ba6ba5ba521c847b0afa7b2a3181ddbc96f0f33c5b57bd43839158a7"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_4.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_4.md",
+      "sha256": "595568940308bdd4cd4798976ffe11b65906c5a1aa2ca246d265846386b09f70"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_5.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_5.md",
+      "sha256": "76a4c291258ad426038b2a3e20bbba8b4d6f63f4699aff0e84cf8554e18d5754"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_6.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_6.md",
+      "sha256": "b321005a0d8d14cc94e075f142ef18bcaf1d4b5dc97b2f520a94bd8cc7ee4d9a"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_7.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_7.md",
+      "sha256": "bddd2e778410c485d38b5b11e1db794b96987ac3395f8cb36c3c212babdaf34c"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_8.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_8.md",
+      "sha256": "e000db4c964367a01dbe5a18243cdcd44801ed064d3429b9aefec2171b6b9fd3"
+    },
+    {
+      "path": "revisions/rev13/manuscript/Witness_State_Theory_Chapter_9.md",
+      "archive": "wst-rev13/pkg",
+      "member": "Witness_State_Theory_Chapter_9.md",
+      "sha256": "a1b9c3a1fb0133912fc001bfda97c5b8b4ea52e080e05db3c24793f3118380c1"
+    },
+    {
+      "path": "revisions/rev13/manuscript/formal/CompositionKernel.lean",
+      "archive": "wst-rev13/pkg",
+      "member": "formal/CompositionKernel.lean",
+      "sha256": "768a501c4dedf92398cdc2f960b90cda172fc4500bf51d1a0422c1d547aae510"
+    },
+    {
+      "path": "revisions/rev13/manuscript/formal/STATUS.md",
+      "archive": "wst-rev13/pkg",
+      "member": "formal/STATUS.md",
+      "sha256": "9841e1f9a6a42d11e2dffcee7a587f5484d73130bf37774666be6f93114f131f"
+    },
+    {
+      "path": "revisions/rev13/manuscript/formal/WireKernel.lean",
+      "archive": "wst-rev13/pkg",
+      "member": "formal/WireKernel.lean",
+      "sha256": "ceda8bb9531f5473d630b24c3d9f7227fbfe5666966a3d40c02d700d5e0778ff"
+    },
+    {
+      "path": "revisions/rev13/manuscript/formal/WitnessCore.lean",
+      "archive": "wst-rev13/pkg",
+      "member": "formal/WitnessCore.lean",
+      "sha256": "d7a1dc2dfdbb2bec7974271e0ffee0d6a97af8c6546fd1f4941f9d4894720c6a"
+    },
+    {
+      "path": "revisions/rev13/manuscript/formal/lean-toolchain",
+      "archive": "wst-rev13/pkg",
+      "member": "formal/lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+    },
+    {
+      "path": "revisions/rev13/manuscript/formal/lean_probe.log",
+      "archive": "wst-rev13/pkg",
+      "member": "formal/lean_probe.log",
+      "sha256": "2b04ad1c60037dd4f75892c7ee2c369023efc9a73a14190c56308e9cdefccb03"
+    },
+    {
+      "path": "revisions/rev13/manuscript/release_manifest.json",
+      "archive": "wst-rev13/pkg",
+      "member": "release_manifest.json",
+      "sha256": "4293ca3a526e39bfca1f005a0d886d64ff4afcb070004f7a36b3fb1249fd12df"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_1.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_1.tex",
+      "sha256": "1644e2f28fd02afd51c99350576e59e4b2f8817a35c07a4c28f9e35413f65bd4"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_10.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_10.tex",
+      "sha256": "42f253a9205cdcafd46b9e7c51255e881eacd956896f1689ceed7ab9255c6586"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_11.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_11.tex",
+      "sha256": "089914adcc2c54378cc68701fd066c6a450a92bbecf5b34fd02614d1a9cf983b"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_2.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_2.tex",
+      "sha256": "e708d94f05893b13af9bca4e6b29fba13e6a3736053172184d51f6a122b7c062"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_3.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_3.tex",
+      "sha256": "a04beea95734870ed605b6c5c24a40918dd8b4a27d543fffdc2123d59773ab8e"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_4.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_4.tex",
+      "sha256": "4512e3d9eb6beb18d601e6531467bfd4ceb8107e629de375da1c25a10f414a71"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_5.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_5.tex",
+      "sha256": "406e7cf5ed431d108e8cbe19b04b291c2b6a37dc1fbf3ba8e8fea697b99582b1"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_6.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_6.tex",
+      "sha256": "79cf428c463dc835dac53c0ab8536fc3e024ee3b4339049d78509a45ad66f0e9"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_7.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_7.tex",
+      "sha256": "a4359d7069ffce33d386a35ca343137570cfdaf259de00209b1c0ba6eb12bbaa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_8.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_8.tex",
+      "sha256": "42b4cbaee7ed70e6165aea65e7608c0a26150fa1afe9c1f4f82e44d074a5860b"
+    },
+    {
+      "path": "revisions/rev13/manuscript/typesetting/Witness_State_Theory_Chapter_9.tex",
+      "archive": "wst-rev13/pkg",
+      "member": "typesetting/Witness_State_Theory_Chapter_9.tex",
+      "sha256": "fb3f21da6deed3fb794fb8abd9c4970f16ea1722a298958a6f0c247c34310f0e"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/README.md",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/README.md",
+      "sha256": "c0c359ff9a122e63afb347d111b2a7c8151d7262cea7c649cd64063c44b6887a"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/amplitude_witness.json",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/amplitude_witness.json",
+      "sha256": "980833535d0eb4a87d2cb788d88a4b0b2b552c6598c53457a8d901abbd78d42e"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/composed_rate_witness.json",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/composed_rate_witness.json",
+      "sha256": "a7cc287494c50096536cb052f1ce542b86bce18f07071ab70a997ab51ddbf371"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/environment.txt",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/environment.txt",
+      "sha256": "87640585ea054cccbdc699c383ee3bb13f80ff0522e706c73d5f5a31312327ee"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_analytic_fragment.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_analytic_fragment.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_analytic_fragment.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_analytic_fragment.log",
+      "sha256": "c01393914325afab2a9a9282311bf4f223c67d8ced3b2ab1736eeacd01f59bd9"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_analytic_fragment.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_analytic_fragment.py",
+      "sha256": "baf6379e3e5b51a4940064bd425d73eee05f9c4c3f0e6b8788a9edd178e67a76"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_capstone.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_capstone.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_capstone.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_capstone.log",
+      "sha256": "f9c9b81fdc75593452c8e338ea4bad2791e52fc97f93a082c436ae1b2411f67b"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_capstone.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_capstone.py",
+      "sha256": "34493a076557241420de16626ba80daff8fc5f5cf430a0da7d4bca0b4c17d386"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter1.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter1.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter1.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter1.log",
+      "sha256": "a2db7a1a648030a62848bd63bf800626941df79cb23dc9a4b95e482814834ca1"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter1.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter1.py",
+      "sha256": "426872df89872372f2fc82a4eefafe2e7ec8fa081ad60f84269884648fe34af3"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter2.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter2.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter2.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter2.log",
+      "sha256": "7a7817215d5c41e3ec5b204e65fd475c24d2802b37e5fb7234d048bc65a364b3"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter2.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter2.py",
+      "sha256": "570f5222a98706e33ddd96116f63467a76bbc1e8853f74161a5e5f396f990c32"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter3.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter3.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter3.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter3.log",
+      "sha256": "a69c5bbfdb709c4981cfbcea8190b3ac8e44a5b5fb27b43b321e377933b21f84"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter3.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter3.py",
+      "sha256": "3ee20f38efe33fd0843343954e6fc485e43ae8e79f2c07917894012a63989744"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter4.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter4.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter4.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter4.log",
+      "sha256": "6ab2a15a030ce389745197b7bbf082dabe47432d8b8e74de3d58170f9057825a"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter4.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter4.py",
+      "sha256": "297b4bc2735c295701c882559201c94180311329f53fbd31a5324ac90ddf98d3"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter5.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter5.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter5.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter5.log",
+      "sha256": "4ee74c5c25e575b14ef5344692d4142a71cc6ef4489533f3d18fe951f2330d9f"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter5.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter5.py",
+      "sha256": "478a4e357977199c6b3091fe6ecb37542e3d7d37f967af8578bcb2f4a334dcc5"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter6.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter6.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter6.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter6.log",
+      "sha256": "dedf486fb71e42369c82361886d1d0757ae65d1bbc5aa47dd81c46afc0578460"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter6.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter6.py",
+      "sha256": "6e72736ee7dd79ae6152d8041c5ddfa3ec83085559ea38a35337a84d5ed76119"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter7.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter7.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter7.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter7.log",
+      "sha256": "ef43d5843ca6bb694cef4d7ce3021f48cab7c7902cda3e260e147ce6eede8c2f"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter7.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter7.py",
+      "sha256": "68d9bdc8f3d1225c34d78f9f74efa9cea919d4408c09e1f80206d3295685179d"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter8.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter8.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter8.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter8.log",
+      "sha256": "9a5a5543dab9af21b86a36d7a2363018e3d4ffd1cbbf01863e3ce94876f8197c"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter8.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter8.py",
+      "sha256": "698a70c367ba8506fa63ede87273ab437d6bff5edf8172b610d31bf97696b76c"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter9.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter9.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter9.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter9.log",
+      "sha256": "dd8dececf0c36d7d7afceb54d760569042dcbeaa47790a3ea196958951c63fe5"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_chapter9.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_chapter9.py",
+      "sha256": "ca2a652be9622b0e76dfb1a25e2408586d84e04dd3c7ef5c648f1ffa94b776f6"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_composed_witness.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_composed_witness.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_composed_witness.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_composed_witness.log",
+      "sha256": "7cf280573a8b6a2383e59871e281ad0d8d186c6f805f390838749553d6a3d19e"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_composed_witness.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_composed_witness.py",
+      "sha256": "2afc16eb044539b9c00f4b7bb9917823c6efd3a9ca569f3ab4a845e9ee4efa95"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_evidence_and_regressions.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_evidence_and_regressions.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_evidence_and_regressions.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_evidence_and_regressions.log",
+      "sha256": "04d727b374690b8a01c34b4e1087232d3b64bc65e8f332a8b51f3815d4c2398a"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_evidence_and_regressions.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_evidence_and_regressions.py",
+      "sha256": "ddbea5e4c836891fb9eef81ed60007161e3c4f6b5544445c6c1606ac4a969800"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_typed_wire_and_extensions.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_typed_wire_and_extensions.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_typed_wire_and_extensions.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_typed_wire_and_extensions.log",
+      "sha256": "6831ec127a671cd8431600d1411e51425092d24567fa28fa163e94345709fff0"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_typed_wire_and_extensions.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_typed_wire_and_extensions.py",
+      "sha256": "144d59403e12b21ecc8dc690e8d9581d6c2d802fe8b9ad1a95d9f6910365ca0b"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_weyl_resonance.exit",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_weyl_resonance.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_weyl_resonance.log",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_weyl_resonance.log",
+      "sha256": "6e9c21ea21a1b3af152c2d75fb4806da59ffac54158c20d44bfe7bf3381c95ff"
+    },
+    {
+      "path": "revisions/rev13/manuscript/verification/verify_weyl_resonance.py",
+      "archive": "wst-rev13/pkg",
+      "member": "verification/verify_weyl_resonance.py",
+      "sha256": "d3c6cb897f920a58f77e1a10205717c22dfa04adb8bd6f6d3c161517a4be76df"
+    }
+  ],
+  "chapter_manifest_checks": [
+    {
+      "file": "Witness_State_Theory_Chapter_1.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_1.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_2.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_2.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_3.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_3.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_4.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_4.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_5.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_5.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_6.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_6.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_7.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_7.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_8.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_8.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_9.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_9.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_10.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_10.pdf",
+      "status": "absent"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_11.md",
+      "status": "matches_manifest"
+    },
+    {
+      "file": "Witness_State_Theory_Chapter_11.pdf",
+      "status": "absent"
+    }
+  ],
+  "skipped": [
+    "verification/__pycache__/verify_capstone.cpython-312.pyc",
+    "verification/__pycache__/verify_typed_wire_and_extensions.cpython-312.pyc"
+  ]
+}
