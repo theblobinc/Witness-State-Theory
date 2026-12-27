@@ -12,7 +12,7 @@ from divisor_explicit_norm import equations
 def add_scaled(poly,other,k):
     return cc.pa(poly,cc.ps(other,cc.integer(k)))
 
-def run(w):
+def run(w,matrix_observer=None):
     def get(name): return json.loads((w/(name+'.json')).read_bytes())
     basis=get('translate-basis-certificate')
     pg=basis['groups'][0]
@@ -63,6 +63,7 @@ def run(w):
         if not np.array_equal(vz,word_action(v,word)):raise ValueError('orbit direct comparison')
         orbit.append(np.r_[vz[A@P6],plane_pair(z,plane,0)])
     full=np.vstack([base,orbit])
+    if matrix_observer is not None:matrix_observer(base,full)
     with tempfile.TemporaryDirectory(prefix='wst-explicit-span-') as d:
         exe=Path(d)/'rank'
         subprocess.run(['g++','-O3','-std=c++17',str(Path(__file__).with_name('fourfold_rank_replay.cpp')),'-o',str(exe)],check=True)

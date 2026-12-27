@@ -1,0 +1,23 @@
+{
+  "basis_relation_sha256": "bc0dcc1e9a481cf7709c3508890f13949b3c04ed6ddad8903bf155983bfff056",
+  "determinant": 1,
+  "gram_sha256": "3c9660f04d6f53b831fe32b4f608271ef90d3e2fd29b6522306ad3b8710f4001",
+  "max_abs_entry": 21,
+  "nonzero_entries": 91838,
+  "schema": "wst-hodge-pham-unimodular-pairing/v1",
+  "scope": "Exact pairing under classical Pham/Looijenga and plane period comparison; not a geometric Lean proof.",
+  "shape": [
+    2606,
+    2606
+  ],
+  "unit_determinant_replay": {
+    "exact_divisions": 31919165,
+    "max_residual_entry": 17302,
+    "max_unit_intermediate": 17302,
+    "residual_determinant": 1,
+    "residual_sha256": "8c1359f38852152b7df8a7a5dc0880afbb08f67a4266c6e4f2746696acab7ed2",
+    "residual_size": 458,
+    "unit_determinant_sign": 1,
+    "unit_pivots": 2148
+  }
+}
