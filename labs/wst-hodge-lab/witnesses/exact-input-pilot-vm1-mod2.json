@@ -1,0 +1,26 @@
+{
+  "schema": "wst-hodge-exact-input-pilot-readback/v1",
+  "host": "vm1",
+  "prime": 2,
+  "ordinal": 7,
+  "source": "ExactChunk0112.lean",
+  "source_sha256": "4bc03165bf6df44d40ac2b09bf1d642a45d5fdf8270ec96c1e4aaad6a6bfc2cb",
+  "olean_sha256": "18d1d08466877213e9c96a6320ce08f8c7a1a527b436856cb3c31634ab6fc590",
+  "rank_shard_receipt_sha256": "1837c3ca570acfdfe16c7553621d81f97a0e30502e55a46595ed0d4e40b97519",
+  "returncode": 0,
+  "seconds": 120.404,
+  "qualified": true,
+  "rows": 16,
+  "entries": 28032,
+  "axioms": {
+    "ExactChunk0112.packed_eq": [
+      "propext"
+    ],
+    "ExactChunk0112.checked": [
+      "propext"
+    ]
+  },
+  "receipt_path": "/tmp/wst-hodge-vm1-exact-pilot-2-112/receipt.json",
+  "readback_execution_id": "589947de5ce8410fbbfc4312c201d995",
+  "scope": "Second real-width exact signed input pilot; isolated legacy modulo-2 namespace. Not the combined namespaced endpoint."
+}

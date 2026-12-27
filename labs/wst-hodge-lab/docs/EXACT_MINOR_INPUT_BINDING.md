@@ -80,3 +80,10 @@ compiles the assemblies, rather than treating JSON or hashes as proof. It
 rejects duplicates, stale toolchains, inconsistent dependencies, tampered
 sources/artifacts and nonstandard axioms. Ten synthetic integrity tests pass;
 fleet integration of the standard runner remains to be exercised.
+
+
+## Combined-prime import contract
+
+The isolated prime families originally share `RowTraceData`, `RowChunkNNNN`, `RowTraceAssembly`, `ExactChunkNNNN` and `ExactMinorAssembly` names. Preserve modulo 3 unchanged, and run `src/namespace_minor_certificates.py` on the published generated rank/exact directories for modulo 2. The new `witnesses/prime2-namespace-map.json` records original and transformed source hashes for every module. Numeric literals and checks are unchanged, round-trip token renaming is exact, and old isolated proofs remain valid. Renamed artifacts need fresh compilation; the older rank and exact shard runners do not yet import the namespace map. `lean/drafts/HodgeSexticLiteralAssembly.lean` is the intended simultaneous arithmetic endpoint, conditional on geometric evaluations and annihilator. Its concrete imports have not been qualified.
+
+The second isolated signed pilot, modulo 2 ordinal 7, passed (120.404 s, two standard-only declarations), bringing the isolated exact input count to 2/220.

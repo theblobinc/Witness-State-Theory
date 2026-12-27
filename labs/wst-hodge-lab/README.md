@@ -91,3 +91,6 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 
 
 **Signed exact input certificates.** [Exact minor binding](docs/EXACT_MINOR_INPUT_BINDING.md) now includes deterministic literal signed input manifests for both 1752-square minors (6,139,008 entries compared in Python). The generic exact-row soundness module and one real-width modulo-3 input chunk are qualified; the other concrete bindings and full assemblies are not yet qualified; the rank trace manifests and qualified chunks are unchanged.
+
+
+**Combined-prime integration.** Both isolated signed-input pilots now qualify (56,064 entries). A reversible modulo-2 namespace map permits a future simultaneous two-prime Lean import; renamed sources require their own qualification receipts. The combined literal arithmetic endpoint and exact-residue kernel are drafts.
