@@ -1,0 +1,141 @@
+{
+  "degrees": [
+    {
+      "cone_entrywise_comparisons": 32768,
+      "cone_period_sha256": "0013157dd006336ae25484378bc46b27262f841f062008c29f7b436a5de1f214",
+      "degree": 8,
+      "linear_support": 127,
+      "nonlinear_orbit_support": 60,
+      "nonlinear_seed_support": [
+        [
+          2,
+          3,
+          7,
+          4
+        ],
+        [
+          2,
+          7,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          6,
+          4
+        ],
+        [
+          4,
+          6,
+          2,
+          4
+        ],
+        [
+          6,
+          1,
+          5,
+          4
+        ],
+        [
+          6,
+          5,
+          1,
+          4
+        ]
+      ],
+      "scope": "Explicit CI determinant and exact Gamma normalization; classical residue and integral Pham comparison as published inputs.",
+      "surface_max_abs_period": 1,
+      "surface_period_sha256": "65c5d54be8126766dfdbcc2b57c922f76ab2947c2ef338bc01b958328b4530e1",
+      "surface_rank": 175,
+      "union_support": 175
+    },
+    {
+      "cone_entrywise_comparisons": 59049,
+      "cone_period_sha256": "592c54b12fe416688d6e638f275044e4d076eb0813bd2babb4c61d5912e68550",
+      "degree": 9,
+      "linear_support": 168,
+      "nonlinear_orbit_support": 48,
+      "nonlinear_seed_support": [
+        [
+          1,
+          4,
+          7,
+          6
+        ],
+        [
+          1,
+          7,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          8,
+          3
+        ],
+        [
+          2,
+          8,
+          5,
+          3
+        ],
+        [
+          4,
+          1,
+          7,
+          6
+        ],
+        [
+          4,
+          7,
+          1,
+          6
+        ],
+        [
+          5,
+          2,
+          8,
+          3
+        ],
+        [
+          5,
+          8,
+          2,
+          3
+        ],
+        [
+          7,
+          1,
+          4,
+          6
+        ],
+        [
+          7,
+          4,
+          1,
+          6
+        ],
+        [
+          8,
+          2,
+          5,
+          3
+        ],
+        [
+          8,
+          5,
+          2,
+          3
+        ]
+      ],
+      "scope": "Explicit CI determinant and exact Gamma normalization; classical residue and integral Pham comparison as published inputs.",
+      "surface_max_abs_period": 1,
+      "surface_period_sha256": "b6f43b63dbb0db8869d55dff5bc4e18ab6fb775d9ccfb8aa0712bee68af2ca01",
+      "surface_rank": 216,
+      "union_support": 216
+    }
+  ],
+  "schema": "wst-hodge-higher-cone-comparison/v1"
+}

@@ -1,0 +1,480 @@
+{
+  "controls": [
+    {
+      "image_period_sha256": "d229638e20165506188e29ce4333fc27086a7321f1c28e32c354f3b1ebe392be",
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "d229638e20165506188e29ce4333fc27086a7321f1c28e32c354f3b1ebe392be",
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "69471e234c5af9f95bba8e71c19962287ed1bf8f2139002d836afe9bd21f70f0",
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "6d9c36a34452802feec6d90e80ce5451d2dcf49f000808cb1371f4281682947b",
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "69471e234c5af9f95bba8e71c19962287ed1bf8f2139002d836afe9bd21f70f0",
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "6d9c36a34452802feec6d90e80ce5451d2dcf49f000808cb1371f4281682947b",
+      "left": [
+        0,
+        1,
+        2
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "d229638e20165506188e29ce4333fc27086a7321f1c28e32c354f3b1ebe392be",
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "d229638e20165506188e29ce4333fc27086a7321f1c28e32c354f3b1ebe392be",
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "69471e234c5af9f95bba8e71c19962287ed1bf8f2139002d836afe9bd21f70f0",
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "6d9c36a34452802feec6d90e80ce5451d2dcf49f000808cb1371f4281682947b",
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "69471e234c5af9f95bba8e71c19962287ed1bf8f2139002d836afe9bd21f70f0",
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "6d9c36a34452802feec6d90e80ce5451d2dcf49f000808cb1371f4281682947b",
+      "left": [
+        0,
+        2,
+        1
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "8883fa7872df842b0b6e496af370d4ec9316248dea72ea127106080ac0ecc35f",
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "8883fa7872df842b0b6e496af370d4ec9316248dea72ea127106080ac0ecc35f",
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "f1aec815ac56c530f441b6cb3521670ec4388d6d82a0d079343eedb52a926052",
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "8fb286fda1eacbddd7b4c4ed13ae432bd36ad765b53067e3a7aecbe8b3f6b863",
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "f1aec815ac56c530f441b6cb3521670ec4388d6d82a0d079343eedb52a926052",
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "8fb286fda1eacbddd7b4c4ed13ae432bd36ad765b53067e3a7aecbe8b3f6b863",
+      "left": [
+        1,
+        0,
+        2
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "d0f16a541a7315a66682048b88475300e8e7c5f2c5c955a75327bf828492c286",
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "d0f16a541a7315a66682048b88475300e8e7c5f2c5c955a75327bf828492c286",
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "c6acf822b341e37803d34ee99f0c372afa7c6e1accd3b01d54e4e9fbccf527c4",
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "9110ea0b4a81881dcae815ce17140e7c17604324c62f59405dbdb3e5afda2468",
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "c6acf822b341e37803d34ee99f0c372afa7c6e1accd3b01d54e4e9fbccf527c4",
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "9110ea0b4a81881dcae815ce17140e7c17604324c62f59405dbdb3e5afda2468",
+      "left": [
+        1,
+        2,
+        0
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "8883fa7872df842b0b6e496af370d4ec9316248dea72ea127106080ac0ecc35f",
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "8883fa7872df842b0b6e496af370d4ec9316248dea72ea127106080ac0ecc35f",
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "f1aec815ac56c530f441b6cb3521670ec4388d6d82a0d079343eedb52a926052",
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "8fb286fda1eacbddd7b4c4ed13ae432bd36ad765b53067e3a7aecbe8b3f6b863",
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "f1aec815ac56c530f441b6cb3521670ec4388d6d82a0d079343eedb52a926052",
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "8fb286fda1eacbddd7b4c4ed13ae432bd36ad765b53067e3a7aecbe8b3f6b863",
+      "left": [
+        2,
+        0,
+        1
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "d0f16a541a7315a66682048b88475300e8e7c5f2c5c955a75327bf828492c286",
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "d0f16a541a7315a66682048b88475300e8e7c5f2c5c955a75327bf828492c286",
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "c6acf822b341e37803d34ee99f0c372afa7c6e1accd3b01d54e4e9fbccf527c4",
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "image_period_sha256": "9110ea0b4a81881dcae815ce17140e7c17604324c62f59405dbdb3e5afda2468",
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "image_period_sha256": "c6acf822b341e37803d34ee99f0c372afa7c6e1accd3b01d54e4e9fbccf527c4",
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "image_period_sha256": "9110ea0b4a81881dcae815ce17140e7c17604324c62f59405dbdb3e5afda2468",
+      "left": [
+        2,
+        1,
+        0
+      ],
+      "right": [
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "covered_reachable": 72,
+  "entrywise_comparisons": 1179648,
+  "fixed_split_reachable": 72,
+  "fixed_split_unreachable": 108,
+  "generic_geometric_degree": 4,
+  "orientation_factor": -1,
+  "schema": "wst-hodge-octic-residual-product-comparison/v1",
+  "scope": "Explicit geometric image control and block-equivariance; residual scalar comparison extends by multiplicity one, cone span handles integral differences at 2. Classical residue, Pham, Lefschetz, and Shioda-Katsura resolution/functoriality inputs only."
+}
