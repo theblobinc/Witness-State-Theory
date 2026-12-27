@@ -171,3 +171,8 @@ A new kernel-qualified finite signed-word proof checks all 80 face coefficients 
 - Pilot covers complete p2 block-zero 1×1 and block-one 2×2 F4 projected matrices plus four p3 block-zero entries. This is not 9 additional rank blocks. Prior projected rank **4/154**, original distinct 39/220, combined 32/220, exact-input 25/220 (700,800 signed entries) remain last verified. Full projected source binding, scalar-field/direct-sum/determinant bridge, actual Pham/residue comparison, UCT, global geometry, fundamental classes and Chow surjectivity remain open. General conjecture open.
 
 [Full signed replay and DFT proof](docs/INDEPENDENT_PRIMITIVE_AND_TAME_BINDING.md).
+
+
+### Tame-block development update (2026-12-27)
+
+[Ground-field direct-sum assembly](docs/TAME_GROUND_DIRECT_SUM.md): qualified conditional trace-dual, determinant and direct-sum algebra (three modules), all 6,132,002 ground-matrix probe entries replayed, and eight new representative projected-input proofs. The [current inventory](witnesses/lean-axiom-inventory.json) reconciles 54 recent shared modules / 361 declarations; generated rank/input shards are separate. Actual geometric binding and full kernel assembly remain open.

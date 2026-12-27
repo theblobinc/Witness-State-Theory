@@ -1,0 +1,84 @@
+{
+  "dependency_oleans": {
+    "HodgeTameLocalDFT.olean": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+    "HodgeTameProjectionPilot.olean": "47f72b2458733e6c7ab2f7d9f4b982bca0bb2e899b0413781f23a80fcc813197",
+    "HodgeTameTensorDFT.olean": "f3e1236a7877bfdfc8b611529720552d798cdb6b815f360dd0ce7503731b5fdd"
+  },
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "modules": {
+    "TameInputP2B002S0000.lean": {
+      "olean_sha256": "b64802545c600ca460a4e720a64ca26ffd2cf978d0218e981ab6d130e3f467e7",
+      "output": "'TameInputP2B002S0000.r0c0_checked' depends on axioms: [propext, Quot.sound]\n'TameInputP2B002S0000.r0c1_checked' depends on axioms: [propext, Quot.sound]\n'TameInputP2B002S0000.r1c0_checked' depends on axioms: [propext, Quot.sound]\n'TameInputP2B002S0000.r1c1_checked' depends on axioms: [propext, Quot.sound]\n",
+      "returncode": 0,
+      "seconds": 33.0432381760329,
+      "source_sha256": "b0b195622788528f1abc60113d3afe97f97c55fbadf102bea49fe3cb60eb01b3",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 4,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "TameInputP2B002S0000.r0c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "TameInputP2B002S0000.r0c1_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "TameInputP2B002S0000.r1c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "TameInputP2B002S0000.r1c1_checked": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "TameInputP2B003S0000.lean": {
+      "olean_sha256": "d62c6f4942a49f582368ccba4c08759cfaa8db348e92a269327b51f203d4ef6e",
+      "output": "'TameInputP2B003S0000.r0c0_checked' depends on axioms: [propext, Quot.sound]\n'TameInputP2B003S0000.r0c1_checked' depends on axioms: [propext, Quot.sound]\n'TameInputP2B003S0000.r1c1_checked' depends on axioms: [propext, Quot.sound]\n'TameInputP2B003S0000.r2c2_checked' depends on axioms: [propext, Quot.sound]\n",
+      "returncode": 0,
+      "seconds": 36.8082248470746,
+      "source_sha256": "2ce0b7bf50fb061513f4f0741bc857b0781eac670491167c4dbdb2dd41aa65ac",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 4,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "TameInputP2B003S0000.r0c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "TameInputP2B003S0000.r0c1_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "TameInputP2B003S0000.r1c1_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "TameInputP2B003S0000.r2c2_checked": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  },
+  "root": "/tmp/wst-hodge-dedup-input-jqlak0mc",
+  "receipt_sha256": "fa289d5fde14dae7ac8fb3e268dc97c1e61c0d54f4993279e476ec8121bbb082",
+  "receipt_readback_execution_id": "0485247d7cb84a198603c6202ac945e1",
+  "artifact_hash_readback": [
+    "TameInputP2B003S0000.lean 2ce0b7bf50fb061513f4f0741bc857b0781eac670491167c4dbdb2dd41aa65ac",
+    "TameInputP2B002S0000.lean b0b195622788528f1abc60113d3afe97f97c55fbadf102bea49fe3cb60eb01b3",
+    "HodgeTameProjectionPilot.olean 47f72b2458733e6c7ab2f7d9f4b982bca0bb2e899b0413781f23a80fcc813197",
+    "TameInputP2B002S0000.olean b64802545c600ca460a4e720a64ca26ffd2cf978d0218e981ab6d130e3f467e7",
+    "HodgeTameTensorDFT.olean f3e1236a7877bfdfc8b611529720552d798cdb6b815f360dd0ce7503731b5fdd",
+    "HodgeTameLocalDFT.olean c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+    "TameInputP2B003S0000.olean d62c6f4942a49f582368ccba4c08759cfaa8db348e92a269327b51f203d4ef6e"
+  ]
+}

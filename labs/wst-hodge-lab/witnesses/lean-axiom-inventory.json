@@ -1,13 +1,13 @@
 {
   "categories": {
-    "axiom_free": 33,
+    "axiom_free": 43,
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 277
+    "standard_only": 318
   },
-  "declaration_count": 310,
-  "module_count": 48,
+  "declaration_count": 361,
+  "module_count": 54,
   "modules": {
     "HodgeAffineOverlapOpens.lean": {
       "counts": {
@@ -251,6 +251,12 @@
       },
       "source_sha256": "ed3b0b46d30318f0ae1ad3250cf48807bc6591c5d0c44653065c128401faf11a"
     },
+    "HodgePlaneFiberCorrection.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "7c6b86335565cb8cd2d2c8c8dd1cf63215d993fb709b197c16f5b0c906269eb8"
+    },
     "HodgePrimeAnnihilatorArithmetic.lean": {
       "counts": {
         "standard_only": 4
@@ -287,11 +293,35 @@
       },
       "source_sha256": "f8d80a934b8ed11017dcf1fa558714ccdf7686e415b5a420db096d95300cf13d"
     },
+    "HodgeTameCanonicalCRT.lean": {
+      "counts": {
+        "standard_only": 10
+      },
+      "source_sha256": "dfc3b9a6064f39af14b60239efa5780349c69a88bd5c8d67908918f950d1e95c"
+    },
+    "HodgeTameCharacterCensus.lean": {
+      "counts": {
+        "axiom_free": 10
+      },
+      "source_sha256": "d5f110e36f3c87e6cdb53f65fe799e6f32b98df91cc975e14e0b6d36f0f73296"
+    },
+    "HodgeTameDirectSum.lean": {
+      "counts": {
+        "standard_only": 8
+      },
+      "source_sha256": "7c50f5808c623ec4a206f56d03cf1c86c890ccdcbe81c40994df7d5184ce6588"
+    },
     "HodgeTameLocalDFT.lean": {
       "counts": {
         "standard_only": 12
       },
       "source_sha256": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44"
+    },
+    "HodgeTamePackedAssembly.lean": {
+      "counts": {
+        "standard_only": 3
+      },
+      "source_sha256": "a9c576b26fff24eb68ea359fa925972a25195d797020e13dff8231b230df003c"
     },
     "HodgeTameProjectionPilot.lean": {
       "counts": {
@@ -305,6 +335,12 @@
         "standard_only": 19
       },
       "source_sha256": "089f54c2e3ec6939b1b63f162516b633da3b08943c821fd4a19a0c0a34ea855a"
+    },
+    "HodgeTameTraceDual.lean": {
+      "counts": {
+        "standard_only": 15
+      },
+      "source_sha256": "a8918e64a26b41e6542c0db2e1a6ef473763203cc2a87aa07c35a1b007a70d26"
     }
   },
   "receipt_sha256": {
@@ -312,6 +348,9 @@
     "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
     "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5",
     "lean-packed-list-qualification.json": "2c743c4baa99c01aa85a24cc0257e08c763154b920a0aa07b8c377481d9b01dd",
+    "lean-plane-fiber-correction-qualification.json": "94d86d59f934f18474096fcbc71698d5f339db6840934de0705686bd53bd0ab5",
+    "lean-tame-assembly-qualification.json": "2d219e6abd892218b2cd1c0451dce2bc5c2c18fb250605e1be5d27be0cdb2ef7",
+    "lean-tame-census-crt-qualification.json": "b88baf4d42a1500aa2e21e13d5d56715a7d19adbbd2ad894b7addc98aadd7772",
     "lean-tame-dft-qualification.json": "dd7e1cefa54e6f11686711b262f94f644b9992e445acc15d5084ff7f37c1a336"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",

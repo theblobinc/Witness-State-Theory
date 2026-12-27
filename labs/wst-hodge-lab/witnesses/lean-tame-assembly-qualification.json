@@ -1,0 +1,194 @@
+{
+  "schema": "wst-hodge-tame-assembly-qualification/v1",
+  "modules": {
+    "HodgeTameTraceDual.lean": {
+      "dependency_olean_sha256": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "olean_sha256": "9d951b05e6b16a2f7eab341706508da0015e8aa696095e8a5143c3389ae35e1a",
+      "output": "'HodgeTameTraceDual.trace_ground' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.trace_fixed' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.fixed_ground' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.trace_add' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.frob_mul' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.trace_expand' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.trace_ground_mul' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.dual_basis' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.trace_coordinate' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.multiplication_entry' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.dual_zero' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.dual_one' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.bit_reconstruct' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.coefficient_injective' depends on axioms: [propext, Quot.sound]\n'HodgeTameTraceDual.trace_character' depends on axioms: [propext, Quot.sound]\n",
+      "returncode": 0,
+      "root": "/tmp/wst-hodge-tame-trace-dual-ayha0rq8",
+      "seconds": 1.1468347499612719,
+      "source_sha256": "a8918e64a26b41e6542c0db2e1a6ef473763203cc2a87aa07c35a1b007a70d26",
+      "source": "HodgeTameTraceDual.lean",
+      "host": "tbi-production-4",
+      "qualified": true,
+      "receipt_sha256": "0d7d09e398ecc87ef8e8fbc7fb71ac4401c51cd30400f835848166c3fe65f280",
+      "receipt_readback_execution_id": "6198249aad254fd6ad362e94948abcac",
+      "artifact_readback_execution_id": "6198249aad254fd6ad362e94948abcac",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 15,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgeTameTraceDual.trace_ground": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.trace_fixed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.fixed_ground": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.trace_add": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.frob_mul": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.trace_expand": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.trace_ground_mul": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.dual_basis": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.trace_coordinate": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.multiplication_entry": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.dual_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.dual_one": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.bit_reconstruct": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.coefficient_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTraceDual.trace_character": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "HodgeTameDirectSum.lean": {
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "olean_sha256": "2bf2daad3fc1d37f6dadb097f27f8ef7d633fd0099ea725a156b4c94e74bc1a8",
+      "output": "'WST.Hodge.TameDirectSum.separated_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameDirectSum.separated_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameDirectSum.block_kernel_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameDirectSum.separated_of_determinants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameDirectSum.span_finrank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameDirectSum.translated_combination_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameDirectSum.ambient_correction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameDirectSum.ambient_independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "returncode": 0,
+      "root": "/tmp/wst-hodge-tame-direct-sum-ujyog_0g",
+      "seconds": 2.4308445699862204,
+      "source_sha256": "7c50f5808c623ec4a206f56d03cf1c86c890ccdcbe81c40994df7d5184ce6588",
+      "source": "HodgeTameDirectSum.lean",
+      "host": "vm1",
+      "qualified": true,
+      "receipt_sha256": "ae3d0fcd5fc05b1fa04c34f5851ec160c6b2f774dcb5f6f75855f10fdb1b7b15",
+      "receipt_readback_execution_id": "34a45c265cc848afa4ffa38ac22ae87f",
+      "artifact_readback_execution_id": "34a45c265cc848afa4ffa38ac22ae87f",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 8,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TameDirectSum.separated_coefficients": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameDirectSum.separated_linearIndependent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameDirectSum.block_kernel_of_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameDirectSum.separated_of_determinants": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameDirectSum.span_finrank_lower": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameDirectSum.translated_combination_mem": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameDirectSum.ambient_correction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameDirectSum.ambient_independent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "HodgeTamePackedAssembly.lean": {
+      "dependency_oleans": {
+        "HodgePackedZModBridge.olean": "f2264f3b4bc04acf9230b31fc1ab4cf68117333f4a3446125fde5bd510b4d0b6",
+        "HodgeTameDirectSum.olean": "2bf2daad3fc1d37f6dadb097f27f8ef7d633fd0099ea725a156b4c94e74bc1a8"
+      },
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "olean_sha256": "79ae7f2159553634bb3e7848fa376a315485d18568ee10d511887fcdcf12113a",
+      "output": "'WST.Hodge.TamePackedAssembly.checked_block_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TamePackedAssembly.checked_full_rank_with_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TamePackedAssembly.full_span_of_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "returncode": 0,
+      "root": "/tmp/wst-hodge-tame-packed-v2-lehldkao",
+      "seconds": 3.3839974169968627,
+      "source_sha256": "a9c576b26fff24eb68ea359fa925972a25195d797020e13dff8231b230df003c",
+      "source": "HodgeTamePackedAssembly.lean",
+      "host": "vm1",
+      "qualified": true,
+      "receipt_sha256": "1ba1e7693dfd9b7b5e0209dd8f1f5d3dbd58bb12e0c306a6a0a92004627a0688",
+      "receipt_readback_execution_id": "34bb2abd6f264dbf8f72a14f8d03d109",
+      "artifact_readback_execution_id": "34bb2abd6f264dbf8f72a14f8d03d109",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TamePackedAssembly.checked_block_rank": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TamePackedAssembly.checked_full_rank_with_ambient": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TamePackedAssembly.full_span_of_lower_bound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}

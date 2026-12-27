@@ -122,3 +122,8 @@ kernel passes.
 - Pilot covers complete p2 block-zero 1×1 and block-one 2×2 F4 projected matrices plus four p3 block-zero entries. This is not 9 additional rank blocks. Prior projected rank **4/154**, original distinct 39/220, combined 32/220, exact-input 25/220 (700,800 signed entries) remain last verified. Full projected source binding, scalar-field/direct-sum/determinant bridge, actual Pham/residue comparison, UCT, global geometry, fundamental classes and Chow surjectivity remain open. General conjecture open.
 
 [Full signed replay and DFT proof](INDEPENDENT_PRIMITIVE_AND_TAME_BINDING.md).
+
+
+## Qualified direct-sum endpoint follow-up
+
+See [TAME_GROUND_DIRECT_SUM.md](TAME_GROUND_DIRECT_SUM.md) for the exact ground-field trace-dual convention, full cross-block zero replay, qualified conditional packed direct-sum endpoint and source sharding. Concrete all-block assembly and genuine geometric binding remain open; 4/154 rank blocks are last verified.

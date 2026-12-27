@@ -81,3 +81,8 @@ The explicit continuous standard-simplex parametrization and commuting diagonal 
 - Pilot covers complete p2 block-zero 1×1 and block-one 2×2 F4 projected matrices plus four p3 block-zero entries. This is not 9 additional rank blocks. Prior projected rank **4/154**, original distinct 39/220, combined 32/220, exact-input 25/220 (700,800 signed entries) remain last verified. Full projected source binding, scalar-field/direct-sum/determinant bridge, actual Pham/residue comparison, UCT, global geometry, fundamental classes and Chow surjectivity remain open. General conjecture open.
 
 [Full signed replay and DFT proof](INDEPENDENT_PRIMITIVE_AND_TAME_BINDING.md).
+
+
+## Tame-block rank route update (2026-12-27)
+
+The [ground-field translate and packed direct-sum endpoint](TAME_GROUND_DIRECT_SUM.md) is now qualified at its explicit algebraic premises. It avoids extension-field rank lifting, using actual ground-linear translated vectors and block-separating probes; the independent computational check passes 6,132,002 entries. The [modular-lift adapter](TAME_MODULAR_LIFT_ENDPOINT.md) supplies the complementary saturation route. Remaining concrete proof obligations are input/alias equality, geometric action and projections, complete local rank receipts, actual integral Betti lattice and Chow cycle-class instantiation; none is discharged by the generic theorem alone.
