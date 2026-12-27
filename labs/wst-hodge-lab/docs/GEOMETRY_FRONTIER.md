@@ -24,7 +24,7 @@ For the packed replay, it suffices to show each valid pivot preserves the kernel
 
 ## Qualification discipline
 
-Use source-bound Lean receipts for each module and dependency, pinned Lean/Mathlib version, exact source hash, successful exit and per-declaration axiom audit. Report the historical native-decision dependency separately. Keep unqualified drafts out of totals. Current reported recent-batch totals: 22 modules, 174 declarations, 30 axiom-free. Full block/kernel qualification is outstanding.
+Use source-bound Lean receipts for each module and dependency, pinned Lean/Mathlib version, exact source hash, successful exit and per-declaration axiom audit. Report the historical native-decision dependency separately. Keep unqualified drafts out of totals. Current reported recent-batch totals: 23 modules, 179 declarations, 30 axiom-free. Full block/kernel qualification is outstanding.
 
 Independent mathematical review and literature attribution remain useful checks, not substitutes for this formal implementation. The current priority is the formal proof chain rather than additional sextic computational spanning evidence. See [proof obligations](proof-obligations.md), [Lean qualification](LEAN_QUALIFICATION.md) and [STATE.md](../STATE.md).
 
@@ -47,3 +47,7 @@ The source-bound Production-4 receipt qualifies the packed atom, list checker an
 ## Follow-up — general core arithmetic and distributed replay
 
 Qualified 3 additional modules / 17 declarations: actual list structure, per-coordinate mod-2/mod-3 addition/scaling, and modular dot-product linearity and nonzero pivot cancellation. Recent totals 22 modules / 174 declarations (30 axiom-free, 144 standard-only). Full natural-residue trace soundness is still a draft pending terminal qualification; Mathlib matrix bridge and full replay remain open. Range-sharded artifact assembly is implemented and tested. No geometry gate is discharged. See [core soundness and sharding](PACKED_CORE_SOUNDNESS.md).
+
+## General core nullspace soundness now qualified
+
+HodgePackedTraceModularSound compiled rc0, five general declarations. For any width, either prime, accepted row family and shared pivot trace, the actual packed modular nullspace equals coordinatewise zero modulo p on natural representatives. The qualified core proof is not a Mathlib determinant theorem or a proof that the input is geometric. Exact full-input regeneration succeeded on Production-4; mod2 data compiled, first chunk pending; mod3 data hit default heartbeat limit, retry runner adjusted. Full concrete checks and all geometric comparison gates remain open.

@@ -1,0 +1,36 @@
+{
+  "lazy_import_sha256": "221f3418ec657886f182daba8857bcd7e0dfd253d0f71dadbae31aaa45d86405",
+  "published_manifest_summary_match": true,
+  "root": "/tmp/wst-hodge-replay-source-hyix9zk_",
+  "scope": "Exact computational regeneration on isolated Production-4 checkout; no full chunk or determinant kernel qualification.",
+  "source_commit": "e8934127c77b8a823862606f5ec5f8a8759a276b",
+  "stages": [
+    {
+      "output": "{'explicit_mod2': (1752, 1, 1168864), 'explicit_mod3': (1752, 1, 1517463), 'precone_mod2': (1752, 1, 1168864), 'precone_mod3': (1707, 2, 1463420)}\n",
+      "rc": 0,
+      "seconds": 148.51,
+      "step": [
+        "src/rank_certificate_interpreter.py",
+        "witnesses"
+      ]
+    },
+    {
+      "output": "{'schema': 'wst-hodge-row-trace-lean/v1', 'prime': 2, 'n': 1752, 'rows_replayed': 1752, 'pivot_count': 1752, 'initial_sha256': 'e1c4cc331b3af8aeec02cfcbfa225aae1a87d23d565f2eebd719443189595f47', 'pivot_rows_sha256': '927fd16c2eb5cfe273d32a83da6aeb744ca754cf56bfc95da51703397e02bfcd', 'terminal_sha256': '096efacdd4575742ce96e4e2cbe53bf4993db28ee2411bd2606dd5a4019466b0', 'trace_source_sha256': '124043c2ad1d414184f085426e65b1e81290324f8bbf0994591fc1ae0ad431ae', 'assembly_sha256': 'b084573d9d4c782644aa186ad6863744760643c27778c511ca56ef77a673e2a0', 'endpoint_sha256': '8879efd40c1707672d9fb6e858692e4cb3eb4c7ed9e58c658e2298792349a983', 'generated_bytes': 1903773, 'scope': 'All row replays checked in Python. Lean sources generated but not compiled; standalone soundness, complete kernel replay and geometric source binding outstanding.'}\n",
+      "rc": 0,
+      "seconds": 6.29,
+      "step": [
+        "src/export_row_trace_lean.py",
+        "/tmp/wst-hodge-replay-source-hyix9zk_/minors/explicit_mod2.npy"
+      ]
+    },
+    {
+      "output": "{'schema': 'wst-hodge-row-trace-lean/v1', 'prime': 3, 'n': 1752, 'rows_replayed': 1752, 'pivot_count': 1752, 'initial_sha256': 'b5f86c425a505273e32c5326b61121ba9e8dfdcb9bb3756791ea9bd83f67e8f1', 'pivot_rows_sha256': 'ad68c1c5b7946c101539cbf4087db733deeb004149ff362ccac396928ad3a40d', 'terminal_sha256': '096efacdd4575742ce96e4e2cbe53bf4993db28ee2411bd2606dd5a4019466b0', 'trace_source_sha256': 'efe90f856d0e05ed6ea87f7c1b51d8709b1c411144525e2f77490c64973b418b', 'assembly_sha256': 'fbba38a8fb6fd3da26c6d5ced25b377a44b8b30e6ea47693386c2d75cd5274f9', 'endpoint_sha256': '543afc494687a5fbe8b0c391b5ac59c982e8be4c7b1d69b895f21aa58ecc1b01', 'generated_bytes': 3670503, 'scope': 'All row replays checked in Python. Lean sources generated but not compiled; standalone soundness, complete kernel replay and geometric source binding outstanding.'}\n",
+      "rc": 0,
+      "seconds": 14.29,
+      "step": [
+        "src/export_row_trace_lean.py",
+        "/tmp/wst-hodge-replay-source-hyix9zk_/minors/explicit_mod3.npy"
+      ]
+    }
+  ]
+}

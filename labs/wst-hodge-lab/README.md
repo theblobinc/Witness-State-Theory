@@ -15,7 +15,7 @@ The rational Hodge conjecture for the Fermat sextic fourfold is a known special 
 | Modular spanning | Exact full rank 1,752 at both primes 2 and 3 |
 | Constructive Fourier multiplier | 2,592 = 2^5 · 3^4, minimal for the coefficient ideals from the 125 selected representatives |
 | Explicit annihilator | 20,155,392 = 2^10 · 3^9, not asserted globally minimal |
-| Lean qualification | 22 modules / 174 audited declarations: 30 axiom-free, 144 standard-only, zero native_decide/sorryAx/nonstandard (recent batches) |
+| Lean qualification | 23 modules / 179 audited declarations: 30 axiom-free, 149 standard-only, zero native_decide/sorryAx/nonstandard (recent batches) |
 | Linear-plane vertical slice | 125 primitive independent classes from one orbit; 1,001 from all matchings by actual intersection theory (classical, no residue periods) |
 | Large kernel replay | 56 blocks prepared (28 per prime); pivot-to-determinant soundness draft written, compilation and input binding outstanding |
 | Full geometric Lean theorem | Conditional assembly draft; not qualified |
@@ -43,7 +43,7 @@ The [linear-plane vertical slice](docs/LINEAR_PLANE_VERTICAL_SLICE.md) proves a 
 
 - **Classical result:** the sextic integral spanning argument is a proof candidate conditional on the cited Pham/Betti and residue comparisons and the identification of genuine algebraic cycles. It is not a proof from Lean foundations.
 - **Formal result:** the endpoint involves genuine Chow groups, integral Betti cohomology and the cycle-class map, not arbitrary vector spaces satisfying supplied assumptions. The scheme gluing, cycle purity/multiplicities, residue correspondence, and packed kernel replay need formal integration.
-- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 22 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
+- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 23 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
 - **Analytic QCR:** special-function certificates do not establish algebraicity without a proved comparison to cycle classes.
 
 ## Layout and reproduction
@@ -84,3 +84,5 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 ### General core modular arithmetic and fleet sharding
 
 [General core soundness](docs/PACKED_CORE_SOUNDNESS.md) reports 17 new qualified structural and arithmetic declarations (including actual modular dot-product linearity and pivot cancellation), bringing recent totals to 22 modules / 174 declarations. The full core trace nullspace theorem is a draft pending terminal qualification; the Mathlib determinant and geometric endpoints remain open. The runner now supports disjoint chunk ranges and source-/artifact-bound receipt assembly.
+
+**General natural-residue soundness qualified.** The subsequent HodgePackedTraceModularSound receipt adds five general proofs, including checked zero kernel for every natural representative. Current totals 23 modules / 179 audited declarations (30 axiom-free, 149 standard-only). Exact full-input regeneration also succeeded on Production-4; concrete full-chunk and Mathlib determinant qualification still open.

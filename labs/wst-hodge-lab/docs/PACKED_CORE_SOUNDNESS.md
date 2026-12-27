@@ -82,3 +82,9 @@ compilation, not a complete set of computational or prefix witnesses.
 
 The runner and receipt-assembly functions have adversarial Python
 tests; full distributed Lean execution remains a separate gate.
+
+## Terminal qualification and actual fleet progress
+
+The corrected full HodgePackedTraceModularSound source now qualifies (6.816s), five declarations including checked_zero_kernel: accepted packed rows have exactly the zero modular nullspace for arbitrary-width natural-coordinate vectors, via actual pivot operations and arbitrary list trace induction. Source-bound inventory now 23 modules / 179 declarations, 30 axiom-free + 149 standard-only. No Mathlib required for this proof. The remaining matrix layer must connect natural representatives with ZMod p and obtain determinant nonvanishing; actual geometric residue/Betti comparisons remain open.
+
+Production-4 separately regenerated both exact minors and all literal chunks from source; complete generated manifests were checked against published manifests in the shard launcher. The first mod2 shared data successfully compiled in 23.673s, first chunk still pending at this entry. Mod3 shared data encountered default heartbeat limit (200000) in isDefEq, without reaching any chunk. The new runner sets -DmaxHeartbeats=0 for data elaboration only; subprocess timeouts remain bounded. Use a consistent runner commit per prime: preserve c0dae2ac for the active mod2 first-shard provenance if successful, and the updated runner for mod3. Do not merge different runner hashes; no successful concrete chunk yet observed. Regeneration receipt: [packed-row-regeneration-prod4.json](../witnesses/packed-row-regeneration-prod4.json).

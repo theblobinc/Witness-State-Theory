@@ -104,15 +104,19 @@ def run(lean,lab,generated,prime,work,project=None,jobs=1,timeout=180,limit=None
         if digest(dst)!=sha:raise ValueError("source copy mismatch")
         dep_hashes={x:digest((work/x).with_suffix(".olean")) for x in dependencies}
         begin=time.monotonic()
+        options=["-DmaxHeartbeats=0"] if source.name=="RowTraceData.lean" else []
         try:
-            r=subprocess.run([str(lean),"-o",str(dst.with_suffix(".olean")),str(dst)],cwd=work,env=env,capture_output=True,text=True,timeout=timeout)
+            # The shared full-width literal data can exceed the default elaboration
+            # heartbeat budget (observed at p=3). Keep source unchanged and
+            # bound the actual subprocess by wall-clock timeout.
+            r=subprocess.run([str(lean),*options,"-o",str(dst.with_suffix(".olean")),str(dst)],cwd=work,env=env,capture_output=True,text=True,timeout=timeout)
             rc=r.returncode;out=r.stdout+r.stderr
         except subprocess.TimeoutExpired as e:
             rc=124;out=str(e)
         a=audits(out)
         expected_count=len(re.findall(r"^\s*#print axioms\s+",dst.read_text(),re.M))
         clean=rc==0 and dst.with_suffix(".olean").is_file() and len(a)==expected_count and all(set(x)<=STANDARD for x in a.values()) and "sorryAx" not in out and "declaration uses 'sorry'" not in out
-        return {"source":source.name,"sha256":sha,"returncode":rc,"seconds":round(time.monotonic()-begin,3),"qualified":clean,"axioms":a,"expected_audits":expected_count,"output":out[-16000:],"olean_sha256":digest(dst.with_suffix(".olean")) if clean else None,"dependency_oleans":dep_hashes}
+        return {"source":source.name,"sha256":sha,"returncode":rc,"seconds":round(time.monotonic()-begin,3),"qualified":clean,"axioms":a,"expected_audits":expected_count,"output":out[-16000:],"olean_sha256":digest(dst.with_suffix(".olean")) if clean else None,"dependency_oleans":dep_hashes,"lean_options":options}
     def record(result):
         report["modules"][result["source"]]=result;checkpoint();return result["qualified"]
     if shards:
