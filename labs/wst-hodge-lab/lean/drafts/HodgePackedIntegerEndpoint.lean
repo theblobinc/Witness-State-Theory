@@ -10,20 +10,30 @@ open WST.Hodge.PackedAtom WST.Hodge.PackedRowTrace
 open WST.Hodge.PackedTraceModularSound WST.Hodge.PackedZModBridge
 open WST.Hodge.DeterminantAnnihilator WST.Hodge.PackedInputBinding
 
--- A literal exact-integer matrix check is sufficient for the input
--- comparison premise. This does not identify the matrix geometrically.
-theorem checked_integer_input_cast {n p : Nat}
+-- An entrywise exact remainder proof (including sharded literal input
+-- certificates) is sufficient. No need to recheck an entire matrix at once.
+theorem integer_input_cast_of_remainders {n p : Nat}
     (M : Matrix (Fin n) (Fin n) ℤ) (a : Family n)
-    (checked : integerMatrixCheck p (fun i j => M i j) a = true) :
+    (remainders : ∀ i j : Fin n, M i j % (p : Int) =
+      (coeff (a i) j.val : Int)) :
     ∀ i j, (M i j : ZMod p) = decoded a i j := by
   intro i j
-  have hr := integerMatrixCheck_sound (fun i j => M i j) a checked i j
+  have hr := remainders i j
   change (M i j : ZMod p) = (coeff (a i) j.val : ZMod p)
   calc
     _ = ((M i j % (p : ℤ) : ℤ) : ZMod p) := (ZMod.intCast_mod (M i j) p).symm
     _ = ((coeff (a i) j.val : ℤ) : ZMod p) :=
       congrArg (fun z : ℤ => (z : ZMod p)) hr
     _ = _ := by simp
+
+-- A literal exact-integer matrix check is one way of obtaining the
+-- remainder premise; it does not identify the matrix geometrically.
+theorem checked_integer_input_cast {n p : Nat}
+    (M : Matrix (Fin n) (Fin n) ℤ) (a : Family n)
+    (checked : integerMatrixCheck p (fun i j => M i j) a = true) :
+    ∀ i j, (M i j : ZMod p) = decoded a i j :=
+  integer_input_cast_of_remainders M a
+    (integerMatrixCheck_sound (fun i j => M i j) a checked)
 
 theorem integer_det_cast_ne_zero {n p : Nat} [Fact p.Prime]
     (hp : p=2 ∨ p=3) (trace : Trace n) (a : Family n)
@@ -92,6 +102,7 @@ theorem close_from_checked_minors {A : Type*} [AddCommGroup A] {n : Nat}
   have nz3 := integer_det_cast_ne_zero (p:=3) (Or.inr rfl) trace3 a3 check3 M3 input3
   exact close_from_casts L M2.det M3.det det2 det3 nz2 nz3 kill
 
+#print axioms integer_input_cast_of_remainders
 #print axioms checked_integer_input_cast
 #print axioms close_from_checked_minors
 #print axioms integer_det_cast_ne_zero

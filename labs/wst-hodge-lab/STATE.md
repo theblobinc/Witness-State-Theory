@@ -1282,3 +1282,11 @@ ues and the annihilator closure are unaffected. General mod-3 condition VERIFIED
 ### Fleet follow-up
 
 VM1 terminal regeneration readback recovered: `regenerated_manifest_match` for both prime inputs (rank interpreter 336.354 s, row exporters 10.909 s and 11.878 s). The targeted Mathlib cache preparation returned rc=1 after 213.671 s; only the source checkout is verified. The Mathlib bridge remains unqualified; diagnose the cache log before any retry. Coordination handoff reserves VM1 modulo-2 ordinals [7,11) and modulo-3 [5,9); both bounded shard requests were submitted, but no terminal qualification receipt has returned. Do not count them until verified. Other workers should use disjoint unreserved ranges.
+
+
+## Exact signed minor input binding — 2026-12-27
+
+- The exact 2293 × 2606 signed evaluation matrix matches the published Pham SHA-256. Both 1752-square selected minors now have separate deterministic compressed literal input manifests: **6,139,008 exact entries** in total, with every offset/bitplane entry decoded and compared in Python. Both packed input digests match the untouched rank trace manifests. Six new regression tests pass.
+- Added `HodgePackedExactRows` draft, 220 new generated input-binding chunk modules and two assemblies (generated files outside Git), `src/export_exact_minor_binding.py`, and [mathematical documentation](docs/EXACT_MINOR_INPUT_BINDING.md). The generic draft and concrete Lean checks are **unqualified** pending terminal receipts. The integer endpoint draft now accepts entrywise remainder proofs directly rather than requiring a monolithic matrix check. No additional qualified declaration counts are claimed.
+- VM1 Mathlib cache failure identified via readback `8fc05c6c16eb4c8ca75f32099cf4a659`: OS error 24, no file descriptors available. VM1 had over 307 GB of free space. Submitted bounded retry with process-local soft descriptor limit raised within existing hard limit and Rayon thread count 4; outcome unverified. No global host policy or service settings changed.
+- Current verified rank count remains 10/220 (160/3504 rows) pending fresh receipts; prior VM1 reservations remain intact. Exact integer **input** binding is distinct from the geometric identification of those inputs. Integral Betti/residue, global projective gluing, Chow, and the full geometric theorem remain open.
