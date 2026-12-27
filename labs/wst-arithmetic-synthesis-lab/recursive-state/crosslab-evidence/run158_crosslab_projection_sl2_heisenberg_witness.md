@@ -1,0 +1,6 @@
+# WCAS run158 - Projection sl2 vs Heisenberg typed witness verified exactly (2026-12-27)
+Provenance: WCAS run 158, 2026-12-27 1:38 PM America/Whitehorse; lab wst-arithmetic-synthesis-lab; source: DUO Projection lab record ([H,E] coefficient 2 vs 0 is the sole sl2@2 vs Heisenberg@2 witness).
+Mandate A rotation: Projection (after Hodge run 157). Blank targeted: B-PROJ-CE-SIG.
+EXACT VERIFICATION (exact integer matrix arithmetic): sl2 H=diag(1,-1), E=e12, F=e21: [H,E]=2E, [H,F]=-2F, [E,F]=H all verified entrywise. Heisenberg X=e12, Y=e23, Z=e13 (3x3): [X,Y]=Z, [X,Z]=0, [Y,Z]=0 all verified entrywise. Distinguishing typed component: [H,E] weight coefficient 2 (sl2, semisimple) vs 0 (Heisenberg analogue, nilpotent, central commutator).
+TYPED READING (METHOD): bracket-support-only matching sees both as matching (nonzero commutator onto a third element); the weight coefficient (2 vs 0) and commutator-image centrality MISMATCH - any coefficient-blind transport between sl2@2 and Heisenberg@2 is REFUTED. Transports must carry weight/centrality components.
+BLANK EFFECT: B-PROJ-CE-SIG sharpened - CE signature must include (weight coefficient, commutator-image centrality); coefficient-blind matching recorded as a refuted candidate. Full CE-table / r3-ladder signature match stays OPEN.
