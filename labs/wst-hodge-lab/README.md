@@ -15,9 +15,9 @@ The rational Hodge conjecture for the Fermat sextic fourfold is a known special 
 | Modular spanning | Exact full rank 1,752 at both primes 2 and 3 |
 | Constructive Fourier multiplier | 2,592 = 2^5 · 3^4, minimal for the coefficient ideals from the 125 selected representatives |
 | Explicit annihilator | 20,155,392 = 2^10 · 3^9, not asserted globally minimal |
-| Lean qualification | 27 modules / 190 audited declarations: 30 axiom-free, 160 standard-only, zero native_decide/sorryAx/nonstandard (latest verified recent batches) |
+| Lean qualification | 31 modules / 208 audited declarations: 30 axiom-free, 178 standard-only, zero native_decide/sorryAx/nonstandard (latest verified recent batches) |
 | Linear-plane vertical slice | 125 primitive independent classes from one orbit; 1,001 from all matchings by actual intersection theory (classical, no residue periods) |
-| Large kernel replay | At least 18/220 isolated full-size rank chunks terminal-qualified (11 mod 2, 7 mod 3; 288/3,504 rows), plus 2/220 signed-input pilots (56,064 entries). Generic soundness and integer binding qualify; combined-prime assembly requires fresh namespaced mod-2 qualification, and geometric binding and determinant bridge remain open. The 56-block path is retained as an alternative. |
+| Large kernel replay | 22/220 distinct isolated full-size rank chunks terminal-qualified, including 15/220 in the combined namespace; 8/220 compatible signed-input chunks (224,256 entries). Generic soundness, integer binding and abstract determinant-annihilator/prime closure qualify. Full concrete assembly, finite-field determinant bridge and geometric input binding remain open. The 56-block path is retained as an alternative. |
 | Full geometric Lean theorem | Conditional assembly draft; not qualified |
 
 The original discriminant-based argument and the newer constructive Fourier annihilator route are preserved as independent arithmetic approaches. The latter does not require the earlier discriminant or Gram determinant witness. No finite computation alone establishes the geometric interpretation or resolves the general conjecture.
@@ -43,7 +43,7 @@ The [linear-plane vertical slice](docs/LINEAR_PLANE_VERTICAL_SLICE.md) proves a 
 
 - **Classical result:** the sextic integral spanning argument is a proof candidate conditional on the cited Pham/Betti and residue comparisons and the identification of genuine algebraic cycles. It is not a proof from Lean foundations.
 - **Formal result:** the endpoint involves genuine Chow groups, integral Betti cohomology and the cycle-class map, not arbitrary vector spaces satisfying supplied assumptions. The scheme gluing, cycle purity/multiplicities, residue correspondence, and packed kernel replay need formal integration.
-- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 27 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
+- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 31 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
 - **Analytic QCR:** special-function certificates do not establish algebraicity without a proved comparison to cycle classes.
 
 ## Layout and reproduction
@@ -75,7 +75,7 @@ For the current integral method and blockwise Lean replay, follow [PRINCIPAL_IDE
 
 ### Compact row-local replay alternative
 
-[Row-local certificates and determinant annihilators](docs/ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) records an exact alternative replay of both full minors (3,504/3,504 rows; about 27.7× smaller generated source). A determinant/adjugate closure avoids constructing reduction kernels, conditional on genuine cycle evaluations, rational Hodge dimension and the Fourier annihilator. The atom, list checker and real-width pilots are qualified; general soundness and full replay remain unqualified; the prior 56-block path is preserved.
+[Row-local certificates and determinant annihilators](docs/ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) records an exact alternative replay of both full minors (3,504/3,504 rows; about 27.7× smaller generated source). A determinant/adjugate closure avoids constructing reduction kernels, conditional on genuine cycle evaluations, rational Hodge dimension and the Fourier annihilator. The atom, list checker, real-width pilots and general ordered-list soundness are qualified; full concrete replay and geometric binding remain open. The prior 56-block path is preserved.
 
 ### Current row-local qualification
 
@@ -87,7 +87,7 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 
 **General natural-residue soundness qualified.** The subsequent HodgePackedTraceModularSound receipt adds five general proofs, including checked zero kernel for every natural representative. Current totals 23 modules / 179 audited declarations (30 axiom-free, 149 standard-only). Exact full-input regeneration also succeeded on Production-4; concrete full-chunk and Mathlib determinant qualification still open.
 
-**Ordered row-list kernel now qualified.** Current recent-batch totals: 27 modules / 190 declarations, 30 axiom-free and 160 standard-only. At least 18 full-size rank chunks have terminal-qualified (11 modulo 2, 7 modulo 3). Generic signed-integer input binding is qualified; full geometric matrix binding is not. The complete list-to-natural-kernel theorem is qualified; its concrete full-minor assembly and direct Mathlib finite-field/integer determinant bridge remain outstanding. See [the direct bridge and exact obligations](docs/PACKED_ZMOD_BRIDGE.md). The new endpoint generator preserves the published row manifests.
+**Ordered row-list kernel qualification checkpoint (historical).** Then-reported recent-batch totals: 27 modules / 190 declarations, 30 axiom-free and 160 standard-only. At least 18 full-size rank chunks have terminal-qualified (11 modulo 2, 7 modulo 3). Generic signed-integer input binding is qualified; full geometric matrix binding is not. The complete list-to-natural-kernel theorem is qualified; its concrete full-minor assembly and direct Mathlib finite-field/integer determinant bridge remain outstanding. See [the direct bridge and exact obligations](docs/PACKED_ZMOD_BRIDGE.md). The new endpoint generator preserves the published row manifests.
 
 
 **Signed exact input certificates.** [Exact minor binding](docs/EXACT_MINOR_INPUT_BINDING.md) now includes deterministic literal signed input manifests for both 1752-square minors (6,139,008 entries compared in Python). The generic exact-row soundness module and one real-width signed-input chunk per prime are qualified (2/220, 56,064 literal entries). Other concrete bindings and full assemblies remain open. The original executed rank-trace receipts remain valid in isolation; fresh namespaced mod-2 qualification is required to combine both primes.
