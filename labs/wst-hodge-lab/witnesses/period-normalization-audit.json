@@ -1,0 +1,94 @@
+{
+  "character_count": 1751,
+  "gamma_exponents": [
+    {
+      "count": 1,
+      "cube_root_two_power": 0,
+      "sqrt3_power": 0
+    },
+    {
+      "count": 30,
+      "cube_root_two_power": 3,
+      "sqrt3_power": -1
+    },
+    {
+      "count": 30,
+      "cube_root_two_power": 3,
+      "sqrt3_power": 0
+    },
+    {
+      "count": 60,
+      "cube_root_two_power": 4,
+      "sqrt3_power": -1
+    },
+    {
+      "count": 60,
+      "cube_root_two_power": 5,
+      "sqrt3_power": -1
+    },
+    {
+      "count": 90,
+      "cube_root_two_power": 6,
+      "sqrt3_power": -2
+    },
+    {
+      "count": 360,
+      "cube_root_two_power": 6,
+      "sqrt3_power": -1
+    },
+    {
+      "count": 90,
+      "cube_root_two_power": 6,
+      "sqrt3_power": 0
+    },
+    {
+      "count": 120,
+      "cube_root_two_power": 7,
+      "sqrt3_power": -2
+    },
+    {
+      "count": 180,
+      "cube_root_two_power": 7,
+      "sqrt3_power": -1
+    },
+    {
+      "count": 135,
+      "cube_root_two_power": 8,
+      "sqrt3_power": -2
+    },
+    {
+      "count": 180,
+      "cube_root_two_power": 8,
+      "sqrt3_power": -1
+    },
+    {
+      "count": 20,
+      "cube_root_two_power": 9,
+      "sqrt3_power": -3
+    },
+    {
+      "count": 180,
+      "cube_root_two_power": 9,
+      "sqrt3_power": -2
+    },
+    {
+      "count": 180,
+      "cube_root_two_power": 9,
+      "sqrt3_power": -1
+    },
+    {
+      "count": 20,
+      "cube_root_two_power": 9,
+      "sqrt3_power": 0
+    },
+    {
+      "count": 15,
+      "cube_root_two_power": 10,
+      "sqrt3_power": -2
+    }
+  ],
+  "linear_period_entries": 7776,
+  "linear_period_match": true,
+  "schema": "wst-hodge-period-normalization/v1",
+  "scope": "Exact exponent reductions using classical Gamma reflection/duplication and actual CI residue formula, plus independent linear intersection control. Analytic identities cited, not Lean formalized."
+}

@@ -1,0 +1,31 @@
+{
+  "charts": [
+    {
+      "chart": 0,
+      "checked_generators": 8,
+      "checked_multiplier_terms": 43
+    },
+    {
+      "chart": 1,
+      "checked_generators": 8,
+      "checked_multiplier_terms": 22
+    },
+    {
+      "chart": 2,
+      "checked_generators": 8,
+      "checked_multiplier_terms": 43
+    },
+    {
+      "chart": 3,
+      "checked_generators": 8,
+      "checked_multiplier_terms": 44
+    }
+  ],
+  "cubic_not_multiple": true,
+  "method": "Independent SymPy Groebner reduction over Q, independent Jacobian reconstruction and finite-field polynomial products; no imports of original equation or certificate generator.",
+  "norm_identity": true,
+  "quadric_rank": 4,
+  "schema": "wst-hodge-explicit-equation-review/v1",
+  "scope": "Independent software review in same lab; external review and full Lean geometry remain outstanding.",
+  "specialization_prime": 109
+}

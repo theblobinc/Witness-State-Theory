@@ -167,3 +167,19 @@ The two existing drafts for integral subgroup closure and RR remain
 unqualified. RR/Lefschetz existence is no longer a prerequisite for
 constructing this explicit divisor, though geometric formalization
 remains part of the wider lab programme.
+
+## Follow-up: full evaluation rank bridge (2026-12-27)
+
+The new classical argument in EXPLICIT_INTEGRAL_SPANNING.md
+uses full integral evaluations, including the degree-one plane column,
+and verifies rank 1752 at both bad primes directly from the explicit
+cycles. The cited Pham and residue formulas give the classical bridge;
+full Lean geometry is not implied by the computational certificate.
+The proposed lean/drafts/HodgeEvaluationRankBridge.lean isolates the
+finite-dimensional mapped-rank lemma and reduction-kernel lifting.
+Production-4 host probes timed out in this run; no compile receipt
+exists for this new draft, which is not counted as qualified.
+The qualified batch counts remain 15 modules/141 declarations,
+29 axiom-free. No geometric Chow/Betti or global projective resolution
+theorem is claimed. The explicit complete-intersection cycle formula
+bypasses the need for projective bundle pushforward in this finite case.

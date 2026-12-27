@@ -1,0 +1,1107 @@
+{
+  "families": {
+    "aoki-diagonal": {
+      "degrees": [
+        2,
+        2,
+        3
+      ],
+      "division_axes": [
+        0,
+        3
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            3,
+            4,
+            5
+          ],
+          "support": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          -1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "aoki-shioda": {
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "division_axes": [
+        4,
+        0
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 1,
+          "support": [
+            4,
+            5
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    "aoki-weighted": {
+      "degrees": [
+        2,
+        2,
+        3
+      ],
+      "division_axes": [
+        0,
+        3
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            3,
+            4,
+            5
+          ],
+          "support": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "cubic-triple-linear": {
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "division_axes": [
+        3,
+        0
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 1,
+          "support": [
+            3,
+            4
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "cubic-triple-pair": {
+      "degrees": [
+        2,
+        2,
+        3
+      ],
+      "division_axes": [
+        0,
+        3
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            3,
+            4,
+            5
+          ],
+          "support": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "diagonal-weighted": {
+      "degrees": [
+        2,
+        2,
+        3
+      ],
+      "division_axes": [
+        0,
+        3
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            3,
+            4,
+            5
+          ],
+          "support": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "linear": {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "division_axes": [
+        0,
+        2
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 1,
+          "support": [
+            0,
+            1
+          ]
+        },
+        {
+          "degree": 1,
+          "support": [
+            2,
+            3
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "surface-aoki": {
+      "degrees": [
+        2,
+        3
+      ],
+      "division_axes": [
+        0
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    "surface-diagonal": {
+      "degrees": [
+        2,
+        3
+      ],
+      "division_axes": [
+        0
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    "surface-explicit": {
+      "degrees": [
+        2,
+        3
+      ],
+      "division_axes": [
+        1
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            -16,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          -1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    "surface-line": {
+      "degrees": [
+        1,
+        1
+      ],
+      "division_axes": [
+        0
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 1,
+          "support": [
+            0,
+            1
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "surface-weighted": {
+      "degrees": [
+        2,
+        3
+      ],
+      "division_axes": [
+        0
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    "type3": {
+      "degrees": [
+        2,
+        2,
+        3
+      ],
+      "division_axes": [
+        0,
+        3
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            3,
+            4,
+            5
+          ],
+          "support": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "weighted-linear": {
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "division_axes": [
+        4,
+        0
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 1,
+          "support": [
+            4,
+            5
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    "weighted-weighted": {
+      "degrees": [
+        2,
+        2,
+        3
+      ],
+      "division_axes": [
+        0,
+        3
+      ],
+      "irreducible_prefix": [
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "degree": 2,
+          "minor": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "nonzero_rank3_minor_indices": [
+            3,
+            4,
+            5
+          ],
+          "support": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "nonzero_remainder_term": {
+        "coefficient": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exponent": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "schema": "wst-hodge-complete-intersection-audit/v1",
+  "scope": "Exact factor identity, disjoint geometrically irreducible prefix, nonzero polynomial remainder. Classical domain/regular sequence and cone polynomial extension argument in accompanying note; not a scheme-level Lean theorem."
+}
