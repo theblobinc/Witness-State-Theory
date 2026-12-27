@@ -341,3 +341,11 @@ All 13 use only standard axioms; exact source and olean readbacks verified, rc0.
 ## Pham signed-word coefficient audit
 
 HodgePhamSignedWords.lean compiled rc0 in 13.386 s on Production-4, two declarations audited (propext only), exact source/olean hashes read back. 80 face coefficients and 480 norm coefficients checked by kernel decide; 44/265 (30 axiom-free, 235 standard-only). The three geometry drafts are not included; their corrected qualification was not observed.
+
+
+## 2026-12-27 — paired kernel replay and actual Betti geometry drafts
+
+- VM1 p2 paired [20,28) is terminal qualified; 22 modules including eight rank and eight exact-input chunks, source/olean/dependency hashes and standard-only audit verified. Receipt SHA-256 `31fd399685facf08b482ecbcdbabd73d5b6ab38f9a0931df231cd77ea0a569b6`; repeat readback `54e3c84b2fda4093a70b438d158fb3af`. [Readback](../witnesses/p2-namespaced-paired-20-28-readback.json).
+- Verified cumulative totals: **39/220 distinct rank, 32/220 combined namespace rank, 25/220 signed exact input, 700,800 signed entries**. The combined count overlaps the distinct count. The recent qualified shared-module inventory remains **44 modules / 265 declarations (30 axiom-free, 235 standard-only)**. No complete kernel assembly yet.
+- New drafts: actual integral singular cohomology as cocycles/coboundaries, with evaluation on cycles/boundaries; actual linear projective plane inclusion and induced singular homology map. Corrected diagonal action and continuous Pham simplex drafts retained. The latest VM1 attempts did not produce terminal receipts; no draft is counted as qualified. The ideal-sheaf cache request likewise remains unqualified.
+- The real geometric gaps remain: identify the Pham generators with the integral basis and their residue entries; UCT and comparison with the categorical homology object; construct orientation fundamental classes and Chow rational-equivalence invariance; global scheme/bundle/purity; instantiate signed matrix and Fourier profile with actual cycles. The linear plane inclusion alone does not define its fundamental class. The final geometric theorem remains outstanding and general Hodge remains open.

@@ -34,3 +34,11 @@ We have removed the previously separately supplied determinant, primitive-kernel
 ## New Pham route
 
 The explicit continuous standard-simplex parametrization and commuting diagonal action now have corrected Lean drafts. The finite 32-term signed-word face and norm certificate is kernel-qualified; classical actual boundary cancellation is derived in [PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md](PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md). Actual singular-chain proof, orientation/basis identification, residue comparison, and ideal-sheaf/global bundle/purity formalization remain. Current inventory 44/265. No unconditional theorem is claimed.
+
+
+## 2026-12-27 — paired kernel replay and actual Betti geometry drafts
+
+- VM1 p2 paired [20,28) is terminal qualified; 22 modules including eight rank and eight exact-input chunks, source/olean/dependency hashes and standard-only audit verified. Receipt SHA-256 `31fd399685facf08b482ecbcdbabd73d5b6ab38f9a0931df231cd77ea0a569b6`; repeat readback `54e3c84b2fda4093a70b438d158fb3af`. [Readback](../witnesses/p2-namespaced-paired-20-28-readback.json).
+- Verified cumulative totals: **39/220 distinct rank, 32/220 combined namespace rank, 25/220 signed exact input, 700,800 signed entries**. The combined count overlaps the distinct count. The recent qualified shared-module inventory remains **44 modules / 265 declarations (30 axiom-free, 235 standard-only)**. No complete kernel assembly yet.
+- New drafts: actual integral singular cohomology as cocycles/coboundaries, with evaluation on cycles/boundaries; actual linear projective plane inclusion and induced singular homology map. Corrected diagonal action and continuous Pham simplex drafts retained. The latest VM1 attempts did not produce terminal receipts; no draft is counted as qualified. The ideal-sheaf cache request likewise remains unqualified.
+- The real geometric gaps remain: identify the Pham generators with the integral basis and their residue entries; UCT and comparison with the categorical homology object; construct orientation fundamental classes and Chow rational-equivalence invariance; global scheme/bundle/purity; instantiate signed matrix and Fourier profile with actual cycles. The linear plane inclusion alone does not define its fundamental class. The final geometric theorem remains outstanding and general Hodge remains open.

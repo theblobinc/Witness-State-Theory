@@ -11,10 +11,10 @@
 | Axiom-free declarations | 30 |
 | Standard-axiom-only declarations | 235 |
 | Unexpected axioms / sorryAx / native_decide in this recent inventory | 0 |
-| Distinct isolated rank chunks | 31 / 220 |
-| Combined namespace rank chunks | 24 / 220 |
-| Signed exact-input chunks | 17 / 220 |
-| Kernel-verified signed entries | 476,544 |
+| Distinct isolated rank chunks | 39 / 220 |
+| Combined namespace rank chunks | 32 / 220 |
+| Signed exact-input chunks | 25 / 220 |
+| Kernel-verified signed entries | 700,800 |
 
 See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired shard receipt](../witnesses/p2-namespaced-paired-8-11.json), [Lean qualification](LEAN_QUALIFICATION.md) and [input binding](EXACT_MINOR_INPUT_BINDING.md). The distinct and combined rank metrics overlap; they must **not** be added. Historical RankData native_decide is separately disclosed and excluded from the recent audit inventory.
 
@@ -60,3 +60,11 @@ Four new modules / 13 standard-only declarations. The Fermat complex projective 
 ## Pham chain and scheme follow-up
 
 Qualified signed-word face and norm coefficients (80+480) in Production-4 Lean. Classical actual continuous simplex and alternating boundary calculation documented; actual singular chain identification and Pham presentation still open. Global reduced closed Proj scheme, diagonal action and actual standard-simplex drafts unqualified after VM1 timeouts. [20,28) paired p2 reserved/dispatched, observed 14 modules but not terminal; counts above unchanged. See [Pham chain and scheme](PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md).
+
+
+## 2026-12-27 — paired kernel replay and actual Betti geometry drafts
+
+- VM1 p2 paired [20,28) is terminal qualified; 22 modules including eight rank and eight exact-input chunks, source/olean/dependency hashes and standard-only audit verified. Receipt SHA-256 `31fd399685facf08b482ecbcdbabd73d5b6ab38f9a0931df231cd77ea0a569b6`; repeat readback `54e3c84b2fda4093a70b438d158fb3af`. [Readback](../witnesses/p2-namespaced-paired-20-28-readback.json).
+- Verified cumulative totals: **39/220 distinct rank, 32/220 combined namespace rank, 25/220 signed exact input, 700,800 signed entries**. The combined count overlaps the distinct count. The recent qualified shared-module inventory remains **44 modules / 265 declarations (30 axiom-free, 235 standard-only)**. No complete kernel assembly yet.
+- New drafts: actual integral singular cohomology as cocycles/coboundaries, with evaluation on cycles/boundaries; actual linear projective plane inclusion and induced singular homology map. Corrected diagonal action and continuous Pham simplex drafts retained. The latest VM1 attempts did not produce terminal receipts; no draft is counted as qualified. The ideal-sheaf cache request likewise remains unqualified.
+- The real geometric gaps remain: identify the Pham generators with the integral basis and their residue entries; UCT and comparison with the categorical homology object; construct orientation fundamental classes and Chow rational-equivalence invariance; global scheme/bundle/purity; instantiate signed matrix and Fourier profile with actual cycles. The linear plane inclusion alone does not define its fundamental class. The final geometric theorem remains outstanding and general Hodge remains open.

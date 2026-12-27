@@ -1,0 +1,33 @@
+{
+  "schema": "wst-hodge-paired-shard-readback/v1",
+  "host": "vm1",
+  "prime": 2,
+  "readback_execution_id": "7926396a0c8d4728a7f22cc858b981c3",
+  "receipt_hash_recheck_execution_id": "54e3c84b2fda4093a70b438d158fb3af",
+  "map_sha256": "224ab3356f7de7b09ccf6689333136eaf034f285c3b7669532757e32264fc477",
+  "checks": [
+    "qualified_shard true",
+    "returncode 0",
+    "source and olean hashes matched",
+    "dependency olean hashes matched",
+    "standard-only axiom audits",
+    "16 chunk source hashes matched published namespace map"
+  ],
+  "ranges": [
+    {
+      "range": [
+        20,
+        28
+      ],
+      "receipt": "/tmp/wst-hodge-p2-ns-20-28/receipt.json",
+      "receipt_sha256": "31fd399685facf08b482ecbcdbabd73d5b6ab38f9a0931df231cd77ea0a569b6",
+      "module_count": 22,
+      "rank": 8,
+      "exact": 8
+    }
+  ],
+  "additional_rank": 8,
+  "additional_exact": 8,
+  "additional_signed_entries": 224256,
+  "scope": "Terminal paired shard; not full input or rank assembly. Counts are deduplicated."
+}
