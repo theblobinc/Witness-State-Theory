@@ -1,0 +1,24 @@
+{
+  "expression_sha256": "3cd06947238ea70bc954c1568bae7eb67b15979cbb7cf94803ec8ed7b4b7affc",
+  "negations": 275,
+  "relation_sha256": "632baa6c4acb200816c23f4dfd79b0c216b8d651e1e98c0c3271dd22249f9f57",
+  "row_additions": 23077,
+  "schema": "wst-hodge-integer-row-interpreter/v1",
+  "scope": "Exact replay of recorded integral operations; Hodge-Riemann and Pham identification classical.",
+  "signature": {
+    "determinant_sign": 1,
+    "full_betti_rank": 2606,
+    "negative": 852,
+    "positive": 1754,
+    "primitive_hodge_numbers": [
+      1,
+      426,
+      1751,
+      426,
+      1
+    ]
+  },
+  "swaps": 495,
+  "terminal_sha256": "bc0dcc1e9a481cf7709c3508890f13949b3c04ed6ddad8903bf155983bfff056",
+  "unit_pivots": 520
+}
