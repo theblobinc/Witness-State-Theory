@@ -156,3 +156,45 @@ Math. Univ. Sancti Pauli 59 (2010), 65–75; Schütt, Shioda and van Luijk,
 *Lines on Fermat surfaces*, J. Number Theory 130 (2010),
 https://doi.org/10.1016/j.jnt.2010.01.008 (rational vs integral generation
 context; the coprime-to-6 result does not apply directly to sextics).
+
+## 5. Non-diagonal quadric screen and entire binomial family exclusion
+
+The extended F13 screen enumerates the union of all projective
+quadrics with at most three nonzero monomials, all quadrics with
+coefficients in {0,1,-1} up to scalar, and all diagonal quadrics.
+The two binary-cubic restriction equations are implemented in
+src/divisor_quadric_fast.cpp with exact modular row reduction;
+src/divisor_nondiagonal_screen.py independently replays all surviving
+ranks using the existing Python checker. No C++ binary is published.
+
+For each sign the 48,494 canonical quadrics give the same distribution:
+1,135 containing a designated line (deferred); 44,807 rank 16;
+2,552 rank at most 15. Among survivors there are four rank-one,
+2,542 rank-two, zero rank-three, and six rank-four quadrics.
+The rank-at-least-three candidates and SHA-256 of the full ordered
+survivor list are recorded in the compact JSON witness. The rank-four
+candidates all have the shape x1*x2 + k*x0*x3 with k^6=-1 in F13.
+
+There is a characteristic-zero argument excluding the **entire
+nonzero-k binomial family**, not just these finite field residues.
+Parametrize the smooth quadric by
+x0=ac, x1=ad, x2=bc, x3=-k^(-1)bd. Restricting F gives
+
+    (a^6+b^6)c^6 + (a^6+k^(-6)b^6)d^6.
+
+If k^6=1 this factors as the product of a^6+b^6 and c^6+d^6;
+all components are known Fermat lines. No integral sum of these
+components can realize the nonzero order-three divisor coset.
+If k^6 != 1, over C(a/b) the polynomial in c/d has the form
+T^6 + (a^6+k^(-6)b^6)/(a^6+b^6). At a simple zero of the
+numerator the denominator is a unit, so Eisenstein over the
+corresponding discrete valuation ring proves irreducibility.
+There is no vertical fibre component (the two coefficients have no
+common zero). The (6,6) curve is irreducible, of projective degree 12,
+so cannot contain an effective degree-six curve. This rules out the
+full indicated binomial family in characteristic zero.
+
+Rank-one/two quadrics and deferred candidates are not resolved by this
+argument; general non-diagonal characteristic-zero quadrics, non-CI
+curves and the bounded Hilbert-scheme construction remain open.
+No explicit new divisor equation is claimed.

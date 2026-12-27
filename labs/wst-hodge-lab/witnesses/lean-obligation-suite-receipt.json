@@ -1,5 +1,46 @@
 {
   "modules": {
+    "HodgeBlowupPairing.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.BlowupPairing.degree_six_curve_square": [],
+          "WST.Hodge.BlowupPairing.divisor_square": [],
+          "WST.Hodge.BlowupPairing.full_pairing": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.BlowupPairing.linear_twist_rr": [
+            "propext"
+          ],
+          "WST.Hodge.BlowupPairing.primitive_pairing": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.BlowupPairing.reduced_curve_rr": [],
+          "WST.Hodge.BlowupPairing.sextic_rr": [
+            "propext"
+          ]
+        },
+        "expected_count": 7,
+        "missing": [],
+        "passed": true,
+        "printed_count": 7,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "local chart polynomial or conditional blow-up intersection/RR algebra, not full scheme resolution or comparison theorem",
+      "seconds": 3.009,
+      "source": "HodgeBlowupPairing.lean",
+      "source_sha256": "6bb2fa17c5a78735fabcffbad551b5bd617003dd220424b3d121df0bb81aec12",
+      "stderr": "",
+      "stdout": "'WST.Hodge.BlowupPairing.full_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.BlowupPairing.primitive_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.BlowupPairing.divisor_square' does not depend on any axioms\n'WST.Hodge.BlowupPairing.degree_six_curve_square' does not depend on any axioms\n'WST.Hodge.BlowupPairing.sextic_rr' depends on axioms: [propext]\n'WST.Hodge.BlowupPairing.reduced_curve_rr' does not depend on any axioms\n'WST.Hodge.BlowupPairing.linear_twist_rr' depends on axioms: [propext]\n"
+    },
     "HodgeConeAffineScheme.lean": {
       "axiom_audit": {
         "axioms": {
@@ -100,6 +141,42 @@
       "stderr": "",
       "stdout": "/tmp/wst-lean-affine-igiyemio/HodgeConePairing.lean:24:6: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/tmp/wst-lean-affine-igiyemio/HodgeConePairing.lean:24:10: warning: Unused tactic linter: `ring` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/tmp/wst-lean-affine-igiyemio/HodgeConePairing.lean:24:10: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'WST.Hodge.ConePairing.repeated_negative_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ConePairing.sextic_norm' does not depend on any axioms\n"
     },
+    "HodgeConePeriodTransfer.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.ConePeriodTransfer.index_bound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ConePeriodTransfer.sum_mul": [
+            "propext"
+          ],
+          "WST.Hodge.ConePeriodTransfer.transfer_add": [
+            "propext"
+          ],
+          "WST.Hodge.ConePeriodTransfer.transfer_compact_relation": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 4,
+        "missing": [],
+        "passed": true,
+        "printed_count": 4,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "abstract arithmetic implication; geometric prerequisites separate",
+      "seconds": 2.254,
+      "source": "HodgeConePeriodTransfer.lean",
+      "source_sha256": "db30c43c88cafa6871cf2ab42cfe13ed4208e65dd6b28c311bca77ec524bc307",
+      "stderr": "",
+      "stdout": "'WST.Hodge.ConePeriodTransfer.index_bound' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ConePeriodTransfer.transfer_add' depends on axioms: [propext]\n'WST.Hodge.ConePeriodTransfer.sum_mul' depends on axioms: [propext]\n'WST.Hodge.ConePeriodTransfer.transfer_compact_relation' depends on axioms: [propext, Quot.sound]\n"
+    },
     "HodgeModularRank.lean": {
       "axiom_audit": {
         "axioms": {
@@ -195,6 +272,51 @@
       "stderr": "",
       "stdout": "'WST.Hodge.MonicTower.step_monic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.stepBasis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.step_free' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.step_nonzero_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.seed_ranks' does not depend on any axioms\n'WST.Hodge.MonicTower.cubic_normalization' depends on axioms: [propext, Quot.sound]\n"
     },
+    "HodgeProjectiveConeCharts.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.ProjectiveConeCharts.chart_strict_transform": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ProjectiveConeCharts.homogeneous_surface": [
+            "propext"
+          ],
+          "WST.Hodge.ProjectiveConeCharts.local_fermat_chart": [
+            "propext"
+          ],
+          "WST.Hodge.ProjectiveConeCharts.overlap_cocycle": [
+            "propext"
+          ],
+          "WST.Hodge.ProjectiveConeCharts.overlap_coordinate": [
+            "propext"
+          ],
+          "WST.Hodge.ProjectiveConeCharts.transverse_coordinate": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ProjectiveConeCharts.vertex_expansion": [
+            "propext"
+          ]
+        },
+        "expected_count": 7,
+        "missing": [],
+        "passed": true,
+        "printed_count": 7,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "local chart polynomial or conditional blow-up intersection/RR algebra, not full scheme resolution or comparison theorem",
+      "seconds": 3.093,
+      "source": "HodgeProjectiveConeCharts.lean",
+      "source_sha256": "e3ce458be5bc910ecbc5b73837900a318b1ca0034334b50a1b6bd29c5bfbd818",
+      "stderr": "",
+      "stdout": "/tmp/wst-lean-projective-vzqg57m2/HodgeProjectiveConeCharts.lean:53:42: warning: Variable name `w` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _w\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'WST.Hodge.ProjectiveConeCharts.vertex_expansion' depends on axioms: [propext]\n'WST.Hodge.ProjectiveConeCharts.homogeneous_surface' depends on axioms: [propext]\n'WST.Hodge.ProjectiveConeCharts.local_fermat_chart' depends on axioms: [propext]\n'WST.Hodge.ProjectiveConeCharts.transverse_coordinate' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ProjectiveConeCharts.chart_strict_transform' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ProjectiveConeCharts.overlap_coordinate' depends on axioms: [propext]\n'WST.Hodge.ProjectiveConeCharts.overlap_cocycle' depends on axioms: [propext]\n"
+    },
     "HodgeRationalFourier.lean": {
       "axiom_audit": {
         "axioms": {
@@ -219,6 +341,71 @@
       "source_sha256": "b79e6a250776068ed994b128bb4398df26cb05f02f2b8357ab766f595889efc8",
       "stderr": "",
       "stdout": "'WST.Hodge.RationalFourier.root_table_mul' does not depend on any axioms\n'WST.Hodge.RationalFourier.trace_rational' does not depend on any axioms\n'WST.Hodge.RationalFourier.finite_orthogonality' does not depend on any axioms\n"
+    },
+    "HodgeRegularSequenceBridge.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.RegularSequenceBridge.monic_faithful": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.RegularSequenceBridge.monic_finite": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.RegularSequenceBridge.triple_regular": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 3,
+        "missing": [],
+        "passed": true,
+        "printed_count": 3,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "actual regular-sequence constructor and monic finite/faithful step; geometric identification and CM/Proj purity open",
+      "seconds": 3.802,
+      "source": "HodgeRegularSequenceBridge.lean",
+      "source_sha256": "faa7e7c730772367f6a91ecf42a47458475d598a4923335029a52eb3389bd630",
+      "stderr": "",
+      "stdout": "'WST.Hodge.RegularSequenceBridge.triple_regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RegularSequenceBridge.monic_finite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RegularSequenceBridge.monic_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HodgeSaturationClosure.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.SaturationClosure.surj_pow_nsmul": [
+            "propext"
+          ],
+          "WST.Hodge.SaturationClosure.two_prime_quotient_trivial": [
+            "propext"
+          ]
+        },
+        "expected_count": 2,
+        "missing": [],
+        "passed": true,
+        "printed_count": 2,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "abstract arithmetic implication; geometric prerequisites separate",
+      "seconds": 2.543,
+      "source": "HodgeSaturationClosure.lean",
+      "source_sha256": "f8d80a934b8ed11017dcf1fa558714ccdf7686e415b5a420db096d95300cf13d",
+      "stderr": "",
+      "stdout": "'WST.Hodge.SaturationClosure.surj_pow_nsmul' depends on axioms: [propext]\n'WST.Hodge.SaturationClosure.two_prime_quotient_trivial' depends on axioms: [propext]\n"
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1"

@@ -94,3 +94,26 @@ python src/qualify_lean.py lean/HodgeConeAffineScheme.lean \
 
 The general Hodge conjecture remains open. The small degree-6/genus-4
 explicit divisor equation target is unchanged.
+
+## Follow-up: global cone charts and integral closure (2026-12-27)
+
+| Source | Declarations | Seconds | Kernel-checked scope |
+| --- | ---: | ---: | --- |
+| HodgeProjectiveConeCharts.lean | 7 | 3.093 | Homogeneous chart equations, transverse unit factorization, overlap and cocycle equations |
+| HodgeBlowupPairing.lean | 7 | 3.009 | Conditional blow-up pairing arithmetic, primitive correction and norm |
+| HodgeRegularSequenceBridge.lean | 3 | 3.802 | Mathlib IsRegular construction under successive quotient hypotheses; finite and faithful positive monic extension |
+| HodgeSaturationClosure.lean | 2 | 2.543 | Abstract primary quotient closure from coprime-support exponent and surjective prime multiplications |
+| HodgeConePeriodTransfer.lean | 4 | 2.254 | Finite linear transfer, exact compact-relation transport on integral period arrays |
+
+All five follow-up sources compile with exit 0 and source-bound axiom
+audits. This adds 23 declarations, three axiom-free. Across the two
+batches, 13 modules and 78 declarations are qualified, 25 axiom-free.
+No sorryAx, native_decide or nonstandard axioms occur in these batches.
+The existing native-decide disclosure for RankData is unchanged.
+The suite receipt contains the full compiler outputs and exact source
+hashes. These statements do not formalize the global Proj construction,
+identify the abstract integral operator with the geometric cone class,
+prove scheme-level purity, or instantiate the final quotient theorem
+with a formally verified rank certificate. See PROJECTIVE_CONE_RESOLUTION.md
+for the classical global resolution and derived pairing; all those
+geometric interfaces still require Lean formalization.

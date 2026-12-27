@@ -1,0 +1,302 @@
+{
+  "monomials": [
+    [
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0
+    ]
+  ],
+  "mu": 2,
+  "p": 13,
+  "results": {
+    "minus": {
+      "quadric_rank_histogram": {
+        "1": 4,
+        "2": 2542,
+        "3": 0,
+        "4": 6
+      },
+      "rank_at_least_3_survivors": [
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        }
+      ],
+      "rank_histogram": {
+        "-1": 1135,
+        "12": 8,
+        "14": 4,
+        "15": 2540,
+        "16": 44807
+      },
+      "survivor_count": 2552,
+      "survivors_sha256": "5b7b9c5cb417ab3e28134ff5ea4f29204f2260198cadd7cbcd1738996152f1f3",
+      "tested": 48494
+    },
+    "plus": {
+      "quadric_rank_histogram": {
+        "1": 4,
+        "2": 2542,
+        "3": 0,
+        "4": 6
+      },
+      "rank_at_least_3_survivors": [
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            5,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        },
+        {
+          "constraint_rank": 12,
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          "quadric_rank": 4
+        }
+      ],
+      "rank_histogram": {
+        "-1": 1135,
+        "12": 8,
+        "14": 4,
+        "15": 2540,
+        "16": 44807
+      },
+      "survivor_count": 2552,
+      "survivors_sha256": "5b7b9c5cb417ab3e28134ff5ea4f29204f2260198cadd7cbcd1738996152f1f3",
+      "tested": 48494
+    }
+  },
+  "schema": "wst-hodge-nondiagonal-quadric-screen/v1",
+  "scope": "union of support <=3, coefficients 0,+1,-1 up to scalar, and all diagonal projective quadrics over F13; line-free CI ansatz only; rank=-1 deferred; rank16 early stopping (dimension four trivial cubics)"
+}

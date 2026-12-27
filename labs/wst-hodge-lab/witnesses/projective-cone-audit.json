@@ -1,0 +1,207 @@
+{
+  "exceptional_fourth_power": -1,
+  "hyperplane_cone_square": 6,
+  "pairing_controls": [
+    {
+      "blowup_full": 1170,
+      "cone_period_full": 1170,
+      "degrees": [
+        0,
+        0
+      ],
+      "left": "D",
+      "primitive_cone": "1170",
+      "primitive_surface": "-234",
+      "right": "D",
+      "surface_full": -234
+    },
+    {
+      "blowup_full": 10,
+      "cone_period_full": 10,
+      "degrees": [
+        0,
+        1
+      ],
+      "left": "D",
+      "primitive_cone": "10",
+      "primitive_surface": "-2",
+      "right": "line",
+      "surface_full": -2
+    },
+    {
+      "blowup_full": -5,
+      "cone_period_full": -5,
+      "degrees": [
+        0,
+        6
+      ],
+      "left": "D",
+      "primitive_cone": "-5",
+      "primitive_surface": "1",
+      "right": "aoki",
+      "surface_full": 1
+    },
+    {
+      "blowup_full": 5,
+      "cone_period_full": 5,
+      "degrees": [
+        0,
+        6
+      ],
+      "left": "D",
+      "primitive_cone": "5",
+      "primitive_surface": "-1",
+      "right": "diagonal",
+      "surface_full": -1
+    },
+    {
+      "blowup_full": 0,
+      "cone_period_full": 0,
+      "degrees": [
+        0,
+        6
+      ],
+      "left": "D",
+      "primitive_cone": "0",
+      "primitive_surface": "0",
+      "right": "weighted",
+      "surface_full": 0
+    },
+    {
+      "blowup_full": 21,
+      "cone_period_full": 21,
+      "degrees": [
+        1,
+        1
+      ],
+      "left": "line",
+      "primitive_cone": "125/6",
+      "primitive_surface": "-25/6",
+      "right": "line",
+      "surface_full": -4
+    },
+    {
+      "blowup_full": 1,
+      "cone_period_full": 1,
+      "degrees": [
+        1,
+        6
+      ],
+      "left": "line",
+      "primitive_cone": "0",
+      "primitive_surface": "0",
+      "right": "aoki",
+      "surface_full": 1
+    },
+    {
+      "blowup_full": -4,
+      "cone_period_full": -4,
+      "degrees": [
+        1,
+        6
+      ],
+      "left": "line",
+      "primitive_cone": "-5",
+      "primitive_surface": "1",
+      "right": "diagonal",
+      "surface_full": 2
+    },
+    {
+      "blowup_full": 1,
+      "cone_period_full": 1,
+      "degrees": [
+        1,
+        6
+      ],
+      "left": "line",
+      "primitive_cone": "0",
+      "primitive_surface": "0",
+      "right": "weighted",
+      "surface_full": 1
+    },
+    {
+      "blowup_full": 66,
+      "cone_period_full": 66,
+      "degrees": [
+        6,
+        6
+      ],
+      "left": "aoki",
+      "primitive_cone": "60",
+      "primitive_surface": "-12",
+      "right": "aoki",
+      "surface_full": -6
+    },
+    {
+      "blowup_full": 6,
+      "cone_period_full": 6,
+      "degrees": [
+        6,
+        6
+      ],
+      "left": "aoki",
+      "primitive_cone": "0",
+      "primitive_surface": "0",
+      "right": "diagonal",
+      "surface_full": 6
+    },
+    {
+      "blowup_full": 6,
+      "cone_period_full": 6,
+      "degrees": [
+        6,
+        6
+      ],
+      "left": "aoki",
+      "primitive_cone": "0",
+      "primitive_surface": "0",
+      "right": "weighted",
+      "surface_full": 6
+    },
+    {
+      "blowup_full": 66,
+      "cone_period_full": 66,
+      "degrees": [
+        6,
+        6
+      ],
+      "left": "diagonal",
+      "primitive_cone": "60",
+      "primitive_surface": "-12",
+      "right": "diagonal",
+      "surface_full": -6
+    },
+    {
+      "blowup_full": 6,
+      "cone_period_full": 6,
+      "degrees": [
+        6,
+        6
+      ],
+      "left": "diagonal",
+      "primitive_cone": "0",
+      "primitive_surface": "0",
+      "right": "weighted",
+      "surface_full": 6
+    },
+    {
+      "blowup_full": 66,
+      "cone_period_full": 66,
+      "degrees": [
+        6,
+        6
+      ],
+      "left": "weighted",
+      "primitive_cone": "60",
+      "primitive_surface": "-12",
+      "right": "weighted",
+      "surface_full": -6
+    }
+  ],
+  "schema": "wst-hodge-projective-cone-audit/v1",
+  "scope": "exact arithmetic cross-check of classical blow-up/projective-bundle pairing; cycle period identification still relies on comparison theorems",
+  "strict_transform_normal_fiber_degree": -5,
+  "surface_D_sha256": "2ddedb3a8260c12e9d204272d4946210a6e752226c7db1122a3174df6a1b2c05",
+  "surface_degree_of_hyperplane": 6,
+  "vertex_hyperplane_multiplicity": 6
+}
