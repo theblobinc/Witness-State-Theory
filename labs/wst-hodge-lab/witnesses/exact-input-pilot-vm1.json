@@ -1,0 +1,26 @@
+{
+  "schema": "wst-hodge-exact-input-pilot-readback/v1",
+  "host": "vm1",
+  "prime": 3,
+  "ordinal": 5,
+  "source": "ExactChunk0080.lean",
+  "source_sha256": "b0969fd6ff35e63c28b9da9ecdd5c857c7af560a35316a60392b7c2b4ab2eb00",
+  "olean_sha256": "c94d274645ce68ec3bb8769e649d95404e74a39e09d8cdf076f6dc1c918b64a9",
+  "rank_shard_receipt_sha256": "c4da0952d8a2ab3086d27b801c031c3a6ad9b7f98909bf985bed7e47bb1a7528",
+  "returncode": 0,
+  "seconds": 85.509,
+  "qualified": true,
+  "rows": 16,
+  "entries": 28032,
+  "axioms": {
+    "ExactChunk0080.packed_eq": [
+      "propext"
+    ],
+    "ExactChunk0080.checked": [
+      "propext"
+    ]
+  },
+  "receipt_path": "/tmp/wst-hodge-vm1-exact-pilot-3-80/receipt.json",
+  "readback_execution_id": "8d8f81c1ef87465fb0e860a18eed0bff",
+  "scope": "First real-width exact signed input chunk. Pilot receipt format, not yet standard shard-assembly receipt; not geometric binding."
+}

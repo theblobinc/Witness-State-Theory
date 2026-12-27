@@ -1,0 +1,121 @@
+{
+  "schema": "wst-hodge-rank-shard-readback/v1",
+  "scope": "Readback of existing source-bound rank receipts and actual source/olean hashes; not independent compilation.",
+  "host": "vm1",
+  "readback_execution_ids": {
+    "2": "8c2a1830853247968e804549ed718ee5",
+    "3": "a5e61c1b4afe4bd9a08f3c32971a4d76"
+  },
+  "shards": {
+    "2": {
+      "receipt_sha256": "1837c3ca570acfdfe16c7553621d81f97a0e30502e55a46595ed0d4e40b97519",
+      "prime": 2,
+      "range": [
+        7,
+        11
+      ],
+      "qualified_shard": true,
+      "modules": [
+        {
+          "source": "RowChunk0112.lean",
+          "source_sha256": "83bdee2bba0dcc8fda6c3f6211e21ed17fc5343f970fd5c459c4dd27fd6f7f97",
+          "olean_sha256": "696cc157e57fa65b0d697bd3a9662f4edddc889872661171a4aa8f4b666a68dc",
+          "seconds": 144.017,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        },
+        {
+          "source": "RowChunk0128.lean",
+          "source_sha256": "8caac4eecdf100eee22ff6666ef982a1e7bc36d8afde58fda51c4b0ae69d4319",
+          "olean_sha256": "24ae66ddcb4e72119ea7c68a303f89c036061127a2f41ccc43191adee000c754",
+          "seconds": 118.677,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        },
+        {
+          "source": "RowChunk0144.lean",
+          "source_sha256": "3999f465391254471e32f84b6f07d9751a633b54ef90dbe061b32cf8d1a2d8d6",
+          "olean_sha256": "5d56ba9d6ee496c48c2730cd8b5592289b465b45059d035dc97c2bc8aa4758a2",
+          "seconds": 113.321,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        },
+        {
+          "source": "RowChunk0160.lean",
+          "source_sha256": "8d84fa0b5bc1534e9c9e0fa8689e8321049312e3ef8c8b42ca03640fc2fcef4c",
+          "olean_sha256": "2ac425ecf24c0ec8c0d10ffb4bfb2fa7c3991538ac7e188c43c20e0976f2540d",
+          "seconds": 114.66,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        }
+      ]
+    },
+    "3": {
+      "receipt_sha256": "c4da0952d8a2ab3086d27b801c031c3a6ad9b7f98909bf985bed7e47bb1a7528",
+      "prime": 3,
+      "range": [
+        5,
+        9
+      ],
+      "qualified_shard": true,
+      "modules": [
+        {
+          "source": "RowChunk0080.lean",
+          "source_sha256": "14cda3f90c156e359a190eb97abe4d59bd2cad61c92f11a318b52192da9f500b",
+          "olean_sha256": "540ea9e12f90629c46ee289266bdcfc101d4bd94268c075967287de3a1490a18",
+          "seconds": 225.24,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        },
+        {
+          "source": "RowChunk0096.lean",
+          "source_sha256": "7a6443080669612babdfbb9fe843b176e3d00bcd4337efd01cab33279004c9ee",
+          "olean_sha256": "0d60142503f48279799d0cb9a0ebfb91c48c4c4a3a01f64465a776066d499bd0",
+          "seconds": 217.922,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        },
+        {
+          "source": "RowChunk0112.lean",
+          "source_sha256": "bebc4c9edb0d2e182ecf8a3ed661bbee2e90936fe40b095d1d1767d954675047",
+          "olean_sha256": "efffd54554863d2f85c74a4fd724ea53fec4ffc66e152d7aeda1b5dc8a6d5a70",
+          "seconds": 245.375,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        },
+        {
+          "source": "RowChunk0128.lean",
+          "source_sha256": "5b946d8fb20a94d31ec509fec9bebe4bd2fdfc936b00a2ce14d38945e18a43bb",
+          "olean_sha256": "bd95399c38bb01c0ca095d1008627abf9f3dffbec49fbb295d8ccfbf30f0cde6",
+          "seconds": 245.329,
+          "returncode": 0,
+          "qualified": true,
+          "source_readback_matches": true,
+          "olean_readback_matches": true,
+          "axiom_count": 1
+        }
+      ]
+    }
+  }
+}

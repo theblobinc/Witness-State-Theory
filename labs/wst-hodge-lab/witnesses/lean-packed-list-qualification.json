@@ -500,6 +500,50 @@
       "dependency_source_sha256": {
         "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311"
       }
+    },
+    "HodgePackedExactRows.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgePackedExactRows.lean",
+      "source_sha256": "912713c29a93ccc0515a183d41a7382696c257d4a3a09b63cfa18a7723c24f50",
+      "olean_sha256": "cbbe0cd4e82ef3f61dec8b7350a932ef6967f6107dcbb29d6e9009957d3aed66",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 1.622,
+      "remote_compile_root": "/tmp/wst-hodge-exactrows-vocwambj",
+      "source_receipt": "/tmp/wst-hodge-exactrows-vocwambj/receipt.json",
+      "receipt_read_execution_id": "f1a779aa73234c12a3f66b33207fdbc9",
+      "scope": "Generic signed bitplane row assembly soundness; no actual literal full minor or geometry proof.",
+      "stdout": "'WST.Hodge.PackedExactRows.packedRows_append' depends on axioms: [propext]\n'WST.Hodge.PackedExactRows.checked_entries' depends on axioms: [Quot.sound, propext]\n'WST.Hodge.PackedExactRows.toy_signed' depends on axioms: [propext]\n'WST.Hodge.PackedExactRows.toy_reject' depends on axioms: [propext]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedExactRows.packedRows_append": [
+            "propext"
+          ],
+          "WST.Hodge.PackedExactRows.checked_entries": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedExactRows.toy_signed": [
+            "propext"
+          ],
+          "WST.Hodge.PackedExactRows.toy_reject": [
+            "propext"
+          ]
+        },
+        "expected_count": 4,
+        "printed_count": 4,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgePackedInputBinding.lean": "3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663",
+        "HodgePackedListAssembly.lean": "ba58fea89d99b692f1942576277abc8fcd7ee580d0edc55a2df8f0a3d5f0e54b"
+      }
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",

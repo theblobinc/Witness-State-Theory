@@ -50,7 +50,7 @@ regeneration path has not been replayed in this batch.
 
 ## Lean proof boundary
 
-The draft `HodgePackedExactRows` defines an exact signed matrix and proves
+The qualified `HodgePackedExactRows` defines an exact signed matrix and proves
 that a checked list of bound rows implies entrywise congruence with
 `familyFromRows`. Chunk theorem `packed_eq` compares the literal packed rows
 directly to the existing `RowChunkNNNN.rows`. Chunk theorem `checked` uses
@@ -58,7 +58,25 @@ the integer remainder checker. The assembly combines the chunk equalities
 and all-row checks; its `entries` theorem is intended to instantiate the
 input equality in the determinant endpoint, after the ZMod cast lemma.
 
-The new generic module and all new concrete chunk and assembly theorems
-remain **unqualified** until successful source-bound Lean receipts are
-obtained. The rank chunks already qualified are unchanged. The actual
+The generic module now qualifies (four standard-only declarations), and the first modulo-3 concrete chunk qualifies (two standard-only declarations, 28,032 entries). The remaining concrete checks and assembly are unqualified. The rank chunks already qualified are unchanged. The actual
 geometric identification of the integer rows is still outstanding.
+
+
+## Distributed qualification
+
+Run the new bounded runner using already-qualified rank shard directories:
+
+```sh
+python src/qualify_exact_minor_binding.py --lean /path/to/lean \
+  --rank-generated /tmp/row3 --exact-generated /tmp/exact-binding-3 \
+  --prime 3 --rank-shard /path/to/rank-shard --start 5 --stop 9 \
+  --work /tmp/new-exact-shard --jobs 4 --timeout 300
+```
+
+Use multiple `--rank-shard` arguments for disjoint rank receipts. For final
+assembly, additionally provide every completed `--exact-shard` directory and
+omit the start/stop bounds. The runner copies actual verified artifacts and
+compiles the assemblies, rather than treating JSON or hashes as proof. It
+rejects duplicates, stale toolchains, inconsistent dependencies, tampered
+sources/artifacts and nonstandard axioms. Ten synthetic integrity tests pass;
+fleet integration of the standard runner remains to be exercised.
