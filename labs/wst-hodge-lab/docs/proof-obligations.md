@@ -18,3 +18,10 @@ Updated 27 December 2026; reference snapshot: principal-ideal and kernel replay 
 - Extend beyond the sextic with the same distinction: finite degree/dimension screening, algebraic construction, localized and bad-prime spanning, and full formal qualification. See [degree seven](FERMAT_SEPTIC_SPANNING.md) and [octic/nonic](HIGHER_FERMAT_CONE_AND_PRODUCT.md); existing literature and priority must be checked independently.
 
 The current sextic classical arithmetic proof candidates are complete conditional on the explicitly stated geometric comparisons; the formal geometric theorem is not completed. Current priority is discharging these formal obligations, not more sextic spanning-data generation. The chronological ledger [STATE.md](../STATE.md) supersedes earlier progress snapshots.
+
+### Follow-up — 27 December 2026
+
+- Linear-plane classical vertical slice now supplies actual geometric nonvanishing and 1,001 independent primitive plane combinations using clean intersection rather than residue periods. See [derivation](LINEAR_PLANE_VERTICAL_SLICE.md). This closes the classical one-family nonvanishing question but not its full Lean geometry.
+- The packed soundness draft now states the actual executable replay-to-nonzero-determinant theorem, with pointwise Boolean arithmetic, pivot preservation and block induction. Compilation, certificate inputs, and full block qualification remain open.
+- Local affine Spec transition isomorphisms and the scheme cocycle have a draft. Global projective gluing is not discharged.
+- [Classical premise map](CLASSICAL_PREMISE_MAP.md) specifies integral Hodge lattice and torsion, exact reference anchors, and what is still a classical premise. The intermediate relative theorem gate and the self-contained Lean geometry gate must be described separately.

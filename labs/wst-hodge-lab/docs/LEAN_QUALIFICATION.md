@@ -198,3 +198,18 @@ RankData native-decision disclosure remains separate. The earlier report at the
 start of this document is a historical batch, not the current total. For current
 research status and precise open gates see [principal-ideal and kernel replay](PRINCIPAL_IDEAL_AND_KERNEL_REPLAY.md),
 [geometry frontier](GEOMETRY_FRONTIER.md) and [proof obligations](proof-obligations.md).
+
+## Public receipt inventory — 27 December 2026
+
+Recomputed from the source SHA-256 and declaration-level axiom lists in the three public recent-batch receipts, using `python src/lean_axiom_inventory.py . /tmp/axiom-inventory.json`.
+
+| Category | Declarations |
+|---|---:|
+| Axiom-free | 29 |
+| Standard axioms only (propext, Classical.choice, Quot.sound) | 112 |
+| native_decide / compiler trust | 0 |
+| sorryAx | 0 |
+| Other nonstandard | 0 |
+| **Total** | **141** |
+
+This counts 15 exact sources and excludes the historical native-decision RankData module, which remains separately disclosed. The published [inventory](../witnesses/lean-axiom-inventory.json) is a recount, not new compilation. New drafts `HodgePackedSoundness`, `HodgeLinearPlaneSlice` and `HodgeOverlapSpec` are not included. A projective gluing proof and all concrete rank-block receipts remain outstanding.

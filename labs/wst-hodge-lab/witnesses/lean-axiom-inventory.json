@@ -1,0 +1,116 @@
+{
+  "categories": {
+    "axiom_free": 29,
+    "native_decide": 0,
+    "other_nonstandard": 0,
+    "sorryAx": 0,
+    "standard_only": 112
+  },
+  "declaration_count": 141,
+  "module_count": 15,
+  "modules": {
+    "HodgeBlowupPairing.lean": {
+      "counts": {
+        "axiom_free": 3,
+        "standard_only": 4
+      },
+      "source_sha256": "6bb2fa17c5a78735fabcffbad551b5bd617003dd220424b3d121df0bb81aec12"
+    },
+    "HodgeConeAffineScheme.lean": {
+      "counts": {
+        "standard_only": 1
+      },
+      "source_sha256": "45b2274ddf0a60a71fa21647c4354dc45e732d344f1d74a8aecc2eddcb1b3c20"
+    },
+    "HodgeConeCoordinateRing.lean": {
+      "counts": {
+        "standard_only": 4
+      },
+      "source_sha256": "1da5137a7a8e5891ddfa6ef4954424dcbde0a8e2e60869d8d7c8895f639e50fd"
+    },
+    "HodgeConeGeometry.lean": {
+      "counts": {
+        "standard_only": 4
+      },
+      "source_sha256": "9f74a41a2e3b8b44fc907757c6c327ae224e462c78e637ef76a2f37921f5845a"
+    },
+    "HodgeConePairing.lean": {
+      "counts": {
+        "axiom_free": 1,
+        "standard_only": 1
+      },
+      "source_sha256": "17ebce2ee0ee9c4b3c7c2e758cd07b73ed122510f53373600e9533736bbe8c9b"
+    },
+    "HodgeConePeriodTransfer.lean": {
+      "counts": {
+        "standard_only": 4
+      },
+      "source_sha256": "db30c43c88cafa6871cf2ab42cfe13ed4208e65dd6b28c311bca77ec524bc307"
+    },
+    "HodgeDivisorData.lean": {
+      "counts": {
+        "axiom_free": 17,
+        "standard_only": 12
+      },
+      "source_sha256": "7bcca46c34d1fd4cbafd7a45fcea90a359f98091e969ace100b55bd8df886558"
+    },
+    "HodgeExplicitDivisorData.lean": {
+      "counts": {
+        "axiom_free": 2,
+        "standard_only": 35
+      },
+      "source_sha256": "59594e5dc3932851e5ad85e9ebe62dd4b5388809ade4b3a4edf41a0a8e91fa76"
+    },
+    "HodgeLineComponentData.lean": {
+      "counts": {
+        "axiom_free": 2,
+        "standard_only": 24
+      },
+      "source_sha256": "0b6fefbf8b1fd50a22bc62b9f7edaca0d3344205c0bbd68816cff4bc0f687036"
+    },
+    "HodgeModularRank.lean": {
+      "counts": {
+        "standard_only": 6
+      },
+      "source_sha256": "0522043fe602a3f533b6d73081c7cfd7e44296cd2ddaec1353bf4c9e9356b967"
+    },
+    "HodgeMonicTower.lean": {
+      "counts": {
+        "axiom_free": 1,
+        "standard_only": 5
+      },
+      "source_sha256": "cc1e2d30208f344169f0e03c34a05d8efbeb75c6af37c85d253ed4f2b31d3cf3"
+    },
+    "HodgeProjectiveConeCharts.lean": {
+      "counts": {
+        "standard_only": 7
+      },
+      "source_sha256": "e3ce458be5bc910ecbc5b73837900a318b1ca0034334b50a1b6bd29c5bfbd818"
+    },
+    "HodgeRationalFourier.lean": {
+      "counts": {
+        "axiom_free": 3
+      },
+      "source_sha256": "b79e6a250776068ed994b128bb4398df26cb05f02f2b8357ab766f595889efc8"
+    },
+    "HodgeRegularSequenceBridge.lean": {
+      "counts": {
+        "standard_only": 3
+      },
+      "source_sha256": "faa7e7c730772367f6a91ecf42a47458475d598a4923335029a52eb3389bd630"
+    },
+    "HodgeSaturationClosure.lean": {
+      "counts": {
+        "standard_only": 2
+      },
+      "source_sha256": "f8d80a934b8ed11017dcf1fa558714ccdf7686e415b5a420db096d95300cf13d"
+    }
+  },
+  "receipt_sha256": {
+    "lean-cone-geometry-receipt.json": "b7d3267df1625cde410e8112ac73336bcc79c41a1d9e75dd0fad9d2f524bc8fa",
+    "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
+    "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5"
+  },
+  "schema": "wst-hodge-lean-axiom-inventory/v1",
+  "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."
+}

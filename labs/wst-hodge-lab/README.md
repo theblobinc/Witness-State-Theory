@@ -15,8 +15,9 @@ The rational Hodge conjecture for the Fermat sextic fourfold is a known special 
 | Modular spanning | Exact full rank 1,752 at both primes 2 and 3 |
 | Constructive Fourier multiplier | 2,592 = 2^5 · 3^4, minimal for the coefficient ideals from the 125 selected representatives |
 | Explicit annihilator | 20,155,392 = 2^10 · 3^9, not asserted globally minimal |
-| Lean qualification | 15 modules / 141 audited declarations / 29 axiom-free in recent qualified batches |
-| Large kernel replay | 56 blocks prepared (28 per prime); exact computation checked, full Lean compilation and soundness bridge outstanding |
+| Lean qualification | 15 modules / 141 audited declarations: 29 axiom-free, 112 standard-only, zero native_decide/sorryAx/nonstandard (recent batches) |
+| Linear-plane vertical slice | 125 primitive independent classes from one orbit; 1,001 from all matchings by actual intersection theory (classical, no residue periods) |
+| Large kernel replay | 56 blocks prepared (28 per prime); pivot-to-determinant soundness draft written, compilation and input binding outstanding |
 | Full geometric Lean theorem | Conditional assembly draft; not qualified |
 
 The original discriminant-based argument and the newer constructive Fourier annihilator route are preserved as independent arithmetic approaches. The latter does not require the earlier discriminant or Gram determinant witness. No finite computation alone establishes the geometric interpretation or resolves the general conjecture.
@@ -32,11 +33,17 @@ The original discriminant-based argument and the newer constructive Fourier anni
 
 The [live research ledger](STATE.md) records chronological work, explicit limitations and exact source/receipt references; the dated documents above are snapshots and must not be mistaken for the latest compiler state. Higher-degree work is separate: [degree seven](docs/FERMAT_SEPTIC_SPANNING.md) and [degrees eight and nine](docs/HIGHER_FERMAT_CONE_AND_PRODUCT.md) are conditional finite-case research, not claims of the general theorem or priority over published work.
 
+## Integral Hodge lattice
+
+For the smooth complex sextic fourfold X, set Λ = H⁴(X,ℤ)/torsion, H_Q = H⁴(X,ℚ) ∩ H^(2,2)(X), and H = Λ ∩ H_Q inside rational cohomology. This is a saturated lattice, not a rationally projected integral basis. In the sextic case H⁴(X,ℤ) is torsion-free by integral Lefschetz and the universal coefficient theorem (H₃(X,ℤ)=0), so no torsion class is discarded. Torsion in other varieties must be treated separately. The finite-case target is the surjectivity of the actual integral cycle-class map CH²(X) → H.
+
+The [linear-plane vertical slice](docs/LINEAR_PLANE_VERTICAL_SLICE.md) proves a classical lower bound of 1,001 primitive independent geometric classes through explicit plane equations, diagonal automorphisms and excess intersections, without assuming residue periods. The [pinpoint premise map](docs/CLASSICAL_PREMISE_MAP.md) specifies classical inputs and distinguishes a theorem relative to cited results from a self-contained geometric kernel theorem.
+
 ## Scientific boundary and release gate
 
 - **Classical result:** the sextic integral spanning argument is a proof candidate conditional on the cited Pham/Betti and residue comparisons and the identification of genuine algebraic cycles. It is not a proof from Lean foundations.
 - **Formal result:** the endpoint involves genuine Chow groups, integral Betti cohomology and the cycle-class map, not arbitrary vector spaces satisfying supplied assumptions. The scheme gluing, cycle purity/multiplicities, residue correspondence, and packed kernel replay need formal integration.
-- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
+- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 15 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
 - **Analytic QCR:** special-function certificates do not establish algebraicity without a proved comparison to cycle classes.
 
 ## Layout and reproduction
