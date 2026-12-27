@@ -41,6 +41,7 @@ The following source-only lab snapshots are included; full execution data remain
 - [wst-memory-stack](labs/wst-memory-stack/)
 - [wst-prize-lab](labs/wst-prize-lab/)
 - [wst-quantum-information](labs/wst-quantum-information/)
+- [wst-neurology](labs/wst-neurology/) — mathematical neural-code and threshold-linear network problems; exact finite certificates and independently checked classical counterexample, with full Lean qualification pending.
 
 Selected campaign Lean sources, expansion and type-linter code are included under campaign/. The corpus, full campaign trees, installed dependencies, external reference/vendor copies (except first-party xavi-memory source), private environment files, operational state, logs, bulk outputs and release copies are deliberately excluded. Newly selected files are limited to 1 MiB each (up to 5 MiB for Hodge evidence and source) and screened for common credential patterns. Small selected Hodge evidence files are exceptions to the generated-results exclusion. This is a source snapshot, not a complete runnable cluster backup; follow individual lab requirements and supply local datasets/toolchains separately. Existing manuscript revisions are unchanged. Licensing is described in the section below.
 
