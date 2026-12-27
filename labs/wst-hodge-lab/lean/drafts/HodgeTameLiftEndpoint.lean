@@ -6,6 +6,7 @@ method: once modular lifting has been supplied, no square global
 minor, determinant, quotient finiteness or scalar-extension rank
 proof is needed for the 2/3-primary annihilator closure. -/
 namespace WST.Hodge.TameLiftEndpoint
+open scoped BigOperators
 open WST.Hodge.DeterminantAnnihilator
 open WST.Hodge.CoordinateLattice
 open WST.Hodge.CoordinateChowAssembly
