@@ -183,3 +183,18 @@ The qualified batch counts remain 15 modules/141 declarations,
 29 axiom-free. No geometric Chow/Betti or global projective resolution
 theorem is claimed. The explicit complete-intersection cycle formula
 bypasses the need for projective bundle pushforward in this finite case.
+
+## Follow-up: principal-ideal annihilator and blockwise replay (2026-12-27)
+
+Publication `205a1a1c` records the principal-ideal Fourier multiplier 2,592 and
+annihilator 20,155,392, symbolic reindexing, packed ternary arithmetic/replay,
+projective-overlap cocycle and conditional sextic assembly drafts. The exporter
+produces 28 literal blocks per prime (56 total) with exact joins and `decide`
+checks. The full block and assembly kernel compilations, packed replay soundness,
+source-bound rank bridge and actual geometric implementation remain outstanding.
+No new successful compiler receipt is claimed here. The recent qualified totals
+remain **15 modules / 141 audited declarations / 29 axiom-free**; the historical
+RankData native-decision disclosure remains separate. The earlier report at the
+start of this document is a historical batch, not the current total. For current
+research status and precise open gates see [principal-ideal and kernel replay](PRINCIPAL_IDEAL_AND_KERNEL_REPLAY.md),
+[geometry frontier](GEOMETRY_FRONTIER.md) and [proof obligations](proof-obligations.md).
