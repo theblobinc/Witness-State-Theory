@@ -5,27 +5,26 @@
 ## 1. Proper intersections, including multiplicities
 
 Write the seed as
-[
- Z=V(x_0^2-c x_1 x_2, x_1^3+x_2^3+i x_3^3, x_4-mu x_5)subset X,quad c^3=2, mu=e^{pi i/6}.
-]
-It is a pure Cohen–Macaulay surface of degree six by the regular-sequence argument in [EXPLICIT_INTEGRAL_SPANNING.md](EXPLICIT_INTEGRAL_SPANNING.md). Every linear phase plane is a regular codimension-two immersion in the smooth fourfold. If its intersection with (Z) is zero-dimensional, its two local defining functions form a system of parameters on the Cohen–Macaulay local ring of (Z), hence a regular sequence. Higher local Tor groups vanish; the intersection number is the scheme length. In particular this reasoning does not replace nontransverse intersection multiplicities by counts of distinct points.
 
-For a given matching and three odd twelfth-root phases, substitute the coordinates of the plane into the equations of (Z). Unless the linear equation vanishes identically, it cuts out a projective line. Eliminate it exactly, then find the degree of the homogeneous greatest common divisor of the restricted binary quadratic and cubic. For binary forms (Q,R) of degrees 2 and 3 with at least one nonzero, the degree of their gcd is (5-operatorname{rank} S), where (S) is the five-by-five homogeneous Sylvester matrix. This follows from the kernel of the map ((U,V)mapsto UQ+VR) in degree four. The gcd includes the point at infinity. If both restrictions vanish identically, leave the intersection unresolved by this procedure.
+$$Z=V(x_0^2-c x_1 x_2,\ x_1^3+x_2^3+i x_3^3,\ x_4-\mu x_5)\subset X,\quad c^3=2,\ \mu=e^{\pi i/6}.$$
+
+It is a pure Cohen–Macaulay surface of degree six by the regular-sequence argument in [EXPLICIT_INTEGRAL_SPANNING.md](EXPLICIT_INTEGRAL_SPANNING.md). Every linear phase plane is a regular codimension-two immersion in the smooth fourfold. If its intersection with $Z$ is zero-dimensional, its two local defining functions form a system of parameters on the Cohen–Macaulay local ring of $Z$, hence a regular sequence. Higher local Tor groups vanish; the intersection number is the scheme length. This does not replace nontransverse intersection multiplicities by counts of distinct points.
+
+For a given matching and three odd twelfth-root phases, substitute the coordinates of the plane into the equations of $Z$. Unless the linear equation vanishes identically, it cuts out a projective line. Eliminate it exactly, then find the degree of the homogeneous greatest common divisor of the restricted binary quadratic and cubic. For binary forms $Q,R$ of degrees 2 and 3 with at least one nonzero, the degree of their gcd is $5-\operatorname{rank} S$, where $S$ is the five-by-five homogeneous Sylvester matrix. This follows from the kernel of the map $(U,V)\mapsto UQ+VR$ in degree four. The gcd includes the point at infinity. If both restrictions vanish identically, leave the intersection unresolved by this procedure.
 
 ## 2. Resolve excess cases without a residue formula
 
-Fix two of the three pairs and their phases. The corresponding two hyperplanes cut the sextic in six distinct linear planes, one for each phase on the remaining pair. Their scheme cycle is the sum of these planes, with coefficient one, since the remaining binary sextic splits into six distinct factors. In the Chow group its class is (h^2). Thus the six pairings with (Z) sum to (deg Z=6). If five have been found independently, the sixth equals six minus their sum. Iterate; fail rather than infer a root if unresolved cases remain.
+Fix two of the three pairs and their phases. The corresponding two hyperplanes cut the sextic in six distinct linear planes, one for each phase on the remaining pair. Their scheme cycle is the sum of these planes with coefficient one, since the remaining binary sextic splits into six distinct factors. In the Chow group its class is $h^2$. Thus the six pairings with $Z$ sum to $\deg Z=6$. If five have been found independently, the sixth equals six minus their sum. Iterate; retain any remaining unresolved cases.
 
-For the matching ((0,1),(2,3),(4,5)), the argument can also be checked by hand. Put (x_0=alpha a, x_1=a, x_2=eta b, x_3=b, x_4=gamma d, x_5=d). When (gamma
-emu), the linear equation gives (d=0), and
-[
- Q=a(alpha^2a-ceta b),qquad R=a^3+(eta^3+i)b^3 .
-]
-If (eta^3=-i), the gcd is (a). If (eta^3=i), the gcd is the other linear factor, since ((ceta/alpha^2)^3=-2i). The proper intersection number is 1 in either case. The six-phase sum then yields 1 for (gamma=mu).
+For the matching $(0,1),(2,3),(4,5)$, the argument can also be checked by hand. Put $x_0=\alpha a,\ x_1=a,\ x_2=\beta b,\ x_3=b,\ x_4=\gamma d,\ x_5=d$. When $\gamma\ne\mu$, the linear equation gives $d=0$, and
+
+$$Q=a(\alpha^2a-c\beta b),\qquad R=a^3+(\beta^3+i)b^3.$$
+
+If $\beta^3=-i$, the gcd is $a$. If $\beta^3=i$, the gcd is the other linear factor, since $(c\beta/\alpha^2)^3=-2i$. The proper intersection number is 1 in either case. The six-phase sum then yields 1 for $\gamma=\mu$.
 
 ## 3. Exact replay
 
-The new [independent checker](../src/aoki_plane_intersections.py) enumerates all 15 matchings and 216 phase triples. It computes the Sylvester ranks over the exact 12-coordinate field, without using residues to find the pairings. Only after the geometric computation does it compare every resulting integer with the previously published determinant formula.
+The new [independent checker](../src/aoki_plane_intersections.py) enumerates all 15 matchings and 216 phase triples. It computes the Sylvester ranks over the exact 12-coordinate field without using residues to find the pairings. Only after the geometric computation does it compare every resulting integer with the previously published determinant formula.
 
 Production-4 run: exit 0, 4.401 seconds.
 
@@ -37,7 +36,7 @@ Production-4 run: exit 0, 4.401 seconds.
 | Intersection number | 1 for every plane |
 | Remaining unresolved | 0 |
 
-Consequently the Aoki–Shioda seed and all diagonal/permutation translates have zero *primitive* pairing with every linear plane, since (deg Z/6=1). This is a direct geometric verification of the corresponding reference-plane entries, including cases where the naive scheme-theoretic intersection is not proper.
+Consequently the Aoki–Shioda seed and all diagonal/permutation translates have zero *primitive* pairing with every linear plane, since $\deg Z/6=1$. This is a direct geometric verification of the corresponding reference-plane entries, including cases where the naive scheme-theoretic intersection is not proper.
 
 ## 4. Next nonlinear families
 
