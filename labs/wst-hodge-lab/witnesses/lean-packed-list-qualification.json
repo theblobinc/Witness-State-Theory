@@ -453,6 +453,53 @@
       "source_sha256": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9",
       "stderr": "",
       "stdout": "/tmp/wst-hodge-structure-rm0ts2ab/HodgePackedTraceStructure.lean:16:20: warning: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'WST.Hodge.PackedTraceStructure.runRow_append' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedTraceStructure.own_pivot_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedTraceStructure.own_pivot_lt' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedTraceStructure.own_pivot_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedTraceStructure.other_pivot' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedTraceStructure.rowCheck_data' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgePackedInputBinding.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgePackedInputBinding.lean",
+      "source_sha256": "3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663",
+      "olean_sha256": "69819e7d4e7c8fd14a6f0994e11e6a883c5c663fde6a027eeadf2075d4f71ebd",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.15,
+      "remote_compile_root": "/tmp/wst-hodge-input-binding-mccj5pxy",
+      "source_receipt": "Remote compile result in the isolated root, recovered via host_command",
+      "receipt_read_execution_id": "51b1a440df0843daa47f5f58dac92341",
+      "scope": "Generic exact integer row and matrix checks; not actual geometric input identification or full matrix check.",
+      "stdout": "'WST.Hodge.PackedInputBinding.integerRowCheck_sound' depends on axioms: [Quot.sound, propext]\n'WST.Hodge.PackedInputBinding.integerMatrixCheck_sound' depends on axioms: [Quot.sound, propext]\n'WST.Hodge.PackedInputBinding.signed_row_two' depends on axioms: [propext]\n'WST.Hodge.PackedInputBinding.signed_row_three' depends on axioms: [propext]\n'WST.Hodge.PackedInputBinding.signed_row_three_reject' depends on axioms: [propext]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedInputBinding.integerRowCheck_sound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedInputBinding.integerMatrixCheck_sound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedInputBinding.signed_row_two": [
+            "propext"
+          ],
+          "WST.Hodge.PackedInputBinding.signed_row_three": [
+            "propext"
+          ],
+          "WST.Hodge.PackedInputBinding.signed_row_three_reject": [
+            "propext"
+          ]
+        },
+        "expected_count": 5,
+        "printed_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311"
+      }
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",

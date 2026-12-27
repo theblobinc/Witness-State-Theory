@@ -1271,3 +1271,10 @@ ues and the annihilator closure are unaffected. General mod-3 condition VERIFIED
 - Disk: math_bytes 52,176,756,849 - over 50 GB alert, under 100 GB cap.
 - Check: results/claude-mini-1318.json. Receipt: results/claude-run-1318.json.
 - Verdict: PLATEAU (no obligation discharged, no shrinkage this run; corpus still deferred on the live owner lock, kernel chunks still 1/220, tree sync debt unchanged).
+
+## Integer input binding and fleet continuation (2026-12-27)
+
+- VM1 terminal qualification: `HodgePackedInputBinding.lean`, Lean 4.35.0, rc=0 (2.15 s), exact source SHA-256 `3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663`. Five audited declarations, standard axioms only. General exact signed integer row/matrix checks now imply entrywise integer remainder equalities. The two positive toy checks and a negative check are kernel-checked. No full literal matrix input check or Betti identification is claimed.
+- Recent qualification totals: **26 modules / 186 declarations**, 30 axiom-free, 156 standard-only, zero native_decide, sorryAx, or other nonstandard in this inventory. Historical RankData remains separate. Inventory regression passed.
+- Production-4 receipt readback `fbb7b7397463481a82cb8b9ce91209c4`: mod-2 chunks 0–6 and mod-3 chunks 0–2 terminal-qualified (ordinal indexing), **10/220 chunks, 160/3504 row checks** as of that readback. The two remaining mod-3 jobs in [1,5) had not returned terminal receipts. Preserve all range reservations until evidence resolves their state.
+- VM1 pinned Lean toolchain and two source revisions are ready, and NumPy/SymPy environment is ready. Exact regeneration and targeted Mathlib cache preparation are not yet terminal-qualified. Mathlib v4.35.0 source API checked against commit `56a005855ea17e0b0958f73ec801ae140b0a1679`; corrected imports and the integer determinant cast lemma in the ZMod/endpoint drafts. Those drafts are not compiled. Actual geometric matrix binding, full determinant assembly, integral Betti/residue comparison, projective gluing, Chow and final geometric spanning remain open. General Hodge conjecture remains open.

@@ -1,6 +1,6 @@
 import HodgePackedListKernel
 import HodgePackedTraceModularSound
-import Mathlib.Data.ZMod.Basic
+import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
@@ -46,8 +46,9 @@ theorem decoded_zero_kernel {n p : Nat} [NeZero p] (hp : p=2 ∨ p=3)
   have hnat : Solves p a (representatives x) := by
     intro i
     have hz : (PackedModularDot.dot (a i) (representatives x) n : ZMod p) = 0 := by
-      rw [natural_dot_eq_mulVec, hx]
-      rfl
+      calc
+        _ = (decoded a).mulVec x i := natural_dot_eq_mulVec a x i
+        _ = 0 := congrFun hx i
     have hv := congrArg ZMod.val hz
     simpa [ZMod.val_natCast] using hv
   have hcoords := (checked_zero_kernel hp trace a h (representatives x)).mp hnat
@@ -62,6 +63,7 @@ theorem decoded_det_ne_zero {n p : Nat} [Fact p.Prime] (hp : p=2 ∨ p=3)
     (trace : Trace n) (a : Family n)
     (h : ∀ i, rowCheck p trace i (a i) = true) :
     (decoded (p:=p) a).det ≠ 0 := by
+  letI : NeZero p := ⟨(Fact.out : Nat.Prime p).ne_zero⟩
   let M : Matrix (Fin n) (Fin n) (ZMod p) := decoded a
   have hi : Function.Injective M.mulVec := by
     intro x y hxy

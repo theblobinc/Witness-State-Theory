@@ -1,13 +1,29 @@
+import HodgePackedInputBinding
 import HodgePackedZModBridge
 import HodgeDeterminantAnnihilator
-import Mathlib.Tactic
+import Mathlib.Tactic.NormNum
 
 /-! Exact integer-to-finite-field bridge. The evaluation map and actual
 cycle-class formula still need geometric construction. -/
 namespace WST.Hodge.PackedIntegerEndpoint
 open WST.Hodge.PackedAtom WST.Hodge.PackedRowTrace
 open WST.Hodge.PackedTraceModularSound WST.Hodge.PackedZModBridge
-open WST.Hodge.DeterminantAnnihilator
+open WST.Hodge.DeterminantAnnihilator WST.Hodge.PackedInputBinding
+
+-- A literal exact-integer matrix check is sufficient for the input
+-- comparison premise. This does not identify the matrix geometrically.
+theorem checked_integer_input_cast {n p : Nat}
+    (M : Matrix (Fin n) (Fin n) ℤ) (a : Family n)
+    (checked : integerMatrixCheck p (fun i j => M i j) a = true) :
+    ∀ i j, (M i j : ZMod p) = decoded a i j := by
+  intro i j
+  have hr := integerMatrixCheck_sound (fun i j => M i j) a checked i j
+  change (M i j : ZMod p) = (coeff (a i) j.val : ZMod p)
+  calc
+    _ = ((M i j % (p : ℤ) : ℤ) : ZMod p) := (ZMod.intCast_mod (M i j) p).symm
+    _ = ((coeff (a i) j.val : ℤ) : ZMod p) :=
+      congrArg (fun z : ℤ => (z : ZMod p)) hr
+    _ = _ := by simp
 
 theorem integer_det_cast_ne_zero {n p : Nat} [Fact p.Prime]
     (hp : p=2 ∨ p=3) (trace : Trace n) (a : Family n)
@@ -15,12 +31,11 @@ theorem integer_det_cast_ne_zero {n p : Nat} [Fact p.Prime]
     (M : Matrix (Fin n) (Fin n) ℤ)
     (input : ∀ i j, (M i j : ZMod p) = decoded a i j) :
     (M.det : ZMod p) ≠ 0 := by
-  have eq : M.map (Int.castRingHom (ZMod p)) = decoded a := by
+  have eq : M.map (fun x : ℤ => (x : ZMod p)) = decoded a := by
     ext i j
     exact input i j
-  have hd := decoded_det_ne_zero hp trace a h
-  rw [← eq, Matrix.det_map] at hd
-  exact hd
+  rw [Int.cast_det, eq]
+  exact decoded_det_ne_zero hp trace a h
 
 theorem residue_two (d : ℤ) (h : (d : ZMod 2) ≠ 0) :
     ∃ t : ℤ, d = 1-2*t := by
@@ -77,6 +92,7 @@ theorem close_from_checked_minors {A : Type*} [AddCommGroup A] {n : Nat}
   have nz3 := integer_det_cast_ne_zero (p:=3) (Or.inr rfl) trace3 a3 check3 M3 input3
   exact close_from_casts L M2.det M3.det det2 det3 nz2 nz3 kill
 
+#print axioms checked_integer_input_cast
 #print axioms close_from_checked_minors
 #print axioms integer_det_cast_ne_zero
 #print axioms residue_two
