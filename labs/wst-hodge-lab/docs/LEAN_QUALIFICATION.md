@@ -306,3 +306,8 @@ VM1 terminal regeneration readback recovered: `regenerated_manifest_match` for b
 ### Determinant and additive closure terminal batch
 
 VM1 terminal PASS for the determinant-annihilator module (10 declarations; 2.289s) and additive subgroup Bezout closure (1; 2.021s). See `witnesses/lean-packed-list-qualification.json` for source/olean hashes and exact axiom audits. New inventory 30 modules / 205 declarations, 30 axiom-free and 175 standard-only, zero compiler-trust or sorry axioms. The optional equal-dimension projection lemma lives separately in drafts; actual geometric matrix and Chow/Betti premises remain open. Analytic finite reindexing subsequently passed on the corrected Mathlib project path (1.706s, 3 standard-only declarations). Updated inventory 31 modules / 208 declarations, 30 axiom-free + 178 standard-only. Infinite-sum limit and special-function identification are still outstanding.
+
+
+### Paired namespaced modulo-2 shard terminal qualification
+
+The standard paired runner qualified rank and exact chunks for modulo-2 ordinals 8–10, in the combined namespace. All six exact source and `.olean` hashes match the namespace map and terminal receipt; audits contain standard axioms only. See [paired shard receipt](../witnesses/p2-namespaced-paired-8-11.json) and `bd7ce71c`. Distinct isolated rank coverage remains **22/220** (no double-counting renamed legacy ranks); combined-namespace rank coverage is **15/220**, and compatible signed-input coverage now **8/220 (224,256 literal entries)**. The shard does not qualify the full input endpoint. Generic inventory remains 31 modules / 208 audited declarations. Full concrete assembly, geometric binding and the full theorem remain outstanding.
