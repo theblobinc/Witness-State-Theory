@@ -1,0 +1,7 @@
+# WCAS run 135 — second stuck determination + Hodge blank status
+- Date: 2026-12-27 10:36 AM America/Whitehorse. Lab: wst-arithmetic-synthesis-lab (WCAS). Provenance: run135 probes PROBE135A/B, host tbi-production-4.
+- Fresh dispatch invocation 2c6802301237390bdae5016c080825ce (job wst-python-2c6802301237390bdae5, spec_sha256 d733b8620d9def2c764a7b74e95fa12abbb27cd3ecee03fc58ada8f7f27c3735, launched at=1798392199): receipt STILL status=submitted only at run 135 check (~20 min, no node, no exit_code). SECOND submitted-never-executed determination (first: 1201325b8b822e4a439879f5a3f3a096, run 132). NOT resubmitted; no prod4 fallback compute (elastic rule).
+- Prize authoritative total: 228310, valid 1000, source xavi-wg-fleet (flat since Dec 27 morning).
+- Blank B-HODGE-MOD3-REPLAY: OPEN. Cheapest probe (fleet python rank replay on vm1) is BLOCKED by the fleet submitted-only fault — the dispatch lane itself is the blocker; record as sharpened blank: needs a working fleet execution path before the rank replay can run.
+- Collatz signature pattern (standing): thresholds A4>=7 A5>=8 A6>=10 A7>=12 A8>=13; (63,34) tight class ratio 1.74724; residual 338 at last established read.
+- Verdicts: Prize synthesis ITERATE (flat); census/synthesis dispatch KILL-as-designed (two consecutive submitted-never-executed ids = dispatcher execution fault, not a math result); shared-intermediate synthesis remains PRIMARY ITERATE (471/128/254 + joint +10).
