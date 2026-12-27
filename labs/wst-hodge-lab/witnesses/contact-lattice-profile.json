@@ -1,0 +1,21 @@
+{
+  "matrix_sha256": "e6fdcac380c737f65e7dbcab4311a941236ef9498cceaee8335ef11c9c2d662d",
+  "matrix_shape": [
+    2248,
+    3126
+  ],
+  "profile": {
+    "index_valuation": 45,
+    "precision": 5,
+    "prime": 3,
+    "rank_mod_p": 1707,
+    "valuation_counts": {
+      "0": 1707,
+      "1": 45
+    }
+  },
+  "rank_mod2": 1752,
+  "rank_mod3": 1707,
+  "schema": "wst-hodge-contact-lattice-profile/v1",
+  "scope": "finite generated lattice, conditional on ambient integral comparison"
+}

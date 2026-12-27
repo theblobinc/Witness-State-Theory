@@ -1,0 +1,72 @@
+{
+  "basis_sha256": "073a45668b67d0abe27030fddea473aaa78102f7728c11b3c6a03a5bbfa81793",
+  "gram_sha256": "b01e342f3cf76fd8cd28a486e1535b8edef4cd2021cfc37355cc6bc5250a9580",
+  "independent_rank_checks": [
+    {
+      "ambient_rank": 2606,
+      "augmented_rank": 2606,
+      "gram_rank": 900,
+      "inclusion_rank": 1744,
+      "prime": 2
+    },
+    {
+      "ambient_rank": 2606,
+      "augmented_rank": 2606,
+      "gram_rank": 340,
+      "inclusion_rank": 1219,
+      "prime": 3
+    }
+  ],
+  "int64_sum_bound": 20901888,
+  "local_profiles": [
+    {
+      "index_valuation": 21,
+      "precision": 20,
+      "prime": 2,
+      "rank_mod_p": 1744,
+      "unresolved": 0,
+      "valuation_counts": {
+        "0": 1744,
+        "1": 4,
+        "2": 1,
+        "3": 2,
+        "9": 1
+      }
+    },
+    {
+      "index_valuation": 606,
+      "precision": 12,
+      "prime": 3,
+      "rank_mod_p": 1219,
+      "unresolved": 0,
+      "valuation_counts": {
+        "0": 1219,
+        "1": 471,
+        "2": 53,
+        "3": 7,
+        "4": 2
+      }
+    }
+  ],
+  "matrix_sha256": "5bb62e07343462cf8ae7c0aa4cdbc3e68b0e32af9f7558af59a8534648673b43",
+  "max_abs_entry": 21,
+  "period_denominator": 10077696,
+  "saturated_full_discriminant_factorization": {
+    "2": 1698,
+    "3": 1281
+  },
+  "saturated_primitive_discriminant_factorization": {
+    "2": 1699,
+    "3": 1282
+  },
+  "saturation_index_factorization": {
+    "2": 21,
+    "3": 606
+  },
+  "schema": "wst-hodge-ambient-period-inclusion/v1",
+  "scope": "Integral inclusion conditional on exact period normalization and generation of primitive homology by affine vanishing cycles plus plane; not integral Hodge conjecture",
+  "shape": [
+    1752,
+    3126
+  ]
+}

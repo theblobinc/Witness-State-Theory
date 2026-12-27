@@ -1,0 +1,210 @@
+{
+  "mu": 2,
+  "prime": 13,
+  "quadratic_monomials": [
+    [
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0
+    ]
+  ],
+  "results": {
+    "minus": {
+      "containing_target_line": 125,
+      "projective_diagonal_quadrics": 2380,
+      "rank_histogram": {
+        "15": 4,
+        "16": 2251
+      },
+      "survivors": [
+        {
+          "quadric": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 15
+        },
+        {
+          "quadric": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 15
+        },
+        {
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 15
+        },
+        {
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "rank": 15
+        }
+      ]
+    },
+    "plus": {
+      "containing_target_line": 125,
+      "projective_diagonal_quadrics": 2380,
+      "rank_histogram": {
+        "15": 4,
+        "16": 2251
+      },
+      "survivors": [
+        {
+          "quadric": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 15
+        },
+        {
+          "quadric": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 15
+        },
+        {
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 15
+        },
+        {
+          "quadric": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "rank": 15
+        }
+      ]
+    }
+  },
+  "schema": "wst-hodge-diagonal-quadric-screen/v1",
+  "scope": "F_p diagonal quadrics only; line-free (2,3) CI candidates with q nonzero on the 20 designated lines; rank <=15 necessary, not sufficient; no char-zero exclusion"
+}

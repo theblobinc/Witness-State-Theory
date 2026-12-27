@@ -1,0 +1,19 @@
+{
+  "prime": 3,
+  "profile": {
+    "index_valuation": 585,
+    "precision": 7,
+    "prime": 3,
+    "rank_mod_p": 1227,
+    "unresolved": 16,
+    "valuation_counts": {
+      "0": 1227,
+      "1": 468,
+      "2": 54,
+      "3": 3
+    }
+  },
+  "rank_mod2": 1752,
+  "rank_mod3": 1227,
+  "scope": "finite enlarged set of actual cycles only; unresolved entries are rational rank zero"
+}

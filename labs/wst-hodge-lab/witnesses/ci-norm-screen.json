@@ -1,0 +1,326 @@
+{
+  "degree_triples": 35,
+  "matches": {
+    "82": [],
+    "630": [],
+    "9610": []
+  },
+  "scope": "single regular complete intersections of three degrees 1..5 in P5 contained in the degree-six fourfold, primitive projection only; not a screen of combinations or general cycles",
+  "rows": [
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "degree": 1,
+      "primitive_square": "125/6"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "degree": 2,
+      "primitive_square": "100/3"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3
+      ],
+      "degree": 3,
+      "primitive_square": "75/2"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        4
+      ],
+      "degree": 4,
+      "primitive_square": "100/3"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        5
+      ],
+      "degree": 5,
+      "primitive_square": "125/6"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "degree": 4,
+      "primitive_square": "160/3"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "degree": 6,
+      "primitive_square": "60"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        4
+      ],
+      "degree": 8,
+      "primitive_square": "160/3"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        5
+      ],
+      "degree": 10,
+      "primitive_square": "100/3"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3
+      ],
+      "degree": 9,
+      "primitive_square": "135/2"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        4
+      ],
+      "degree": 12,
+      "primitive_square": "60"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        5
+      ],
+      "degree": 15,
+      "primitive_square": "75/2"
+    },
+    {
+      "degrees": [
+        1,
+        4,
+        4
+      ],
+      "degree": 16,
+      "primitive_square": "160/3"
+    },
+    {
+      "degrees": [
+        1,
+        4,
+        5
+      ],
+      "degree": 20,
+      "primitive_square": "100/3"
+    },
+    {
+      "degrees": [
+        1,
+        5,
+        5
+      ],
+      "degree": 25,
+      "primitive_square": "125/6"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "degree": 8,
+      "primitive_square": "256/3"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3
+      ],
+      "degree": 12,
+      "primitive_square": "96"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        4
+      ],
+      "degree": 16,
+      "primitive_square": "256/3"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        5
+      ],
+      "degree": 20,
+      "primitive_square": "160/3"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3
+      ],
+      "degree": 18,
+      "primitive_square": "108"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        4
+      ],
+      "degree": 24,
+      "primitive_square": "96"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        5
+      ],
+      "degree": 30,
+      "primitive_square": "60"
+    },
+    {
+      "degrees": [
+        2,
+        4,
+        4
+      ],
+      "degree": 32,
+      "primitive_square": "256/3"
+    },
+    {
+      "degrees": [
+        2,
+        4,
+        5
+      ],
+      "degree": 40,
+      "primitive_square": "160/3"
+    },
+    {
+      "degrees": [
+        2,
+        5,
+        5
+      ],
+      "degree": 50,
+      "primitive_square": "100/3"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3
+      ],
+      "degree": 27,
+      "primitive_square": "243/2"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        4
+      ],
+      "degree": 36,
+      "primitive_square": "108"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        5
+      ],
+      "degree": 45,
+      "primitive_square": "135/2"
+    },
+    {
+      "degrees": [
+        3,
+        4,
+        4
+      ],
+      "degree": 48,
+      "primitive_square": "96"
+    },
+    {
+      "degrees": [
+        3,
+        4,
+        5
+      ],
+      "degree": 60,
+      "primitive_square": "60"
+    },
+    {
+      "degrees": [
+        3,
+        5,
+        5
+      ],
+      "degree": 75,
+      "primitive_square": "75/2"
+    },
+    {
+      "degrees": [
+        4,
+        4,
+        4
+      ],
+      "degree": 64,
+      "primitive_square": "256/3"
+    },
+    {
+      "degrees": [
+        4,
+        4,
+        5
+      ],
+      "degree": 80,
+      "primitive_square": "160/3"
+    },
+    {
+      "degrees": [
+        4,
+        5,
+        5
+      ],
+      "degree": 100,
+      "primitive_square": "100/3"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        5
+      ],
+      "degree": 125,
+      "primitive_square": "125/6"
+    }
+  ]
+}

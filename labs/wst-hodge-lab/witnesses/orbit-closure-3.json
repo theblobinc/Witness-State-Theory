@@ -1,0 +1,120 @@
+{
+  "added_cycles": [
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        0,
+        4,
+        5,
+        1,
+        3,
+        2
+      ],
+      "row_sha256": "66dc50629488093d43b96985232af9555fa7f92ca16fae8885a26df881841991",
+      "translate_index": 0
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        4,
+        0,
+        5,
+        1,
+        3,
+        2
+      ],
+      "row_sha256": "e3b2e9f183d0988063a974c374be60de8575caff4928fb5ef373b07f29c52e50",
+      "translate_index": 0
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        4,
+        5,
+        1,
+        0,
+        2,
+        3
+      ],
+      "row_sha256": "29a44844d0dafb2e5d5f30c0ee8441d452cb72f7b31151be637d2c8afdac67cd",
+      "translate_index": 3690
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        4,
+        5,
+        1,
+        0,
+        2,
+        3
+      ],
+      "row_sha256": "8e6fa7b7179ad5aac8e7b41518b0e26b4dd0e7a0a561dd856d75d1f52b50ca35",
+      "translate_index": 2725
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        4,
+        5,
+        1,
+        0,
+        3,
+        2
+      ],
+      "row_sha256": "492dac9b9438dd0f959e414f0ff311637f5dba6df7f36e0097f0a88b32536fe4",
+      "translate_index": 3690
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        4,
+        5,
+        1,
+        3,
+        0,
+        2
+      ],
+      "row_sha256": "3f87664b4447adb80188684b3da2e5f07e3bfabde51303de08a95466d0768224",
+      "translate_index": 3690
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        4,
+        5,
+        1,
+        3,
+        0,
+        2
+      ],
+      "row_sha256": "2f8065b5d2336d8dc065ea94955381c8949063c020689e2d881d36eb0d297c5e",
+      "translate_index": 2725
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        4,
+        5,
+        0,
+        1,
+        3,
+        2
+      ],
+      "row_sha256": "c979f46d60a7721308a19a62745083e4fc154bb0a67fe02da683e76c4724b7a4",
+      "translate_index": 3690
+    }
+  ],
+  "basis_sha256": "073a45668b67d0abe27030fddea473aaa78102f7728c11b3c6a03a5bbfa81793",
+  "closed_rank": 1227,
+  "complete_modp_orbit_closure": true,
+  "enlarged_matrix_sha256": "e736f354204dbab32772b3bba16c138b71c3edb75fa5a39e471c8a67bb398a46",
+  "generator_applications": 12260,
+  "generator_controls": 30,
+  "initial_rank": 1219,
+  "matrix_sha256": "8685ca384d015603eeaf9b2dff60c01963b97ae7820235385d0f2016d23c4bb7",
+  "prime": 3,
+  "schema": "wst-hodge-full-orbit-modp-closure/v1",
+  "scope": "closure of all three seed cycle families under coordinate permutations and diagonal sixth-root translations over F_p; no claim about other geometric cycles or higher p-power Smith invariants",
+  "target_rank": 1752
+}

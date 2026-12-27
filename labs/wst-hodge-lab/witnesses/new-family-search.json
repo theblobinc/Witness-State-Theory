@@ -1,0 +1,30 @@
+{
+  "added_cycles": [],
+  "basis_sha256": "073a45668b67d0abe27030fddea473aaa78102f7728c11b3c6a03a5bbfa81793",
+  "closed_rank": 1227,
+  "enlarged_matrix_sha256": "e736f354204dbab32772b3bba16c138b71c3edb75fa5a39e471c8a67bb398a46",
+  "families": [
+    {
+      "degree": 6,
+      "family": "cubic-triple-linear",
+      "orbit_generator_applications": 0,
+      "rank_after": 1227,
+      "rank_before": 1227,
+      "seed_support": 30
+    },
+    {
+      "degree": 12,
+      "family": "cubic-triple-pair",
+      "orbit_generator_applications": 0,
+      "rank_after": 1227,
+      "rank_before": 1227,
+      "seed_support": 36
+    }
+  ],
+  "generator_controls": 20,
+  "initial_rank": 1227,
+  "matrix_sha256": "e736f354204dbab32772b3bba16c138b71c3edb75fa5a39e471c8a67bb398a46",
+  "schema": "wst-hodge-cubic-identity-family-search/v1",
+  "scope": "five complete-intersection seed families, full mod-3 symmetry span, conditional on residue comparison and regular sequence argument",
+  "target_rank": 1752
+}
