@@ -142,3 +142,28 @@ into equality with the ambient group and cancel three via integral
 coordinate injection. The latter attempts numerical RR/Serre-duality
 effectivity and integral class reconstruction. Neither asserts the
 geometric hypotheses, and compilation may require corrections.
+
+## Follow-up: explicit divisor equation data (2026-12-27)
+
+HodgeExplicitDivisorData.lean compiled with Lean 4.35.0 on Production-4
+(exit 0, 122.660 seconds, source SHA-256
+59594e5dc3932851e5ad85e9ebe62dd4b5388809ade4b3a4edf41a0a8e91fa76).
+It checks the explicit coefficient identity F=Q*A+C*C' by kernel decide
+using the integral coefficient basis and mu^4=mu^2-1, c0^3=2 reduction;
+includes degree-six exponent coverage, exported period vector equality,
+the two finite symmetry equalities, and all exported coefficients of the
+four modular unit identities. 37 audited declarations, two axiom-free
+and 35 with only standard axioms. No sorryAx or native_decide.
+Running recent-batch totals: 15 modules, 141 declarations, 29 axiom-free;
+the earlier separate RankData disclosure remains unchanged. Full
+source-bound receipt and axiom output in the suite. The source does
+not construct schemes, prove the residue-to-Betti comparison, or prove
+the geometric smoothness criterion. The polynomial and modular
+certificate arithmetic are what is kernel checked; the classical
+geometric proofs and direct cone reconstruction are in
+EXPLICIT_DIVISOR_CONSTRUCTION.md.
+
+The two existing drafts for integral subgroup closure and RR remain
+unqualified. RR/Lefschetz existence is no longer a prerequisite for
+constructing this explicit divisor, though geometric formalization
+remains part of the wider lab programme.

@@ -177,6 +177,205 @@
       "stderr": "",
       "stdout": "'WST.Hodge.ConePeriodTransfer.index_bound' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ConePeriodTransfer.transfer_add' depends on axioms: [propext]\n'WST.Hodge.ConePeriodTransfer.sum_mul' depends on axioms: [propext]\n'WST.Hodge.ConePeriodTransfer.transfer_compact_relation' depends on axioms: [propext, Quot.sound]\n"
     },
+    "HodgeExplicitDivisorData.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.ExplicitDivisorData.chart0Block0": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart0Block1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart0Block2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart0Block3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart0Block4": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart0Block5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart1Block0": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart1Block1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart1Block2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart2Block0": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart2Block1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart2Block2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart2Block3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart2Block4": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart2Block5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart3Block0": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart3Block1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart3Block2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart3Block3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart3Block4": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.chart3Block5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.exchange": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock0_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock10_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock11_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock1_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock2_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock3_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock4_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock5_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock6_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock7_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock8_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.expBlock9_check": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ExplicitDivisorData.exponent_coverage": [],
+          "WST.Hodge.ExplicitDivisorData.exported_period_agreement": [],
+          "WST.Hodge.ExplicitDivisorData.stabilizer": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 37,
+        "missing": [],
+        "passed": true,
+        "printed_count": 37,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "Finite polynomial coefficient identity, exported period equality, symmetry, modular Jacobian unit identities; no formal geometric residue or smoothness theorem",
+      "seconds": 122.66,
+      "source": "HodgeExplicitDivisorData.lean",
+      "source_sha256": "59594e5dc3932851e5ad85e9ebe62dd4b5388809ade4b3a4edf41a0a8e91fa76",
+      "stderr": "",
+      "stdout": "'WST.Hodge.ExplicitDivisorData.expBlock0_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock1_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock2_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock3_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock4_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock5_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock6_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock7_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock8_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock9_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock10_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.expBlock11_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.exponent_coverage' does not depend on any axioms\n'WST.Hodge.ExplicitDivisorData.exported_period_agreement' does not depend on any axioms\n'WST.Hodge.ExplicitDivisorData.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart0Block0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart0Block1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart0Block2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart0Block3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart0Block4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart0Block5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart1Block0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart1Block1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart1Block2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart2Block0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart2Block1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart2Block2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart2Block3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart2Block4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart2Block5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart3Block0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart3Block1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart3Block2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart3Block3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart3Block4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ExplicitDivisorData.chart3Block5' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
     "HodgeLineComponentData.lean": {
       "axiom_audit": {
         "axioms": {

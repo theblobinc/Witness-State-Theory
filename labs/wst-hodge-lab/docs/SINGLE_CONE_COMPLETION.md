@@ -232,3 +232,24 @@ a cold mathematical review of the cone comparison and the integral
 surface extension, explicit algebraic representatives of D if desired,
 formal Chow-to-Betti and residue/Pham correspondence in Lean, and
 generalization validation on other degrees. No Lean proof is asserted.
+
+## Explicit-cycle update (2026-12-27)
+
+The earlier Lefschetz (1,1) existence step for D is no longer needed
+for the particular cone construction. See
+[EXPLICIT_DIVISOR_CONSTRUCTION.md](EXPLICIT_DIVISOR_CONSTRUCTION.md).
+A smooth degree-six CI over Q(mu,c0) now realizes the shifted target
+E; C_known consists of the explicit 37 known terms, so D=E-C_known+H
+is a signed integral algebraic divisor with no division. Direct
+fourfold residue evaluation on the explicit E cone and all 37 shift
+cones plus h^2 reproduces the previous full D-cone period hash and
+plane pairing. The same 45 orbit words and the two modular full-rank
+certificates apply to explicit cycle classes. This supersedes the older
+"explicit algebraic representatives of D" gate; it does not substitute
+for the classical integral ambient/residue comparison and independent
+review of the new construction, or the full geometric Lean theorem.
+
+Muse's Part 41 external fourfold replay completed at 09:51 and Part 42
+reviewed the cold replay and divisor-data arguments, as reported by the
+user. The new explicit equations were developed subsequently and
+require their own external review.

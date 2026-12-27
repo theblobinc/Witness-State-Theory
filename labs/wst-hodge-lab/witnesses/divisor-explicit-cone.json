@@ -1,0 +1,235 @@
+{
+  "D_cone_degree": 0,
+  "D_cone_period_sha256": "366eb92117337fa91442512b5f2a9e8c2793472a98686f77a6a861b484a93983",
+  "D_cone_plane_pairing": -1,
+  "entrywise_comparisons": 295488,
+  "explicit_E_cone_period_sha256": "97d7a9e92aa4ef0bf7660a635b07ef3893aa865a9b8195dfd462933ee42c8e70",
+  "explicit_E_cone_plane_pairing": 0,
+  "hyperplane_coefficient": 1,
+  "schema": "wst-hodge-explicit-divisor-cone/v1",
+  "scope": "Explicit signed integral algebraic cycles, no geometric division or Lefschetz existence step; residue/Betti comparison and integral ambient lattice identification still classical prerequisites.",
+  "shift_controls": [
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "c00daa771e111dca309b35c3a02a14646d2ea856bc633ff2478d5afef08419d7",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "ff92077fda508a9e18f5427afcd0442c5cbfe8e86072e4ed1410750529994ce0",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "61636b7f685de2a1540518a456195eba249161f62af1fe61d949726863fcc964",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "00b9d0409a2c1c802fd2692360dc4a448449e2ae818c07eb1b1e6c65385f1e66",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "d2f14f98edd936f4a4a5510967859e0a36fc9ec11239d06c9aaf9d3af03cb5fe",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "259cca63b6fb76cf580b203e17f9bd88caf3174b0478f99eee761c6f5fdab999",
+      "plane_pairing": 1
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "a3601dc08a6302a0dfd438c6b1c4cabe7db70d28f570b56912b9bf5f73d5132c",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -2,
+      "kind": "line",
+      "period_sha256": "d22986fb5a3abf503491b37081e7447ac059b51c604393130510a323e3f95351",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 2,
+      "kind": "line",
+      "period_sha256": "7378b2e1857686c92788d463c9fef055b6f4c58902cd02da0fee5909b6d79458",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "3a7d890ccb6f48b6393a05346564459f76858a7f85071d782bfc7606e515764f",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -2,
+      "kind": "line",
+      "period_sha256": "6238912b7f2dd8d510fa185b40213a0f7988337193bbd55367694496bad83097",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 2,
+      "kind": "line",
+      "period_sha256": "6bab57d8c3270d765b547757b70b54af27ff9eb021e0d5d275fae69ec55f868d",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "afb69a1e19850d35355f2d6bdf5ff4d34be7bd030f7c9f91f4f4c8595c5655bc",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "1ca7afa28cf38e0f06bffd6afc17e369d9388a61f7d6b283aacc01dbeb598801",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "741efa2217cd26009a7cd512a962eeb7b2423a1ccda5dc6047ce9bd7d5bc1db9",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 2,
+      "kind": "line",
+      "period_sha256": "3bef7ab93f3e0340011a0a56ad84009d6089043f27441c964bc29cb353c59921",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "1f5536a602076ab2cf57decfa4a7e62e940c3f6ca9d2e2775418fbe8480a0f5e",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "f06c72b886b218fbb0b396200c144944e6757e6198e4970eea847eb55af17bbf",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "d1be6bca1cdc896adebbfde73a59a9576b7534d3b9e9e059579c9f03231af1e1",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "2b76794a0b276ea1944f1083fc4e49d2fc597174ac13e46b02b50602e1987952",
+      "plane_pairing": 1
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "1df27970439ac31c34cbc5821c35b33bf2640dcafd6b47a11d276c6955182d39",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "a3832682cecbb05afa3f1e858f252d8d221e6b98abe0adba61e70d06a4bfd83c",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "1826a3887e3eb0aa932f10085aaf62705f79c3cf0063cae07a551b6ef13c85df",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "2ef6ca6842929d1c9557d79abee075a8fff61012cdb34ce15b0122da14cbf5f2",
+      "plane_pairing": 1
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "e076fa719bbcc63742a926eccc380f37a7c850428be931ee8281d43e4b1effe4",
+      "plane_pairing": 1
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "8e7cfa0ceaa15f4b78eb94bdc4f6688f2322e6b5ca74be9e76f2e14ec6adf8ac",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "d8b1bf320634acb9e5a823644477f8b57adaccc1049147d8d1e3ff315235c462",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "ab8195cf9142410a4558e51ecfa0f2cff39a6675cc78d4ce734c4cce64fd261b",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -2,
+      "kind": "line",
+      "period_sha256": "4b4a0f97c23973eaa0e914854de29fcb239df83e32e4bab6f39358fbc84e0ba9",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "8df390b4551387b28b90173c7ee5fc567add22df3b565baf0d9e4aa00cc0285e",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "line",
+      "period_sha256": "7d9e3fea846f017b53887df76339f772326e63cfbe74e94256b584a603f450d5",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "line",
+      "period_sha256": "ef7842e85e79c90597ab7d6a3b81ef525bffe003ed9f2feaf23adc1851938d2a",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 2,
+      "kind": "line",
+      "period_sha256": "3626e1bcda4e695c1e54f00b5b2aabbf71e877de03a9d3f3cb39549eb632a107",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": 1,
+      "kind": "aoki",
+      "period_sha256": "41659520229a549b38655854d7bf79092f59d797bfe5d81e534a9ebbb032b0cd",
+      "plane_pairing": 1
+    },
+    {
+      "coefficient": 1,
+      "kind": "weighted",
+      "period_sha256": "dc4e79b539f1dbc0aea854c44ced8c8aef6fecdc66126f075a7eed45116e84c7",
+      "plane_pairing": 1
+    },
+    {
+      "coefficient": 1,
+      "kind": "weighted",
+      "period_sha256": "3d96c09fc1c8b110eb7250085660c4bc5f454266145cc9a2e830c270d05e3977",
+      "plane_pairing": 0
+    },
+    {
+      "coefficient": -1,
+      "kind": "weighted",
+      "period_sha256": "c1051297afb5dc6d9836d7fcd4c62011a57d0eb7a549ddbc291fa26e9146c636",
+      "plane_pairing": 0
+    }
+  ]
+}

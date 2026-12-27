@@ -1,0 +1,12 @@
+{
+  "binary_R_tested": 2197,
+  "binary_square_solutions": 12,
+  "line_free_norm_solutions": 0,
+  "line_intersection_mismatch_histogram": {},
+  "matching_candidates": [],
+  "mu": 2,
+  "p": 13,
+  "q_variants_with_known_line": 12,
+  "schema": "wst-hodge-symmetric-norm-search/v1",
+  "scope": "All normalized symmetric norm solutions over this prime field with no known Fermat line in q. No assertion about extension-field solutions or reduction of complex solutions."
+}

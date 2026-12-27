@@ -1,8 +1,6 @@
 # Explicit equations for the integral divisor: low-degree construction target
 
-**Status:** exact finite arithmetic witness; conditional classical effectivity
-argument; no defining equations of the new effective curve yet. This is not a
-Lean-qualified geometric theorem or a claim about the general Hodge conjecture.
+**Update 2026-12-27:** explicit smooth characteristic-zero equations for the plus and minus representatives have now been found. See [EXPLICIT_DIVISOR_CONSTRUCTION.md](EXPLICIT_DIVISOR_CONSTRUCTION.md) for the exact equations, smoothness certificate, full period comparison and the direct explicit cone. The original search history below is preserved; the former equation-existence caveat has been discharged conditional on the residue-to-Betti comparison. The full geometric Lean theorem and general Hodge conjecture remain open.
 
 ## 1. Reduce the size of the target, not the class modulo known curves
 
@@ -89,7 +87,11 @@ search specification, not an actual point of the Hilbert scheme.
 Existence follows from the conditional effectivity argument; equations
 of a specific point still must be extracted.
 
-## 3. Smaller ansatz: quadratic/cubic complete intersection
+## 3. Quadratic/cubic complete intersection (historical search stage)
+
+For an integral representative this form is necessary, as derived below.
+The new explicit construction now realizes a smooth integral representative;
+the following paragraph records the earlier search perspective.
 
 A degree-6 genus-4 (2,3) complete intersection would be a convenient
 representative, but this ansatz does not cover arbitrary effective Cartier
