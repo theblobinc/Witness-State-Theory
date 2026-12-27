@@ -1,0 +1,326 @@
+{
+  "base_residue_polynomial_match": true,
+  "by_matching": [
+    {
+      "intersection_counts": {
+        "-4": 15,
+        "0": 125,
+        "1": 75,
+        "21": 1
+      },
+      "matching": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "-4": 6,
+        "0": 150,
+        "1": 60
+      },
+      "matching": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "-4": 6,
+        "0": 150,
+        "1": 60
+      },
+      "matching": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "-4": 6,
+        "0": 150,
+        "1": 60
+      },
+      "matching": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "-4": 6,
+        "0": 150,
+        "1": 60
+      },
+      "matching": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "-4": 6,
+        "0": 150,
+        "1": 60
+      },
+      "matching": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "0": 180,
+        "1": 36
+      },
+      "matching": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "intersection_counts": {
+        "-4": 6,
+        "0": 150,
+        "1": 60
+      },
+      "matching": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  ],
+  "intersection_counts": {
+    "-4": 51,
+    "0": 2465,
+    "1": 723,
+    "21": 1
+  },
+  "matching_count": 15,
+  "ordered_pairings_covered_by_symmetry": 10497600,
+  "plane_count": 3240,
+  "relative_pairings_checked": 3240,
+  "rows_sha256": "c82fe637440c14de4874d554f2dcc200567a0e8dc717114a2708e55e5de6badf",
+  "schema": "wst-hodge-cross-matching-plane-pairing/v1",
+  "scope": "Classical clean excess intersection vs exact residue numerators; all ordered pairs covered by transitive permutation/diagonal symmetry, not individually computed. No integral Pham basis, signed period binding or Lean geometric theorem claimed."
+}
