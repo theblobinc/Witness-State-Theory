@@ -82,6 +82,82 @@
       "stderr": "",
       "stdout": "/tmp/wst-hodge-bitlaws-45q0876z/HodgePackedBitLaws.lean:17:43: warning: This simp argument is unused:\n  ha\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'WST.Hodge.PackedBitLaws.goodRow_valid' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedBitLaws.plus_mod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedBitLaws.scale_mod' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedBitLaws.plus_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedBitLaws.scale_valid' depends on axioms: [propext, Quot.sound]\n"
     },
+    "HodgePackedListAssembly.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedListAssembly.checked_family": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 1,
+        "missing": [],
+        "passed": true,
+        "printed_count": 1,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+        "HodgePackedRowTrace.lean": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b"
+      },
+      "host": "tbi-production-4",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "olean_sha256": "62e705916414674c5dd255323fbb96acb00eaaf42254311c15c0dd44d817d657",
+      "qualified": true,
+      "receipt_read_execution_id": "9dd68ec67a9d41fc8076d74afc384e5f",
+      "remote_compile_root": "/tmp/wst-hodge-list-assembly-2tf8u71t",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "General ordered-list proof, not a full minor or geometry qualification.",
+      "seconds": null,
+      "source": "HodgePackedListAssembly.lean",
+      "source_receipt": "/tmp/wst-hodge-list-assembly-20261227.json",
+      "source_sha256": "ba58fea89d99b692f1942576277abc8fcd7ee580d0edc55a2df8f0a3d5f0e54b",
+      "stderr": "",
+      "stdout": "'WST.Hodge.PackedListAssembly.checked_family' depends on axioms: [propext, Quot.sound]\n\n"
+    },
+    "HodgePackedListKernel.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedListKernel.checked_list_zero_kernel": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 1,
+        "missing": [],
+        "passed": true,
+        "printed_count": 1,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+        "HodgePackedBitLaws.lean": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a",
+        "HodgePackedListAssembly.lean": "ba58fea89d99b692f1942576277abc8fcd7ee580d0edc55a2df8f0a3d5f0e54b",
+        "HodgePackedModularDot.lean": "14c7000e4e2db18dcb3b26d86a75c582bac320dc39c3f233485c091e97bc22a1",
+        "HodgePackedRowTrace.lean": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b",
+        "HodgePackedTraceModularSound.lean": "e830470c33c2f9a1958140f8813d5f545de43734af0563bf6ed74e06b86561f1",
+        "HodgePackedTraceStructure.lean": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9"
+      },
+      "host": "tbi-production-4",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "olean_sha256": "3a60ee13b7c7753f919f4cdccd61eaf187b5f3b9fdff6e571edfc5b4441e6ebd",
+      "qualified": true,
+      "receipt_read_execution_id": "ea4912f75e674019871cffbd19662859",
+      "remote_compile_root": "/tmp/wst-hodge-list-kernel-v7ymj41c",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "General ordered-list proof, not a full minor or geometry qualification.",
+      "seconds": 2.009,
+      "source": "HodgePackedListKernel.lean",
+      "source_receipt": "/tmp/wst-hodge-list-kernel-20261227.json",
+      "source_sha256": "a98ab4d76622f2f72f917b875607e8d60acec678db2a8dec4406652be433e4f8",
+      "stderr": "",
+      "stdout": "'WST.Hodge.PackedListKernel.checked_list_zero_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n"
+    },
     "HodgePackedModularDot.lean": {
       "axiom_audit": {
         "axioms": {
@@ -380,5 +456,5 @@
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",
-  "scope": "Qualified packed atom and checker, real-width prefix checks, general structural and modular arithmetic and full natural-residue trace soundness; not full minor determinant or geometric Hodge theorem."
+  "scope": "Qualified packed core arithmetic, natural-residue trace soundness and ordered-list kernel; not full minor determinant or geometric theorem."
 }

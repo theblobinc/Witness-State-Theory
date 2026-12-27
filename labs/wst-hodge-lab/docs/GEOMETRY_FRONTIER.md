@@ -51,3 +51,7 @@ Qualified 3 additional modules / 17 declarations: actual list structure, per-coo
 ## General core nullspace soundness now qualified
 
 HodgePackedTraceModularSound compiled rc0, five general declarations. For any width, either prime, accepted row family and shared pivot trace, the actual packed modular nullspace equals coordinatewise zero modulo p on natural representatives. The qualified core proof is not a Mathlib determinant theorem or a proof that the input is geometric. Exact full-input regeneration succeeded on Production-4; mod2 data compiled, first chunk pending; mod3 data hit default heartbeat limit, retry runner adjusted. Full concrete checks and all geometric comparison gates remain open.
+
+## Ordered-list and integer determinant endpoint update
+
+The general packed ordered-list-to-natural-kernel proof is now qualified (25 modules / 181 declarations, all standard-only or axiom-free). One of 220 concrete chunks is qualified. The [direct finite-field and integer determinant bridge](PACKED_ZMOD_BRIDGE.md) isolates the remaining Mathlib proof and exact integer matrix input equality. The latter must refer to actual evaluation maps, not a file hash. Projective gluing, Betti/residue, Chow and the geometric spanning theorem remain open.
