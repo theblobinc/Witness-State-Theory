@@ -27,3 +27,7 @@ The Fermat sextic rational Hodge conjecture is already known. See docs/replicati
 New lanes reproduce the three algebraic cycle families and exact projected intersection blocks,
 and screen 22 other degree/dimension combinations (including the sextic baseline).
 Run `python3 src/run.py --force` to replay all six lanes. The Lean source proves finite arithmetic only; consult the host qualification receipt.
+
+## Lean layers
+
+The lab's Lean tree has two layers. The finite layer (lean/HodgeFinite.lean) verifies the sextic census arithmetic exactly. The geometric layer (lean/HodgeGeometry.lean, HodgeProjectors.lean, HodgeRankData.lean, HodgeSchemeBridge.lean) is a conditional algebraic formalization: all four modules compile under Lean 4.35.0 (qualification receipt results/geometry-lean-latest.json, 2026-12-27T11:42:29Z, 4/4 PASS rc 0, no sorryAx; HodgeRankData's data theorems use native_decide and carry its generated axioms — disclosed in STATE.md). Compile qualification discharges none of the geometric obligations: cycle codimension/purity, the Chow-to-Betti cycle-class map, the residue-cohomology correspondence, rational descent and geometric spanning remain OPEN (docs/GEOMETRY_FRONTIER.md, docs/proof-obligations.md).
