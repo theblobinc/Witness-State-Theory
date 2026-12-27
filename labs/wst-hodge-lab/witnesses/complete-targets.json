@@ -1,0 +1,45 @@
+{
+  "closed_family_matrix_sha256": "e736f354204dbab32772b3bba16c138b71c3edb75fa5a39e471c8a67bb398a46",
+  "complete_target_count": 525,
+  "divisor_counts": {
+    "27": 8,
+    "3": 465,
+    "81": 2,
+    "9": 50
+  },
+  "gram_sha256": "b01e342f3cf76fd8cd28a486e1535b8edef4cd2021cfc37355cc6bc5250a9580",
+  "initial_target_count": 465,
+  "known_family_rank": 1227,
+  "lift_rounds": [
+    {
+      "denominator": 3,
+      "max_abs_coefficient": 3,
+      "replacements": 533,
+      "round": 1
+    },
+    {
+      "denominator": 9,
+      "max_abs_coefficient": 38,
+      "replacements": 62,
+      "round": 2
+    },
+    {
+      "denominator": 27,
+      "max_abs_coefficient": 114,
+      "replacements": 9,
+      "round": 3
+    },
+    {
+      "denominator": 81,
+      "max_abs_coefficient": 342,
+      "replacements": 2,
+      "round": 4
+    }
+  ],
+  "lifted_basis_sha256": "c94c90f4b09fc6f374c8d3fe23843d6aa7c1da1d2b24a543de53e7649efc8330",
+  "original_matrix_sha256": "5bb62e07343462cf8ae7c0aa4cdbc3e68b0e32af9f7558af59a8534648673b43",
+  "rank_with_targets": 1752,
+  "schema": "wst-hodge-complete-geometric-targets/v1",
+  "scope": "complete basis of mod-3 target quotient for five orbit families, assuming ambient integral comparison; no proof of integral algebraicity",
+  "target_list_sha256": "d692fdca505940aa5c761f73598ed4ac71108c731cb855005c73df986050aa0f"
+}

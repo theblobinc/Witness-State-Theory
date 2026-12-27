@@ -1,0 +1,6295 @@
+{
+  "added_cycles": [
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "5676b201f2da6d17af346c1e5cb9774852ffe409d7372199db08d6ca43748c07",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "9391f3c2ff1f005b6ea736b440efef0182a2b18b582d557210c0899e5238fa7b",
+      "translate_index": 6811
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "b947e25e346da94518c4e6beceef3f2fef05554ba143e1ef6f938ecb09fbecc1",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "43c2506eed8d3f3e7304430f95bcca8d1d86370ea0d3b5cbbab4471e33a0bbc8",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "22f6308ba43e20cebd3a8255156c4d3b8cb4373224091afb1d01c600d3d2d712",
+      "translate_index": 6811
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "0d4a70562d821bb83ddb2ec8bd653c567cf7bed73ba102a93847ee447e5ce17a",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "30bbdfb2e8d4ff3524efc8e85e99f456df307d017aafc69db93a18e37a8d78f5",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "a04ab03d6442865ac6e371fc6762a9af1385b8dd0b4ce88ece0bc56e5cd1bc12",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "171e3ce874b1b658dc6f12a65b371adaa2800bb5dde4acc78caaa81d4953bf2a",
+      "translate_index": 5449
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "4762d02d704af297b10247e1a8d469a24076fb68e79ed23d70e31cf8dc853704",
+      "translate_index": 6811
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "e62ae1277c33a1e5f70cff40a9a2629f31085f7a90630c11707f522e34abcf28",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "1a5fd58b92b5b5937dc9a82a935bcbde5925320665bd9f4c4b83906e1404d2d3",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "9044516d820b43cec37f1a2366a0481237001f7a648393898a78f64fd35debcc",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "682b1da3e0a420a4b75ab7565b2d8142e8d24a10a4bae3286d997f7a70bb5db8",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "8fb58b655e361e027084090a81595acd7833013ebe6d47690d6a99945bb37879",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "a8fe8f2ba5ccd8e0f6af8b23292b8e907fe0ec394385c18a67a2a2c88d63db43",
+      "translate_index": 5449
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "137e70fbdea2170e63a0ed801be0377771daef64dc5951a2c7d2db639f03aa1f",
+      "translate_index": 5449
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        1,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "029eadc62346f03899a2fba0bd41b556dbfb368db7d0037d5a528d676cd79c50",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "b0e769f244411d5816a06c7684693cc7c9d78cb57c0690434ac3024c7414e646",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "14139fa153db767e731ff92a2458cedd1674d23741d275f6bddcf0fbd2a6c323",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "8b19cc1e7140d444fe3b4411dedd807ddbb1547575f9414933409925e39b5859",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "8dde9d782c848ba60e8f2c429aae899db3a20c7e8c95f4c22387cb3d8eacea85",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "68a0968edc727a97a881019e585664dad5b04a5df7b4b6efdf2e6882312bb1c5",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "fec76d8c3e4e7d347e5a6a57b8ce443274d0b57b191b7e728b5e5cb353b8156c",
+      "translate_index": 5449
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "1660f75b81ce0ab5a8c94caead9315b9cd937cb7dd4a6b10eed046d2f66d48c0",
+      "translate_index": 5053
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        1,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "7930d7d9bb75d251a96963a3efe11d0e1ff742a9f72f034d19b54b943ad2b6d2",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "4869c1490fd5d5aac2fb4f65c94d0e19860b9652a67dc2f54163ec5e925b2f91",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "fabdac3041d14bd37db3f89bef86651595f92dd4aada4ffe3edae0d434d7d233",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "9513a115a52f49a6725dcf6930d13c7b408034abfc85f955909baa4cd8486825",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "a937b5fa0d4853edd789acee9cbb34c0c1b80dc234fbfe1d1b257cafa34254ad",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "3ca6133d1660c6ca4f88c10342f78ed3ac06b69860347634a3c8235ed6ededf7",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "4519ea120a2b86c767262861b2bb2095ba7a593aef8a71c67d3ffac3fb3fb1fa",
+      "translate_index": 5053
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        1,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "620c5b07f3b039c8259acf9992a8178e6281ff91067ee95f172a5177a7cc6ffc",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        1,
+        0,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "67b11bb5e263362bc92a1818959d7c9bbcdacaf3558567bd00886c18fc091b35",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "ec6d00b1b2b8903a08a425a4d5f80a6057585ad74d8b7f82f152ef719803baf6",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        4,
+        0,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "289db4e1d85c3f3e6d38e494c8465e687438304765b86b2d4998781428d509c1",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "7c4c40eb0229d393058941ee40b528a1c87f59489c5184a54ea90f6909007af4",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        4,
+        0,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "7d7cbe943157b27ab3f97da67a5f24294614f342ae7afc236f9834defa5843f1",
+      "translate_index": 5053
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        4,
+        1,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "e86b674464ccad4fe1f2eea111d0c0412de3d0cdbd8876c6e46686d53f7ff8dd",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        1,
+        4,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "088900a8a0cf078a7597014af39559659dee56888efc7435d5de5004b81021d4",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        1,
+        3,
+        4,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "3d4123ba9e0fd09231e8f670038dfd36710e7e31fb55c6623564e7c808d3fa17",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        4,
+        0,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "a9025975b58e0f1cc43c0c3dc363b4392b16373669dd9204fa1ed2c84963b48a",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        4,
+        1,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "c0681d74741a4c4f1e0602e96e6586d709dd34a65e3e8f74c2a07288016f5c84",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        1,
+        4,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "0a855fa65d5c463434657cf3963ac8b76fea322fe13e96ba3deaf24c672b2f56",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-diagonal",
+      "permutation": [
+        3,
+        4,
+        1,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "25705e8be8622e96a1a2df42314eb86e07d95638f861f99a3f89a724bd893145",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "368ea45f2b70eba00632cebd7b67d8c9ed0db205b203280fe88a5f072f563d3a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "baf4aec12c4f44d7314c71eb9241f43e0d8e1159ea2f9e78d6d96d51faa47c8d",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "13e26b5f9618f3cdc09bc9a456b7f02cb684a9e5176eb25926e47fbbe62319d2",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "1af59e7d0f60afa65c795ffb31bb76820d8a87af4d5c57a65854ebdda600390c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "c0e705e43488f512f2cfc82eff268f3329e5071bf16e9b9b929197eccdc3904d",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "0e8a8a2adcbc0ac4b183b9ef9e01d2aff24b818b1a93d73384da0d72e2f10a59",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "2d32cce2554e4243d27ffae17ac85730d9fcb62644bda5e499f57e70980cebea",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "a2b73f0de9dd9f75b58cb1d8ae3b1c768670c24d9f955abc92cbf2f7edf3bdbc",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "e8bee46bcc892ffb41d514140ab9e8100795cd7ceebddd7656e84ae520bf2b97",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "6befa664c05c854e5d3de85cf53964f391a4fa0821a763bd3133b7cd79761145",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "ead269cc3e30a68e03fe29f005a99056ede03e8a6dd1c15575f13d2b024089c6",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "4cd7f344ebc9e6fc12572a5469df8525a63960b094776caf063948d0bbb43faa",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "dca5da4d1bbe420d93efe185eceb0a0ab439c66f778725c6170ed24ec3134d1a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "420366416b00b5dbbf0c1416813177d45a80576a5a376e576912543107c29ab6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "79cf132dce1a112fbff58048b12230132db93cb1be0831f7eb2e3ac96f894de5",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "90cf2c2e4b34e793965367eb81852a4d09fddf0f3c0ca7a572cc56b06ac21244",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "6ace6dfe164d4764293c769ee3c1b9cb0ac63eb86413a4cb2bf0bf6170d34d2a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "c293f49a793bbd6c501b9e9ddd06741a5b2e84e3dceb5d0040f716fa23eb1a6a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "5b06771aee57fa200a47d1133ed8e7df37d020ee35e8ac37b844f3ae534530b0",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "409f45c7b40c85d45213aa1902884c87a11c2571bff7ac97785566548a760495",
+      "translate_index": 85
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "0b9787199310eb64d60e7397179ced360bdf103a7986ee2492dd0430c1966acf",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "abf8e3c6a2d7af49eba3feeb79e0352d1dfe48248ca41c2e713644674531879e",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "b090438b06de5563cf20783782bedd9e86c80eb37d7de8371843b2768256b65f",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "2c76a120c70060ffc9c6cd6751bda4c6b540e982b9684dcd51a411ef636224da",
+      "translate_index": 6133
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "e34cb104526ef7620bafa3ff998c5fc70199364ef1c4a416aa21e59ca1437592",
+      "translate_index": 1521
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "38f0d55c082857ae6ff233b69c4e59de9f4b9fc9e03dfcb63b5eef384fe0f8aa",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "ebc872d405d4c6a71dc34e503b146b95211e152ee4d0cc042fb6a103b6b78e8c",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "d179a6f74638c98aa31df9a8b43611fccb74dcc61fabe76b72d606f571139492",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "8fdd3690e6008d5999fb90c587dbb95a4ef26ece5f6c7906cb902f105e7338e8",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "0c88adf57684ee5bfe3fa7bf07b56034cc99f0f24a1fdd544d4e347ee8672a41",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "b12e42eb064fb8e6201f1851e491fa908c8c838891c0a87c08e2e67885c34c42",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "9b16e333bb397bb493c13fdcffbb95358a7265235140628de3603c5fcf0aefb8",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "4298f657a971d20fcb806b59ec7ffa688734fb416edd25eabb08de9cc60d2c2d",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "5b13bf158d877aaf9f087650d975b24eb90ffdc1dec0d55b9d89117311232440",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "18be0a166e7e2be1a1bcd9256ad81a88b5b13f549ed2b3bfbb9d6334d6a19447",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "690eb7b2559ce5c36cf166fafa279085b64ab602cef8b1456f6460d0e2dfd6fc",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "0f6ca8422a4239e5bb78bfce0e936483c2823c4b9e71ff592891c6fcecb702f0",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        2,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "ecfadd832d562ff938efd5fd3a082af3d2fbe2d6eb7e47953292faf1b4cccddd",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        3,
+        4,
+        1,
+        5
+      ],
+      "row_sha256": "e64b87941f36bf2b6e0adb10afb182d14879794e04f62f1308a20253addc9413",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "adf812567987b0a83feb918b8bcaa75578e20364e3b082a8e8480f68e96721f0",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "0cf8cb4eb858d3a03861c445cc2b5c0ac13ffa4e64869f13cb88f78eeabf98b1",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "d3d8f8c097d50e255aabe0ac56ee92772d835cf09ab1fc7442d69dffaf89f91b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "3ee8b27bdbb7083788572fa3c933d7f1e7533ba507a3331221b0bc0fa8f38ec6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "60b9616dd038b651d8cb25c99ab67f8ef0d58a545ef17a7f1682cd842e8979c4",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "63e616f034419909a09630a73ffc6c2b745e76329721a6ac3478cc163856c0ef",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "3f618edf23fd6c0491de4191b38e92c9445eca48e6062a2905a5f1788bcd5a52",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "bbcb3e8a32cdf85f4f918fddcc900103472ab7ea5c11013e46a0419eb121f391",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "e0072e1945c4b74c57f89946b55cb7623552449ac4f35efbd5a9db2712a6e35d",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "5bae4243d12bdd4d980454fab8acc1231bfd4b7f31fdf2058955038eb4299cef",
+      "translate_index": 85
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "fd86c60d61c172e8427540602738af1e8ac4a7098b516f3f150fe90cc88435e6",
+      "translate_index": 85
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "312a8d26987161154d95f24acd8668d09246d6c1b121c233784ef529f7aa0c87",
+      "translate_index": 85
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "666cacb401811d56682ef5281c08f4b5848c929d4b07f8d0aca186c7ca7df48d",
+      "translate_index": 7213
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "02521e3ab87f3a6c36fa5140e817d8476598e5c558f114266b7672deab9053c5",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "7ddcada798c396c74960c8d38b1fca464cdf7cb57b4fe7f04977635812dd3880",
+      "translate_index": 6133
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "9ba9f8471814aa25d3124f6d51e5d58f62ee5039b38ed12dfde2af2ee6942d41",
+      "translate_index": 1521
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "d36a2a60e42d2f84e5bb788e46d680361c357bddab20975419d8fa995781cfc1",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "4c695011a5b93c440caa845e9936dae0937bc2edf4c20e122356c346420af3ae",
+      "translate_index": 6133
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "5a732a63c7aec5c16d8b8c6f54ab9cf12fa134024303bad5053d0670dae0a0b3",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "17bf4ccd5897fa4eda3fe68b1da965c96070234c4281851e47f22e39a3bff0bc",
+      "translate_index": 6133
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "ce607030626cec23eeefe3e98d80e8f81dcd8d441564b1efdcd4739d4e29eddd",
+      "translate_index": 6925
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "c54d9d7a52c2aa9878cd172adadd8d9bd2121eae6a29a05d431e0a97d9cc7bab",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "6fcff396ec5f705f313499d316a7411c17fa1b93ab3c35cec2ccab8dc1845407",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "6cb0a0b387b53be1c8b3075307aa2e74bdc42a6663c33ce89869db5b47be1c1c",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "f8124183911eb4c9eb6767224645274d5de8fc56b6c59483a49d31beae67320d",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        2,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "2b2223a8eee1a8e8cb2318d3c246042caf2b748f0cd8147bacb8f670030e270a",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        3,
+        4,
+        1,
+        5
+      ],
+      "row_sha256": "bea487c3872e194fd8cb07bfb0748832fd1a7b43ffeb2f07ed8b68c906244038",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "3b1fb2194938d6979756b7de3450550b06321adce27e2b8c741424542040c0b5",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "53e516f3d64b3d7211ca402d3df2f1132a4b8156537c6f317acc811d8924a30f",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "451927b000c36e73dcefc2c35120d62cf5fb8d919f6a831b22fccb02572dcc1b",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "3980c1e162d2f67e476c5471d36d121abbcff67c0fb407a79427c9d3f2193c2d",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "53440275d885ae11df8515a2a9f913e1fa632b107370759af2874ac43d1a44ba",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "71ee9e38c9f08f5f41cdad1b84ab8553e47ebbda68275fab12d3e7e25a6d9109",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "6040a0d6a5de9cc9ddaedc2ab0bf3dd34a94ff784f239f82906e4d6908d19a7e",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "e9322eb3a2937fe837568ac8b4724f735a28406455ddcf6ed30be374b682d5a6",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "7ac99382c92d859b1de2d779d615e4e132bb2a317c0e9c314e84071386c0b87f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "0e19908d01465a01a01a79a8a1c695ed1ecf8c9e35f6862daea4b9f839b37ce5",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "3b8cb50bde2fba4fdd60bd5cfae9c47dfc587cfe76495e25d473b63318b3d873",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "bf8c35b4865d9b38fc3c93f6a902ab9e62feab4d72b0fb98f8038e2986b4344b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "3c4595b324a097a4181b3bf8caea9638ed1f8b83ae9af85590affad9af59f334",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "e89eacfe1fbca22e9c2c196846494004d8a17339e13706dc92b6fd55bc667345",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "2366c4942db0d58629c6b3b4ca06b7f400a600c5b7aebed4a72e305f4733914e",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        2,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "c0e58f4f9bcba06a523d413be28c307f63e93904cf87a94a482d0ed2f1d4bca9",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        2,
+        4,
+        1,
+        5
+      ],
+      "row_sha256": "94a2323443aa445fbd5221aaac73e9682403773a71e2d3f85a02c84b2a118bba",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        3,
+        1,
+        5
+      ],
+      "row_sha256": "62eaf26df5f97f185be0edce64a5c96c14f6c2f1eed9b7080ad1db988995f145",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "row_sha256": "87e03a71d6d532477d0c5b35bd7b9a138e76083a830904d82177435a20d43aac",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "6e6b9978899d3de6a322d4c2a217387573bf618e22086c565703947de8bc034a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        5,
+        3
+      ],
+      "row_sha256": "5e4f9e12094a0cf9a6cf983d5f7f25a7080e2dabe4fbd0773c43271c40a3cf3f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        3
+      ],
+      "row_sha256": "c656b87a82dec180d6b0a1f80065fb4e68439af6eb622848f28eda8da7b71800",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "44e1c1523b514e20bc98b4ff807ecbb5b912626a76e44fbed6217421bde65417",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "7afc5659b447c2b1a3bd6f46b202c34c23c4b9cff237d88c79384fa50b06dd99",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "38a206e637f85df1eddbe76011e32134d671a62d46029c840b36b5a5688350db",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "10fff43323758fb380176443e36829ac2f215d9c24866afcf3bc955e58c08726",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "53ef1a10b4ca9e891e21188437903bc36c20779a0b8a93571e6ec283b677db7d",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "d98171a4b3e4452f2ad095c999172f8b5d2cdc8597966fac06c248ab2ef7317f",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "ca415c6fc56ab91d116247083b66df01c5c082e85241ddc8dbd1322a3ae612cd",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "5edac3ea16ef18c3d0f2c143544961cc57005acd3bf8eb11cb5f53a1b9476293",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        5,
+        2,
+        3
+      ],
+      "row_sha256": "e4b1d7a0ae7d4200be1522a90a535802f8972ee35b33e0c17fcbe6039a0a9774",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "330949bdf503ef459d52ec3cf82f7ed1137802c844412284688db8917a8c6ee4",
+      "translate_index": 85
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "755ed86311d5a366758e415d618ff3c0c5154e2906ae4d79a0870dd50c90e18f",
+      "translate_index": 7213
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "4daa74ae982b39602b95e6b93a06bfe909b150a9af39f6687f3542ce6554a50b",
+      "translate_index": 7213
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "168a5222b49c877456e278957d1873d414bd9f87f10970177da062d54b6828ba",
+      "translate_index": 7213
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "d90881082f4d1c93abf9151464b97b3a531eb9cb656f90267f87049af2e29ff8",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "1a8d3560a14ac8527f36228dbd9039ec34252f3624e25383661d02804852bd2b",
+      "translate_index": 6133
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "d65b25eb683e6a9471aa1296e00564cd363db94fa93f609cd16b80aaa7764589",
+      "translate_index": 1521
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "70dacd05053dc944e664171a277cf36349bcc85ab710e5d4c65fd60073af9f09",
+      "translate_index": 6925
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "b4a3d31d92d329571f9dcc02747c833e192a4531dee34c5d9925a0d84ec7b804",
+      "translate_index": 6925
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "30f845cf7ad9e1932ef6c1ba451c8a868186255114be7c95d743d8834054df59",
+      "translate_index": 6925
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "8d852f77623db716bb80f3fc02a1b8a67c0719f39fae9d3804b6c6c9c6cb8f9b",
+      "translate_index": 1873
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "e9bf79b473e5867d3acdbb6ac2b504f6236fbf9e424d83de41203bde15702bad",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "db47bfedd9e69c53ec6827f3787e10d25c258a98d93d3ca56dc2ab52225dff40",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "1c6f0358d8598dcafa9a9c058ff47049ca7eb8047485b3d1a24c57ca2f3c5b60",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "79b91b1160450b8cf6de368a7b220aac08fed3d566fd04b1613fcaa7fa1fa97f",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "ad710644de38e6cc0197d24d508d3e223498940e2c1f400bfa7cda5d3cf2121c",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "af00d591b870312b9c660314bf95e0487099f62af87b5ae3d2ea2f6dd74bab7a",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        2,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "fd63b20f3c2a25e1f5368ada64e0b4987fa18ea8ddb795bb96aa741087bfe2c3",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        2,
+        4,
+        1,
+        5
+      ],
+      "row_sha256": "0554c4406c099cc624eab651b9e2fb0d34250b8a85d75a8b21d5bd61d62d18f6",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        3,
+        1,
+        5
+      ],
+      "row_sha256": "0fdd75e9ef5e44b4c75c1d2c8f50e55a8affbe289984f60687f22af93988fa02",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "row_sha256": "1e589b0c238342fda2dfee666c15e1d99190a5cc28611597eec0fbd6d7aef3d4",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "98c0b88198754206d29e3b14ad93156e6e304d857ceba1d2f4c4928a663f29a1",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        5,
+        3
+      ],
+      "row_sha256": "8fe178473d821f76bbe7c172bc279995b50403879d449332f3847ec5320cdbac",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "6411faa35754a151880b6241d0d0c6d1cd20caaa86dd8c8a8daf59c7bb375ed2",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "865d19a2af20422dfe751b4ea57588d03234adc1e4ce86d21284b4531a4cd772",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "e7263f3c32ca0f78df016f47f55210c6a18b08d2fd0670348f11fc8ba053273f",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "43f15dd4f308722a154e6cdc7fa6a30c9d75878e5192fea8b045cc5ca0825669",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "dc7623b4905f5d21643e938259a000ae63840550b086d1c6b310968fe22a7566",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "afbb4b37b51e5fc7c58c56ba9bbf43d3d5940017dbbbd823531ae20181611d6e",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "3daba973587174f2c50bb1c64a41c702280e6e4c103c45361dec054822e076a2",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "406e795cd5242254d54f2e0fe85dfca7190325b56b5cad613aba28ea3f689e83",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "3c4bd4fe98c6861ceb8855c3c3d12c12214bfab7e0cb81d5225eb29076ec25ca",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "d19378f18234084c67e601ce19149cd34d693e92a35f3dff1f5f05fab7b179cb",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "c2e1ac5331ca4354d722e16598cac287e08dfbe8a2ba7f499bd835063310d96f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "d151a1d1be9f04b6ec91125eda509e15975385862e16caf755fec93450075536",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "79826df2369088e7531df2bb824730aedcde433e9e825d8abe5406d0d7c0bf25",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "fce9b03fcc2c821f58c99fb856bbfc702e15d86eced151be99dd45a3126a0766",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        5,
+        2,
+        3
+      ],
+      "row_sha256": "75127a24938746daa523c7f62bf90ee2dc0f835f27a03bb82c1d3e0a77a92a74",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        2,
+        4,
+        1,
+        5
+      ],
+      "row_sha256": "4830bc69aa1927d1156aa842afc7d9a21de8ece548c2b593e0b75518f995cbd6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "a3aa9da15cfbc79d87f10967a9e308efe304783448fc0cd4b99bfc0802d0297b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        2,
+        4,
+        5,
+        1
+      ],
+      "row_sha256": "ee439aa148036a79ed03950ad04b9a347348741cd474d8dd533e95d8dd31e786",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "row_sha256": "593eeeaa64fa1f715179ddc6a57c9653e5f19a8695390214dfcda42e12468e9f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        3,
+        5,
+        1
+      ],
+      "row_sha256": "9966db613073df9477edd80cc68b908bb617b0b77ea87ba8b44d3f561bca4e6b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "f11ff422ba8f635545e5ba7e7817d2ddd46d04881d62dafb934eab1806eb6d10",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        1,
+        5,
+        3
+      ],
+      "row_sha256": "87f3e619dfe915000e028f9079d16d74cb69ffb6d2caf79afdd6f43e0dd1a79a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        5,
+        3
+      ],
+      "row_sha256": "5b51cba0c34f7c34b0beaeda2d82fef21272cf3183e51c155e8e406ea891b7c1",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        5,
+        1,
+        3
+      ],
+      "row_sha256": "7e1ba72fec25859e92f43073cb341c6f8a40ebffe852704f12d2104113ccddee",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "21ee516af1e883ddc86c3c831096a415e6c4e70659be7e615e790c93d3a49638",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "969da550fe4ad7c7aa21ae02672c0e688b3610c949b9d961d38b9307434d6ec1",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        3,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "c6f83da5ba46411ee0436653f6750d707b53f8bb4676783ec097acc7400125e6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "b16fd0128ea962031cae3865a61286f606a4156ed9655fe46ad15215dccfd54e",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "debd8bb8757986f622d9fbe7d13a2edf4eb944563904c3e5d5d23480addae9db",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "87299f010dac71566d6e60e83c2061f5cd9df8c5bc0d42ffa88b65593b3bef63",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      "row_sha256": "f8dfd8fdf7e3e0a1eee64c2e63db26c2b4b73bca2815b7f4daa61aea81bcb094",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "34df268a5b9669851cef422c875c9fc9d1a4a9f94bb6a3fd829f9308b9755ed6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        3
+      ],
+      "row_sha256": "49dcf607e185ddc0305a59609eed3c6de79747d840cf496e145b0da37bad8dbc",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "b5c4b1179d7319d61b9a23438f46a43211e44c6b6d3fc5c7fa6522b431f7d175",
+      "translate_index": 85
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "18ebc30e32508a289d7b82c6fa204edd14b54f484fd50d1e3273590250583b3c",
+      "translate_index": 7213
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "e0980ae42ae9b03cdbdd1fb4dddad6d2152f3d33d91c6ff59e9b4a91c767f3aa",
+      "translate_index": 1381
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "53c7170111776ad21ab5c9417bb82fcffd87bcd86ca916abe3ce4da05b1531e7",
+      "translate_index": 6133
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "350ce4b3b9cc579b853eff662ca659d13dc1063b0b273bd36d31f2fcf7369132",
+      "translate_index": 6925
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "b4397e0b638cdd40f496b36bc995384178c88423b78ab1b18ac685207c4e0898",
+      "translate_index": 1873
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "c5cfdfd25e81502740a1ad4a1d63a8085c9a58840d28d1660de3d1ca4667c726",
+      "translate_index": 1873
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "c66dfed57672950cd01e7c7faad10a9be705acd78ee7fc6d825dc47d3802f915",
+      "translate_index": 1873
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "b7c593aa5ec341cde221d311564b8b1eb22aed6eaeb1aa1c1e6f44ba64a04198",
+      "translate_index": 2327
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "902cadd569890e04c50df7ee72d33796a97534f449c6c86286ebfb190b030267",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "48189a958e024305d019a95f90872ba4a6ebe6cd38b4a23efd02e452dcfa1a82",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "8bb64302fad9f524dfc8e2e6c013f96461ab053c7b7e8c120d210165521357c8",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "8cbf2507196fe54d6af0ac8af8b9e2f51de5425f350fecaa91b42b6343ecb82f",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "b1ad1051d274ee1a605a7312566490cf5af7eb8e23bb1897d76a2bef9a9153cb",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "aec3fa6496740efc1f1df2963083b8f43818ff752c0400c1640e18efa1e82eb8",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "0512341decf6d89cec2a7a077c65f2cdda149b841eb42f602fb991f3a93d23a9",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        2,
+        4,
+        1,
+        5
+      ],
+      "row_sha256": "22f4bceef72f09114ac643a4f73279d7dcf7e98047f355c52550c818fbac0e05",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "06d84f3f72203d1cd40d1e79e046f3658d2ef70ed527631e4a53877ba69605d3",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        2,
+        4,
+        5,
+        1
+      ],
+      "row_sha256": "93074af0694cefb5cce66ff193223152393eedaa6d3e0fc8a2436cdc96089776",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "ad64adff4759852093799feaf4e1ed3e2a1896a99377713c57dd901916abeaff",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        1,
+        5,
+        3
+      ],
+      "row_sha256": "f2c57793ebb1f49040940586f6c621da9b0092458c43a11504490d42bf1c43af",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        5,
+        1,
+        3
+      ],
+      "row_sha256": "cce573135f9a01b97dc87ddd8b6089bb1b7f372da68bab82ac485654e2d4e44a",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "bde6e15edf6d61b629bfa0114d646f68ff83ca2c1a3683c92fd878fca064f712",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "bb3d869eec8d3a291ceca51d1b0830e11d46559ff9a16b1e8bc18e824f21af98",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "2850660d6023b48cb56f032d3e337fef5f6f4f890c0151758248c65cf7de8575",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "a6dd94f731d267be45565ab334c1652ce7f4909dfa446eaae52357242fbbbf22",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "10a11cd18931ae8909f73c60428881b9484817c08a8182779b2967f31a672151",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        0,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "93843cdb661bc832be2a1cdc9743ff0ed09bae2be101905baad5a89613e09d11",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        3,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "f875d60d101d71f7a4ccc22bb7252d1b6d5cf2aa7828fb1d0caa39f5d5cc1699",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "fb19b81f77c746d71fdca90d8c1028bbdc92dec2c6331388ac88c89313049c1d",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "88138f1a08d03e0b2e1307753ed8c19f28550c736ae787e79328fcaa32f93db3",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "fac1f737439b89748047afa1fb9be12f5191f5004ea8d0c5c48f7b94a3e3c160",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "3830b2a2275057b029f3102e23b6c3a2ebfda58f867fd90fd74d9eacf79664e3",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        0,
+        4,
+        5,
+        3,
+        2
+      ],
+      "row_sha256": "cf35b999e6f97cd6c7e3751a979346e77cbdfc6a54d455b1f3cf226d33f3bca6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "c5b4baac24775c5f9bac72ba9f1600282667d3d0d5cbd8f4982cd394af933242",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        5,
+        2,
+        3
+      ],
+      "row_sha256": "956ebc22f6067605e681eba919cdabea7cc7625bf981aa6aaa1b5e3b57ff130f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "9e639387eea89fb0edb8001a4681401bb414823770f3fc66ac1b5218d7f83d55",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        2,
+        4,
+        5,
+        1
+      ],
+      "row_sha256": "54e46f61f2c86121c4013a6a80de3816a03c55222c87ac44d1d5da9a7366be51",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        3,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "22e3fad3a16298b23a625084d220b12872b457816e47589937ff43fda5957cc6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "7d838139e633ba3957fab99e71106cedabdeb4dacf46fbbcc11884a872b386cc",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        3,
+        1,
+        5
+      ],
+      "row_sha256": "d56aca21bd97fb8d52bdc56ad24fd33bfe68c4f2f5f2ee792e8117bafa1e88a3",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        3,
+        5,
+        1
+      ],
+      "row_sha256": "e0f225a31382fab0251e6373560628a6c1fb4e9805a24bff2a2c509507fc64c2",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        5,
+        3,
+        1
+      ],
+      "row_sha256": "461f3a6360e3d2785ad25b8bfdf32f122adcd29fb8be3ab691b16e2d7ad5f9c2",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        1,
+        5,
+        3
+      ],
+      "row_sha256": "c6081937fa76ccb9dc78f49a1a3f1aa568d033a7d0a4a554f4661485a7354dd6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        5,
+        1,
+        3
+      ],
+      "row_sha256": "53f5a02ec1dab68d539986985511c86ef8762fa7b9456a25a30b42dbbcbd630c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        5,
+        1,
+        3
+      ],
+      "row_sha256": "4fa7e44fbc04ebdc1b655cc1e4843a1adcf8862f999400657f7ec8384f5a0315",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "f4a9644cc7f46d848af7124b50102bc48716a4afdcf218aa42187f057c9751bb",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "b8c11f40a9f91abcecdb7aeeeff287d812c5fd20e75d5a4974eaaefd51717466",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        3,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "4fb894f0426abd63cb38032afd0d4150811cc4736db5d011c034d0046f5435cd",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "row_sha256": "ec45ee4b41116ff932430e1809e6d5f454af7c0e37ba43be85a6d5df7728234e",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "b57c9c4d0a9e736c91ae24ce1f3d6b5c01c3d84ae69cf65be6ee2ac4925f0e3b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        1,
+        5,
+        3,
+        2
+      ],
+      "row_sha256": "d0e427c4f74d1b8aa8f9b87be8d1d6c236994266cb401d0c73db642931edd4ed",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        5,
+        2,
+        3
+      ],
+      "row_sha256": "253ccd87a4e1bb8d960e90e42298cc798391cfcd5ac3d7e58c5b6598e6672213",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        5,
+        1,
+        2,
+        3
+      ],
+      "row_sha256": "9e969c787ac7a75bf98b0411fce4e1134caf5d512581e30e3aa872b10f14d9ad",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "de9c66cb772f14be63201053badaf2baa530297a33c4cd56c1ada6883a7fe30e",
+      "translate_index": 7213
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "f63a154f51d05eab82b4a4441720973d874c40d8cba91aed6b5cc53fa9cd80ee",
+      "translate_index": 6925
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "e1923f820f5c43e1cc10d58ac8589208f2bb8cc57965b449b2308111fb233466",
+      "translate_index": 1873
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "b011ab65165b078e2e963a2f726dd47fee959d484e460e6adf8cae7d19e9b862",
+      "translate_index": 2327
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "338a049e0fee778205460f34fd24715637b7e8ff44b6bebdbf95813a5268cd1e",
+      "translate_index": 2327
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "bb63462cd40fcbaa3e41ae4f0fdde62929922eb13845e146a53690b30c6ab91a",
+      "translate_index": 2327
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "757564d73149669e3d9c11e6ef6fce2e8ff924c9e3e83e1eb9e4f6e5cab06abb",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        3,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "602df5e48d7ba1aa94ef3fe810a1fcc55d7e727bdb9fb296868b6f1e64d4bb32",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "59dd5bafb5f2a67679c6289bc97c07e899e8ab9895b5ee52b65c4372571af58e",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "e674d092664b775133f071510d36db49a9471decf43b547d1b49c26318a5b8b9",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "65bb070734cbc21b4dbb67b803eebcbd9ba695ba64754eb9bfb058af3b5060c0",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        2,
+        5,
+        3
+      ],
+      "row_sha256": "552999425ad5a6128cd1f72142ffc7e0cc2b8637b4918ad61d4a718ef363718a",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "f286c20e8c7af25cbac2ae2deb599705073d6453fd47f4c39770adc3538456b6",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        2,
+        4,
+        5,
+        1
+      ],
+      "row_sha256": "a3116760d093bcc8cc825e6712405350f7cc1db202e0bb68c62e5afa5b487861",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "52ae1f99b172514caca36088c5aaae40d1067de946ba997709b0763db8f9d69e",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        1,
+        5,
+        3
+      ],
+      "row_sha256": "461a53dbc459ef242b97458e249d534a1464950407d2b49e7590b1a4851d2054",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        5,
+        1,
+        3
+      ],
+      "row_sha256": "919ef992ed8ad68f6b7ec7a99d99c0ff30bdce92afc3263fd32244da580d96b5",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "830c8cbf3dae7963af7dfc1961232fab1bd9623fe1253784ed56c86e59754d41",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "b9e0626ed516b2f2869d57e6df8d95d7c1890a8d7ba1805f015bad7d56c5799b",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        1,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "b1f4816e7f3302be62b1bd18cd764eaaaaa3dee9c00d37b4aa96218b50a1676f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        4,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "48570f1d0ea5b8fe279a155495ba1918325e625468d2650d69f0be9154656062",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        3,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "3b670dace2e522aa9be02b9d9260fc1bea81f21d89d1d87c36f917d4d098720f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        3,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "f1556dd06939e9dc0dc005ad9e8eada9f94401f509a7c91f8cedeee20bafa585",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "f9339752476b8cecd344587ad527a7677144d95b4a0dc1eb230050a4cfe09298",
+      "translate_index": 2677
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "6c036ddc28cab1fd738186886150b900e73122eb5879465b23ce2ed11cd22881",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "8e900c2bb17f3c4c174a5450e6f9257d2e49cad6ff174abed5690f4c8731f7e9",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        0,
+        5,
+        3,
+        2
+      ],
+      "row_sha256": "c86a39fbce063b1d1eb4bdb43ea9a4736ac82cc787fbeaa708e9d13c76f508ce",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        5,
+        2,
+        3
+      ],
+      "row_sha256": "3b85f7f00d2b00d041f38e8c7c0513a4b7ccecf49b789ef6a677624f7f5dc59a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        5,
+        0,
+        2,
+        3
+      ],
+      "row_sha256": "ecf6b9dc8dfb0843301bc0849d2e50c0dcc3378295c30e795cde327b2fddb8d3",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "0c48a695db0b5f40800c9ab36f835566abb9bf990455f61aa7b54a3c854b7a6c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "af9f69fd8ffd1447e6a3d598e721cac2d6934a25afaa4ecb96d79029791e9c5e",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        3,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "228524c7764500d7fd3ac64865bbf0d9615b6b2424d264bad6c259c48db5f283",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        3,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "58d372370a60c69d415ff05fee1903c701531713d0340a84e7093fe105ef9b93",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        3,
+        4,
+        5,
+        2,
+        1
+      ],
+      "row_sha256": "7fb4219e7c0ebaf16184cd6ad6e973f04a999349170e4a4b468eb61cbe40fcba",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        3,
+        5,
+        1
+      ],
+      "row_sha256": "faa53cee5778c19b9afa77ca698bee93be974d7e3d0ff681861da32bee6e3519",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        2,
+        5,
+        3,
+        1
+      ],
+      "row_sha256": "88f3e6f485124c25452acc286f95ea111bda3ba95b728bc6858ad22b10282c59",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        5,
+        1,
+        3
+      ],
+      "row_sha256": "ef242b0c7f4e4bd902dd34e674ecb8ef9ed04d1b0a614277cbc638c656dfa89d",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        5,
+        2,
+        1,
+        3
+      ],
+      "row_sha256": "ab33f04eac35e67e648bae9abc20e9ea075055fd7a265827cd8532d5a478356b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        3,
+        0,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "c5bcd84f036a541ac2ce4924867bf3db44a58b0bb29f6b83b89f4883c69cdfaf",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "f46b0c61e1eb8b772695b4e4b5b2bed73ee0fad112b62d89486bd3bdfb6e4914",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        5,
+        1,
+        2
+      ],
+      "row_sha256": "55dd305066aaf779f0f6ae6f606e37f75f19b8ba9cb7bae56f70f8a2a1b729be",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        1,
+        5,
+        3,
+        2
+      ],
+      "row_sha256": "2453e758569a5a715748c1be62573f6bdc124221aa7b90eb3a4f0a8eaef843d7",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        0,
+        4,
+        5,
+        1,
+        3,
+        2
+      ],
+      "row_sha256": "a74f1a0f0568b5fc8d6feeb28048ff1afa97177d3a337851885220913e47ef9b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        5,
+        1,
+        2,
+        3
+      ],
+      "row_sha256": "e4d3b6b9bf9db37173667ab8b2a55fd3f6515a5d2234f0b6fd29f07ce0cc104d",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "feb842adc7d6bc9c987603313f662e2fc283ea461b7aad727aa6bb815f883552",
+      "translate_index": 625
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        3,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "3abe850a28dccba89b13b9a84bafecea33cfff2c88c3be85d6c625595bc0605b",
+      "translate_index": 1873
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "a2739b6de86a1cec4227453aec9882f1db923397eb4456c7ab26bf0ec3cbcc79",
+      "translate_index": 2327
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        1,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "c534dede39b2fa92a0e57d3df8d2c70444c1b48dd15d6cd5a8bf869d9b81eec3",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        3,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "abf7af26efa74615761b9383a53722113cea7aff2fad7222541f7e3b3b872d45",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        3,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "584ccbd47031978a28ea4f9ce35693b0e4131e35bab594d6ce21f108e675128c",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "4cb3e6eb5c2c89c3ffe60f18f2c82669a6a7aec4d2d43b61fd6c83d477916e3f",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "d0cfe43c36ce6c75ad175e56a29a70a109587f693fc5584e9d295911b1b4f635",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "46816352d1e631eeff08178978a38da9b79a011f017a509f531d0a354a33fd48",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "ce7edae1872bc273ec82b6186c32d6da39094dd19af0746f6c23f76ef64e8917",
+      "translate_index": 5449
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        5,
+        1,
+        3
+      ],
+      "row_sha256": "cec80d05668d098c3fdf00a01f8d52a995e0e5893059c21333f6bb44f38529aa",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        3,
+        1,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "9943fec90ced2160c754497efc800b5a487f1d8725e8b33ff6af5efe1de380e8",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        1,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "50d350bba4baff1ced6b800abbbd8a83e6b6a72d4dc0bd37955c6fea53c9470d",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        1,
+        4,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "b78bd28e9d428174c110070b15d2c46b5bcd877c7643621991039939cd926e5c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        3,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "2b70ef87e513b8a58374e2a43298d611588a3d03c70150cfe10eaa21d969902e",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        3,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "b4a95a1d2d4d86c845dbac45d10ed36062360df51060ce15926a6f4cdad0bf33",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        3,
+        4,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "69d132c86ce9de4cd8cd579a26454990ef3dac69750d45a8050bdde46ac296ad",
+      "translate_index": 5053
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        0,
+        5,
+        3,
+        2
+      ],
+      "row_sha256": "4fe7702f0ff806f511d3e7a5655cade9515cfbdbb60b418825d7dee0119fd1a4",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        5,
+        0,
+        3,
+        2
+      ],
+      "row_sha256": "88fd3b2d13dee771af8074ba2390ef5c4e8334f3839526296cbbd0926a65ba77",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        5,
+        0,
+        2,
+        3
+      ],
+      "row_sha256": "c966b2436b11e6aad4f9608cb73d86bc0fc800e6bfadf348e3e0eb7d732270cd",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        3,
+        0,
+        2,
+        1,
+        5
+      ],
+      "row_sha256": "b36626450ac382f9ee949f1f2f1a65960d63b91e3e1679c4dbff8fc9b1d26131",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "40548d7e371b9848fb9a6fb8e87406c3a0c89b17f34e983b5e9e98b866c8a785",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        0,
+        4,
+        5,
+        2,
+        1
+      ],
+      "row_sha256": "e438cbb05b8535d141292ddb7b2c6ae7c90a4d722e15c06cb5e2e330cc8edbe9",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        3,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "8153bdbbc471a885651a21338731bb072bacc066b3382c36c4c9487ecee48b56",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        2,
+        5,
+        3,
+        1
+      ],
+      "row_sha256": "f85e5070531ff9896d6d508010db54192fd1e658e28debc8e45f8871cd3ae164",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        5,
+        2,
+        1,
+        3
+      ],
+      "row_sha256": "6467e92cf9af34c8f990e6046bc4c88e46139dd4bd868040ea30052ed46f27bd",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        5,
+        1,
+        2
+      ],
+      "row_sha256": "0f0ddfb4b10740939bf3b9419ad989d070422896690645cc0165310f77b964a3",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        0,
+        5,
+        1,
+        3,
+        2
+      ],
+      "row_sha256": "b077a1756ad224334f264ec7ede08685022c90d3caba44fd61116636222a79e5",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        5,
+        0,
+        1,
+        2,
+        3
+      ],
+      "row_sha256": "c81d966edef4a247c3fcc8a8dacdb5854d6c45f93aeab894e3e1784c390ddc01",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        3,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "43fe2ace94a5f08add02e83c936d01dee9577fd3cd14baa630399d28205a59ef",
+      "translate_index": 2327
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        3,
+        0,
+        5,
+        2
+      ],
+      "row_sha256": "84a06ead924c467de533ffc7d042633de61d75d72f1cecc463fc5dd01b648199",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        3,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "31432b3b32c1fc0512e693035dc89684a6634d4792a4ae157ee7692fa8882773",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "5ebb216f40b69859eb6394c3af36cc35fd6cf2cd32041622c5b359642a9e72b0",
+      "translate_index": 6811
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        1,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "52f3a198c138db2556406838a645cd3d6c48c71020bfbf8db39ba7f119c8e2c0",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        3,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "7e91f967b5dd3c2d58a5ab53071997902561d0087c9e68707e358566b1e68e16",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        1,
+        4,
+        5,
+        3,
+        0,
+        2
+      ],
+      "row_sha256": "b9611d2051b8d1c6c5b885b342e3c26f187d5dfcf8d6eb34c4743924141009d5",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        5,
+        0,
+        3,
+        2
+      ],
+      "row_sha256": "7a331f5897461814bf1d44225fa713ca5d7edf6129adb22bf576e5131163304a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        5,
+        1,
+        0,
+        2,
+        3
+      ],
+      "row_sha256": "8d42e33eec0d2d1c7f793e4ae83c2e33f61e10fa8f729b149fb2204387f94ff3",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        3,
+        0,
+        2,
+        5,
+        1
+      ],
+      "row_sha256": "969bf46d894ccd20228483ba3ac4b429d565234a50451fb1acd9d24c1f2de400",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        0,
+        5,
+        2,
+        1
+      ],
+      "row_sha256": "0ea9e345059ce02da2aa716e586d248fe35cfaaa35f0269cb932894abbcd282f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        5,
+        0,
+        2,
+        1,
+        3
+      ],
+      "row_sha256": "5ff0ff67de4885de597105b9354dd40bac92f1159e784ae7a9e022fd88b21127",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        5,
+        0,
+        1,
+        2
+      ],
+      "row_sha256": "13527119d9cf4fbd0a53daea8668ed063face492240e9a89da73694e7af11d9a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        5,
+        0,
+        1,
+        3,
+        2
+      ],
+      "row_sha256": "257589aacbff674af9037f610e027f95fe266464a9b4e833f411d95026d54696",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        3,
+        5,
+        0,
+        2
+      ],
+      "row_sha256": "534afa919bf2bfe069b278846517f0b8f9765840037a472b7ecfa32a06435f79",
+      "translate_index": 7038
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        5,
+        1,
+        0,
+        2
+      ],
+      "row_sha256": "a17b7e27e05a3676c395da635e4dc7d6972c4c5675ba926ea2b68575d1a59557",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        1,
+        5,
+        3,
+        0,
+        2
+      ],
+      "row_sha256": "ffd503768c43a8a559fa70c7afaab331f0cd92f42c96217f3e05b4a02f7d7df5",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        5,
+        1,
+        0,
+        3,
+        2
+      ],
+      "row_sha256": "5bddaeacd6bbb93e0fd5b43f3d9c19bea467ab73f2b455c1487aa8dce5c20d90",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        3,
+        4,
+        5,
+        0,
+        2,
+        1
+      ],
+      "row_sha256": "83553ae4eff5ee664910b554611c48b7796c64b69fc3d651f34e1bc9265a28bb",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-linear",
+      "permutation": [
+        4,
+        5,
+        1,
+        3,
+        0,
+        2
+      ],
+      "row_sha256": "f5cf3d8c1c846745ff503c4f5afb6e892458c2f9c2890fcb6e920d73700d35b5",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "c749a8367222bdaf57da0f34d48e92b92c0649b976df1a41761b6e1c4975d9fa",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "3905bf11c6e6048e21be6498c1c7c36181af036966d533b07f5b6da896c24406",
+      "translate_index": 6811
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "f2912e7d78e9f956b6d133cef235f4fb6855fd286386dfd7a24bc4953f56cb67",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "1e5e0c2fdac088bbf7eac41aa32c9da5218c449f1f06bbe6532ce3c0065cea56",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "36db929d9d0129381a3fc15573b9bbf23363aa3739e89f713a07107a4bc6ba59",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "82e46c1ba13fd83658c29e1fbbe76761f9e55a161dea6b3bea6b67263f5b6357",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "8b5b8e7955db300fe803d83335ff1f20c1f1d7cb6e4d18c9ac352645ded7a9bd",
+      "translate_index": 6811
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "c5eeb35d86be59090937b1ce7d4f88fd86cccbc5edd6eaee3a684339fd411d69",
+      "translate_index": 6811
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "797591b30373d25357f2378f6044242a5c79d76a48951328a38f912159885408",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "6ef38273fc1a008a390e27c8a5a20bfe3aaee6d4d358170210ecfc81bc9bb643",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "a677f596e8ae9480844ddddbb042724fd31289143711f62597e6d9c60506d73d",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "0327c5690c90cc1ba4ceb80b981cf6ee8dd300bbf94be47b61f13e842b182fab",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "011e786f9a5a322c1ed43735826c3c06fe4eb64351f0d3f727dbe0bbd2255b39",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "2b28953d3c3e1bd3a35ae6a11aa009a5e847867af274fc34bb1d9699b37996f6",
+      "translate_index": 6811
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        1,
+        0,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "63744ed721830596f870fb14fa30ab194a4b566761baeb46fc6fb0b71b033345",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "38896b41ba7fa0ba99dc6d842a0ddb3e65039eded4737a52d594a1dc6079ba75",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "5032a17186402ee37b902090027efd11a52ae831c046204cac1824b964191671",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        2,
+        4
+      ],
+      "row_sha256": "2b7b1036f887b6d26a148a1c5650cda6c93fd3fa59867b99d05b0015bcef0470",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "9e00a131e8f710c18655e05f09bed647a369590d361f91e3d8fbb1a703702cc2",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "12473db05f8484a7e22984dccf23bb096c8c516115e2331c588c9f5170ca4a79",
+      "translate_index": 5449
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        1,
+        4,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "39bc603606aff279ca57d63573f349683f7743972ebce7c112d9938df2ac3532",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "834a60f649eda3c0ed0b98afbec186250276269ec762d1a2f0cabfb38ecb1ce3",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "28ec3134e8585c55f6558a9407e91c5b6e53792fd8487c4f247ec9fa151df85a",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        4,
+        2
+      ],
+      "row_sha256": "c6e292d96fd75fd49f47d63ac49cfc09270ce749eacd7974b354f5ffe04d6473",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "33700faa23f1f67cd6841034afccb3bb46e12529162bd5b29502c3e15b3af312",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "0eb6a1dd67267d4309a2a1dfc522206e0edf9984eee59b2fa011843ddbc73302",
+      "translate_index": 5449
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        4,
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "5b15cf24034355a1806820884629db712ec960469ad66e9dc970c6c36e6148f4",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        4,
+        0,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "9b717427c748eef1cc14921f153f51a91ca56f40484c734959de0145354f62a5",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "a571fd277478bce3bb7365f8c30c3e957ba2ac4ec0b2cb3c07cee96998dafdba",
+      "translate_index": 3973
+    },
+    {
+      "family": "aoki-weighted",
+      "permutation": [
+        4,
+        0,
+        1,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "fb7d4007c09454d25ed4f12c40817c866c68ea3e828ba9321e90a04015172514",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "4de1fed16414fc88ab0c31e9058b42163e3fab1dfcc323e229c391d314a157ee",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "58b8c2e1556fd141d8da86869fbca98b14104ec4a8efc8a4bd31c87caa852d24",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "42292614b5a1e6bc2b088d36ede6333d9973becdad16f9d09cfc3fc1c25610c2",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "72b7e948b520674863f6c94071d853e63f001b47be54374718a31c4f6a19856d",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "0b2ed5102893ba4d656f573d3456753491d0d035e00807c8db6f0e5a26dc18c3",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "f49435ca294e0ab4d321883f43f489651ec9d942f6d89a7344c59160413303f5",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "87fadffbf9d7c84b519c999d414cd77703f88fadbdd8580e860f53cee7444d91",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "c5e5224a4abc7b6937df3eca4ef3b9238537bf4403a2becdc8423c4587fbd199",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "73d76a68e0741974e27958fd88df21872a2eed1b6498dcbf3dddbec52d5a752e",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "b2306f85ec673d4d5b181f436987224e98891f6485118b837fc6465b26e8683a",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "4cdb1ac71a520d57be02fb92e4a19d4f6d200e6c8eacc74506d91fe483aec03d",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "709daa62ed18b98278b78c183967b91f650a8d61b7970da0b186fa391ab09bf4",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "47986f38dd40563fe0fe42fca24d0fb745d81279909b61d3a77b281abce67e3d",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        2,
+        4
+      ],
+      "row_sha256": "3ff50d3f8b694bfff1fbd7433becd9599898481884142f52f8eea9a689ba6c69",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "7ce6e0bc64ad4960cbeac94506fffd5b138aa6bc251c6541f3d655e1951eab60",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "110f444727db9947db6db69e491d91db8dfc12b56206f4342a204f7984454d75",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "02df455a6f427752af1c654bc943f3f2d1b27b5157827508a9134ae9698f3ca4",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "49c2f152d375a4485ccdf21189194afb2f6699c45471e782bf51fee5e57e884e",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "02b474af4a912a9db8bac2fdfa587b9995ae505798ab0d800a95daaabc242909",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        5,
+        2,
+        4
+      ],
+      "row_sha256": "d72340be9450f2b54911cdea53a19ce9a7b78499d0f71220690dfbe6165863ea",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "271856e20e8c98f2b220c86d93e8fd2625a3e835170c0b80f7c5408325236319",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "ea37248aa7e81226b095dd5ea75d5d2d715b17703304ff4aee5fe80e07c90beb",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        4,
+        2
+      ],
+      "row_sha256": "a1af807c6a9006457f437cc99d7aad387d34c0a6e9a2f4de480e7feb338d7c72",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "c90d9a0a3c966e75a970a20e10154b3015f9d9476d66bbd4623ae1e14dc66cc8",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "c91f4b46b29fc7cbcaf189dfe02353452dee436141fb088277361b639a246a84",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        5,
+        2,
+        4
+      ],
+      "row_sha256": "9bf04c762dff3fe23b2d05a92162db67bbdc68e3aaa02d7aaefcdf744c69a3e3",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        4,
+        3,
+        1,
+        2,
+        5
+      ],
+      "row_sha256": "7779444b4534f851452ccc8c920e528a38351642f66dabf0bfbcc3bf14929876",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        4,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "554897a9a8f676668b4aeab42e51d7ef8d9895b37bb344546aa064f963af741c",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        5,
+        4,
+        2
+      ],
+      "row_sha256": "08648db239ac6d3dfd28d2aab3e09a9d368971f61abc42a74ab3af64c8ddcf16",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        5,
+        1,
+        2,
+        4
+      ],
+      "row_sha256": "e0e0b97a7e7226bfa6783c38ac4eceacf45d89d72f25e8c82abbf70fefde0abb",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "565612837b55b79ce76fb9e9556e61c646d3db78d08cf4bb65e8a392b554ed17",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        4,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "d026e19e59c88824a96772a72bdbcbcd4157659942df6377fb2d18fe818fdfa9",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        5,
+        4,
+        2
+      ],
+      "row_sha256": "524891b70ad74d5a71d68c0559af17d1b32ffa5ef203476e081551be50f388c9",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        5,
+        1,
+        2,
+        4
+      ],
+      "row_sha256": "bee7f9a6ac036047d8729ba871fa7ab8e48521f3e136910f9790fdc2a926f5dc",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        4,
+        3,
+        1,
+        5,
+        2
+      ],
+      "row_sha256": "086c77d8fc924a7efeb821891ea2bc639827899d3f881385f3bc2b59f78cfe09",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "row_sha256": "18423886edc624f01d529ec1550ebd7617420049042f845a154851a5416fa694",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        5,
+        1,
+        4,
+        2
+      ],
+      "row_sha256": "6ab06b6fe6edfd916879bf64c5f9d7042dec12d9e02df6b254549b6c7da521b3",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        4,
+        5,
+        1,
+        2
+      ],
+      "row_sha256": "3a79206fc0345e564dfa556cfcc4079fa405d7a84a9c576fa010dd2a7752072f",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        5,
+        1,
+        4,
+        2
+      ],
+      "row_sha256": "847115499d36378e625f607007d16f469c678ca2cda242b686e488966d9a3ae2",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        5,
+        0,
+        1,
+        2,
+        4
+      ],
+      "row_sha256": "2955ecd32aada10141667dfe43ccd2b7f1f0973f643d5deba540a60b41bc8e5d",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        4,
+        3,
+        5,
+        1,
+        2
+      ],
+      "row_sha256": "ddbb04418f4e28c01100f26c03c91881289d9ddcb15260265ce25c9d23f111d0",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        0,
+        3,
+        5,
+        4,
+        1,
+        2
+      ],
+      "row_sha256": "c709f5d2d2587ac890df91dc0a45075962938551aaba7fcad73f00bfbb9f13a6",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        0,
+        5,
+        4,
+        1,
+        2
+      ],
+      "row_sha256": "2c21bbbfca9a05e7f2aaff2db4f9697c3a054d547541c225ace59aa82a116672",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        5,
+        0,
+        1,
+        4,
+        2
+      ],
+      "row_sha256": "1fb2bc4e4fe6480a1817c3f7ead8d67834777e1e56ae7b616061b8ff5fdef4af",
+      "translate_index": 3973
+    },
+    {
+      "family": "diagonal-weighted",
+      "permutation": [
+        3,
+        5,
+        0,
+        4,
+        1,
+        2
+      ],
+      "row_sha256": "55510e97a0cb522434dd270a72137e32f3097e9551f9bc4ffbebc6fc313315b8",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "34d7a646d40bfe0d59812565963dee0ef859fd8c40e04fca47c5a9eda619a9c5",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "4b8d442a59521eb14b6922ea42dd31d951278bc5e2842613f1fb0c6eccf001bf",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ],
+      "row_sha256": "db0fe95c188ba5f1023bf0edc3ca819d310f6801cd2b2bddc2b9ab700add237c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "1cc12c7061c50aecc42d85652bdf2251f43459a1cb90ec774938b164010cbd91",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "8299a0cc9a62c5e2a15d260b191ca390d59f530378e291ac09ad4942fc5f52a8",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "62ab176ade98974d952c3abbb0100e0c006eae7ef0e1dc94e0a4937401b548e6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "e0937d9e0fedee2a4a4791d382bc75c18ed967d9a0cd676dda4676b09f3256fe",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "f85de7956f047aa1134de98791fb06009ad9398b91a1f501b9fe1ac5670748af",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "d1ceda00c6c0fe74b855a59c9264ea2cfcc5d4d13b27516516ecf966fbffdd1f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "4dc6217c5863d364285395485a39e9b37f9560d704751026b68143030d57e328",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ],
+      "row_sha256": "1b937a78db616fad1293f95501fb922ed9f8fd250bad267463791155afc63732",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4
+      ],
+      "row_sha256": "1a3851ba7bd4feaa4ce461c4966ec3b691e358eab5fa9bfa5b70f0bba92551b2",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "46d1b54652eef496ac189cadbbdba7b7bc735765ce4eac69e69087fe3716d8fd",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "a80c4b21933f9d38d4d9801b197416d5477532ff4ca14725575c0d7d5d59d186",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "487dc42407fdbd1283f9b90548dedef3d8e8fb0818e805711dcfac72e9a206d4",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "28bd55aa07ac20d6bee8719d10cbf3177f150c073b6c2be98d29e1912c1265d8",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "6deedcc1905f12a2975bc96ac0bd64daacf64af977669bc575d1b560fed94085",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "826813947c233a4e675a22a6e81f70dab04f67a9c89cdd8fb8e0a3037542a89b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "8ac52130efa83364a6f9dd94fc566202c22fe7e2b576de4bf4d9eaa9f9c5510c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        4,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "3ef367cc4972483bfc3add96ca0e8ebd0cc7b461866ee7b19cff0ff55b43dc47",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        3,
+        2,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "9e45dd33dd171d875b465194addb0325056aa1ae0ef5bdde3d912f6aef957b04",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        3,
+        4,
+        1,
+        5
+      ],
+      "row_sha256": "e5be90c2dcef5d676428e4b07e8225545a88a7007a49037e0d0b277536e7a81b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        5,
+        4
+      ],
+      "row_sha256": "9faae6b46a33a14220f393d51a79e112d4409b6f69b93c8af595054b25c84172",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "61d3e92657eca88b56b2880090e6c235924228afb3460dbac0614708d75a04b0",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "9b06b021e89fda3a274b8b23d4ffc5be480d90fc4d0e265916dae3e0cd4c8fd6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "2155b8c305d523703b8ace4a93c4946a4cf9a81694e8042cca225121cb962d56",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "d3350d3889d5b5aebe1ed400a415e27b64063f581f5d1f14c640a8bfdc68190f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "3cc99d33b2c5ba596ed60629af242f607a82b8c9e925e119b19de74da920f077",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "2c42010e9b188caf0004955665e2edd2ef51e1e529487db34f3ebde70df4393b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        2,
+        4
+      ],
+      "row_sha256": "9009a82fa805077f351a5365b679d8d193cb1c24ce3caaa233afd49d171d2530",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        4,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "a79e44f375d4e375b716bb08ec4c1052ea8e2c15946ab17d5ba14fbee398d95c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        1,
+        0,
+        2,
+        4,
+        5
+      ],
+      "row_sha256": "ee21bf71a2a2480ed7ea75143df7e4869471090635dfcbac51b33546f72c632b",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "90615adf5df2cf496a93afc498350c00e603d475af62c3ce0b465fd6d4f3deff",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "1cb19dd3b56cadf5bce7f40832a53452850ddd13924bc6504980b5a60a3e6f9a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        4,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "1191154ea507111e79e2dbfd448ac0849c452a9aeb3ba2a74a9014230f7a73df",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        3,
+        4,
+        5,
+        2
+      ],
+      "row_sha256": "92d658b68258e7e56659f82504d75a28610f4279b75c10091d1125970e2b8938",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        3,
+        5,
+        2,
+        4
+      ],
+      "row_sha256": "ae87763cdf3067e3939222a93395ec325de70ea7b932e7878ae177ee453a2da2",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        4,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "1767d922120f3571328394e64e5c75345e5d470f9b9068b318e72a087964eece",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        0,
+        2,
+        1,
+        4,
+        5
+      ],
+      "row_sha256": "c2ec5037aab1abab2216471085f24ac01e554787ae8d15078446b60d25dd7224",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        3,
+        2,
+        1,
+        5,
+        4
+      ],
+      "row_sha256": "e439929b803dff7a7309e3008f523e9507d152d0a34c8c6702db12f1e6fe301c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        4,
+        3,
+        1,
+        5
+      ],
+      "row_sha256": "cd9a3e53d424bb2fcfdffffbf3ebe4ebc42efa8557149d6bcc5d29e8117bee31",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "row_sha256": "deb41a934fd33909a47ed9151e0deedc71ccc19d90087ca2c9099b8ea6b46b86",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        3,
+        5,
+        1,
+        4
+      ],
+      "row_sha256": "3203f38f0e8271cac1cf6a1acbaa97ad190db19f9898a50a02f5e75204f31a65",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "row_sha256": "c896cd3af7e5b7bf044240e0648d7f6ecfe205a5ff734f9df7a27568895ce6b4",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        4,
+        2,
+        5
+      ],
+      "row_sha256": "d1835010e8a2ceecfe4de2dee8148746d5483879e6fc9a854d106fde3fc41263",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        0,
+        1,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "356b684dd9032dd2e862f648b6ef5afe27a3c301545f7de45dce55c14e3b04eb",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        3,
+        1,
+        5,
+        2,
+        4
+      ],
+      "row_sha256": "ae07604cd04cb2d2319190f03ca004ccad2094f2b93308e02f534ac183fad92c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        4,
+        3,
+        5,
+        2
+      ],
+      "row_sha256": "6505dc8e1f191a4f0bba0982b6ac0903ca228c368cb07a49eea24c7b88dd3161",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        1,
+        3,
+        5,
+        4,
+        2
+      ],
+      "row_sha256": "fc02e555cd959ca6d6237af8fb882fc55286ce55410d15475ebf1bc7f26a406a",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "72fe3ff3733585200d7e9067789087eaa5684e1d3730e430ac0c1c2594db4cb6",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        1,
+        0,
+        2,
+        5,
+        4
+      ],
+      "row_sha256": "43323f073aa65b8bbee528b21275edb79253d312d438c27e31e106afba276175",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        3,
+        4,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "8ff2359e437d268660c9010fb47704a4c5e32e514e808a88c2fea5b3595ef19c",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        4,
+        0,
+        3,
+        2,
+        5
+      ],
+      "row_sha256": "8d4828c63f84eab189908fba2dd156fb0e8d1bb6963faeeda43d9ecda400139f",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        0,
+        3,
+        5,
+        4,
+        2
+      ],
+      "row_sha256": "9f3f9aed8c3fc758205dac8ff3756aff60a8d41d383f32c23c7c166712d701a7",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        4,
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "row_sha256": "fa99316b6f6ca66e59988794bccd7aadafe0717184e00485a7d31d1222d3b8e3",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        0,
+        2,
+        1,
+        5,
+        4
+      ],
+      "row_sha256": "9bd83d928eddaed52d503789446e6f777c9a8cca3493dd19d73edcf567547642",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        3,
+        2,
+        5,
+        1,
+        4
+      ],
+      "row_sha256": "db94f712017763778a39b10b5e7b04f3aef3351146709e856f50026c0f5a0b33",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        0,
+        2,
+        3,
+        5,
+        4,
+        1
+      ],
+      "row_sha256": "5c13877021fcde1980d622b2099ac5910178001287f4d42a030ea2ad31bd3f2d",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        1,
+        4,
+        3,
+        0,
+        2,
+        5
+      ],
+      "row_sha256": "8f9f47bc80a748f73c334ab4a735284beda46605b91f2c72172a53f165dc2e76",
+      "translate_index": 3973
+    },
+    {
+      "family": "weighted-weighted",
+      "permutation": [
+        3,
+        0,
+        2,
+        5,
+        1,
+        4
+      ],
+      "row_sha256": "97ae76da2707b0683ee5346b9af00b4af0b610c31676e26e61bdd25ebb1ef81b",
+      "translate_index": 3973
+    }
+  ],
+  "basis_sha256": "073a45668b67d0abe27030fddea473aaa78102f7728c11b3c6a03a5bbfa81793",
+  "closed_rank": 1707,
+  "enlarged_matrix_sha256": "e6fdcac380c737f65e7dbcab4311a941236ef9498cceaee8335ef11c9c2d662d",
+  "families": [
+    {
+      "degree": 12,
+      "family": "aoki-diagonal",
+      "orbit_generator_applications": 450,
+      "rank_after": 1272,
+      "rank_before": 1227,
+      "seed_support": 24
+    },
+    {
+      "degree": 6,
+      "family": "weighted-linear",
+      "orbit_generator_applications": 3000,
+      "rank_after": 1572,
+      "rank_before": 1272,
+      "seed_support": 20
+    },
+    {
+      "degree": 12,
+      "family": "aoki-weighted",
+      "orbit_generator_applications": 300,
+      "rank_after": 1602,
+      "rank_before": 1572,
+      "seed_support": 16
+    },
+    {
+      "degree": 12,
+      "family": "diagonal-weighted",
+      "orbit_generator_applications": 450,
+      "rank_after": 1647,
+      "rank_before": 1602,
+      "seed_support": 24
+    },
+    {
+      "degree": 12,
+      "family": "weighted-weighted",
+      "orbit_generator_applications": 600,
+      "rank_after": 1707,
+      "rank_before": 1647,
+      "seed_support": 16
+    }
+  ],
+  "generator_controls": 50,
+  "initial_rank": 1227,
+  "matrix_sha256": "e736f354204dbab32772b3bba16c138b71c3edb75fa5a39e471c8a67bb398a46",
+  "schema": "wst-hodge-contact-conic-family-search/v1",
+  "scope": "ten complete-intersection seed families, full mod-3 symmetry span, conditional on residue comparison and regular sequence argument",
+  "target_rank": 1752
+}

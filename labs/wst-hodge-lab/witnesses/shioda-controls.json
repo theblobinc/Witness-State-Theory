@@ -1,0 +1,335 @@
+{
+  "controls": [
+    {
+      "degree": 1,
+      "factor": -1,
+      "kind": "line",
+      "period_sha256": "182bd5defd7ef5de83f785da4f992055732878c1a47c4d373723aea72feb42a5",
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "degree": 1,
+      "factor": -1,
+      "kind": "line",
+      "period_sha256": "f06c72b886b218fbb0b396200c144944e6757e6198e4970eea847eb55af17bbf",
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": 1,
+      "factor": -1,
+      "kind": "line",
+      "period_sha256": "c00daa771e111dca309b35c3a02a14646d2ea856bc633ff2478d5afef08419d7",
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "degree": 1,
+      "factor": -1,
+      "kind": "line",
+      "period_sha256": "92320644dd06cc45b773aa4fb10d273c97f06195014e01e3471d736dfc8cd1cb",
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "aoki",
+      "period_sha256": "0cbfb4587f37b6244bfbe8e8fa422894d0020da612585f6c8871883e4cf7874d",
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "aoki",
+      "period_sha256": "8661444a106e82f03b7ab618dfd32d57fa84d6bc8d2dcf9a7eba197c53a980d4",
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "aoki",
+      "period_sha256": "2087709a6c4a7da4961fcfcde1b4aa1050643d3b6e85f0865e0efde11f942c17",
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "aoki",
+      "period_sha256": "fca7459fd06e62a998f6eaeddf37a3a1c43f0a4867582ce2727ed103bef483b8",
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "diagonal",
+      "period_sha256": "5b2525671078fafe04108a048fa1b6aa41db8f707560569e73e727e835143042",
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "diagonal",
+      "period_sha256": "a50eaedc82fdefe7a8b5bf55002c534817e32ba7a6de2cba48c165d61a68e373",
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "diagonal",
+      "period_sha256": "d7792c5134f6ed1cfa40387fd3c1553ae46e9d1b091d9a68e1363f6e8c397f5d",
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "diagonal",
+      "period_sha256": "24ddbd585b5986830ac74e1f44528237dff10274a0d47ba3819071db80e64b21",
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "weighted",
+      "period_sha256": "9db3fb5e34cb24c4b1090780a1a387173914e1145657b71058b15d69e9c32aac",
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "weighted",
+      "period_sha256": "677ea69995e3e7893e8a72d9ca3b1d3187f34f68bb36fd6a781822b86bdc02cc",
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "weighted",
+      "period_sha256": "99eec95e047f1d5c2f9d281f459982900ac72aab1289cf7c2d4463cd80e538a6",
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "degree": 6,
+      "factor": -1,
+      "kind": "weighted",
+      "period_sha256": "8c3ca8b5d44f86cf9594a375bda34359c1b83125b25e3899e8364d3655787567",
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "degree": 12,
+      "factor": -3,
+      "kind": "aoki-aoki",
+      "period_sha256": "3c265d52a75cb8196547ff0d9e7a1f163dd70dd22281a93829a43db43e7c5d32"
+    },
+    {
+      "degree": 12,
+      "factor": -3,
+      "kind": "aoki-diagonal",
+      "period_sha256": "3ddacceac028dea98072346b88d4099970e48497e36bc37d2805c397e330c905"
+    },
+    {
+      "degree": 12,
+      "factor": -3,
+      "kind": "aoki-weighted",
+      "period_sha256": "e9301dd9679c7d93f2e64b95c3f976a4b76652674dce49ad2fb954a3016db25a"
+    },
+    {
+      "degree": 12,
+      "factor": -3,
+      "kind": "diagonal-diagonal",
+      "period_sha256": "23ba00bad3494dc4f939ce720c2557811600f94be90de0ac047fe66d8db2b930"
+    },
+    {
+      "degree": 12,
+      "factor": -3,
+      "kind": "diagonal-weighted",
+      "period_sha256": "51fb414b576c517b6b1f91f1ec60a0e7c35ed20bbe215e14788da6cd952188b9"
+    },
+    {
+      "degree": 12,
+      "factor": -3,
+      "kind": "weighted-weighted",
+      "period_sha256": "9f88783d2f5e492758eff00ef21fdc22a49e3a1c0104cca75300a8c49a258398"
+    }
+  ],
+  "line_aoki_union": 85,
+  "line_orbit_support": 61,
+  "right_fourier_support": [
+    [
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      1,
+      2,
+      5,
+      4
+    ],
+    [
+      1,
+      3,
+      3,
+      5
+    ],
+    [
+      1,
+      3,
+      5,
+      3
+    ],
+    [
+      1,
+      5,
+      1,
+      5
+    ],
+    [
+      1,
+      5,
+      5,
+      1
+    ],
+    [
+      3,
+      1,
+      3,
+      5
+    ],
+    [
+      3,
+      1,
+      5,
+      3
+    ],
+    [
+      3,
+      5,
+      1,
+      3
+    ],
+    [
+      3,
+      5,
+      3,
+      1
+    ],
+    [
+      5,
+      1,
+      1,
+      5
+    ],
+    [
+      5,
+      1,
+      5,
+      1
+    ],
+    [
+      5,
+      3,
+      1,
+      3
+    ],
+    [
+      5,
+      3,
+      3,
+      1
+    ],
+    [
+      5,
+      4,
+      1,
+      2
+    ],
+    [
+      5,
+      4,
+      2,
+      1
+    ]
+  ],
+  "right_in_rational_line_span": true,
+  "right_index": 70,
+  "schema": "wst-hodge-shioda-geometric-controls/v1"
+}

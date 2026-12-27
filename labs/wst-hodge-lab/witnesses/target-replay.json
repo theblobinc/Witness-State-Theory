@@ -1,0 +1,9 @@
+{
+  "all_integral_periods": true,
+  "all_primitive_norms_replayed": true,
+  "closed_rank": 1227,
+  "min_primitive_square": 82,
+  "rank_with_targets": 1752,
+  "target_list_sha256": "d692fdca505940aa5c761f73598ed4ac71108c731cb855005c73df986050aa0f",
+  "verified_targets": 525
+}

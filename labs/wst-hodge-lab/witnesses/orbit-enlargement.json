@@ -1,0 +1,149 @@
+{
+  "additional_rows": [
+    {
+      "family": "linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        5,
+        3,
+        1
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "76df177614c1cdc51a754703cb905f6fd542bdb4cd2ef0db72ccc75cff6452b5",
+      "translate_index": 5
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        0,
+        1,
+        4,
+        2,
+        3,
+        5
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "72a4166cb27689854783187e324c06941e8202fc4e4bc580247efd230aceacb1",
+      "translate_index": 11
+    },
+    {
+      "family": "aoki-shioda",
+      "permutation": [
+        0,
+        1,
+        4,
+        5,
+        2,
+        3
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "1006203a9980d167d38f08519d83b52f4ac9b5f01645b7525fa08f55e2f3fb8e",
+      "translate_index": 5
+    },
+    {
+      "family": "type3",
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "e1102687f2cbd0cb7144d795a868c0240deccda286d7024dc7d6cc4299c3f954",
+      "translate_index": 6
+    },
+    {
+      "family": "type3",
+      "permutation": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "8fcee7560b97491a06a4f8192b7a35aabf1132842e8c5ecfeea50ffd69897318",
+      "translate_index": 3
+    },
+    {
+      "family": "type3",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "63f6c91c571eb8d95c2d829f68ddd7767189de48d08b26993096a5e09ed48a03",
+      "translate_index": 2
+    },
+    {
+      "family": "type3",
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "300f28662a6805ce895024f65ea7c5b2201de226b8323020c4c49a886bd80beb",
+      "translate_index": 3
+    },
+    {
+      "family": "linear",
+      "permutation": [
+        0,
+        2,
+        4,
+        5,
+        3,
+        1
+      ],
+      "rank_gains": [
+        2
+      ],
+      "row_sha256": "2b7dcdecd05798ee03ae5c2ca23fa7b6b59d1cca92e0f850a0af8a4680157412",
+      "translate_index": 23
+    }
+  ],
+  "basis_sha256": "073a45668b67d0abe27030fddea473aaa78102f7728c11b3c6a03a5bbfa81793",
+  "candidate_rows_tested": 10353,
+  "enlarged_matrix_sha256": "8685ca384d015603eeaf9b2dff60c01963b97ae7820235385d0f2016d23c4bb7",
+  "limit": 96,
+  "original_matrix_sha256": "5bb62e07343462cf8ae7c0aa4cdbc3e68b0e32af9f7558af59a8534648673b43",
+  "original_ranks": {
+    "2": 1744,
+    "3": 1219
+  },
+  "original_rows_replayed": 1751,
+  "rank_after": {
+    "2": 1752,
+    "3": 1219
+  },
+  "schema": "wst-hodge-orbit-enlargement/v1",
+  "scope": "selected permutation groups and bounded translate prefix; no claim of exhaustive orbit unless rank saturation established",
+  "target_rank": 1752
+}

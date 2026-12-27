@@ -1,0 +1,35 @@
+{
+  "dependencies": [
+    "standard rational cycle class map and automorphism naturality",
+    "Griffiths residue decomposition and complete-intersection comparison",
+    "primitive pairing normalization"
+  ],
+  "fourier": {
+    "character_count": 7776,
+    "group_order": 7776,
+    "one_coordinate_checks": 36,
+    "trace_numerators": [
+      2,
+      1,
+      -1,
+      -2,
+      -1,
+      1
+    ]
+  },
+  "schema": "wst-hodge-rational-descent/v1",
+  "scope": "exact Fourier and Gram replay; ordinary mathematical conditional geometric reduction, no Lean or general theorem claim",
+  "source_sha256": "571afbcdfa49692bcee4002ca6e1ae8657d715f0e98a02cdae9ddce942bee332",
+  "spanning": {
+    "ambient_hyperplane_square": 6,
+    "blocks": 876,
+    "family_ranks": {
+      "aoki-shioda": 720,
+      "linear": 1001,
+      "type3": 30
+    },
+    "full_rational_hodge_rank": 1752,
+    "off_block_pairings": "zero by complementary character support",
+    "rank": 1751
+  }
+}
