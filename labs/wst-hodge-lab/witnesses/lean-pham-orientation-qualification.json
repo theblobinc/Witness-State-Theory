@@ -1,0 +1,37 @@
+{
+  "schema": "wst-hodge-lean-qualification/v1",
+  "source": "HodgePhamOrientationWords.lean",
+  "source_sha256": "9dc88939276d2162179efc6ee52db77c3efba0f12ef01b69f857a6e5af9120b6",
+  "olean_sha256": "592fb2bb33c010fd6140f8620a5b7105eb0ed6d6ada8abfbb191cff0588778cb",
+  "host": "tbi-production-4",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "returncode": 0,
+  "qualified": true,
+  "seconds": 0.827,
+  "remote_compile_root": "/tmp/wst-hodge-quam-orientation-jh_pb_cu",
+  "source_receipt": "/tmp/wst-hodge-quam-orientation-jh_pb_cu/receipt.json",
+  "receipt_read_execution_id": "3823aba450de4ca78bb2600de0419ff1",
+  "receipt_sha256": "e0b880513ae38a6673a56d39bffe9101b1828e72ebfd4c6f180f060c694e2b83",
+  "scope": "Finite positive/inverse Pham word orientation and local sign laws, not singular-chain or cycle-class comparison.",
+  "stdout": "'WST.Hodge.PhamOrientationWords.complement_sign' depends on axioms: [propext]\n'WST.Hodge.PhamOrientationWords.inverse_translate' depends on axioms: [propext]\n'WST.Hodge.PhamOrientationWords.root_inverse_sign' does not depend on any axioms\n'WST.Hodge.PhamOrientationWords.local_norm_zero' does not depend on any axioms\n",
+  "stderr": "",
+  "axiom_audit": {
+    "axioms": {
+      "WST.Hodge.PhamOrientationWords.complement_sign": [
+        "propext"
+      ],
+      "WST.Hodge.PhamOrientationWords.inverse_translate": [
+        "propext"
+      ],
+      "WST.Hodge.PhamOrientationWords.root_inverse_sign": [],
+      "WST.Hodge.PhamOrientationWords.local_norm_zero": []
+    },
+    "expected_count": 4,
+    "printed_count": 4,
+    "missing": [],
+    "unexpected_axioms": [],
+    "passed": true
+  },
+  "dependency_source_sha256": {}
+}

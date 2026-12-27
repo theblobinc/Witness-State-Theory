@@ -139,3 +139,13 @@ A new kernel-qualified finite signed-word proof checks all 80 face coefficients 
 - VM1 readback found no terminal geometry receipts. A separate staging attempt returned SSH exit 255 without target process observation; its readback timed out. No qualifications are added and no conflicting retries launched. Verified totals remain **44 modules / 265 declarations (30 axiom-free, 235 standard-only); 39/220 distinct rank, 32/220 combined, 25/220 exact-input, 700,800 signed entries**. Unconditional sextic theorem and general Hodge remain open.
 
 [Derivation and reproduction](docs/INTEGRAL_EVALUATION_AND_PLANE_COMPARISON.md).
+
+
+## 2026-12-27 — individually signed linear-plane Pham binding
+
+- Degtyarev–Shimada Theorem 2.2 / §3 supplies the actual oriented plane–Pham intersection formula. Use the inverse-action word \(S_-\); the earlier positive-action word equals minus its common diagonal translate. HodgePhamOrientationWords compiled rc0 in 0.827 s on Production-4; source/olean hashes read back, four audited declarations (two axiom-free, two propext only), receipt SHA-256 `e0b880513ae38a6673a56d39bffe9101b1828e72ebfd4c6f180f060c694e2b83`, readback `3823aba450de4ca78bb2600de0419ff1`. This is the finite sign convention, not actual singular-chain formalization.
+- Independent equation-to-topological-evaluation replay matches **25,194,240/25,194,240 signed entries** over all 3,240 planes and 7,776 translates. No fitted sign or phase. Unlike the previous Gram comparison, this tests individual signed evaluations. Reference plane Gram column independently computed using the cross-matching graph.
+- The reconstructed 2293 × 2606 signed source matrix and both exact minor hashes match the published manifests. All 1,003 linear rows match the independent topology formula (3,135,378 raw entries). Specifically **997/1752 linear rows, 1,746,744 entries** at p=2; **839/1752 linear rows, 1,469,928 entries** at p=3. These are classical comparison checks, not additional kernel-verified input entries. Nonlinear geometric individual-period comparisons and actual Chow/Betti, UCT, gluing, purity and final instantiation remain open. Four regression tests and the inventory test pass.
+- Current qualification inventory **45 modules / 269 declarations (32 axiom-free, 237 standard-only, zero unexpected)**. VM1 readback found no additional terminal receipts; kernel chunk totals unchanged: 39/220 distinct, 32/220 combined, 25/220 exact, 700,800 signed entries. General conjecture remains open.
+
+[Derivation and replay](docs/SIGNED_PLANE_PHAM_BINDING.md).
