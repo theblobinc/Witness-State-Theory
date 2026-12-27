@@ -1,5 +1,5 @@
 import HodgePackedAtomSoundness
-import HodgePackedRowTrace
+import HodgePackedTraceStructure
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Tactic
 
@@ -9,7 +9,7 @@ schedule, successful row checks prove the pivot's own normalization.
 The supplied rows all undergo the same reversible operations. -/
 namespace WST.Hodge.PackedRowTraceSoundness
 open WST.Hodge.PackedAtom WST.Hodge.PackedRowTrace
-open WST.Hodge.PackedAtomSoundness
+open WST.Hodge.PackedAtomSoundness WST.Hodge.PackedTraceStructure
 
 abbrev RowFamily (n : Nat) := Fin n → Row n
 
@@ -26,24 +26,11 @@ theorem step_sound {n p : Nat} (hp : p=2 ∨ p=3) (a b : RowFamily n)
   let j := s.1
   let pr := s.2
   let v := coeff (a j) j.val
-  have hv : v<p := ha j j
-  have hpos : 0<v := by
-    by_contra hn
-    have hz : v=0 := by omega
-    have hs := h j
-    simp [rowStep,j,← show v = coeff (a j) j.val from rfl,hz] at hs
-  have hnorm : scale v (a j) = pr := by
-    have hs := h j
-    have hz : v≠0 := by omega
-    simp only [rowStep,j,if_pos rfl,← show v = coeff (a j) j.val from rfl] at hs
-    simp [hz,show ¬v≥p by omega] at hs
-    split at hs
-    · simpa [pr] using ‹scale v (a j) == s.2 = true›
-    · contradiction
-  have hj : b j = pr := by
-    have hs := h j
-    simpa [rowStep,j,← show v = coeff (a j) j.val from rfl,show v≠0 by omega,
-      show ¬v≥p by omega,hnorm,pr] using hs.symm
+  have hv : v<p := own_pivot_lt p s (a j) (b j) (h j)
+  have hpos : 0<v := Nat.pos_of_ne_zero (own_pivot_nonzero p s (a j) (b j) (h j))
+  have hpivot := own_pivot_normalized p s (a j) (b j) (h j)
+  have hnorm : scale v (a j) = pr := hpivot.1
+  have hj : b j = pr := hpivot.2
   have hpr : validRow p pr := by
     rw [← hnorm]
     exact fun i => (scale_semantics hp _ (ha j) v hv i).1
@@ -53,7 +40,7 @@ theorem step_sound {n p : Nat} (hp : p=2 ∨ p=3) (a b : RowFamily n)
   have hscaled (i : Fin n) : validRow p (scale (c i) pr) :=
     fun k => (scale_semantics hp pr hpr (c i) (hc i) k).1
   have hother (i : Fin n) (hi : i≠j) : b i = plus p (a i) (scale (c i) pr) := by
-    simpa [rowStep,j,hi,c,pr] using (h i).symm
+    exact Option.some.inj ((h i).symm.trans (other_pivot p i s (a i) hi))
   refine ⟨?_,?_⟩
   · intro i k
     by_cases hi : i=j
@@ -120,14 +107,10 @@ theorem rows_zero_kernel {n p : Nat} (hp : p=2 ∨ p=3) (trace : Trace n)
     FamilySolves a x ↔ x=0 := by
   have ha : FamilyValid p a := by
     intro i
-    have hi := h i
-    simp only [rowCheck,Bool.and_eq_true,beq_iff_eq] at hi
-    exact goodRow_valid hp _ hi.1
+    exact goodRow_valid hp _ (rowCheck_data p i trace (a i) (h i)).1
   have ht : ∀ i, runRow p i trace (a i) = some (unitRow i) := by
     intro i
-    have hi := h i
-    simp only [rowCheck,Bool.and_eq_true,beq_iff_eq] at hi
-    exact hi.2
+    exact (rowCheck_data p i trace (a i) (h i)).2
   obtain ⟨_,hs⟩ := trace_sound hp trace a unitRow ha ht
   have entry (i j : Fin n) : rowValue p (unitRow i) j = if i = j then 1 else 0 := by
     simp [unitRow,rowValue,coeff,i.isLt,j.isLt,Nat.testBit_two_pow,Fin.ext_iff,eq_comm]

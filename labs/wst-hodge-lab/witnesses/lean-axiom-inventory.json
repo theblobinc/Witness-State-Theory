@@ -4,10 +4,10 @@
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 127
+    "standard_only": 144
   },
-  "declaration_count": 157,
-  "module_count": 19,
+  "declaration_count": 174,
+  "module_count": 22,
   "modules": {
     "HodgeBlowupPairing.lean": {
       "counts": {
@@ -88,6 +88,18 @@
       },
       "source_sha256": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311"
     },
+    "HodgePackedBitLaws.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a"
+    },
+    "HodgePackedModularDot.lean": {
+      "counts": {
+        "standard_only": 6
+      },
+      "source_sha256": "14c7000e4e2db18dcb3b26d86a75c582bac320dc39c3f233485c091e97bc22a1"
+    },
     "HodgePackedRowPilot2.lean": {
       "counts": {
         "standard_only": 4
@@ -105,6 +117,12 @@
         "standard_only": 5
       },
       "source_sha256": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b"
+    },
+    "HodgePackedTraceStructure.lean": {
+      "counts": {
+        "standard_only": 6
+      },
+      "source_sha256": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9"
     },
     "HodgeProjectiveConeCharts.lean": {
       "counts": {
@@ -135,7 +153,7 @@
     "lean-cone-geometry-receipt.json": "b7d3267df1625cde410e8112ac73336bcc79c41a1d9e75dd0fad9d2f524bc8fa",
     "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
     "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5",
-    "lean-packed-list-qualification.json": "936911e4a9a9a68d58970067b017b4969015f57fcb09bb18d4608127b2893e18"
+    "lean-packed-list-qualification.json": "878772f5dcf17c1dfe2fd88c8bcaf8abb8633d80db5255b469424c9ea7540dcc"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",
   "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."

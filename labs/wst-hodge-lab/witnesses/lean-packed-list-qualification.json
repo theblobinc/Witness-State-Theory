@@ -33,6 +33,106 @@
       "stderr": "",
       "stdout": "'WST.Hodge.PackedAtom.toy_add2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedAtom.toy_add3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedAtom.toy_scale3' does not depend on any axioms\n\n"
     },
+    "HodgePackedBitLaws.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedBitLaws.goodRow_valid": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedBitLaws.plus_mod": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedBitLaws.plus_valid": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedBitLaws.scale_mod": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedBitLaws.scale_valid": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 5,
+        "missing": [],
+        "passed": true,
+        "printed_count": 5,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311"
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "remote_compile_root": "/tmp/wst-hodge-bitlaws-45q0876z",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "General, arbitrary-width checker structure or modular arithmetic; not full minor kernel replay.",
+      "seconds": 6.955,
+      "source": "HodgePackedBitLaws.lean",
+      "source_receipt": "/tmp/wst-hodge-bitlaws-v1-20261227.json",
+      "source_sha256": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a",
+      "stderr": "",
+      "stdout": "/tmp/wst-hodge-bitlaws-45q0876z/HodgePackedBitLaws.lean:17:43: warning: This simp argument is unused:\n  ha\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'WST.Hodge.PackedBitLaws.goodRow_valid' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedBitLaws.plus_mod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedBitLaws.scale_mod' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedBitLaws.plus_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedBitLaws.scale_valid' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgePackedModularDot.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedModularDot.add_congr": [
+            "propext"
+          ],
+          "WST.Hodge.PackedModularDot.dot_plus_mod": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedModularDot.dot_scale_mod": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedModularDot.mul_congr": [
+            "propext"
+          ],
+          "WST.Hodge.PackedModularDot.pivot_cancel_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedModularDot.pivot_square_mod": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 6,
+        "missing": [],
+        "passed": true,
+        "printed_count": 6,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+        "HodgePackedBitLaws.lean": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a"
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "remote_compile_root": "/tmp/wst-hodge-modot-mwcn0kld",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "General, arbitrary-width checker structure or modular arithmetic; not full minor kernel replay.",
+      "seconds": 2.017,
+      "source": "HodgePackedModularDot.lean",
+      "source_receipt": "/tmp/wst-hodge-modot-v1-20261227.json",
+      "source_sha256": "14c7000e4e2db18dcb3b26d86a75c582bac320dc39c3f233485c091e97bc22a1",
+      "stderr": "",
+      "stdout": "'WST.Hodge.PackedModularDot.add_congr' depends on axioms: [propext]\n'WST.Hodge.PackedModularDot.mul_congr' depends on axioms: [propext]\n'WST.Hodge.PackedModularDot.dot_plus_mod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedModularDot.dot_scale_mod' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedModularDot.pivot_square_mod' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedModularDot.pivot_cancel_zero' depends on axioms: [propext, Quot.sound]\n"
+    },
     "HodgePackedRowPilot2.lean": {
       "axiom_audit": {
         "axioms": {
@@ -169,8 +269,62 @@
       "source_sha256": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b",
       "stderr": "",
       "stdout": "'WST.Hodge.PackedRowTrace.toy2_row0' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy2_row1' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy3_row0' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy3_row1' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy3_reject_tampered_pivot' depends on axioms: [propext, Quot.sound]\n\n"
+    },
+    "HodgePackedTraceStructure.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedTraceStructure.other_pivot": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedTraceStructure.own_pivot_lt": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedTraceStructure.own_pivot_nonzero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedTraceStructure.own_pivot_normalized": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedTraceStructure.rowCheck_data": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedTraceStructure.runRow_append": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 6,
+        "missing": [],
+        "passed": true,
+        "printed_count": 6,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+        "HodgePackedRowTrace.lean": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b"
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "remote_compile_root": "/tmp/wst-hodge-structure-rm0ts2ab",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "General, arbitrary-width checker structure or modular arithmetic; not full minor kernel replay.",
+      "seconds": 0.503,
+      "source": "HodgePackedTraceStructure.lean",
+      "source_receipt": "/tmp/wst-hodge-structure-v2-20261227.json",
+      "source_sha256": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9",
+      "stderr": "",
+      "stdout": "/tmp/wst-hodge-structure-rm0ts2ab/HodgePackedTraceStructure.lean:16:20: warning: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'WST.Hodge.PackedTraceStructure.runRow_append' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedTraceStructure.own_pivot_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedTraceStructure.own_pivot_lt' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedTraceStructure.own_pivot_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedTraceStructure.other_pivot' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedTraceStructure.rowCheck_data' depends on axioms: [propext, Quot.sound]\n"
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",
-  "scope": "Init-only arithmetic and list replay toy theorems, plus four 1752-wide rows per prime through eight actual pivots; not general semantics or full minor."
+  "scope": "Qualified packed atom and checker, real-width prefix checks, general structural and modular arithmetic theorems; not full minor determinant or geometric Hodge theorem."
 }

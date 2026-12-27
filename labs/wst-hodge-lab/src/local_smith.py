@@ -4,7 +4,6 @@ import json
 from collections import Counter
 from pathlib import Path
 import numpy as np
-from scipy.sparse import csr_matrix
 import cycle_certificates as cc
 import translate_basis as tb
 import cycle_purity as cp
@@ -13,6 +12,9 @@ DEGREES={"linear":1,"aoki-shioda":6,"type3":12}
 DEN=6**7
 
 def gram(cert):
+    # Sparse Gram construction alone needs SciPy; importing the exact
+    # scalar Smith/profile or degree helpers must not require it.
+    from scipy.sparse import csr_matrix
     tb.verify(cert)
     columns={a:i for i,a in enumerate(tb.TARGET)}
     complement=[columns[tuple(6-x for x in a)] for a in tb.TARGET]

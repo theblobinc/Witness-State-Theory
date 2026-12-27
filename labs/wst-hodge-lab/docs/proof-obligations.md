@@ -29,3 +29,7 @@ The current sextic classical arithmetic proof candidates are complete conditiona
 ### Qualification update — compact replay
 
 The new row-local replay has four qualified modules (16 audited declarations), including 8 checks on real 1752-wide row prefixes. Its full 220 chunks, assemblies and semantic determinant endpoint are still open; the old 56 blocks remain an alternative. Source-bound receipt: [list qualification](../witnesses/lean-packed-list-qualification.json). The determinant route may replace reduction-kernel lifting once genuine cycle evaluation and Hodge dimension premises are instantiated; it handles both nonzero mod-3 residues and the cycle-row transpose. No geometric gate is newly discharged.
+
+### Current general arithmetic progress
+
+Three general core modules (17 declarations) now qualify: list structure, bit laws, and modular dot-product linearity/pivot cancellation. The complete natural-residue trace soundness theorem is pending terminal qualification; matrix determinant and geometric correspondence remain open. Range-sharded full-minor execution and artifact assembly are implemented but not yet completed. [Core soundness](PACKED_CORE_SOUNDNESS.md)

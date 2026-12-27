@@ -232,3 +232,7 @@ The delayed receipt from Production-4 has been recovered. Lean 4.35.0 compiled t
 | Total (19 modules) | 157 |
 
 Earlier counts above are historical. The four exact sources have been promoted to lean/. General soundness, determinant and full 220-chunk replay still need qualification; use the isolated bounded runner `src/qualify_row_trace.py`. The actual geometric inputs remain open.
+
+## General core arithmetic — 27 December 2026
+
+Three further modules qualified with successful terminal Lean 4.35.0 receipts: HodgePackedTraceStructure (0.503s, 6 declarations), HodgePackedBitLaws (6.955s, 5 declarations), HodgePackedModularDot (2.017s, 6 declarations). All 17 standard-only. Recomputed totals: 22 modules, 174 audited declarations = 30 axiom-free + 144 standard-only, zero native_decide/sorryAx/nonstandard in this inventory. Earlier counts are historical. The separate full natural-residue trace soundness draft had a failed unit-row lemma in the second attempt; corrected retry pending and not counted. Full matrix replay, determinant and actual geometric theorem remain unqualified. See [general core soundness](PACKED_CORE_SOUNDNESS.md).

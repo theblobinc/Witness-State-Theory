@@ -1,4 +1,4 @@
-import HodgePackedAtom
+import HodgePackedBitLaws
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.IntervalCases
@@ -19,16 +19,7 @@ def dot {n p : Nat} (r : Row n) (x : Fin n → ZMod p) : ZMod p :=
 
 theorem goodRow_valid {n p : Nat} (hp : p=2 ∨ p=3) (a : Row n)
     (h : goodRow p a = true) : validRow p a := by
-  intro i
-  rcases hp with rfl | rfl
-  · have h₂ : a.2 = 0 := by simpa [goodRow] using h
-    simp [coeff,h₂]
-  · have hz : a.1 &&& a.2 = 0 := by simpa [goodRow] using h
-    have hb := congrArg (fun b : BitVec n => b.getLsbD i.val) hz
-    simp at hb
-    unfold coeff
-    cases h1 : a.1.getLsbD i.val <;> cases h2 : a.2.getLsbD i.val <;>
-      simp_all
+  exact WST.Hodge.PackedBitLaws.goodRow_valid hp a h
 
 -- Exact finite-field addition. All the arithmetic is on a single bit,
 -- so neither this theorem nor its proof enumerates matrix entries.
@@ -36,27 +27,19 @@ theorem plus_semantics {n p : Nat} (hp : p=2 ∨ p=3) (a b : Row n)
     (ha : validRow p a) (hb : validRow p b) (i : Fin n) :
     coeff (plus p a b) i.val < p ∧
     rowValue p (plus p a b) i = rowValue p a i + rowValue p b i := by
-  have h₁ := ha i
-  have h₂ := hb i
-  rcases hp with rfl | rfl <;>
-    simp only [coeff] at h₁ h₂ <;>
-    cases aa : a.1.getLsbD i.val <;>
-    cases ab : a.2.getLsbD i.val <;>
-    cases ba : b.1.getLsbD i.val <;>
-    cases bb : b.2.getLsbD i.val <;>
-    simp_all [rowValue,coeff,plus,i.isLt] <;> decide
+  refine ⟨WST.Hodge.PackedBitLaws.plus_valid hp a b ha hb i, ?_⟩
+  unfold rowValue
+  rw [WST.Hodge.PackedBitLaws.plus_mod hp a b ha hb i]
+  simp [ZMod.natCast_mod]
 
 theorem scale_semantics {n p : Nat} (hp : p=2 ∨ p=3)
     (a : Row n) (ha : validRow p a) (c : Nat) (hc : c < p) (i : Fin n) :
     coeff (scale c a) i.val < p ∧
     rowValue p (scale c a) i = (c : ZMod p) * rowValue p a i := by
-  have h₁ := ha i
-  rcases hp with rfl | rfl <;>
-    interval_cases c <;>
-    simp only [coeff] at h₁ <;>
-    cases aa : a.1.getLsbD i.val <;>
-    cases ab : a.2.getLsbD i.val <;>
-    simp_all [rowValue,coeff,scale] <;> decide
+  refine ⟨WST.Hodge.PackedBitLaws.scale_valid hp a ha c hc i, ?_⟩
+  unfold rowValue
+  rw [WST.Hodge.PackedBitLaws.scale_mod hp a ha c hc i]
+  simp [ZMod.natCast_mod]
 
 theorem dot_plus {n p : Nat} (hp : p=2 ∨ p=3) (a b : Row n)
     (ha : validRow p a) (hb : validRow p b) (x : Fin n → ZMod p) :

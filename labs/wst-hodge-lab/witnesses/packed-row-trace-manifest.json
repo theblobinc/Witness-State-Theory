@@ -1355,10 +1355,14 @@
   },
   "generator_sources": {
     "lean/HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+    "lean/HodgePackedBitLaws.lean": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a",
+    "lean/HodgePackedModularDot.lean": "14c7000e4e2db18dcb3b26d86a75c582bac320dc39c3f233485c091e97bc22a1",
     "lean/HodgePackedRowTrace.lean": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b",
-    "lean/drafts/HodgePackedAtomSoundness.lean": "8287557b73d52e1857c9dfa679d43f90314912d86782e9966626cfb8a03ae13b",
-    "lean/drafts/HodgePackedRowTraceSoundness.lean": "bfc911dce17c6c135e007b2665668284ab9714a12b04ef9b5320ce793cb21927",
+    "lean/HodgePackedTraceStructure.lean": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9",
+    "lean/drafts/HodgePackedAtomSoundness.lean": "909b27e102ebd5137746596d1012d33b350ed00f817a17401d25b0dcf27ec3cf",
+    "lean/drafts/HodgePackedRowTraceSoundness.lean": "447f56011f1c92258d06e799126239df5161a59e3df57df60d3bae1bcd084baa",
     "src/export_row_trace_lean.py": "727a1bec568003b41bc1e2364a0fea086f4e18fdb64db1f283215068121b9339",
+    "src/local_smith.py": "221f3418ec657886f182daba8857bcd7e0dfd253d0f71dadbae31aaa45d86405",
     "src/rank_certificate_interpreter.py": "36096984bf5bfd285bf8674f6af27699c676c2114dfabb5e05efad0451557167"
   }
 }

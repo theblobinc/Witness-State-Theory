@@ -121,3 +121,7 @@ python src/qualify_row_trace.py --lean /path/to/lean --generated /tmp/row2 --pri
 ```
 
 Use a new work directory per invocation. The runner validates the published manifest, pins sources, writes per-module checkpoint receipts, and reports a full minor qualified only after all chunks, assembly and semantic determinant endpoint pass. A partial run is intentionally not a full successful exit. The prior 56-block alternative is retained.
+
+## Range-sharded qualification and core modular soundness
+
+The new [core soundness and sharding package](PACKED_CORE_SOUNDNESS.md) qualifies 17 more general declarations and provides explicit start/stop intervals and artifact-bound assembly. The old prefix-only limit was insufficient for fleet sharding. The full natural-residue trace theorem is a draft, as are the Mathlib determinant and geometric endpoints. Use the new range/shard commands instead of duplicating prefixes; explicit successful shards exit 0 without asserting a full minor.
