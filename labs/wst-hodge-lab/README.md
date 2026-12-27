@@ -15,9 +15,9 @@ The rational Hodge conjecture for the Fermat sextic fourfold is a known special 
 | Modular spanning | Exact full rank 1,752 at both primes 2 and 3 |
 | Constructive Fourier multiplier | 2,592 = 2^5 · 3^4, minimal for the coefficient ideals from the 125 selected representatives |
 | Explicit annihilator | 20,155,392 = 2^10 · 3^9, not asserted globally minimal |
-| Lean qualification | 23 modules / 179 audited declarations: 30 axiom-free, 149 standard-only, zero native_decide/sorryAx/nonstandard (recent batches) |
+| Lean qualification | 26 modules / 186 audited declarations: 30 axiom-free, 156 standard-only, zero native_decide/sorryAx/nonstandard (latest verified recent batches) |
 | Linear-plane vertical slice | 125 primitive independent classes from one orbit; 1,001 from all matchings by actual intersection theory (classical, no residue periods) |
-| Large kernel replay | 56 blocks prepared (28 per prime); pivot-to-determinant soundness draft written, compilation and input binding outstanding |
+| Large kernel replay | 10/220 full-size row-local chunks terminal-qualified (7 mod 2, 3 mod 3; 160/3,504 row checks). General ordered-list natural-kernel soundness and generic integer input binding qualified; full minor assembly, finite-field determinant bridge and actual geometric input binding remain open. The 56-block path is retained as an alternative. |
 | Full geometric Lean theorem | Conditional assembly draft; not qualified |
 
 The original discriminant-based argument and the newer constructive Fourier annihilator route are preserved as independent arithmetic approaches. The latter does not require the earlier discriminant or Gram determinant witness. No finite computation alone establishes the geometric interpretation or resolves the general conjecture.
@@ -43,7 +43,7 @@ The [linear-plane vertical slice](docs/LINEAR_PLANE_VERTICAL_SLICE.md) proves a 
 
 - **Classical result:** the sextic integral spanning argument is a proof candidate conditional on the cited Pham/Betti and residue comparisons and the identification of genuine algebraic cycles. It is not a proof from Lean foundations.
 - **Formal result:** the endpoint involves genuine Chow groups, integral Betti cohomology and the cycle-class map, not arbitrary vector spaces satisfying supplied assumptions. The scheme gluing, cycle purity/multiplicities, residue correspondence, and packed kernel replay need formal integration.
-- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 23 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
+- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 26 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
 - **Analytic QCR:** special-function certificates do not establish algebraicity without a proved comparison to cycle classes.
 
 ## Layout and reproduction
