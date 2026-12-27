@@ -23,7 +23,7 @@ See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired s
 | Obligation | Standing |
 |---|---|
 | Fermat sextic classical integral spanning | Conditional proof candidates; no general Hodge claim |
-| Exact computational lattice and cycle certificates | Linear-plane signed comparison complete classically; nine nonlinear seed primitive replays agree, three degree-six plane columns independently verified; remaining geometric instantiation and kernel assembly incomplete |
+| Exact computational lattice and cycle certificates | Linear-plane signed comparison complete classically; nine nonlinear seed primitive replays agree, four nonlinear seed plane columns independently verified; remaining geometric instantiation and kernel assembly incomplete |
 | Determinant-annihilator and subgroup closure | Kernel-qualified at explicit premises, including checked rows to integer remainder |
 | Integral Betti / residue comparison | Saturated coordinate model and conditional injectivity qualified; actual cohomology and split-differential drafts; genuine geometric identification outstanding |
 | Projective scheme gluing, Chow cycle-class map | Classical bundle plan; free cycle group and quotient assembly qualified conditionally |
@@ -90,7 +90,7 @@ Qualified signed-word face and norm coefficients (80+480) in Production-4 Lean. 
 
 ## 2026-12-27 — nonlinear geometric comparison and actual chain bridge
 
-- All **9,720/9,720** Aoki–Shioda, weighted-linear and cubic-triple-linear seed/phase-plane pairings independently agree with the determinant formula: 9,396 exact proper scheme lengths and 324 excess cases resolved by six-phase cycle identities, zero unresolved. [Reproducible check](NONLINEAR_PLANE_INTERSECTION_CHECK.md).
+- All **12,960/12,960** Aoki–Shioda, weighted-linear, cubic-triple-linear and Type3 seed/phase-plane pairings independently agree with the determinant formula: 12,600 exact proper scheme lengths and 360 excess cases resolved by six-phase cycle identities, zero unresolved. [Reproducible check](NONLINEAR_PLANE_INTERSECTION_CHECK.md).
 - The nine nonlinear seed families admit a classical generic-reducedness argument and multiplicity one. The explicit degree-six divisor cone is reduced as well. At any point of a regular ambient complete intersection in the smooth Fermat hypersurface, one complementary factor is a local unit; replacing its defining generator by the sextic equation proves a regular codimension-two immersion in the fourfold. [Geometry and block periods](NONLINEAR_GEOMETRY_AND_BLOCK_PERIODS.md).
 - Independent full six-variable determinant expansion and block Fourier profiles agree for **69,984/69,984** primitive signed values (nine nonlinear seeds times 7,776 labels); all are 0 or ±1. This is an independent arithmetic replay relative to the cited geometric residue comparison, not the public engine execution or kernel certificate; the explicit signed cone and final minor binding remain separate.
 - Actual singular-chain freeness and H3-vanishing-to-exactness draft advanced. Arbitrary-rank subgroup freeness over the integers is a remaining formal dependency (the finite-rank PID library lemma cannot be used directly on singular chains); a well-ordered basis proof supplies the classical bridge. The four standard p2 shard receipts covering [8,28) have matching core artifact hashes and toolchain/map provenance; pilot ordinal 7 still requires standard importer provenance. No new terminal qualification; inventory and chunk totals above unchanged.
