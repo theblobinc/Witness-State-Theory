@@ -1,0 +1,21 @@
+{
+  "schema": "wst-neurology-code/v1",
+  "neurons": 6,
+  "base": [
+    "",
+    "123",
+    "1246",
+    "145",
+    "356",
+    "12",
+    "14",
+    "3",
+    "5",
+    "6"
+  ],
+  "extension": [
+    "35"
+  ],
+  "source": "https://arxiv.org/abs/2510.20323",
+  "earlier_report": "https://doi.org/10.5281/zenodo.24981235"
+}

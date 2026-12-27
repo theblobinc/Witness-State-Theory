@@ -1,0 +1,30 @@
+{
+  "checker_rc": 0,
+  "python": "3.12.3",
+  "schema": "wst-neurology-run/v1",
+  "scope": "Finite checks only; no Lean or external acceptance.",
+  "source_and_witness_sha256": {
+    ".gitignore": "9a29de3950e015a3feba676629e578371169d0ced9430c96ba8d25c7e121a6da",
+    "README.md": "c54448ba3dafff5ce133bbbc0ed9b5b91a029b363f4dc3ae37c90b8d9bcd1cea",
+    "REGISTRY.md": "3f7c840feac358ca44de8841805f8730e501287a17869ef2b7894c3fc5ce2810",
+    "STATE.md": "21c6c487b8bbde773ea22db4224bb40da7d99147f681bd0710aeb28537d91bd2",
+    "docs/QUALIFICATION.md": "284e593ba15f61a7e73f9b4d482bc69065af69c06355d39ee1a053f7af446a5d",
+    "problems/N01-neural-code-four-maximal-codewords-convex/PROOF.md": "32b63324a684b30378775104bcd0c4fad7ba31360db2c571608776c5274c4c47",
+    "problems/N01-neural-code-four-maximal-codewords-convex/README.md": "620491bc9150e84c1dfe008cfc3e125ff6fb474272e8c722a31226c8a5e4ef50",
+    "problems/N01-neural-code-four-maximal-codewords-convex/candidate.json": "48448f3d81014e26353b55a8adb6dc12f0689a92b81f3eee6c0725c4bb6e6f2f",
+    "problems/N01-neural-code-four-maximal-codewords-convex/check.py": "c39b685d27a81577d19dc3b857d6f4bc547a2686546f92aa3f54727867406ad9",
+    "problems/N01-neural-code-four-maximal-codewords-convex/witnesses/certificate.json": "8b37cc78b458ad74d9ae02cc1a877540c9aca06b771d7fd049eb0a29a38f27f7",
+    "problems/N02-neural-code-obstructions-and-wheels-suffice/README.md": "deedab5c5746e697fb4b66157e10a0a7776ad4230823e935c6bde983cf911751",
+    "problems/N03-ctln-proper-sources-die/README.md": "d987ffabe8aece6df1cc5b7245deaab708359d04441f38c7a720b1b034a6b68f",
+    "problems/N04-ctln-clique-rule-threshold-linear/README.md": "5d37d0e957a633fa3da073a61d133fc4825b16f624f67ddb7e5f2a697a357613",
+    "problems/N05-neural-code-max-open-dimension-grows/README.md": "8c1a06745534592273432f00b74701422103e406bbee8125b0e82348cd7382f4",
+    "problems/N06-neural-code-max-closed-dimension-grows/README.md": "5dddf9165c570bcc29c3ac2e5ad4f6c97581e4f43e2ef04532e44c03ae263dbc",
+    "problems/N07-neural-code-max-nondegenerate-dimension-grows/README.md": "89f5481f9fc474a3057a826363778aabb8e776e05bef1e7c7c0b4105be4f1ea2",
+    "problems/N08-neural-code-closed-dimension-exceeds-neurons/README.md": "b4163d5bd147913bbe4cfad5bc4efbad75c0ea725907b30121ac69159ca82776",
+    "problems/N09-neural-code-convexity-decidable/README.md": "87a7133eb92cb48f41c185821be122a24c5ccf72edb2f5a869b46e205342f4da",
+    "src/neural_codes.py": "ecf14bef19fec788a27ef1085ac3bdb786f0d91371ff7a6a600b0750bc307f6e",
+    "tests/test_neurology.py": "0027bc479afb670f840acc9cbc89586c4257aeaf320309287952d0c3b53a9bc7"
+  },
+  "test_rc": 0,
+  "tests": "test_complete_counts (test_neurology.ExactChecks.test_complete_counts) ... ok\ntest_invalid_neuron (test_neurology.ExactChecks.test_invalid_neuron) ... ok\ntest_reject_invalid_collapse (test_neurology.ExactChecks.test_reject_invalid_collapse) ... ok\ntest_reject_invalid_order (test_neurology.ExactChecks.test_reject_invalid_order) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.037s\n\nOK\n"
+}
