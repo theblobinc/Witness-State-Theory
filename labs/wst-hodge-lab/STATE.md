@@ -140,3 +140,34 @@ Known Fermat sextic rational Hodge theorem: replay of cited geometric comparison
 - HodgeRankData timeout RESOLVED by worker receipts: debb1a3fccfa92b4957c69187a7edf717d22095daf6aeeae0f4addfaa68f9821 (2026-12-27T11:18:20Z) and confirmed in 4a4da9bc above - HodgeRankData passed rc 0 within the geometry lane's 160 s per-module timeout. The three data theorems (blocksNonzero, blockRankTotal, blockCount over the 876-block list) are proved by native_decide (run_geometry.py template + lean/HodgeRankData.lean, sha 282c9280d7d3d4e3aab9a64263908b558557724ecf49287bb4476c75b861f3cb -> 3e4158a017a3a684e4289d9bdd4246d645476bcce4cd13c59c001e2c0d8d7c27); their axiom lists include the per-theorem native_decide generated axioms (._native.native_decide.ax_1_1) alongside propext/Classical.choice/Quot.sound - disclosed: these three data checks rest on native-code evaluation, not kernel decide. Declaration inventory unchanged (Block, Block.valid, blocks, blocksNonzero, blockRankTotal, blockCount). No file split/restructure was needed or made.
 - integration.json flags UNCHANGED (kernel_verified false, geometric_bridge_verified false): the passing geometry lane kernel-checks the conditional algebraic formalization only; the receipt's own classification remains "no full geometric Hodge theorem", and the residue-bridge / Chow-Betti / rational-Galois descent / geometric spanning obligations stay OPEN.
 - Corpus readback item: transferred to the main chat on Hugh's order 2026-12-27 ~4:37 AM; this drive no longer touches it.
+
+## Main-chat session, Dec 27, 2026 (~5:20 AM America/Whitehorse) — claude-main-0520
+
+Appended by the main chat because the cron worker's host_command lane has
+been blocked 3 consecutive runs (04:53/04:58/05:13) while the main-chat
+lane is healthy (all operations below executed through it).
+
+- D2 FULLY VERIFIED (ledger Part 9): census orbits under permutation =
+  18, under permutation + Galois negation = 14 — drdedge's numbers exact.
+  Per-class perm orbits: (T,T,F) 7, (F,T,T) 4, (T,T,T) 3, (F,F,T) 2,
+  (F,T,F) 2. Family x signature cross-tab landed: fully_paired =
+  (T,T,F) 441 + (T,T,T) 560; partially_paired = (F,T,F) 120 + (F,T,T)
+  600; unpaired = (F,F,T) 30 exactly; (F,F,F) class EMPTY.
+- FRONTIERS.md CREATED in docs/ (sha256 1dbc93fc08c058a2..., 2,195 B,
+  read-back verified): F1 C2 => C3 (proved + exhaustive), F2 unpaired
+  => zero-sum triple (verified computationally; 30 = 2 perm orbits,
+  1 combined orbit).
+- LEAN SMOKE: dispatch3 (prod3, Probe603.lean) under persisted id
+  936350347a3b502184e9de886b824265 returned rc 2 fleet status fault;
+  receipt now exists as "submitted" (seen in WCAS run 112 newest-5).
+  Status QUEUED — never resubmit; recover by glob *936350347a3b502184e9*.
+  The four obligation modules still land only after a clean smoke.
+- Collaborator adjudications (ledger Parts 8 + 10): Kimihiro's hodge241
+  finding VERIFIED (h_H3_millennium_core is the conjecture assumed as a
+  hypothesis; framework is an uninterpreted shell). Transfinite
+  reduction run on R3.H2.R2.H2: stabilises at step 1, residue = the
+  statement itself. hodge242's four theorems all true, all content-free
+  for the conjecture (double-annihilator; assumed Wirtinger/calibration;
+  assumed snap floor + inf; degree stabilization bounds only classes
+  already algebraic). periodForm snippet NOT in the bundle we hold.
+- Marker check owed by next worker run: claude-run-0443 append presence.
