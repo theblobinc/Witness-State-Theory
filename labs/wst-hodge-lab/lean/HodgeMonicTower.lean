@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.AdjoinRoot
-import Mathlib.Tactic
+import Mathlib.Tactic.Ring
 
 /-! Candidate: one-step free-module and nonzerodivisor lemmas for the
 triangular seed presentations. No claim of a formal Proj/dimension theorem. -/

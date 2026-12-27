@@ -1,0 +1,96 @@
+# Lean qualification — Fermat sextic Hodge lab
+
+## Evidence policy
+
+A module is qualified only if the exact source SHA-256 matched the input
+to Lean, Lean exited with code 0, every requested `#print axioms`
+declaration appeared in stdout, and no nonstandard axiom (including
+`sorryAx` or a native-decision/compiler-trust axiom) appeared. The
+per-module receipts identify Lean 4.35.0 (commit
+eb6cafb7290e8bd5f2937522d8d804f58f02bafc), Production-4, source hashes,
+exit codes, measured durations, full stdout/stderr and the axiom audit.
+
+A prior compilation timed out with broad imports and a dense
+arithmetic table. It was not counted as a pass. The corrected exporter
+omits zero summands, uses `import Init`, ties each 36-coordinate block
+directly to the stored whole-vector slices, and uses only kernel
+`decide`, not `native_decide`. The Python witness still retains all
+curve term descriptors and exact signed sums. These are finite
+arithmetic checks of supplied period data, not proofs of the underlying
+geometric period comparison.
+
+## Qualified modules so far
+
+| Source | Declarations audited | What is established |
+| --- | ---: | --- |
+| HodgeDivisorData.lean | 29 | 216 shifted coordinates, 216 coordinates of 3D, 144 Pham relations for each vector, degree/genus/RR arithmetic, numerical effectivity implication |
+| HodgeConeGeometry.lean | 4 | Homogeneous Fermat join identity, ideal containment, pointwise containment, rational nonzero-multiple agreement |
+| HodgeConeCoordinateRing.lean | 4 | Polynomial evaluation, annihilation of the Fermat relation, kernel inclusion, actual quotient-ring homomorphism |
+| HodgeRationalFourier.lean | 3 | Sixth-root table, rational trace, finite orthogonality |
+| HodgeModularRank.lean | 6 | Nonvanishing determinant under reduction, small exact modular identities |
+| HodgeMonicTower.lean | 6 | Monic step, basis/free module, nonzerodivisor, degree arithmetic, cubic normalization |
+| HodgeConePairing.lean | 2 | Repeated finite negative pairing factor and sextic norm |
+| HodgeConeAffineScheme.lean | 1 | Actual Mathlib affine scheme morphism induced by the quotient-ring map |
+
+Eight modules and 55 declarations are qualified in this batch, of which 22
+are axiom-free. All qualified declarations have either no axioms or dependencies
+limited to `propext`, `Classical.choice`, and `Quot.sound`.
+The finite full determinant, geometric cycle purity and formal descent
+are not proved by the smaller modular and monic lemmas. The prior
+native-decide disclosure for the separate existing RankData module is
+unchanged.
+
+The cone coordinate-ring morphism is a concrete algebraic step:
+for any homomorphism K -> R and disjoint-support surface/vertex
+coordinates, the map on the six variables sends them to
+s*a,s*b,s*c,s*d,t*u,t*v in R/(surface,vertex). It kills the sextic
+Fermat polynomial and descends to the quotient ring. It is not yet
+a global projective morphism or a proof of the cone-period transfer.
+The affine Spec follow-up now compiles in 3.527 seconds. Its definition
+uses the contravariant Scheme.Spec functor and the exact qualified
+coordinate-ring map (dependency SHA-256 is in the receipt). This is a
+genuine affine scheme morphism. It is not a global projective morphism,
+a proof of purity or a Chow-to-Betti comparison.
+
+## Replay
+
+Use an existing Lean installation and an existing built Mathlib project.
+No dependency installation, repo checkout change, or corpus write is
+performed by the qualification runner.
+
+```sh
+python src/qualify_lean.py lean/HodgeDivisorData.lean \
+  --lean /path/to/lean --timeout 120 --output /tmp/divisor-receipt.json
+python src/qualify_lean.py lean/HodgeConeGeometry.lean \
+  --lean /path/to/lean --mathlib-project /path/to/built/project \
+  --timeout 120 --output /tmp/cone-receipt.json
+```
+
+The source-bound receipts are
+`witnesses/lean-divisor-data-receipt.json`,
+`witnesses/lean-cone-geometry-receipt.json`, and
+`witnesses/lean-obligation-suite-receipt.json`.
+
+For the dependent affine scheme module:
+
+```sh
+python src/qualify_lean.py lean/HodgeConeAffineScheme.lean \
+  --lean /path/to/lean --mathlib-project /path/to/built/project \
+  --dependency lean/HodgeConeCoordinateRing.lean \
+  --timeout 120 --output /tmp/affine-receipt.json
+```
+
+## Outstanding full geometric formalization
+
+1. Projective schemes, the projective join/resolution and its actual flat
+   pullback / proper pushforward on Chow groups.
+2. Regular sequence to scheme-level purity and geometric intersection
+   normalization (monic algebra is qualified, the scheme theorem is not).
+3. Integral Betti lattice, Pham presentation and residue-period theorem
+   (annihilation by the two exact vectors is qualified, identification is not).
+4. Lefschetz (1,1), Riemann–Roch and Serre duality on the specific surface.
+5. Exact cone comparison, integral Galois descent, full spanning and the
+   final finite sextic integral-Hodge theorem under verified hypotheses.
+
+The general Hodge conjecture remains open. The small degree-6/genus-4
+explicit divisor equation target is unchanged.

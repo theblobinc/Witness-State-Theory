@@ -1,4 +1,4 @@
-import Mathlib.Tactic
+import Mathlib.Data.Fin.Basic
 
 /-! Candidate: kernel-decided finite Fourier identities in Z[z]/(z²-z+1).
 The passage to the five-fold diagonal group and geometry is documented

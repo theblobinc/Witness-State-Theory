@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.Tactic.Ring
+import Mathlib.Algebra.Module.LinearMap.Basic
+import Mathlib.RingTheory.Ideal.Basic
 
 /-! Universal ring identity for the join of a Fermat sextic surface with
 a disjoint-support vertex, and an algebraic comparison-extension lemma.
