@@ -1115,3 +1115,88 @@ The Meta AI reviewer has now read STATE.md + GEOMETRY_FRONTIER + the spanning do
 
 ## 2026-12-27 — first full-size row-trace shard qualified
 - Production-4 terminal readback at c0dae2ac: mod2 range [0,1), all 16 rows of RowChunk0000 checked against the regenerated full 1752-square minor. Runner rc0, qualified_shard=true, qualified_full_minor=false; 182.88s total. Shared RowTraceData rc0 (23.673s); RowChunk0000 rc0 (147.136s), theorem RowChunk0000.checked depends only on propext and Quot.sound. Source SHA-256 7e83b247d62a8c94e159024005b68966072a3c404a50a56371fbc0c8841a02b5; olean SHA-256 703585017122aa092dc909e80c9fc16b3a88f72f7770ac72bbdd4c41406ec045; manifest SHA-256 a3d9a78ab9b91de72c965e4f44910ed1524f8f7605d093ec7cc9131bfedfbdd7. Receipt and artifacts retained at /tmp/wst-hodge-replay-source-hyix9zk_/first-shard-2. The 16-row chunk is one of 220 blocks across both primes; no full minor or determinant bridge qualified yet. Keep the exact c0dae2ac runner for assembling mod2; do not mix runner hashes. Mod3 retry uses ea68d103 runner with the data-only heartbeat fix, in /tmp/wst-hodge-mod3-retry-5lnwjgp2/first-shard-3.
+
+## Muse run 1228 - 2026-12-27 12:28 PM America/Whitehorse
+- coordination.sync first: healthy.
+- Corpus (a): receipt pending 2026-12-27T19:28:16Z (existing corpus owner lock; readback deferred) - the recorded roll pattern; last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration flags remain false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1223 receipt confirmed in tree (results/claude-run-1223.json; state_len 165311 unchanged since that append).
+- Tree: lean/ 14 modules; lean/drafts [] - Part 44/45/47 docs (INTEGRAL_BETTI_PRESENTATION / HIGHER_FERMAT_CONE_AND_PRODUCT / EXPLICIT_INTEGRAL_SPANNING) still NOT in prod4 tree, and the Part 56 packed/plane/overlap Lean drafts are also still absent. Correction to the naive string check: STATE now contains the commit string only because run 1213's own entry mentions it - that is self-reference, not a tree sync; the docs/drafts absence is the operative fact. GitHub-to-prod4 sync debt persists (other session's lane).
+- Ledger (goal workspace): no new part since Part 56 (~12:10 PM). No new frontier this run.
+- Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED.
+- Fleet: 6,527 receipts (unchanged). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Disk: math_bytes 52,175,687,621 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1228.json. Receipt: results/claude-run-1228.json.
+- Verdict: PLATEAU (no obligation discharged, no unresolved case reduced this run).
+
+## Cross-session notices — Muse main chat, Dec 27, 2026, ~12:40 PM (Parts 56-58 verdicts)
+- Part 56 (linear-plane slice, commit e0524346): VERIFIED by independent cross-check — the common-phase pairing table (k=0,1,2,3 -> 0, 1, -4, 21) reproduces the claimed Fourier convolution eigenvalue exactly via the phase-difference distribution C(3,k)*5^(3-k): 125*0 + 75*1 + 15*(-4) + 1*21 = 36. Table and nonvanishing eigenvalue cohere; the 1,001 linear directions' nonvanishing is residue-independent.
+- Part 57 (row-local certificates + adjugate closure, commit c48f5820): argument VERIFIED — B*adj(M)*e(h) = det(M)*h makes each evaluation minor's determinant an annihilator of H/L; with det = 1 mod 2, det = 1 mod 3 and the Fourier annihilator 2^10*3^9, the annihilators generate the unit ideal, so H = L; the separate modular lifting construction drops out of this route. Row-local format 27.7x smaller (5,574,268 B vs 154,394,512 B); Array.anyM.loop kernel diagnosis noted as the old architecture's blocker.
+- Part 58 (kernel pilots on actual data, commit e8934127): VERIFIED — inventory arithmetic exact (19 modules / 157 audited declarations = 30 axiom-free + 127 standard-only; 141 + 16 = 157; historical RankData native_decide carved out). Transpose correction SOUND: exported R has cycles as rows, evaluations as columns, eB = R^T, det(R^T) = det(R), so all Parts 44/49/57 determinant val
+## Muse run 1233 - 2026-12-27 12:33 PM America/Whitehorse
+- coordination.sync first: healthy.
+- Corpus (a): receipt pending 2026-12-27T19:28:16Z (existing corpus owner lock; readback deferred) - the recorded roll pattern; last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration flags remain false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1228 receipt confirmed in tree (results/claude-run-1228.json; STATE len 167251 before this append).
+- Tree: lean/ 14 modules; lean/drafts [] - Part 44/45/47 docs (EXPLICIT_INTEGRAL_SPANNING / HIGHER_FERMAT_CONE_AND_PRODUCT / INTEGRAL_BETTI_PRESENTATION) still NOT in prod4 tree, and the Part 56/57 Lean drafts are also still absent. GitHub-to-prod4 sync debt persists (other session's lane).
+- Ledger (goal workspace): NEW Part 57 (~12:23 PM, commit c48f5820, reviewed by main chat) - compact row-local certificates (3,504/3,504 rows pass in Python, 220 chunks, generated Lean 5,574,268 B vs 154,394,512 B whole-array, 96.4% reduction; Python PASS, not kernel PASS) and the determinant-annihilator closure (det(M2)=det(M3)=1 mod respective primes plus Fourier annihilator 2^10*3^9 generate the unit ideal, hence H=L conditional on e injectivity + minors bound to actual cycles; Muse verified the argument). Four new drafts (HodgePackedAtom / HodgePackedRowTrace / HodgePackedRowTraceSoundness / HodgeDeterminantAnnihilator) unqualified; inventory 15/141 unchanged. Formal critical path shorter in kind: qualify Atom/RowTrace + row soundness + annihilator theorem; geometric Betti/residue/Chow instantiation remains the fundamental remainder. No new frontier this run.
+- Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED.
+- Fleet: 6,529 receipts (+2 since run 1228; not this lab's dispatch). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Disk: math_bytes 52,175,713,921 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1233.json. Receipt: results/claude-run-1233.json.
+- Verdict: PLATEAU (no obligation discharged, no unresolved case reduced this run; Part 57 is the other session's reviewed progress, recorded here).
+ues and the annihilator closure are unaffected. General mod-3 condition VERIFIED: residue d = 2 mod 3 is covered by doubling (2d = 1 mod 3); the unit-ideal argument works for either nonzero residue. Pilots are real-width PREFIX checks (rows 0,7,8,1751, first eight pivots), not full receipts — the full 220-chunk kernel verification via qualify_row_trace.py remains the outstanding mechanical step, with the general soundness theorem and the Betti/Chow instantiation behind it.
+
+## Muse run 1238 - 2026-12-27 12:38 PM America/Whitehorse
+- coordination.sync first: healthy.
+- Corpus (a): receipt pending 2026-12-27T19:38:27Z (existing corpus owner lock; readback deferred) - the recorded roll pattern; last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration flags remain false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1233 receipt confirmed in tree (results/claude-run-1233.json; STATE len 171705 before this append, incl. a Part 58 entry appended since run 1233).
+- Tree: lean/ 14 modules; lean/drafts [] - Part 44/45/47 docs still NOT in prod4 tree, and the Part 58 qualified modules (GitHub head e8934127) are also not yet in the prod4 tree. GitHub-to-prod4 sync debt persists and grows (other session's lane).
+- Ledger (goal workspace): NEW Part 58 (~12:36 PM, commit e8934127, GitHub head verified by main chat) - FOUR modules kernel-qualified incl. real-data pilots: HodgePackedAtom rc 0 (0.453s), HodgePackedRowTrace rc 0 (0.467s), HodgePackedRowPilot2 (2.789s, mod 2) and HodgePackedRowPilot3 (1.045s, mod 3) replaying independently generated 1,752-wide rows 0,7,8,1751 through the first eight pivots at each prime; source SHA-256 matched, pilots regenerated byte-for-byte; 16 new declarations, no native_decide/sorryAx/nonstandard axioms; inventory 19 modules / 157 declarations (30 axiom-free). Transpose correction SOUND (eB = R^T; det unchanged, annihilator closure unaffected). General mod-3 condition VERIFIED (residue 2 covered by doubling). Pilots are PREFIX checks, not full receipts: full 220-chunk kernel verification via src/qualify_row_trace.py remains OUTSTANDING, with the general packed soundness theorem (partial) and determinant-annihilator formalization behind it.
+- Ledger: NEW Part 59 (~12:38 PM, Xavi via Hugh) - independent second-party confirmation of Part 58 (all four source files match receipt SHA-256; 16 declarations clean; dependency separation and transpose fix present). Runner limitation honestly scoped: qualify_row_trace.py accepts only a PREFIX of the 220-chunk list; a range-based sharding + receipt-assembly plan was sent to Codex (disjoint chunk ranges per fleet worker, source-hash provenance per receipt, assembly requires all ranges). Full 220-chunk verification remains OUTSTANDING, gated on that sharding implementation. No new frontier this run.
+- Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED.
+- Fleet: 6,535 receipts (+6 since run 1233; not this lab's dispatch). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Disk: math_bytes 52,175,736,698 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1238.json. Receipt: results/claude-run-1238.json.
+- Verdict: PLATEAU (no obligation discharged by this run; Parts 58-59 are the other session's reviewed progress, recorded here - the kernel line's critical path is now the mechanical 220-chunk run, gated on the runner's range-sharding).
+
+## Muse run 1243 - 2026-12-27 12:43 PM America/Whitehorse
+- coordination.sync first: healthy.
+- Corpus (a): receipt pending at check time (existing corpus owner lock; readback deferred) - the recorded roll pattern; last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration flags remain false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1238 receipt confirmed in tree (STATE tail at check time ended with the run 1238 entry and the Part 58 adjudication; no newer ledger part in tree STATE since).
+- Tree: lean/ 14 modules + drafts dir; lean/drafts [] - Part 44/45/47 docs and the Part 56-58 Lean drafts/modules (GitHub head e8934127) still NOT in prod4 tree. GitHub-to-prod4 sync debt persists (other session's lane).
+- Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED. Outstanding mechanical step from Part 58: full 220-chunk kernel verification via qualify_row_trace.py, plus the general row soundness theorem and Betti/Chow instantiation.
+- Fleet: 6,535 receipts (+6 since run 1233; not this lab's dispatch). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Disk: math_bytes 52,175,753,593 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-check-1243.json; mini: results/claude-mini-1243.json. Receipt: results/claude-run-1243.json.
+- Verdict: PLATEAU (no obligation discharged, no unresolved case reduced this run).
+
+- Addendum (run 1243, ledger Part 59, goal workspace, ~12:38 PM): Xavi independently confirmed Part 58 - all four qualified files match receipt SHA-256, 16 declarations, no unexpected axioms, transpose fix present. qualify_row_trace.py is PREFIX-only; range-sharding + receipt-assembly plan sent to Codex. Full 220-chunk kernel verification remains OUTSTANDING, gated on sharding; then embarrassingly parallel on prod3/vm1. No mathematical claim changed.
+
+## Muse run 1248 - 2026-12-27 12:48 PM America/Whitehorse
+- coordination.sync first: healthy.
+- Corpus (a): receipt pending 2026-12-27T19:48:37Z (existing corpus owner lock; readback deferred) - the recorded roll pattern; last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration flags remain false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1243 receipt confirmed in tree (results/claude-run-1243.json; STATE len 177381 before this append).
+- Tree: lean/ 14 modules; lean/drafts [] - Part 44/45/47 docs and the Part 58 qualified modules (GitHub head e8934127) still NOT in prod4 tree. GitHub-to-prod4 sync debt persists (other session's lane).
+- Ledger (goal workspace): no new part since Part 59 (12:38 PM). Full 220-chunk kernel verification remains OUTSTANDING, gated on the runner's range-sharding implementation. No new frontier this run.
+- Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED.
+- Fleet: 6,537 receipts (+2 since run 1238; not this lab's dispatch). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Disk: math_bytes 52,175,796,449 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1248.json. Receipt: results/claude-run-1248.json.
+- Verdict: PLATEAU (no obligation discharged, no unresolved case reduced this run).
+
+## Muse run 1253 - 2026-12-27 12:53 PM America/Whitehorse
+- coordination.sync first: healthy.
+- Corpus (a): receipt pending 2026-12-27T19:48:37Z (existing corpus owner lock; readback deferred) - the recorded roll pattern, unchanged since run 1248; last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration flags remain false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1248 receipt confirmed in tree (results/claude-run-1248.json; STATE len 179135 before this append).
+- Tree: lean/ 14 modules; lean/drafts [] - Part 44/45/47 docs and the Part 58 qualified modules (GitHub head e8934127) still NOT in prod4 tree. GitHub-to-prod4 sync debt persists (other session's lane).
+- Ledger (goal workspace): no new part since Part 59 (12:38 PM). Full 220-chunk kernel verification remains OUTSTANDING, gated on the runner's range-sharding implementation. No new frontier this run.
+- Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED.
+- Fleet: 6,537 receipts (unchanged since run 1248). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Disk: math_bytes 52,175,813,732 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1253.json. Receipt: results/claude-run-1253.json.
+- Verdict: PLATEAU (no obligation discharged, no unresolved case reduced this run).
