@@ -18,7 +18,7 @@
 // 9*24*6^5, with the factor 3 in cubic-triple-pair absorbed by sqrt3
 // in both block Jacobians. The code compares every label including sign.
 //
-function replay(){
+function replay(includeIntegerBlocks=false){
   // Exact arithmetic in Z[mu,k], mu^4-mu^2+1=0, k^3=2.
   const zero=()=>Array(12).fill(0);
   const K=(i=0,n=1)=>{let a=zero();a[i]=n;return a};
@@ -160,7 +160,19 @@ function replay(){
     }
     output[name]={det_terms:P.size,compared:7776,hist};
   }
-  return {total:Object.values(output).reduce((s,r)=>s+r.compared,0),allAgree:true,output};
+  // Each unnormalized block is exactly 1296*i times an integer sign.
+// This anchor identity avoids dividing by a bad-prime denominator in the
+// projected source binding. The full seed row is -B_left*B_right.
+const integerBlocks={};
+for(const [name,values] of Object.entries(profiles)){
+  integerBlocks[name]=values.map(v=>{
+    if(v.some((x,i)=>i!==3&&x!==0)||![0,1296,-1296].includes(v[3]))throw Error("integer block "+name);
+    return v[3]/1296;
+  });
+}
+return {total:Object.values(output).reduce((s,r)=>s+r.compared,0),allAgree:true,output,...(includeIntegerBlocks?{integerBlocks}:{})};
 }
 
-console.log(JSON.stringify(replay(),null,2));
+export { replay };
+if (process.argv[1]?.endsWith("nonlinear_block_period_independent.mjs"))
+  console.log(JSON.stringify(replay(process.argv.includes("--integer-blocks")),null,2));
