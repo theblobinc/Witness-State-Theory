@@ -37,7 +37,7 @@ The following source-only lab snapshots are included; full execution data remain
 - [wst-arithmetic-synthesis-lab](labs/wst-arithmetic-synthesis-lab/)
 - [wst-collatz-lab](labs/wst-collatz-lab/)
 - [wst-duo-projection-lab](labs/wst-duo-projection-lab/)
-- [wst-hodge-lab](labs/wst-hodge-lab/)
+- [wst-hodge-lab](labs/wst-hodge-lab/) — known rational Fermat sextic replication; explicit conditional integral-spanning candidates and ongoing Lean geometric formalization. See the [current status and proof boundaries](labs/wst-hodge-lab/README.md).
 - [wst-memory-stack](labs/wst-memory-stack/)
 - [wst-prize-lab](labs/wst-prize-lab/)
 - [wst-quantum-information](labs/wst-quantum-information/)
