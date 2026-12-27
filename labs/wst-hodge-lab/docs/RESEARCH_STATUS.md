@@ -43,3 +43,8 @@ See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired s
 - Connect the actual signed evaluations and cycle-class map to the formal determinant hypotheses.
 - Qualify the exact convergent Hurwitz split; retain analytic work separate from geometry.
 - Preserve Muse's historical append rather than overwrite it during concurrent GitHub publication.
+
+
+## New terminal observations (pending content binding)
+
+The corrected cycle-entry draft compiled rc0 with five standard-only theorem audits, and the next VM1 paired p2 [11,14) shard reports qualified_shard=true. The separate source/olean hash readback is pending; counters above are deliberately unchanged. The full Hurwitz series draft is not yet qualified. See the latest append in STATE for receipt paths.
