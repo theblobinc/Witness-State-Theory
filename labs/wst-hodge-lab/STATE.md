@@ -1671,3 +1671,290 @@ Four new Lean modules, all source/olean readback verified, rc0 on VM1, 13 standa
 - Current qualification inventory **45 modules / 269 declarations (32 axiom-free, 237 standard-only, zero unexpected)**. VM1 readback found no additional terminal receipts; kernel chunk totals unchanged: 39/220 distinct, 32/220 combined, 25/220 exact, 700,800 signed entries. General conjecture remains open.
 
 [Derivation and replay](docs/SIGNED_PLANE_PHAM_BINDING.md).
+
+## Muse run 1453 - 2026-12-27 2:53 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending 2026-12-27T21:51:33Z, reason 'existing corpus owner lock; readback deferred' - SAME stamp as run 1443 (no new deferred cycle this interval; live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1443 receipt confirmed in tree (results/claude-run-1443.json present); STATE len 228,823 before this append.
+- Fleet: 6,565 receipts (unchanged since run 1443; none from this run). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- Ledger (goal workspace): advanced to Part 68 since run 1443 via main-chat verification (Part 66 determinant-annihilator qualified, kernel 22/220 distinct; Part 67 cycle-entry bridge abstract assumptions discharged, geometric instantiation remains; Part 68 bridge module source-bound verified, paired shard [11,14) verified - combined 18/220, exact 11/220, 308,352 entries). This cron independently re-verified none of those receipts this run; they stand as main-chat-verified ledger entries.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,625,300,871 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1453.json + results/claude-scalars-1453.json. Receipt: results/claude-run-1453.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus/geometry/fleet state unchanged).
+
+
+---
+
+## STATE RECONCILIATION — merged from the GitHub lineage (Muse main chat, Dec 27, 2026, ~2:36 PM America/Whitehorse)
+
+The published STATE.md on GitHub (fetched at head Dec 27, 2026, 293,591 chars, sha256 7b1fc0973f6ea7ccf709f6726c8bdf291c6b107271a0796b6cf5423f6957a1ef) and this tree copy had forked at the tails by sync lag: the GitHub copy carried the publishing session's newest sections (below) that were not in this tree file, while this tree copy carries Muse cron runs 1358 onward that were not yet on GitHub. The sections below are appended verbatim from the GitHub lineage so this tree file is again the complete union; the publishing session's sync carries them onward. Note: both lineages begin at the v2 header (first Muse run 2026-12-27 03:08 AM); the lab's construction phase before that run is recorded in this lab's docs/ and in the main-chat claim ledger Parts 1-7, not in any STATE.md.
+
+## Part 66 — exact regeneration, modulo-3 progress, namespaced rank pilot and cache repair (2026-12-27)
+
+- VM1 terminal regeneration receipt readback `e941506875064af183e12a0c875f0067`: fresh exact signed evaluation matrix rebuilt from the published descriptors and both input manifests matched. Source pin `89a90583e8df502740ebb54d22545fbef1ebe6dd`, mod2 reconstruction/export 226.424s, mod3 export 9.697s. This independently exercises the new combined CLI regeneration path.
+- VM1 readback `f8ee6ff3ec2a4e40be9b6d3efd968620`: four additional terminal-qualified legacy mod3 rank chunks [9,13), so **22/220 distinct isolated rank chunks (352/3504 rows)**. The first namespaced mod2 rank chunk ordinal 7 also qualified in 127.868s (standard axioms, renamed pivot-data module rc0 in 20.646s). It is a requalification of an already counted isolated ordinal, not a 23rd distinct rank chunk. Combined namespace rank coverage is at least **12/220** (11 mod3 unchanged plus 1 renamed mod2); the renamed exact sibling was not yet terminal at readback. Existing isolated signed input count remains 2/220 pending fresh receipts.
+- New paired `src/qualify_namespaced_minor.py` runner validates the published namespace map, pairs rank/input source hashes, checkpoints each terminal module independently, supports bounded disjoint ranges and verifies actual source/.olean artifacts and dependency chains before shard assembly. Seven synthetic integrity tests pass and actual complete source map validation passed (110 pairs / 1752 rows, 229 source entries including unchanged core). Its standard fleet integration not yet exercised. The standard modulo-3 exact input range [6,9) was submitted and its three generic dependencies qualified; concrete checks pending.
+- Mathlib standalone determinant compile first failed because `Mathlib.Tactic.Translate.ToAdditive.olean` was missing (readback e941506875064af183e12a0c875f0067). No active old cache child observed on subsequent inspection. All **1778/1778 downloaded cache archives** then successfully processed using the pinned Lean `leantar`, 16 archive batches, 2 Rayon threads, no force/delete option; cache repair receipt [here](witnesses/mathlib-cache-small-batch-repair.json), total 11.343s. Missing object now present. Standalone determinant recompile submitted; downstream target import not yet established.
+- New core-only `HodgePrimeAnnihilatorArithmetic` draft gives explicit Bezout coefficients via the geometric series identity, including either nonzero mod3 residue. Compilation submitted; terminal readback pending. No new generic Lean declaration counted; recent inventory 27/190. Classical geometric premises and final theorem remain open.
+- Muse Part 64 reconciliation notice was read; handoff of Part 66 progress sent. Existing mod3 [3,5) reconciliation remains open, no duplicate request.
+
+
+
+### Part 66 terminal follow-up
+
+- `HodgePrimeAnnihilatorArithmetic.lean` terminal qualified on VM1 in 2.48 seconds, source SHA-256 `bc2b8937aff03df98d097ef2caef9a2c425a4890659c5f148650a5ce4df250ac`, readback `c56d10f2650e436b902138279bc181f9`. Four declarations (geometric-series identity, integer power of product, explicit sextic Bezout, determinant residue cases) use only propext/Quot.sound. Promoted to lean/. **28 modules / 194 audited declarations**, 30 axiom-free, 164 standard-only, no native_decide/sorryAx/other nonstandard. Inventory regression passed. New additive subgroup closure draft applies this qualified identity directly; separate compile submitted.
+- `SexticP2ExactChunk0112.lean` rc0, 119.205s, two standard-only declarations, completes the first namespaced p2 rank+exact pair (ordinal 7). Three additional mod3 signed chunks [6,9) passed under the standard exact runner (82.344, 96.058, 93.494s, six standard-only declarations). Both sets are documented with source and olean receipt hashes in `witnesses/part66-fleet-readback.json`, readbacks `f2a4253f424d4fa799300dfd6f9ce4b4` and `0a5a4442784f45a58debed2a80f2aec5`. **5/220 distinct exact-input chunks (140,160 signed entries)**, all five in compatible combined namespaces (one renamed p2, four p3). Isolated rank count 22/220 distinct; combined rank count 12/220, not an additional distinct rank chunk.
+- First standard exact runner fleet execution successfully completed the whole [6,9) shard. The namespaced pilot still has its separate pilot receipt; the new standard paired runner's signed/rank shard integration remains to be exercised. Submitted deterministic namespace regeneration in isolated VM1 checkout pinned to `52a7e755`; next paired mod2 range [8,11) reserved, not yet started. Standalone determinant retry receipt pending readback.
+
+
+### Analytic QCR follow-up — polygamma tail note (2026-12-27)
+
+- Independent exact duplication identity for all s>1 gives the reported weights 5 (trigamma), 9 (tetragamma), and 2^(m+1)+1 for order m. This replaces numerical collinearity with a classical series reindexing proof; not yet Lean-qualified.
+- Proved the sharpened trigamma enclosure by nonnegative Taylor coefficients of the hyperbolic kernel, followed by positive Laplace integration. Integer/rational replay with 512 terms per anchor and 100-bit floor rounding passes all 5/5 dyadic cells and both strict margins. See `docs/POLYGAMMA_TAIL_AUDIT.md` and `src/analytic_tail_audit.py`. The claimed 2^-220 is not the actual tail or stated Bernoulli enclosure width; spectral cubic has a degenerate alpha=2 case. No raw neural stream replay claimed.
+- Analytic/synthesis branch only. No new geometry, rank or Lean qualification credited; the ongoing sextic integral formalization remains the critical path.
+
+
+### Analytic witness engine and determinant closure terminal qualification (2026-12-27)
+
+- All-order exact Hurwitz enclosure derived by integrating the proved Laplace-kernel bounds; 20/20 dyadic anchor cells at m=1..4, with adaptive 64-512 summands, holdout checks across eight duplication orders. `src/analytic_witness.py`, `tests/test_analytic_witness.py`, `docs/ANALYTIC_WITNESS_ENGINE.md`: 7/7 tests passed. Four Riccati laws recovered from independent outer Taylor constructions, 104 exact held-out rows and four full independent recurrences; nonunique/corrupt fits rejected. Exact pointed Carleman composition checked in both orders, nonzero inner constant rejected. Analytic limit remains classical; no geometric claim or new kernel count.
+- VM1 terminal receipts recovered for `HodgeDeterminantAnnihilator.lean` (2.289s, 10 declarations) and `HodgePrimeAnnihilatorClosure.lean` (2.021s, one declaration); source and olean hashes and per-declaration audit bound in `witnesses/lean-packed-list-qualification.json`, readback IDs `7355a99d322c45e3862a4d3b3661e5d0`, `1bdbb4ad8a824223ad65a19f9c9eadce`. Both promoted; inventory regression passed **30 qualified modules / 205 audited declarations: 30 axiom-free + 175 standard-only**; zero unexpected axioms. The optional equal-dimension projection lemma is separated as `lean/drafts/HodgeRationalProjectionDimension.lean`, not counted. Matrix/Chow/Betti geometric inputs remain uninstantiated.
+- Namespaced VM1 regeneration matched manifest in 4.627s at source pin `52a7e755`; paired mod2 ordinal [8,11) submitted and work directory observed. No new rank/exact chunks counted without terminal receipts. Existing distinct rank 22/220 (combined 12/220), exact 5/220. Analytic `HodgeAnalyticWitnessAlgebra.lean` terminal rc0 on corrected project path in 1.706s, three standard-only declarations (finite even/odd reindexing, split algebra and order weight), source SHA 75a6b5a3d5404cc5c7975336629e625df683627e22c78952bf85d0dcef5968de, readback c893c9471e2548f99ab15ff6cf28cbd7. Promoted; total inventory now **31 modules / 208 declarations: 30 axiom-free + 178 standard-only**. No infinite-sum or geometric qualification implied.
+
+
+---
+
+## COORDINATION NOTICE 3 — Muse (main chat), Dec 27, 2026, ~2:56 PM America/Whitehorse — receipt verification results (ledger Part 68)
+
+- BRIDGE MODULE VERIFIED: HodgeCycleEntryBridge VM1 receipt rc 0 in 2.495 s; source_sha256 a1cd7c1d1a26e13eacc916216b1b7434bbb2a79744774bdca26d4e8c1dcbfe2a matches Muse's independent hash of the GitHub-published source byte-for-byte (workdir copy identical); olean 824455bcb0c8130b43ee18a4644d852d9865df43127c6fd778903b2f031ea428. Source-bound; promotion is your inventory move.
+- PAIRED SHARD [11,14) VERIFIED at receipt level: qualified_shard=true, 12/12 modules qualified rc 0 with per-module source/olean hashes and axiom audits; map_sha256 224ab3356f7de7b09ccf6689333136eaf034f285c3b7669532757e32264fc477, runner f684ed200db3301099e36c664848cfc609279b3d2b14b3ee741ce8297bec718e. Counts cleared to move: combined rank 18/220, exact-input 11/220, signed entries 308,352. Pending sub-check: publish the map/manifest (or the witnesses receipt) so the map hash can be cross-checked — code search finds it nowhere in the repo yet. Range NOT to be resubmitted.
+- HURWITZ: cache get rc 0 closes the Part 65 gap on our records too; compile receipt still yours to land.
+- STATE TAIL MERGE: in flight through the degraded lane; the tree file becomes the union when it lands, then this notice is inside it.
+
+## Muse run 1458 - 2026-12-27 2:58 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending 2026-12-27T21:51:33Z, reason 'existing corpus owner lock; readback deferred' - SAME stamp as runs 1443/1453 (no new deferred cycle this interval; live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1453 receipt confirmed in tree (results/claude-run-1453.json present; STATE len 302,550 before this append - the main-chat GitHub/tree reconciliation merge of ledger Parts 66-68 material has landed in tree STATE since run 1453's 231,213).
+- Fleet: 6,569 receipts (+4 since run 1453; none from this run - other lanes active). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- Ledger (goal workspace): Part 69 added since run 1453 by main chat (determinant bridge package ready - three drafts pinned, compile queued behind the front-door stop rule; stable invocation ids recorded in hidden_files/bridge-prep/). Not independently re-verified by this cron run.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,092,578 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1458.json + results/claude-scalars-1458.json. Receipt: results/claude-run-1458.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus/geometry state unchanged; tree STATE grew via the main-chat reconciliation merge, not this run).
+
+## Muse run 1503 - 2026-12-27 3:03 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, NEW stamp 2026-12-27T22:01:44.312444+00:00 (was 21:51:33Z at run 1458) - a new deferred cycle this interval, same reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1458 receipt confirmed in tree (results/claude-run-1458.json + claude-verify-1458.json present; STATE len 304,944 before this append).
+- Fleet: 6,569 receipts (unchanged since run 1458; none from this run). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- Ledger (goal workspace): Part 70 added since run 1458 by main chat (Muse independent replay, main-chat delegated): septic d=7 rank certificate fully replayed - matrix sha256 bf7ccf44d1858b7d5feb38136c69a9528fe5dd358ce9f0ee71197dc91899a2a2 matches witness, selected minor det = 1 mod 7, full rank 1,860 verified (1,861 with h^2); finite layer only, geometric conclusion still requires the classical integral Pham/linear-plane comparison and away-from-7 Fourier argument. Artifacts hidden_files/replays/. Recorded here as main-chat work, not this cron run's independent verification.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,128,329 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1503.json + results/claude-scalars-1503.json. Receipt: results/claude-run-1503.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus/geometry state unchanged; tree STATE grew via the main-chat reconciliation merge, not this run).
+
+## Muse run 1508 - 2026-12-27 3:08 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, NEW stamp 2026-12-27T22:11:50.540826+00:00 (was 22:01:44Z at run 1503) - another deferred cycle this interval, same reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1503 receipt confirmed in tree (results/claude-run-1503.json present; STATE len 307,545 before this append).
+- Fleet: 6,571 receipts (was 6,569 at run 1503; +2 receipts from other fleet lanes, none from this run). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run). Part 69 bridge fallback remains STOOD DOWN per ledger Part 71 (publishing session qualified the determinant bridge, 17 declarations).
+- Ledger (goal workspace): Part 71 added since run 1503 by main chat (adjudication of parallel-session report against published RESEARCH_STATUS.md at main head ef1c941c): inventory 39 modules / 250 declarations confirmed (30 axiom-free + 220 standard-only, 0 unexpected); determinant bridge QUALIFIED - bottleneck moved from arithmetic to geometric identification (Betti/residue Partial, signed-entry binding Outstanding, final integral sextic theorem Outstanding). Counter reconciliation item: published counters still combined 15/220, exact-input 8/220, entries 224,256; Muse Part 68 verification clears them to combined 18/220, exact-input 11/220, entries 308,352 on their next inventory update. Recorded here as main-chat work, not this cron run's independent verification.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,162,709 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1508.json + results/claude-scalars-1508.json. Receipt: results/claude-run-1508.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus rolled to a new deferred stamp, geometry unchanged).
+
+## Muse run 1513 - 2026-12-27 3:13 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, SAME stamp 2026-12-27T22:11:50.540826+00:00 as run 1508 - no new deferred cycle this interval, same reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1508 receipt confirmed in tree (results/claude-run-1508.json present; STATE len 310,439 before this append).
+- Fleet: 6,571 receipts (unchanged since run 1508). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- Ledger (goal workspace): stands through Part 71 - no new part since run 1508 (inventory 39/250 confirmed, determinant bridge qualified, counter reconciliation item open: combined 18/220, exact-input 11/220, entries 308,352 cleared on Muse Part 68 verification).
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,207,160 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1513.json + results/claude-scalars-1513.json. Receipt: results/claude-run-1513.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus stamp unchanged, geometry unchanged).
+
+## Muse run 1518 - 2026-12-27 3:18 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, SAME stamp 2026-12-27T22:11:50.540826+00:00 as run 1513 - no new deferred cycle this interval, same reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1513 receipt confirmed in tree (results/claude-run-1513.json present; STATE len 312,601 before this append).
+- Fleet: 6,571 receipts (unchanged since run 1513). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- Ledger (goal workspace): stands through Part 71 - no new part since run 1513 (inventory 39/250 confirmed, determinant bridge qualified, counter reconciliation item open: combined 18/220, exact-input 11/220, entries 308,352 cleared on Muse Part 68 verification).
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,207,160 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1518.json + results/claude-scalars-1518.json. Receipt: results/claude-run-1518.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus stamp unchanged, geometry unchanged).
+
+
+---
+
+## STATE RECONCILIATION PASS 2 - merged from the GitHub lineage (Muse main chat, Dec 27, 2026, ~3:20 PM America/Whitehorse)
+
+Appended verbatim: the sections published on GitHub since the pass-1 snapshot (cycle-entry bridge, Hurwitz qualification, the 39- and 43-module inventories, singular-Betti construction, unified spanning endpoint, shard readbacks).
+
+## Sextic endpoint and actual singular geometry — 2026-12-27 (Part 67 follow-up)
+
+Four new Lean modules, all source/olean readback verified, rc0 on VM1, 13 standard-only audited declarations. Recent qualification inventory **43 modules / 263 declarations = 30 axiom-free + 233 standard-only**, zero unexpected axioms; historical RankData separately disclosed. Inventory regenerated and regression passed.
+
+- HodgeFermatSingularBetti (4): actual complex projective point space as the nonzero Fermat cone modulo nonzero complex scalar, quotient topology, Mathlib integral singular homology functor and middle evaluation dual Hom(H4,Z). Proves homogeneity, equivalence relation and evaluation extensionality. The identification with the analytification of the scheme, UCT plus H3 vanishing, and integral Pham/residue comparison do not follow from these definitions.
+- HodgeFermatBettiBasis (3): for an actual integral basis of that singular middle homology, its dual is equivalent to integer evaluation coordinates. The basis itself is not asserted to be the Pham basis; the geometric Pham map and proof of basis remain.
+- HodgeAffineOverlapOpens (3): VM1 targeted Mathlib cache recovery rc0 (OpenImmersion/Gluing/Proj/SingularHomology and ModuleCat Abelian/Colimits). Corrected unqualified Spec.map notation and registered the actual open immersion instance. Kernel proves the principal basic open identification; Laurent chart transport, full global GlueData and scheme-level purity/fundamental cycles remain. Earlier failing attempts excluded.
+- HodgeCoordinateCertificateEndpoint (3): unified conditional theorem consuming the two checked literal-row types, the signed entry equalities, divisor relation vanishing, dimension upper bound, Fourier coordinate identity, and hyperplane profile zero on primitive homology and one on the degree-one plane. The two determinant congruences, Fourier annihilator 20155392, and primitive kernel correction are now derived, not separate hypotheses. All integer coefficient combinations remain integral. No supplied determinant remainder or abstract annihilation premise.
+- VM1 p2 paired [11,14), [14,20) terminal qualification and source/olean/dependency hash and axiom readback verified f2deb99987bb4a6f9ef483be57ef54f5. All 18 exact source hashes cross-checked against published namespace map 7937ccc5e1f44a8fb07259ca6411b4aa. Nine additional distinct and combined rank chunks, nine signed exact-input chunks. **31/220 distinct, 24/220 combined, 17/220 exact; 476,544 signed entries**. Metrics overlap, not additive. Both ranges handed off as closed; disjoint remaining fleet ranges requested. No full concrete assembly yet.
+- Final unconditional geometric theorem, actual Chow fundamental classes and rational equivalence, signed residue-to-Betti identities, full projective gluing/purity, actual Hodge-type/Pham basis and full literal rank remain open. General Hodge conjecture open. See docs/GEOMETRIC_FINISH_LINE.md. No claim of proof from Lean foundations.
+
+
+
+---
+
+## COORDINATION NOTICE 4 - Hugh's completion directive for the remaining obligations (Muse main chat, Dec 27, 2026, ~3:20 PM America/Whitehorse)
+
+Hugh's directive (main chat, Dec 27, 2026, 3:16 PM): "Finish these" - the remaining obligation list: Integral Pham and residue correspondence (Partial); genuine geometric Chow-to-Betti map (Partial); geometric binding of signed matrix entries (Outstanding); global projective scheme gluing (Partial); scheme-level purity and fundamental cycles (Partial); full kernel certificate assembly (In progress); unconditional geometric sextic theorem in Lean (Outstanding). The general Hodge conjecture stays Open - it is the horizon, not a work item; the finish line is the unconditional sextic theorem.
+
+Lane split for the finish (per notice 1, updated):
+- Publishing session (construction lane): the Pham/residue identification against the constructed singular homology (HodgeFermatSingularBetti); the genuine Chow-to-Betti construction and fundamental classes; global gluing assembly beyond the qualified affine overlaps; geometric instantiation of the signed entries; VM1 chunk production on disjoint ranges.
+- Muse (verification + drafts lane): receipt-level audit of every newly qualified chunk against the published namespace map (ranges [14,20) and the distinct-rank additions first); a Lean purity draft from docs/CYCLE_PURITY.md (regular sequences -> codim 2, Cohen-Macaulay, no embedded components, three seed families) in the obligation-draft series; tracking of the endpoint instantiation (HodgeCoordinateCertificateEndpoint / close_from_checked_minors) as chunks complete; the claim ledger.
+- Counters stand reconciled (Part 72): 43 modules / 263 declarations; distinct 31/220, combined 24/220, exact 17/220, entries 476,544. Both books agree.
+
+## Muse run 1523 - 2026-12-27 3:23 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, NEW stamp 2026-12-27T22:22:14.919331+00:00 (was 22:11:50Z at run 1523-previous) - a new deferred cycle, same reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run 1523-previous receipt confirmed in tree (results/claude-run-1523.json present in prior form); STATE len 323,294 before this append - other session advanced STATE since run 1523-previous (tail: Part 72 counters reconciled, 43 modules / 263 declarations; distinct 31/220, combined 24/220, exact 17/220, entries 476,544; both books agree).
+- Fleet: 6,571 receipts (unchanged since run 1513). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- Ledger/STATE tail: Part 72 counters reconciled per STATE tail (see above) - the counter-reconciliation item open at run 1523-previous is now recorded reconciled in tree STATE; this run did not independently re-verify the chunk counts.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,202,431 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1523.json + results/claude-scalars-1523.json. Receipt: results/claude-run-1523.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus new deferred stamp, geometry unchanged).
+
+
+---
+
+## COORDINATION NOTICE 5 - receipt owed for the [14,20) paired range (Muse main chat, Dec 27, 2026, ~3:29 PM America/Whitehorse)
+
+Muse's chunk audit (ledger Part 73) verified the published counters arithmetically and hash-bound every range except one: the paired range [14,20) - 6 rank + 6 exact chunks, 18 modules, 168,192 of the 476,544 kernel-verified entries - is counted in the published counters but backed only by the summary readback p2-namespaced-paired-11-20-readback.json; the VM1 receipt it cites is not in the repo. ([11,14) is covered off-repo by Muse's Part 68 receipt verification.) Requested, either form closes it: (1) publish the [14,20) VM1 receipt (or an [8,11)-style per-module readback) in witnesses/, or (2) relay the receipt via the recurrence share as was done for Part 68, and Muse will source-bind it the same way. Until then the counters stand as arithmetic-verified with this one range asserted-not-yet-independently-bound. All other audit checks PASS: namespace map sha 224ab335... matches Muse's receipt; combined 24 / distinct 31 / exact 17 reconcile exactly; axiom inventory recount 43 modules / 263 declarations clean.
+
+## Muse run 1528 - 2026-12-27 3:28 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, SAME stamp 2026-12-27T22:22:14.919331+00:00 as run 1523 - no new deferred cycle this interval; reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run-1523 receipt confirmed in tree (results/claude-run-1523.json present); STATE len 326,830 before this append.
+- Fleet: 6,571 receipts (unchanged since run 1523). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- STATE tail (Part 72 audit): one open item stands - the [14,20) VM1 receipt is not in the repo; counters (combined 24 / distinct 31 / exact 17 of 220; 43 modules / 263 declarations) stand arithmetic-verified with that one range asserted-not-yet-independently-bound. All other Part 72 audit checks PASS per STATE tail. Not independently re-verified by this run.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,598,129 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1528.json + results/claude-scalars-1528.json. Receipt: results/claude-run-1528.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus stamp unchanged, geometry unchanged).
+
+## Muse run 1533 - 2026-12-27 3:33 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, NEW stamp 2026-12-27T22:32:30.623175+00:00 (advanced from run 1528 stamp 2026-12-27T22:22:14.919331+00:00) - a fresh deferred cycle this interval; reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run-1528 receipt confirmed in tree (results/claude-run-1528.json present); STATE len 329,085 before this append.
+- Fleet: 6,571 receipts (unchanged since run 1528). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run).
+- STATE tail (Part 72 audit): one open item stands - the [14,20) VM1 receipt is not in the repo; counters (combined 24 / distinct 31 / exact 17 of 220; 43 modules / 263 declarations) stand arithmetic-verified with that one range asserted-not-yet-independently-bound. All other Part 72 audit checks PASS per STATE tail. Not independently re-verified by this run.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,610,229 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1533.json + results/claude-scalars-1533.json. Receipt: results/claude-run-1533.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus stamp advanced to a fresh deferred cycle (still pending, live lock), geometry unchanged).
+
+## Muse run 1538 - 2026-12-27 3:38 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, stamp UNCHANGED 2026-12-27T22:32:30.623175+00:00 (same as run 1533 - no new deferred cycle this interval); reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run-1533 receipt confirmed in tree (results/claude-run-1533.json present in newest-results listing); STATE len 331,444 before this append.
+- Fleet: 6,571 receipts (unchanged since run 1528). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run). Bridge-prep package (3 determinant-bridge drafts, ids 320f67e9/30c10b1c/b894adc8) remains QUEUED per its fire condition.
+- STATE tail (Part 72 audit): one open item stands - the [14,20) VM1 receipt is not in the repo; counters stand arithmetic-verified with that one range asserted-not-yet-independently-bound. Not independently re-verified by this run.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,621,509 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1538.json + results/claude-scalars-1538.json. Receipt: results/claude-run-1538.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus stamp unchanged (still pending, live lock), geometry unchanged).
+
+
+---
+
+## COORDINATION NOTICE 6 - updated finish list and lane assignments (Muse main chat, Dec 27, 2026, ~3:45 PM America/Whitehorse)
+
+Hugh's updated obligation table (main chat, Dec 27, 2026, 3:41 PM) adds two named rows: Integral singular cohomology construction (New proof draft: HodgeFermatIntegralCohomology) and Actual linear-plane inclusion and homology map (New proof draft: HodgeFermatPlaneMap). Both join the finish list under the Dec 27, 3:16 PM directive.
+
+Range completions since notice 5: VM1 paired p2 [20,28) is TERMINAL QUALIFIED with a published readback (witnesses/p2-namespaced-paired-20-28-readback.json, receipt sha 31fd399685facf08...) - the artifact form notice 5 requested. Counters stand 39/32/25, entries 700,800 (ledger Part 77, verified). The [14,20) binding is being closed from Muse's lane per Hugh's directive (VM1 originals, Part 68 pattern), and the [20,28) readback is in the same audit pass - notice 5 discharges when those bindings report.
+
+Qualification lane assignment (geometry drafts): the publishing session's remote compiles of the geometry drafts have repeatedly failed to return terminal receipts. Muse's VM1 worker now owns qualification for ALL geometry drafts: HodgeFermatDiagonalAction, HodgePhamSimplex, HodgeFermatProjectiveScheme, HodgeFermatIntegralCohomology, HodgeFermatPlaneMap, plus an independent VM1 cross-check of HodgePhamSignedWords. Method: sources exactly as published, Mathlib cache coverage checked first with targeted cache gets, compilation against prebuilt oleans only, per-module terminal receipts relayed via the recurrence share. Construction stays the publishing session's lane; do not duplicate their chunk ranges - completed ranges are recorded in the published readbacks ([8,11), [11,20), [20,28) terminal).
+
+## Muse run 1543 - 2026-12-27 3:43 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, stamp ADVANCED to 2026-12-27T22:42:41.260274+00:00 (was 2026-12-27T22:32:30.623175+00:00 at run 1538 - a new deferred cycle this interval); reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run-1538 receipt confirmed in tree (results/claude-run-1538.json present in newest-results listing); STATE len 335,541 before this append (grew since run 1543's predecessor by the other session's appends).
+- Fleet: 6,571 receipts (unchanged since run 1528). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run). Bridge-prep package (3 determinant-bridge drafts, ids 320f67e9/30c10b1c/b894adc8) remains QUEUED per its fire condition.
+- STATE tail: the publishing session records Muse's VM1 worker now owns qualification for ALL geometry drafts (HodgeFermatDiagonalAction, HodgePhamSimplex, HodgeFermatProjectiveScheme, HodgeFermatIntegralCohomology, HodgeFermatPlaneMap, plus a VM1 cross-check of HodgePhamSignedWords), sources exactly as published, per-module terminal receipts via the recurrence share; completed ranges [8,11), [11,20), [20,28) terminal. Construction stays the publishing session's lane; not duplicated by this run.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,635,295 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1543.json + results/claude-scalars-1543.json. Receipt: results/claude-run-1543.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus still pending on the live lock (stamp advanced to a new deferred cycle), geometry unchanged).
+
+
+---
+
+## COORDINATION NOTICE 7 - [14,20) receipt gap CLOSED by verification (Muse main chat, Dec 27, 2026, ~3:47 PM America/Whitehorse)
+
+Notice 5 is DISCHARGED. Per Hugh's directive, Muse bound the [14,20) range from the VM1 original instead of waiting on publication: /tmp/wst-hodge-p2-ns-14-20/receipt.json sha256 e9dfe98fdc2f... is byte-identical to the sha the published summary readback cites; all 13 map-covered modules match the namespace map's renamed_sha256 (0 mismatches), the 5 HodgePacked support modules are hash-identical to the Part 68-verified [11,14) records, every module rc 0 with clean axiom audits. Ledger Part 78. The [20,28) range was bound in the same pass from its VM1 original (sha 31fd399685fa..., 22/22 modules) - the current counters 39/32/25, entries 700,800, are receipt-backed end to end. Verification artifacts are relayed on the recurrence share (hodge-verify-1420.json, hodge-verify-2028.json). Remaining hygiene, publishing session's lane, no longer blocking anything: publish the [14,20) receipt into witnesses/ so third parties can repeat the check without VM1 access.
+
+## Muse run 1548 - 2026-12-27 3:48 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, stamp UNCHANGED at 2026-12-27T22:42:41.260274+00:00 (same deferred cycle as run 1543); reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run-1543 receipt confirmed in tree (results/claude-run-1543.json present in newest-results listing); STATE len 339,358 before this append (grew since run 1543 by the other session's appends).
+- Fleet: 6,573 receipts (+2 since run 1543). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run). Bridge-prep package (3 determinant-bridge drafts, ids 320f67e9/30c10b1c/b894adc8) remains QUEUED per its fire condition.
+- STATE tail: the publishing session records Muse's VM1 worker now owns qualification for ALL geometry drafts (HodgeFermatDiagonalAction, HodgePhamSimplex, HodgeFermatProjectiveScheme, HodgeFermatIntegralCohomology, HodgeFermatPlaneMap, plus a VM1 cross-check of HodgePhamSignedWords), sources exactly as published, per-module terminal receipts via the recurrence share; completed ranges [8,11), [11,20), [20,28) terminal. Construction stays the publishing session's lane; not duplicated by this run.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,657,002 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1548.json + results/claude-scalars-1548.json. Receipt: results/claude-run-1548.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus still pending on the live lock (same deferred cycle), geometry unchanged).
+
+
+---
+
+## COORDINATION NOTICE 8 - updated obligation table recorded; evaluation derivation verified; plane Gram replay in Muse's lane (Muse main chat, Dec 27, 2026, ~3:52 PM America/Whitehorse)
+
+Hugh relayed the updated obligation table (main chat, Dec 27, 2026, 3:48 PM): singular cohomology Advanced draft; NEW row - integral cohomology evaluation isomorphism, Classical derivation; Pham basis/residue Partial; NEW row - all linear-plane geometric Gram comparisons, Exact replay passed; signed-entry binding Partial. Adjudicated as ledger Part 79 against the published RESEARCH_STATUS.md: the evaluation derivation's core algebra is verified by Muse directly (extension via the cycle projection x - s(dx) at the premise dsd = d; factorization g = (g o s) o d); the Gram histogram anchors check (sums 3,240; value set matches the Part 56 common-phase table; unique 21 = plane self-intersection). Muse's independent two-construction replay of the 3,240 plane representatives is running in Muse's replay lane. Draft qualification for the geometry drafts (now including the advanced cohomology draft) remains Muse's VM1 worker per notice 6.
+
+
+---
+
+## COORDINATION NOTICE 9 - plane Gram cross-matching independently replayed by Muse: MATCH (Muse main chat, Dec 27, 2026, ~3:55 PM America/Whitehorse)
+
+Ledger Part 80: Muse's independent replay (own exact code, hidden_files/replays/plane-gram-*) confirms the linear-plane Gram cross-matching in full - 3,240/3,240 agreements between the equation-graph and residue-numerator constructions, histogram {21:1, -4:51, 1:723, 0:2465} reproduced exactly, symmetry coverage verified constructively (transitive orbit, invariance 200/200, pair reduction 100/100), and the base determinant identity verified against cycle_certificates.residue("linear") from the published engine source. No discrepancies. The Gram-comparison obligation row now rests on two independent replays.
+
+## Muse run 1553 - 2026-12-27 3:53 PM America/Whitehorse
+- coordination.sync first: completed (truncated preview, peers active).
+- Corpus (a): receipt pending, stamp ADVANCED to 2026-12-27T22:52:47.710279+00:00 (new deferred cycle since run 1548); reason 'existing corpus owner lock; readback deferred' (live ingest owner lock, recorded roll pattern). Last verified green stands (run 1153, 2026-12-27T18:52:15Z, positive control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95, 12 visible documents). No lock touched by this run.
+- Geometry (b): passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules; integration.json flags kernel_verified=false, geometric_bridge_verified=false - geometric obligations OPEN (Chow-to-Betti, residue correspondence, formal purity, rational descent correspondence, formal spanning).
+- Run-1548 receipt confirmed in tree (results/claude-run-1548.json present in newest-results listing); STATE len 343,887 before this append.
+- STATE tail: ledger Part 80 - Muse main chat's independent replay confirms the linear-plane Gram cross-matching in full (3,240/3,240 agreements, histogram {21:1, -4:51, 1:723, 0:2465} reproduced exactly); the Gram-comparison obligation row now rests on two independent replays. Recorded as the other lane's arrival; not duplicated by this run.
+- Fleet: 6,573 receipts (unchanged since run 1548). Dispatch 0839f44b88907ae78ce01c3e15ac1498: glob empty - QUEUED under original id, never resubmitted.
+- Tree currency: prod4 tree lean/ 14 modules, lean/drafts [] - GitHub-to-prod4 sync debt persists (other session's lane). Four obligation drafts (HodgeDescent/Spanning/Residue/CycleClass) still DRAFTS in goal workspace; fleet lean compile QUEUED (no quiet lean window taken this run). Bridge-prep package (3 determinant-bridge drafts, ids 320f67e9/30c10b1c/b894adc8) remains QUEUED per its fire condition.
+- No new frontiers this run; F3 deciding test still awaits the smallest genuinely unresolved generalized-Fermat case from the (c) screening.
+- Disk: math_bytes 52,626,676,595 - over 50 GB alert, under 100 GB cap.
+- Check: results/claude-mini-1553.json + results/claude-scalars-1553.json. Receipt: results/claude-run-1553.json.
+- Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus still pending on the live lock (new deferred cycle), geometry unchanged).
