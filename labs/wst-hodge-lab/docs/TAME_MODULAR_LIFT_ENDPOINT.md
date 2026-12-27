@@ -12,6 +12,13 @@ If some $x\in H$ reduces outside the span of those $n$ vectors, the $n+1$ reduct
 
 This argument does not require the reduction map on an arbitrary integral Hodge lattice to be injective, and it does not require choosing an integer basis for $L$. If the tame rank is proved on full orbit coordinates, first bind those coordinates to the chosen integral Betti evaluations (including the reference coordinate); then apply the same reasoning.
 
+
+### Small p-normalization lemma for the formal rank-to-cover proof
+
+There is an especially simple way to formalize the integer relation step without tracking a global gcd. Fix one coefficient of an arbitrary integral relation. Modular independence implies every coefficient is divisible by $p$. Write each coefficient as $p d_i$. Cancellation by the nonzero integer $p$ in each integral coordinate shows the $d_i$ again form a relation. If the selected original coefficient was nonzero, its replacement is nonzero and has strictly smaller absolute value because $p>1$. Strong induction on the absolute value of **that single selected coefficient** therefore proves that every integer relation is zero. Clearing rational denominators first supplies the rational-independence conclusion. This avoids an explicit primitive-vector/gcd algorithm or maximal p-adic valuation calculation.
+
+The [unqualified primitive-relation draft](../lean/drafts/HodgePrimitiveIntegerRelation.lean) isolates this descent. It accepts the exact divisibility consequence of modular independence as an explicit premise and proves zero integer relations in coordinate form; the rational denominator-clearing and dimension step remain to be connected in Lean. The existing group-coordinate evaluation and other active direct-sum lanes are not modified.
+
 ## 2. Coordinatewise divisibility lifts inside the saturated Hodge subgroup
 
 Choose integer lifts of the modular scalar coefficients of $x$ in the reduced cycle span, yielding $l\in L$ such that $x-l$ is divisible by $p$ in the ambient coordinates. Define $y=(x-l)/p\in\mathbb Z^J$. Since $p y=x-l\in H$ and $H_\mathbb Q$ is a rational linear subspace, saturation gives $y\in H$. This is exactly the already qualified lemma $\texttt{integralHodge\_saturated}$.
