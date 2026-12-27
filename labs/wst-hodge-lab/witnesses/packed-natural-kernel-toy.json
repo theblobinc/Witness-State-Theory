@@ -1,0 +1,22 @@
+{
+  "schema": "wst-hodge-natural-kernel-toy/v1",
+  "host": "tbi-production-4",
+  "lean_version": "4.35.0",
+  "scope": "Complete width-two toy assembly and natural-kernel endpoint only, not a full-sized chunk or matrix determinant",
+  "source_receipt": "/tmp/wst-hodge-natural-endpoint-toy-20261227.json",
+  "execution_id": "f941280b13b14048a6ac5fb2c81fd4c2",
+  "modules": [
+    {
+      "source": "lean/examples/RowTraceAssembly.lean",
+      "source_sha256": "aee83172634f9793b98a1bc6e09c6c430fff5e41d0d748bc52670528a67b6489",
+      "returncode": 0,
+      "stdout": "'RowTraceAssembly.checked' depends on axioms: [propext, Quot.sound]\n'RowTraceAssembly.indices' depends on axioms: [propext]\n\n"
+    },
+    {
+      "source": "lean/examples/RowTraceNaturalKernel.lean",
+      "source_sha256": "a64f0699d68e5af322ea32e0c9a4eea043f5ed00f3edb74a7a27f8dae131b418",
+      "returncode": 0,
+      "stdout": "'RowTraceNaturalKernel.zero_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n"
+    }
+  ]
+}
