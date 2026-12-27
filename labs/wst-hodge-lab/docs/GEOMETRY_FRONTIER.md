@@ -57,3 +57,6 @@ HodgePackedTraceModularSound compiled rc0, five general declarations. For any wi
 ## Ordered-list and integer determinant endpoint update
 
 The general packed ordered-list-to-natural-kernel proof is now qualified (25 modules / 181 declarations, all standard-only or axiom-free). One of 220 concrete chunks is qualified. The [direct finite-field and integer determinant bridge](PACKED_ZMOD_BRIDGE.md) isolates the remaining Mathlib proof and exact integer matrix input equality. The latter must refer to actual evaluation maps, not a file hash. Projective gluing, Betti/residue, Chow and the geometric spanning theorem remain open.
+
+
+**Entrywise interface draft.** [CYCLE_ENTRY_BRIDGE.md](CYCLE_ENTRY_BRIDGE.md) specifies how actual named cycle representatives and per-entry cohomological evaluation equalities construct the combination map, evaluation map and transpose matrix equality. The corrected Lean draft is not yet qualified. It eliminates abstract map-construction premises, not actual geometric map or signed pairing obligations.

@@ -107,3 +107,6 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 The analytic finite reindexing and duplication algebra module also passed (3 declarations); current recent-batch total **31 modules / 208 declarations**, not the full analytic limit.
 
 **Paired shard readback:** modulo-2 ordinals 8–10 completed and content-bound, bringing combined rank to 15/220 and exact signed inputs to 8/220 (224,256 entries); legacy distinct rank remains 22/220.
+
+
+**Current status and history:** See [RESEARCH_STATUS.md](docs/RESEARCH_STATUS.md) for the compact current evidence snapshot; [STATE.md](STATE.md) remains the full historical archive. See [CYCLE_ENTRY_BRIDGE.md](docs/CYCLE_ENTRY_BRIDGE.md) for the conditional entrywise bridge to the determinant endpoint.
