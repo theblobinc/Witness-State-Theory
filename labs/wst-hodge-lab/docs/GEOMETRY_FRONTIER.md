@@ -1,9 +1,31 @@
-# Geometry formalization campaign
-Goal: an actual Lean formalization of the Fermat sextic rational Hodge theorem, not the general Hodge conjecture.
-Stages:
-1. Universal polynomial factorization and closed-subscheme ideal containment for the three published cycle families; diagonal action and gradient nonsingularity arithmetic.
-2. Coordinate projector idempotency/orthogonality, nondegenerate block independence; formally check each concrete rational Gram block in the source-bound witness (scaled integer matrix), rank total 1751.
-3. Abstract rational cycle-class surjectivity lemma given a cohomology basis and preimages. This conditional interface does NOT assert or construct Chow groups, Betti cohomology, or a cycle-class map.
-4. Outstanding: homogeneous regular sequences, purity/codimension and cycle multiplicities, Proj morphisms and algebraic diagonal action; actual Betti/de Rham comparison, Griffiths residue identification and normalization, Hodge decomposition and rational/Galois descent, algebraic correspondences act compatibly on cycle classes; derive the full span in actual cohomology. These must be proved, not encoded as axioms or unverified instances.
-Reference: Braun, Fortin, Lopez Garcia, Villaflor Loyola, JHEP 06 (2024) 046, https://doi.org/10.1007/JHEP06(2024)046. See docs/replication-v2.md.
-The installed Lean/Mathlib cache is reused read-only; results/geometry-lean-latest.json records per-module compiler results, input witness digest, source hashes and toolchain pin. No claim of completed full geometry if any module fails or any comparison hypothesis remains.
+# Geometry formalization campaign — current dependency map
+
+Updated 27 December 2026, following the principal-ideal and blockwise replay publication (`205a1a1c`). The historic rational Fermat sextic theorem is already known; this campaign now targets a fully justified, kernel-checked **integral** middle-degree spanning theorem for this specific smooth fourfold. The general Hodge conjecture remains open.
+
+## Evidence already available, distinct from formal geometry
+
+- Explicit defining equations and complete-intersection regular-sequence arguments for actual cycle families, including the smooth degree-six divisor and cone on the fourfold: [explicit construction](EXPLICIT_DIVISOR_CONSTRUCTION.md), [integral spanning](EXPLICIT_INTEGRAL_SPANNING.md).
+- Exact integral Pham presentation and 2,606-element ambient basis, Gram determinant +1, 1,752 full Hodge rank conditional on the cited comparisons: [Betti presentation](INTEGRAL_BETTI_PRESENTATION.md).
+- Both modulo-2 and modulo-3 full minors replayed exactly, rank 1,752. The constructive annihilator method excludes primes outside 2 and 3 without using the initial discriminant. With the principal-ideal multiplier 2,592, the annihilator is 20,155,392: [principal-ideal route](PRINCIPAL_IDEAL_AND_KERNEL_REPLAY.md).
+- Conditional Chow assembly and 56 generated packed Lean replay blocks; no full source-bound compilation of these drafts or blocks is yet reported.
+
+## Critical path: actual definitions and proofs
+
+| Obligation | Classical/computational evidence | Formal dependency still open |
+| --- | --- | --- |
+| Codimension / purity / multiplicities | Explicit complete-intersection equations and regular-sequence checks; classical smoothness/purity argument | Instantiate scheme-level regular sequences, purity and fundamental cycles on the actual Fermat hypersurface |
+| Projective gluing / cycle correspondence | Global/projective cone and overlap calculations; quotient-ring cocycle draft | Connect localized coordinate rings to actual affine opens, prove gluing, projective morphisms and the required flat pullback/proper pushforward |
+| Integral Betti and residue correspondence | Integral Pham generators, explicit basis, exact pairing and residue data | Define/identify Betti homology/cohomology, prove integral evaluation and period normalizations, Hodge-type and pairing compatibility |
+| Diagonal action and descent | Explicit algebraic translates, symbolic Fourier projection and integral coefficient extraction | Instantiate automorphism action on genuine cycles/cohomology, concrete characters and orthogonality, prove action/naturality and Hodge support |
+| Kernel certificates | Exact scalar/packed replays and generated literal block states | Qualify packed arithmetic and pivot/fold soundness, all 56 blocks and both assemblies, input-source binding; derive mapped-rank lower bounds from selected minors |
+| Chow surjectivity | Two conditional arithmetic routes, including reduced annihilator and both bad-prime lifts | Construct actual Chow groups and cycle-class map, prove rational-equivalence invariance, identify reduction kernels and actual cycle representatives, instantiate `HodgeSexticAssembly` |
+
+For the packed replay, it suffices to show each valid pivot preserves the kernel of the decoded matrix, then induct on checked blocks and compose literal endpoint equalities. To obtain the rank assumptions, restrict any linear dependence among the selected rows to the selected columns; the invertible minor forces all coefficients to vanish. Neither hash matching alone nor compiler output for an abstract conditional interface supplies the geometric premises.
+
+## Qualification discipline
+
+Use source-bound Lean receipts for each module and dependency, pinned Lean/Mathlib version, exact source hash, successful exit and per-declaration axiom audit. Report the historical native-decision dependency separately. Keep unqualified drafts out of totals. Current reported recent-batch totals: 15 modules, 141 declarations, 29 axiom-free. Full block/kernel qualification is outstanding.
+
+Independent mathematical review and literature attribution remain useful checks, not substitutes for this formal implementation. The current priority is the formal proof chain rather than additional sextic computational spanning evidence. See [proof obligations](proof-obligations.md), [Lean qualification](LEAN_QUALIFICATION.md) and [STATE.md](../STATE.md).
+
+Classical reference anchors: Looijenga [arXiv:1005.1733](https://arxiv.org/abs/1005.1733), Degtyarev–Shimada [arXiv:1405.4683](https://arxiv.org/abs/1405.4683), Villaflor Loyola [arXiv:1812.03964](https://arxiv.org/abs/1812.03964), Braun–Fortin–López García–Villaflor Loyola [JHEP 06 (2024) 046](https://doi.org/10.1007/JHEP06(2024)046). These are classical comparison inputs, not claims that their geometrical results are already formalized in Lean here.
