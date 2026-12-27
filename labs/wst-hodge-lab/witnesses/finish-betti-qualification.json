@@ -1,0 +1,9 @@
+{
+  "root": "/tmp/wst-hodge-finish-betti-119w_rhc",
+  "rc": 0,
+  "seconds": 2.626,
+  "source_sha256": "c4debc424fc9cf557539f6a0f7071a615da680727cab0808a97b2e4d9eaad46d",
+  "olean_sha256": "376ab952f4d59409142573ea59a87b16312d74b410629adc28ae765b4e975906",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "output": "'WST.Hodge.FermatSingularBetti.fermatForm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatSingularBetti.projectiveSetoid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatSingularBetti.integralHomology' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatSingularBetti.cohomology_evaluation_ext' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

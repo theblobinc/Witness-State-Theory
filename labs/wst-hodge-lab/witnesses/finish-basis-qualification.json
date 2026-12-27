@@ -1,0 +1,9 @@
+{
+  "root": "/tmp/wst-hodge-finish-basis-6n_knv8s",
+  "rc": 0,
+  "seconds": 2.492,
+  "source_sha256": "913b2753269a7de26ca1fafa8528f89b5278a86f68ee0e59b24b507978c148ac",
+  "olean_sha256": "ef18c9255f3477c3ffc5caca3d3b3f3ca5189c338c30ac629f7316aa64b2bd1f",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "output": "'WST.Hodge.FermatBettiBasis.evaluationCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatBettiBasis.evaluationCoordinates_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatBettiBasis.actual_dual_evaluations_injective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

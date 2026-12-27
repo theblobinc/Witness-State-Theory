@@ -114,3 +114,7 @@ The analytic finite reindexing and duplication algebra module also passed (3 dec
 ### Parallel formalization advance (2026-12-27)
 
 The recent audited inventory is now 39 qualified modules / 250 declarations (30 axiom-free, 220 standard-only). Generic packed-to-integer determinant bridge, coordinate lattice and conditional Chow quotient, integral Fourier lift and convergent Hurwitz duplication are qualified. The actual geometric instantiation and full concrete certificate assembly remain open. See [research status](docs/RESEARCH_STATUS.md) and the latest STATE append.
+
+### Actual singular geometry and unified certificate endpoint
+
+43 recent qualified modules / 263 declarations (30 axiom-free, 233 standard-only). Actual complex projective point space and Mathlib integral singular homology are defined, dual coordinates are proved for an actual basis, and affine overlap basic opens are qualified. The unified conditional coordinate Chow endpoint derives determinant congruences and the Fourier annihilator from checked data and geometric comparison inputs. Full geometric identification and full certificate assembly remain open. [Finish-line dependency map](docs/GEOMETRIC_FINISH_LINE.md).

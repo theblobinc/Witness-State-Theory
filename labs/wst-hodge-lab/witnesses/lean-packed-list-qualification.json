@@ -1181,6 +1181,189 @@
         "unexpected_axioms": [],
         "passed": true
       }
+    },
+    "HodgeCoordinateCertificateEndpoint.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeCoordinateCertificateEndpoint.lean",
+      "source_sha256": "87b85fe5e03cd3807c01286c67722f94d0799a321972ad3fa141ef8effe41a5e",
+      "olean_sha256": "42cdb7884731ba4263a4311cb0e79a1dea47f1eaa7171c9a92656490792b0ac1",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 3.106,
+      "remote_compile_root": "/tmp/wst-hodge-finish-endpoint-81ccuced",
+      "source_receipt": "/tmp/wst-hodge-finish-endpoint-81ccuced/receipt.json",
+      "receipt_read_execution_id": "0d84d3dc2b594c0881ab4398c46cc555",
+      "scope": "Source-bound actual definitions or relative endpoint at explicit premises. Not a completed geometric sextic theorem.",
+      "stdout": "/tmp/wst-hodge-finish-endpoint-81ccuced/HodgeCoordinateCertificateEndpoint.lean:33:0: warning: automatically included section variable(s) unused in theorem `WST.Hodge.CoordinateCertificateEndpoint.coordinateFourierAnnihilator`:\n  [Fintype G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype G] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n/tmp/wst-hodge-finish-endpoint-81ccuced/HodgeCoordinateCertificateEndpoint.lean:71:0: warning: automatically included section variable(s) unused in theorem `WST.Hodge.CoordinateCertificateEndpoint.bound_eq_coordinate`:\n  [Fintype G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype G] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'WST.Hodge.CoordinateCertificateEndpoint.coordinateFourierAnnihilator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.CoordinateCertificateEndpoint.bound_eq_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateCertificateEndpoint.checkedCoordinateChowSurjective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.CoordinateCertificateEndpoint.coordinateFourierAnnihilator": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateCertificateEndpoint.bound_eq_coordinate": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateCertificateEndpoint.checkedCoordinateChowSurjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 3,
+        "printed_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgeCoordinateChowAssembly.lean": "de9d9841fc5a02e7678c8b5328d0e614df7d560fcbb35fb525490109b3bdf7e2",
+        "HodgePackedBoundRowsEndpoint.lean": "db8f6f47cb80f49cd257dae6b76f6c79d9a83dd02c1d725eeb5bd2de6aed7f31",
+        "HodgeFourierPairCoordinates.lean": "afa534091ec8987fc0436e10a09a83be5ebd14ae72649d49ea44d1f968863234"
+      }
+    },
+    "HodgeFermatSingularBetti.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeFermatSingularBetti.lean",
+      "source_sha256": "c4debc424fc9cf557539f6a0f7071a615da680727cab0808a97b2e4d9eaad46d",
+      "olean_sha256": "376ab952f4d59409142573ea59a87b16312d74b410629adc28ae765b4e975906",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.626,
+      "remote_compile_root": "/tmp/wst-hodge-finish-betti-119w_rhc",
+      "source_receipt": "/tmp/wst-hodge-finish-betti-119w_rhc/receipt.json",
+      "receipt_read_execution_id": "a0298a1241dc44549f40481478ae4f28",
+      "scope": "Source-bound actual definitions or relative endpoint at explicit premises. Not a completed geometric sextic theorem.",
+      "stdout": "'WST.Hodge.FermatSingularBetti.fermatForm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatSingularBetti.projectiveSetoid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatSingularBetti.integralHomology' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatSingularBetti.cohomology_evaluation_ext' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.FermatSingularBetti.fermatForm_smul": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FermatSingularBetti.projectiveSetoid": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FermatSingularBetti.integralHomology": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FermatSingularBetti.cohomology_evaluation_ext": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 4,
+        "printed_count": 4,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {}
+    },
+    "HodgeAffineOverlapOpens.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeAffineOverlapOpens.lean",
+      "source_sha256": "282f9220a9f1abb69f86da05d93f55b758c256c3420402702b87702070f0750a",
+      "olean_sha256": "90c5c7d39781755c091d7c2503823bdc9fce62cd2e94fe1ffb7455b563d2baaa",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.403,
+      "remote_compile_root": "/tmp/wst-hodge-finish-open-veg3wxy2",
+      "source_receipt": "/tmp/wst-hodge-finish-open-veg3wxy2/receipt.json",
+      "receipt_read_execution_id": "bd9c7fd9bb4b445384481b86cde20ea3",
+      "scope": "Source-bound actual definitions or relative endpoint at explicit premises. Not a completed geometric sextic theorem.",
+      "stdout": "'WST.Hodge.AffineOverlapOpens.overlapMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.AffineOverlapOpens.overlap_open' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.AffineOverlapOpens.overlap_basicOpen' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.AffineOverlapOpens.overlapMap": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AffineOverlapOpens.overlap_open": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AffineOverlapOpens.overlap_basicOpen": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 3,
+        "printed_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {}
+    },
+    "HodgeFermatBettiBasis.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeFermatBettiBasis.lean",
+      "source_sha256": "913b2753269a7de26ca1fafa8528f89b5278a86f68ee0e59b24b507978c148ac",
+      "olean_sha256": "ef18c9255f3477c3ffc5caca3d3b3f3ca5189c338c30ac629f7316aa64b2bd1f",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.492,
+      "remote_compile_root": "/tmp/wst-hodge-finish-basis-6n_knv8s",
+      "source_receipt": "/tmp/wst-hodge-finish-basis-6n_knv8s/receipt.json",
+      "receipt_read_execution_id": "1222eb6b1871416a961f9ba9d91f7fa7",
+      "scope": "Source-bound actual definitions or relative endpoint at explicit premises. Not a completed geometric sextic theorem.",
+      "stdout": "'WST.Hodge.FermatBettiBasis.evaluationCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatBettiBasis.evaluationCoordinates_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FermatBettiBasis.actual_dual_evaluations_injective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.FermatBettiBasis.evaluationCoordinates": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FermatBettiBasis.evaluationCoordinates_apply": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FermatBettiBasis.actual_dual_evaluations_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 3,
+        "printed_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgeFermatSingularBetti.lean": "c4debc424fc9cf557539f6a0f7071a615da680727cab0808a97b2e4d9eaad46d"
+      }
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",

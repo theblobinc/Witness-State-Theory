@@ -1,0 +1,9 @@
+{
+  "root": "/tmp/wst-hodge-finish-open-veg3wxy2",
+  "rc": 0,
+  "seconds": 2.403,
+  "source_sha256": "282f9220a9f1abb69f86da05d93f55b758c256c3420402702b87702070f0750a",
+  "olean_sha256": "90c5c7d39781755c091d7c2503823bdc9fce62cd2e94fe1ffb7455b563d2baaa",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "output": "'WST.Hodge.AffineOverlapOpens.overlapMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.AffineOverlapOpens.overlap_open' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.AffineOverlapOpens.overlap_basicOpen' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

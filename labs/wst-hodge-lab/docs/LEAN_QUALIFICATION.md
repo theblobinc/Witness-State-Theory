@@ -326,3 +326,14 @@ The standard paired runner qualified rank and exact chunks for modulo-2 ordinals
 | HodgeHurwitzDuplication | 5 | Infinite-series duplication |
 
 All exited rc0 with exact source hashes and no nonstandard axioms. Raw receipts under witnesses/parallel-*.json. Current inventory 39 modules / 250 declarations, 30 axiom-free + 220 standard-only; inventory test passed. HodgeSexticBoundMinorEndpoint, HodgeAffineOverlapOpens and HodgeHurwitzTelescopingAlgebra remain drafts. Missing OpenImmersion/Positivity cache artifacts have not been counted as successful compilation. The generic theorem statements are conditional, not a kernel-checked geometric spanning result.
+
+## Actual singular geometry and final relative endpoint batch
+
+| Module | Audited declarations | VM1 seconds |
+|---|---:|---:|
+| HodgeCoordinateCertificateEndpoint | 3 | 3.106 |
+| HodgeFermatSingularBetti | 4 | 2.626 |
+| HodgeAffineOverlapOpens | 3 | 2.403 |
+| HodgeFermatBettiBasis | 3 | 2.492 |
+
+All 13 use only standard axioms; exact source and olean readbacks verified, rc0. Current inventory 43/263 (30 axiom-free, 233 standard-only). The actual singular homology definition is not the Pham or UCT comparison. The endpoint is conditional at checked data and geometric entries/profile inputs. Nine additional paired p2 rank and signed-input chunks qualified; see source-bound readback certificate.

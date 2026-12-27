@@ -6,15 +6,15 @@
 
 | Metric | Count |
 |---|---:|
-| Recent qualified Lean modules | 39 |
-| Recent audited declarations | 250 |
+| Recent qualified Lean modules | 43 |
+| Recent audited declarations | 263 |
 | Axiom-free declarations | 30 |
-| Standard-axiom-only declarations | 220 |
+| Standard-axiom-only declarations | 233 |
 | Unexpected axioms / sorryAx / native_decide in this recent inventory | 0 |
-| Distinct isolated rank chunks | 22 / 220 |
-| Combined namespace rank chunks | 15 / 220 |
-| Signed exact-input chunks | 8 / 220 |
-| Kernel-verified signed entries | 224,256 |
+| Distinct isolated rank chunks | 31 / 220 |
+| Combined namespace rank chunks | 24 / 220 |
+| Signed exact-input chunks | 17 / 220 |
+| Kernel-verified signed entries | 476,544 |
 
 See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired shard receipt](../witnesses/p2-namespaced-paired-8-11.json), [Lean qualification](LEAN_QUALIFICATION.md) and [input binding](EXACT_MINOR_INPUT_BINDING.md). The distinct and combined rank metrics overlap; they must **not** be added. Historical RankData native_decide is separately disclosed and excluded from the recent audit inventory.
 
@@ -47,8 +47,12 @@ See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired s
 
 ## New terminal observations (pending content binding)
 
-The corrected cycle-entry draft compiled rc0 with five standard-only theorem audits, and the next VM1 paired p2 [11,14) shard reports qualified_shard=true. The separate source/olean hash readback is pending; counters above are deliberately unchanged. The Hurwitz duplication is now qualified separately; see below. See the latest append in STATE for receipt paths.
+The corrected cycle-entry draft compiled rc0 with five standard-only theorem audits, and the next VM1 paired p2 [11,14) shard reports qualified_shard=true. The paired [11,14) source/olean readback and additional [14,20) readback are now verified; the cycle-entry receipt is separately pending. The Hurwitz duplication is now qualified separately; see below. See the latest append in STATE for receipt paths.
 
 ## Parallel proof advances
 
-[Packed determinant endpoint](PACKED_BOUND_ROWS_ENDPOINT.md), [coordinate Betti/Chow](COORDINATE_BETTI_BRIDGE.md), [integral Fourier lift](FOURIER_GEOMETRIC_LIFT.md), [projective gluing plan](PROJECTIVE_BUNDLE_GLUE_PLAN.md), [Hurwitz enclosure](HURWITZ_TELESCOPING.md). Eight additional modules and 42 standard-only declarations qualified. The generic modular-to-integer determinant bridge is no longer open; literal assembly and geometric entry binding still are. The VM1 paired p2 [14,20) range is reserved and dispatched; no additional chunks counted without readback.
+[Packed determinant endpoint](PACKED_BOUND_ROWS_ENDPOINT.md), [coordinate Betti/Chow](COORDINATE_BETTI_BRIDGE.md), [integral Fourier lift](FOURIER_GEOMETRIC_LIFT.md), [projective gluing plan](PROJECTIVE_BUNDLE_GLUE_PLAN.md), [Hurwitz enclosure](HURWITZ_TELESCOPING.md). Eight additional modules and 42 standard-only declarations qualified. The generic modular-to-integer determinant bridge is no longer open; literal assembly and geometric entry binding still are. The VM1 paired p2 [11,20) ranges are now terminal, source- and dependency-bound, and counted once.
+
+## Actual singular geometry and unified endpoint
+
+Four new modules / 13 standard-only declarations. The Fermat complex projective point quotient and actual singular integral homology are constructed; an actual homology basis gives evaluation dual coordinates. Affine principal open localization is qualified. Unified coordinate Chow endpoint derives determinant congruences, Fourier annihilator and integral hyperplane correction from the checked row and geometric entry/profile inputs. The actual Pham/residue, UCT, Hodge-type and Chow fundamental-class comparisons, full gluing, purity and complete concrete assembly still stand. See [finish-line map](GEOMETRIC_FINISH_LINE.md) and [paired readback](../witnesses/p2-namespaced-paired-11-20-readback.json).

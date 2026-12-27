@@ -4,11 +4,17 @@
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 220
+    "standard_only": 233
   },
-  "declaration_count": 250,
-  "module_count": 39,
+  "declaration_count": 263,
+  "module_count": 43,
   "modules": {
+    "HodgeAffineOverlapOpens.lean": {
+      "counts": {
+        "standard_only": 3
+      },
+      "source_sha256": "282f9220a9f1abb69f86da05d93f55b758c256c3420402702b87702070f0750a"
+    },
     "HodgeAnalyticWitnessAlgebra.lean": {
       "counts": {
         "standard_only": 3
@@ -53,6 +59,12 @@
       },
       "source_sha256": "db30c43c88cafa6871cf2ab42cfe13ed4208e65dd6b28c311bca77ec524bc307"
     },
+    "HodgeCoordinateCertificateEndpoint.lean": {
+      "counts": {
+        "standard_only": 3
+      },
+      "source_sha256": "87b85fe5e03cd3807c01286c67722f94d0799a321972ad3fa141ef8effe41a5e"
+    },
     "HodgeCoordinateChowAssembly.lean": {
       "counts": {
         "standard_only": 5
@@ -84,6 +96,18 @@
         "standard_only": 35
       },
       "source_sha256": "59594e5dc3932851e5ad85e9ebe62dd4b5388809ade4b3a4edf41a0a8e91fa76"
+    },
+    "HodgeFermatBettiBasis.lean": {
+      "counts": {
+        "standard_only": 3
+      },
+      "source_sha256": "913b2753269a7de26ca1fafa8528f89b5278a86f68ee0e59b24b507978c148ac"
+    },
+    "HodgeFermatSingularBetti.lean": {
+      "counts": {
+        "standard_only": 4
+      },
+      "source_sha256": "c4debc424fc9cf557539f6a0f7071a615da680727cab0808a97b2e4d9eaad46d"
     },
     "HodgeFourierGeometricLift.lean": {
       "counts": {
@@ -255,7 +279,7 @@
     "lean-cone-geometry-receipt.json": "b7d3267df1625cde410e8112ac73336bcc79c41a1d9e75dd0fad9d2f524bc8fa",
     "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
     "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5",
-    "lean-packed-list-qualification.json": "865876b00b8ccfe04a07bb9ed346838d6da98041ca05215ba61d10412b7ac28d"
+    "lean-packed-list-qualification.json": "a05264fd9cab5be0b31cd9823c6787ae02f0b465532381545594bc8a2fe76d03"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",
   "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."

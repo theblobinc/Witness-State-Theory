@@ -1,0 +1,9 @@
+{
+  "root": "/tmp/wst-hodge-finish-endpoint-81ccuced",
+  "rc": 0,
+  "seconds": 3.106,
+  "source_sha256": "87b85fe5e03cd3807c01286c67722f94d0799a321972ad3fa141ef8effe41a5e",
+  "olean_sha256": "42cdb7884731ba4263a4311cb0e79a1dea47f1eaa7171c9a92656490792b0ac1",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "output": "/tmp/wst-hodge-finish-endpoint-81ccuced/HodgeCoordinateCertificateEndpoint.lean:33:0: warning: automatically included section variable(s) unused in theorem `WST.Hodge.CoordinateCertificateEndpoint.coordinateFourierAnnihilator`:\n  [Fintype G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype G] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n/tmp/wst-hodge-finish-endpoint-81ccuced/HodgeCoordinateCertificateEndpoint.lean:71:0: warning: automatically included section variable(s) unused in theorem `WST.Hodge.CoordinateCertificateEndpoint.bound_eq_coordinate`:\n  [Fintype G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype G] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'WST.Hodge.CoordinateCertificateEndpoint.coordinateFourierAnnihilator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.CoordinateCertificateEndpoint.bound_eq_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateCertificateEndpoint.checkedCoordinateChowSurjective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+}

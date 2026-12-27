@@ -1,0 +1,44 @@
+{
+  "schema": "wst-hodge-paired-shard-readback/v1",
+  "host": "vm1",
+  "prime": 2,
+  "readback_execution_id": "f2deb99987bb4a6f9ef483be57ef54f5",
+  "namespace_map_comparison_execution_id": "7937ccc5e1f44a8fb07259ca6411b4aa",
+  "map_sha256": "224ab3356f7de7b09ccf6689333136eaf034f285c3b7669532757e32264fc477",
+  "checks": [
+    "qualified_shard true",
+    "returncode 0",
+    "all source and olean hashes matched",
+    "all dependency olean hashes matched",
+    "complete standard-only audit",
+    "18 chunk source hashes matched published namespace map"
+  ],
+  "ranges": [
+    {
+      "range": [
+        11,
+        14
+      ],
+      "receipt": "/tmp/wst-hodge-p2-ns-11-14/receipt.json",
+      "receipt_sha256": "5dcdb2e7c6e577b820ba03e8fb8cd54b78b6b816a372f8c114315dd3a86b2fb5",
+      "module_count": 12,
+      "rank": 3,
+      "exact": 3
+    },
+    {
+      "range": [
+        14,
+        20
+      ],
+      "receipt": "/tmp/wst-hodge-p2-ns-14-20/receipt.json",
+      "receipt_sha256": "e9dfe98fdc2f305c5b1ffdfdd07d0fd3b42707b199773650d9a2b0d56de318c8",
+      "module_count": 18,
+      "rank": 6,
+      "exact": 6
+    }
+  ],
+  "additional_rank": 9,
+  "additional_exact": 9,
+  "additional_signed_entries": 252288,
+  "scope": "Remote verified artifact readback, not full assembly. No prior isolated/combined duplicate counts."
+}
