@@ -1,0 +1,124 @@
+{
+  "bilinear_controls": [
+    {
+      "cone_pairing": "1170",
+      "left": "D",
+      "right": "D",
+      "surface_pairing": "-234"
+    },
+    {
+      "cone_pairing": "10",
+      "left": "D",
+      "right": "line",
+      "surface_pairing": "-2"
+    },
+    {
+      "cone_pairing": "-5",
+      "left": "D",
+      "right": "aoki",
+      "surface_pairing": "1"
+    },
+    {
+      "cone_pairing": "0",
+      "left": "D",
+      "right": "weighted",
+      "surface_pairing": "0"
+    },
+    {
+      "cone_pairing": "125/6",
+      "left": "line",
+      "right": "line",
+      "surface_pairing": "-25/6"
+    },
+    {
+      "cone_pairing": "0",
+      "left": "line",
+      "right": "aoki",
+      "surface_pairing": "0"
+    },
+    {
+      "cone_pairing": "0",
+      "left": "line",
+      "right": "weighted",
+      "surface_pairing": "0"
+    },
+    {
+      "cone_pairing": "60",
+      "left": "aoki",
+      "right": "aoki",
+      "surface_pairing": "-12"
+    },
+    {
+      "cone_pairing": "0",
+      "left": "aoki",
+      "right": "weighted",
+      "surface_pairing": "0"
+    },
+    {
+      "cone_pairing": "60",
+      "left": "weighted",
+      "right": "weighted",
+      "surface_pairing": "-12"
+    }
+  ],
+  "compact_relation": {
+    "hyperplane_coefficient": -1,
+    "l1": 127,
+    "max_abs_coefficient": 7,
+    "multiplier": 3,
+    "numerator_degree": 6,
+    "term_count": 54
+  },
+  "cone_pairing_factor": -5,
+  "curve_indices": [
+    {
+      "curve_count": 180,
+      "index": 387420489,
+      "kinds": [
+        "line",
+        "aoki"
+      ],
+      "projected_curve_det": 387420489,
+      "projected_saturated_det": 1,
+      "rank": 85,
+      "smith_invariants": {
+        "1": 67,
+        "3": 18
+      },
+      "target_order": 3
+    },
+    {
+      "curve_count": 324,
+      "index": 729,
+      "kinds": [
+        "line",
+        "aoki",
+        "diagonal",
+        "weighted"
+      ],
+      "projected_curve_det": 729,
+      "projected_saturated_det": 1,
+      "rank": 85,
+      "smith_invariants": {
+        "1": 79,
+        "3": 6
+      },
+      "target_order": 3
+    }
+  ],
+  "pham_presentation": {
+    "coordinate_quotient_rank": 125,
+    "degree": 0,
+    "diagonal_relation_rank": 20,
+    "free_quotient_rank": 105,
+    "line_pairing": -2,
+    "relation_count": 144,
+    "relation_rank": 111,
+    "relations_annihilated": true,
+    "smith_invariants": {
+      "1": 111
+    }
+  },
+  "schema": "wst-hodge-cone-integrality-audit/v1",
+  "surface_period_sha256": "2ddedb3a8260c12e9d204272d4946210a6e752226c7db1122a3174df6a1b2c05"
+}
