@@ -15,10 +15,10 @@ The rational Hodge conjecture for the Fermat sextic fourfold is a known special 
 | Modular spanning | Exact full rank 1,752 at both primes 2 and 3 |
 | Constructive Fourier multiplier | 2,592 = 2^5 · 3^4, minimal for the coefficient ideals from the 125 selected representatives |
 | Explicit annihilator | 20,155,392 = 2^10 · 3^9, not asserted globally minimal |
-| Lean qualification | 31 modules / 208 audited declarations: 30 axiom-free, 178 standard-only, zero native_decide/sorryAx/nonstandard (latest verified recent batches) |
+| Lean qualification | 39 modules / 250 audited declarations: 30 axiom-free, 220 standard-only, zero native_decide/sorryAx/nonstandard (latest verified recent batches) |
 | Linear-plane vertical slice | 125 primitive independent classes from one orbit; 1,001 from all matchings by actual intersection theory (classical, no residue periods) |
-| Large kernel replay | 22/220 distinct isolated full-size rank chunks terminal-qualified, including 15/220 in the combined namespace; 8/220 compatible signed-input chunks (224,256 entries). Generic soundness, integer binding and abstract determinant-annihilator/prime closure qualify. Full concrete assembly, finite-field determinant bridge and geometric input binding remain open. The 56-block path is retained as an alternative. |
-| Full geometric Lean theorem | Conditional assembly draft; not qualified |
+| Large kernel replay | 22/220 distinct isolated full-size rank chunks terminal-qualified, including 15/220 in the combined namespace; 8/220 compatible signed-input chunks (224,256 entries). Generic soundness, integer binding, finite-field/integer determinant bridge and abstract determinant-annihilator/prime closure qualify. Full concrete assembly and geometric input binding remain open. The 56-block path is retained as an alternative. |
+| Full geometric Lean theorem | Conditional coordinate-lattice and free-cycle/quotient assembly qualify; actual geometric instantiation outstanding |
 
 The original discriminant-based argument and the newer constructive Fourier annihilator route are preserved as independent arithmetic approaches. The latter does not require the earlier discriminant or Gram determinant witness. No finite computation alone establishes the geometric interpretation or resolves the general conjecture.
 
@@ -31,7 +31,7 @@ The original discriminant-based argument and the newer constructive Fourier anni
 5. [Discriminant-free sextic spanning](docs/DISCRIMINANT_FREE_SEXTIC_SPANNING.md) and [principal-ideal improvement / kernel replay](docs/PRINCIPAL_IDEAL_AND_KERNEL_REPLAY.md) — constructive bad-prime exclusion, reduced multiplier and generated proof blocks.
 6. [Geometry frontier](docs/GEOMETRY_FRONTIER.md), [proof obligations](docs/proof-obligations.md), and [Lean qualification](docs/LEAN_QUALIFICATION.md) — the remaining formal dependencies and receipt standards.
 
-The [live research ledger](STATE.md) records chronological work, explicit limitations and exact source/receipt references; the dated documents above are snapshots and must not be mistaken for the latest compiler state. Higher-degree work is separate: [degree seven](docs/FERMAT_SEPTIC_SPANNING.md) and [degrees eight and nine](docs/HIGHER_FERMAT_CONE_AND_PRODUCT.md) are conditional finite-case research, not claims of the general theorem or priority over published work.
+The [current status snapshot](docs/RESEARCH_STATUS.md) provides the latest verified counters and open gates. The [live research ledger](STATE.md) records chronological work, explicit limitations and exact source/receipt references; the dated documents above are snapshots and must not be mistaken for the latest compiler state. Higher-degree work is separate: [degree seven](docs/FERMAT_SEPTIC_SPANNING.md) and [degrees eight and nine](docs/HIGHER_FERMAT_CONE_AND_PRODUCT.md) are conditional finite-case research, not claims of the general theorem or priority over published work.
 
 ## Integral Hodge lattice
 
@@ -43,7 +43,7 @@ The [linear-plane vertical slice](docs/LINEAR_PLANE_VERTICAL_SLICE.md) proves a 
 
 - **Classical result:** the sextic integral spanning argument is a proof candidate conditional on the cited Pham/Betti and residue comparisons and the identification of genuine algebraic cycles. It is not a proof from Lean foundations.
 - **Formal result:** the endpoint involves genuine Chow groups, integral Betti cohomology and the cycle-class map, not arbitrary vector spaces satisfying supplied assumptions. The scheme gluing, cycle purity/multiplicities, residue correspondence, and packed kernel replay need formal integration.
-- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 31 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
+- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 39 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
 - **Analytic QCR:** special-function certificates do not establish algebraicity without a proved comparison to cycle classes.
 
 ## Layout and reproduction
