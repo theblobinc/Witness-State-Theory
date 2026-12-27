@@ -20,6 +20,8 @@ PLAN={
     "HodgeCertificateSmoke":("HodgeCertificateInterpreter",),
     "HodgeUnimodularCoordinates":(),
     "HodgeOverlapCoordinateRing":(),
+    "HodgeFourierAnnihilator":(),
+    "HodgeFourierNormData":(),
 }
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def batch(lab,lean,mathlib_project,timeout,names=None):

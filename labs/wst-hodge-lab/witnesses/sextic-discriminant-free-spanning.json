@@ -1,0 +1,33 @@
+{
+  "annihilator_exponents": {
+    "2": 15,
+    "3": 13
+  },
+  "bad_prime_rank_checks": {
+    "2": {
+      "determinant": 1,
+      "rank": 1752,
+      "terminal_sha256": "096efacdd4575742ce96e4e2cbe53bf4993db28ee2411bd2606dd5a4019466b0"
+    },
+    "3": {
+      "determinant": 1,
+      "rank": 1752,
+      "terminal_sha256": "096efacdd4575742ce96e4e2cbe53bf4993db28ee2411bd2606dd5a4019466b0"
+    }
+  },
+  "discriminant_input": false,
+  "fourier_witness_sha256": "134b6b1571feea6d31d1eed665444316730c9f0708fef2b2e1a8c9028554313e",
+  "full_hodge_rank": 1752,
+  "full_matrix_sha256": "1c49a20c52831fdaf259265ff8248eeea8bbf90d1572667e358783c21352f995",
+  "full_shape": [
+    2293,
+    2606
+  ],
+  "hyperplane_square_row": 1751,
+  "pham_basis_witness_sha256": "e2b950f9b10abf737b2e8e61540efa624b6c550e45651f8c10ddc86c39314943",
+  "primitive_hodge_rank": 1751,
+  "rank_witness_sha256": "904ab3e66c4cd4264a58dadc179645ef9eff4ae7845309d8353aa1f7596b00a6",
+  "schema": "wst-hodge-sextic-discriminant-free-spanning/v1",
+  "scope": "Arithmetic inputs for conditional classical integral spanning of the diagonal orbit of explicit cycles. The actual Betti/residue and Hodge character comparisons remain classical inputs; not a Lean theorem.",
+  "uniform_annihilator": 52242776064
+}

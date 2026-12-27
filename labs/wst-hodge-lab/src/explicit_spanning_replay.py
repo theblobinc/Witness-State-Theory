@@ -12,7 +12,8 @@ from divisor_explicit_norm import equations
 def add_scaled(poly,other,k):
     return cc.pa(poly,cc.ps(other,cc.integer(k)))
 
-def run(w,matrix_observer=None):
+def reconstruct(w):
+    """Return actual-cycle rows and metadata without reading discriminants."""
     def get(name): return json.loads((w/(name+'.json')).read_bytes())
     basis=get('translate-basis-certificate')
     pg=basis['groups'][0]
@@ -63,7 +64,16 @@ def run(w,matrix_observer=None):
         if not np.array_equal(vz,word_action(v,word)):raise ValueError('orbit direct comparison')
         orbit.append(np.r_[vz[A@P6],plane_pair(z,plane,0)])
     full=np.vstack([base,orbit])
+    return base,full,{'explicit_cone_full_period_sha256':sha(v),'explicit_cone_degree':deg,
+      'explicit_cone_plane_pairing':pp,'shift_terms':len(tar['shift_terms']),
+      'orbit_direct_comparisons':len(words)*7776,'orbit_plane_pairings':[int(z[-1]) for z in orbit],
+      'base_shape':list(base.shape),'base_sha256':sha(base),'full_shape':list(full.shape),
+      'full_sha256':sha(full),'hyperplane_row':hrow}
+
+def run(w,matrix_observer=None):
+    base,full,meta=reconstruct(w)
     if matrix_observer is not None:matrix_observer(base,full)
+    def get(name): return json.loads((w/(name+'.json')).read_bytes())
     with tempfile.TemporaryDirectory(prefix='wst-explicit-span-') as d:
         exe=Path(d)/'rank'
         subprocess.run(['g++','-O3','-std=c++17',str(Path(__file__).with_name('fourfold_rank_replay.cpp')),'-o',str(exe)],check=True)
@@ -78,10 +88,8 @@ def run(w,matrix_observer=None):
     if disc['basis_sha256']!=hashlib.sha256((w/'translate-basis-certificate.json').read_bytes()).hexdigest() or not disc['complete_factorization'] or set(disc['raw_cycle_lattice_known_prime_factors'])!={'2','3'}:
         raise ValueError('bad prime exclusion')
     return {'schema':'wst-hodge-explicit-spanning/v1','scope':'Direct explicit cycle determinants and integral evaluation matrix; classical Pham/residue comparison and certified initial discriminant remain premises. No saved D periods or division.',
-      'explicit_cone_full_period_sha256':sha(v),'explicit_cone_degree':deg,'explicit_cone_plane_pairing':pp,'shift_terms':len(tar['shift_terms']),
-      'orbit_direct_comparisons':len(words)*7776,'orbit_plane_pairings':[int(z[-1]) for z in orbit],
-      'base_shape':list(base.shape),'base_sha256':sha(base),'full_shape':list(full.shape),'full_sha256':sha(full),'results':result,
-      'initial_discriminant_factors':disc['raw_cycle_lattice_known_prime_factors'],'hyperplane_row':hrow}
+      **meta,'results':result,
+      'initial_discriminant_factors':disc['raw_cycle_lattice_known_prime_factors']}
 if __name__=='__main__':
     import sys
     r=run(Path(sys.argv[1]));Path(sys.argv[2]).write_text(json.dumps(r,sort_keys=True,separators=(',',':'))+'\n')
