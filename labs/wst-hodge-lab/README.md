@@ -72,3 +72,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 For the current integral method and blockwise Lean replay, follow [PRINCIPAL_IDEAL_AND_KERNEL_REPLAY.md](docs/PRINCIPAL_IDEAL_AND_KERNEL_REPLAY.md). Generated literal matrices are intentionally excluded from Git; regenerate them from the compact sources and witnesses. A successful compiler receipt must bind the exact source and dependencies, toolchain, exit code and axiom audit. Timeouts, hashes alone, and unqualified drafts are not passes.
+
+### Compact row-local replay alternative
+
+[Row-local certificates and determinant annihilators](docs/ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) records an exact alternative replay of both full minors (3,504/3,504 rows; about 27.7× smaller generated source). A determinant/adjugate closure avoids constructing reduction kernels, conditional on genuine cycle evaluations, rational Hodge dimension and the Fourier annihilator. All new Lean modules, soundness and full replay remain unqualified; the prior 56-block path is preserved.

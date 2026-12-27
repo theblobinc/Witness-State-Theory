@@ -213,3 +213,7 @@ Recomputed from the source SHA-256 and declaration-level axiom lists in the thre
 | **Total** | **141** |
 
 This counts 15 exact sources and excludes the historical native-decision RankData module, which remains separately disclosed. The published [inventory](../witnesses/lean-axiom-inventory.json) is a recount, not new compilation. New drafts `HodgePackedSoundness`, `HodgeLinearPlaneSlice` and `HodgeOverlapSpec` are not included. A projective gluing proof and all concrete rank-block receipts remain outstanding.
+
+## Follow-up — compact list replay qualification (2026-12-27)
+
+The existing HodgeCertificateInterpreter 90-second qualification terminated with rc=124 (90.983 seconds). An experimental Init-only version of the old whole-array checker terminated with rc=1 (0.574 seconds), with an unavailable Option.some_bind lemma and kernel reduction stuck at Array.anyM.loop even on toy cases. The old source has not been changed. New Atom, RowTrace, RowTraceSoundness and DeterminantAnnihilator sources are drafts; the new remote receipt readback timed out. Neither 220 generated row chunks nor their assemblies are qualified. The recent-batch counts remain 15/141/29 (112 standard-only), historical RankData separate. See [compact replay](ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md).

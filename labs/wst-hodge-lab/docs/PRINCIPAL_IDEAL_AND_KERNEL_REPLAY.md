@@ -83,3 +83,7 @@ are produced.
 
 Arithmetic witnesses: sextic-principal-ideal.json and
 packed-lean-block-manifest.json. Previous exact spanning evidence is retained.
+
+## Alternative row-local replay and adjugate endpoint
+
+See [ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md](ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) for the compact shared-pivot representation, exact Python replay of all 3504 rows and corresponding unqualified Lean semantic bridge. An alternative determinant-annihilator assembly uses the same Fourier multiplier and actual cycle minors without needing modular reduction-kernel lifting. The original 56-block plan remains available; neither representation has complete kernel receipts.

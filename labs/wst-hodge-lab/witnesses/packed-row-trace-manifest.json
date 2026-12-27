@@ -1,0 +1,1363 @@
+{
+  "2": {
+    "assembly_sha256": "b084573d9d4c782644aa186ad6863744760643c27778c511ca56ef77a673e2a0",
+    "chunks": [
+      {
+        "count": 16,
+        "file": "RowChunk0000.lean",
+        "sha256": "7e83b247d62a8c94e159024005b68966072a3c404a50a56371fbc0c8841a02b5",
+        "start": 0
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0016.lean",
+        "sha256": "6015714dfcf80f351cad25c7cfa68cc0bb05d477def7b7adfa471f9dd5ccb69f",
+        "start": 16
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0032.lean",
+        "sha256": "a896a536683700c57c4e5f1671e7387b59b991aaee7398c72058c6e59370f158",
+        "start": 32
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0048.lean",
+        "sha256": "4ef81557ef0f1003d54ab3fac6b10823df2a7399229b8cca83a1d5e6a977f831",
+        "start": 48
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0064.lean",
+        "sha256": "3506e8925cd952d9d342879fd4ccec8345da2d846b424be130226923b2763314",
+        "start": 64
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0080.lean",
+        "sha256": "1625199426adb8f2af9abb5cce49dd4fe417726763f4fdfb23e4b6db167672cf",
+        "start": 80
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0096.lean",
+        "sha256": "ced0063e7ccc3c6f56e6ee9922d59ca52f623eed3713f279dcb7736f2e1c538b",
+        "start": 96
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0112.lean",
+        "sha256": "83bdee2bba0dcc8fda6c3f6211e21ed17fc5343f970fd5c459c4dd27fd6f7f97",
+        "start": 112
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0128.lean",
+        "sha256": "8caac4eecdf100eee22ff6666ef982a1e7bc36d8afde58fda51c4b0ae69d4319",
+        "start": 128
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0144.lean",
+        "sha256": "3999f465391254471e32f84b6f07d9751a633b54ef90dbe061b32cf8d1a2d8d6",
+        "start": 144
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0160.lean",
+        "sha256": "8d84fa0b5bc1534e9c9e0fa8689e8321049312e3ef8c8b42ca03640fc2fcef4c",
+        "start": 160
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0176.lean",
+        "sha256": "d7abdb430b888ab2b791cab4b8f342da290778efc6699b869bae51ce36eaa18f",
+        "start": 176
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0192.lean",
+        "sha256": "5d6a65adbd528ed194d88aafb8aa803742de276625b669f5f2de41f72d2ed5b4",
+        "start": 192
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0208.lean",
+        "sha256": "982daf76495f9f827dfe118067498336ed49d6f312bd1ee1c0516193c1c96666",
+        "start": 208
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0224.lean",
+        "sha256": "e10aab11acfe2b3f155f2a138c8a88113349827b28281b3993e6de628694417b",
+        "start": 224
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0240.lean",
+        "sha256": "c20fccc87fd6999f199d735d533cef8a01260a6bff8ad63cfad8ef085df34e85",
+        "start": 240
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0256.lean",
+        "sha256": "68e2e9f4c9a2b61f1aca0275ea678a164888f78799a7e0b9bb7df96af45493ba",
+        "start": 256
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0272.lean",
+        "sha256": "aad444f89df9f9ebe73be4b0c3407f7b521d3760b1d767f3b06cbf50e466778b",
+        "start": 272
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0288.lean",
+        "sha256": "a90794680bebfc5a1031afebd2e73c55f3735d01c031ea4ed24c9a70285524af",
+        "start": 288
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0304.lean",
+        "sha256": "97f5f3cb21c4b60de9b97c231ba3c3e730886a59b81d2602f1a9a477ac48a1db",
+        "start": 304
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0320.lean",
+        "sha256": "b868abd696877ec1076abaffc8c19363626bdfffa9dcb1435cab76debc19c624",
+        "start": 320
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0336.lean",
+        "sha256": "9573d9d0238c32859390d36641721d9424cd3719afb416e1efcbdb2788331f64",
+        "start": 336
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0352.lean",
+        "sha256": "2c54f433a24857e1bb92d35078a083948cb9f109295a5f20c28803daa23577b6",
+        "start": 352
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0368.lean",
+        "sha256": "67cc0534d3d736775337fab94d6aa15b3771a160b238253588bb5e1802e1f259",
+        "start": 368
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0384.lean",
+        "sha256": "6babb073ea1195102e2a616a28adcd9e1f9317e139aa83a10f5813c79d0c0561",
+        "start": 384
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0400.lean",
+        "sha256": "615cd1a52fbebc05daacb7c77576b928040717ba4db989e2ac1db825a0f3369e",
+        "start": 400
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0416.lean",
+        "sha256": "d0340334a35e7fe1182093ab017bffdfa0c7c039c5ffecefe9df8cae3a7616ca",
+        "start": 416
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0432.lean",
+        "sha256": "b42b586cc717443a7fed8e2d91fea3044d9cf6d904ce4c5d366db760fde72bfa",
+        "start": 432
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0448.lean",
+        "sha256": "13462cba9c177fcbb54a8fd4c11137fb9ad61b2394844edacd8db4c49bbacb36",
+        "start": 448
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0464.lean",
+        "sha256": "feda0caca70bceebce588ab0756293106289305e093aab4db73c383d8bced4a2",
+        "start": 464
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0480.lean",
+        "sha256": "1ecf6519bd00dc746d25da63a2cdcfe8429036380540b7cda8acfa8a32a20074",
+        "start": 480
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0496.lean",
+        "sha256": "2730b53addbf8a315f38b4689c7f86f0f246b872a0c13a6eb60889de533eec91",
+        "start": 496
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0512.lean",
+        "sha256": "296663ad4e747e33e7134d3bf081def3ff85ef3274e69cedd5bd2149a4ea0a38",
+        "start": 512
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0528.lean",
+        "sha256": "bdec4d79c12317bf202654adc08aea0946d441a3dd5d8a63944fbfbaec9a085a",
+        "start": 528
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0544.lean",
+        "sha256": "c5d396c7671976155e1f2995d0da6fa906db0aa3e0f91fc64df442cd0a64c7ad",
+        "start": 544
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0560.lean",
+        "sha256": "6d07b11eb17b9ccebb75f1971dca48a689abac143bdf661b9b0a705367fe7bb8",
+        "start": 560
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0576.lean",
+        "sha256": "48f72360e44d507343bb6fbd9b5ef62f50ad88d195efc2a5e9b1fa89a12c2c6a",
+        "start": 576
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0592.lean",
+        "sha256": "18890bf01c7e976016ff1acb7b55ecdc92b76374fa974d963f221074cba5517c",
+        "start": 592
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0608.lean",
+        "sha256": "3774a432279fa2a60724c7cf57a6cd87716d5953ce4363d7d55fc969dc8bdfc2",
+        "start": 608
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0624.lean",
+        "sha256": "82fb7c45652a627e3c231bebc41877506e0369ad1d6aa6e8454c6c0a3fb260ff",
+        "start": 624
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0640.lean",
+        "sha256": "1eb532880cad178f98ea9b5ef0672079f3ab29aca06c37ba770745f487a29160",
+        "start": 640
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0656.lean",
+        "sha256": "16c834ffcd1fbe363af0a189be7e30d291d624552d9df74d3a6c172bd06ad3ec",
+        "start": 656
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0672.lean",
+        "sha256": "ba2275cfb7a7e606af39ad2bf414a5a20ad4df347f02e2c77ff72452e53cba68",
+        "start": 672
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0688.lean",
+        "sha256": "331511108e0394a8f4917e861ae68cce0f81a8ef8d99e99e580fc683a00999d7",
+        "start": 688
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0704.lean",
+        "sha256": "2556aaa130cff69e7a5df549cf93f15a62e18fa1861e821f81f725f81ef3be56",
+        "start": 704
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0720.lean",
+        "sha256": "e354fa25742a0252acaa5400d1d0a260179c09a379876671ced63bc59ff57945",
+        "start": 720
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0736.lean",
+        "sha256": "c9402ade0e9b33ca2e7507e695630cc3314e4460875275c380bdaf49d5b1dbe0",
+        "start": 736
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0752.lean",
+        "sha256": "9642b7e582cab7e71fa61824aee1d2c9523d1aefbff14c5d1a86f6d8e7506891",
+        "start": 752
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0768.lean",
+        "sha256": "b9a50a5025ecc3f9cfc6b4a7089d86cb87b2871411ce36a125080264bb8c38fe",
+        "start": 768
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0784.lean",
+        "sha256": "dc66c16871bb417775e5eaab5965ba62d42d8771a32f4f0325086391faf8817c",
+        "start": 784
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0800.lean",
+        "sha256": "270d30b12a579102d00c460fdd4c55ff8b3b2cc639f223ac6129bb2d90804e14",
+        "start": 800
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0816.lean",
+        "sha256": "80052c00656d722f650fbc3d0583d48914621c2c67fd1117d052bc32ca21a384",
+        "start": 816
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0832.lean",
+        "sha256": "6ffef322e5ccb834ce7026bbc774ceebbea78ed4a043c2e5d574fcea3fc4df16",
+        "start": 832
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0848.lean",
+        "sha256": "2263fd34ed5301ce517317ca01ae53bb76ed51aaf1ef44b4409d173449ce07e9",
+        "start": 848
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0864.lean",
+        "sha256": "250bc788f8f228aeba8016a3d587744f71d513d049bb3be7b5bb4891efcb75b4",
+        "start": 864
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0880.lean",
+        "sha256": "ed6f02d684cc3a0261c822be889d54041afbe8b90acc11b2c9a4b29e4e2e334c",
+        "start": 880
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0896.lean",
+        "sha256": "2e8f81a7342a7bbbf713e8b05374e8145698a8d9028d92a73271692ed457e28c",
+        "start": 896
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0912.lean",
+        "sha256": "7cb7b46b1fa69859a48a9473025e139318b5adf9e28f49c1d8c87a445400eabe",
+        "start": 912
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0928.lean",
+        "sha256": "b2423ca447338396e855b7a806f2766903a202538ec8c1de2da9647f05ff9c5d",
+        "start": 928
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0944.lean",
+        "sha256": "8f0b23205b08eb251d8c699b6e9439784692ea73b95e2b7a695c95f35d6c681c",
+        "start": 944
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0960.lean",
+        "sha256": "5c1cd5c8c3c5a182df108eae1efed742e6a663eaf34238747b2e9c87a327235a",
+        "start": 960
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0976.lean",
+        "sha256": "76a45d54318a69ce0eddeb6664f2c0ad5a290e26c44b5843299628b3ab4c2762",
+        "start": 976
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0992.lean",
+        "sha256": "9c948d24fb7ea88fbb8515bd86c2254a7bacec10590cb675126a26622ed73598",
+        "start": 992
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1008.lean",
+        "sha256": "d74a77e7c4bdabaf5970d91d5266a6ca30b59feb31f507cfdba9b6e1f9b8d063",
+        "start": 1008
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1024.lean",
+        "sha256": "dfe6d50089c5bbaa62af9f50b5817ff41ef6757acdd18e12f5d2120eaeb03a11",
+        "start": 1024
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1040.lean",
+        "sha256": "f722f63844afc70054f246d82ef90572b060d4266845da186cc597f60eaa89d0",
+        "start": 1040
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1056.lean",
+        "sha256": "f4ee779af3a46065b764dd66722d672959fc36e9e041811ce5293c870975b41e",
+        "start": 1056
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1072.lean",
+        "sha256": "c5a1c50a306a91f96198bcbcb67b9ee7aae87b1133e4ef86d053bdd1ed9c323d",
+        "start": 1072
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1088.lean",
+        "sha256": "335b9c576b97ac1ce88f4173b1db8a6a34dcbbec9566b1472cbdb1e9db645ca8",
+        "start": 1088
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1104.lean",
+        "sha256": "590d5d5a7713dea4a60a9a05bcffb39ca812cb50730532f616f5ae0a45da932e",
+        "start": 1104
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1120.lean",
+        "sha256": "467210be1a75ac2db41305ce4e2109cfe94d9847e757f6cdce82f9b8c220b54b",
+        "start": 1120
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1136.lean",
+        "sha256": "1ecc6b0b64a8f186dc4953c79cdb91b48c1a53cfe14feb3e463223df63e4a9ec",
+        "start": 1136
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1152.lean",
+        "sha256": "2589a627922aa1fb1b65f18d7d822cee22502c35cc05be658c4695fa729e0991",
+        "start": 1152
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1168.lean",
+        "sha256": "426159521f988b83f2eed4d1175a8a72bc163362e0b57a39deff78cdc0ebc722",
+        "start": 1168
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1184.lean",
+        "sha256": "b0c958c8b2375c547e909574706a359d2033f51648cff42cb889bce918389a84",
+        "start": 1184
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1200.lean",
+        "sha256": "144a73a157705e9902f051107441734355f6d81f67b5b4d2b6fbae8dcbfe208d",
+        "start": 1200
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1216.lean",
+        "sha256": "0de96c02d8b29c6c02f0ecf6ca9bd163e29450967055e17c64550ac8633426c2",
+        "start": 1216
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1232.lean",
+        "sha256": "6c140fa6abed255e3bbca519df4e389eacfd2be6909d69d6535c0a3ace36f069",
+        "start": 1232
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1248.lean",
+        "sha256": "8185623f0ff24078d84417d560209a9b35a933e8387b0a8c7f1d3b76139e99d8",
+        "start": 1248
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1264.lean",
+        "sha256": "aca339fd26a5724c29fb0efe1e45981c70e7a47881ef07e41f1ad5d7092ac8ca",
+        "start": 1264
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1280.lean",
+        "sha256": "fc989623d38561f6fe96b8efd90d4a8decd3952206a60ba0ef4beb4ed754038b",
+        "start": 1280
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1296.lean",
+        "sha256": "f7aa124817a3694263735ea3db0232fefaaf0548880550ab695006442a36befd",
+        "start": 1296
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1312.lean",
+        "sha256": "ef7161c1dcbe1824c20cde5a36080dbde1994b451d34ec3b579e9bcf2cac4c6e",
+        "start": 1312
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1328.lean",
+        "sha256": "bfc46492fd0f09e7f89e5194f77508ee68270c1f7061698992a0b758da6ade80",
+        "start": 1328
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1344.lean",
+        "sha256": "adf3ff909cc4129139856f2dc22862c55ac2de72099097c0691b4944425bf019",
+        "start": 1344
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1360.lean",
+        "sha256": "cb6a2463a3dd8fd720d5c897c7f7a14e0f83cfc2d3c2e801bc45be034acb1088",
+        "start": 1360
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1376.lean",
+        "sha256": "ef4a92fca310bb807d03c6242a93446fbc2f87cc6b16cf317a82e8072dcb5c33",
+        "start": 1376
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1392.lean",
+        "sha256": "52e556a1ab0336fade9edc7ee47eef856774aaaab7198c7ca497a75b5f1b7442",
+        "start": 1392
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1408.lean",
+        "sha256": "e912a1b3412fd6599a8b10ad2e11af893a61fc038995396ab416b07d11bb795e",
+        "start": 1408
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1424.lean",
+        "sha256": "0dffdfa96c0feda2968ca5752269db9360ddca466551aa80d32d47082ae744c2",
+        "start": 1424
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1440.lean",
+        "sha256": "b1f3d76b2a8494b599c518ba5ce966f848b80e59f499d0c709848da1a85835fe",
+        "start": 1440
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1456.lean",
+        "sha256": "6d3abde6514c6e52aa4a52ac692dd8235c6a07410e10ccd1dea2748e32ace331",
+        "start": 1456
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1472.lean",
+        "sha256": "546d4f6f1e569573b221372eada0379f60fc0a25705e53ea0a47c4b9c8e1ee14",
+        "start": 1472
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1488.lean",
+        "sha256": "283727af7bbed24c2b86f8e424e0cbc9822cc1b09c5d27f48d105b81f9284963",
+        "start": 1488
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1504.lean",
+        "sha256": "db4b2d249ce393e843db3bdbd435204134f3725f40a63875de84cd7dbec8d516",
+        "start": 1504
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1520.lean",
+        "sha256": "8c98f4b797a6440992eb46fd3f81d4d4f7ee10294cfc9db70d198377a28eadb8",
+        "start": 1520
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1536.lean",
+        "sha256": "bf698e0a9be80319aa94ca680d730905d4af9f1f6716354218938a71f7243a76",
+        "start": 1536
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1552.lean",
+        "sha256": "0e7c164acada9d76605a8f86f3d504e30f91f7e4dcc45795e4b87961bb0bcf81",
+        "start": 1552
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1568.lean",
+        "sha256": "17ea9ef9048ce51f5311b63d7c19d7b1aee9d7237bfce943dcf9d82023856a53",
+        "start": 1568
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1584.lean",
+        "sha256": "09513b9936dab92097e4b4a86bb2469530a34d3d0e6d5b302cb0f8d5508181c8",
+        "start": 1584
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1600.lean",
+        "sha256": "a3232ad98336c23593e70d1a93ab2ad66e8fd9951bc752f3fb3915e173dc5a2e",
+        "start": 1600
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1616.lean",
+        "sha256": "f165a99d368c5b54ea81c307145aa357fd5523b8bfe3f5edc7a9e8ddd7861382",
+        "start": 1616
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1632.lean",
+        "sha256": "440680409d886a492c5267acc0b4ba11f767b6a658e4a222d7e8fe9a7d6bc367",
+        "start": 1632
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1648.lean",
+        "sha256": "c99627d03ac24391d09557c851c995a8ed58326fd529a9838f567a59ee8d0f29",
+        "start": 1648
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1664.lean",
+        "sha256": "aed4bcfbc2b5a8c4e190ce76d414ce0ec27146875a9f30e1fb213cae10eeaff6",
+        "start": 1664
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1680.lean",
+        "sha256": "d77549f0de0a16de5d0b59b255dcb34270cab2d4e297fef73c27b71b3f75a9b2",
+        "start": 1680
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1696.lean",
+        "sha256": "da168d30ee6bc16a7344ad45c06ab6b91114b8ca45f2985a1a97ce69727e2bc3",
+        "start": 1696
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1712.lean",
+        "sha256": "442637cc9f1a0b35b1d4a03e60fd5dec3c20ddc738e8a4f2baaea9967e91cb4d",
+        "start": 1712
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1728.lean",
+        "sha256": "c513d4f125259f4bbf3461bce25c605cba04e6a901b95585ddb4318ab412080f",
+        "start": 1728
+      },
+      {
+        "count": 8,
+        "file": "RowChunk1744.lean",
+        "sha256": "9d2073024551d807554420db9a6b9c11c3bb1b41abd8f37883bc144bf06106c5",
+        "start": 1744
+      }
+    ],
+    "endpoint_sha256": "923d9432ed259e997dad23de1214b24512fb53fc4083d2bd8fe0d55c41018b09",
+    "generated_bytes": 1903769,
+    "initial_sha256": "e1c4cc331b3af8aeec02cfcbfa225aae1a87d23d565f2eebd719443189595f47",
+    "n": 1752,
+    "pivot_count": 1752,
+    "pivot_rows_sha256": "927fd16c2eb5cfe273d32a83da6aeb744ca754cf56bfc95da51703397e02bfcd",
+    "prime": 2,
+    "rows_replayed": 1752,
+    "schema": "wst-hodge-row-trace-lean/v1",
+    "scope": "All row replays checked in Python. Lean sources generated but not compiled; standalone soundness, complete kernel replay and geometric source binding outstanding.",
+    "terminal_sha256": "096efacdd4575742ce96e4e2cbe53bf4993db28ee2411bd2606dd5a4019466b0",
+    "trace_source_sha256": "124043c2ad1d414184f085426e65b1e81290324f8bbf0994591fc1ae0ad431ae"
+  },
+  "3": {
+    "assembly_sha256": "fbba38a8fb6fd3da26c6d5ced25b377a44b8b30e6ea47693386c2d75cd5274f9",
+    "chunks": [
+      {
+        "count": 16,
+        "file": "RowChunk0000.lean",
+        "sha256": "5f075b96bb1df28f8105878cb6ca0fda51e197ded64bf022604de8c9642249df",
+        "start": 0
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0016.lean",
+        "sha256": "a821d279fb9c5a9280d56f5af332d91f0d5f61357fbfad56b4ced160ea1cfc73",
+        "start": 16
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0032.lean",
+        "sha256": "e185cd8dba5d7f511921e11797730ce336b1d07d3eb0aa764388ebc2d251bc5c",
+        "start": 32
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0048.lean",
+        "sha256": "9fbc165080d89dad351083c449962372fd314b6e9d2f0a76c6e5476cede89ae6",
+        "start": 48
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0064.lean",
+        "sha256": "d6b98d9d810b5fee4fae56ff3cf84f0ce7fd4dc38c49fb6ce0bad2165fa18a8d",
+        "start": 64
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0080.lean",
+        "sha256": "14cda3f90c156e359a190eb97abe4d59bd2cad61c92f11a318b52192da9f500b",
+        "start": 80
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0096.lean",
+        "sha256": "7a6443080669612babdfbb9fe843b176e3d00bcd4337efd01cab33279004c9ee",
+        "start": 96
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0112.lean",
+        "sha256": "bebc4c9edb0d2e182ecf8a3ed661bbee2e90936fe40b095d1d1767d954675047",
+        "start": 112
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0128.lean",
+        "sha256": "5b946d8fb20a94d31ec509fec9bebe4bd2fdfc936b00a2ce14d38945e18a43bb",
+        "start": 128
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0144.lean",
+        "sha256": "e1e1dddf7ab2569c203e33b60bf0634ff27418ef44338697301a81a0ac32694b",
+        "start": 144
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0160.lean",
+        "sha256": "b1ac26223de8743df9444f06c1f76d2e29fc26d3ab28db8818fee85d73afe3ef",
+        "start": 160
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0176.lean",
+        "sha256": "7901deb7014713f73c944f0b232d5d7245a8253cf22f772ed49f466e6c916039",
+        "start": 176
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0192.lean",
+        "sha256": "b15438b2bb7ba5f9e2d30963601c9cf3d753bbaaa8d853e3b032cf621913d7fb",
+        "start": 192
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0208.lean",
+        "sha256": "7fddfdf36a025212b17c0a3f6f87e84557bde5ba65a51340fc5d350c9b46ca9e",
+        "start": 208
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0224.lean",
+        "sha256": "0d9801f3b8330cf781e402a45507f995c9184aa75d3bd12e73c47b4c2f344aca",
+        "start": 224
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0240.lean",
+        "sha256": "951c54826ad61cada80816e9e8c6ae7c38e81756c1202987688b0597af2d8eb9",
+        "start": 240
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0256.lean",
+        "sha256": "a60e53ca6686f99e7244555aa46a39cc973cf7786e16f4b00b4d1e3438c3b877",
+        "start": 256
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0272.lean",
+        "sha256": "ee2f790a6a074ec75f983217987cb96363685cba7421fde86e3348586c24dbe6",
+        "start": 272
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0288.lean",
+        "sha256": "950691ea5e6650d88063cf0f5e120eab14ac260c0af84124aedd663484c7e527",
+        "start": 288
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0304.lean",
+        "sha256": "96f870971d4044e6da82704747169d0aa31d7398cbb69d04b12b28715a45601f",
+        "start": 304
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0320.lean",
+        "sha256": "cb6f9d1445ddb89d2337e64a8c5e0565e9429a6fae518f251dc2a330c5fba256",
+        "start": 320
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0336.lean",
+        "sha256": "d13a1d4ac5612aa35652ae4816e05adf3cd93197c988777fc01c4dfa05cdb3e8",
+        "start": 336
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0352.lean",
+        "sha256": "03b634f793bfd10be0361f91ae15a7c0c5e6f847f1660d9de37f8c635417be6f",
+        "start": 352
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0368.lean",
+        "sha256": "913df0860c8642e9511d036b56bf6a1163c3cbf06e28ce1d23c59dd3133e5842",
+        "start": 368
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0384.lean",
+        "sha256": "56a1db37c26c95f07d3938cd5c53aad476862107e544da7f2846c88bc5ba42f5",
+        "start": 384
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0400.lean",
+        "sha256": "aec1fa73a6f6a4146765aca0f08f47dae6d2fefad446755aed463c4ef9037334",
+        "start": 400
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0416.lean",
+        "sha256": "ac5cc36f923e04bee2a60c481313e82b85794755a404434cf72e46a3a3b0c1d4",
+        "start": 416
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0432.lean",
+        "sha256": "718bf0be29d6f6d4fa38011ba82dee7f5acf8afae523948abae07c23b5ba13c5",
+        "start": 432
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0448.lean",
+        "sha256": "994d2f61074e4325546feecaec25c6b6fd8f9697f344701f9a04a48e3b05bdea",
+        "start": 448
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0464.lean",
+        "sha256": "9a6458ec4b95403b22f56f81de9acba0a64080de5c1175774f38e48e856301dd",
+        "start": 464
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0480.lean",
+        "sha256": "9cfe4df494ea342a4acff9670e94a129c593f01179c6dadb8a05769d8d083669",
+        "start": 480
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0496.lean",
+        "sha256": "7c4650a52d259485c32094127102bc2a4593c365b9c4d92f28a5ff138b40da0d",
+        "start": 496
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0512.lean",
+        "sha256": "83e2c9ffa951fbed33a1600799c4b9d043c4e597b8138188a3e4f074fd968f65",
+        "start": 512
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0528.lean",
+        "sha256": "ab49190272b70873201cdf162e7b52e977b43a3916ebbf20ec98d29e0dad0c77",
+        "start": 528
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0544.lean",
+        "sha256": "d1912e1e061e4f26eb53b917b98280f1695b09f684658a15f748310916320277",
+        "start": 544
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0560.lean",
+        "sha256": "a6c34a5858816dec3d92cde0850f9c863e4aab6c90e2bf0881b76c3371e8d8d9",
+        "start": 560
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0576.lean",
+        "sha256": "82975a8b2af941431ef296d69298f543321cebcf0e9a2a3843c2f0b492dffa5a",
+        "start": 576
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0592.lean",
+        "sha256": "1312045d8c35cc993bd92ae91df42e997e1268ea229ff33373045f0e74cee57e",
+        "start": 592
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0608.lean",
+        "sha256": "277c94375f2698faad5ca87a26159b22284af1986feea3f43171e54364a88139",
+        "start": 608
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0624.lean",
+        "sha256": "57cc1f9de0dd978ba8fbdc8f5d7bd73427893885ccd0456a910e42e30bbce9e9",
+        "start": 624
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0640.lean",
+        "sha256": "bf4ec71daef0b052082ef5d47402ebed6256200717118bcf1f9732da2ed537ee",
+        "start": 640
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0656.lean",
+        "sha256": "d9b3deeaaa4e30588a688060d6cf41293d60054e2ee03a64926a1137460aad77",
+        "start": 656
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0672.lean",
+        "sha256": "00f119041060baa5086178f289f71fa2b2220f827c4f7a347904fbc32f01eab5",
+        "start": 672
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0688.lean",
+        "sha256": "7db4ff797ea74e10f7664e9936cce8f34633dd2f3a476b4d0baf9a5be785b137",
+        "start": 688
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0704.lean",
+        "sha256": "f342e321e9de160b056eaffbc477571378ce4a323e0433d656398d73fb829790",
+        "start": 704
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0720.lean",
+        "sha256": "25a6e25e731a5ef15e9ab523b669c85a2b3dd0549da104a266f736ab879bca58",
+        "start": 720
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0736.lean",
+        "sha256": "db16c8309703d5cd42e5c549095b80b29126d9d564bcd1e93e6d4cf08a4fafd2",
+        "start": 736
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0752.lean",
+        "sha256": "718bf567f8c397ce22d5128d5df142077a8aff2bf4a6ebd71cee49d0b9ab58a3",
+        "start": 752
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0768.lean",
+        "sha256": "71f6e81b5d9c51352a2b111521faef7f6f229488bdcf1edb4be213e920d36c55",
+        "start": 768
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0784.lean",
+        "sha256": "70147be257c573d35722275ea3883901941db3a461e5329298f181de6c0d5293",
+        "start": 784
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0800.lean",
+        "sha256": "9e611833062620e9a71456699b6740cef89526adee81dafb873b0945db87c700",
+        "start": 800
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0816.lean",
+        "sha256": "eff0bb94fe8eadad6633a551ab852733d65285aece64186851961b65829e871f",
+        "start": 816
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0832.lean",
+        "sha256": "8b4f3a6a4a9b70a90bcc65b55726b92bbc37c4d76601e3631bd063b87168faac",
+        "start": 832
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0848.lean",
+        "sha256": "a073cfd88d8fd3b41d33651042d0999a95cce527eea9029ea78273a34fe737e7",
+        "start": 848
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0864.lean",
+        "sha256": "32de860e356af211b7ce9dfb7218d1ebf30dfa06f6d612e230d701fa4c8371da",
+        "start": 864
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0880.lean",
+        "sha256": "6aaad758c6816d6cef4213ba85c7e35770fb2c0cb53299683cecf98ac7af2f79",
+        "start": 880
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0896.lean",
+        "sha256": "dc1099299c2f0185d199689fde69d5a3283295e190d3221fdd5146b5f0ba5d16",
+        "start": 896
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0912.lean",
+        "sha256": "f033a47fd9ca1e98022affc08441fcf9c523f019e90a9f652b3db5b7f505ed33",
+        "start": 912
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0928.lean",
+        "sha256": "40e609b1a5b83e6351be2556d0d361a535930162c76f8c7f3a75e3043ca742ad",
+        "start": 928
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0944.lean",
+        "sha256": "39153426dcdc6d48387af3640c71c92a3c1abfa385b8de93b6e89bc986c98170",
+        "start": 944
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0960.lean",
+        "sha256": "e7d12d241bd25ddbe75d950387ea788aa6dfa9ca6ac5c249c321c9929a86ecb1",
+        "start": 960
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0976.lean",
+        "sha256": "27f8165c688cdbba01a1792c77b7bd7cbd8191e3667cf85209b2b75ab8e674f2",
+        "start": 976
+      },
+      {
+        "count": 16,
+        "file": "RowChunk0992.lean",
+        "sha256": "71dfab2bd50fbb960f999029ddcc3cb262f711e3eaacf7bd8a99dc650e06b187",
+        "start": 992
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1008.lean",
+        "sha256": "441ab8ae1c0c2a731dbd11975b6b5ac0b88318f35e5c53feacf7ee5407fe4903",
+        "start": 1008
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1024.lean",
+        "sha256": "20453ead96fb6cd57e883f5013ca6c4ea79c4bdbe73871c01b6f3dd198db520d",
+        "start": 1024
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1040.lean",
+        "sha256": "7ea9033e533b6b69fd8d00c693daa1d614829bfd901e2507ef6a390261810290",
+        "start": 1040
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1056.lean",
+        "sha256": "c00a91239692d423021edc7cf127f6c1f8a8ac2826e406c7be76b0c4138c92bf",
+        "start": 1056
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1072.lean",
+        "sha256": "c94613d5027a9a5f1a05ecd013cfc01a0ba7e600a3f644b1cac3586e537e5f34",
+        "start": 1072
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1088.lean",
+        "sha256": "852c67d722045b956033e758e87d1b1a49697e728babddb44c37fff7886d5b9a",
+        "start": 1088
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1104.lean",
+        "sha256": "bec14799ee7e613a962deff85e8e41fdfab7167b3f55b3dc258566cfa1fd297e",
+        "start": 1104
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1120.lean",
+        "sha256": "f7b130ad3528fac8c436e5079ce450b2cab041fbd76ea79c4c5739b68259c001",
+        "start": 1120
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1136.lean",
+        "sha256": "199f7f7351b558eab187c39d2908cd7c27ecc29f6deabd11cf23fb79422dbac1",
+        "start": 1136
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1152.lean",
+        "sha256": "69a71f91ad4cbce1bad95a921e5b32793ad144d095661147039536f3561146a2",
+        "start": 1152
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1168.lean",
+        "sha256": "ecd514df314bcf12db135c3f844c9d926ff0afb56bad076ac39d4c82b7eee057",
+        "start": 1168
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1184.lean",
+        "sha256": "63c6fafe4e5c3f02c1b15b8e432479a78effc678a07bb3fd3f34ac4fb783a235",
+        "start": 1184
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1200.lean",
+        "sha256": "c8fcf69e1eaebd4249c83107cf79bca29b72adacfe2d7839cb91069fd18549ac",
+        "start": 1200
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1216.lean",
+        "sha256": "58c78bd879144ddf2c308c7d40c204501faa912326deb8f55f2bde06a7c477e3",
+        "start": 1216
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1232.lean",
+        "sha256": "1b1f82cd45bd450176c5833ac1b8101aaedd9c396c23b1aa0831c7095641c83f",
+        "start": 1232
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1248.lean",
+        "sha256": "640cfef5c9af1c273f90b779a3ece80592874d1a8142dbab5417674c5f88de75",
+        "start": 1248
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1264.lean",
+        "sha256": "be7a63dc3a9f22df07dea328d38fc9069cd53cdb1d1448f0f69c00603a0cea56",
+        "start": 1264
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1280.lean",
+        "sha256": "5f5b8b0ce303b6582dbc70901e7a6109423d8a545a7d5c32dda8610f14e0dfcb",
+        "start": 1280
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1296.lean",
+        "sha256": "0d22567e6dea2e134808d2e095667db399a6eb8823dcf123fe399aafeb3dd04a",
+        "start": 1296
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1312.lean",
+        "sha256": "15da28580ef15cd9c5f215320578cac4a1034c96ccff5d5b36ba86175ea31c46",
+        "start": 1312
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1328.lean",
+        "sha256": "ad6d0a60c9a89df3592072b9fe89ef4444d46b0e75dca890b5f59e1d7e0c8fa9",
+        "start": 1328
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1344.lean",
+        "sha256": "7e70908987dd6f40e580c87c1e4ffd8f615d721f2ba36887c7511055e40607d0",
+        "start": 1344
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1360.lean",
+        "sha256": "8f8fca93ea47c83644d144522875386cb069659c01b79ac9c91f6ad24af9c93e",
+        "start": 1360
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1376.lean",
+        "sha256": "6a6beab2eefdadd804f1f3cf6d5c1305d6834c3a517ace219c1182152bf3a5bb",
+        "start": 1376
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1392.lean",
+        "sha256": "48f3ee007c4d3012d5914a63c465356cd0fee4cfa5512539b1381c94289a0528",
+        "start": 1392
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1408.lean",
+        "sha256": "afa3904658aeee7fd10653afa114b04b637a8b97a8b5e4fa5818d4c950793d05",
+        "start": 1408
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1424.lean",
+        "sha256": "768d9b603f9289850f809d2f319a2f9e57dd2e8eab922fedd4cd97989182db48",
+        "start": 1424
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1440.lean",
+        "sha256": "79eb39f26b8a8a761ea30a6adcceec9ff1679a27a8b774e5fd02b9fd4d181618",
+        "start": 1440
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1456.lean",
+        "sha256": "ae6f8748e3c262a7c1dfba9dfd48ae86edc33dd4119f4cb2d9fd81b456f54aeb",
+        "start": 1456
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1472.lean",
+        "sha256": "b5bfce6dbf3c841931c2f3a102f121d35538858dedff8ed6efd0c197b12c24d6",
+        "start": 1472
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1488.lean",
+        "sha256": "728cd499b7d5e9512e9074cdda4ab6f1f16d49174771d9372df9f121e975a7bd",
+        "start": 1488
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1504.lean",
+        "sha256": "3a79179461947d42076f95a5d957db2d974db91137d56358dca66bfac75a0ec0",
+        "start": 1504
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1520.lean",
+        "sha256": "7144a6eae7c06b8667260e102fc8cd13944419ad64c27ba5991695868b5972d7",
+        "start": 1520
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1536.lean",
+        "sha256": "e998d0aa944dd64ccdf3ec2013f832013e796e6d0679124d0fd0839c4e7229d1",
+        "start": 1536
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1552.lean",
+        "sha256": "ff4f9763bfec2dee0fbb5402de598140132ce988b54afaed0f384d4e2674072b",
+        "start": 1552
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1568.lean",
+        "sha256": "f746ac22b5ba73f79b4be85aade20f380735314fa36413cacea3a54211aeac24",
+        "start": 1568
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1584.lean",
+        "sha256": "7a3e08b3c3439ce320e7bc28d5a41a0c1805dc59cadeb04407f1b5a34a21c44d",
+        "start": 1584
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1600.lean",
+        "sha256": "c08137b91c5dd55bb82ef0a325aaeaf484c88a4562e16100d25c1bc4e0d8f28e",
+        "start": 1600
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1616.lean",
+        "sha256": "ebac24fb36c166ca5a17ced298a778749e85e693782f3f4785031c0330c23cf4",
+        "start": 1616
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1632.lean",
+        "sha256": "a25174fdbd560b3f26c871d32a8d4373951743fce65c41bd38507cfa29dea16c",
+        "start": 1632
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1648.lean",
+        "sha256": "40b4eea0c4aa143b5395a74649f2749b92d532c1bdd24687578e08aa52d6a21b",
+        "start": 1648
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1664.lean",
+        "sha256": "7cf15073f9de26b68253e5c3ee339e4e2208d45b6559a991364ebf10c67470d6",
+        "start": 1664
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1680.lean",
+        "sha256": "b3776f08313fe192b59a52da580a9be07ed387485701f085b3fc4f43f07d2d5c",
+        "start": 1680
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1696.lean",
+        "sha256": "8b4d4a0a66782bab17eaaf171b175010948ddcde677a354ab4712b2d52eacff5",
+        "start": 1696
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1712.lean",
+        "sha256": "214943a14a93dba86eafec2018e0b7ac7856e86ebdff41a2ab70b1d6c36da8ac",
+        "start": 1712
+      },
+      {
+        "count": 16,
+        "file": "RowChunk1728.lean",
+        "sha256": "e8f2aaa19a690cb33e7385228feac336f9d684e507e4773e4743b262dddaed8f",
+        "start": 1728
+      },
+      {
+        "count": 8,
+        "file": "RowChunk1744.lean",
+        "sha256": "2c75835fb47ab9a6987b965d55da850bab0d28c7c6ea74da2019eeb8c01af768",
+        "start": 1744
+      }
+    ],
+    "endpoint_sha256": "099999ea8dda4753565a77dbd0a40bf12df86ab3e35dceb7dd625ff8ad9bad98",
+    "generated_bytes": 3670499,
+    "initial_sha256": "b5f86c425a505273e32c5326b61121ba9e8dfdcb9bb3756791ea9bd83f67e8f1",
+    "n": 1752,
+    "pivot_count": 1752,
+    "pivot_rows_sha256": "ad68c1c5b7946c101539cbf4087db733deeb004149ff362ccac396928ad3a40d",
+    "prime": 3,
+    "rows_replayed": 1752,
+    "schema": "wst-hodge-row-trace-lean/v1",
+    "scope": "All row replays checked in Python. Lean sources generated but not compiled; standalone soundness, complete kernel replay and geometric source binding outstanding.",
+    "terminal_sha256": "096efacdd4575742ce96e4e2cbe53bf4993db28ee2411bd2606dd5a4019466b0",
+    "trace_source_sha256": "efe90f856d0e05ed6ea87f7c1b51d8709b1c411144525e2f77490c64973b418b"
+  },
+  "generator_sources": {
+    "lean/drafts/HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+    "lean/drafts/HodgePackedRowTrace.lean": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b",
+    "lean/drafts/HodgePackedRowTraceSoundness.lean": "b1def65b4be0af1a09f55924560a5c2c89f3ea43a482c65b33d080a1b7166872",
+    "src/export_row_trace_lean.py": "289e3c9da68e928c1e8676f0597f9a0b5ca55b625d74ed8e3b22f74f5e199077",
+    "src/rank_certificate_interpreter.py": "36096984bf5bfd285bf8674f6af27699c676c2114dfabb5e05efad0451557167"
+  }
+}
