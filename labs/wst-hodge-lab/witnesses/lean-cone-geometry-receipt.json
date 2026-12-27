@@ -1,0 +1,36 @@
+{
+  "axiom_audit": {
+    "axioms": {
+      "WST.Hodge.ConeGeometry.extend_from_nonzero_multiple": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.ConeGeometry.join_containment": [
+        "propext"
+      ],
+      "WST.Hodge.ConeGeometry.join_ideal_containment": [
+        "propext"
+      ],
+      "WST.Hodge.ConeGeometry.join_identity": [
+        "propext"
+      ]
+    },
+    "expected_count": 4,
+    "missing": [],
+    "passed": true,
+    "printed_count": 4,
+    "unexpected_axioms": []
+  },
+  "host": "tbi-production-4",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "qualified": true,
+  "returncode": 0,
+  "schema": "wst-hodge-lean-qualification/v1",
+  "scope": "universal ring and ideal containment and rational extension only; not projectivization, Chow-Betti, or Hodge theorem",
+  "seconds": 2.867,
+  "source": "HodgeConeGeometry.lean",
+  "source_sha256": "9f74a41a2e3b8b44fc907757c6c327ae224e462c78e637ef76a2f37921f5845a",
+  "stderr": "",
+  "stdout": "'WST.Hodge.ConeGeometry.join_identity' depends on axioms: [propext]\n'WST.Hodge.ConeGeometry.join_containment' depends on axioms: [propext]\n'WST.Hodge.ConeGeometry.join_ideal_containment' depends on axioms: [propext]\n'WST.Hodge.ConeGeometry.extend_from_nonzero_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

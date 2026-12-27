@@ -1,6 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Data.ZMod.Basic
-import Mathlib.Tactic
 
 /-! Modular nonvanishing bridge. The concrete large elimination is checked
 externally by the Python witness; the kernel candidate does not claim to

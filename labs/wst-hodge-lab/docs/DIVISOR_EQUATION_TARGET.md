@@ -135,9 +135,11 @@ divisors, integral Betti cycle classes, the Pham presentation and
 residue comparison, the Lefschetz (1,1) theorem, RR/Serre duality,
 proper pushforward/flat pullback for the cone and lattice spanning.
 Do not replace these with unrestricted axioms and call the result a
-formal Hodge theorem. A compilation/axiom receipt is required for the
-new Lean module; no local Lean compiler was available in the authoring
-workspace.
+formal Hodge theorem. The revised sparse arithmetic module has now compiled on Production-4
+with 29 audited declarations; cone geometry, the concrete quotient
+coordinate-ring morphism, and its affine Spec morphism are also qualified. See [LEAN_QUALIFICATION.md](LEAN_QUALIFICATION.md)
+for exact source-bound receipts and precise scope. The full geometric
+formalization remains outstanding.
 
 Replay:
 

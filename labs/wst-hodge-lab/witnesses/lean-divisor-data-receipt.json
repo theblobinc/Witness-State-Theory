@@ -1,0 +1,99 @@
+{
+  "axiom_audit": {
+    "axioms": {
+      "WST.Hodge.DivisorData.cone_norm": [],
+      "WST.Hodge.DivisorData.dPeriods_rel0": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.dPeriods_rel1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.dPeriods_rel2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.dPeriods_rel3": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.dPeriods_rel4": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.dPeriods_rel5": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.effective_disjunction": [],
+      "WST.Hodge.DivisorData.genus_numerics": [],
+      "WST.Hodge.DivisorData.rr_numerics": [],
+      "WST.Hodge.DivisorData.shiftBlock0_check": [],
+      "WST.Hodge.DivisorData.shiftBlock1_check": [],
+      "WST.Hodge.DivisorData.shiftBlock2_check": [],
+      "WST.Hodge.DivisorData.shiftBlock3_check": [],
+      "WST.Hodge.DivisorData.shiftBlock4_check": [],
+      "WST.Hodge.DivisorData.shiftBlock5_check": [],
+      "WST.Hodge.DivisorData.shiftedPeriods_rel0": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.shiftedPeriods_rel1": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.shiftedPeriods_rel2": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.shiftedPeriods_rel3": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.shiftedPeriods_rel4": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.shiftedPeriods_rel5": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WST.Hodge.DivisorData.shifted_degree": [],
+      "WST.Hodge.DivisorData.tripleBlock0_check": [],
+      "WST.Hodge.DivisorData.tripleBlock1_check": [],
+      "WST.Hodge.DivisorData.tripleBlock2_check": [],
+      "WST.Hodge.DivisorData.tripleBlock3_check": [],
+      "WST.Hodge.DivisorData.tripleBlock4_check": [],
+      "WST.Hodge.DivisorData.tripleBlock5_check": []
+    },
+    "expected_count": 29,
+    "missing": [],
+    "passed": true,
+    "printed_count": 29,
+    "unexpected_axioms": []
+  },
+  "host": "tbi-production-4",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "qualified": true,
+  "returncode": 0,
+  "schema": "wst-hodge-lean-qualification/v1",
+  "scope": "finite arithmetic shifts, triple relation and Pham annihilation for period vectors; dimension implication; no geometric integral comparison or RR formalization",
+  "seconds": 63.532,
+  "source": "HodgeDivisorData.lean",
+  "source_sha256": "7bcca46c34d1fd4cbafd7a45fcea90a359f98091e969ace100b55bd8df886558",
+  "stderr": "",
+  "stdout": "'WST.Hodge.DivisorData.shiftBlock0_check' does not depend on any axioms\n'WST.Hodge.DivisorData.tripleBlock0_check' does not depend on any axioms\n'WST.Hodge.DivisorData.dPeriods_rel0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftedPeriods_rel0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftBlock1_check' does not depend on any axioms\n'WST.Hodge.DivisorData.tripleBlock1_check' does not depend on any axioms\n'WST.Hodge.DivisorData.dPeriods_rel1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftedPeriods_rel1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftBlock2_check' does not depend on any axioms\n'WST.Hodge.DivisorData.tripleBlock2_check' does not depend on any axioms\n'WST.Hodge.DivisorData.dPeriods_rel2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftedPeriods_rel2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftBlock3_check' does not depend on any axioms\n'WST.Hodge.DivisorData.tripleBlock3_check' does not depend on any axioms\n'WST.Hodge.DivisorData.dPeriods_rel3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftedPeriods_rel3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftBlock4_check' does not depend on any axioms\n'WST.Hodge.DivisorData.tripleBlock4_check' does not depend on any axioms\n'WST.Hodge.DivisorData.dPeriods_rel4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftedPeriods_rel4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftBlock5_check' does not depend on any axioms\n'WST.Hodge.DivisorData.tripleBlock5_check' does not depend on any axioms\n'WST.Hodge.DivisorData.dPeriods_rel5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shiftedPeriods_rel5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DivisorData.shifted_degree' does not depend on any axioms\n'WST.Hodge.DivisorData.rr_numerics' does not depend on any axioms\n'WST.Hodge.DivisorData.genus_numerics' does not depend on any axioms\n'WST.Hodge.DivisorData.effective_disjunction' does not depend on any axioms\n'WST.Hodge.DivisorData.cone_norm' does not depend on any axioms\n"
+}

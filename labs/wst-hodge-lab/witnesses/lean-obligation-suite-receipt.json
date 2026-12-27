@@ -1,0 +1,225 @@
+{
+  "modules": {
+    "HodgeConeAffineScheme.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.ConeAffineScheme.affineJoin": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 1,
+        "missing": [],
+        "passed": true,
+        "printed_count": 1,
+        "unexpected_axioms": []
+      },
+      "dependency_sha256": {
+        "HodgeConeCoordinateRing.lean": "1da5137a7a8e5891ddfa6ef4954424dcbde0a8e2e60869d8d7c8895f639e50fd"
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "affine Spec morphism; not a global projective resolution or Chow/Betti correspondence",
+      "seconds": 3.527,
+      "source": "HodgeConeAffineScheme.lean",
+      "source_sha256": "45b2274ddf0a60a71fa21647c4354dc45e732d344f1d74a8aecc2eddcb1b3c20",
+      "stderr": "",
+      "stdout": "'WST.Hodge.ConeAffineScheme.affineJoin' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HodgeConeCoordinateRing.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.ConeCoordinateRing.eval_fermat": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ConeCoordinateRing.fermatIdeal_le_ker": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ConeCoordinateRing.joinCoordinateMap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ConeCoordinateRing.quotient_fermat_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 4,
+        "missing": [],
+        "passed": true,
+        "printed_count": 4,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "actual affine quotient-coordinate ring homomorphism; projective scheme and Chow-Betti still open",
+      "seconds": 3.387,
+      "source": "HodgeConeCoordinateRing.lean",
+      "source_sha256": "1da5137a7a8e5891ddfa6ef4954424dcbde0a8e2e60869d8d7c8895f639e50fd",
+      "stderr": "",
+      "stdout": "'WST.Hodge.ConeCoordinateRing.eval_fermat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ConeCoordinateRing.quotient_fermat_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ConeCoordinateRing.fermatIdeal_le_ker' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ConeCoordinateRing.joinCoordinateMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "HodgeConePairing.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.ConePairing.repeated_negative_pairing": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ConePairing.sextic_norm": []
+        },
+        "expected_count": 2,
+        "missing": [],
+        "passed": true,
+        "printed_count": 2,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "finite sum pairing multiplier only; geometric identification is separate",
+      "seconds": 2.487,
+      "source": "HodgeConePairing.lean",
+      "source_sha256": "17ebce2ee0ee9c4b3c7c2e758cd07b73ed122510f53373600e9533736bbe8c9b",
+      "stderr": "",
+      "stdout": "/tmp/wst-lean-affine-igiyemio/HodgeConePairing.lean:24:6: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/tmp/wst-lean-affine-igiyemio/HodgeConePairing.lean:24:10: warning: Unused tactic linter: `ring` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/tmp/wst-lean-affine-igiyemio/HodgeConePairing.lean:24:10: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'WST.Hodge.ConePairing.repeated_negative_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ConePairing.sextic_norm' does not depend on any axioms\n"
+    },
+    "HodgeModularRank.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.ModularRank.certificate_residues_nonzero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ModularRank.cube_relation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ModularRank.mu_relation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ModularRank.nonzero_det_of_map_nonzero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ModularRank.nonzero_det_of_matrix_reduction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.ModularRank.zeta_relation": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 6,
+        "missing": [],
+        "passed": true,
+        "printed_count": 6,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "only stated finite/arithmetic/algebraic results; not full geometric Hodge theorem",
+      "seconds": 7.447,
+      "source": "HodgeModularRank.lean",
+      "source_sha256": "0522043fe602a3f533b6d73081c7cfd7e44296cd2ddaec1353bf4c9e9356b967",
+      "stderr": "",
+      "stdout": "'WST.Hodge.ModularRank.nonzero_det_of_map_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ModularRank.nonzero_det_of_matrix_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ModularRank.mu_relation' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ModularRank.cube_relation' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ModularRank.zeta_relation' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ModularRank.certificate_residues_nonzero' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgeMonicTower.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.MonicTower.cubic_normalization": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.MonicTower.seed_ranks": [],
+          "WST.Hodge.MonicTower.stepBasis": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.MonicTower.step_free": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.MonicTower.step_monic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.MonicTower.step_nonzero_divisor": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 6,
+        "missing": [],
+        "passed": true,
+        "printed_count": 6,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "only stated finite/arithmetic/algebraic results; not full geometric Hodge theorem",
+      "seconds": 2.965,
+      "source": "HodgeMonicTower.lean",
+      "source_sha256": "cc1e2d30208f344169f0e03c34a05d8efbeb75c6af37c85d253ed4f2b31d3cf3",
+      "stderr": "",
+      "stdout": "'WST.Hodge.MonicTower.step_monic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.stepBasis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.step_free' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.step_nonzero_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.MonicTower.seed_ranks' does not depend on any axioms\n'WST.Hodge.MonicTower.cubic_normalization' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgeRationalFourier.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.RationalFourier.finite_orthogonality": [],
+          "WST.Hodge.RationalFourier.root_table_mul": [],
+          "WST.Hodge.RationalFourier.trace_rational": []
+        },
+        "expected_count": 3,
+        "missing": [],
+        "passed": true,
+        "printed_count": 3,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "only stated finite/arithmetic/algebraic results; not full geometric Hodge theorem",
+      "seconds": 2.079,
+      "source": "HodgeRationalFourier.lean",
+      "source_sha256": "b79e6a250776068ed994b128bb4398df26cb05f02f2b8357ab766f595889efc8",
+      "stderr": "",
+      "stdout": "'WST.Hodge.RationalFourier.root_table_mul' does not depend on any axioms\n'WST.Hodge.RationalFourier.trace_rational' does not depend on any axioms\n'WST.Hodge.RationalFourier.finite_orthogonality' does not depend on any axioms\n"
+    }
+  },
+  "schema": "wst-hodge-lean-obligation-suite/v1"
+}
