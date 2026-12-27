@@ -71,6 +71,34 @@ theorem tame_chow_surjective {C : Type*} [AddCommGroup C]
 
 variable {G Z D T : Type*} [Fintype G] [Fintype T]
 
+
+-- Coordinatewise divisibility lifts to divisibility in the saturated
+-- integral Hodge subgroup, with no appeal to an integral basis theorem.
+theorem coordinateLift_of_match (H : Submodule ℚ (Option G → ℚ))
+    (w : Z → IntegralHodge H) (p : ℤ) (hp : p ≠ 0)
+    (cover : ∀ a : IntegralHodge H, ∃ c : FreeAbelianGroup Z,
+      ∀ j : Option G, ∃ k : ℤ, a.val j - (cycleClass H w c).val j = p*k) :
+    LiftsMod (cycleClass H w).range p := by
+  classical
+  intro a
+  obtain ⟨c,hc⟩ := cover a
+  let z : Option G → ℤ := fun j => Classical.choose (hc j)
+  have hz : p • z = a.val - (cycleClass H w c).val := by
+    funext j
+    change p * z j = a.val j - (cycleClass H w c).val j
+    exact (Classical.choose_spec (hc j)).symm
+  have hmem : p • z ∈ IntegralHodge H := by
+    rw [hz]
+    exact (IntegralHodge H).sub_mem a.property (cycleClass H w c).property
+  let b : IntegralHodge H := ⟨z, integralHodge_saturated H z p hp hmem⟩
+  refine ⟨b,c,?_⟩
+  apply Subtype.ext
+  funext j
+  change (cycleClass H w c).val j = a.val j - p * z j
+  have hj := congrFun hz j
+  change p * z j = a.val j - (cycleClass H w c).val j at hj
+  omega
+
 -- The same qualified Fourier annihilator and Chow quotient are reused.
 -- The two square-minor premises are replaced by modular lifting (the
 -- actual rank/dimension/source-binding argument must establish these).
@@ -99,5 +127,6 @@ theorem tameCoordinateChowSurjective
 #print axioms close_from_lifts
 #print axioms sextic_close_from_lifts
 #print axioms tame_chow_surjective
+#print axioms coordinateLift_of_match
 #print axioms tameCoordinateChowSurjective
 end WST.Hodge.TameLiftEndpoint
