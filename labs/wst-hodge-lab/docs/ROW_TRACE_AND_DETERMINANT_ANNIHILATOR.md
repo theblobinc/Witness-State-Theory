@@ -42,7 +42,7 @@ Reproduction (from lab root; use separate output directories):
 
 Compile HodgePackedAtom and HodgePackedRowTrace first, then RowTraceData,
 RowChunk*, RowTraceAssembly, and the determinant endpoint with
-HodgePackedSoundness and HodgePackedRowTraceSoundness. Each prime needs a
+HodgePackedAtomSoundness and HodgePackedRowTraceSoundness. Each prime needs a
 separate Lean search path. Record actual source/dependency hashes, toolchain,
 exit codes and declaration audits. Literal definitions and kernel proofs,
 not witness hashes, must bind the matrix to the theorem. The generated
@@ -57,7 +57,7 @@ checker returned rc=1 in 0.574 seconds: an unavailable Option.some_bind
 lemma and kernel decide reduction stuck at Array.anyM.loop even on toy
 matrices. The old source is unchanged; the new lightweight atom and
 list-based row checker are separate drafts. A new remote qualification
-was requested, but receipt readback timed out. No new module is counted.
+was requested, but receipt readback timed out. At the time of the initial attempt no new module was counted; the subsequent receipts below supersede that status.
 
 ## A shorter arithmetic endpoint
 
@@ -104,3 +104,20 @@ Only after the assembly and determinant endpoints qualify, bind the
 decoded minors to actual cycle evaluations and instantiate the arithmetic
 lemma with the geometric Betti/Chow data. Global scheme gluing and actual
 cycle correspondence remain separate open obligations.
+
+## Qualified checker, real-width pilots and dependency correction
+
+The delayed Lean 4.35.0 receipt returned successful exits for the separate Init-only atom and list checker. Both subsequent pilot modules also passed: four actual rows (0,7,8,1751) at full width 1752 through the first eight actual pivots of each prime, rc0 in 2.789s and 1.045s respectively. The qualified sources are now in lean/. Regenerate via `emit_pilot(matrix,prime,out)` from the exporter; both pilot hashes reproduce exactly. See the [receipt](../witnesses/lean-packed-list-qualification.json). These are partial traces, not full determinant proofs.
+
+New HodgePackedAtomSoundness isolates pointwise field semantics from old Array replay. HodgePackedRowTraceSoundness imports only the atom semantics and lightweight list trace, proves the unit-row endpoint directly and does not import the obsolete replay checker. The general proof remains unqualified.
+
+The exported matrix R has cycle rows and evaluation columns: the map e B is Rᵀ, not R. Since det Rᵀ=det R, both the earlier proof and the new `det_annihilates_cycle_rows` use the same determinant. For a mod-3 residue of 2, use 2 det R, with 2(2−3t)=1−3(2t−1). The new quotient endpoint applies this to the image of the cycle-class map and descends along the rational-equivalence subgroup. It does not define geometric Chow or Betti groups.
+
+For the bounded kernel run after regenerating each prime directory:
+
+```sh
+python src/qualify_row_trace.py --lean /path/to/lean --generated /tmp/row2 --prime 2 --work /tmp/row2-qualified --jobs 2 --limit 1
+# Omit --limit to run all chunks; supply --mathlib-project /existing/project for semantic and determinant endpoints.
+```
+
+Use a new work directory per invocation. The runner validates the published manifest, pins sources, writes per-module checkpoint receipts, and reports a full minor qualified only after all chunks, assembly and semantic determinant endpoint pass. A partial run is intentionally not a full successful exit. The prior 56-block alternative is retained.

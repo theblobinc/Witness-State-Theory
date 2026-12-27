@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.LinearAlgebra.Matrix.Adjugate
+import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+import Mathlib.Tactic.Ring
+import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-! Alternative arithmetic endpoint: a rational basis of actual cycle
 classes and a square integer evaluation minor supply a determinant
@@ -86,6 +89,17 @@ theorem det_annihilates (L : AddSubgroup A)
     simp
   rwa [eq] at hc
 
+-- The exported minor has rows labeled by cycles and columns by
+-- evaluation generators. The evaluation map e∘B is therefore the
+-- transpose of the exported minor. The determinant is unchanged.
+theorem det_annihilates_cycle_rows (L : AddSubgroup A)
+    (M : Matrix I I ℤ) (B : (I → ℤ) →+ A) (e : A →+ (I → ℤ))
+    (he : Function.Injective e) (hB : ∀ c, B c ∈ L)
+    (matrix : ∀ c, e (B c) = M.transpose.mulVec c) :
+    Annihilates L M.det := by
+  have h := det_annihilates L M.transpose B e he hB matrix
+  rwa [Matrix.det_transpose] at h
+
 -- Surjectivity on the selected rational evaluation coordinates follows
 -- explicitly from the adjugate; no arbitrary reduction-space rank input.
 theorem rational_projection_surjective {V : Type*}
@@ -134,10 +148,42 @@ theorem sextic_close (L : AddSubgroup A) (D2 D3 t2 t3 : ℤ)
   apply eliminate_bad_primes L 10 9 D2 D3 t2 t3 h2 h3 c2 c3
   exact kill
 
+-- Nonzero mod 3 is sufficient: if det ≡ 2, twice the determinant
+-- is ≡ 1. No extra determinant evaluation is needed.
+theorem sextic_close_nonzero_residue (L : AddSubgroup A) (D2 D3 t2 t3 : ℤ)
+    (h2 : Annihilates L D2) (h3 : Annihilates L D3)
+    (c2 : D2 = 1-2*t2) (c3 : D3 = 1-3*t3 ∨ D3 = 2-3*t3)
+    (kill : Annihilates L 20155392) : L = ⊤ := by
+  rcases c3 with c3 | c3
+  · exact sextic_close L D2 D3 t2 t3 h2 h3 c2 c3 kill
+  · apply sextic_close L D2 (2*D3) t2 (2*t3-1) h2 (annihilator_mul L D3 2 h3) c2
+    · rw [c3]
+      ring
+    · exact kill
+
+-- The short endpoint now reaches the quotient cycle-class map itself.
+-- C and R must still be instantiated by actual algebraic cycles and
+-- rational equivalence, and cl by the integral Betti class map.
+theorem determinant_chow_surjective {C : Type*} [AddCommGroup C]
+    (R : AddSubgroup C) (cl : C →+ A) (relations : R ≤ cl.ker)
+    (D2 D3 t2 t3 : ℤ)
+    (h2 : Annihilates cl.range D2) (h3 : Annihilates cl.range D3)
+    (c2 : D2 = 1-2*t2) (c3 : D3 = 1-3*t3 ∨ D3 = 2-3*t3)
+    (kill : Annihilates cl.range 20155392) :
+    Function.Surjective (QuotientAddGroup.lift R cl relations) := by
+  have hr := sextic_close_nonzero_residue cl.range D2 D3 t2 t3 h2 h3 c2 c3 kill
+  intro x
+  have hx : x ∈ cl.range := by rw [hr]; exact AddSubgroup.mem_top x
+  obtain ⟨c,hc⟩ := hx
+  exact ⟨QuotientAddGroup.mk c, hc⟩
+
+#print axioms determinant_chow_surjective
+#print axioms sextic_close_nonzero_residue
 #print axioms annihilator_mul
 #print axioms geometric_annihilator
 #print axioms eliminate_bad_primes
 #print axioms det_annihilates
+#print axioms det_annihilates_cycle_rows
 #print axioms rational_projection_surjective
 #print axioms integral_projection_injective
 #print axioms rational_projection_injective

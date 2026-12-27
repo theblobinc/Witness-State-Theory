@@ -24,7 +24,7 @@ For the packed replay, it suffices to show each valid pivot preserves the kernel
 
 ## Qualification discipline
 
-Use source-bound Lean receipts for each module and dependency, pinned Lean/Mathlib version, exact source hash, successful exit and per-declaration axiom audit. Report the historical native-decision dependency separately. Keep unqualified drafts out of totals. Current reported recent-batch totals: 15 modules, 141 declarations, 29 axiom-free. Full block/kernel qualification is outstanding.
+Use source-bound Lean receipts for each module and dependency, pinned Lean/Mathlib version, exact source hash, successful exit and per-declaration axiom audit. Report the historical native-decision dependency separately. Keep unqualified drafts out of totals. Current reported recent-batch totals: 19 modules, 157 declarations, 30 axiom-free. Full block/kernel qualification is outstanding.
 
 Independent mathematical review and literature attribution remain useful checks, not substitutes for this formal implementation. The current priority is the formal proof chain rather than additional sextic computational spanning evidence. See [proof obligations](proof-obligations.md), [Lean qualification](LEAN_QUALIFICATION.md) and [STATE.md](../STATE.md).
 
@@ -38,4 +38,8 @@ The new [linear-plane vertical slice](LINEAR_PLANE_VERTICAL_SLICE.md) supplies a
 
 ## Follow-up — compact row-local replay and alternative arithmetic closure
 
-The [row-trace package](ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) independently replays both full minors with a shared normalized pivot schedule (3504 row checks). It supplies literal ordered row inputs, 220 chunk checks, assembly and determinant endpoints. The old array checker has an observed kernel reduction diagnostic; the new list checker and semantic bridge remain unqualified. The adjugate of each actual cycle evaluation minor supplies a determinant annihilator, provided the selected evaluations inject into the n-dimensional rational Hodge space. Combining the two bad-prime determinant annihilators and the Fourier annihilator gives a shorter conditional endpoint without reduction-kernel lifting. This does not close any geometric comparison or qualification gate.
+The [row-trace package](ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) independently replays both full minors with a shared normalized pivot schedule (3504 row checks). It supplies literal ordered row inputs, 220 chunk checks, assembly and determinant endpoints. The old array checker has an observed kernel reduction diagnostic; the new list checker and the real-width prefixes are qualified, but the semantic bridge remains unqualified. The adjugate of each actual cycle evaluation minor supplies a determinant annihilator, provided the selected evaluations inject into the n-dimensional rational Hodge space. Combining the two bad-prime determinant annihilators and the Fourier annihilator gives a shorter conditional endpoint without reduction-kernel lifting. This does not close any geometric comparison or full-minor qualification gate.
+
+## Follow-up — concrete list checker qualification
+
+The source-bound Production-4 receipt qualifies the packed atom, list checker and real-width prefix pilots (four selected rows / first eight actual pivots per prime). 16 new audited declarations, 19 modules/157 declarations total. The general list semantic proof no longer imports the old array replay. The determinant closure now handles either nonzero mod-3 residue and the cycle-row transpose, and explicitly reaches an abstract quotient cycle-class map. No geometric comparison has been discharged; all full 220 row chunks, assembly and semantic endpoints remain unqualified.

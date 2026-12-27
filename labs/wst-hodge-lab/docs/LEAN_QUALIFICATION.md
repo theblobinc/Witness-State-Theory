@@ -217,3 +217,18 @@ This counts 15 exact sources and excludes the historical native-decision RankDat
 ## Follow-up — compact list replay qualification (2026-12-27)
 
 The existing HodgeCertificateInterpreter 90-second qualification terminated with rc=124 (90.983 seconds). An experimental Init-only version of the old whole-array checker terminated with rc=1 (0.574 seconds), with an unavailable Option.some_bind lemma and kernel reduction stuck at Array.anyM.loop even on toy cases. The old source has not been changed. New Atom, RowTrace, RowTraceSoundness and DeterminantAnnihilator sources are drafts; the new remote receipt readback timed out. Neither 220 generated row chunks nor their assemblies are qualified. The recent-batch counts remain 15/141/29 (112 standard-only), historical RankData separate. See [compact replay](ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md).
+
+## Source-bound list checker and real-width pilot qualification (2026-12-27)
+
+The delayed receipt from Production-4 has been recovered. Lean 4.35.0 compiled the exact HodgePackedAtom and HodgePackedRowTrace sources (rc=0, 0.453s and 0.467s), and then both full-width prefix pilot modules (rc=0, 2.789s and 1.045s). Each pilot checks rows 0,7,8,1751 of the actual 1752-square minor through pivots 0–7, using decide. All sources and both regenerated pilot files match the recorded hashes. Exponent-threshold warnings on the 1752-bit literals are recorded in the receipt and did not prevent kernel checks. The source-bound [receipt](../witnesses/lean-packed-list-qualification.json) and regenerated inventory now give:
+
+| Category | Declarations |
+|---|---:|
+| Axiom-free | 30 |
+| Standard axioms only | 127 |
+| native_decide | 0 |
+| sorryAx | 0 |
+| Other nonstandard | 0 |
+| Total (19 modules) | 157 |
+
+Earlier counts above are historical. The four exact sources have been promoted to lean/. General soundness, determinant and full 220-chunk replay still need qualification; use the isolated bounded runner `src/qualify_row_trace.py`. The actual geometric inputs remain open.

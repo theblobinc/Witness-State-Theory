@@ -1,13 +1,15 @@
-import HodgePackedSoundness
+import HodgePackedAtomSoundness
 import HodgePackedRowTrace
+import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.Tactic
 
 /-! Semantic proof for the compact row-local trace, using the single-row
-bit semantics of HodgePackedSoundness. In contrast to trusting a pivot
+bit semantics of HodgePackedAtomSoundness. In contrast to trusting a pivot
 schedule, successful row checks prove the pivot's own normalization.
 The supplied rows all undergo the same reversible operations. -/
 namespace WST.Hodge.PackedRowTraceSoundness
-open WST.Hodge.PackedReplay WST.Hodge.PackedRowTrace
-open WST.Hodge.PackedSoundness
+open WST.Hodge.PackedAtom WST.Hodge.PackedRowTrace
+open WST.Hodge.PackedAtomSoundness
 
 abbrev RowFamily (n : Nat) := Fin n → Row n
 
@@ -127,12 +129,17 @@ theorem rows_zero_kernel {n p : Nat} (hp : p=2 ∨ p=3) (trace : Trace n)
     simp only [rowCheck,Bool.and_eq_true,beq_iff_eq] at hi
     exact hi.2
   obtain ⟨_,hs⟩ := trace_sound hp trace a unitRow ha ht
+  have entry (i j : Fin n) : rowValue p (unitRow i) j = if i = j then 1 else 0 := by
+    simp [unitRow,rowValue,coeff,i.isLt,j.isLt,Nat.testBit_two_pow,Fin.ext_iff,eq_comm]
   have hu : FamilySolves (p:=p) (unitRow (n:=n)) x ↔ x=0 := by
-    have he (i : Fin n) : (identity n)[i.val]! = unitRow i := by
-      simp [identity,unitRow,Array.getElem!_pos,i.isLt]
-    have hi : FamilySolves (p:=p) (unitRow (n:=n)) x ↔ Solves (identity n) x := by
-      simp only [FamilySolves,Solves,he]
-    exact hi.trans (identity_solves x)
+    unfold FamilySolves dot
+    simp_rw [entry]
+    constructor
+    · intro h
+      funext i
+      simpa [ite_mul] using h i
+    · intro h
+      simp [h]
   exact (hs x).symm.trans hu
 
 theorem rows_det_ne_zero {n p : Nat} [Fact p.Prime] (hp : p=2 ∨ p=3)

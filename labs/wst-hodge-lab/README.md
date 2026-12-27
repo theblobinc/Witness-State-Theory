@@ -15,7 +15,7 @@ The rational Hodge conjecture for the Fermat sextic fourfold is a known special 
 | Modular spanning | Exact full rank 1,752 at both primes 2 and 3 |
 | Constructive Fourier multiplier | 2,592 = 2^5 · 3^4, minimal for the coefficient ideals from the 125 selected representatives |
 | Explicit annihilator | 20,155,392 = 2^10 · 3^9, not asserted globally minimal |
-| Lean qualification | 15 modules / 141 audited declarations: 29 axiom-free, 112 standard-only, zero native_decide/sorryAx/nonstandard (recent batches) |
+| Lean qualification | 19 modules / 157 audited declarations: 30 axiom-free, 127 standard-only, zero native_decide/sorryAx/nonstandard (recent batches) |
 | Linear-plane vertical slice | 125 primitive independent classes from one orbit; 1,001 from all matchings by actual intersection theory (classical, no residue periods) |
 | Large kernel replay | 56 blocks prepared (28 per prime); pivot-to-determinant soundness draft written, compilation and input binding outstanding |
 | Full geometric Lean theorem | Conditional assembly draft; not qualified |
@@ -43,7 +43,7 @@ The [linear-plane vertical slice](docs/LINEAR_PLANE_VERTICAL_SLICE.md) proves a 
 
 - **Classical result:** the sextic integral spanning argument is a proof candidate conditional on the cited Pham/Betti and residue comparisons and the identification of genuine algebraic cycles. It is not a proof from Lean foundations.
 - **Formal result:** the endpoint involves genuine Chow groups, integral Betti cohomology and the cycle-class map, not arbitrary vector spaces satisfying supplied assumptions. The scheme gluing, cycle purity/multiplicities, residue correspondence, and packed kernel replay need formal integration.
-- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 15 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
+- **Evidence:** exact computation, classical cited inputs, unqualified drafts, and source-bound Lean kernel receipts are distinct. The [public axiom inventory](witnesses/lean-axiom-inventory.json) recomputes the recent-batch category counts from 19 source-bound module receipts. The historical `HodgeRankData` use of `native_decide` is separately disclosed; it is not counted as an axiom-free kernel certificate. See [Lean qualification](docs/LEAN_QUALIFICATION.md).
 - **Analytic QCR:** special-function certificates do not establish algebraicity without a proved comparison to cycle classes.
 
 ## Layout and reproduction
@@ -75,4 +75,8 @@ For the current integral method and blockwise Lean replay, follow [PRINCIPAL_IDE
 
 ### Compact row-local replay alternative
 
-[Row-local certificates and determinant annihilators](docs/ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) records an exact alternative replay of both full minors (3,504/3,504 rows; about 27.7× smaller generated source). A determinant/adjugate closure avoids constructing reduction kernels, conditional on genuine cycle evaluations, rational Hodge dimension and the Fourier annihilator. All new Lean modules, soundness and full replay remain unqualified; the prior 56-block path is preserved.
+[Row-local certificates and determinant annihilators](docs/ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) records an exact alternative replay of both full minors (3,504/3,504 rows; about 27.7× smaller generated source). A determinant/adjugate closure avoids constructing reduction kernels, conditional on genuine cycle evaluations, rational Hodge dimension and the Fourier annihilator. The atom, list checker and real-width pilots are qualified; general soundness and full replay remain unqualified; the prior 56-block path is preserved.
+
+### Current row-local qualification
+
+The [source-bound list qualification receipt](witnesses/lean-packed-list-qualification.json) records two qualified Init-only checker modules plus two real-width pilot modules: 16 new audited declarations (8 toys and 8 real-row prefix checks). Both primes pass the first eight actual pivots on four selected 1752-wide rows each. This is not full minor verification. The general semantic soundness and determinant/Chow assembly remain drafts; the old array checker dependency has been removed from the new path. Use `src/qualify_row_trace.py` for isolated bounded chunk qualification.

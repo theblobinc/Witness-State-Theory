@@ -6,7 +6,7 @@ import json
 STANDARD={"Classical.choice","Quot.sound","propext"}
 def run(root):
     root=Path(root); w=root/"witnesses"
-    receipt_names=["lean-divisor-data-receipt.json","lean-cone-geometry-receipt.json","lean-obligation-suite-receipt.json"]
+    receipt_names=["lean-divisor-data-receipt.json","lean-cone-geometry-receipt.json","lean-obligation-suite-receipt.json","lean-packed-list-qualification.json"]
     modules={};sources={};total=Counter()
     for name in receipt_names:
         raw=(w/name).read_bytes();x=json.loads(raw);sources[name]=sha256(raw).hexdigest()

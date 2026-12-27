@@ -22,3 +22,19 @@ class DeterminantAnnihilator(unittest.TestCase):
             q=3*t3
             self.assertEqual((1-q)*sum(q**k for k in range(b)),1-q**b)
             self.assertEqual(1-q**b+t3**b*3**b,1)
+
+    def test_second_nonzero_residue(self):
+        for t in range(-10,11):
+            self.assertEqual(2*(2-3*t),1-3*(2*t-1))
+
+    def test_cycle_rows_transpose(self):
+        import sympy as sp
+        # A nonsymmetric cycle-row evaluation matrix; cycle coefficients
+        # must be multiplied by its transpose.
+        R=sp.Matrix([[1,2],[3,5]])
+        c=sp.Matrix([7,11])
+        e=sp.Matrix([7+33,14+55])
+        self.assertEqual(R.T*c,e)
+        self.assertNotEqual(R*c,e)
+        self.assertEqual(R.T.det(),R.det())
+        self.assertEqual(R.T*(R.T.adjugate()*e),R.det()*e)

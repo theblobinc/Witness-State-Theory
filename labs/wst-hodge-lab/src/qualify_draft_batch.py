@@ -22,6 +22,11 @@ PLAN={
     "HodgeOverlapCoordinateRing":(),
     "HodgeFourierAnnihilator":(),
     "HodgeFourierNormData":(),
+    "HodgePackedAtomSoundness":("HodgePackedAtom",),
+    "HodgePackedRowTraceSoundness":("HodgePackedAtom","HodgePackedRowTrace","HodgePackedAtomSoundness"),
+    "HodgeDeterminantAnnihilator":(),
+    "HodgePackedRowPilot2":("HodgePackedAtom","HodgePackedRowTrace"),
+    "HodgePackedRowPilot3":("HodgePackedAtom","HodgePackedRowTrace"),
 }
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def batch(lab,lean,mathlib_project,timeout,names=None):
@@ -30,8 +35,8 @@ def batch(lab,lean,mathlib_project,timeout,names=None):
     results={}
     for name in chosen:
         if name not in PLAN:raise ValueError("unknown module "+name)
-        p=lab/"lean"/"drafts"/(name+".lean")
-        deps=[lab/"lean"/"drafts"/(d+".lean") for d in PLAN[name]]
+        p=lab/"lean"/(name+".lean") if (lab/"lean"/(name+".lean")).is_file() else lab/"lean"/"drafts"/(name+".lean")
+        deps=[lab/"lean"/(d+".lean") if (lab/"lean"/(d+".lean")).is_file() else lab/"lean"/"drafts"/(d+".lean") for d in PLAN[name]]
         try:
             # run() independently compiles named dependencies in a temporary
             # directory, pins exact hashes, audits axioms and rejects sorry.

@@ -43,6 +43,20 @@ def row_replay(row,i,trace,p,n,require_identity=True):
 
 def rowlit(r):return f"({r[0]}, {r[1]})"
 
+def emit_pilot(matrix,p,out):
+    """Exact reproducible source of the eight-pivot real-width pilot."""
+    r,t=schedule(matrix,p);n=len(r)
+    if n!=1752:raise ValueError("sextic pilot size")
+    t=t[:8]
+    code='import HodgePackedRowTrace\nopen WST.Hodge.PackedAtom WST.Hodge.PackedRowTrace\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nnamespace RowPilot'+str(p)+'\n'
+    code+='def pivots : Trace 1752 := [\n'+',\n'.join(f'({j}, {rowlit(pr)})' for j,pr in t)+']\n'
+    for i in (0,7,8,1751):
+        result=row_replay(r[i],i,t,p,n,require_identity=False)
+        code+=f'theorem row{i} : runRow {p} ({i} : Fin 1752) pivots {rowlit(r[i])} = some {rowlit(result)} := by decide\n#print axioms row{i}\n'
+    code+='end RowPilot'+str(p)+'\n'
+    Path(out).write_text(code)
+    return sha256(code.encode()).hexdigest()
+
 def emit(matrix,p,out,chunk=16):
     if chunk<=0:raise ValueError("chunk")
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
@@ -89,7 +103,7 @@ end RowTraceAssembly
     endpoint=out/"RowTraceDeterminant.lean"
     endpoint.write_text(f"""import RowTraceAssembly
 import HodgePackedRowTraceSoundness
-open WST.Hodge.PackedRowTraceSoundness WST.Hodge.PackedSoundness
+open WST.Hodge.PackedRowTraceSoundness WST.Hodge.PackedAtomSoundness
 namespace RowTraceDeterminant
 theorem det_ne_zero :
     (Matrix.of (fun i j : Fin {n} => rowValue {p} (familyFromRows RowTraceAssembly.rows i) j)).det ≠ 0 := by

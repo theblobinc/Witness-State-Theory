@@ -1,0 +1,176 @@
+{
+  "modules": {
+    "HodgePackedAtom.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedAtom.toy_add2": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedAtom.toy_add3": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedAtom.toy_scale3": []
+        },
+        "expected_count": 3,
+        "missing": [],
+        "passed": true,
+        "printed_count": 3,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "receipt_read_execution_id": "c406c72e6abc4bfc81aa0f63ff60a8c8",
+      "remote_compile_root": "/tmp/wst-hodge-atom-row-q37hahvd",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "seconds": 0.453,
+      "source": "HodgePackedAtom.lean",
+      "source_receipt": "/tmp/wst-hodge-rowtrace-atom-20261227-qual.json",
+      "source_sha256": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+      "stderr": "",
+      "stdout": "'WST.Hodge.PackedAtom.toy_add2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedAtom.toy_add3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedAtom.toy_scale3' does not depend on any axioms\n\n"
+    },
+    "HodgePackedRowPilot2.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "RowPilot2.row0": [
+            "Quot.sound",
+            "propext"
+          ],
+          "RowPilot2.row1751": [
+            "Quot.sound",
+            "propext"
+          ],
+          "RowPilot2.row7": [
+            "Quot.sound",
+            "propext"
+          ],
+          "RowPilot2.row8": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 4,
+        "missing": [],
+        "passed": true,
+        "printed_count": 4,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+        "HodgePackedRowTrace.lean": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b"
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "receipt_read_execution_id": "9201eb7bfe64447da7c54f725c631166",
+      "remote_compile_root": "/tmp/wst-hodge-row-pilot-aisb0w3y",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "Four specified full-width rows, first eight pivots only; not full minor rank.",
+      "seconds": 2.789,
+      "source": "HodgePackedRowPilot2.lean",
+      "source_receipt": "/tmp/wst-hodge-row-pilot-20261227.json",
+      "source_sha256": "50a02b2eaa929d2e2fe59a108a86f2e979c49251396ba341e0419762b37d2111",
+      "stderr": "",
+      "stdout": "/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot2.lean:15:1123: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot2.row0' depends on axioms: [propext, Quot.sound]\n/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot2.lean:17:1123: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot2.row7' depends on axioms: [propext, Quot.sound]\n/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot2.lean:19:1125: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot2.row8' depends on axioms: [propext, Quot.sound]\n/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot2.lean:21:1133: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot2.row1751' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgePackedRowPilot3.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "RowPilot3.row0": [
+            "Quot.sound",
+            "propext"
+          ],
+          "RowPilot3.row1751": [
+            "Quot.sound",
+            "propext"
+          ],
+          "RowPilot3.row7": [
+            "Quot.sound",
+            "propext"
+          ],
+          "RowPilot3.row8": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 4,
+        "missing": [],
+        "passed": true,
+        "printed_count": 4,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+        "HodgePackedRowTrace.lean": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b"
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "receipt_read_execution_id": "9201eb7bfe64447da7c54f725c631166",
+      "remote_compile_root": "/tmp/wst-hodge-row-pilot-aisb0w3y",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "Four specified full-width rows, first eight pivots only; not full minor rank.",
+      "seconds": 1.045,
+      "source": "HodgePackedRowPilot3.lean",
+      "source_receipt": "/tmp/wst-hodge-row-pilot-20261227.json",
+      "source_sha256": "b6bfa59fc022486a642bfbf1afb5714203189181f0d6b6fe745fdf20cc09f2fb",
+      "stderr": "",
+      "stdout": "/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot3.lean:15:2173: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot3.row0' depends on axioms: [propext, Quot.sound]\n/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot3.lean:17:2173: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot3.row7' depends on axioms: [propext, Quot.sound]\n/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot3.lean:19:2177: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot3.row8' depends on axioms: [propext, Quot.sound]\n/tmp/wst-hodge-row-pilot-aisb0w3y/HodgePackedRowPilot3.lean:21:1133: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'RowPilot3.row1751' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgePackedRowTrace.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedRowTrace.toy2_row0": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedRowTrace.toy2_row1": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedRowTrace.toy3_reject_tampered_pivot": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedRowTrace.toy3_row0": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PackedRowTrace.toy3_row1": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 5,
+        "missing": [],
+        "passed": true,
+        "printed_count": 5,
+        "unexpected_axioms": []
+      },
+      "dependency_source_sha256": {
+        "HodgePackedAtom.lean": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311"
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "receipt_read_execution_id": "c406c72e6abc4bfc81aa0f63ff60a8c8",
+      "remote_compile_root": "/tmp/wst-hodge-atom-row-q37hahvd",
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "seconds": 0.467,
+      "source": "HodgePackedRowTrace.lean",
+      "source_receipt": "/tmp/wst-hodge-rowtrace-atom-20261227-qual.json",
+      "source_sha256": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b",
+      "stderr": "",
+      "stdout": "'WST.Hodge.PackedRowTrace.toy2_row0' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy2_row1' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy3_row0' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy3_row1' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PackedRowTrace.toy3_reject_tampered_pivot' depends on axioms: [propext, Quot.sound]\n\n"
+    }
+  },
+  "schema": "wst-hodge-lean-obligation-suite/v1",
+  "scope": "Init-only arithmetic and list replay toy theorems, plus four 1752-wide rows per prime through eight actual pivots; not general semantics or full minor."
+}

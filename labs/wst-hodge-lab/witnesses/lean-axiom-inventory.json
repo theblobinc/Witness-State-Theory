@@ -1,13 +1,13 @@
 {
   "categories": {
-    "axiom_free": 29,
+    "axiom_free": 30,
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 112
+    "standard_only": 127
   },
-  "declaration_count": 141,
-  "module_count": 15,
+  "declaration_count": 157,
+  "module_count": 19,
   "modules": {
     "HodgeBlowupPairing.lean": {
       "counts": {
@@ -81,6 +81,31 @@
       },
       "source_sha256": "cc1e2d30208f344169f0e03c34a05d8efbeb75c6af37c85d253ed4f2b31d3cf3"
     },
+    "HodgePackedAtom.lean": {
+      "counts": {
+        "axiom_free": 1,
+        "standard_only": 2
+      },
+      "source_sha256": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311"
+    },
+    "HodgePackedRowPilot2.lean": {
+      "counts": {
+        "standard_only": 4
+      },
+      "source_sha256": "50a02b2eaa929d2e2fe59a108a86f2e979c49251396ba341e0419762b37d2111"
+    },
+    "HodgePackedRowPilot3.lean": {
+      "counts": {
+        "standard_only": 4
+      },
+      "source_sha256": "b6bfa59fc022486a642bfbf1afb5714203189181f0d6b6fe745fdf20cc09f2fb"
+    },
+    "HodgePackedRowTrace.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b"
+    },
     "HodgeProjectiveConeCharts.lean": {
       "counts": {
         "standard_only": 7
@@ -109,7 +134,8 @@
   "receipt_sha256": {
     "lean-cone-geometry-receipt.json": "b7d3267df1625cde410e8112ac73336bcc79c41a1d9e75dd0fad9d2f524bc8fa",
     "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
-    "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5"
+    "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5",
+    "lean-packed-list-qualification.json": "936911e4a9a9a68d58970067b017b4969015f57fcb09bb18d4608127b2893e18"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",
   "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."

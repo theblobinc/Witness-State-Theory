@@ -25,3 +25,7 @@ The current sextic classical arithmetic proof candidates are complete conditiona
 - The packed soundness draft now states the actual executable replay-to-nonzero-determinant theorem, with pointwise Boolean arithmetic, pivot preservation and block induction. Compilation, certificate inputs, and full block qualification remain open.
 - Local affine Spec transition isomorphisms and the scheme cocycle have a draft. Global projective gluing is not discharged.
 - [Classical premise map](CLASSICAL_PREMISE_MAP.md) specifies integral Hodge lattice and torsion, exact reference anchors, and what is still a classical premise. The intermediate relative theorem gate and the self-contained Lean geometry gate must be described separately.
+
+### Qualification update — compact replay
+
+The new row-local replay has four qualified modules (16 audited declarations), including 8 checks on real 1752-wide row prefixes. Its full 220 chunks, assemblies and semantic determinant endpoint are still open; the old 56 blocks remain an alternative. Source-bound receipt: [list qualification](../witnesses/lean-packed-list-qualification.json). The determinant route may replace reduction-kernel lifting once genuine cycle evaluation and Hodge dimension premises are instantiated; it handles both nonzero mod-3 residues and the cycle-row transpose. No geometric gate is newly discharged.

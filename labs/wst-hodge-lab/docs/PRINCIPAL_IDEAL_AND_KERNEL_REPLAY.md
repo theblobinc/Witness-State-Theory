@@ -87,3 +87,5 @@ packed-lean-block-manifest.json. Previous exact spanning evidence is retained.
 ## Alternative row-local replay and adjugate endpoint
 
 See [ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md](ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) for the compact shared-pivot representation, exact Python replay of all 3504 rows and corresponding unqualified Lean semantic bridge. An alternative determinant-annihilator assembly uses the same Fourier multiplier and actual cycle minors without needing modular reduction-kernel lifting. The original 56-block plan remains available; neither representation has complete kernel receipts.
+
+The compact path has since qualified the packed atom, list checker and both real-width prefix pilot modules (16 new audited declarations). The general soundness path is now independent of the old whole-array checker. See the latest section of [row trace and determinant annihilator](ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md) for the new isolated runner and explicit transpose convention. The full kernel rank and geometric integration gates remain open.
