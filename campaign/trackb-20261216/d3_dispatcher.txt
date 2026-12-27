@@ -1,6 +1,0 @@
-== faculty_enrichment_v1.py exists=True 38536B
-  from perception_temporal_sweep_v1 import SLOTS,sample_window
-  if sample_slot is not None and sample_slot not in SLOTS:raise ValueError('sample_slot')
-  origin.update(sample_slot=sample_slot,sample_fraction=SLOTS[sample_slot],
-== analysis_frontier_v1.py exists=True 26811B
-

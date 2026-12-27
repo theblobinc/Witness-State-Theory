@@ -1,6 +1,0 @@
-CH8_RC=0
-Output written on Witness_State_Theory_Chapter_8.pdf (19 pages).
-CH8_ERRS=0
-CH11_RC=0
-Output written on Witness_State_Theory_Chapter_11.pdf (30 pages).
-CH11_ERRS=0

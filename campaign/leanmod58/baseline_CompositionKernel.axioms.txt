@@ -1,4 +1,0 @@
-'WitnessComposition.add_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WitnessComposition.mul_positive_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WitnessComposition.intersect_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WitnessComposition.excludes_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

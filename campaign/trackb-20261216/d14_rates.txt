@@ -1,1 +1,0 @@
-PRE 30m before tune (30m): blocked=18, completed=111 | completed/hr=222 | nodes: vm1.theblobinc.com=73, tbi-production-3=38 POST since tune (4m): blocked=5, completed=13 | completed/hr=210 | nodes: vm1.theblobinc.com=11, tbi-production-3=2 method states now: blocked_router=18923, completed=48873, failed=6, router_reconcile_required=1

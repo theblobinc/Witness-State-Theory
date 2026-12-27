@@ -1,0 +1,33 @@
+{
+ "stack": "wst-memory-stack",
+ "purpose": "independent deployment dedicated to the WST revision campaign; code-compatible with the xavi-wg upstream; upstream stays upstream",
+ "copied_at": 1797760337,
+ "trees": {
+  "xavi-memory": {
+   "source": "/datastore2/xavi-wg/xavi-memory",
+   "dest": "/datastore2/xavi-wg/math/wst-memory-stack/vendor/xavi-memory",
+   "files": 455,
+   "diff_lines_excl_pycache": 0,
+   "identical": true,
+   "tree_sha256": "a8b4324de52e0e81ee6ec09c36876ee4a55c571b397b4cc4eddbf9e3a40eb6ae",
+   "source_tree_sha256": "f073eb0706708870654f71c7c39d4defab51dccb650598199a49dec1c3f65973",
+   "hash_match": false
+  },
+  "xavi-memory-js": {
+   "source": "/datastore2/xavi-wg/xavi-memory-js",
+   "dest": "/datastore2/xavi-wg/math/wst-memory-stack/vendor/xavi-memory-js",
+   "files": 243,
+   "diff_lines_excl_pycache": 0,
+   "identical": true
+  },
+  "wg-faiss": {
+   "note": "module family inside the xavi-memory copy (faiss modules counted at source) + router adapter files",
+   "adapter_files": [
+    "witness_state_faiss_adapter_v1.py",
+    "test_witness_state_faiss_adapter_v1.py"
+   ],
+   "faiss_modules_in_memory_copy": "36"
+  }
+ },
+ "math_folder_size": "11G"
+}

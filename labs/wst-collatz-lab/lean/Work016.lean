@@ -1,0 +1,963 @@
+/-
+  WST Collatz lab — Lean formalization, file 001.
+  MIT, (c) Us / TBI. Self-contained: Lean core only, no Mathlib.
+  Statements are the lab's proved items in formal form. Nothing here
+  proves the Collatz conjecture: descent_terminates is the standard
+  equivalence (descent hypothesis -> termination), allOnes_impossible
+  is the 2-adic anchor, L1 is the Stage 3 threshold lemma (Nat form).
+-/
+namespace CollatzLab
+
+/-- Standard Collatz map on Nat. -/
+def C : Nat → Nat := fun n => if n % 2 = 0 then n / 2 else 3 * n + 1
+
+/-- The lab's own iterate (Function.iterate is Mathlib, not core):
+    it k x applies C k times, tail form. -/
+def it : Nat → Nat → Nat
+  | 0, x => x
+  | k + 1, x => it k (C x)
+
+theorem it_succ (k : Nat) (x : Nat) : it (k + 1) x = it k (C x) := rfl
+
+theorem two_pow_ge_succ (k : Nat) : k + 1 ≤ 2 ^ k := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    have e : 2 ^ (k + 1) = 2 ^ k + 2 ^ k := by
+      show 2 ^ k * 2 = 2 ^ k + 2 ^ k; omega
+    omega
+
+/-- All-ones anchor: no positive integer is divisible by every 2^k
+    shifted by one; the infinite all-ones witness sequence has no
+    finite positive integer realizer. -/
+theorem allOnes_impossible (n : Nat) (hn : 0 < n)
+    (h : ∀ k, 2 ^ k ∣ (n + 1)) : False := by
+  have hdvd := h (n + 2)
+  have hle : 2 ^ (n + 2) ≤ n + 1 := Nat.le_of_dvd (by omega) hdvd
+  have hgt : n + 2 + 1 ≤ 2 ^ (n + 2) := two_pow_ge_succ (n + 2)
+  omega
+
+theorem C_pos {n : Nat} (hn : 1 ≤ n) : 1 ≤ C n := by
+  unfold C
+  split <;> omega
+
+theorem iter_pos : ∀ (k : Nat) (n : Nat), 1 ≤ n →
+    1 ≤ it k n := by
+  intro k
+  induction k with
+  | zero => intro n hn; exact hn
+  | succ k ih =>
+    intro n hn
+    rw [it_succ]
+    exact ih (C n) (C_pos hn)
+
+theorem iter_comm (k : Nat) : ∀ x, it k (C x) = C (it k x) := by
+  induction k with
+  | zero => intro x; rfl
+  | succ k ih =>
+    intro x
+    calc it (k + 1) (C x) = it k (C (C x)) := rfl
+    _ = C (it k (C x)) := ih (C x)
+    _ = C (it (k + 1) x) := by rw [it_succ]
+
+theorem iter_add (m k : Nat) : ∀ x,
+    it (k + m) x = it m (it k x) := by
+  induction m with
+  | zero => intro x; rfl
+  | succ m ih =>
+    intro x
+    have e1 : k + (m + 1) = (k + m) + 1 := by omega
+    rw [e1, it_succ, ih, it_succ, iter_comm]
+
+/-- Descent-equivalence (termination direction): if every n > 1 has an
+    iterate strictly below n, then every n ≥ 1 reaches 1. Proved by
+    induction on an explicit bound. This is an equivalence component,
+    NOT a proof of the descent hypothesis itself. -/
+theorem descent_terminates
+    (hdesc : ∀ (n : Nat), 1 < n → ∃ (k : Nat), 1 ≤ k ∧
+      it k n < n) :
+    ∀ (b n : Nat), n ≤ b → 1 ≤ n → ∃ (m : Nat),
+      it m n = 1 := by
+  intro b
+  induction b with
+  | zero =>
+    intro n hb hn
+    exfalso; omega
+  | succ b ih =>
+    intro n hb hn
+    by_cases h1 : n = 1
+    · exact ⟨0, h1⟩
+    · have hn2 : 1 < n := by omega
+      obtain ⟨k, -, hlt⟩ := hdesc n hn2
+      have hpos := iter_pos k n hn
+      obtain ⟨m, hm⟩ := ih (it k n) (by omega) hpos
+      exact ⟨k + m, by rw [iter_add]; exact hm⟩
+
+/-- Stage 3 lemma L1 (Nat form of the closed-form identity): with
+    2^A * nk = 3^k * n0 + S, S > 0, if 2^A ≤ 3^k then n0 < nk
+    (no descent at step k). Core-only proof: contradiction via
+    monotonicity of multiplication, finished by omega over atoms. -/
+theorem L1 (A k n0 nk S : Nat) (hS : 0 < S)
+    (hform : 2 ^ A * nk = 3 ^ k * n0 + S)
+    (hle : 2 ^ A ≤ 3 ^ k) : n0 < nk := by
+  by_cases h : n0 < nk
+  · exact h
+  · have hle2 : nk ≤ n0 := by omega
+    have step1 : 2 ^ A * nk ≤ 2 ^ A * n0 := Nat.mul_le_mul (by omega) hle2
+    have step2 : 2 ^ A * n0 ≤ 3 ^ k * n0 := Nat.mul_le_mul hle (by omega)
+    omega
+
+/-- Stage 3 lemma L2, descent direction (Nat form, subtraction-free):
+    with 2^A * nk = 3^k * n0 + S, if S + 3^k * n0 < 2^A * n0 then
+    nk < n0 (descent at step k). -/
+theorem L2_desc (A k n0 nk S : Nat)
+    (hform : 2 ^ A * nk = 3 ^ k * n0 + S)
+    (hlt : S + 3 ^ k * n0 < 2 ^ A * n0) : nk < n0 := by
+  by_cases h : nk < n0
+  · exact h
+  · have hge : n0 ≤ nk := by omega
+    have step : 2 ^ A * n0 ≤ 2 ^ A * nk := Nat.mul_le_mul (by omega) hge
+    omega
+
+/-- Stage 3 lemma L2, non-descent direction: if n0 ≤ nk under the same
+    closed form, then 2^A * n0 ≤ S + 3^k * n0. Combined with L2_desc this
+    is the exact threshold: descent at k iff S + 3^k*n0 < 2^A*n0, i.e.
+    iff n0 > S / (2^A - 3^k) when 2^A > 3^k. -/
+theorem L2_nodesc (A k n0 nk S : Nat)
+    (hform : 2 ^ A * nk = 3 ^ k * n0 + S)
+    (hge : n0 ≤ nk) : 2 ^ A * n0 ≤ S + 3 ^ k * n0 := by
+  have step : 2 ^ A * n0 ≤ 2 ^ A * nk := Nat.mul_le_mul (by omega) hge
+  omega
+
+/-- Cycle form: a genuine return nk = n0 under the closed form forces
+    the exact balance S + 3^k * n0 = 2^A * n0. -/
+theorem cycle_balance (A k n0 S : Nat)
+    (hform : 2 ^ A * n0 = 3 ^ k * n0 + S) :
+    S + 3 ^ k * n0 = 2 ^ A * n0 := by omega
+
+/-- Cycle form, threshold: a genuine return with S > 0 forces the
+    above-threshold condition 3^k * n0 < 2^A * n0; for n0 ≥ 1 this
+    gives 3^k < 2^A, the necessary condition for any cycle. -/
+theorem cycle_above_threshold (A k n0 S : Nat) (hS : 0 < S)
+    (hform : 2 ^ A * n0 = 3 ^ k * n0 + S) :
+    3 ^ k * n0 < 2 ^ A * n0 := by omega
+
+/-- Engine-computation checks (the Lean C/it agree with the Python
+    witness engine on the smoke trajectory of 7): C 7 = 22, and the
+    standard trajectory reaches 1 in 16 steps. Proved by rfl
+    (kernel computation), no axioms beyond the definitions. -/
+example : C 7 = 22 := rfl
+example : C 27 = 82 := rfl
+example : it 16 7 = 1 := rfl
+example : it 5 27 = 31 := rfl
+
+/-- Accelerated odd-only bridge (Lean 009): strip powers of two with
+    explicit fuel. Fuel = the value itself is always sufficient
+    computationally for the values checked by rfl below, since
+    v2(m) < m for m >= 1. These definitions let the Lean side compute
+    the SAME odd-only map T(n) = (3n+1) / 2^{v2(3n+1)} and the same
+    division witnesses a = v2(3n+1) as the Python witness engine. -/
+def strip : Nat → Nat → Nat
+  | 0, n => n
+  | fuel + 1, n => if n % 2 = 0 then strip fuel (n / 2) else n
+
+def count2 : Nat → Nat → Nat
+  | 0, _ => 0
+  | fuel + 1, n => if n % 2 = 0 then count2 fuel (n / 2) + 1 else 0
+
+/-- Odd-only accelerated map, fuelled by 3n+1 itself. -/
+def T (n : Nat) : Nat := strip (3 * n + 1) (3 * n + 1)
+
+/-- Division witness a = v2(3n+1), fuelled the same way. -/
+def aOf (n : Nat) : Nat := count2 (3 * n + 1) (3 * n + 1)
+
+/-- Iterate of the accelerated map. -/
+def oddIt : Nat → Nat → Nat
+  | 0, n => n
+  | k + 1, n => oddIt k (T n)
+
+/-- C on even inputs is halving. -/
+theorem C_even {n : Nat} (h : n % 2 = 0) : C n = n / 2 := by
+  unfold C
+  split
+  · rfl
+  · omega
+
+/-- C on odd inputs is 3n+1. -/
+theorem C_odd {n : Nat} (h : n % 2 = 1) : C n = 3 * n + 1 := by
+  unfold C
+  split
+  · omega
+  · rfl
+
+/-- Cycle exclusion, below/at threshold: a genuine return under the
+    closed form with S > 0 and 2^A <= 3^k is impossible, by L1 applied
+    to the return itself (L1 forces n0 < n0). Combined with
+    cycle_above_threshold this says every genuine cycle is strictly
+    above threshold. -/
+theorem cycle_excluded_below (A k n0 S : Nat) (hS : 0 < S)
+    (hform : 2 ^ A * n0 = 3 ^ k * n0 + S)
+    (hle : 2 ^ A ≤ 3 ^ k) : False := by
+  have h1 := L1 A k n0 n0 S hS hform hle
+  omega
+
+/-- All-ones finite realizer, divisibility form: 2^k divides
+    (2^k - 1) + 1, i.e. the minimal finite realizer n0 = 2^k - 1 of
+    the length-k all-ones prefix satisfies the prefix congruence.
+    (The infinite statement is allOnes_impossible above.) -/
+theorem allOnes_realizer_dvd (k : Nat) : 2 ^ k ∣ (2 ^ k - 1) + 1 := by
+  have hgt : 1 ≤ 2 ^ k := by
+    have h := two_pow_ge_succ k
+    omega
+  exact ⟨1, by omega⟩
+
+/-- Engine bridge, by rfl (kernel computation): the Lean accelerated
+    map and witnesses agree with the Python witness engine on the
+    smoke trajectory of 7, whose witness sequence is (1,1,2,3,4). -/
+example : T 7 = 11 := rfl
+example : T 11 = 17 := rfl
+example : T 17 = 13 := rfl
+example : T 13 = 5 := rfl
+example : T 5 = 1 := rfl
+example : oddIt 5 7 = 1 := rfl
+example : aOf 7 = 1 := rfl
+example : aOf 11 = 1 := rfl
+example : aOf 17 = 2 := rfl
+example : aOf 13 = 3 := rfl
+example : aOf 5 = 4 := rfl
+example : it 10 27 = 214 := rfl
+example : it 19 27 = 91 := rfl
+
+/-- Lean 010: general strip/T correctness (fuel sufficiency).
+    One-step equation lemmas for the fuelled strip/count2, proved by
+    unfolding to the defining if and splitting on the parity test. -/
+theorem strip_succ_even {f n : Nat} (h : n % 2 = 0) :
+    strip (f + 1) n = strip f (n / 2) := by
+  show (if n % 2 = 0 then strip f (n / 2) else n) = strip f (n / 2)
+  split
+  · rfl
+  · exfalso; omega
+
+theorem strip_succ_odd {f n : Nat} (h : n % 2 ≠ 0) :
+    strip (f + 1) n = n := by
+  show (if n % 2 = 0 then strip f (n / 2) else n) = n
+  split
+  · exfalso; omega
+  · rfl
+
+theorem count2_succ_even {f n : Nat} (h : n % 2 = 0) :
+    count2 (f + 1) n = count2 f (n / 2) + 1 := by
+  show (if n % 2 = 0 then count2 f (n / 2) + 1 else 0) = count2 f (n / 2) + 1
+  split
+  · rfl
+  · exfalso; omega
+
+theorem count2_succ_odd {f n : Nat} (h : n % 2 ≠ 0) :
+    count2 (f + 1) n = 0 := by
+  show (if n % 2 = 0 then count2 f (n / 2) + 1 else 0) = 0
+  split
+  · exfalso; omega
+  · rfl
+
+/-- Exactness of the fuelled strip for EVERY fuel: stripping and
+    counting recombine to the original number. -/
+theorem strip_count2_prod : ∀ (f n : Nat),
+    strip f n * 2 ^ (count2 f n) = n := by
+  intro f
+  induction f with
+  | zero => intro n; show n * 1 = n; exact Nat.mul_one n
+  | succ f ih =>
+    intro n
+    by_cases h : n % 2 = 0
+    · rw [strip_succ_even h, count2_succ_even h]
+      have e : 2 ^ (count2 f (n / 2) + 1)
+          = 2 ^ (count2 f (n / 2)) * 2 := by
+        show 2 ^ (count2 f (n / 2)) * 2 = 2 ^ (count2 f (n / 2)) * 2; rfl
+      rw [e, ← Nat.mul_assoc, ih]
+      omega
+    · rw [strip_succ_odd h, count2_succ_odd h]
+      show n * 1 = n; exact Nat.mul_one n
+
+/-- Fuel sufficiency: if n ≤ 2^f then stripping with fuel f reaches
+    the odd part of n (the result is odd). Induction on the fuel:
+    each halving step consumes one factor of two of headroom. -/
+theorem strip_odd_of_le : ∀ (f n : Nat), 0 < n → n ≤ 2 ^ f →
+    strip f n % 2 = 1 := by
+  intro f
+  induction f with
+  | zero =>
+    intro n hn hle
+    have h1 : (2 : Nat) ^ 0 = 1 := rfl
+    show n % 2 = 1
+    omega
+  | succ f ih =>
+    intro n hn hle
+    by_cases h : n % 2 = 0
+    · rw [strip_succ_even h]
+      apply ih
+      · omega
+      · have e : 2 ^ (f + 1) = 2 ^ f + 2 ^ f := by
+          show 2 ^ f * 2 = 2 ^ f + 2 ^ f; omega
+        omega
+    · rw [strip_succ_odd h]
+      omega
+
+/-- Engine correctness, main identity: for every n, the accelerated
+    step is exact — 3n+1 = T n * 2^(aOf n). This is the Lean form of
+    the Python engine's defining relation T(n) = (3n+1)/2^{v2(3n+1)}. -/
+theorem T_spec (n : Nat) : T n * 2 ^ (aOf n) = 3 * n + 1 :=
+  strip_count2_prod (3 * n + 1) (3 * n + 1)
+
+/-- The accelerated map always lands on an odd number: the fuel
+    3n+1 is sufficient because 3n+1 < 2^(3n+1). -/
+theorem T_odd (n : Nat) : T n % 2 = 1 := by
+  apply strip_odd_of_le (3 * n + 1) (3 * n + 1) (by omega)
+  have h := two_pow_ge_succ (3 * n + 1)
+  omega
+
+theorem T_pos (n : Nat) : 0 < T n := by
+  have h := T_spec n
+  by_cases h0 : T n = 0
+  · rw [h0] at h; omega
+  · omega
+
+/-- The accelerated iterate preserves oddness and positivity. -/
+theorem oddIt_odd : ∀ (k n : Nat), n % 2 = 1 → oddIt k n % 2 = 1 := by
+  intro k
+  induction k with
+  | zero => intro n hn; exact hn
+  | succ k ih => intro n hn; exact ih (T n) (T_odd n)
+
+theorem oddIt_pos : ∀ (k n : Nat), 0 < n → 0 < oddIt k n := by
+  intro k
+  induction k with
+  | zero => intro n hn; exact hn
+  | succ k ih => intro n hn; exact ih (T n) (T_pos n)
+
+/-- More engine bridge values by rfl: the first accelerated step of
+    27 is 41 with witness 1 (3*27+1 = 82 = 41 * 2^1). -/
+example : T 27 = 41 := rfl
+example : aOf 27 = 1 := rfl
+example : oddIt 1 27 = 41 := rfl
+
+/-- Lean 011: cumulative witness A_k and the closed-form identity
+    over a full oddIt trajectory. cumA k n = sum of the division
+    witnesses aOf along the first k accelerated steps from n;
+    Ssum k n = sum_{j=1..k} 3^{k-j} 2^{A_{j-1}} (step-last recursion
+    Ssum (k+1) = 3 * Ssum k + 2^{cumA k}). A_0 = cumA 0 n is the
+    explicitly typed initial condition (empty witness sum), not a
+    bare zero. -/
+def cumA : Nat -> Nat -> Nat
+  | 0, _ => 0
+  | k + 1, n => cumA k n + aOf (oddIt k n)
+
+def Ssum : Nat -> Nat -> Nat
+  | 0, _ => 0
+  | k + 1, n => 3 * Ssum k n + 2 ^ (cumA k n)
+
+/-- The accelerated iterate commutes with one T step (the tail-form
+    definition unfolds from the front; this restates it from the
+    back). -/
+theorem oddIt_comm : forall (k n : Nat), oddIt k (T n) = T (oddIt k n) := by
+  intro k
+  induction k with
+  | zero => intro n; rfl
+  | succ k ih =>
+    intro n
+    show oddIt k (T (T n)) = T (oddIt k (T n))
+    rw [ih (T n), ih n]
+
+theorem oddIt_succ (k n : Nat) : oddIt (k + 1) n = T (oddIt k n) := by
+  show oddIt k (T n) = T (oddIt k n)
+  exact oddIt_comm k n
+
+/-- Powers of two split over addition (core-only; pow_succ is not
+    available, so this goes by induction with the definitional
+    2^(m+1) = 2^m * 2 step). -/
+theorem two_pow_add : forall (a b : Nat), 2 ^ (a + b) = 2 ^ a * 2 ^ b := by
+  intro a b
+  induction b with
+  | zero =>
+    show 2 ^ a = 2 ^ a * 1
+    exact (Nat.mul_one _).symm
+  | succ b ih =>
+    have e : a + (b + 1) = (a + b) + 1 := by omega
+    rw [e]
+    show 2 ^ (a + b) * 2 = 2 ^ a * (2 ^ b * 2)
+    rw [ih, Nat.mul_assoc]
+
+/-- THE CLOSED-FORM IDENTITY over a full trajectory, for all k and
+    all starting n: 2^{A_k} * n_k = 3^k * n_0 + S_k, where n_k =
+    oddIt k n_0, A_k = cumA k n_0, S_k = Ssum k n_0. This is the Lean
+    form of the charter's exact closed form
+    n_k = (3^k n_0 + sum_j 3^{k-j} 2^{A_{j-1}}) / 2^{A_k},
+    composed from T_spec at every step. Computational evidence in
+    Python (bootstrap smoke suite) matches; this is the proved
+    statement. -/
+theorem closed_form : forall (k n : Nat),
+    2 ^ (cumA k n) * oddIt k n = 3 ^ k * n + Ssum k n := by
+  intro k
+  induction k with
+  | zero =>
+    intro n
+    show 2 ^ (0 : Nat) * n = 3 ^ (0 : Nat) * n + 0
+    simp
+  | succ k ih =>
+    intro n
+    have hform := ih n
+    have hT := T_spec (oddIt k n)
+    rw [oddIt_succ]
+    show 2 ^ (cumA k n + aOf (oddIt k n)) * T (oddIt k n)
+        = 3 ^ (k + 1) * n + (3 * Ssum k n + 2 ^ (cumA k n))
+    rw [two_pow_add, Nat.mul_assoc]
+    have hT2 : 2 ^ (aOf (oddIt k n)) * T (oddIt k n)
+        = 3 * oddIt k n + 1 := by
+      rw [Nat.mul_comm]; exact hT
+    rw [hT2, Nat.mul_add]
+    have e3 : 2 ^ (cumA k n) * (3 * oddIt k n)
+        = 3 * (2 ^ (cumA k n) * oddIt k n) := by
+      rw [<- Nat.mul_assoc, Nat.mul_comm (2 ^ (cumA k n)) 3, Nat.mul_assoc]
+    rw [e3, hform, Nat.mul_one]
+    have e4 : 3 ^ (k + 1) * n = 3 * (3 ^ k * n) := by
+      show (3 ^ k * 3) * n = 3 * (3 ^ k * n)
+      rw [Nat.mul_assoc, <- Nat.mul_assoc 3 (3 ^ k) n,
+        Nat.mul_comm 3 (3 ^ k), Nat.mul_assoc]
+    rw [e4, Nat.mul_add]
+    omega
+
+/-- Ssum is positive at every positive length: S_1 = 1 and each step
+    adds 2^{A_k} >= 1. -/
+theorem Ssum_succ_pos : forall (k n : Nat), 0 < Ssum (k + 1) n := by
+  intro k n
+  show 0 < 3 * Ssum k n + 2 ^ (cumA k n)
+  have h := two_pow_ge_succ (cumA k n)
+  omega
+
+theorem Ssum_pos : forall (k n : Nat), 1 <= k -> 0 < Ssum k n := by
+  intro k n hk
+  cases k with
+  | zero => omega
+  | succ k => exact Ssum_succ_pos k n
+
+/-- Closed-form corollaries via the Stage 3 lemmas L1/L2_desc.
+    Non-descent: if 2^{A_k} <= 3^k (at/below the critical average
+    threshold) and k >= 1, then n < n_k — no descent at step k.
+    This is the witness-form reason a cycle or a divergent run must
+    live strictly above threshold on average. -/
+theorem nodesc_of_le (k n : Nat) (hk : 1 <= k)
+    (hle : 2 ^ (cumA k n) <= 3 ^ k) : n < oddIt k n :=
+  L1 (cumA k n) k n (oddIt k n) (Ssum k n) (Ssum_pos k n hk)
+    (closed_form k n) hle
+
+/-- Descent: if S_k + 3^k * n < 2^{A_k} * n then n_k < n —
+    descent at step k, by L2_desc applied to the closed form. -/
+theorem descent_of (k n : Nat)
+    (h : Ssum k n + 3 ^ k * n < 2 ^ (cumA k n) * n) :
+    oddIt k n < n :=
+  L2_desc (cumA k n) k n (oddIt k n) (Ssum k n) (closed_form k n) h
+
+/-- Cycle exclusion in closed form: a genuine return oddIt k n = n
+    at/below threshold is impossible for k >= 1. -/
+theorem cycle_excluded_closed (k n : Nat) (hk : 1 <= k)
+    (hret : oddIt k n = n) (hle : 2 ^ (cumA k n) <= 3 ^ k) : False := by
+  have h := nodesc_of_le k n hk hle
+  omega
+
+/-- Closed-form values by rfl, matching the Python engine: the n=7
+    smoke trajectory has witnesses (1,1,2,3,4), A_5 = 11, S_5 = 347,
+    and 2^11 * 1 = 3^5 * 7 + 347 = 2048. For 27: A_2 = 3, S_2 = 5,
+    2^3 * 31 = 9 * 27 + 5 = 248. -/
+example : cumA 5 7 = 11 := rfl
+example : Ssum 5 7 = 347 := rfl
+example : cumA 2 27 = 3 := rfl
+example : Ssum 2 27 = 5 := rfl
+example : 2 ^ (cumA 5 7) * oddIt 5 7 = 3 ^ 5 * 7 + Ssum 5 7 := rfl
+
+
+
+/- ===== Lean 012 additions (iteration 4, final): realizability congruence (Nat form) and L2 over Int. ===== -/
+
+/-- Realizability congruence, Nat form: the closed form forces exact
+    divisibility -- 2^(A_k) divides 3^k * n + S_k, with quotient the
+    realized next state oddIt k n. -/
+theorem closed_form_dvd (k n : Nat) :
+    2 ^ (cumA k n) ∣ 3 ^ k * n + Ssum k n :=
+  ⟨oddIt k n, (closed_form k n).symm⟩
+
+example : 2 ^ (cumA 5 7) ∣ 3 ^ 5 * 7 + Ssum 5 7 := closed_form_dvd 5 7
+
+/-- The closed form over Int, where subtraction is honest. -/
+theorem closed_form_int (k n : Nat) :
+    ((2 : Nat) : Int) ^ (cumA k n) * (oddIt k n : Int)
+      = ((3 : Nat) : Int) ^ k * (n : Int) + (Ssum k n : Int) := by
+  have h := closed_form k n
+  have hc : ((2 ^ (cumA k n) * oddIt k n : Nat) : Int)
+      = ((3 ^ k * n + Ssum k n : Nat) : Int) := by rw [h]
+  simp only [Int.natCast_add, Int.natCast_mul, Int.natCast_pow] at hc
+  exact hc
+
+/-- L2 over Int, generic form: if X * m = Y * n + S with Y < X and
+    S < (X - Y) * n, then m < n. No Nat truncated subtraction. -/
+theorem descent_int_aux {X Y S n m : Int} (hX : 0 < X) (hXY : Y < X)
+    (heq : X * m = Y * n + S) (hS : S < (X - Y) * n) : m < n := by
+  have key : (X - Y) * n = X * n - Y * n := Int.sub_mul X Y n
+  have hlt : X * m < X * n := by omega
+  apply Int.lt_of_not_ge
+  intro hle
+  have hmono : X * n ≤ X * m :=
+    Int.mul_le_mul_of_nonneg_left hle (by omega)
+  omega
+
+/-- L2 over Int for the Collatz closed form: above threshold with
+    the L2 bound on S_k, step k descends. -/
+theorem descent_of_int (k n : Nat)
+    (hX : 0 < ((2 : Nat) : Int) ^ (cumA k n))
+    (hXY : ((3 : Nat) : Int) ^ k < ((2 : Nat) : Int) ^ (cumA k n))
+    (hS : (Ssum k n : Int)
+      < (((2 : Nat) : Int) ^ (cumA k n) - ((3 : Nat) : Int) ^ k) * (n : Int)) :
+    (oddIt k n : Int) < (n : Int) :=
+  descent_int_aux hX hXY (closed_form_int k n) hS
+
+/-- Lean 013: abstract witness prefixes as data. cumAOf and SsumOf
+    replay the closed-form accumulators over an ARBITRARY witness
+    sequence a : Nat -> Nat, not over a trajectory. A_0 = cumAOf a 0
+    is the typed initial condition (the empty accumulation), not a
+    bare zero. -/
+def cumAOf (a : Nat -> Nat) : Nat -> Nat
+  | 0 => 0
+  | k + 1 => cumAOf a k + a k
+
+/-- Abstract S_k: SsumOf a (k+1) = 3 * SsumOf a k + 2^(cumAOf a k),
+    the same recursion the trajectory Ssum satisfies. -/
+def SsumOf (a : Nat -> Nat) : Nat -> Nat
+  | 0 => 0
+  | k + 1 => 3 * SsumOf a k + 2 ^ (cumAOf a k)
+
+/-- cumAOf depends only on the values of the prefix. -/
+theorem cumAOf_congr {a b : Nat -> Nat} (h : forall i, a i = b i) :
+    forall k, cumAOf a k = cumAOf b k := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    show cumAOf a k + a k = cumAOf b k + b k
+    rw [ih, h k]
+
+/-- SsumOf depends only on the values of the prefix. -/
+theorem SsumOf_congr {a b : Nat -> Nat} (h : forall i, a i = b i) :
+    forall k, SsumOf a k = SsumOf b k := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    show 3 * SsumOf a k + 2 ^ (cumAOf a k)
+        = 3 * SsumOf b k + 2 ^ (cumAOf b k)
+    rw [ih, cumAOf_congr h k]
+
+/-- The trajectory accumulators are the abstract ones evaluated at
+    the trajectory's own witness sequence. -/
+theorem cumA_traj (n : Nat) :
+    forall k, cumAOf (fun i => aOf (oddIt i n)) k = cumA k n := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    show cumAOf (fun i => aOf (oddIt i n)) k + aOf (oddIt k n)
+        = cumA k n + aOf (oddIt k n)
+    rw [ih]
+
+theorem Ssum_traj (n : Nat) :
+    forall k, SsumOf (fun i => aOf (oddIt i n)) k = Ssum k n := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    show 3 * SsumOf (fun i => aOf (oddIt i n)) k
+          + 2 ^ (cumAOf (fun i => aOf (oddIt i n)) k)
+        = 3 * Ssum k n + 2 ^ (cumA k n)
+    rw [ih, cumA_traj n k]
+
+/-- Admissible prefixes (every witness >= 1, as for odd n) have
+    A_k >= k: the contraction exponent grows at least linearly. -/
+theorem cumAOf_ge {a : Nat -> Nat} (ha : forall i, 1 <= a i) :
+    forall k, k <= cumAOf a k := by
+  intro k
+  induction k with
+  | zero => omega
+  | succ k ih =>
+    show k + 1 <= cumAOf a k + a k
+    have h1 := ha k
+    omega
+
+/-- Abstract realizability congruence: if the trajectory of n
+    realizes the abstract prefix a through length k (its step
+    witnesses agree with a), then n satisfies the closed-form
+    congruence of that prefix: 2^(A_k) divides 3^k * n + S_k, with
+    A_k and S_k computed from a alone. This is the (1)->(3) bridge
+    at finite length: the prefix constrains its realizers to one
+    residue class modulo 2^(A_k). -/
+theorem prefix_dvd (a : Nat -> Nat) (n : Nat)
+    (h : forall i, aOf (oddIt i n) = a i) (k : Nat) :
+    2 ^ (cumAOf a k) ∣ 3 ^ k * n + SsumOf a k := by
+  have hA : cumAOf a k = cumA k n := by
+    have e := cumA_traj n k
+    rw [<- e]
+    exact (cumAOf_congr h k).symm
+  have hS : SsumOf a k = Ssum k n := by
+    have e := Ssum_traj n k
+    rw [<- e]
+    exact (SsumOf_congr h k).symm
+  rw [hA, hS]
+  exact closed_form_dvd k n
+
+/-- Endpoint uniqueness: two realizers of the same abstract prefix
+    with the same length-k endpoint are equal. The prefix plus the
+    endpoint determine the originating integer. -/
+theorem prefix_unique_endpoint (a : Nat -> Nat) (n n' : Nat)
+    (h : forall i, aOf (oddIt i n) = a i)
+    (h' : forall i, aOf (oddIt i n') = a i)
+    (k : Nat) (hend : oddIt k n = oddIt k n') : n = n' := by
+  have e1 := closed_form k n
+  have e2 := closed_form k n'
+  have hA1 : cumA k n = cumAOf a k := by
+    rw [<- cumA_traj n k]; exact cumAOf_congr h k
+  have hA2 : cumA k n' = cumAOf a k := by
+    rw [<- cumA_traj n' k]; exact cumAOf_congr h' k
+  have hS1 : Ssum k n = SsumOf a k := by
+    rw [<- Ssum_traj n k]; exact SsumOf_congr h k
+  have hS2 : Ssum k n' = SsumOf a k := by
+    rw [<- Ssum_traj n' k]; exact SsumOf_congr h' k
+  rw [hA1, hS1] at e1
+  rw [hA2, hS2, <- hend] at e2
+  have hmul : 3 ^ k * n = 3 ^ k * n' := by omega
+  have hQ : forall j, 0 < 3 ^ j := by
+    intro j
+    induction j with
+    | zero => omega
+    | succ j ih => show 0 < 3 ^ j * 3; omega
+  exact Nat.eq_of_mul_eq_mul_left (hQ k) hmul
+
+/-- The all-ones prefix: A_k = k exactly. -/
+theorem cumAOf_ones : forall k, cumAOf (fun _ => 1) k = k := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    show cumAOf (fun _ => 1) k + 1 = k + 1
+    rw [ih]
+
+/-- The all-ones S_k in closed form: S_k + 2^k = 3^k, i.e.
+    S_k = 3^k - 2^k (typed: stated as the sum identity, no bare
+    truncated subtraction in the statement). -/
+theorem SsumOf_ones : forall k,
+    SsumOf (fun _ => 1) k + 2 ^ k = 3 ^ k := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    have hA : cumAOf (fun _ => 1) k = k := cumAOf_ones k
+    show 3 * SsumOf (fun _ => 1) k + 2 ^ (cumAOf (fun _ => 1) k)
+          + 2 ^ (k + 1) = 3 ^ (k + 1)
+    rw [hA]
+    have e2 : 2 ^ (k + 1) = 2 ^ k + 2 ^ k := by
+      show 2 ^ k * 2 = 2 ^ k + 2 ^ k; omega
+    have e3 : 3 ^ (k + 1) = 3 * 3 ^ k := by
+      show 3 ^ k * 3 = 3 * 3 ^ k
+      rw [Nat.mul_comm]
+    rw [e2, e3]
+    omega
+
+/-- Finite all-ones realizers, divisibility form: any n realizing
+    the all-ones prefix of length k satisfies 2^k | 3^k * (n + 1).
+    This is the finite shadow of the 2-adic anchor: the condition
+    tightens with k, and no fixed positive integer meets it for
+    every k (allOnes_impossible, file 001). -/
+theorem ones_prefix_dvd (n : Nat)
+    (h : forall i, aOf (oddIt i n) = 1) (k : Nat) :
+    2 ^ k ∣ 3 ^ k * (n + 1) := by
+  have hdvd := prefix_dvd (fun _ => 1) n h k
+  rw [cumAOf_ones k] at hdvd
+  have hsum : SsumOf (fun _ => 1) k + 2 ^ k = 3 ^ k := SsumOf_ones k
+  have e : 3 ^ k * (n + 1)
+      = (3 ^ k * n + SsumOf (fun _ => 1) k) + 2 ^ k := by
+    rw [Nat.mul_add, Nat.mul_one]
+    omega
+  rw [e]
+  exact Nat.dvd_add hdvd (Nat.dvd_refl _)
+
+
+
+/-- Lean 014: existence half of congruence realizability (Hensel lift).
+    odd_inv_pow_two: every odd m has an inverse modulo 2^A, built by
+    induction on A (bit-by-bit Hensel lifting, parity case split via
+    Nat.mod_two_eq_zero_or_one). prefix_exists: every abstract prefix
+    has a positive n satisfying the prefix_dvd congruence -- the
+    existence counterpart of Lean 013 prefix_dvd (necessity). -/
+theorem pow_two_pos014 : forall j, 0 < 2 ^ j := by
+  intro j
+  induction j with
+  | zero => omega
+  | succ j ih =>
+    have h2 : 2 ^ (j + 1) = 2 ^ j * 2 := rfl
+    rw [h2]; omega
+
+theorem pow_three_odd014 : forall k, (3 ^ k) % 2 = 1 := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    have h3 : 3 ^ (k + 1) = 3 ^ k * 3 := rfl
+    rw [h3, Nat.mul_mod, ih]
+
+theorem odd_inv_pow_two (m : Nat) (hm : m % 2 = 1) :
+    forall A, exists u q, 0 < u /\ m * u = 1 + q * 2 ^ A := by
+  intro A
+  induction A with
+  | zero => exact ⟨1, m - 1, by omega, by omega⟩
+  | succ A ih =>
+    obtain ⟨u, q, hu, h⟩ := ih
+    have hM : 2 ^ (A + 1) = 2 ^ A * 2 := rfl
+    rcases Nat.mod_two_eq_zero_or_one q with hq | hq
+    · have hqd : 2 * (q / 2) + q % 2 = q := Nat.div_add_mod q 2
+      have hqeq : q = (q / 2) * 2 := by omega
+      refine ⟨u, q / 2, hu, ?_⟩
+      have e1 : (q / 2) * (2 ^ A * 2) = q * 2 ^ A := by
+        rw [← Nat.mul_assoc, Nat.mul_right_comm, ← hqeq]
+      rw [hM, e1]; exact h
+    · have hqd : 2 * ((q + m) / 2) + (q + m) % 2 = q + m :=
+        Nat.div_add_mod (q + m) 2
+      have hpar : (q + m) % 2 = 0 := by omega
+      have hqeq : q + m = ((q + m) / 2) * 2 := by omega
+      refine ⟨u + 2 ^ A, (q + m) / 2, by have hp := pow_two_pos014 A; omega, ?_⟩
+      have e1 : ((q + m) / 2) * (2 ^ A * 2) = (q + m) * 2 ^ A := by
+        rw [← Nat.mul_assoc, Nat.mul_right_comm, ← hqeq]
+      have e2 : m * (u + 2 ^ A) = (1 + q * 2 ^ A) + m * 2 ^ A := by
+        rw [Nat.mul_add, h]
+      have e3 : (q + m) * 2 ^ A = q * 2 ^ A + m * 2 ^ A := Nat.add_mul q m (2 ^ A)
+      rw [hM, e1, e2, e3]; omega
+
+theorem prefix_exists (a : Nat -> Nat) (k : Nat) :
+    exists n, 0 < n /\ 2 ^ (cumAOf a k) ∣ 3 ^ k * n + SsumOf a k := by
+  obtain ⟨u, q, hu, hinv⟩ := odd_inv_pow_two (3 ^ k) (pow_three_odd014 k) (cumAOf a k)
+  have hMpos : 0 < 2 ^ (cumAOf a k) := pow_two_pos014 _
+  have hS : SsumOf a k = 2 ^ (cumAOf a k) * (SsumOf a k / 2 ^ (cumAOf a k)) + SsumOf a k % 2 ^ (cumAOf a k) := (Nat.div_add_mod _ _).symm
+  have hR : SsumOf a k % 2 ^ (cumAOf a k) < 2 ^ (cumAOf a k) := Nat.mod_lt _ hMpos
+  refine ⟨u * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k)), Nat.mul_pos hu (by omega), ⟨(SsumOf a k / 2 ^ (cumAOf a k) + 1) + q * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k)), ?_⟩⟩
+  have e1 : 3 ^ k * (u * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k))) = (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k)) + (q * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k))) * 2 ^ (cumAOf a k) := by
+    have e1a : 3 ^ k * (u * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k))) = (3 ^ k * u) * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k)) := (Nat.mul_assoc _ _ _).symm
+    have e1b : (q * 2 ^ (cumAOf a k)) * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k)) = (q * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k))) * 2 ^ (cumAOf a k) := by
+      rw [Nat.mul_assoc, Nat.mul_comm (2 ^ (cumAOf a k)) (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k)), ← Nat.mul_assoc]
+    rw [e1a, hinv, Nat.add_mul, e1b, Nat.one_mul]
+  have e2 : 2 ^ (cumAOf a k) * ((SsumOf a k / 2 ^ (cumAOf a k) + 1) + q * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k)))
+      = (2 ^ (cumAOf a k) * (SsumOf a k / 2 ^ (cumAOf a k)) + 2 ^ (cumAOf a k)) + (q * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k))) * 2 ^ (cumAOf a k) := by
+    have e2a : 2 ^ (cumAOf a k) * (q * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k))) = (q * (2 ^ (cumAOf a k) - SsumOf a k % 2 ^ (cumAOf a k))) * 2 ^ (cumAOf a k) := Nat.mul_comm _ _
+    rw [Nat.mul_add, Nat.mul_add, e2a, Nat.mul_one]
+  rw [e1, e2]; omega
+
+theorem ones_prefix_exists (k : Nat) :
+    exists n, 0 < n /\ 2 ^ k ∣ 3 ^ k * n + SsumOf (fun _ => 1) k := by
+  obtain ⟨n, hn, hd⟩ := prefix_exists (fun _ => 1) k
+  rw [cumAOf_ones k] at hd
+  exact ⟨n, hn, hd⟩
+
+
+
+/-- Lean 015: trajectory-level existence for the all-ones prefix.
+    014 gave congruence-level existence (prefix_exists). 015 shows the
+    all-ones prefix is realized STEP BY STEP by the actual engine:
+    starting from n0 = 2^(k+1) - 1, every step j < k has division
+    witness exactly 1, and the trajectory has the closed form
+    oddIt j n0 + 1 = 3^j * 2^(k+1-j) for j <= k. The next step is the
+    boundary: at j = k the witness leaves 1 (3^(k+1) - 1 is even),
+    which is the finite shadow of allOnes_impossible. -/
+
+theorem strip_of_odd015 : ∀ (f n : Nat), n % 2 ≠ 0 → strip f n = n := by
+  intro f
+  cases f with
+  | zero => intro n _; rfl
+  | succ f => intro n h; exact strip_succ_odd h
+
+theorem count2_of_odd015 : ∀ (f n : Nat), n % 2 ≠ 0 → count2 f n = 0 := by
+  intro f
+  cases f with
+  | zero => intro n _; rfl
+  | succ f => intro n h; exact count2_succ_odd h
+
+theorem pow_three_pos015 : ∀ (j : Nat), 0 < 3 ^ j := by
+  intro j
+  induction j with
+  | zero => exact Nat.succ_pos 0
+  | succ j ih =>
+    rw [Nat.pow_succ]
+    exact Nat.mul_pos ih (Nat.succ_pos 2)
+
+/-- If 3m+1 = 2*q with q odd, the division witness of m is exactly 1
+    and the accelerated map sends m to q. -/
+theorem aOf_eq_one015 {m q : Nat} (h : 3 * m + 1 = 2 * q)
+    (hq : q % 2 = 1) : aOf m = 1 := by
+  have hev : (3 * m + 1) % 2 = 0 := by omega
+  have hdiv : (3 * m + 1) / 2 = q := by omega
+  unfold aOf
+  have e1 : count2 (3 * m + 1) (3 * m + 1)
+      = count2 (3 * m) ((3 * m + 1) / 2) + 1 :=
+    count2_succ_even hev
+  rw [e1, hdiv, count2_of_odd015 (3 * m) q (by omega)]
+
+theorem T_eq015 {m q : Nat} (h : 3 * m + 1 = 2 * q)
+    (hq : q % 2 = 1) : T m = q := by
+  have hev : (3 * m + 1) % 2 = 0 := by omega
+  have hdiv : (3 * m + 1) / 2 = q := by omega
+  unfold T
+  have e1 : strip (3 * m + 1) (3 * m + 1)
+      = strip (3 * m) ((3 * m + 1) / 2) :=
+    strip_succ_even hev
+  rw [e1, hdiv, strip_of_odd015 (3 * m) q (by omega)]
+
+/-- One all-ones step, packaged: from the closed form at step j
+    (with j < k), the next value 3m+1 is twice an odd number q, the
+    engine sends m to q, and q continues the closed form. -/
+theorem ones_step015 (k j : Nat) (hj : j < k)
+    (htr : oddIt j (2 ^ (k + 1) - 1) + 1 = 3 ^ j * 2 ^ (k + 1 - j)) :
+    ∃ q : Nat, 3 * oddIt j (2 ^ (k + 1) - 1) + 1 = 2 * q
+      ∧ q % 2 = 1
+      ∧ T (oddIt j (2 ^ (k + 1) - 1)) = q
+      ∧ q + 1 = 3 ^ (j + 1) * 2 ^ (k + 1 - (j + 1)) := by
+  have hpow2 : 2 ^ (k + 1 - j) = 2 ^ (k - (j + 1)) * (2 * 2) := by
+    have e : k + 1 - j = (k - (j + 1)) + 2 := by omega
+    rw [e, two_pow_add]
+  have hpow3 : 3 ^ (j + 1) = 3 ^ j * 3 := Nat.pow_succ 3 j
+  have hpow2' : 2 ^ (k + 1 - (j + 1)) = 2 ^ (k - (j + 1)) * 2 := by
+    have e : k + 1 - (j + 1) = (k - (j + 1)) + 1 := by omega
+    rw [e, Nat.pow_succ]
+  have hP : 0 < 3 ^ (j + 1) * 2 ^ (k - (j + 1)) :=
+    Nat.mul_pos (pow_three_pos015 (j + 1)) (pow_two_pos014 (k - (j + 1)))
+  have hq1 : 3 ^ (j + 1) * 2 ^ (k - (j + 1)) * 2 - 1 + 1
+      = 3 ^ (j + 1) * 2 ^ (k - (j + 1)) * 2 := by omega
+  have hprod : 3 * (3 ^ j * (2 ^ (k - (j + 1)) * (2 * 2)))
+      = (3 ^ j * 3) * 2 ^ (k - (j + 1)) * 2 * 2 := by ac_rfl
+  have hkey0 : 3 * (3 ^ j * 2 ^ (k + 1 - j))
+      = (3 ^ (j + 1) * 2 ^ (k - (j + 1)) * 2 - 1 + 1) * 2 := by
+    rw [hq1, hpow2, hpow3]
+    exact hprod
+  have hkey : 3 * oddIt j (2 ^ (k + 1) - 1) + 1
+      = 2 * (3 ^ (j + 1) * 2 ^ (k - (j + 1)) * 2 - 1) := by
+    have h1 : 3 * (oddIt j (2 ^ (k + 1) - 1) + 1)
+        = (3 ^ (j + 1) * 2 ^ (k - (j + 1)) * 2 - 1 + 1) * 2 := by
+      rw [htr]
+      exact hkey0
+    omega
+  have hqodd : (3 ^ (j + 1) * 2 ^ (k - (j + 1)) * 2 - 1) % 2 = 1 := by omega
+  refine ⟨3 ^ (j + 1) * 2 ^ (k - (j + 1)) * 2 - 1, hkey, hqodd, ?_, ?_⟩
+  · exact T_eq015 hkey hqodd
+  · rw [hq1, hpow2', Nat.mul_assoc]
+
+/-- Trajectory-level all-ones realization: n0 = 2^(k+1) - 1 follows
+    the closed form oddIt j n0 + 1 = 3^j * 2^(k+1-j) for all j <= k. -/
+theorem ones_traj015 : ∀ (k j : Nat), j ≤ k →
+    oddIt j (2 ^ (k + 1) - 1) + 1 = 3 ^ j * 2 ^ (k + 1 - j) := by
+  intro k j
+  induction j with
+  | zero =>
+    intro _
+    have hp : 0 < 2 ^ (k + 1) := pow_two_pos014 (k + 1)
+    show (2 ^ (k + 1) - 1) + 1 = 3 ^ 0 * 2 ^ (k + 1 - 0)
+    rw [Nat.pow_zero, Nat.sub_zero, Nat.one_mul]
+    omega
+  | succ j ih =>
+    intro hj
+    have ih' := ih (by omega)
+    obtain ⟨q, h3m, hqodd, hT, hq1⟩ := ones_step015 k j (by omega) ih'
+    rw [oddIt_succ, hT]
+    exact hq1
+
+/-- Every step j < k of that trajectory has division witness exactly
+    1: the all-ones prefix of length k is realized by the engine
+    itself, not only by its congruence. -/
+theorem ones_aOf015 : ∀ (k j : Nat), j < k →
+    aOf (oddIt j (2 ^ (k + 1) - 1)) = 1 := by
+  intro k j hj
+  have htr := ones_traj015 k j (by omega)
+  obtain ⟨q, h3m, hqodd, -, -⟩ := ones_step015 k j hj htr
+  exact aOf_eq_one015 h3m hqodd
+
+/-- Endpoint of the realized all-ones run: oddIt k (2^(k+1) - 1)
+    is exactly 2 * 3^k - 1 (in +1 form). -/
+theorem ones_endpoint015 (k : Nat) :
+    oddIt k (2 ^ (k + 1) - 1) + 1 = 3 ^ k * 2 := by
+  have h := ones_traj015 k k (Nat.le_refl k)
+  have e : k + 1 - k = 1 := by omega
+  rw [e] at h
+  calc oddIt k (2 ^ (k + 1) - 1) + 1 = 3 ^ k * 2 ^ 1 := h
+    _ = 3 ^ k * 2 := by rw [show (2 : Nat) ^ 1 = 2 from rfl]
+
+/-- Lean 016, one-step backward extension: exact strip/count2 of
+    2^a * m for odd m, given enough fuel. This is the engine-level
+    inverse step behind trajectory-level realizability: a Collatz
+    predecessor with division witness a is exactly a number of the
+    form (2^a * m - 1) / 3 with m odd. -/
+theorem count2_strip_pow_mul016 : ∀ (a m f : Nat), m % 2 = 1 → a ≤ f →
+    count2 f (2 ^ a * m) = a ∧ strip f (2 ^ a * m) = m := by
+  intro a
+  induction a with
+  | zero =>
+    intro m f hm _
+    have e : (2 : Nat) ^ 0 * m = m := by
+      have h20 : (2 : Nat) ^ 0 = 1 := rfl
+      rw [h20]
+      omega
+    rw [e]
+    cases f with
+    | zero => exact ⟨rfl, rfl⟩
+    | succ f =>
+      exact ⟨count2_succ_odd (by omega), strip_succ_odd (by omega)⟩
+  | succ a ih =>
+    intro m f hm hle
+    cases f with
+    | zero => exfalso; omega
+    | succ f =>
+      have ep : (2 : Nat) ^ (a + 1) * m = 2 * (2 ^ a * m) := by
+        show (2 ^ a * 2) * m = 2 * (2 ^ a * m)
+        calc (2 ^ a * 2) * m = 2 ^ a * (2 * m) := Nat.mul_assoc _ _ _
+          _ = 2 ^ a * (m * 2) := by rw [Nat.mul_comm 2 m]
+          _ = (2 ^ a * m) * 2 := by rw [Nat.mul_assoc]
+          _ = 2 * (2 ^ a * m) := Nat.mul_comm _ _
+      have hd : (2 * (2 ^ a * m)) / 2 = 2 ^ a * m := by omega
+      have hev : (2 * (2 ^ a * m)) % 2 = 0 := by omega
+      obtain ⟨h1, h2⟩ := ih m f hm (by omega)
+      rw [ep]
+      constructor
+      · rw [count2_succ_even hev, hd, h1]
+      · rw [strip_succ_even hev, hd, h2]
+
+/-- Lean 016, backward step for the engine itself: if 3n+1 = 2^a * m
+    with m odd, then the engine reads witness a at n and steps to m.
+    Together with prefix_exists (014, congruence-level existence) this
+    is the one-step half of trajectory-level realizability for
+    arbitrary admissible prefixes. -/
+theorem step_back016 {n m a : Nat} (hm : m % 2 = 1)
+    (h : 3 * n + 1 = 2 ^ a * m) : aOf n = a ∧ T n = m := by
+  have hle : a ≤ 2 ^ a * m := by
+    have h1 : a + 1 ≤ 2 ^ a := two_pow_ge_succ a
+    have hm1 : 1 ≤ m := by omega
+    have hmul : 2 ^ a * 1 ≤ 2 ^ a * m := Nat.mul_le_mul_left (2 ^ a) hm1
+    rw [Nat.mul_one] at hmul
+    omega
+  have key := count2_strip_pow_mul016 a m (2 ^ a * m) hm hle
+  constructor
+  · show count2 (3 * n + 1) (3 * n + 1) = a
+    rw [h]
+    exact key.1
+  · show strip (3 * n + 1) (3 * n + 1) = m
+    rw [h]
+    exact key.2
+
+/-- Lean 016, one-step trajectory form of the backward step. -/
+theorem step_back_traj016 {n m a : Nat} (hm : m % 2 = 1)
+    (h : 3 * n + 1 = 2 ^ a * m) : oddIt 1 n = m ∧ aOf n = a := by
+  have hb := step_back016 hm h
+  exact ⟨hb.2, hb.1⟩
+
+example : aOf 7 = 1 ∧ T 7 = 11 := step_back016 (by decide) (by decide)
+example : oddIt 1 27 = 41 ∧ aOf 27 = 1 := step_back_traj016 (by decide) (by decide)
+
+end CollatzLab

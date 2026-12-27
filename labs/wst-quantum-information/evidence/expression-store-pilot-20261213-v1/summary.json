@@ -1,0 +1,27 @@
+{
+  "canonical_records": 12,
+  "envelope_bytes": 11238,
+  "logical_payload_bytes": 14578,
+  "node_bytes": 3340,
+  "node_occurrences_across_records": 48,
+  "nodes": 4,
+  "original_canonical_bytes": 44646,
+  "record_digests": [
+    "84931dc379d8a09ba058aef20911dbec9359f7a524210a2e2a47e1b52114a0c9",
+    "5ee2e2064f2c29b0a0035dfad6ffbd9e17a42a5e02f4b96352cbd7721fe48159",
+    "bc37037cf4f5306c02e4a3a287ec1420b2c333b57b164701e0c157517721e9f8",
+    "b9564203303b2afe87f2f0f6ea62531bdfa9275fc77c9fb143d06a0674f193d0",
+    "9865aeed59a6c63f9c27d934d74f383b93409115ec57e4dfe25fe313a5b746c2",
+    "a527173ab25c2fe600b8e326ac8ddfeaf7d085ba64e2188f901deb6c9d3c7bd2",
+    "5ef21f02283cb6771bb32f2ead62118c73369ac34b9da2c61b30cb39fdfdce2b",
+    "923e2b3c329d9f0818e785e05a3541019c4d1f91405752f8327e4c347dfac265",
+    "4488edbe0c5e264a17518212c318bddf73bb1da1b0dae12de157a8f591a0a496",
+    "d555eb195d25b641ca02dc80d8b9465e3d2945bb8fcf527c7f1b03e8c4c55cb2",
+    "ced501e54f0a6a8fac07c9048ebf053dfe2abf69f2585f1e2e742c62b4c3e68c",
+    "4d98802f54d0a99833df81ef7b56a53b9e44ae68884009a7f3f4148908c21b13"
+  ],
+  "records": 12,
+  "restart_and_replay": true,
+  "sqlite_file_bytes": 36864,
+  "unique_nodes": 4
+}

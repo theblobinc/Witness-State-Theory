@@ -1,0 +1,2 @@
+# Lean qualification lane (not yet compiled)
+Use the same qualified Lean/Mathlib toolchain as the other WST labs. Candidate first lemmas: character census via finite enumeration, cyclotomic polynomial identity, plane substitution, rational group algebra projector orthogonality and idempotence. Generate formal statements and check from a clean toolchain; do not classify Python replay as kernel verification. No theorem placeholder is included as a passing proof.

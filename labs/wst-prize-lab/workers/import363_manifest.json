@@ -1,0 +1,1 @@
+{"file": "import-run363.csv", "rows": 618, "sha256": "4fd6659c048d37a05134c9a258127fc9b11845271ce74b7c48b39408974ccef1", "csv_bytes": 3011515, "gz_bytes": 546309, "gz_sha256": "3f6e0b737c9a5923bbbb22fefe27ca38e8eb41bdc68fe956d6ea353a5d5fd4a7", "b64_len": 728412, "parts": 54, "part_size": 13500, "encoding": "gzip-9 -> base64, parts of 13500 chars, workers/import363_partNNN.txt"}

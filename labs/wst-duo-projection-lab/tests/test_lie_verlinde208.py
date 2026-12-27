@@ -1,0 +1,12 @@
+import json, sys
+sys.path.insert(0, "src")
+from lie_verlinde208 import analyse521
+
+EXPECTED = {'tower': {'sl2': {'2': [1, 1, 3, 8, 22], '3': [1, 0, 1, 1, 3], '5': [1, 0, 1, 1, 3], '7': [1, 0, 1, 1, 3]}, 'sl2mod': {'2': [1, 1, 3, 8, 22], '3': [1, 0, 0, 0, 0], '5': [1, 0, 0, 0, 0], '7': [1, 0, 0, 0, 0]}, 'heisenberg3': {'2': [1, 1, 3, 8, 22], '3': [1, 1, 3, 6, 16], '5': [1, 1, 3, 6, 16], '7': [1, 1, 3, 6, 16]}, 'abelian3': {'2': [1, 3, 9, 27, 81], '3': [1, 3, 9, 27, 81], '5': [1, 3, 9, 27, 81], '7': [1, 3, 9, 27, 81]}}, 'sep': {'2': {'abelian3|heisenberg3': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2mod': {'first_sep_k': 1, 'final_differs': True}, 'heisenberg3|sl2': {'first_sep_k': None, 'final_differs': False}, 'heisenberg3|sl2mod': {'first_sep_k': None, 'final_differs': False}, 'sl2|sl2mod': {'first_sep_k': None, 'final_differs': False}}, '3': {'abelian3|heisenberg3': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2mod': {'first_sep_k': 1, 'final_differs': True}, 'heisenberg3|sl2': {'first_sep_k': 1, 'final_differs': True}, 'heisenberg3|sl2mod': {'first_sep_k': 1, 'final_differs': True}, 'sl2|sl2mod': {'first_sep_k': 2, 'final_differs': True}}, '5': {'abelian3|heisenberg3': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2mod': {'first_sep_k': 1, 'final_differs': True}, 'heisenberg3|sl2': {'first_sep_k': 1, 'final_differs': True}, 'heisenberg3|sl2mod': {'first_sep_k': 1, 'final_differs': True}, 'sl2|sl2mod': {'first_sep_k': 2, 'final_differs': True}}, '7': {'abelian3|heisenberg3': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2': {'first_sep_k': 1, 'final_differs': True}, 'abelian3|sl2mod': {'first_sep_k': 1, 'final_differs': True}, 'heisenberg3|sl2': {'first_sep_k': 1, 'final_differs': True}, 'heisenberg3|sl2mod': {'first_sep_k': 1, 'final_differs': True}, 'sl2|sl2mod': {'first_sep_k': 2, 'final_differs': True}}}, 'summary': {'tower_p2_nonabelian': [1, 1, 3, 8, 22], 'tower_p2_all_nonabelian_equal': True, 'sl2_heis_first_sep_k': {'2': None, '3': 1, '5': 1, '7': 1}, 'pairs_separated_final': {'2': 3, '3': 6, '5': 6, '7': 6}, 'pairs_total': 6, 'records': 16}}
+fails = 0
+got = analyse521()
+if got != EXPECTED:
+    fails += 1; print("MISMATCH", got, EXPECTED)
+outj = {"failures": fails, "cases": 16, "summary": got["summary"], "tower": got["tower"]}
+print(json.dumps(outj))
+assert fails == 0, outj

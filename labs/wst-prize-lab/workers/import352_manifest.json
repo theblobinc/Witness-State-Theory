@@ -1,0 +1,1 @@
+{"raw_bytes": 2747235, "raw_sha256": "704c59287baace039e814db856a24a903f754a46d8f398a6eb3caaef38253728", "gz_bytes": 497701, "parts": 50, "part_chars": 13500, "target": "workers/import-run352.csv", "source": "diff-import-run352 (local 270313 vs sync90 snapshot 278135, 550 rows)"}

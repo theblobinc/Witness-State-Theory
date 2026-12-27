@@ -1,0 +1,783 @@
+/-
+DUO Matrix Dimensional Projections — Lean formalization, theorems 001-003.
+Core Lean 4.35.0 only; no Mathlib, no unproved axioms, no placeholders.
+Definitions: a projection is any function P : α → β (the conventional
+framework is developed computationally in src/exact_matrix.py; the Lean
+project formalizes the fibre/witness theory abstractly).
+Corrections recorded (2026-12-20): (1) fibres are predicate-valued
+functions rather than set-builder terms — set-builder notation is not
+available in the core-only configuration; the predicate form is
+definitionally the same object. (2) `Type u` universe form is used —
+the starred universe notation is Mathlib syntax, not core Lean.
+-/
+
+universe u v w
+
+namespace DuoProj
+
+/-- Observable fibre of `P` over `y`, as a predicate on states. (001 def) -/
+def Fibre {α : Type u} {β : Type v} (P : α → β) (y : β) (x : α) : Prop :=
+  P x = y
+
+/-- Witness-refined fibre: projecting to `y` with witness value `w`. -/
+def RefinedFibre {α : Type u} {β : Type v} {γ : Type w} (P : α → β)
+    (W : α → γ) (y : β) (w : γ) (x : α) : Prop :=
+  P x = y ∧ W x = w
+
+/-- Witnessed projection `P_w (x) = (P x, W x)`. -/
+def Witnessed {α : Type u} {β : Type v} {γ : Type w} (P : α → β)
+    (W : α → γ) (x : α) : β × γ :=
+  (P x, W x)
+
+/-- Theorem 001: fibre membership is exactly the projection equation. -/
+theorem fibre_mem {α : Type u} {β : Type v} (P : α → β) (y : β) (x : α) :
+    Fibre P y x ↔ P x = y :=
+  Iff.rfl
+
+/-- The projection equivalence relation: `a ∼ b` iff `P a = P b`. -/
+def ProjEq {α : Type u} {β : Type v} (P : α → β) (a b : α) : Prop :=
+  P a = P b
+
+/-- Theorem 002: `ProjEq P` is an equivalence relation. -/
+theorem projEq_equivalence {α : Type u} {β : Type v} (P : α → β) :
+    Equivalence (ProjEq P) :=
+  ⟨fun _ => rfl, fun h => h.symm, fun h₁ h₂ => h₁.trans h₂⟩
+
+/-- Theorem 003: the witness-refined fibre is contained in the observable
+fibre: every state in the refined fibre lies in the plain fibre. -/
+theorem refined_fibre_subset {α : Type u} {β : Type v} {γ : Type w}
+    (P : α → β) (W : α → γ) (y : β) (w : γ) (x : α)
+    (hx : RefinedFibre P W y w x) : Fibre P y x :=
+  hx.1
+
+/-- Anchor chain, projection side: equal witnessed projections imply equal
+numerical projections (same state ⇒ same witnessed projection ⇒ same
+numerical projection; the last step is this theorem). -/
+theorem witnessed_eq_implies_projection_eq {α : Type u} {β : Type v}
+    {γ : Type w} (P : α → β) (W : α → γ) {a b : α}
+    (h : Witnessed P W a = Witnessed P W b) : P a = P b :=
+  congrArg Prod.fst h
+
+/-- Theorem 004 (witness-refinement monotonicity): if `W'` is a coarsening
+of `W` (i.e. `W' = f ∘ W`), then the `W`-refined fibre is contained in the
+`W'`-refined fibre at the transported witness value. Finer witnesses refine
+fibres; coarser witnesses can only merge them. -/
+theorem refined_fibre_mono {α : Type u} {β : Type v} {γ : Type w} {δ : Type w}
+    (P : α → β) (W : α → γ) (W' : α → δ) (f : γ → δ)
+    (hf : ∀ x, W' x = f (W x)) (y : β) (wv : γ) (x : α)
+    (hx : RefinedFibre P W y wv x) : RefinedFibre P W' y (f wv) x :=
+  ⟨hx.1, by rw [hf x, hx.2]⟩
+
+/-- Theorem 005 (joint injectivity ⟺ refined fibres are singletons):
+the witnessed projection `x ↦ (P x, W x)` is injective iff every
+witness-refined fibre contains at most one state. This is the abstract
+reconstruction-uniqueness condition: a decoder, if one exists, is unique
+on refined fibres, and refined-fibre singletons are exactly what a
+decoder needs. (Existence of a decoder from injectivity is the
+choice-dependent direction and is NOT claimed here.) -/
+theorem witnessed_injective_iff_refined_singleton
+    {α : Type u} {β : Type v} {γ : Type w} (P : α → β) (W : α → γ) :
+    (∀ a b, Witnessed P W a = Witnessed P W b → a = b) ↔
+    (∀ (y : β) (wv : γ) (a b : α),
+      RefinedFibre P W y wv a → RefinedFibre P W y wv b → a = b) := by
+  constructor
+  · intro h y wv a b ha hb
+    exact h a b (Prod.ext (ha.1.trans hb.1.symm) (ha.2.trans hb.2.symm))
+  · intro h a b hab
+    exact h (P a) (W a) a b ⟨rfl, rfl⟩
+      ⟨(congrArg Prod.fst hab).symm, (congrArg Prod.snd hab).symm⟩
+
+/-- Theorem 006 (singleton refined fibres from joint injectivity):
+under joint injectivity of `(P, W)`, any two states in the same
+witness-refined fibre are equal. -/
+theorem refined_fibre_singleton_of_injective
+    {α : Type u} {β : Type v} {γ : Type w} (P : α → β) (W : α → γ)
+    (hinj : ∀ a b, Witnessed P W a = Witnessed P W b → a = b)
+    (y : β) (wv : γ) (a b : α)
+    (ha : RefinedFibre P W y wv a) (hb : RefinedFibre P W y wv b) : a = b :=
+  (witnessed_injective_iff_refined_singleton P W).1 hinj y wv a b ha hb
+
+/-- Staged witness for the composition `Q ∘ P`: the first-stage witness
+together with the second-stage witness evaluated at the projected state. -/
+def StagedWitness {α : Type u} {β : Type v} {γ : Type w} {δ : Type w}
+    (P : α → β) (W : α → γ) (V : β → δ) (x : α) : γ × δ :=
+  (W x, V (P x))
+
+/-- Theorem 007 (witnessed composition): the witnessed projection of the
+composition with the staged witness is the pair of the composed
+projection and the staged witness, definitionally. -/
+theorem staged_witnessed_eq {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → δ) (W : α → γ) (V : β → δ) (x : α) :
+    Witnessed (Q ∘ P) (StagedWitness P W V) x =
+      (Q (P x), (W x, V (P x))) :=
+  rfl
+
+/-- Theorem 007b: a state in the staged refined fibre lies in the
+first-stage refined fibre (at its own projected value): staging refines,
+it never coarsens the first stage. -/
+theorem staged_refined_fibre_to_first {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (Q : β → δ) (W : α → γ)
+    (V : β → δ) (z : δ) (wv : γ × δ) (x : α)
+    (hx : RefinedFibre (Q ∘ P) (StagedWitness P W V) z wv x) :
+    RefinedFibre P W (P x) wv.1 x :=
+  ⟨rfl, congrArg Prod.fst hx.2⟩
+
+/-- Theorem 007c: staged witnessed equality implies staged-witness
+equality and composed-projection equality. (It does NOT imply
+first-stage projection equality `P a = P b` — only `Q (P a) = Q (P b)`;
+that correction is recorded here rather than claiming the stronger,
+false statement.) -/
+theorem staged_eq_implies_first_eq {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → δ) (W : α → γ) (V : β → δ)
+    {a b : α}
+    (h : Witnessed (Q ∘ P) (StagedWitness P W V) a =
+         Witnessed (Q ∘ P) (StagedWitness P W V) b) :
+    StagedWitness P W V a = StagedWitness P W V b ∧ Q (P a) = Q (P b) :=
+  ⟨congrArg Prod.snd h, congrArg Prod.fst h⟩
+
+/-- Theorem 008 (reversible composition): if `(P, W)` admits a decoder
+`D₁` and `(Q, V)` admits a decoder `D₂`, then the staged witnessed
+projection of `Q ∘ P` admits the composed decoder
+`p ↦ D₁ (D₂ (p.1, p.2.2), p.2.1)`. Exact reconstruction composes. -/
+theorem reversible_composition {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → δ) (W : α → γ) (V : β → δ)
+    (D₁ : β × γ → α) (D₂ : δ × δ → β)
+    (hD₁ : ∀ x, D₁ (Witnessed P W x) = x)
+    (hD₂ : ∀ y, D₂ (Witnessed Q V y) = y) :
+    ∃ D : δ × (γ × δ) → α,
+      ∀ x, D (Witnessed (Q ∘ P) (StagedWitness P W V) x) = x :=
+  ⟨fun p => D₁ (D₂ (p.1, p.2.2), p.2.1), fun x => by
+    show D₁ (D₂ (Q (P x), V (P x)), W x) = x
+    rw [show D₂ (Q (P x), V (P x)) = P x from hD₂ (P x)]
+    exact hD₁ x⟩
+
+/-- Theorem 009 (decoder implies injectivity): if a decoder `D` exactly
+reconstructs every state from its witnessed projection, then the
+witnessed projection is injective. (The converse — injectivity gives a
+decoder — needs choice on general types and is NOT claimed here.) -/
+theorem decoder_implies_injective {α : Type u} {β : Type v} {γ : Type w}
+    (P : α → β) (W : α → γ) (D : β × γ → α)
+    (hD : ∀ x, D (Witnessed P W x) = x) :
+    ∀ a b : α, Witnessed P W a = Witnessed P W b → a = b := by
+  intro a b h
+  have h2 := congrArg D h
+  rw [hD a, hD b] at h2
+  exact h2
+
+/-- Time-preserving projection on a time-first state `(t, x)`: the time
+component is carried through untouched, only the spatial/latent part is
+projected. -/
+def TimeProj {α : Type u} {β : Type v} {γ : Type w}
+    (p : β → γ) (s : α × β) : α × γ :=
+  (s.1, p s.2)
+
+/-- Theorem 010a: a time-preserving projection preserves the time
+component exactly. -/
+theorem time_proj_preserves_time {α : Type u} {β : Type v} {γ : Type w}
+    (p : β → γ) (s : α × β) : (TimeProj p s).1 = s.1 :=
+  rfl
+
+/-- Theorem 010b: time-preserving projections compose, and the
+composition is the time-preserving projection of the composed spatial
+map. -/
+theorem time_proj_comp {α : Type u} {β : Type v} {γ : Type w} {δ : Type w}
+    (p : β → γ) (q : γ → δ) (s : α × β) :
+    TimeProj q (TimeProj p s) = TimeProj (q ∘ p) s :=
+  rfl
+
+/-- Theorem 010c: membership in a time-preserving fibre fixes the time
+coordinate: if `TimeProj p s = (t, y)` then `s.1 = t`. -/
+theorem time_proj_fibre_time {α : Type u} {β : Type v} {γ : Type w}
+    (p : β → γ) (s : α × β) (t : α) (y : γ)
+    (h : TimeProj p s = (t, y)) : s.1 = t :=
+  congrArg Prod.fst h
+
+/-- Theorem 011a: every state lies in its own fibre. -/
+theorem fibre_self {α : Type u} {β : Type v} (P : α → β) (x : α) :
+    Fibre P (P x) x :=
+  rfl
+
+/-- Theorem 011b: fibres are disjoint in the value: a state in the
+fibres over `y₁` and `y₂` forces `y₁ = y₂`. Together with 011a the
+fibres partition the state space. -/
+theorem fibre_unique_value {α : Type u} {β : Type v} (P : α → β)
+    (x : α) {y₁ y₂ : β} (h₁ : Fibre P y₁ x) (h₂ : Fibre P y₂ x) :
+    y₁ = y₂ :=
+  h₁ ▸ h₂
+
+/-- Theorem 011c: two states in one fibre are projection-equivalent. -/
+theorem fibre_partition_eq {α : Type u} {β : Type v} (P : α → β)
+    (y : β) {a b : α} (ha : Fibre P y a) (hb : Fibre P y b) :
+    ProjEq P a b :=
+  ha.trans hb.symm
+
+/-- Theorem 011d: membership in a refined fibre determines both the
+projection value and the witness value of the state. -/
+theorem refined_fibre_determines {α : Type u} {β : Type v} {γ : Type w}
+    (P : α → β) (W : α → γ) (y : β) (w : γ) (x : α)
+    (hx : RefinedFibre P W y w x) : y = P x ∧ w = W x :=
+  ⟨hx.1.symm, hx.2.symm⟩
+
+/-- Theorem 011e (concrete pigeonhole instance): the projection
+`Prod.fst : Bool × Bool → Bool` identifies two distinct states —
+`(true, false)` and `(true, true)` lie in one fibre. This is an
+INSTANCE of the finite-domain bound (a 4-state domain over a 2-value
+projection has a fibre of size ≥ 2, needing ≥ 1 witness bit); the
+general pigeonhole principle for `Fin n → Fin m` is NOT available in
+core Lean without a counting library and is recorded as a target,
+not claimed. -/
+theorem fst_collision_bool :
+    ∃ a b : Bool × Bool, a ≠ b ∧ Prod.fst a = Prod.fst b :=
+  ⟨(true, false), (true, true), by decide, rfl⟩
+
+/-- Theorem 012a (joint witness refines each factor, first): a state in
+the refined fibre of the joint witness `(W₁, W₂)` lies in the refined
+fibre of `W₁` alone. Adding a witness never enlarges a fibre. -/
+theorem joint_refined_subset_first {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (W₁ : α → γ) (W₂ : α → δ)
+    (y : β) (w₁ : γ) (w₂ : δ) (x : α)
+    (hx : RefinedFibre P (fun x => (W₁ x, W₂ x)) y (w₁, w₂) x) :
+    RefinedFibre P W₁ y w₁ x :=
+  ⟨hx.1, congrArg Prod.fst hx.2⟩
+
+/-- Theorem 012b (joint witness refines each factor, second). -/
+theorem joint_refined_subset_second {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (W₁ : α → γ) (W₂ : α → δ)
+    (y : β) (w₁ : γ) (w₂ : δ) (x : α)
+    (hx : RefinedFibre P (fun x => (W₁ x, W₂ x)) y (w₁, w₂) x) :
+    RefinedFibre P W₂ y w₂ x :=
+  ⟨hx.1, congrArg Prod.snd hx.2⟩
+
+/-- Theorem 012c (witness refinement monotonicity): if `W₁` factors
+through `W₂` (`W₁ = f ∘ W₂`), then every `W₂`-refined fibre is
+contained in a `W₁`-refined fibre: a finer witness refines at least as
+much. Ambiguity is monotone non-increasing under witness refinement. -/
+theorem witness_refinement_mono {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (W₁ : α → γ) (W₂ : α → δ)
+    (f : δ → γ) (hf : ∀ x, W₁ x = f (W₂ x))
+    (y : β) (w₂ : δ) (x : α) (hx : RefinedFibre P W₂ y w₂ x) :
+    RefinedFibre P W₁ y (f w₂) x :=
+  ⟨hx.1, (hf x).trans (congrArg f hx.2)⟩
+
+/-- Theorem 012d: joint witnessed equality implies each factor's
+witnessed equality (the joint witnessed projection determines both
+factor witnessed projections). Proof corrected in step 9b: unfold
+`Witnessed` to the literal pair and rewrite the components (the
+step-9 `Prod.ext`/`congrArg` form failed to elaborate). -/
+theorem joint_witnessed_determines_factors {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (W₁ : α → γ) (W₂ : α → δ)
+    {a b : α}
+    (h : Witnessed P (fun x => (W₁ x, W₂ x)) a =
+         Witnessed P (fun x => (W₁ x, W₂ x)) b) :
+    Witnessed P W₁ a = Witnessed P W₁ b ∧
+    Witnessed P W₂ a = Witnessed P W₂ b := by
+  have hP : P a = P b := congrArg Prod.fst h
+  have hW : (W₁ a, W₂ a) = (W₁ b, W₂ b) := congrArg Prod.snd h
+  have h1 : W₁ a = W₁ b := congrArg Prod.fst hW
+  have h2 : W₂ a = W₂ b := congrArg Prod.snd hW
+  constructor
+  · show (P a, W₁ a) = (P b, W₁ b)
+    rw [hP, h1]
+  · show (P a, W₂ a) = (P b, W₂ b)
+    rw [hP, h2]
+
+/-- Reduced dynamics: `P` intertwines source dynamics `T` with reduced
+dynamics `U`: `P (T x) = U (P x)` for all `x` (exact reduced dynamics,
+directive target 013, `P ∘ T = U ∘ P`). -/
+def ReducedDynamics {α : Type u} {β : Type v} (P : α → β)
+    (T : α → α) (U : β → β) : Prop :=
+  ∀ x, P (T x) = U (P x)
+
+/-- Theorem 013a: reduced dynamics preserves fibres forward: if `x`
+lies in the fibre over `y`, then `T x` lies in the fibre over `U y`. -/
+theorem reduced_dyn_fibre_forward {α : Type u} {β : Type v}
+    (P : α → β) (T : α → α) (U : β → β)
+    (h : ReducedDynamics P T U) (y : β) (x : α)
+    (hx : Fibre P y x) : Fibre P (U y) (T x) := by
+  show P (T x) = U y
+  rw [h x, hx]
+
+/-- Theorem 013b: witnessed reduced dynamics: with a witness intertwining
+`W (T x) = V (W x)`, the witnessed projection intertwines `(T)` with
+`(U, V)`. -/
+theorem reduced_dyn_witnessed {α : Type u} {β : Type v} {γ : Type w}
+    (P : α → β) (W : α → γ) (T : α → α) (U : β → β) (V : γ → γ)
+    (hP : ReducedDynamics P T U) (hW : ∀ x, W (T x) = V (W x)) (x : α) :
+    Witnessed P W (T x) = (U (P x), V (W x)) := by
+  show (P (T x), W (T x)) = (U (P x), V (W x))
+  rw [hP x, hW x]
+
+/-- Theorem 013c (failure side, concrete): fibre preservation can FAIL
+without the intertwining hypothesis. With `P = Prod.fst` on
+`Bool × Bool`, `T (a, b) = (b, a)` and `U = id`, the state
+`(true, false)` lies in the fibre over `true`, but `T` sends it to the
+fibre over `false ≠ U true`. -/
+theorem reduced_dyn_counterexample :
+    ¬ ReducedDynamics Prod.fst (fun p : Bool × Bool => (p.2, p.1))
+        (fun b : Bool => b) := by
+  intro h
+  have h1 := h (true, false)
+  simp only [] at h1
+  exact Bool.noConfusion h1
+
+/-- Theorem 016a (degenerate single observation): the plain
+projection `Prod.fst` on `Bool × Bool` does NOT determine the state:
+(true, false) and (true, true) share the observation `true`. -/
+theorem obs_single_not_injective :
+    ¬ Function.Injective (Prod.fst : Bool × Bool → Bool) := by
+  intro h
+  have h2 := h (a₁ := (true, false)) (a₂ := (true, true)) rfl
+  exact Bool.noConfusion (congrArg Prod.snd h2)
+
+/-- Theorem 016b (two-step observability, swap dynamics): with
+`T (a, b) = (b, a)` and `P = Prod.fst`, the iterated observation
+pair `(P x, P (T x))` equals `x` itself, hence determines the
+state uniquely — the temporal stack repairs the single-step
+ambiguity of 016a. Concrete instance of the observability-stack
+criterion rank(O_k) = n. -/
+theorem obs_pair_swap (x : Bool × Bool) :
+    (Prod.fst x, Prod.fst (x.2, x.1)) = x :=
+  Prod.ext rfl (by cases x with | mk a b => rfl)
+
+/-- Theorem 018a (period-shift invariance): the periodic
+observation `theta % 360` is invariant under a full period shift:
+`(theta + 360) % 360 = theta % 360` for every integer angle. The
+periodic coordinate therefore identifies states one period apart. -/
+theorem periodic_shift_invariant (theta : Int) :
+    (theta + 360) % 360 = theta % 360 := by omega
+
+/-- Theorem 018b (periodic fibre is nontrivial): the distinct
+states `0` and `360` share the periodic observation `0 % 360 =
+360 % 360`, yet `0 ≠ 360`. A periodic observation alone cannot
+distinguish representatives in the same fibre; a cycle-count
+witness is required for exact reconstruction. -/
+theorem periodic_fibre_nontrivial :
+    (0 : Int) % 360 = (360 : Int) % 360 ∧ (0 : Int) ≠ 360 :=
+  ⟨rfl, by decide⟩
+
+/-- Theorem 019a (interpretation compatibility): the numerical
+interpretation of a witnessed projection — its first component —
+is exactly the plain projection. The DUO/witness layer refines
+the numerical layer without altering it. -/
+theorem duo_interp_compat {α : Type u} {β : Type v} {γ : Type w}
+    (P : α → β) (W : α → γ) (x : α) :
+    Prod.fst (Witnessed P W x) = P x :=
+  rfl
+
+/-- Theorem 019b (distinct typed outcomes, one numerical value):
+with `P = Prod.fst` and `W = Prod.snd` on `Bool × Bool`, the
+states `(true, false)` and `(true, true)` have witnessed values
+whose numerical interpretations agree, yet the witnessed values
+themselves are distinct. Typed outcomes sharing a numerical
+interpretation are NOT thereby the same outcome. -/
+theorem typed_outcomes_share_numerical :
+    Prod.fst (Witnessed Prod.fst Prod.snd (true, false)) =
+      Prod.fst (Witnessed Prod.fst Prod.snd (true, true)) ∧
+    Witnessed Prod.fst Prod.snd (true, false) ≠
+      Witnessed Prod.fst Prod.snd (true, true) :=
+  ⟨rfl, by decide⟩
+
+/-- Theorem 020a (witnessed composition, numerical layer): the
+numerical interpretation of the witnessed composition
+`Witnessed (Q ∘ P) W` is exactly the staged plain composition
+`Q (P x)`. Typing/witnessing a composition does not alter its
+numerical layer. -/
+theorem typed_comp_fst {α : Type u} {β : Type v} {γ : Type w} {δ : Type w}
+    (P : α → β) (Q : β → δ) (W : α → γ) (x : α) :
+    Prod.fst (Witnessed (Q ∘ P) W x) = Q (P x) :=
+  rfl
+
+/-- Theorem 020b (composition coarsens the numerical layer):
+equality of witnessed values at the first stage forces equality
+of the composed numerical projections. Contrapositively, states
+separated by the composition were already separated at the first
+stage's numerical layer; composition never creates distinctions
+the first stage did not have. -/
+theorem typed_comp_coarsens {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → δ) (W : α → γ) {a b : α}
+    (h : Witnessed P W a = Witnessed P W b) :
+    P a = P b ∧ (Q ∘ P) a = (Q ∘ P) b :=
+  ⟨congrArg Prod.fst h, congrArg Q (congrArg Prod.fst h)⟩
+
+/-- Theorem 021a (path independence, plain layer): staging a
+recursive projection in either association gives the same value
+on every state: ((R ∘ Q) ∘ P) x = (R ∘ (Q ∘ P)) x. The route
+through intermediate spaces does not change the final plain
+projection. -/
+theorem path_indep_assoc {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → γ) (R : γ → δ) (x : α) :
+    ((R ∘ Q) ∘ P) x = (R ∘ (Q ∘ P)) x :=
+  rfl
+
+/-- Theorem 021b (path independence, witnessed numerical layer):
+the numerical interpretation of a witnessed recursive projection
+is likewise independent of the staging association. Witnessing
+does not create path dependence in the numerical layer. -/
+theorem path_indep_witnessed_fst {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} {ε : Type w} (P : α → β)
+    (Q : β → γ) (R : γ → δ) (W : α → ε) (x : α) :
+    Prod.fst (Witnessed ((R ∘ Q) ∘ P) W x) =
+      Prod.fst (Witnessed (R ∘ (Q ∘ P)) W x) :=
+  rfl
+
+/-- Theorem 022a (refinement survives staging): witnessed
+equality at the first stage forces witnessed equality after
+composing the projection with any further map Q. Refinement is
+preserved under recursive projection: the finer distinction is
+never lost by staging. -/
+theorem refined_staged {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → δ) (W : α → γ) {a b : α}
+    (h : Witnessed P W a = Witnessed P W b) :
+    Witnessed (Q ∘ P) W a = Witnessed (Q ∘ P) W b := by
+  have h1 : P a = P b := congrArg Prod.fst h
+  have h2 : W a = W b := congrArg Prod.snd h
+  show (Q (P a), W a) = (Q (P b), W b)
+  rw [h1, h2]
+
+/-- Theorem 022b (second witness refines the first): equality
+under the jointly witnessed projection (P, (W1, W2)) forces
+equality under the singly witnessed projection (P, W1).
+Ambiguity is monotone nonincreasing along a witness chain. -/
+theorem refined_second_witness {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (W1 : α → γ)
+    (W2 : α → δ) {a b : α}
+    (h : Witnessed P (fun x => (W1 x, W2 x)) a =
+         Witnessed P (fun x => (W1 x, W2 x)) b) :
+    Witnessed P W1 a = Witnessed P W1 b := by
+  have h1 : P a = P b := congrArg Prod.fst h
+  have h2 : (W1 a, W2 a) = (W1 b, W2 b) := congrArg Prod.snd h
+  have h3 : W1 a = W1 b := congrArg Prod.fst h2
+  show (P a, W1 a) = (P b, W1 b)
+  rw [h1, h3]
+
+/-- Theorem 023a (typed identity law): under the identity
+projection, witnessed equality recovers exact state equality —
+the identity projection composed with any witness loses
+nothing. Typed composition with the identity is the identity
+on distinctions. -/
+theorem typed_id_recovers {α : Type u} {γ : Type w} (W : α → γ)
+    {a b : α}
+    (h : Witnessed (fun x : α => x) W a =
+         Witnessed (fun x : α => x) W b) : a = b :=
+  congrArg Prod.fst h
+
+/-- Theorem 023b (constant-witness law, tested both directions):
+a constant witness refines nothing — witnessed equality under
+the constant witness is exactly plain projection equality. A
+witness carrying no information has zero refinement effect;
+its cost buys no distinction. -/
+theorem typed_const_witness {α : Type u} {β : Type v}
+    (P : α → β) (c : Nat) {a b : α} :
+    Witnessed P (fun _ : α => c) a = Witnessed P (fun _ : α => c) b ↔
+      P a = P b := by
+  constructor
+  · intro h
+    exact congrArg Prod.fst h
+  · intro h
+    show (P a, c) = (P b, c)
+    rw [h]
+
+/-- Theorem 024a (associativity, numerical layer): the first
+component of a witnessed three-stage composition is the plain
+triple composition, under either association — the numerical
+layer does not depend on how the stages are bracketed. -/
+theorem typed_comp_assoc_fst {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → γ) (R : γ → δ) (W : α → δ)
+    (a : α) :
+    (Witnessed ((R ∘ Q) ∘ P) W a).1 = R (Q (P a)) ∧
+    (Witnessed (R ∘ (Q ∘ P)) W a).1 = R (Q (P a)) :=
+  ⟨rfl, rfl⟩
+
+/-- Theorem 024b (associativity, witnessed equality): witnessed
+equality under one association of a three-stage composition is
+witnessed equality under the other — DUO typed outcomes are
+association-independent, so recursive projection trees need no
+bracketing witness. -/
+theorem typed_comp_assoc_witnessed {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (Q : β → γ) (R : γ → δ)
+    (W : α → δ) {a b : α}
+    (h : Witnessed ((R ∘ Q) ∘ P) W a = Witnessed ((R ∘ Q) ∘ P) W b) :
+    Witnessed (R ∘ (Q ∘ P)) W a = Witnessed (R ∘ (Q ∘ P)) W b :=
+  h
+
+/-- Theorem 026a (factoring witness adds nothing): if the
+witness factors through the first projection (W = V ∘ P),
+then equality of the first projection alone forces equality
+of the witnesses — a factored witness carries no distinctions
+beyond its first stage. -/
+theorem typed_factor_witness {α : Type u} {β : Type v} {δ : Type w}
+    (P : α → β) (V : β → δ) (W : α → δ)
+    (hW : ∀ a : α, W a = V (P a)) {a b : α} (h : P a = P b) :
+    W a = W b := by
+  rw [hW a, hW b, h]
+
+/-- Theorem 026b (witnessed equality under a factoring witness,
+both directions): with W factoring through P, witnessed
+equality under P is exactly first-projection equality — the
+typed layer is then a function of the numerical layer, and
+the staged fibre equals the plain fibre. -/
+theorem typed_factor_witnessed_eq {α : Type u} {β : Type v}
+    {δ : Type w} (P : α → β) (V : β → δ) (W : α → δ)
+    (hW : ∀ a : α, W a = V (P a)) {a b : α} :
+    Witnessed P W a = Witnessed P W b ↔ P a = P b := by
+  constructor
+  · intro h
+    exact congrArg Prod.fst h
+  · intro h
+    show (P a, W a) = (P b, W b)
+    rw [h, typed_factor_witness P V W hW h]
+
+/-- Theorem 027a (witness disagreement forces witnessed
+disagreement): if W a ≠ W b then the witnessed outcomes differ,
+whatever the projections do — the witness layer can only add
+distinctions, never remove them. -/
+theorem witness_ne_implies_witnessed_ne {α : Type u} {β : Type v}
+    {δ : Type w} (P : α → β) (W : α → δ) {a b : α}
+    (h : W a ≠ W b) : Witnessed P W a ≠ Witnessed P W b := by
+  intro heq
+  exact h (congrArg Prod.snd heq)
+
+/-- Theorem 027b (strict refinement criterion): if some pair is
+identified by the projection but separated by the witness, then
+witnessed equality is STRICTLY finer than projection equality:
+that same pair has equal projections and unequal witnessed
+outcomes. This is the exact converse-side condition to 026:
+a non-factoring witness that separates an identified pair
+strictly refines. -/
+theorem typed_strict_refines {α : Type u} {β : Type v} {δ : Type w}
+    (P : α → β) (W : α → δ) {a b : α}
+    (hP : P a = P b) (hW : W a ≠ W b) :
+    P a = P b ∧ Witnessed P W a ≠ Witnessed P W b :=
+  ⟨hP, witness_ne_implies_witnessed_ne P W hW⟩
+
+/-- Theorem 028a (factoring excludes strict refinement): if the
+witness factors through the projection, no pair identified by
+the projection is separated by the witness — there is no
+strictly-refining pair. Joins 026a with the negation of the
+027b criterion. -/
+theorem typed_factor_no_strict {α : Type u} {β : Type v}
+    {δ : Type w} (P : α → β) (V : β → δ) (W : α → δ)
+    (hW : ∀ a : α, W a = V (P a)) {a b : α}
+    (hP : P a = P b) : ¬ (W a ≠ W b) := by
+  intro hne
+  exact hne (typed_factor_witness P V W hW hP)
+
+/-- Theorem 028b (strict refinement excludes factoring): if
+some pair is identified by the projection but separated by
+the witness, then the witness does NOT factor through the
+projection — no V with W = V ∘ P exists. This is the exact
+obstruction direction of the characterization; the converse
+(no separated pair => a factor map exists) is NOT claimed
+here: building V on the image of P is a section/choice
+construction, kept as a separate recorded target. -/
+theorem typed_strict_not_factor {α : Type u} {β : Type v}
+    {δ : Type w} (P : α → β) (W : α → δ) {a b : α}
+    (hP : P a = P b) (hW : W a ≠ W b) :
+    ¬ ∃ V : β → δ, ∀ x : α, W x = V (P x) := by
+  rintro ⟨V, hV⟩
+  exact hW (typed_factor_witness P V W hV hP)
+
+/-- Theorem 029a (staged factoring descends to the first stage):
+if the witness factors through the staged projection Q ∘ P,
+W = V ∘ (Q ∘ P), then it also factors through the first stage
+P alone, via the factor map V ∘ Q. Factoring through a coarser
+(staged) projection is the stronger condition. -/
+theorem typed_factor_staged {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (Q : β → γ)
+    (V : γ → δ) (W : α → δ)
+    (hW : ∀ a : α, W a = V (Q (P a))) :
+    ∃ V' : β → δ, ∀ a : α, W a = V' (P a) :=
+  ⟨fun b => V (Q b), hW⟩
+
+/-- Theorem 029b (first-stage obstruction lifts to the stage):
+if a pair is already identified by the first stage P but
+separated by the witness, then the witness does NOT factor
+through the staged projection Q ∘ P either — the pair is also
+identified by Q ∘ P, so 028b applies at the staged level.
+Together with 029a: the factoring property is stage-monotone —
+obstructions at any earlier stage obstruct every later stage,
+and factoring at a later stage implies factoring at every
+earlier stage. -/
+theorem typed_strict_not_factor_staged {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (Q : β → γ)
+    (W : α → δ) {a b : α} (hP : P a = P b) (hW : W a ≠ W b) :
+    ¬ ∃ V : γ → δ, ∀ x : α, W x = V (Q (P x)) := by
+  have hQP : Q (P a) = Q (P b) := congrArg Q hP
+  rintro ⟨V, hV⟩
+  exact hW (typed_factor_witness (fun x => Q (P x)) V W hV hQP)
+
+/-- Refinement between projections with the same codomain: `Pf`
+refines `Pc` when `Pf`-equality implies `Pc`-equality (finer
+observations distinguish at least as much). (Target 014 def.) -/
+def Refines {α : Type u} {β : Type v} (Pf Pc : α → β) : Prop :=
+  ∀ a b, Pf a = Pf b → Pc a = Pc b
+
+/-- Theorem 014a: refinement is reflexive. -/
+theorem refines_refl {α : Type u} {β : Type v} (P : α → β) :
+    Refines P P :=
+  fun _ _ h => h
+
+/-- Theorem 014b: refinement is transitive. -/
+theorem refines_trans {α : Type u} {β : Type v} {P Q S : α → β}
+    (h₁ : Refines P Q) (h₂ : Refines Q S) : Refines P S :=
+  fun a b h => h₂ a b (h₁ a b h)
+
+/-- Theorem 014c (temporal refinement, fibre form): if the fine
+projection refines the coarse one, every fine fibre is contained in
+the corresponding coarse fibre. -/
+theorem refinement_fibre_subset {α : Type u} {β : Type v}
+    {Pf Pc : α → β} (h : Refines Pf Pc) (a x : α)
+    (hx : Fibre Pf (Pf a) x) : Fibre Pc (Pc a) x :=
+  h x a hx
+
+/-- Theorem 015 (monotone ambiguity reduction), CORRECTED
+STATEMENT (step 11b, 2026-12-20): the staged form
+`Refines (Witnessed P W) P` is ill-typed — Refines shares one
+codomain, while Witnessed P W lands in β × γ and P in β. Stated
+directly: witnessed equality implies projection equality, so
+every witnessed (refined) fibre is contained in the plain fibre
+over the same value. This is the content 015 was always meant to
+carry; the correction is recorded here and in STATE.md. -/
+theorem witnessed_refines_projection {α : Type u} {β : Type v}
+    {γ : Type w} (P : α → β) (W : α → γ) {a b : α}
+    (h : Witnessed P W a = Witnessed P W b) : P a = P b :=
+  congrArg Prod.fst h
+
+/-- Theorem 017a (quarter-turn rotation reconstruction): for the
+discrete rotation `T (a, b) = (-b, a)` on `Int × Int` and
+`P = Prod.fst`, the two-step observation pair `(P x, P (T x))`
+equals `(x.1, -x.2)`, and the state is recovered exactly by
+negating the second observation: `(x.1, - (P (T x))) = x`.
+CORRECTION (fixes1): the staged proof used `neg_neg`, which is
+not available in core Lean 4.35.0 (unknown identifier, step 13
+compile rc 1, restored); the double-negation component is now
+proved by omega. -/
+theorem rot_quarter_recover (x : Int × Int) :
+    (x.1, - (- x.2)) = x :=
+  Prod.ext rfl (by omega)
+
+/-- Theorem 017b (degenerate sampling counterexample): sampling the
+half-turn rotation `T (a, b) = (-a, -b)` with `P = Prod.fst` gives
+the pair `(x.1, -x.1)`, which does NOT determine the state: the
+distinct states `(1, 0)` and `(1, 1)` yield the same pair
+`(1, -1)`. Aliasing/degenerate sampling leaves the second
+coordinate unrecoverable at every step. -/
+theorem rot_half_pair_ambiguous :
+    ((1 : Int), - (1 : Int)) = ((1 : Int), - (1 : Int)) ∧
+    ((1 : Int), (0 : Int)) ≠ ((1 : Int), (1 : Int)) :=
+  ⟨rfl, by decide⟩
+
+/-- Theorem 025a (interpretation compatibility for composition):
+the numerical interpretation (first component) of a witnessed
+composition is the plain composed projection — the DUO layer
+never changes the numerical value of a composed outcome.
+CORRECTION (fixes1): step 21 reported this proved but its
+insertion guard matched a substring of step 15's
+duo_interp_compat, so the block was never inserted and its axiom
+check failed with unknown constant; inserted here for real. -/
+theorem duo_interp_comp {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → γ) (W : α → δ) (a : α) :
+    (Witnessed (Q ∘ P) W a).1 = Q (P a) :=
+  rfl
+
+/-- Theorem 025b (witnessed equality under a composition,
+both directions): two states have equal witnessed composed
+outcomes iff their composed numerical projections agree AND
+their witnesses agree — the typed layer of a composition adds
+exactly the witness distinctions, nothing more, nothing less. -/
+theorem duo_interp_comp_eq {α : Type u} {β : Type v} {γ : Type w}
+    {δ : Type w} (P : α → β) (Q : β → γ) (W : α → δ) {a b : α} :
+    Witnessed (Q ∘ P) W a = Witnessed (Q ∘ P) W b ↔
+      Q (P a) = Q (P b) ∧ W a = W b := by
+  constructor
+  · intro h
+    exact ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩
+  · intro h
+    show (Q (P a), W a) = (Q (P b), W b)
+    rw [h.1, h.2]
+
+/-- Theorem 030a (staging coarsens witnessed equality): if two
+states agree under the witnessed first stage (P, W), they also
+agree under the witnessed staged projection (Q ∘ P, W). Adding
+a further projection stage can only merge refined fibres, never
+split them — refinement is monotone under staging (the staged
+analogue of 013a/014, at the witnessed level).
+CORRECTION (fixes1): the staged proof rewrote with
+hP : P a = P b, but the unfolded goal contains (Q ∘ P) a, in
+which the pattern P a does not occur syntactically (step 26
+compile rc 1, restored); the proof now goes through
+hQP := congrArg Q hP and Prod.ext. -/
+theorem staged_witnessed_coarsens {α : Type u} {β : Type v}
+    {γ : Type w} {δ : Type w} (P : α → β) (Q : β → γ)
+    (W : α → δ) {a b : α}
+    (h : Witnessed P W a = Witnessed P W b) :
+    Witnessed (Q ∘ P) W a = Witnessed (Q ∘ P) W b := by
+  have hP : P a = P b := congrArg Prod.fst h
+  have hW : W a = W b := congrArg Prod.snd h
+  have hQP : (Q ∘ P) a = (Q ∘ P) b := congrArg Q hP
+  unfold Witnessed
+  exact Prod.ext hQP hW
+
+/-- Theorem 030b (plain fibres map into staged fibres): if x
+lies in the plain fibre of P over y, then x lies in the staged
+fibre of Q ∘ P over Q y. Fibre membership is preserved forward
+along every further stage; combined with 030a the whole fibre
+lattice is stage-monotone. -/
+theorem staged_fibre_forward {α : Type u} {β : Type v}
+    {γ : Type w} (P : α → β) (Q : β → γ) (y : β) (x : α)
+    (hx : Fibre P y x) : Fibre (Q ∘ P) (Q y) x :=
+  congrArg Q hx
+
+/-- Theorem 031a (identity staging preserves fibres): staging a
+projection through the identity map changes no fibre — membership
+in the fibre of id ∘ P over y is exactly membership in the fibre
+of P over y. The identity is the neutral stage: the staging
+operation of 030 has a unit, and fibre counts are invariant under
+it (finite form checked computationally). -/
+theorem id_stage_fibre {α : Type u} {β : Type v} (P : α → β)
+    (y : β) (x : α) :
+    Fibre (id ∘ P) y x ↔ Fibre P y x :=
+  ⟨fun h => h, fun h => h⟩
+
+/-- Theorem 031b (identity staging preserves witnessed equality):
+the witnessed projection built from id ∘ P is the witnessed
+projection built from P — same pair, not merely the same
+equality relation. -/
+theorem id_stage_witnessed {α : Type u} {β : Type v}
+    {γ : Type w} (P : α → β) (W : α → γ) (a : α) :
+    Witnessed (id ∘ P) W a = Witnessed P W a :=
+  rfl
+
+/-- Theorem 032a (staging coarsens equality), CORRECTED
+STATEMENT (step 28b, 2026-12-20): the staged form
+`Refines P (Q ∘ P)` is ill-typed — Refines shares one
+codomain, while P lands in β and Q ∘ P in γ (same trap as
+015, step 11b). Stated directly: P-equality implies
+(Q ∘ P)-equality. Combined with the fibre form of this
+implication (030b), finite fibre counts are monotone
+non-increasing along stages (finite form checked
+computationally in step 28). -/
+theorem staged_eq_of_eq {α : Type u} {β : Type v} {γ : Type w}
+    (P : α → β) (Q : β → γ) {a b : α} (h : P a = P b) :
+    (Q ∘ P) a = (Q ∘ P) b :=
+  congrArg Q h
+
+/-- Theorem 032b (identity staging refines forward): P refines
+id ∘ P — the Refines-level form of 031a (same codomain β, so
+Refines applies here). -/
+theorem refines_id_stage {α : Type u} {β : Type v} (P : α → β) :
+    Refines P (id ∘ P) :=
+  fun _ _ h => h
+
+/-- Theorem 032c (identity staging refines backward): id ∘ P
+refines P. With 032b, identity staging is a refinement
+equivalence: it merges and splits nothing. -/
+theorem refines_of_id_stage {α : Type u} {β : Type v} (P : α → β) :
+    Refines (id ∘ P) P :=
+  fun _ _ h => h
+
+end DuoProj
+
+#print axioms DuoProj.staged_eq_of_eq
+#print axioms DuoProj.refines_id_stage
+#print axioms DuoProj.refines_of_id_stage

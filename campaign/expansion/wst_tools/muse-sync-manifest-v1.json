@@ -1,0 +1,22 @@
+{
+  "schema": "wst-muse-sync-manifest-v1",
+  "created_at": 1798258070.838824,
+  "canonical_host": "tbi-production-4",
+  "connector": "custom.wst-tools",
+  "command": "/usr/bin/python3",
+  "args": [
+    "/datastore2/xavi-wg/math/Witness-State-Theory/campaign/expansion/wst_tools/server_stdio.py"
+  ],
+  "working_directory": "/datastore2/xavi-wg/math/Witness-State-Theory/campaign/expansion/wst_tools",
+  "files_sha256": {
+    "wst_tools.py": "4a7332aec904e4660491c1ffca2295899f889f69abc9386ca57f1c81f149646f",
+    "server_stdio.py": "624c9ba199444e65f91861c062a3e36dcd4dcfae0cb2bf8d840ae854283ea71d",
+    "tools.json": "5e395a406b85d23bc1a789da8b99424d76c0a156b6f2798b9fcf62b9efb883b8",
+    "selftest.py": "aab92dfbdf44fa1615acc9d444151783b54d0e25b28a2b67a30eb55b93d166d7"
+  },
+  "backend": "canonical k3s dispatcher",
+  "automatic_external_scheduling": true,
+  "registry_authoritative": false,
+  "status": "shared Xavi MCP v3 registry; package locally verified; Muse invocation not independently observed",
+  "updated_at": 1798268849.5251865
+}

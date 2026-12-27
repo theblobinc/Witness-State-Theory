@@ -1,0 +1,156 @@
+section{Witnessed Lie Algebras and Characteristic-Dependent Structural Collapse}
+\label{ch:witnessed-lie}
+
+subsection{Scope and standing of results}
+This chapter extends the witnessed-projection framework to algebraic
+quotients: reduction modulo $p$ and quotients $L/I$ are projections in
+the sense of this paper, and the chapter studies what they preserve,
+what they collapse, and what witnesses recover. Established algebra,
+existing Witness State Theory results, new DUO definitions, newly proved
+extensions, computational observations, and conjectures are kept
+distinct throughout; standard Lie theory is never claimed as a
+discovery of this programme.
+
+subsection{Brackets over rings: three separate conditions}
+Bilinearity, alternation ($[x,x]=0$), and skew-symmetry
+($[x,y]=-[y,x]$) are separate conditions. Alternation plus bilinearity
+implies skew-symmetry over any commutative ring; skew-symmetry implies
+alternation when multiplication by $2$ is injective on the module; the
+converse fails in characteristic $2$ (Section~\ref{sec:wl-cex}).
+Formalized: WL001, WL002 (Lean, core 4.35.0).
+
+subsection{The characteristic-$2$ counterexamples}
+\label{sec:wl-cex}
+(1) $V$ one-dimensional over $\mathbb{F}_2$, $[x,y]=xy$: bilinear and
+skew-symmetric, alternation fails at $x=1$; its Jacobi expression fails
+independently (cyclic sum $=xyz$) --- the example refutes
+skew~$\Rightarrow$~alternation only. (2) $V$ with basis $e,z$ over
+$\mathbb{F}_2$, $[e,e]=z$, all other basis brackets $0$: bilinear,
+skew-symmetric, Jacobi holds (every depth-$2$ bracket vanishes), and
+alternation fails. Bilinearity $+$ skew $+$ Jacobi do not imply
+alternation in characteristic $2$. Formalized: WL003; permanent
+regression tests in the computational suite.
+
+subsection{The integer $\mathfrak{sl}_2$ reference}
+$E,F,H$ standard, commutator bracket: $[H,E]=2E$, $[H,F]=-2F$,
+$[E,F]=H$, verified exactly over $\mathbb{Z}$, $\mathbb{Q}$, and
+$\mathbb{F}_p$ for $p\in\{2,3,5,7\}$ computationally, and over
+$\mathbb{Z}$ in Lean (WL006).
+
+subsection{Characteristic collapse at $p=2$}
+$-1=1$, $H$ becomes the identity matrix, $2E=-2F=0$; the reduced table
+is $[H,E]=0$, $[H,F]=0$, $[E,F]=H$. The reduced algebra has $H$ central
+(WL006, Lean) and is isomorphic to the $3$-dimensional Heisenberg
+algebra over $\mathbb{F}_2$ (computationally verified; Lean target).
+Structural collapse is \emph{not} vector-space dimension reduction: the
+reduced algebra keeps $3$ basis dimensions.
+
+subsection{Structural invariants across characteristics}
+Centre and derived-algebra dimensions, nilpotency class, solvability,
+adjoint ranks, centralizers, structure constants, and Killing-form rank
+are compared across $p\in\{2,3,5,7,11,13,17,19,23,29,31\}$ in the
+structural experiments; exceptional characteristics are analyzed via
+ranks, integer minors, and divisibility --- never as universal theorems
+from a finite scan.
+
+subsection{DUO coefficients and Mod $p{+}1$}
+The canonical DUO contract $N=c(M-1)+r$, $1\le r\le M-1$, $c\ge0$
+(source: \texttt{DUO\_MATH\_NUMERALS\_V0\_1.md}, hashed in the lab's
+source inventory). For mod $p$: $N=cp+r$, $1\le r\le p$,
+$\pi_p(N)=r\bmod p$. Decomposition and reconstruction are proved in
+Lean for $p\in\{2,3,5\}$ (WL008) and verified computationally in
+general; the general-$p$ Lean proof is an open target. The signed
+extension \texttt{duo-signed-v0.1} is explicitly versioned, with typed
+additive-identity outcomes; the witnessed representation is never
+claimed to \emph{be} the field $\mathbb{F}_p$.
+
+subsection{Witnessed characteristic projection}
+$\Pi_p(n)=(\pi_p(n),W_p(n))$ with witness strengths W0 (residue only),
+W1 ($+$ vanishing classification), W2 ($+$ sign and DUO type), W3 ($+$
+cycle information sufficient for exact coefficient reconstruction), W4
+(full derivation and provenance). Coefficient reconstruction and
+derivation reconstruction are different objectives.
+
+subsection{Typed vanishing for Lie data}
+Classifications are structured, multiply-applicable predicates (never
+one forced enumeration): IntrinsicAdditiveIdentity, ExactCancellation,
+AlternatingSelfBracket, CommutingPair, StructuralZero,
+CharacteristicAnnihilation, ProjectionKernel, TorsionAnnihilation,
+CentralElement, DerivedAlgebraCollapse, JacobiCancellation,
+JacobiResidualAnnihilation, UnobservedSource, UnknownProvenance,
+InadmissibleBracket, UndefinedOperation. Each carries a numerical
+interpretation; soundness of asserted classifications is tested.
+
+subsection{The witnessed Jacobi identity}
+$J(x,y,z)=[x,[y,z]]+[y,[z,x]]+[z,[x,y]]$. For $\mathfrak{sl}_2$,
+$J(H,E,F)=0$ with terms $0$, $2H$, $-2H$ recorded individually.
+
+subsection{The modified bracket: a residual invisible mod $2$}
+The candidate bracket with $[H,E]:=-2E$ (reversed bracket consistently,
+others unchanged) has $J_{\mathrm{modified}}(H,E,F)=4H$ over
+$\mathbb{Z}$: it violates Jacobi and is therefore a candidate
+alternating bilinear algebra, not a Lie algebra. Mod $2$ the two tables
+coincide and the reduced residual vanishes; sufficient witnesses keep
+the derivations distinguishable. Computationally verified (P4);
+projected residual vanishes iff the source residual lies in the
+projection kernel, verified on both tables with negative controls.
+
+subsection{Preservation versus reflection}
+A compatible surjective homomorphism preserves identities; reflection
+fails in general (the modified bracket mod $2$ is the running
+counterexample). $P(R)=0$ iff $R\in\ker P$. Reflection conditions ---
+injectivity on the residual domain, trivial intersection of the kernel
+with possible residuals, source magnitude bounds, supplementary
+witnesses, multiple independent compatible projections --- are research
+targets. IdentityPreserving, IdentityReflecting, WitnessReflecting,
+ProjectionFaithful, and StructurallyAmbiguous are defined and their
+proved relationships recorded.
+
+subsection{Ideals and quotients}
+$L/I$ with the ideal condition making the class bracket well-defined;
+$P^{-1}(Z(L/I))=\{x\in L:[x,L]\subseteq I\}$; the image of the centre
+distinguished from the centre of the quotient; witness classifications
+for induced centrality and commutativity.
+
+subsection{Minimum Lie witnesses}
+Objectives A (full source table), B (Jacobi verdict), C (vanishing
+classification), and D (full derivation) have potentially different
+minimum costs and are measured separately. No fixed finite bit bound
+is asserted for unbounded coefficients.
+
+subsection{Structural experiments}
+Abelian, $2$-dimensional nonabelian, Heisenberg, $\mathfrak{sl}_2$,
+$\mathfrak{sl}_3$, and small graph-defined algebras, reduced at
+$p\in\{2,3,5,7,11,13,17,19,23,29,31\}$ with exact finite-field linear
+algebra; full invariant, witness-cost, and ambiguity measurements per
+reduction; reproducible datasets with independent checks.
+
+subsection{Formalization status}
+WL001--WL008 as recorded in the lab \texttt{STATE.md} with compilation
+receipts and axiom inspection (core Lean 4.35.0, no \texttt{sorry}, no
+custom axioms). Imported theorems are distinguished from original
+formalizations.
+
+subsection{Visualization}
+The lab visualizer's Lie mode (source versus projected tables,
+characteristic selection, DUO display, centre/derived/kernel
+highlighting, Jacobi residual inspection, typed vanishing explanations)
+is driven by the same computation engine as the tests.
+
+subsection{Open problems}
+General-$p$ DUO decomposition in Lean; Heisenberg isomorphism in Lean;
+reflection criteria; minimum-witness costs for objectives A--D;
+quotient centre preimage in Lean (WL sequence continues).
+
+subsection{Claim registry for this chapter}
+Alternation/skew criterion: formally proved (WL001--WL002).
+Characteristic-$2$ counterexamples: formally proved (WL003) and
+computationally verified. $\mathfrak{sl}_2$ relations over
+$\mathbb{Z}$: formally proved (WL006). Mod-$2$ collapse and $H$
+centrality: formally proved (WL006); Heisenberg isomorphism:
+computationally verified, Lean proof open. Modified residual $4H$:
+computationally verified, Lean target WL019--WL020. DUO decomposition:
+formally proved for $p\in\{2,3,5\}$ (WL008), computationally verified
+in general. Everything else in this chapter is analytically
+established, empirically observed within stated bounds, or explicitly
+conjectured, as marked at each claim.

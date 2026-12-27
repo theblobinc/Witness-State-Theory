@@ -1,0 +1,1157 @@
+{
+  "full_pass": false,
+  "packages": {
+    "mpmath": "0.0.0",
+    "numpy": "2.4.6",
+    "sympy": "1.12"
+  },
+  "passed": false,
+  "platform": "Linux-6.8.0-155-lowlatency-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "results": [
+    {
+      "exit": 0,
+      "name": "verify_accelerated_worker.py",
+      "output_sha256": "c67e5cb7b3358e011cc1d3ec7d01f26536dfdbc08c45c6b25840558a5cf8104c"
+    },
+    {
+      "exit": 0,
+      "name": "verify_adaptive_mesh.py",
+      "output_sha256": "56b3dbf88430ff0c663e9099b2e6ee15d182c507fc10fda3d7deec9a7e0cf21a"
+    },
+    {
+      "exit": 0,
+      "name": "verify_array_sparse_index.py",
+      "output_sha256": "f443d91dc2b48ea0a4563631fcf5ae93f082a16f2cda24bca34d62040c2070ab"
+    },
+    {
+      "exit": 0,
+      "name": "verify_bigraded_signature.py",
+      "output_sha256": "945dc10b891b30d7b3b86d7341f742532c0d0f8b24f697c2a33cb92b915414a1"
+    },
+    {
+      "exit": 0,
+      "name": "verify_bloch.py",
+      "output_sha256": "de3b3933a8327a7409b9066b3fa0ec6e9a792b02e743b8058525e21c1830a119"
+    },
+    {
+      "exit": 1,
+      "name": "verify_bounded_worker.py",
+      "output_sha256": "de7b66ca81d23a0ca4518c02e2ef5c0b8edb492e54ce5b712d557cacc212dc0e"
+    },
+    {
+      "exit": 0,
+      "name": "verify_channels.py",
+      "output_sha256": "a1aa57a7666018f0c7a0e46385d6e12c8c500b2b280c4240ca5878acf0d50e9c"
+    },
+    {
+      "exit": 0,
+      "name": "verify_circuit.py",
+      "output_sha256": "6ea40071ae81eecc988b73aeeb0c3deb4fbf24df86affcf99b3776d3368164b4"
+    },
+    {
+      "exit": 0,
+      "name": "verify_cluster_controller.py",
+      "output_sha256": "979cc4b26392c58bd2aaf00b6b4603f7d8cc15f3d3d2ed7ef46f4d9262a225be"
+    },
+    {
+      "exit": 0,
+      "name": "verify_cluster_dispatch.py",
+      "output_sha256": "35e06b523d58d28ab10eb2f340288cda43ce0bab2a55c06d8509d892a970559c"
+    },
+    {
+      "exit": 0,
+      "name": "verify_codec.py",
+      "output_sha256": "d22d267b9859a36f84975bda127a418e50513eb28a49fbea0f5c13cc7e88966f"
+    },
+    {
+      "exit": 0,
+      "name": "verify_cross_task_expression_reuse.py",
+      "output_sha256": "176cec3d53bed3f16b3c9e27e56b2174b8a851fc1505427b53651c6b86ee5cfd"
+    },
+    {
+      "exit": 0,
+      "name": "verify_deferred_expression_graph.py",
+      "output_sha256": "ceea1ed8791bc0e44fae54ff0aae4f36a59b349482346d55153113e7a8304b01"
+    },
+    {
+      "exit": 0,
+      "name": "verify_deferred_object_store.py",
+      "output_sha256": "b04490289627c62477ca3be057358730d0a8426417640442a57abf927783c9de"
+    },
+    {
+      "exit": 0,
+      "name": "verify_edge_mesh.py",
+      "output_sha256": "c3d50083cc37c979b81627f2b8a64aaf17f2f7d291bb9d7693c312f2d621e454"
+    },
+    {
+      "exit": 0,
+      "name": "verify_edge_transport.py",
+      "output_sha256": "0d542c90c293e27738ab864b204ef54ec20b83a8fe385f543de26d2b3dd4caf7"
+    },
+    {
+      "exit": 0,
+      "name": "verify_edge_witness.py",
+      "output_sha256": "e879f50694e7c51a2a609c31a6c02b8eb3750209bf662ea12d0ca6b802814156"
+    },
+    {
+      "exit": 0,
+      "name": "verify_edge_witness_render.py",
+      "output_sha256": "06f4cd3b815b07cb23028174ecf6d94afb14da39b4faa07ac834c2f10ce0a644"
+    },
+    {
+      "exit": 0,
+      "name": "verify_entanglement.py",
+      "output_sha256": "30d60caeb181687338358a443652d66d25358562e59275afe281987f3a54c5b8"
+    },
+    {
+      "exit": 0,
+      "name": "verify_error_correction.py",
+      "output_sha256": "714d07b959c486a290dec3f163e8d51f870f2cc6bf48fafd98070572a0a187fd"
+    },
+    {
+      "exit": 0,
+      "name": "verify_exact_polygon.py",
+      "output_sha256": "0ab328802c63a7554ef34945bfb6553f12f22ef108567713c7d8a21617ca728b"
+    },
+    {
+      "exit": 0,
+      "name": "verify_expression_object_store.py",
+      "output_sha256": "29c0e1ea423ab16abcb2a842c25347ae3475ea0ae09a0f90c334f1d83b0cb281"
+    },
+    {
+      "exit": 0,
+      "name": "verify_five_qubit.py",
+      "output_sha256": "434d98be80644db4ecf67e6c3405ea8041ad8ac25fbaea67074880ce25925e8e"
+    },
+    {
+      "exit": 0,
+      "name": "verify_functional_expression_graph.py",
+      "output_sha256": "423ef34a87b8cb3b949bfc2236327f836b74ca6cf2cc55ce6505e47fd2275aa1"
+    },
+    {
+      "exit": 0,
+      "name": "verify_functional_mixed.py",
+      "output_sha256": "aad69ae3ef4ce500b008f66401d1e2faddb79b059dc32fc2d005c37daf7934a1"
+    },
+    {
+      "exit": 0,
+      "name": "verify_functional_polygon.py",
+      "output_sha256": "959f685bee3ac8485a9f79e18ed88cfe0abe23792020ec96ac8de573ada8d301"
+    },
+    {
+      "exit": 0,
+      "name": "verify_functional_tensor.py",
+      "output_sha256": "f7403d8619c6b439e69d638816646508c295d615e3e213edd73867d8d9c0f29b"
+    },
+    {
+      "exit": 0,
+      "name": "verify_functional_witness.py",
+      "output_sha256": "e304193b28026f9e927b2425de981d5c205f0771cc8ad621b9f8a4762e039e77"
+    },
+    {
+      "exit": 0,
+      "name": "verify_geometry.py",
+      "output_sha256": "d2ecc7beb86aa34899bcad51f8a9a30b9a0c75af07c639c6604bc19b6548c750"
+    },
+    {
+      "exit": 0,
+      "name": "verify_grid_bundle.py",
+      "output_sha256": "11ecc473d675da2d87eb6b952b3cc35be6b5b13fea0793befc05013d16354b96"
+    },
+    {
+      "exit": 0,
+      "name": "verify_jones_polynomial.py",
+      "output_sha256": "bc17c17cbbd999898cc1e36011822a52114ef72a09df208458710a7addea48af"
+    },
+    {
+      "exit": 0,
+      "name": "verify_mcp_orchestrator.py",
+      "output_sha256": "d52a5e1c9e656ec7ae1838692065a9a8ef914e72a26348dffa8812f078bc5c6c"
+    },
+    {
+      "exit": 0,
+      "name": "verify_mixed_stabilizer.py",
+      "output_sha256": "9689afe2541aac21944160bee0e7d3b28a431ec4b527bd448d578d061b1be9d9"
+    },
+    {
+      "exit": 0,
+      "name": "verify_modular_ntt.py",
+      "output_sha256": "1c042740137270ee189feb9089404d1d31db9b3c7db4ba27ab0986156c9edd5b"
+    },
+    {
+      "exit": 0,
+      "name": "verify_modular_polynomial.py",
+      "output_sha256": "a901e8c43ca1ab9fab27c047c8e0fd10edbc9fd5a88bfd120192ea51398e9745"
+    },
+    {
+      "exit": 0,
+      "name": "verify_multivariate_modular_ntt.py",
+      "output_sha256": "25379abd52f20404754ee71022d188666645b2026445abc7e7dd96f34d7565c4"
+    },
+    {
+      "exit": 0,
+      "name": "verify_multivariate_polygon.py",
+      "output_sha256": "f2a16a809803ffe976d9d6bd35dbfb5dad5cb17b2ec4aae5795219f2d023f882"
+    },
+    {
+      "exit": 0,
+      "name": "verify_network_audit.py",
+      "output_sha256": "677857a989020c7483243b09d04a0c5e4d330cd5bbccde92935df1e9a52f603d"
+    },
+    {
+      "exit": 0,
+      "name": "verify_network_routing.py",
+      "output_sha256": "4f98b22e0120f809e74474db4bdb8460b4d7432bc8d624c1b730c4f9bc03b376"
+    },
+    {
+      "exit": 0,
+      "name": "verify_network_transport.py",
+      "output_sha256": "a039833d968d8d70554f52ab332220e530062f2f4c39e6d7b97066029dd7321f"
+    },
+    {
+      "exit": 0,
+      "name": "verify_numpy_sparse_index.py",
+      "output_sha256": "fadd704d5bb78179cfaf2f6c4d3181dd3871d7f573b222e1c20b91dbc9c8e8a0"
+    },
+    {
+      "exit": 0,
+      "name": "verify_persistent_array_tensor.py",
+      "output_sha256": "a7e7ede7e52a095769b372feb9b3efc1e16202117f689272763c13cd454c05bc"
+    },
+    {
+      "exit": 0,
+      "name": "verify_polygon_algebra.py",
+      "output_sha256": "40eaeebbf262b96083cdf986d5183d514a6dff67cb3abf80e22b5dde059fd21b"
+    },
+    {
+      "exit": 0,
+      "name": "verify_polygon_complex.py",
+      "output_sha256": "1ecaeb1b0d2af5eb97ac132ca0d446450631292e319ae5f0d8a2dfe950356be9"
+    },
+    {
+      "exit": 0,
+      "name": "verify_polygon_grid.py",
+      "output_sha256": "0aba47cfcd631a64061ddacbd789e97620d9670e7710766af04751471188ac52"
+    },
+    {
+      "exit": 0,
+      "name": "verify_polygonal_linking.py",
+      "output_sha256": "332b20c88633621cf4c0f7ec16029915a1cb163c3d86bb0444873acdbd642397"
+    },
+    {
+      "exit": 0,
+      "name": "verify_port_expression_graph.py",
+      "output_sha256": "f1cc370b6864778da131fade0b1232f8099eb2df910f722ea8f0931ed4078cf1"
+    },
+    {
+      "exit": 0,
+      "name": "verify_refined_audit.py",
+      "output_sha256": "e6c485fb926c92613f8dfefd6d48ef7f3153156538fb2a8c89add01361828348"
+    },
+    {
+      "exit": 0,
+      "name": "verify_refined_cross_dimension.py",
+      "output_sha256": "55d65a98e4c9d82caa7f649730a59751e1a85aa87647b2a9d684204288ea6f9a"
+    },
+    {
+      "exit": 0,
+      "name": "verify_refined_network.py",
+      "output_sha256": "acc746b0e81bb5f612540153b983d547356dbb7cf3aab9ba776578bcadf40470"
+    },
+    {
+      "exit": 0,
+      "name": "verify_refinement_binding.py",
+      "output_sha256": "fb97586b7d7edeebf0f00f26183917839d822fd6a9284a3089fe09ccc3d3e9db"
+    },
+    {
+      "exit": 0,
+      "name": "verify_sparse_clifford.py",
+      "output_sha256": "9c3e5c726ddae8082e1b553fa5679786aafc2fd88c470d0d9c905aab4a328e30"
+    },
+    {
+      "exit": 0,
+      "name": "verify_sparse_functional_tensor.py",
+      "output_sha256": "23b36ccc6c6ef747df45fd6fa35dc8f6378dce96473794826b89878aade49431"
+    },
+    {
+      "exit": 0,
+      "name": "verify_sparse_task_graph.py",
+      "output_sha256": "9d08dfef6ea522f4f2d1d1282ad63f3d011e6262856df8d04a83247282334386"
+    },
+    {
+      "exit": 0,
+      "name": "verify_sparse_tensor_planner.py",
+      "output_sha256": "d053281df9ea5dd171c1547c598395a9d9db6432d599656836d69c68e5744fa9"
+    },
+    {
+      "exit": 0,
+      "name": "verify_stabilizer.py",
+      "output_sha256": "a5c587668b33326fd36ce02996353b94a7eaf9c74f8e0dd259cf9e903a7d85ca"
+    },
+    {
+      "exit": 0,
+      "name": "verify_stabilizer_wire.py",
+      "output_sha256": "2b6c543b1533ac76adedf3dedd5b91774204a9bdf4afe7ef6051d8859c2046ea"
+    },
+    {
+      "exit": 0,
+      "name": "verify_subdivided_mesh.py",
+      "output_sha256": "a090758a6250ac9761663c2fc99cca4a8984f179f30fd6afaa3775aac41634da"
+    },
+    {
+      "exit": 0,
+      "name": "verify_symbolic.py",
+      "output_sha256": "e2f4c48aa49ebbc77673eae035deb914428b1f182b228a11ff7279066d1e9e12"
+    },
+    {
+      "exit": 0,
+      "name": "verify_task_expression_evidence.py",
+      "output_sha256": "3f87333ee5dba6c217935e00c4db76d02a65547d50c7108fe985bf4ed3232da4"
+    },
+    {
+      "exit": 0,
+      "name": "verify_task_scheduler.py",
+      "output_sha256": "d38016322583039c65b33451d7053a97d24886ac9c9cfe0c85c8b09165ac67eb"
+    },
+    {
+      "exit": 0,
+      "name": "verify_tensor.py",
+      "output_sha256": "a955e2f15cb64b907b7fec9eb47866527e1afaae3a5bfc0a719bba1f4b0ecc30"
+    },
+    {
+      "exit": 0,
+      "name": "verify_tensor_planner.py",
+      "output_sha256": "b2a5f05cde2ca201276a254977ceb362b75899953aafa09e02a1a3cb069dad67"
+    },
+    {
+      "exit": 0,
+      "name": "verify_topology_synthesis.py",
+      "output_sha256": "30d1b4974fa677a4debf3a297d4a4acce00312cc678ce805a19b8e6c01a32f44"
+    },
+    {
+      "exit": 0,
+      "name": "verify_twisted_homology_3d.py",
+      "output_sha256": "aaf651ed20635db32250aa71018dccf73cc803c7c2817d444f56eba61aacd0d6"
+    },
+    {
+      "exit": 0,
+      "name": "verify_verification_cache.py",
+      "output_sha256": "cb05e8ff6069ddc7b8165f6cf2380aec29e25f00a59821b949e61b64ceeb6354"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly.py",
+      "output_sha256": "2fcf8f011611feb996f1ba01e653938a6465ad9172b7a074826e1e9b3da234ea"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly_audit.py",
+      "output_sha256": "63741c00c002948c38bd9589626bbd782ef1c9afa83b69805dc1c01cbc90a0d5"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly_design.py",
+      "output_sha256": "f5f1d291692f695bcef8a6042b0222e03ce0cef5abbf2967f8514e3dfdaf3de9"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly_dynamics.py",
+      "output_sha256": "29e1d2abb02bb2a948bc113ed0a566d16cef483713d30187bedd4ee79aee52e1"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly_invariants.py",
+      "output_sha256": "3cd205d1d118afb46841a79c3a0e90777ea3b818aadec00df6bc6fbcf76b7ab4"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly_paths.py",
+      "output_sha256": "a8e8dd6c461aaeeed0cd406ad4d97652ca7d8af2c3504dcc1840affdde3d50a9"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly_recurrence.py",
+      "output_sha256": "e0dc103482ef6fef9533e5038cba8cfc4a0b7dc85d90a0054770fcb03061ed27"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_assembly_spectrum.py",
+      "output_sha256": "2da15c8ef93524538c913e2707e7ce70273a7b14e20a9f7958cdab3505885e5f"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_carry_dag.py",
+      "output_sha256": "2c017af76833d95eb21d2a2832c155a83172c1c7960cf2244d3edf33bebbec9a"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_carry_discovery.py",
+      "output_sha256": "4215a3ac53d2a1fd2a6707afa779a69afe27304cd48adda4a014379638188b90"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_cellular_homology.py",
+      "output_sha256": "a2734a359f0c64978503b8ab8b69d2b56d49c12d698484e98faff7ae493f84a9"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_cyclotomic_geometry.py",
+      "output_sha256": "2f79d4ad7a371d5b50eefeebaf10f0634412d2397323bcf1d8ca6902223f8014"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_face_transport.py",
+      "output_sha256": "f74c90ff327ebe6653076f6ab342528ea1790473fd359989c27159ab82ca3466"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_functional_identity.py",
+      "output_sha256": "64bdddc77dab018578ea9f8f06918d5a36da94ff144d3dc070d0aef222723284"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_geometric_synthesis.py",
+      "output_sha256": "960e3761ed1169f067bed6cf299462104191f0dd8af5979fefc1e9a2656a7a17"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_global_spectrum.py",
+      "output_sha256": "e7a1edf8c6c98a4c6de9d115d0710ec82fe00e4ab6c3e9124d1cccd48e808d1a"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_holonomy.py",
+      "output_sha256": "93abec038a29d8eb4dadb214a63e1e338c33f65eb3f7b3622f6e2768b051b856"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_homology_representatives.py",
+      "output_sha256": "c8687a89490cb7972de4846961403d3287e140a75f630f563d4749efb5023e15"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_network.py",
+      "output_sha256": "85d6d9e758cf1e5cc0e5df5ed4fdb80f52b5f22de9ae69ef8145aaa04b16ac25"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_network_audit.py",
+      "output_sha256": "244403db4234c456d4ddb3c589ce10c1c64e126b612ddc463f76bcefec5b5253"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_polygon_identity.py",
+      "output_sha256": "8d87e8df16c0c78f095abbf39e760505a5689e1a4bd086a90b5e2d4d2dfc5fb0"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_polyhedron.py",
+      "output_sha256": "e0703ed1c4baaa646a57737d15b7984606588668ed144f24991ece6e543cb8da"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_radix.py",
+      "output_sha256": "c9e175b06fe4144269b4d3aafe355a8fe9312d3c736def36a519f2ff82c969ec"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_recurrent_carry.py",
+      "output_sha256": "754933558bd92d457865aa74a9cda0f12bbe1fdd35d4e01df2bab84060ad1a9e"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_seam.py",
+      "output_sha256": "07ee8c00c8db9251a1680d56d553dbc4c022881a3fca501fd11d28666328bcea"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_sparse_design.py",
+      "output_sha256": "b1ca8ff2cdbbb34410d10277cb26dd9e202bdbb58f7d6d8799a3c2597083da64"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_spatial_audit.py",
+      "output_sha256": "2037b658cadff1b064a244c26e672b082b2fb807ea31520da2b76a2a792e9802"
+    },
+    {
+      "exit": 0,
+      "name": "verify_weighted_twisted_homology.py",
+      "output_sha256": "f9955d9fba440efd76aa7d24d4597a5512ba3df4b1a65d8c269b41975e69856f"
+    },
+    {
+      "exit": 0,
+      "name": "verify_witness_memo.py",
+      "output_sha256": "5762b0126d7193fef8c0eeaacc6e817e7b0628316fb8e5e92bd40cdde0089610"
+    },
+    {
+      "exit": 124,
+      "name": "lean_version",
+      "output_sha256": "9b9e898f408396007326eef261e0180c9d3a4dda7174041d39418557e24172fa"
+    },
+    {
+      "exit": 124,
+      "name": "AdaptiveMesh.lean",
+      "output_sha256": "514d562606212f9a01208f7cded35e6af01f10c1b96cf971a5ca7e2d98cea7d8"
+    },
+    {
+      "exit": 0,
+      "name": "BigradedSignature.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "DeferredExpressionGraph.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "DirectionalWitness.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "EdgeTransport.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "EdgeWitnessRelation.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "FiveQubitSyndrome.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "FunctionalExpressionGraph.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "FunctionalMeasurement.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "FunctionalPolygon.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "FunctionalTensor.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "JonesPolynomial.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "NetworkAudit.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "NetworkRouting.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "NetworkTransport.lean",
+      "output_sha256": "d1eb9d7d0d7099caa4efb8209143d56701b44d1773ca51d7dd1d9d0639ad399c"
+    },
+    {
+      "exit": 0,
+      "name": "PolygonAlgebra.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "PolygonGrid.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "PolygonWitness.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "PolygonalLinking.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "PortExpressionGraph.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "QuantumWitness.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "RefinedNetwork.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "RefinementBinding.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "RepetitionCode.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "SharedPolygonEdge.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "SparseFunctionalTensor.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "SparseTaskGraph.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "SparseTensorPlanner.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "StabilizerAlgebra.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "TaskExpressionEvidence.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "TensorPlanner.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "TopologySynthesis.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "TwistedHomology3D.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssembly.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssemblyAudit.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssemblyDesign.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssemblyDynamics.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssemblyInvariants.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssemblyPaths.lean",
+      "output_sha256": "14888ee93c42f90dd510da1e62946f92bc01fab62f3c0271a38b605b5a3cd35d"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssemblyRecurrence.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedAssemblySpectrum.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedCarryDAG.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedCarryDiscovery.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedCellularHomology.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedCyclotomicGeometry.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedFaceTransport.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedGeometricSynthesis.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedGlobalSpectrum.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedHolonomy.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedHomologyRepresentatives.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedNetwork.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedPolygonIdentity.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedPolyhedron.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedRadix.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedRecurrentCarry.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedRootedCycles.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedSparseDesign.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedSpatialAudit.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "WeightedTwistedHomology.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "scope": "full",
+  "source_sha256": {
+    "README.md": "28024c4c1798bf59be4c9ff581374acf3c4c066f42825435250678bb471dbf8c",
+    "benchmarks/array_sparse_index.py": "d008346df26ac98506b068d2a46f86932c0b45f9cb2784aae8646fcc89558a12",
+    "benchmarks/gaussian_rational_normalization.py": "d364b61724d4525a8bdbcd4f72d1abec789cb37b6ac5d0875b3eeb3fb19da671",
+    "benchmarks/modular_ntt.py": "9b55722b0814e427666faa74cc2f0936aa4c1606781b7f151adda16ddaeb37ee",
+    "benchmarks/pauli_scaling.py": "f58a3c7ee119855e410a77dda3543de8c75e1c50304a18d5d910b5218b3efb09",
+    "benchmarks/persistent_array_tensor.py": "d9d072a48a565f2922576a0ac8535f8154d630e2163ec5009edf9d1c782e1a0a",
+    "benchmarks/sparse_clifford.py": "fd702e780b1467aafeeeb030eabac10e275607278e2689fd21a65f0e7fa85f80",
+    "benchmarks/sparse_index_backends.py": "4ab2462c7efadb95674e934b19fef691149c63af3c4e1f6700001389246f2941",
+    "formal/AdaptiveMesh.lean": "01eb693590d0fa0e3ebb74872545ff72a5046086ccdf31b654bc020b89279975",
+    "formal/BigradedSignature.lean": "fb340849e4d97ed36b55213aedd385ec270ae71dae7106f6b0fa19160586a0fe",
+    "formal/DeferredExpressionGraph.lean": "7b37ee79672fc68a2693f01e15208f3b88c83803ca780ee834d210e023612a23",
+    "formal/DirectionalWitness.lean": "0659f1ecdec27d6781e939cbb818bb4e9454c15841ddeca6fe1b97dd9a46f32e",
+    "formal/EdgeTransport.lean": "7e0d8390e300278ce99e7ff9f34fed3093197c1c207fd51740b60d83940cb350",
+    "formal/EdgeWitnessRelation.lean": "89f125c2226eeb7c655e28751584291837ee0aa03699a9ced532072838474d17",
+    "formal/FiveQubitSyndrome.lean": "eff6753917ea4aa04c649a618d690d697d322134235a9979368964225ce3b9c8",
+    "formal/FunctionalExpressionGraph.lean": "604d32b549d467d38348e124e64621d221af26722b8d4106a1fc53d3d2d8bbba",
+    "formal/FunctionalMeasurement.lean": "33673ca991f6a191b1ed1e97c062a71e19fa246e6f00bd68408405471919df5e",
+    "formal/FunctionalPolygon.lean": "6e3c1d55d965596c54f543644cef6e3e50c2aede23e78e99b877f479b0f5215a",
+    "formal/FunctionalTensor.lean": "d649bf3d11693debb85813d74e0da3acfa85271ae5f31c9a6dd58199d327cef1",
+    "formal/JonesPolynomial.lean": "fb28ea45a36ecf61a25f7fe5edaa41d149507dfebd4debd6409b9e07bb3e0994",
+    "formal/NetworkAudit.lean": "385929002801fe407b8e72d8aaa3c5443ef1e7a3efca7656a9c7e99dc9c24fb7",
+    "formal/NetworkRouting.lean": "44f94b31aceccfb3c76ef2b0ea030120072dfb0dabdb336212751f82d526abff",
+    "formal/NetworkTransport.lean": "08d0340a070f8b4e618493f35501087921dd42cb11096c85d9e9128ffc7c7206",
+    "formal/PolygonAlgebra.lean": "779f8d070a97c0fa6ade8be35ac1896a39d7bf90fc78faf973c9c93570547591",
+    "formal/PolygonGrid.lean": "9bb702b79ac843dcf939ca1ffbac5ad4eab1e805497e510fb0ae7e606ae79707",
+    "formal/PolygonWitness.lean": "a5b92dd1b50116f702ea6c180c01cd149675744a392cbe26295701f94febfe69",
+    "formal/PolygonalLinking.lean": "9ca9184a2500572d02f26db9ae503277e257942caa9c40942f5cb040dba03232",
+    "formal/PortExpressionGraph.lean": "f0a04ce6d934ae35a52915d286e4c605796a8d1fcc95b0fba378ec459a45b2a6",
+    "formal/QuantumWitness.lean": "38f3314e4789a9a73305440716729acc925efb89b19b2d411722a53575f30be1",
+    "formal/RefinedNetwork.lean": "db9d92532fcf003354da8c694ab2ac4863846db154c68e22552ea4925ca16317",
+    "formal/RefinementBinding.lean": "4405cbeebb2af393fc06ecbb38564704d7c9a50eee7fab0cb658e21684089768",
+    "formal/RepetitionCode.lean": "2346a582df2c323188663da3a770b8fcb7bf6796b6a071718316dcc83222d10e",
+    "formal/SharedPolygonEdge.lean": "8219c3554c38455eee13568aeeed1956beb81e44bdd283e3c81002651a4134fe",
+    "formal/SparseFunctionalTensor.lean": "77bc95848e36654fa5fa7ab799f3211e1674b20d4391d83291b317d1da4f771c",
+    "formal/SparseTaskGraph.lean": "38b362f043cb2274188726ccdd5e25af67c5a4a69c3dfcc958ba9aaac2241668",
+    "formal/SparseTensorPlanner.lean": "51d8311cf2f7a1b1967e7ebd1fcab83b6ad14d505212733ddf05b4cdc464718d",
+    "formal/StabilizerAlgebra.lean": "59872a48782d28d969b905665fc15e6a6e1c504d37683ff7c00283964212156d",
+    "formal/TaskExpressionEvidence.lean": "f1d5131c9554a5c9283dbb365738ae754a4297369fd501053aea828497ebabff",
+    "formal/TensorPlanner.lean": "8bc02637f4cbade0fe350a1fcfe7b2c08dfe1bdf6edb89e6980c65f6e94c17f4",
+    "formal/TopologySynthesis.lean": "27978e63c9dc7dc74cf78c1ba739ad7c4b925596519fe9ed42a9fc2dfff05e85",
+    "formal/TwistedHomology3D.lean": "aef03de1ce887949f7dcae66a49fa22129fe36ececd3bbb46cbdde4050079a6c",
+    "formal/WeightedAssembly.lean": "18bdf902448d669d141767cb859e29a65cc1f01684d553de2394f64ee7fe574c",
+    "formal/WeightedAssemblyAudit.lean": "11ee8465d72e486346dfb50662c3b52cd74d907e664f5bb6b9c1e20f9692edcc",
+    "formal/WeightedAssemblyDesign.lean": "ae09f3105a5470868727259717afc6cd6dbabd3ee10b1f3a7cc5822e0db67c05",
+    "formal/WeightedAssemblyDynamics.lean": "56c444103daec37ffcca79a8e38611dc7b17533c08f8d7d6f518ec46b908c1d1",
+    "formal/WeightedAssemblyInvariants.lean": "0eb3d93f19ce4efd1c15caea51c2650dd96b29334d8fa74fd8b252d159044167",
+    "formal/WeightedAssemblyPaths.lean": "d252a4608887faf519d57e60e02d844c81078684271b68776a6a725c0e1edcce",
+    "formal/WeightedAssemblyRecurrence.lean": "3613f6629577501724081834c1a5b39f5081f520e49cfc64db2dc1f95b287b33",
+    "formal/WeightedAssemblySpectrum.lean": "bac93e9f2c87ec4f5649f895f20b711ab93623f87d477fdf0c16a281cc3d9fb3",
+    "formal/WeightedCarryDAG.lean": "9322a040f08dfd1e0c5adc7404e3a3a6e025b53cd093b0892c576ae340777341",
+    "formal/WeightedCarryDiscovery.lean": "dccc27720d0d00cefce76f2ce82d2e38b7392b654efa14455521505cefea5680",
+    "formal/WeightedCellularHomology.lean": "de36bb4e263a3b94d0f27c7772578f8df372141fd0df6280f822af030c9a8529",
+    "formal/WeightedCyclotomicGeometry.lean": "42f0973ef47ee15a37a2838d8662c215204843ccd5550c67d7fcb389f5103276",
+    "formal/WeightedFaceTransport.lean": "e820a0ebaba4b86962ba0b76b88b56af0cd41c59a9441e7f7ba51dd8dc4d5f05",
+    "formal/WeightedGeometricSynthesis.lean": "67c4c566606d06410339ec07651ce1de8f80925548ce920c71ef2a73142c83fb",
+    "formal/WeightedGlobalSpectrum.lean": "f4ad39f8d34a5a3189d67076f9599f961e97e578d45ae87291356a5fe2e85e9a",
+    "formal/WeightedHolonomy.lean": "569583f764c2fc29b0bef3db41e5e31aded59b6802b57a18ceed1dac253108f6",
+    "formal/WeightedHomologyRepresentatives.lean": "52001e9b50a1546659ba8b4f808850d8e6b56f180c061ebeb10e7a03411ff2d4",
+    "formal/WeightedNetwork.lean": "411566872a9c4484ba45116d5f04757cef51736ed0092489f21ea8a8c6849de3",
+    "formal/WeightedPolygonIdentity.lean": "6410d087f4defedf27d9bada6e23a35d9631a5994ba0e4fbedb9dcde1880a9c3",
+    "formal/WeightedPolyhedron.lean": "3ea4e4b8e07fc9f9bb4a7fb4b91d108388805f598e6194c1962f125be82c9a33",
+    "formal/WeightedRadix.lean": "4ec013fb9633da828fac418ae8f4573b7333cd6ea82c17bd7f78297a9bb88a37",
+    "formal/WeightedRecurrentCarry.lean": "6bd160e10b5fcc009dcb31ec1adf920b5470b7517c5a38e7a03d05a83e309637",
+    "formal/WeightedRootedCycles.lean": "a1fd657773b8293a5194e0fb40e7e2624d0a32afde475dc2db15d2f954531dfe",
+    "formal/WeightedSparseDesign.lean": "54bd4ecf1f9ef77ef0fd65c8ba2ebfd0d0defd2d7560ddb9c9111a21881d6e3b",
+    "formal/WeightedSpatialAudit.lean": "8474470aa264cc669977755089b5d012e65bb611eb9cce6f41179287a782d85f",
+    "formal/WeightedTwistedHomology.lean": "929a2fd6e21163bc394495ae24ac0d5dd37b62d7dc8ff8a927aa6bdad5b6ccbf",
+    "geometry/README.md": "49f0386bf847412c0a846c2db548d11b4cee4f29c2c476ac685e85e6da52ab42",
+    "geometry/examples/bell-minus.json": "8960cfacd57ca4ee48fa465815ca8a184ac9a3423c9fa608e0930df77c4e883a",
+    "geometry/examples/bell-minus.svg": "69f942e6575c15b24daece599b10d8c2167b24d35adc4bc59419a3c62ce6311b",
+    "geometry/examples/bell-plus.json": "2a4d6ea4cbe1fc925f98170ad002c44fb2d61e7017e72f06adac1882b317cdcf",
+    "geometry/examples/bell-plus.svg": "0fa21f6e73c140e4671b84a3414f56ac3a7022de144dbd528ce237e939c5fb79",
+    "geometry/examples/qubit-qutrit.json": "3da8d06e21d12101b4cac9542c20298ce295441c46c72812b3278842b8433ab4",
+    "geometry/examples/qubit-qutrit.svg": "69a64b5a45f61960cdbdf7692c9e68adceb775f9cfaa34aa968362177f05eee6",
+    "geometry/examples/qutrit.json": "789316c1dbebb9ced58b01fe1e9ba7c66280eb55e8a7a9a90b4abf6dbd411ddb",
+    "geometry/examples/qutrit.svg": "f605fbf8dadcf7215955670531857f42c9998c5501e838e9b84adcfe549956c2",
+    "geometry/examples/shared-edge-functional.json": "49e3b90cfc4e6f9349ab9db86b7d1d925e5e080734aff36db9d3a11944320a55",
+    "geometry/examples/shared-edge-functional.svg": "077dc33d7f08000c6de231a0347f97ca339fdeca4ef4104cb2b5baac13635a80",
+    "geometry/render_edge_witness_svg.py": "b141d1ec64df53de816ef3d417d38d26684722085a5f38efad7173256666a9f6",
+    "geometry/render_grid_svg.py": "f8810490127e91b44932732591739220b495728531b4b894b02023d2d1fb8c10",
+    "geometry/render_svg.py": "ee72551b1b678517db97d68118abc03ecb46290414cc49bd1deaaf9035e5be2b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "manuscript/ACCELERATED_WITNESS_WORKERS.md": "05df9fed7a649bc06b1797ec3348bba277125e240abf904ead866c1830e2390f",
+    "manuscript/ADAPTIVE_MESH_REFINEMENT.md": "5d16f99a65dad3c88dc492cff6b8d519aa3c45d27ad74eb6a10f56297a928fa7",
+    "manuscript/ARRAY_NATIVE_SPARSE_INDEX.md": "9edf83d16433e56da7bb324a328c1c8f4dc7cc352ba50cf8c4d3ccc2c8974ba9",
+    "manuscript/BOUNDED_CLUSTER_DISPATCH.md": "e80aaf061186845d97703c09b045b0a080ee0e437c0274ff699558e4378c552e",
+    "manuscript/BOUNDED_WORKER_LAUNCH.md": "ff8c863b035c71b3b39f5284e7ed06bd26bf81e2c12fd47e8e0e8c1ec2aaff58",
+    "manuscript/CANONICAL_STABILIZER_AND_QEC.md": "ffda6d35629abda636cb865280f875871fca88c00d5fe39a65869d978848974d",
+    "manuscript/CLUSTER_CONTROLLER_RESERVATIONS.md": "9bead667e6c4fbf633a9337f12dc0132c2472b3989cd700ea4984e105b2b67a0",
+    "manuscript/CROSS_TASK_EXPRESSION_REUSE.md": "66e9bd77ff56672f0f92f04a4a67468f43a2415b4708685cf21a6ce02ed04bb6",
+    "manuscript/DEFERRED_EXPRESSION_GRAPHS.md": "db774604fc50684c72da2d7a88bd812f87649581ed5637c91e290e4828012926",
+    "manuscript/DEFERRED_OBJECT_STORE.md": "dec46e7e8fa7a46a7d8593f9540f7c4ca9e3e3389430bbc98d6f594b1ae47069",
+    "manuscript/DURABLE_WITNESS_TASK_SCHEDULER.md": "c92d1ee1deaf74b1739e9383e0bbb5c2b1e473c8437eaeb134a418ae63afc06e",
+    "manuscript/EDGE_ALIGNED_POLYGON_MESH.md": "da122b67f407f80f9b178042349949c8ccb825ab144789e8a0e9791e44af53f5",
+    "manuscript/EDGE_TRANSPORT_AND_SUBDIVISION.md": "2d26f48ceac7ba0f6d120c03eae600b6d676150ef6957e540368536187843765",
+    "manuscript/EXACT_MODULAR_NTT.md": "d65c6e671ca21811f8f15178a4b0cc9b7a33b0cca68c978d1b244b9fab0852d9",
+    "manuscript/EXACT_POLYGON_CODEC.md": "b036d0994fa7496f787fdb8032b7772fac0eb935d9de635a4961f491211d4269",
+    "manuscript/EXACT_WITNESS_MEMOIZATION.md": "f0d4a5592a9dd22f8e535b62c07c8018c99f5ab97ca05a78e48653db068b3b12",
+    "manuscript/EXPRESSION_OBJECT_STORE.md": "85894138431dc49a5313efb81942ac357e910d33dbd6154afdea9d69524c7e30",
+    "manuscript/FOUNDATIONS.md": "911b89fde670701062017830323c15a1772aff2110b9a8d57576d92912809055",
+    "manuscript/FUNCTIONAL_EXPRESSION_GRAPH.md": "fc43a0c2dad767ef5ef71aee79f36e532775c56ca75b962f0936fee9c5058133",
+    "manuscript/FUNCTIONAL_MIXED_MEASUREMENT.md": "116ec0a5eb5e342133d2d251262323e71227f4f7989948e4c1cbcc7679d1bd51",
+    "manuscript/FUNCTIONAL_POLYGON_PROFILE.md": "3ad9cb297d7a49422eb1c3e32ceee8b5432f9920d3b6eb66bf0006e4dc46040d",
+    "manuscript/FUNCTIONAL_TENSOR_CONTRACTION.md": "1474b4c3cb0f040f8ec28381a5081df274f619fa913c1ffe20c60359c9f80675",
+    "manuscript/FUNCTIONAL_ZERO_WITNESSES.md": "c844b626fec582f6ded8b260274aff1fb34c1e030122894e5cb605c4ff8ec8e1",
+    "manuscript/GRID_WITNESS_BINDINGS.md": "1e2689f55c71c419ac8638ff7bee520cf34e838b1dccaa5197e7ea7fd89e3b41",
+    "manuscript/MCP_WITNESS_ORCHESTRATION.md": "cc2e75638552180081c325e6b79308943960457a289757147bf30bf11a226f41",
+    "manuscript/MIXED_STABILIZER_AND_FIVE_QUBIT.md": "9556d2e0d464ba9bbbf488d18b0bdcf854af65780b4b4230748dfc8791e1914c",
+    "manuscript/MODULAR_POLYNOMIAL_KERNEL.md": "6c93722aa660abdffb53961e0e600a934e0f2e3debd0a43399e74898c37ce49d",
+    "manuscript/MULTIVARIATE_FUNCTIONAL_POLYGONS.md": "14741b1488a575b13ccc64d6b64ffb2750eb0e089db383b05f56679aeaeb42e3",
+    "manuscript/MULTIVARIATE_MODULAR_NTT.md": "a391492805aca679ba5195b25f18effa7eb503ab8b911702c4fa4fa6a0cb3cdb",
+    "manuscript/NETWORK_CONSISTENCY_AUDIT.md": "24c29cd343759dda05041658427a4277910b0a2a94ebf838c0c43a3216cf678e",
+    "manuscript/NETWORK_ROUTING_AND_CONFLICTS.md": "65c6932b27f9274fe8d352860483cd20295ae5bcf447584548cc2e16d4d2b307",
+    "manuscript/NETWORK_TRANSPORT.md": "7859a9308ee45554712db6265525cb0181f3c62c2586831bafad6fb1b8882410",
+    "manuscript/NUMPY_SPARSE_INDEX_KERNEL.md": "865da97d26fdc996750aca86ca1673eabd66873319d54ff0cf30707539388bb1",
+    "manuscript/OFFLINE_CROSS_HOST_WORKER_PILOT.md": "7618eaf9c907ebf55e41f7969888a91b51e7503fb773f79f0b63f626045c13a6",
+    "manuscript/PERSISTENT_ARRAY_FUNCTIONAL_TENSORS.md": "a514a3bdb904d48e9e32586555712d4f5898900850235a0e8d57f7bcacd51b1c",
+    "manuscript/POLYGON_ALGEBRA.md": "053691e839413343e7901d28fc8a941a38eee0dd0681ccb9f35f5639480e3bb6",
+    "manuscript/POLYGON_COMPLEXES.md": "a4d1c189b909755f8a3ec32976e0150d6074d363057647a477840cd902dc1a03",
+    "manuscript/POLYGON_GRID_TOPOLOGY.md": "93130ef609ded8476917eb9d41e599a3a54777913c951d321762acfb225eec80",
+    "manuscript/PORT_BOUND_EXPRESSION_GRAPH.md": "ea4f84ea632f72b92d7b124057414e7586b29da5c682a5068825aba9c421e2f6",
+    "manuscript/REFINED_NETWORK_AUDIT.md": "53e46df1ffb2c3859edff1afb78e1e3dd8f4380e0cb0ae820dc6a305d233362b",
+    "manuscript/REFINED_NETWORK_TRANSPORT.md": "cc0e0542a25dc9a60b09e55e6d9942381afe5ead28efa2ad93fef0f7db42e433",
+    "manuscript/REFINEMENT_BINDINGS_AND_TRANSPORT.md": "abd1745adb308493fb012b20a50f75c1702d33668033ed9193847d6ac559cb87",
+    "manuscript/SHARED_EDGE_WITNESS_RELATIONS.md": "6cb59fec7c74d959461e04d42f69d90c5b9135a14e506b6c13f96d6d7133ff5b",
+    "manuscript/SPARSE_CLIFFORD.md": "70991cbd67788087c170d5ec527b8e627e45288c05cc7d6e3f69509c69c20b2f",
+    "manuscript/SPARSE_FUNCTIONAL_TENSOR.md": "44abda1ab3633c291ac97fa643c7d60cfe720975396b7341f33f6876c0f0cdc8",
+    "manuscript/SPARSE_INDEX_BACKEND_QUALIFICATION.md": "b9e72380a2b186b1f3ec2c8895c9ff96f6361ef84e9847de27c26cac0c8b81e7",
+    "manuscript/SPARSE_TASK_GRAPH.md": "690bb09d380d42adbff54158eb11108447cb7e113b5d0536a2d24cb321338499",
+    "manuscript/SPARSE_TENSOR_CONTRACTION_PLANNING.md": "b5ad7c7a93c6a1153dacb365ca6ea1ccca1d1629fc59dd0d8c2be4e221a0bfc4",
+    "manuscript/STABILIZER_GENERATORS.md": "9fee37ceb548605db08c66e29e67e33a64c4b0a6a82a4943aa7579151409f59d",
+    "manuscript/TASK_EXPRESSION_EVIDENCE.md": "82bbf2517f30efe8400ea12b178661e8da98bc40a0c85da63a41cfb9cf0f2c89",
+    "manuscript/TENSOR_CONTRACTION_PLANNING.md": "f5579d18a657125fde4488dd415210b2d43e20d44a1749528ab807cbe4776fba",
+    "manuscript/VERIFIED_REPLAY_CACHE.md": "8de2887199f110eb767852e52df4937061034fdfc05b14468d124c1be21db9da",
+    "manuscript/WEIGHTED_ASSEMBLY.md": "1f7fcc30bee9969288ce29300ca4648e7420c77c1d63125c43967fcc9e253f71",
+    "manuscript/WEIGHTED_ASSEMBLY_AUDIT.md": "9d805043288647b32ac5529ff5b77f326bc865d3f6ced415efa8e0bda7ac145e",
+    "manuscript/WEIGHTED_ASSEMBLY_DESIGN.md": "dceec4f0c0d06eb0302a08cec383506b6e9daf43f7c5fe292e0bc81bc1f53d2e",
+    "manuscript/WEIGHTED_ASSEMBLY_DYNAMICS.md": "c0cf8dad98ac4733e018c906430296709159c104bb94c6b13720d98299122869",
+    "manuscript/WEIGHTED_ASSEMBLY_INVARIANTS.md": "0089e22711500159a06346a8ea0c0f2ba4f17b5c607de2245f813520c26ccc7d",
+    "manuscript/WEIGHTED_ASSEMBLY_PATHS.md": "82e129da25f099c34146743995da871bafa091af3772ab4d987622ddee9a8185",
+    "manuscript/WEIGHTED_ASSEMBLY_RECURRENCE.md": "7f75294ee25e40596f493e0a893f43b9235aa9fe52f2908991799ac91c50e4e4",
+    "manuscript/WEIGHTED_ASSEMBLY_SPECTRUM.md": "33ac7560eedec75b1db1f90e2187984b104089575ea99bba7aeb682a2c8a5e6a",
+    "manuscript/WEIGHTED_CARRY_DAG.md": "88f952d7475286c9ce9b193aa9869da0a12e417f7d4b3769d245c174d42d0dc4",
+    "manuscript/WEIGHTED_CARRY_DISCOVERY.md": "d7f2274f3d796a66c94cf2bdb7fd12247d8aba14b1bc33c9e8089749a803be8b",
+    "manuscript/WEIGHTED_CELLULAR_HOMOLOGY.md": "33c97585c52c00ea605e0f4342916ffefb6fbc6d3ee5312392d24044663ac09e",
+    "manuscript/WEIGHTED_CYCLOTOMIC_GEOMETRY.md": "cd62e17d81569f55f7c42d81fd42862a67ddf66a1e9ab7f75662e32f786db320",
+    "manuscript/WEIGHTED_FACE_TRANSPORT.md": "8cbe2b897c8b78f9207dc6c546f94a23d61c65d8345150796ec27d492180e177",
+    "manuscript/WEIGHTED_FUNCTIONAL_IDENTITY.md": "d9436f56df68005e6a1b1ed3312ddffc2b98ab5081f102601334d15c0768b0b7",
+    "manuscript/WEIGHTED_GEOMETRIC_SYNTHESIS.md": "2f209f371c0e4933f19535806e00f6af7d9431cf1ce50706ee4b22315ae20490",
+    "manuscript/WEIGHTED_GLOBAL_SPECTRUM.md": "0d5b8b0462a58ab8e72cc82f701e37f91d3b22a1fb798de1a13873571df540b2",
+    "manuscript/WEIGHTED_HOLONOMY.md": "d63802844fd158cb2efcd5acacd32fa68b408ab922b2b41ebd42c464aae320e3",
+    "manuscript/WEIGHTED_HOMOLOGY_REPRESENTATIVES.md": "5a515afac194656b33cebee747391aea8d296c4aebe62edf00a907f066860a1f",
+    "manuscript/WEIGHTED_MARKED_SEAM.md": "96bf83f9e18220c71c18f30cfcdf0e12eb3b3e9e0034d1d70e6305a38acd41f9",
+    "manuscript/WEIGHTED_NETWORK.md": "f5fed3e1f200437953ef22f1898471517744432b1c9dec6880f96a35ec23a09b",
+    "manuscript/WEIGHTED_POLYGON_IDENTITY.md": "3b86fb95eddeb0eda53898a66ae2b6ffb3a55a460be454a77c79b3a2d60565d7",
+    "manuscript/WEIGHTED_POLYHEDRON.md": "1c915f931018f9ec4ff205c2e5809271dbb345a6f6db1d7d285b687fce2ff60a",
+    "manuscript/WEIGHTED_RADIX.md": "e2c86c76c65b046b73d16795cfe7a250cda592f60dd6ebf79bedad55d5c37670",
+    "manuscript/WEIGHTED_RECURRENT_CARRY.md": "8107ef4659c7a67eb3f7234d2301597551a3b9dd653ba00c6f308255ebb5fe78",
+    "manuscript/WEIGHTED_ROOTED_CYCLE_AUDIT.md": "6a57cfc7e9d45e7fbd7422c6552b2f08f3649c83d184e1880d5db97c601377f4",
+    "manuscript/WEIGHTED_SPARSE_DESIGN.md": "0f2116e7fdff63e0e2ba56121a594013e0b084d8737aac5a8deb7913704a693f",
+    "manuscript/WEIGHTED_SPATIAL_AUDIT.md": "ca5d5596a2be59e0320d2c7e0a1a9aa0f7e9e69ce94a544f79dec4638d2f64ca",
+    "manuscript/WEIGHTED_TWISTED_HOMOLOGY.md": "82a55d0085be1372bca3f0a514e7acdc4357f1fcd63a0759ec10f9f1a1533dc9",
+    "manuscript/bigraded-signature.md": "f27ce945a009b1c1c1bd2ec959fe80a1899a9ccfa079300f1e5009553611a0b8",
+    "manuscript/jones-polynomial.md": "29433b71645cc2714532239e12a1862b021136fb28558ffd95b5548a45cff6a7",
+    "manuscript/polygonal-linking.md": "bc53fbaa76aa11540e17f9bf570eb770272f1b934568d6ef83112d837c7d9d05",
+    "manuscript/topology-synthesis.md": "085ca5561082f05978cac7199f2734845ab910d794d1480b52ebed2fc64cdb8e",
+    "manuscript/twisted-homology-3d.md": "7375b4ba03a981f04acea0d54d6ac2e2da156bfee384c2af22789e96f205db66",
+    "requirements.txt": "4b9e8258d2945cac6b69a295c9871188b18adf1233b8920bc0677d86dfc5e723",
+    "run_harness.py": "8797cfb800862812628c631365249a726a8e1e7d407244497f44020b968a68a9",
+    "simulations/bell_geometry.py": "e406b42c10902d12dd6f8a991b9edf4e53a5dd869001d1dbd36b9733536e92dc",
+    "simulations/cluster_dispatch_pilot.py": "8af2bbeb298c319c1480f84dfbc36cf7afb1dc44a23567f11572a71ec473f1e7",
+    "simulations/cross_host_worker_pilot.py": "24f37271d8d7617334b45c8d36065b3efae202cc160212b3fbbb2b85437cae27",
+    "simulations/edge_witness_example.py": "bed8b864b281b7d78bad91cc5a40dc9b08aa328c663c334777496bb209397f50",
+    "simulations/expression_store_pilot.py": "339ca4ff0344b2966a919a2c8af20f1567c49237b3c206d71cb867dc1c4d9a77",
+    "simulations/polygon_examples.py": "e18a4e7065b9b49c04e59915f4201a22b0e8a8c50428ef9288d83baf67b5c92f",
+    "verification/verify_accelerated_worker.py": "09e7e5c06b8cfb6806d4bcbfeeb4afc96e34f0f4816a9344b392443396fac1e6",
+    "verification/verify_adaptive_mesh.py": "c22c09bcca02d6b6fa7bbab0f5f1b49ad99673519fffd3513a3d947a1113e8bd",
+    "verification/verify_array_sparse_index.py": "ec682eaab136cd4e5817b1bd5df2b2b8df80f85a17e655ffc8e375e17318548f",
+    "verification/verify_bigraded_signature.py": "c95120a798e422f3f9063dbea523022d074fb2d39bc17ddea35bb1364ee6ab22",
+    "verification/verify_bloch.py": "4e22db8ebcd32a4c7783cee184b5767e19e5bfb5369efdf8ded8b58015d03cc6",
+    "verification/verify_bounded_worker.py": "dcddaf97e9247458069b8ea5e379ed54603cc64df6eddb3668a8c3b6963873da",
+    "verification/verify_channels.py": "250c4c00d757a2efe8995f406bd335303e7971d7af69af8c8a9b3297cff27ca2",
+    "verification/verify_circuit.py": "66c83c71dd8650280d391b3bf6966c9db21ff7e7e42cfd138323fc675c7812d7",
+    "verification/verify_cluster_controller.py": "536c43b40ecc281781c287bfb42ff2557bbdabd5ae668a77baafb7bca4c7d1a7",
+    "verification/verify_cluster_dispatch.py": "b2f05a28520e20eca25666c3e4f07754d8922dba82a3742833bdb1a75de96317",
+    "verification/verify_codec.py": "c12ea55490267317e1072125f968f2750906fdc33580a8de5a0cd96fcf570d5a",
+    "verification/verify_cross_task_expression_reuse.py": "046bf03233173cbecc35c86054c30529e475b1df3e8e30fe34023209a9a30a85",
+    "verification/verify_deferred_expression_graph.py": "beada320f1db1d9d3fbbe57961f466e39ce4b2d1ce1fb9f7886e7c67b5cdb9e3",
+    "verification/verify_deferred_object_store.py": "c230fdc7fabf8623c49975eaf7d4a3df8e8e6fa42a07a32db3658da082272fb5",
+    "verification/verify_edge_mesh.py": "4c5458d5c61e4c82c9649961dbfe487d7a6a14c03dbfbceba1987f345be7ca07",
+    "verification/verify_edge_transport.py": "c071706fadbc59a942107d09f468cae8c06a53236b6860bcd78f01ca88e229b3",
+    "verification/verify_edge_witness.py": "45ff38a15c59e87dae19dffbfe29f6f31808dfb6dd2437ca2c455b60e6b70a10",
+    "verification/verify_edge_witness_render.py": "f808383a85158013d3ad5d46b5f79c71758c215f412c3bf857267c8c0fe7ad28",
+    "verification/verify_entanglement.py": "0e4ada7605bd20796b5a53324598bdc2acd54027d48c4c1eeb23429c4af6c34b",
+    "verification/verify_error_correction.py": "8aa231d8750e5a339f71913bbfa47614c425b8db702c27a73369b67b64d977a3",
+    "verification/verify_exact_polygon.py": "a79f51f89dbb35a6669b58eeb728ec5d8409d1aaa45c3d63fd4725c56669398f",
+    "verification/verify_expression_object_store.py": "71f2896730bc499b730a27bf5baf1e1f00013efc3024e80f250357358ecb6fa5",
+    "verification/verify_five_qubit.py": "1ebb77a9fe7b0be93f880cdabc5c658b258852e1ac489b418dd2884a883eeaf5",
+    "verification/verify_functional_expression_graph.py": "9f49f43321b38d96c0286a3b1e2ca58bec5661296c444a787660f434c5c55579",
+    "verification/verify_functional_mixed.py": "85c8a3fc8fb2440b6d3aba469179f4c0284653b3cb3d67b0cb03f15b8afa35ea",
+    "verification/verify_functional_polygon.py": "db001b215c46488eb891795b605a94e1c1ab1499fcfa545cf82e10adc51287a9",
+    "verification/verify_functional_tensor.py": "f45df361a541ca10ce0ac876c6dcde85974e9eac1d9b36a078e00ec0773716b1",
+    "verification/verify_functional_witness.py": "0642c587d6ae8fdccaf1b33bb022942188db4ec1068fafc1e7943b988f78d208",
+    "verification/verify_geometry.py": "fd65fb37cb1f068fd648ab5de96748aa716ce88d77a415244f4d93d5c9464b71",
+    "verification/verify_grid_bundle.py": "02522742159a3c18ede05b6590c523542006d960a360540d8511221855918c2a",
+    "verification/verify_jones_polynomial.py": "a8e50db31ad90d28a93b1067ac9da39fc5b334101d349ba715c032699df1c763",
+    "verification/verify_mcp_orchestrator.py": "c5965e6dd41984775883bf9e54436c827d46aa43c80d170f7bfa8eaf074f54b0",
+    "verification/verify_mixed_stabilizer.py": "274e86ee375cbb93af1ffc58ecf5b6055353d7d0952ea1961d1c5db2713f62a5",
+    "verification/verify_modular_ntt.py": "ba97bcbab59e528dc2300b41c783d660e5980582852612bcf4f39854a10ab2f7",
+    "verification/verify_modular_polynomial.py": "76f5e244e21c9cfdf915fc9add4c33bd4b6f8c0d0c7d1b9a9fae22101abaaaed",
+    "verification/verify_multivariate_modular_ntt.py": "2e15e2d2dfda5ad35e52d195b49907e745558eb99e4409c2f25ae3121d96613b",
+    "verification/verify_multivariate_polygon.py": "6b13a012d4f0452b0e7600b6d1080cd2dafd64c7b133d73908a243241010ec45",
+    "verification/verify_network_audit.py": "736291e48eb84282e02946cf0829510c22ddc1c15d74e32ff655fe06fea34a77",
+    "verification/verify_network_routing.py": "3e61bfba393daa8f0ecaa031ba5bc224297179fd2cbef948354ca477f592fe24",
+    "verification/verify_network_transport.py": "0e4abd7a2655276d8efbd24baedb6f6838b9c76fc7ab913a4f1e19227e9a7fc0",
+    "verification/verify_numpy_sparse_index.py": "5f76d21e22e29b2e4d24fe73c7920bac4e85fe9a77eb7115b72c4dd09438ce00",
+    "verification/verify_persistent_array_tensor.py": "289a25fc78b3c3685106bffeaf1bf5fad4b4109950b081381561ff41de76b330",
+    "verification/verify_polygon_algebra.py": "268c2a45c9eee7681d0749a708e49abe460b8c7cdc795e5ba0c063ec830763bf",
+    "verification/verify_polygon_complex.py": "eba74d06c3db8c04406e06e271f4ab8b8b5fb296796a0516da9d5e0acbbd5818",
+    "verification/verify_polygon_grid.py": "786e695b64810c4f0048b525df6aaee19a793c16ffa269cc025490fe22bb8296",
+    "verification/verify_polygonal_linking.py": "df870a96c0da543e6f31ba5ad37cfae63f45f039cd70a61fc7e012804f4a62f7",
+    "verification/verify_port_expression_graph.py": "db3e87b678da8370d38c9265f234c7f962783f989a6cc8f88af843602e29132e",
+    "verification/verify_refined_audit.py": "d55fbf394961919e6f0762cd61cff6701fa332508f689a3cef35ee2dcc1bf3a5",
+    "verification/verify_refined_cross_dimension.py": "47d6976f26bb6eea6f46dcf43b07b2310be5fda46ab4cd233022e1034c90f799",
+    "verification/verify_refined_network.py": "f12b959f10bf249c312fd83094be701bb0e859eaae2e954ccb037ce6c4248b4b",
+    "verification/verify_refinement_binding.py": "f8a2f67258b3d0f22068473e02af680e48cde25520ecf4d199e6b0f847f40f62",
+    "verification/verify_sparse_clifford.py": "cf819ca791cb0cf0479688de99a523a8943291666521112ba6e3092a05c910f6",
+    "verification/verify_sparse_functional_tensor.py": "0a2989b0d9e084586569c8af9de80fc20e5ed3b698b6fe540d0415c7ab7b0a3c",
+    "verification/verify_sparse_task_graph.py": "00bdcd7f4a18a3da9fc1305b21df2be10a32f40fc67cd409c2271bc89b0e49f6",
+    "verification/verify_sparse_tensor_planner.py": "a5c34e78e5a48291fba96067575fc68f7c829e2fd3465d116584bbb7e8b1950e",
+    "verification/verify_stabilizer.py": "a61e3c9fc3bab56ca6ce2ea41debb5ea00d913e647e300a20a310005e840bb67",
+    "verification/verify_stabilizer_wire.py": "0d64f39f74f8058556de83df96ab2b5286d33ac00c1d8a4b01a31a944b3971b9",
+    "verification/verify_subdivided_mesh.py": "08926061b9b4b5f9163c8aac2c83219ff6eed1a041f77e9f42099181c6a292fd",
+    "verification/verify_symbolic.py": "e7580bf06b1fe8c02950fa669a6202c6726b2c4d7cf8664889c520956be62f81",
+    "verification/verify_task_expression_evidence.py": "f8c551db88988756b6afa821cf774cc5db1ed08fa4e363434c4239498e8e44bc",
+    "verification/verify_task_scheduler.py": "ee2941eda2c8012d6ff7cdb6018f2cf3b2c0fe3bd2941899886b908e5e9ce135",
+    "verification/verify_tensor.py": "db0fa8e91ec8176b15b2ccbbc8260ea92fa7f87b67e6d567097a24f4c8e1d7cb",
+    "verification/verify_tensor_planner.py": "3a80c0064512b56a03784d087c5fb3fd8b0e4f1f744f653549669e60e20a7547",
+    "verification/verify_topology_synthesis.py": "82b67cb896deeca495089eec1c080f0e670b718b275b24e22824e15c21743674",
+    "verification/verify_twisted_homology_3d.py": "0ef3d2c33a8e382148c4ae38636e189fd075f1f6ad028ef4e418fdbdda407367",
+    "verification/verify_verification_cache.py": "b3029ffc0ebd2624f4b60cfdba9aeccbd4d30ede2221b881245b1b8991f11ae0",
+    "verification/verify_weighted_assembly.py": "15b9c037520cc71e0f8a602e1e8ca2c11c0123e923c1dafcd15d17b40e7939ee",
+    "verification/verify_weighted_assembly_audit.py": "53214b9972ae234aba1713d127160b08d3a5e85951da27c840c734c870b3b693",
+    "verification/verify_weighted_assembly_design.py": "7bbbe9891634e8eacec25ee5a795f97b30a9ea2919d7e612014446e41bff21c8",
+    "verification/verify_weighted_assembly_dynamics.py": "f374bd510235067919b36a2811ccedd1d29c4d225634830ad5a0595a3043236e",
+    "verification/verify_weighted_assembly_invariants.py": "376d0d2de37137f5daf4d5fb26a24da866e5e75740d212fe0e9ddb626a91a519",
+    "verification/verify_weighted_assembly_paths.py": "1c946f1f968b16cca44feb0f90f0c84f4909f7991164cfb72cf1cf18474b5d97",
+    "verification/verify_weighted_assembly_recurrence.py": "a07b59515200f1fd900e2e6439ce747ad4c045b0025088e04b479e7052c32fe8",
+    "verification/verify_weighted_assembly_spectrum.py": "64eb141af8d2bec769408c23cbf433e9d6a651503641846fd07972742bff5a48",
+    "verification/verify_weighted_carry_dag.py": "2f57360b517fd5eccfe6cf59feb0ac79a9df3656b4b0d94307d3329696b20078",
+    "verification/verify_weighted_carry_discovery.py": "a42c597c4a5b59c1a6f649fe7ba0aa1281fca67356d0d2c8886a8e7c7e042a3b",
+    "verification/verify_weighted_cellular_homology.py": "ac474b12688df19f831659442d7356154fc8add191122319ee7ac0a0b0b6e903",
+    "verification/verify_weighted_cyclotomic_geometry.py": "81ef6c89d33d77dd818cc574c5b75278e767635736abedc2795e2d1397437f29",
+    "verification/verify_weighted_face_transport.py": "90ea93dfe2254c3436d6f7978d39ed2045eac9713b6dc95682cc0b75b89bb1c6",
+    "verification/verify_weighted_functional_identity.py": "d48ba77dd0a595b53ab45d2ea6f00d0a5a77a66e0be8dfb5b7ae8f68d7f70744",
+    "verification/verify_weighted_geometric_synthesis.py": "1a9711bacf622fa3ef610cc9c8ad95871a7c25c309749c19dcd080944e328892",
+    "verification/verify_weighted_global_spectrum.py": "808e5e9fa5209cd6e1c3f0e24ac30407946ef85def82111260f2988f793246a9",
+    "verification/verify_weighted_holonomy.py": "4aed0f2ddcf6f06b0f685fa6506d098ddf282edd0ee92522a7da532c460ed196",
+    "verification/verify_weighted_homology_representatives.py": "d0525490e17f2095e3739602d979bffb4f43bd032c241dac895a3a28426115cf",
+    "verification/verify_weighted_network.py": "d41331c80511fa9608f08340225780fc1a3fd98e05b6e3eba200a7ebf39fd56e",
+    "verification/verify_weighted_network_audit.py": "dba917c3a32524737dd936d02aae1bde04d50d5193a15283291c6a30c2af751c",
+    "verification/verify_weighted_polygon_identity.py": "2bd171ceb0a7671c30d2aa0cd5c16b7f3568de1e02ad234ffbc1a3fa0a939234",
+    "verification/verify_weighted_polyhedron.py": "50ddfedeac9394924dbb5b26daf4ddc97a85ee22592569972880953efd8c9903",
+    "verification/verify_weighted_radix.py": "7a2042e2bf7632bc7925bac6aba1a0a438df13cfffae7372473c3263f6d0153e",
+    "verification/verify_weighted_recurrent_carry.py": "a86e02d36357687b9842e8204811c8743298c65b7e4415760c504a22bad2131f",
+    "verification/verify_weighted_seam.py": "424f8f8a6497bb0e5d978de3bd9cc662f72dc7db3e2ebb01cf4726576b58a47e",
+    "verification/verify_weighted_sparse_design.py": "92460e67e9f94921e8f0d86ca1f5b2391e23fe806ea5e9b4823e1d82fea303a8",
+    "verification/verify_weighted_spatial_audit.py": "2dcfa995fb22153a3b86ccc809a59e9a25c6d998e50d7343de4894d17edee606",
+    "verification/verify_weighted_twisted_homology.py": "fb9182730e13ef32a62b44b5df53371975f0430c142ca49bd242dfeefadc0b01",
+    "verification/verify_witness_memo.py": "baf391b8add3e93f8d9347239f0810f5780e22a50adea464c770a58f6585adb3",
+    "wsqit/__init__.py": "8204a049212e80e4f221e386b9537faea1bf0f8257b14949e1de0e796e77ea2f",
+    "wsqit/adaptive_mesh.py": "bd0c079ba707db87fd6b0191ba018a7395f9fc1ddf23112c71a9d0fbd5274a23",
+    "wsqit/array_functional_factor.py": "ba654345b98dba7b2915e27bc368cf59df8b9a7035e4aa83e0ed32380abb8b73",
+    "wsqit/array_sparse_index.py": "5ee35e2905688b9bb2de961a8bf603289fb6be599aeb1a61ff31c9b28e941961",
+    "wsqit/bigraded_signature.py": "1f7ca1316cd5a500d84b660e5d92ba57b1119f9e795e6a5a27b7f0ec7c6dc174",
+    "wsqit/bounded_worker.py": "99cadf9a30a8c05968e44eda6833dd467c0afa298895eb0efc87c16a75ad4b19",
+    "wsqit/cluster_controller.py": "b1bb0f86946f7828f245071b106e51834e3e6904f9db23845ad28d8e6d24c424",
+    "wsqit/cluster_dispatch.py": "9468645820521122eab3233a613b089ac15a92d0901cf903de30b6fccf30d515",
+    "wsqit/codec.py": "94476515f423709127155d102a5bb89d15258f0c71d39a0dd6337e04be99109c",
+    "wsqit/core.py": "ad589179b96d635c01855df295e252c0eb7ecd499db493301b5564831691c06f",
+    "wsqit/cross_task_expression_reuse.py": "7b645e6a4a962445562c3dce94701ea987293d0cca1394865efdf9ccb54ef567",
+    "wsqit/deferred_expression_graph.py": "484266d4235607e7c20e161303afecef39a8529d6652bf597f64224eddd50123",
+    "wsqit/edge_mesh.py": "d434cc5f67ccf751d6ae7b9e6a69cacd2b07bb532426fc98c54cfac0a3dce33c",
+    "wsqit/edge_transport.py": "c573915ad11a65d0103b3d59b2490a6ebbf58120ce539e9a9a174e6f2f6b25dc",
+    "wsqit/edge_witness.py": "31ee7207bac71f02afbe7136ad4d374989d51d3d812b66b4548c36ab0a922714",
+    "wsqit/error_correction.py": "60eab945ec37bc41801ad249ee55043bc6f735104dfff39a1605b2d3e7eb7fe6",
+    "wsqit/exact_polygon.py": "f9e69baece22befcf84fa45c7fb94ec8f278932eaef2f5aeaff4583f13360238",
+    "wsqit/expression_object_store.py": "3353ee6f70a92e4bca72b9e30777a0dd5512442ff6c583c11b04b8e61ce267eb",
+    "wsqit/five_qubit.py": "4c7666c0a67dcfdb6ec0ffd557b9bfe680ee4a5e22cbca6a9d3785e6ad94312d",
+    "wsqit/functional_expression_graph.py": "72b5b54ec9afa9983fc16a2f7f43d6c1b0cedb752be4c82feb999685ca6958a3",
+    "wsqit/functional_mixed.py": "18a0b413442463272d23bf92a3c348e1f8902e2c1f21e58f56c6e2fcbabaa534",
+    "wsqit/functional_mixed_wire.py": "f007f3a66b2fb7ded28ccb7c2d5fd529dd65e8839ce0f20ad4e17d2e2f4c7157",
+    "wsqit/functional_polygon.py": "affb42c351412733f7876cd968df2024184f635e6fcfe3ea2c1c6e11e7b024b7",
+    "wsqit/functional_polygon_wire.py": "215a3530bbb71e8b49a6dca1eab50fe52fcecfb7a2fde57247d28fbdbe019751",
+    "wsqit/functional_tensor.py": "c4ebffd7b980da6d9bd4b5248bb6625d6aae957634d7378e2ceedccf0c0dcb1f",
+    "wsqit/functional_witness.py": "78e79bb1840addc586532b902655026546ccbe7ffe952953e65c9b20c0e82b28",
+    "wsqit/geometry.py": "212686a459aff0a58c69d9e9737a2886a616def384259f5c9afd90aeb17b8439",
+    "wsqit/grid_witness.py": "f743e1dcd9b63e3e2ee5c2db38f3eb1fe2ff78b35e6b17bbde760b0cc8782418",
+    "wsqit/jones_polynomial.py": "1d401b57a5f480fecd15caf7db47f170771f919055bfd7344b1fa1cd7ea6c84a",
+    "wsqit/mcp_orchestrator.py": "3a8c862487aa57b779b44db68db244d238d3f9c27d0da68526da56ff3fcdb960",
+    "wsqit/mixed_stabilizer.py": "c30602ae75bb68ba85473d4a53dee3c1002418c3981b33857ad355a74557bbc1",
+    "wsqit/modular_ntt.py": "873d5a0baec5a450f839ae96b36ba4e488b9acfad27837ba939a8ed615310180",
+    "wsqit/modular_polynomial.py": "f83a332a554ea0302c74e15d56f7becf481a1fbb68b7cf359079be66eb355e4c",
+    "wsqit/multivariate_modular_ntt.py": "0a070ca8d4903cc5a5b0e9c8057fb387fb31eb822ad013c84add5d982453c9f9",
+    "wsqit/multivariate_polygon.py": "0fecfec5922f5ab4313307a882e3d341364ee4e29a13d7c3fbc4908586718d7d",
+    "wsqit/multivariate_wire.py": "1ae771590e29dc040d03b0d31e35a05daefa0041ba6bca6d93fc5051052a7a41",
+    "wsqit/multivariate_witness.py": "3143db1cc775f353653754545e916f2bb96d8a82080b6763ee22febb0f53be0c",
+    "wsqit/network_audit.py": "ae8e654a96deef390b581d22b1e08c209f994184dce086646683f6923391cad3",
+    "wsqit/network_routing.py": "d0ef8175e894071e96be4df9f37a7c616289aba92ecd12382b9ed428f9af6e8b",
+    "wsqit/network_transport.py": "199c4d9fd89904ddeb3f5b81b7d8b5614536b4f8c892031feff455be558c58bd",
+    "wsqit/numpy_sparse_index.py": "e279596ea796e66be88de5a91526ea4b697488158ee6ae01870aa561e250527c",
+    "wsqit/polygon_algebra.py": "b542351e95bfc074eaffe9d29a13ce2df37ad35e1e6c8cd6b8f3b4b610b68f12",
+    "wsqit/polygon_grid.py": "340ae13e6e22a499b1c720a761d74048ad94dbb46ad86e330d4c93f8902cc034",
+    "wsqit/polygonal_linking.py": "0de4ea6710bc1d207754ccf445b0310da689b95955455c4e4d52ec30f4ad1921",
+    "wsqit/port_expression_graph.py": "71ea7338fd878e222f17159b0f0a48fd43fc765a45a807294a7bcfa1fbc58d55",
+    "wsqit/qudit.py": "83e907fa536f9eb631bf4b4bb21f4d8d4c4e5692b8892948c23c50f316425b6d",
+    "wsqit/refined_audit.py": "5d53d80e19939a27c6d9ba9c9c1a27e2b5822a6a721bb8fe781e639ac69789ed",
+    "wsqit/refined_network.py": "ca2aa48407039924536ae4deb6bcf1cedc40d75325d075d934ed3b3ebd3b7ed1",
+    "wsqit/refinement_binding.py": "d568cee655132be0e3005efc388804c483d9f68d4c4c4580853705fe8c3f3db2",
+    "wsqit/refinement_transport.py": "88f1df79f7f3d0663280f3e20b595ba3bae2013735cc0639cc54e0ff7e772ac5",
+    "wsqit/sparse_clifford.py": "3271a5225586b0f1d2d8ca06693dcf17a4f199139bf11f5765212d43bc00bf53",
+    "wsqit/sparse_functional_tensor.py": "3f8bcaa51ae6c27c27cdd7313dd6f2241d25a4eedf2eac310c665e9fa835e0d8",
+    "wsqit/sparse_task_graph.py": "36340a2bc05d38fc8dbb0e3d57cec5b9c624db59bb28648b46e61cb3ff9e04bf",
+    "wsqit/sparse_tensor_planner.py": "c898d55123d31be466bed781dc08bd68d1585d44d41cdf453c836b8689e47aa5",
+    "wsqit/stabilizer.py": "687f3e894c423ef85e5b431cd97a4ba2ea0a1203fc8ea8958de6c9423c9b3064",
+    "wsqit/stabilizer_wire.py": "c007b2e8363ae7915220a14fe0ed40fdf2771e290e30a05d257f7a438afaa2a4",
+    "wsqit/subdivided_mesh.py": "13006eb69ef0474ed4480294f82f779d21e3f0a30f6bac3f298109a5df93a9cc",
+    "wsqit/task_expression_evidence.py": "e2cc5ca129f1c9f75d8a6dc7711c2a6dbfe24e79b5bb2ee2da5dd95369edf00e",
+    "wsqit/task_scheduler.py": "28129f761e7167f8d40770f4b079842bbbad700bb5514415bea80e6509c1033b",
+    "wsqit/task_worker_cli.py": "45d7e2029579ae07ad248d88d30b58695f32d336a2f51e3734c0ba3c18cc675b",
+    "wsqit/tensor_planner.py": "1189cef5354158a7625ee16021d6b3860cbdc50d410feeedbff83b2d13658c10",
+    "wsqit/topology_synthesis.py": "ba34060ce3632a45aee00b344e80a96057fe73dae741979277cb675acb36f59b",
+    "wsqit/twisted_homology_3d.py": "179db842503867b220708c9a4794600e4c89651bbe2f77b16f84a290b0313789",
+    "wsqit/verification_cache.py": "4ec4b883049cc6a7e1372b931bbf753d8376f51d10462197b245926057367979",
+    "wsqit/weighted_assembly.py": "bbc7d01ec94f2de410cd797b231cd274794813844b52627986fc6f6696f2e0e7",
+    "wsqit/weighted_assembly_audit.py": "d7ec180381077fa0fb07a2ce648cd78a7b498bb1d1c10b24fd6840017c6360bf",
+    "wsqit/weighted_assembly_design.py": "9f5b5d19d74e5dad8c5b8e2ecaf6914e12e9f58973230d79bf96b4085a65ed12",
+    "wsqit/weighted_assembly_dynamics.py": "51a2d856752e07cb8af2e3545db5abdc13b88b86fdf752ab859e1e6501ce7730",
+    "wsqit/weighted_assembly_invariants.py": "cd76a2cd7c83670045d93e162d35bbdc06f088c18bcbfbeb8c88e453b08574d1",
+    "wsqit/weighted_assembly_paths.py": "5d7548a9db8e8d14c18850478e3024a8192644653eca88d47dbc22752977bbf5",
+    "wsqit/weighted_assembly_recurrence.py": "185e22619054282b9776700e83f4176f42e81f04fcd2941771172499bde46c1d",
+    "wsqit/weighted_assembly_spectrum.py": "ad5b585c6fab2521498eae968ef72278a8635454e99a264391a5b19ce6ecf364",
+    "wsqit/weighted_carry_dag.py": "c7bf6940b12d68016aa905f6df28afa53b5acb2bc03ec804108125dc5b974587",
+    "wsqit/weighted_carry_discovery.py": "8f2ffb9e817c3733f51f7081221a59ee105499471a5e59198565411c81c72c20",
+    "wsqit/weighted_cellular_homology.py": "dc6bb4f1993dedb66368dd5dde1c8ad1cfd13757ff4f3e8f691115362ee390bc",
+    "wsqit/weighted_cyclotomic_geometry.py": "aac57761c8e2e266ee5639bb09e5f114c533c8fb0d6e10589e761950004b969b",
+    "wsqit/weighted_face_transport.py": "474603201b61cdd497f79a1e4c7fb190bcb81318edfbf9e1a6cccd44966660cb",
+    "wsqit/weighted_functional_identity.py": "98d29f6cf1f4362d426cb035c1d32672d86239bbf9b215b0445f91a39aa5cc91",
+    "wsqit/weighted_geometric_synthesis.py": "09773096aaff4145c46aaa4f748a95f16d58edd55b6fcc6a2ab5c2041acb661c",
+    "wsqit/weighted_global_spectrum.py": "a46c3930fb93fd032d42a13c7866318f26dd444dd7f93fe8777d5732b370449a",
+    "wsqit/weighted_holonomy.py": "489a29a88106223f4adc85a208a3c00ba13af3e5e5b77ea7e13af39201ed9599",
+    "wsqit/weighted_homology_representatives.py": "c5595e453e7607b2a3a30840c41c3b52f48faa3eaaeaded10a44fe61a1ea20b6",
+    "wsqit/weighted_network.py": "9ebe8057549b724b4a736c5c69f3c9e3997e9f1725cf6d6645b6e445b056e4b0",
+    "wsqit/weighted_network_audit.py": "26536ce7924452149f3dd373fa34b3d759dbde00e12aef53b4ebfb802245da81",
+    "wsqit/weighted_polygon_identity.py": "422e5be99f90aa83f6ce51024ebcbf361c3ed5ee759c2fbc2e59cb865542da80",
+    "wsqit/weighted_polyhedron.py": "f942f0eb189f63540819bb7f275511c3f5612813b1b4d954dba517cec5c61fcb",
+    "wsqit/weighted_radix.py": "b22a64b559c01eb20301356177341be5bd054ffa35c6c6b47437386ec3904cc5",
+    "wsqit/weighted_recurrent_carry.py": "417574249a222a4c48b5b808eb07c065017ed036237e1e7dc55341c0f9f7f855",
+    "wsqit/weighted_seam.py": "6340604f410c39d5d0fe7ec00ee924adbb1f99b0c2a16f3434f2589da6fff031",
+    "wsqit/weighted_sparse_design.py": "30cb55cbeaaaeb03745bd71057105a80adf199ff10f4c014d2d306fb7bdbf63e",
+    "wsqit/weighted_spatial_audit.py": "466d254ff819bab9735944e23f8b4aac834a40cfd98879e7ef5c49488ced9f37",
+    "wsqit/weighted_twisted_homology.py": "5fb1c51c8ef77564c142ac8f4c4e60ca6b5914bb6cb8ce9282d9ab56ec0d5aae",
+    "wsqit/witness_memo.py": "4100aa5e9ab61028f7b2a3749254469e697c14e397240f45cc64b00fc4a8192b",
+    "wsqit/worker_exchange.py": "c06a56a512c4ba4108adb3af14fca424ae7920313eb95d1d054a995408a48f5e",
+    "wsqit/wst_scalar.py": "cf7591a6987418593a69fc2f9f9ddcd8417cf41ef5cc38f16b076d4184324c01"
+  },
+  "time_utc": "20261214T191922783953Z"
+}

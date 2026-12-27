@@ -1,0 +1,155 @@
+{
+  "packages": {
+    "mpmath": "0.0.0",
+    "numpy": "2.4.6",
+    "sympy": "1.12"
+  },
+  "passed": false,
+  "platform": "Linux-6.8.0-149-lowlatency-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "results": [
+    {
+      "exit": 0,
+      "name": "verify_bloch.py",
+      "output_sha256": "de3b3933a8327a7409b9066b3fa0ec6e9a792b02e743b8058525e21c1830a119"
+    },
+    {
+      "exit": 0,
+      "name": "verify_channels.py",
+      "output_sha256": "a1aa57a7666018f0c7a0e46385d6e12c8c500b2b280c4240ca5878acf0d50e9c"
+    },
+    {
+      "exit": 0,
+      "name": "verify_circuit.py",
+      "output_sha256": "6ea40071ae81eecc988b73aeeb0c3deb4fbf24df86affcf99b3776d3368164b4"
+    },
+    {
+      "exit": 0,
+      "name": "verify_codec.py",
+      "output_sha256": "d22d267b9859a36f84975bda127a418e50513eb28a49fbea0f5c13cc7e88966f"
+    },
+    {
+      "exit": 0,
+      "name": "verify_entanglement.py",
+      "output_sha256": "30d60caeb181687338358a443652d66d25358562e59275afe281987f3a54c5b8"
+    },
+    {
+      "exit": 124,
+      "name": "verify_exact_polygon.py",
+      "output_sha256": "f2b29fce8da773d9a98b5ad2122ff269d6b43d94398046eb7a9a8c5c06e5668c"
+    },
+    {
+      "exit": 0,
+      "name": "verify_geometry.py",
+      "output_sha256": "d2ecc7beb86aa34899bcad51f8a9a30b9a0c75af07c639c6604bc19b6548c750"
+    },
+    {
+      "exit": 0,
+      "name": "verify_polygon_algebra.py",
+      "output_sha256": "40eaeebbf262b96083cdf986d5183d514a6dff67cb3abf80e22b5dde059fd21b"
+    },
+    {
+      "exit": 0,
+      "name": "verify_polygon_complex.py",
+      "output_sha256": "1ecaeb1b0d2af5eb97ac132ca0d446450631292e319ae5f0d8a2dfe950356be9"
+    },
+    {
+      "exit": 0,
+      "name": "verify_sparse_clifford.py",
+      "output_sha256": "9c3e5c726ddae8082e1b553fa5679786aafc2fd88c470d0d9c905aab4a328e30"
+    },
+    {
+      "exit": 0,
+      "name": "verify_stabilizer.py",
+      "output_sha256": "a5c587668b33326fd36ce02996353b94a7eaf9c74f8e0dd259cf9e903a7d85ca"
+    },
+    {
+      "exit": 0,
+      "name": "verify_symbolic.py",
+      "output_sha256": "e2f4c48aa49ebbc77673eae035deb914428b1f182b228a11ff7279066d1e9e12"
+    },
+    {
+      "exit": 0,
+      "name": "verify_tensor.py",
+      "output_sha256": "a955e2f15cb64b907b7fec9eb47866527e1afaae3a5bfc0a719bba1f4b0ecc30"
+    },
+    {
+      "exit": 0,
+      "name": "lean_version",
+      "output_sha256": "5362a246ce2545424db10a77de8fd4694f4cf8b0170dfd43fa727acf7f7f259b"
+    },
+    {
+      "exit": 0,
+      "name": "PolygonAlgebra.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "PolygonWitness.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "QuantumWitness.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit": 0,
+      "name": "StabilizerAlgebra.lean",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_sha256": {
+    "README.md": "6e19c682172e73cf5f2dccbcbdde9a1d9d9f9c571e521b0fcce8e6a58ecbb947",
+    "benchmarks/pauli_scaling.py": "f58a3c7ee119855e410a77dda3543de8c75e1c50304a18d5d910b5218b3efb09",
+    "benchmarks/sparse_clifford.py": "fd702e780b1467aafeeeb030eabac10e275607278e2689fd21a65f0e7fa85f80",
+    "formal/PolygonAlgebra.lean": "779f8d070a97c0fa6ade8be35ac1896a39d7bf90fc78faf973c9c93570547591",
+    "formal/PolygonWitness.lean": "a5b92dd1b50116f702ea6c180c01cd149675744a392cbe26295701f94febfe69",
+    "formal/QuantumWitness.lean": "38f3314e4789a9a73305440716729acc925efb89b19b2d411722a53575f30be1",
+    "formal/StabilizerAlgebra.lean": "59872a48782d28d969b905665fc15e6a6e1c504d37683ff7c00283964212156d",
+    "geometry/README.md": "49f0386bf847412c0a846c2db548d11b4cee4f29c2c476ac685e85e6da52ab42",
+    "geometry/examples/bell-minus.json": "8960cfacd57ca4ee48fa465815ca8a184ac9a3423c9fa608e0930df77c4e883a",
+    "geometry/examples/bell-minus.svg": "69f942e6575c15b24daece599b10d8c2167b24d35adc4bc59419a3c62ce6311b",
+    "geometry/examples/bell-plus.json": "2a4d6ea4cbe1fc925f98170ad002c44fb2d61e7017e72f06adac1882b317cdcf",
+    "geometry/examples/bell-plus.svg": "0fa21f6e73c140e4671b84a3414f56ac3a7022de144dbd528ce237e939c5fb79",
+    "geometry/examples/qubit-qutrit.json": "3da8d06e21d12101b4cac9542c20298ce295441c46c72812b3278842b8433ab4",
+    "geometry/examples/qubit-qutrit.svg": "69a64b5a45f61960cdbdf7692c9e68adceb775f9cfaa34aa968362177f05eee6",
+    "geometry/examples/qutrit.json": "789316c1dbebb9ced58b01fe1e9ba7c66280eb55e8a7a9a90b4abf6dbd411ddb",
+    "geometry/examples/qutrit.svg": "f605fbf8dadcf7215955670531857f42c9998c5501e838e9b84adcfe549956c2",
+    "geometry/render_svg.py": "ee72551b1b678517db97d68118abc03ecb46290414cc49bd1deaaf9035e5be2b",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "manuscript/EXACT_POLYGON_CODEC.md": "b036d0994fa7496f787fdb8032b7772fac0eb935d9de635a4961f491211d4269",
+    "manuscript/FOUNDATIONS.md": "911b89fde670701062017830323c15a1772aff2110b9a8d57576d92912809055",
+    "manuscript/POLYGON_ALGEBRA.md": "053691e839413343e7901d28fc8a941a38eee0dd0681ccb9f35f5639480e3bb6",
+    "manuscript/POLYGON_COMPLEXES.md": "a4d1c189b909755f8a3ec32976e0150d6074d363057647a477840cd902dc1a03",
+    "manuscript/SPARSE_CLIFFORD.md": "70991cbd67788087c170d5ec527b8e627e45288c05cc7d6e3f69509c69c20b2f",
+    "manuscript/STABILIZER_GENERATORS.md": "9fee37ceb548605db08c66e29e67e33a64c4b0a6a82a4943aa7579151409f59d",
+    "requirements.txt": "4b9e8258d2945cac6b69a295c9871188b18adf1233b8920bc0677d86dfc5e723",
+    "run_harness.py": "d9f247d55d312efd095b069c46977c077842f5380946505ae3696af90378a123",
+    "simulations/bell_geometry.py": "e406b42c10902d12dd6f8a991b9edf4e53a5dd869001d1dbd36b9733536e92dc",
+    "simulations/polygon_examples.py": "e18a4e7065b9b49c04e59915f4201a22b0e8a8c50428ef9288d83baf67b5c92f",
+    "verification/verify_bloch.py": "4e22db8ebcd32a4c7783cee184b5767e19e5bfb5369efdf8ded8b58015d03cc6",
+    "verification/verify_channels.py": "250c4c00d757a2efe8995f406bd335303e7971d7af69af8c8a9b3297cff27ca2",
+    "verification/verify_circuit.py": "66c83c71dd8650280d391b3bf6966c9db21ff7e7e42cfd138323fc675c7812d7",
+    "verification/verify_codec.py": "c12ea55490267317e1072125f968f2750906fdc33580a8de5a0cd96fcf570d5a",
+    "verification/verify_entanglement.py": "0e4ada7605bd20796b5a53324598bdc2acd54027d48c4c1eeb23429c4af6c34b",
+    "verification/verify_exact_polygon.py": "a79f51f89dbb35a6669b58eeb728ec5d8409d1aaa45c3d63fd4725c56669398f",
+    "verification/verify_geometry.py": "fd65fb37cb1f068fd648ab5de96748aa716ce88d77a415244f4d93d5c9464b71",
+    "verification/verify_polygon_algebra.py": "268c2a45c9eee7681d0749a708e49abe460b8c7cdc795e5ba0c063ec830763bf",
+    "verification/verify_polygon_complex.py": "eba74d06c3db8c04406e06e271f4ab8b8b5fb296796a0516da9d5e0acbbd5818",
+    "verification/verify_sparse_clifford.py": "cf819ca791cb0cf0479688de99a523a8943291666521112ba6e3092a05c910f6",
+    "verification/verify_stabilizer.py": "a61e3c9fc3bab56ca6ce2ea41debb5ea00d913e647e300a20a310005e840bb67",
+    "verification/verify_symbolic.py": "e7580bf06b1fe8c02950fa669a6202c6726b2c4d7cf8664889c520956be62f81",
+    "verification/verify_tensor.py": "db0fa8e91ec8176b15b2ccbbc8260ea92fa7f87b67e6d567097a24f4c8e1d7cb",
+    "wsqit/__init__.py": "8204a049212e80e4f221e386b9537faea1bf0f8257b14949e1de0e796e77ea2f",
+    "wsqit/codec.py": "94476515f423709127155d102a5bb89d15258f0c71d39a0dd6337e04be99109c",
+    "wsqit/core.py": "ad589179b96d635c01855df295e252c0eb7ecd499db493301b5564831691c06f",
+    "wsqit/exact_polygon.py": "f9e69baece22befcf84fa45c7fb94ec8f278932eaef2f5aeaff4583f13360238",
+    "wsqit/geometry.py": "212686a459aff0a58c69d9e9737a2886a616def384259f5c9afd90aeb17b8439",
+    "wsqit/polygon_algebra.py": "b542351e95bfc074eaffe9d29a13ce2df37ad35e1e6c8cd6b8f3b4b610b68f12",
+    "wsqit/qudit.py": "83e907fa536f9eb631bf4b4bb21f4d8d4c4e5692b8892948c23c50f316425b6d",
+    "wsqit/sparse_clifford.py": "3271a5225586b0f1d2d8ca06693dcf17a4f199139bf11f5765212d43bc00bf53",
+    "wsqit/stabilizer.py": "687f3e894c423ef85e5b431cd97a4ba2ea0a1203fc8ea8958de6c9423c9b3064"
+  },
+  "time_utc": "20261213T102545024702Z"
+}

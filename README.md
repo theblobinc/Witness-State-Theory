@@ -29,6 +29,21 @@ The manuscript covers relativistic particles and strings, conformal field theory
 
 The production-4 import inventories the available numbered manuscript and source bundles through Rev 57 in the [server revision manifest](SERVER_REVISION_MANIFEST.json). Missing revision numbers are not invented; source-only revisions are not described as final releases. Preserve historical files byte-for-byte rather than merging incompatible manuscript revisions. Do not change the repository's private visibility without explicit authorization.
 
+
+## Research laboratories
+
+The following source-only lab snapshots are included; full execution data remains on the research cluster.
+
+- [wst-arithmetic-synthesis-lab](labs/wst-arithmetic-synthesis-lab/)
+- [wst-collatz-lab](labs/wst-collatz-lab/)
+- [wst-duo-projection-lab](labs/wst-duo-projection-lab/)
+- [wst-hodge-lab](labs/wst-hodge-lab/)
+- [wst-memory-stack](labs/wst-memory-stack/)
+- [wst-prize-lab](labs/wst-prize-lab/)
+- [wst-quantum-information](labs/wst-quantum-information/)
+
+Selected campaign Lean sources, expansion and type-linter code are included under campaign/. The corpus, full campaign trees, installed dependencies, external reference/vendor copies (except first-party xavi-memory source), private environment files, operational state, logs, bulk outputs and release copies are deliberately excluded. Newly selected files are limited to 1 MiB each (up to 5 MiB for Hodge evidence and source) and screened for common credential patterns. Small selected Hodge evidence files are exceptions to the generated-results exclusion. This is a source snapshot, not a complete runnable cluster backup; follow individual lab requirements and supply local datasets/toolchains separately. Existing manuscript revisions are unchanged. No blanket source licence is granted.
+
 ## Verification and citation
 
 Run `sha256sum -c SHA256SUMS` from the repository root to verify imported artifacts. For mathematical verification, follow the requirements and documented tool versions within the particular manuscript archive. Cite the revision, section and scope; see [CITATION.cff](CITATION.cff).

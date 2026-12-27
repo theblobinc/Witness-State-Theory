@@ -1,0 +1,188 @@
+/-
+Witnessed Lie Algebras — Lean formalization WL001-WL003.
+Core Lean 4.35.0 only; no Mathlib, no unproved axioms, no placeholders.
+WL001/WL002 are stated for brackets on Int (where x2 is injective, so the
+skew=>alternation direction is available); the general module statement
+keeps the injectivity-of-(x2) hypothesis explicit — here it is discharged
+by omega on Int. WL003 formalizes both characteristic-2 counterexamples
+with F2 modelled concretely as Bool (add = xor, mul = and, neg = id,
+which is exact in characteristic 2 since -1 = 1).
+-/
+
+namespace WitnessedLie
+
+/-- WL001: alternation + bilinearity (both arguments) imply
+`B x y + B y x = 0` for a bracket on Int. -/
+theorem wl001_alt_imp_skew_add (B : Int → Int → Int)
+    (hadd_left : ∀ x y z, B (x + y) z = B x z + B y z)
+    (hadd_right : ∀ x y z, B x (y + z) = B x y + B x z)
+    (halt : ∀ x, B x x = 0) (x y : Int) : B x y + B y x = 0 := by
+  have h := halt (x + y)
+  rw [hadd_left, hadd_right, hadd_right, halt x, halt y] at h
+  omega
+
+/-- WL001 (skew-symmetry form): `B x y = - B y x`. -/
+theorem wl001_alt_imp_skew (B : Int → Int → Int)
+    (hadd_left : ∀ x y z, B (x + y) z = B x z + B y z)
+    (hadd_right : ∀ x y z, B x (y + z) = B x y + B x z)
+    (halt : ∀ x, B x x = 0) (x y : Int) : B x y = - B y x := by
+  have h := wl001_alt_imp_skew_add B hadd_left hadd_right halt x y
+  omega
+
+/-- WL002: skew-symmetry implies alternation on Int, because
+multiplication by 2 is injective on Int (`b = -b` forces `b = 0`).
+In characteristic 2 this argument collapses — see WL003. -/
+theorem wl002_skew_imp_alt_int (B : Int → Int → Int)
+    (hskew : ∀ x y, B x y = - B y x) (x : Int) : B x x = 0 := by
+  have h := hskew x x
+  omega
+
+/-- F2 addition (xor), multiplication (and); negation is the identity. -/
+def f2neg (a : Bool) : Bool := a
+
+/-- WL003 counterexample 1 bracket on F2: `B x y = x * y`. -/
+def cex1Bracket (x y : Bool) : Bool := x && y
+
+/-- Counterexample 1 IS skew-symmetric (with F2 negation = identity). -/
+theorem wl003_cex1_skew : ∀ x y : Bool,
+    cex1Bracket x y = f2neg (cex1Bracket y x) := by
+  intro x y
+  cases x <;> cases y <;> rfl
+
+/-- Counterexample 1 is NOT alternating: at `x = 1`, `B 1 1 = 1 ≠ 0`. -/
+theorem wl003_cex1_not_alternating :
+    ¬ ∀ x : Bool, cex1Bracket x x = false := by
+  intro h
+  have h1 := h true
+  exact Bool.noConfusion h1
+
+/-- Counterexample 1's Jacobi FAILS independently (cyclic sum at
+(1,1,1) is 1): it refutes skew=>alternation only. Recorded honestly. -/
+theorem wl003_cex1_jacobi_fails :
+    cex1Bracket true (cex1Bracket true true) ^^
+    cex1Bracket true (cex1Bracket true true) ^^
+    cex1Bracket true (cex1Bracket true true) = true := rfl
+
+/-- WL003 counterexample 2: carrier F2 x F2 (e-coordinate, z-coordinate);
+bracket `[(a,b),(c,d)] = (0, a*c)`, i.e. `[e,e] = z`, all other basis
+brackets 0, extended bilinearly. -/
+def cex2Bracket (v w : Bool × Bool) : Bool × Bool :=
+  (false, v.1 && w.1)
+
+/-- Counterexample 2 IS skew-symmetric (F2 negation = identity,
+componentwise). -/
+theorem wl003_cex2_skew : ∀ v w : Bool × Bool,
+    cex2Bracket v w = (f2neg (cex2Bracket w v).1, f2neg (cex2Bracket w v).2) := by
+  intro v w
+  cases v with | mk a b => cases w with | mk c d => cases a <;> cases c <;> rfl
+
+/-- Counterexample 2 is NOT alternating: `[e,e] = z ≠ 0`. -/
+theorem wl003_cex2_not_alternating :
+    ¬ ∀ v : Bool × Bool, cex2Bracket v v = (false, false) := by
+  intro h
+  have h1 := h (true, false)
+  have h2 : (cex2Bracket (true, false) (true, false)).2 = false :=
+    congrArg Prod.snd h1
+  exact Bool.noConfusion h2
+
+/-- Every cex2 bracket has first coordinate 0, so every depth-2 bracket
+vanishes: the Jacobi identity HOLDS for counterexample 2. -/
+theorem wl003_cex2_depth2_vanishes : ∀ v w : Bool × Bool,
+    cex2Bracket v (cex2Bracket w v) = (false, false) := by
+  intro v w
+  cases v with | mk a b => cases a <;> rfl
+
+/- WL007-WL008 appended 2026-12-20 (step 7). Scope honesty: the mod-p
+compatibility and DUO decomposition results below are proved for the
+literal moduli p in {2,3,5}, where core Lean's `omega` discharges the
+division/modulo arithmetic. The general-p statements need div/mod
+lemmas beyond what omega handles with a variable modulus; they are
+recorded in STATE.md as targets, NOT claimed here. The Python
+implementation (duo_coefficients.py) verifies the general pattern
+computationally for p in {2,3,5,7,11}, N < 500 (step 5). -/
+
+/-- WL007a: reduction mod 2 is compatible with addition. -/
+theorem wl007_mod2_add : ∀ a b : Nat, (a % 2 + b % 2) % 2 = (a + b) % 2 := by
+  intro a b; omega
+
+/-- WL007b: reduction mod 3 is compatible with addition. -/
+theorem wl007_mod3_add : ∀ a b : Nat, (a % 3 + b % 3) % 3 = (a + b) % 3 := by
+  intro a b; omega
+
+/-- WL007c: reduction mod 5 is compatible with addition. -/
+theorem wl007_mod5_add : ∀ a b : Nat, (a % 5 + b % 5) % 5 = (a + b) % 5 := by
+  intro a b; omega
+
+/-- WL007d: reduction is idempotent (mod 2 instance). -/
+theorem wl007_mod2_idem : ∀ a : Nat, (a % 2) % 2 = a % 2 := by
+  intro a; omega
+
+/-- WL008a: DUO Mod 3 decomposition (p = 2): every N ≥ 1 is
+N = c*2 + r with 1 ≤ r ≤ 2. -/
+theorem wl008_duo_decomp_p2 : ∀ N : Nat, 1 ≤ N →
+    ∃ c r : Nat, N = c * 2 + r ∧ 1 ≤ r ∧ r ≤ 2 :=
+  fun N hN => ⟨(N - 1) / 2, N - ((N - 1) / 2) * 2, by omega⟩
+
+/-- WL008b: DUO Mod 4 decomposition (p = 3). -/
+theorem wl008_duo_decomp_p3 : ∀ N : Nat, 1 ≤ N →
+    ∃ c r : Nat, N = c * 3 + r ∧ 1 ≤ r ∧ r ≤ 3 :=
+  fun N hN => ⟨(N - 1) / 3, N - ((N - 1) / 3) * 3, by omega⟩
+
+/-- WL008c: DUO Mod 6 decomposition (p = 5). -/
+theorem wl008_duo_decomp_p5 : ∀ N : Nat, 1 ≤ N →
+    ∃ c r : Nat, N = c * 5 + r ∧ 1 ≤ r ∧ r ≤ 5 :=
+  fun N hN => ⟨(N - 1) / 5, N - ((N - 1) / 5) * 5, by omega⟩
+
+/-- WL008d: DUO decomposition is unique (p = 2): the cycle count and the
+residue in 1..2 are determined by N. -/
+theorem wl008_duo_unique_p2 : ∀ c r c' r' : Nat,
+    1 ≤ r → r ≤ 2 → 1 ≤ r' → r' ≤ 2 →
+    c * 2 + r = c' * 2 + r' → r = r' ∧ c = c' := by
+  intro c r c' r' h1 h2 h3 h4 h; omega
+
+/-- WL011a: DUO Mod p+1 residue recovery, general p: for `0 < p` and
+`r < p`, the residue of the DUO encoding `c * p + r` is exactly `r`.
+(omega failed (nonlinear c*p); step-10b used add_mul_mod_self_left
+with the wrong factor order (its modulus is the product's FIRST
+factor). Proved here by commuting c*p to p*c first.) -/
+theorem wl011_duo_residue (p c r : Nat) (hp : 0 < p) (hr : r < p) :
+    (c * p + r) % p = r := by
+  rw [Nat.mul_comm c p, Nat.add_comm (p * c) r,
+      Nat.add_mul_mod_self_left, Nat.mod_eq_of_lt hr]
+
+/-- WL011b: cycle recovery: equal DUO encodings with the same residue
+and `0 < p` have equal cycles (exact reconstruction of `c` from the
+value and the residue). -/
+theorem wl011_duo_cycle_recovery (p c₁ c₂ r : Nat) (hp : 0 < p)
+    (h : c₁ * p + r = c₂ * p + r) : c₁ = c₂ :=
+  Nat.mul_right_cancel hp (Nat.add_right_cancel h)
+
+/-- WL012a: pair (witnessed) equality is exactly the conjunction of
+projection equality and witness equality. -/
+theorem wl012_pair_eq_iff {α β γ : Type} (P : α → β) (W : α → γ)
+    (a b : α) : (P a, W a) = (P b, W b) ↔ P a = P b ∧ W a = W b :=
+  ⟨fun h => ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩,
+   fun h => Prod.ext h.1 h.2⟩
+
+/-- WL012b (witnessed refinement): witnessed equality implies plain
+projection equality — the witness refines the projection. -/
+theorem wl012_witness_refines {α β γ : Type} (P : α → β) (W : α → γ)
+    {a b : α} (h : (P a, W a) = (P b, W b)) : P a = P b :=
+  congrArg Prod.fst h
+
+/-- WL012c (full-witness injectivity criterion): if the witnessed
+pair determines the state (the pair map is injective on the given
+pair of states), then witnessed equality yields state equality;
+conversely state equality always yields witnessed equality. Both
+directions recorded; injectivity is a hypothesis, never assumed. -/
+theorem wl012_full_witness_determines {α β γ : Type} (P : α → β)
+    (W : α → γ) {a b : α}
+    (hinj : ∀ x y, (P x, W x) = (P y, W y) → x = y)
+    (h : (P a, W a) = (P b, W b)) : a = b :=
+  hinj a b h
+
+end WitnessedLie
+
+#print axioms WitnessedLie.wl012_pair_eq_iff
+#print axioms WitnessedLie.wl012_witness_refines
+#print axioms WitnessedLie.wl012_full_witness_determines

@@ -1,0 +1,40 @@
+FROM docker.io/library/python:3.12-slim AS runtime-base
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/app/src \
+    XAVI_MEMORY_DATA_DIR=/memory/data \
+    XAVI_MEMORY_STATE_DIM=256
+
+WORKDIR /app
+COPY requirements.txt /app/requirements.txt
+RUN python -m pip install --no-cache-dir --upgrade pip \
+    && python -m pip install --no-cache-dir -r /app/requirements.txt
+
+COPY --chown=0:10001 src /app/src
+# Source is root-owned, read-only to the application group; normalize staged 0600 files.
+RUN chmod -R g+rX,g-w,o-rwx /app/src \
+    && python -m compileall -q /app/src/xavi_memory \
+    && useradd --create-home --uid 10001 --shell /usr/sbin/nologin xavi-memory \
+    && mkdir -p /memory/data \
+    && chown -R 10001:10001 /memory
+
+FROM runtime-base AS test
+USER root
+RUN python -m pip install --no-cache-dir pytest==8.3.4
+COPY --chown=0:10001 tests /app/tests
+RUN chmod -R g+rX,g-w,o-rwx /app/tests
+USER 10001:10001
+CMD ["python", "-m", "pytest", "-q", "-p", "no:cacheprovider", "/app/tests"]
+
+FROM runtime-base AS ingest-worker
+USER 10001:10001
+CMD ["python", "-m", "xavi_memory.ingest_worker", "--poll-seconds", "2"]
+
+FROM runtime-base AS runtime
+USER 10001:10001
+EXPOSE 8080
+HEALTHCHECK --interval=20s --timeout=5s --start-period=30s --retries=6 \
+  CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/v1/xavi-memory/health', timeout=3).read()" || exit 1
+
+CMD ["python", "-m", "uvicorn", "xavi_memory.service:app", "--host", "0.0.0.0", "--port", "8080", "--workers", "1", "--proxy-headers"]

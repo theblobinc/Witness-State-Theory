@@ -1,0 +1,14 @@
+namespace CollatzLab
+#check @Int.div_add_mod
+#check @Int.mod_add_div
+#check @Int.ediv_emod_add
+#check @Int.emod_add_div
+#check @Int.div_mul_cancel
+#check @neg_abs_le
+#check @abs_nonneg
+#check @Int.natAbs_nonneg
+#check @Int.dvd_sub_emod
+#check @Int.emod_eq_emod_iff_emod_sub_eq_zero
+#check @Int.sub_emod
+#check @Int.ediv_mul_cancel
+end CollatzLab

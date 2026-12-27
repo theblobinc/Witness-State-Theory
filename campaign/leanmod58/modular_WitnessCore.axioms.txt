@@ -1,9 +1,0 @@
-'WitnessStateTheory.decode_transport' does not depend on any axioms
-'WitnessStateTheory.transport_comp' depends on axioms: [propext, Quot.sound]
-'WitnessStateTheory.decode_transport₂' does not depend on any axioms
-'WitnessStateTheory.descend_mk' does not depend on any axioms
-'WitnessStateTheory.descend_unique' depends on axioms: [Quot.sound]
-'WitnessStateTheory.projected_cycle' depends on axioms: [propext]
-'WitnessStateTheory.projected_boundary_zero' depends on axioms: [propext]
-'WitnessStateTheory.representative_difference' depends on axioms: [propext]
-'WitnessStateTheory.projected_equal_of_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

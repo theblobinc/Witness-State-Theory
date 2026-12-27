@@ -1,0 +1,5 @@
+{
+  "rc": 0,
+  "stdout": "delta_state PASS\nverify_and_summarize PASS\nast_slice PASS\nkill_and_cache_lookup BLOCKED (authoritative registry unavailable; fail-closed guard PASS)\nlean_emit_and_check PASS (status=CHECKED)\nfleet_dispatch PASS (mocked k3s contract, NOT a live job)\nserver_stdio PASS (initialize + tools/list=6 + tools/call)\nSELF-TESTS COMPLETE; registry remains blocked if flagged above\n",
+  "stderr": ""
+}

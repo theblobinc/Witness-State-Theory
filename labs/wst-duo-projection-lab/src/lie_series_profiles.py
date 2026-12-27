@@ -1,0 +1,87 @@
+def rref(rows,p):
+    rows=[[x%p for x in r] for r in rows if any(x%p for x in r)] if rows else []
+    if not rows: return [],[]
+    nc=len(rows[0]); piv=[]; r=0
+    for c in range(nc):
+        pivrow=next((i for i in range(r,len(rows)) if rows[i][c]%p),None)
+        if pivrow is None: continue
+        rows[r],rows[pivrow]=rows[pivrow],rows[r]
+        inv=pow(rows[r][c],-1,p); rows[r]=[(x*inv)%p for x in rows[r]]
+        for i in range(len(rows)):
+            if i!=r and rows[i][c]%p:
+                f=rows[i][c]; rows[i]=[(a-f*b)%p for a,b in zip(rows[i],rows[r])]
+        piv.append(c); r+=1
+        if r==len(rows): break
+    return rows,piv
+def rank(rows,p): return len(rref(rows,p)[1])
+def nullbasis(rows,nc,p):
+    rr,piv=rref(rows,p); free=[c for c in range(nc) if c not in piv]; basis=[]
+    for f in free:
+        v=[0]*nc; v[f]=1
+        for i,pc in enumerate(piv): v[pc]=(-rr[i][f])%p
+        basis.append(v)
+    return basis
+def comm(A,B,p):
+    n=len(A); return [[(sum(A[i][k]*B[k][j] for k in range(n))-sum(B[i][k]*A[k][j] for k in range(n)))%p for j in range(n)] for i in range(n)]
+def flat(M): return [x for row in M for x in row]
+def coords(vec,basis,p):
+    n=len(basis); d=len(vec)
+    aug=[[basis[i][j] for i in range(n)]+[vec[j]] for j in range(d)]
+    rr,piv=rref(aug,p); assert piv==list(range(n))
+    return [rr[i][n] for i in range(n)]
+def struct(basis,p):
+    n=len(basis); bf=[flat(b) for b in basis]
+    return [[coords(flat(comm(basis[i],basis[j],p)),bf,p) for j in range(n)] for i in range(n)]
+def bracket_vec(C,u,v,p):
+    n=len(C); out=[0]*n
+    for i in range(n):
+        if u[i]%p==0: continue
+        for j in range(n):
+            if v[j]%p==0: continue
+            for k in range(n):
+                out[k]=(out[k]+u[i]*v[j]*C[i][j][k])%p
+    return out
+def span_basis(vecs,n,p):
+    if not vecs: return []
+    rr,piv=rref([list(v) for v in vecs],p)
+    return rr[:len(piv)]
+def bracket_subspace(C,U,V,p):
+    n=len(C)
+    if not U or not V: return []
+    return span_basis([bracket_vec(C,u,v,p) for u in U for v in V],n,p)
+def series(C,p,kind):
+    n=len(C)
+    ident=[[1 if i==j else 0 for j in range(n)] for i in range(n)]
+    cur=ident; dims=[n]; seq=[cur]
+    for _ in range(2*n+2):
+        nxt=bracket_subspace(C,cur,cur,p) if kind=="derived" else bracket_subspace(C,ident,cur,p)
+        dims.append(len(nxt))
+        seq.append(nxt)
+        if len(nxt)==0: break
+        if len(nxt)==len(cur):
+            # nxt is always a subspace of cur here (derived: [cur,cur]<=cur
+            # requires cur to be a subalgebra -- true for derived terms;
+            # lower: [L,cur]<=cur is NOT guaranteed in general, so verify
+            # containment explicitly before declaring stability)
+            joined=span_basis(nxt+cur,n,p)
+            if len(joined)==len(cur): break
+        cur=nxt
+    return dims
+def analyse(basis,p):
+    C=struct(basis,p)
+    d=series(C,p,"derived"); l=series(C,p,"lower")
+    return {"dim":len(basis),"derived_series":d,"lower_central_series":l,
+            "solvable": d[-1]==0, "nilpotent": l[-1]==0}
+def E(n,i,j):
+    M=[[0]*n for _ in range(n)]; M[i][j]=1; return M
+def mat(n,entries):
+    M=[[0]*n for _ in range(n)]
+    for (i,j),v in entries.items(): M[i][j]=v
+    return M
+SL3=[E(3,0,1),E(3,1,0),E(3,1,2),E(3,2,1),E(3,0,2),E(3,2,0),mat(3,{(0,0):1,(1,1):-1}),mat(3,{(1,1):1,(2,2):-1})]
+SL2=[E(2,0,1),E(2,1,0),mat(2,{(0,0):1,(1,1):-1})]
+HEIS=[E(3,0,1),E(3,1,2),E(3,0,2)]
+AB3=[E(3,0,0),E(3,1,1),E(3,2,2)]
+AFF2=[mat(2,{(0,0):1}),E(2,0,1)]
+BOR2=[mat(2,{(0,0):1,(1,1):-1}),E(2,0,1)]
+ALG={"sl3":SL3,"sl2":SL2,"heisenberg3":HEIS,"abelian3":AB3,"affine2":AFF2,"borel2":BOR2}

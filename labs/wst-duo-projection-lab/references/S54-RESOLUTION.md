@@ -1,0 +1,129 @@
+# S54.1 five-axis source resolution (directive B.10, step 157)
+
+Search scope: {"/datastore2/xavi-wg/math": {"files_seen": 200001, "truncated": true, "hits": 178}}
+
+Outcome: NOT FOUND in the searched tree - the only S54.1 mentions are the lab's own self-references. Classification adoption stays PROVISIONAL; the item is re-scoped as external to /datastore2/xavi-wg/math and stays open, recorded here rather than dropped.
+
+## External hits
+- `/datastore2/xavi-wg/math/duo_step7.py` size 18713 sha256 7283dae33cfca8c4efb38880149904306d01d3fa1ef2d70d4bfd23d89b156e78
+  - L369:   (P7: invariant table across p). S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step11.py` size 8706 sha256 483cdd366e1f5bdf41a05b84de83c3a990ad744b32ebb9aaaa107a6ffa87a587
+  - L179:   encoding), WL013+ (Jacobi residual under projection); S54.1 still
+- `/datastore2/xavi-wg/math/duo_step49.py` size 8333 sha256 0fe330d878ea39b014311f0497143b8f766948745115761760fc27f9f8564883
+  - L173:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step99.py` size 19031 sha256 0e6b82794e0ca337c663c0eb983b2029a365de2f5996558216b1924c96eca722
+  - L348:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step31.py` size 9840 sha256 4c1821fdf66c13501d19f56136bf4f9412e32038072c77ddda5ae0a6d418b48d
+  - L205:   residue complement via Int.neg_emod case split); S54.1
+- `/datastore2/xavi-wg/math/duo_step20.py` size 9872 sha256 caf0b417996ccf363ed69415e5081d43c5982db011820dcb7303e0e428fb3e3f
+  - L194:   S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step66.py` size 10970 sha256 baefaf2db94646fc3081719fde2edd3acce5b0f73d64dd653dd2ae98146c5de8
+  - L216:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step62.py` size 9934 sha256 c932114c8ad138524802935a8059718b93453669392b9d7637216c654f89767a
+  - L202:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step42.py` size 8578 sha256 ceb4265268454e674549d9e41611e923fec8c8bd129406f558c4d3c38f658ec5
+  - L184:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_bootstrap1.py` size 9846 sha256 e687eb6ac5ea47b73afd68d1d3efaa7b0e2503602a27baa2c0c656131f469b7f
+  - L95:   (incl. WST Rev 54 S54.1 five-axis formalization) BEFORE adoption; typed
+- `/datastore2/xavi-wg/math/duo_step13.py` size 9090 sha256 5b9e60fb3a6bf649e11c0f82e5aade51c41474c1eddbba3cba643a9db4a01bff
+  - L185:   WL015+ (quotient centre preimage); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step70.py` size 11952 sha256 75d8e2a5827e3c4d27192b4fc3e7673a61cfe64b71b8c93a28f66439cf1defad
+  - L232:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_fixstate142.py` size 1769 sha256 8d53e07552a06cd48e6c3c834b5b012502b55212283bd49f6b16fa488753e7b5
+  - L27:   ideal form of the centre preimage; S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step105.py` size 20577 sha256 79994c414f1525beea796adf7e025a63f8d5bc6d9096f78358518f0831135951
+  - L372:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step33.py` size 8977 sha256 5a2f18e6dacfc1193e15fc974e0f421f355518386a2f802928b7cbc84030b669
+  - L188:   cycle arithmetic); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step23.py` size 9401 sha256 6844608a0e2acbb71b5f4ba75d062ad073af29fff9fb697c1798cead1e565782
+  - L185:   S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step135.py` size 13187 sha256 da57e4899390b502b7b6ceff84b1e278acf8c2431ac233fcf5c46a1ae8d24dc8
+  - L266:   of the centre preimage; S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step78.py` size 13902 sha256 de9ddd808fc62405ece0514922267b8053b0b985a9457afd47f03f6803ad9c4a
+  - L264:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step122.py` size 12093 sha256 7b72113a0832a9a10c85eeec6ec66b97adda54e99d8013155d9bcf345f3636fe
+  - L233:   the abstract ideal-quotient well-definedness form; S54.1 still
+- `/datastore2/xavi-wg/math/duo_step150.py` size 9313 sha256 8beef48a8a5184ad206752e8e1e20db466e1be53a6d1f259bbff74a1dde4d2c0
+  - L142:  "- Disk: /datastore2/xavi-wg/math = " + str(receipt["math_du_mb"]) + " MB (cap 50 GB). S54.1 still UNRESOLVED. Next: directive B.5 task-relative minimum witnesses b_min(P,f).\n")
+- `/datastore2/xavi-wg/math/duo_step108.py` size 21365 sha256 b122816027384fc5ffce4d73ca8afb7c3b4fef968a3dc11b67a67b50b5b96e0a
+  - L384:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step103.py` size 20075 sha256 dcf16dd212b92860d3d22f61f9ca25b03fa85f583f97d022f3a6e7dd83686def
+  - L364:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step87.py` size 16225 sha256 bf4fd44e31b433d3f0368621300bce0c014d7858cf07fbc75b005dfe628a5ec2
+  - L300:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step76.py` size 13399 sha256 81d88621b6b309badb3ba6cc2c5fefd0f56aaac1834f3f4cc195ca239899db1b
+  - L256:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step92.py` size 17396 sha256 9825517526b8453c154cb45940c3749130423aa984bde9161d4ec80cff97f650
+  - L320:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step50.py` size 8314 sha256 a6c34dcad8b3772e594cc9d54be30a09f3e35b9910699d71642c4a1e1b16f552
+  - L172:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step26.py` size 11321 sha256 b7b7e568275f7a94c5e03ca7602ef540aeb62c9257d1f13c65115330c626ca39
+  - L212:   S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step10.py` size 7805 sha256 42cbc913ec49f1c951738e205edd37ce2ab6b363451ae05fb1cd219eda8d676c
+  - L158:   WL012+ (witnessed refinement / full-witness injectivity), S54.1 still
+- `/datastore2/xavi-wg/math/duo_step54.py` size 8355 sha256 acb448ad8a4866308c1dfd04ccb25619ba198c876c5616e3cc34e41aebd946af
+  - L170:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step52.py` size 8382 sha256 cdedd47684f6be0901960a935961b94750711756ff0ed91bec5dd1286df665cc
+  - L171:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step57.py` size 8822 sha256 dd170ec18d9236c1db8b8f02b4c2f42fadc393cb13b15314b22b599625dd5636
+  - L181:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step112_dec.py` size 22375 sha256 5b2f08639eb25051966d0a1b8f6d94c340532e40e353d3bc5b7853e4ff573618
+  - L400:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step58.py` size 9059 sha256 8e2602e0076b359fe3f4f9ff5e49b12def06f8b8a527c3925f253c29c1c66dc8
+  - L185:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step110_dec.py` size 21860 sha256 67181868127e5fb8221a33188e960c5fa9a8875da0c3d83d268cc2d17c7b17fb
+  - L392:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step102_dec.py` size 19877 sha256 0e142c4db13c844cc9d0f023149434ea4304ab945d14da97d05f53704e7bb3cf
+  - L360:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step118_dec.py` size 23773 sha256 f832e498868c6f9ee6a86a7a547374f5c6e48769e324e9ddd5de8c7b22b8b29b
+  - L424:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step59.py` size 9227 sha256 502468d06d0ab59fc0115d362ef16da5b47d6cb761c98af659475be723104154
+  - L189:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step95.py` size 18135 sha256 59b4a584979f683d98f863174a1602c729dc215bf97dac7b5ec78e6d9bcba81e
+  - L332:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step63.py` size 10230 sha256 6e8884780bd89d0b98728c277ac909e2c3f3277f7447052c16ae87978e809b80
+  - L207:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step90.py` size 16881 sha256 4b83a25c37c056bb7ed2a0b77f8c3071e3faa46abac1c81a9a6cc06434e285fb
+  - L312:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step30.py` size 9769 sha256 8f14eaad39ab0cedffe876e6355eedc39e5751dc9b32a1ebfe896fbfd60fff20
+  - L203:   S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step111.py` size 22107 sha256 608e757c8962e31a412116c318004e4c33963cebd8549d631dfe3215e1040b90
+  - L396:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step97.py` size 18736 sha256 97d12f340b1c0aaefb5f10175817f5953d2202281b10ab32bc094c522243b4ca
+  - L340:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step39.py` size 9025 sha256 314e7676410dc4c2b39027a97893a470dfd3d7cd179a8abe55ba5a907b28ef2f
+  - L182:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step124.py` size 11666 sha256 fd10c0d0c1e74d250fcea5738e25df1f552e7fae4f0fce547f7d4e6aa8bc845f
+  - L233:   the abstract ideal-quotient well-definedness form; S54.1
+- `/datastore2/xavi-wg/math/duo_step93.py` size 17633 sha256 33ceb86e0bf6af5384149be4a046c428ed1659331316f6e09c5114288491d373
+  - L324:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step156_fixed.py` size 10541 sha256 8c5f296a727dfcce0840b41de73472c99abe4a575e957818c25ede215f7424b5
+  - L185:  "- Verdict: EXTENDING - worked example serving the compact-coordinates core question (what witness reconstructs a projected compact coordinate), link stated; no hypothesis discharged. Classification: computationally verified within stated bounds (exact rational finite model); analytically establish
+- `/datastore2/xavi-wg/math/duo_step45.py` size 7559 sha256 0e4b0186b069bc00a861f5a957f3abdbbee2dfa4ee1ddf5721298a830f60c590
+  - L163:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step64.py` size 10470 sha256 d3738aa6b82f832b6859fa4615cd246c1e5d5715a17cb960634a2cb17b935c76
+  - L211:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step73.py` size 12660 sha256 9a03a0c3a3fce5a15cf8f4a80e473120d920456b1f932e4554ba7d7c6aa81409
+  - L244:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step136.py` size 11748 sha256 5549ca4c925e03880932a5f9af402e08cc13e4546e435d9ebaa6efada5c50cc8
+  - L248:   of the centre preimage; S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step47.py` size 8399 sha256 183e68aa7d2634c53f8b6a7ff71e650ebcac457ef4a4b4793ea25eac9c69bc25
+  - L172:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step112.py` size 22363 sha256 d1b5908f3bf1a4bdaa65879e1a1a8799de4967615e636d01f4fbc2c7962d265b
+  - L400:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step104.py` size 20328 sha256 2b73cb16580749d4eb0b85d1459e935783be974958bc331a31b540333cdcac19
+  - L368:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step139.py` size 14409 sha256 02e0febdca7d58e282b1b4ce4657815cb69f4a68b22f0680d4e6e2e126b346c6
+  - L317:   abstract ideal form of the centre preimage; S54.1 still
+- `/datastore2/xavi-wg/math/duo_step111_dec.py` size 22119 sha256 b97be77cec504810bcdeef3a65cc5c55d70a43739939a0e83e88368e7323c877
+  - L396:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step153.py` size 9288 sha256 b7b08581471c464317de0183d62e93d3513954104c20c958894d7f973a49fc7d
+  - L152:  "- Verdict: EXTENDING - useful groundwork on top of the B.5 extension of M(P,X,C,f), link to the core question stated, no new discharge. Classification: computationally verified within stated bounds (engine); formally proved only for the Lean items listed. Disk: /datastore2/xavi-wg/math = " + str(r
+- `/datastore2/xavi-wg/math/duo_step25.py` size 11001 sha256 067210bbb1fcf153fae5be9950875d0bfdd5862fe86e7411d77820107ca4c5c8
+  - L210:   (quotient centre preimage, general form); S54.1 still
+- `/datastore2/xavi-wg/math/duo_step105_dec.py` size 20589 sha256 966f08ef17d871fbec6959f1ad02ed3be3e3e62324888eb028b69db86facf783
+  - L372:   arithmetic continued); S54.1 still UNRESOLVED.
+- `/datastore2/xavi-wg/math/duo_step86.py` size 15897 sha256 2138e4f7fbb11d3d5a95ad07c928d679abce1c961596cebea7fb8e0fcb36c86f
+  - L296:   arithmetic continued); S54.1 still UNRESOLVED.
+
+## Lab self-references (not the source): 0

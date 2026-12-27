@@ -1,3 +1,0 @@
-ar Weyl-coefficient algebra, circle normalization, first-pole residue, thermal moment and competing-source Hessian; Chapter 11 adds a composed physical rate record and a partial absorptive operator; there are two hundred fifteen Python suites in total. The algebraic no-ghost result applies to the regular relative critical carrier (Chapter 3), and the tensor retraction applies to the doubly relative closed complex (Chapter 4). Neither claim extends automatically to exceptional or semirelative cohomology; Section 10.2 derives these additional complexes for the specified flat bosonic carrier.
-
-\end{document}

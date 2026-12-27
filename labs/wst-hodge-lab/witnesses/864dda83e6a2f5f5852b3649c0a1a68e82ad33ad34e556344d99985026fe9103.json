@@ -1,0 +1,46 @@
+{
+  "claim_id": "864dda83e6a2f5f5852b3649c0a1a68e82ad33ad34e556344d99985026fe9103",
+  "evidence_kind": "finite_exact_replay",
+  "geometric_bridge_verified": false,
+  "kernel_verified": false,
+  "lab": "wst-hodge-lab",
+  "lane": "linear-plane",
+  "production_authority": false,
+  "replay": "fresh deterministic recomputation; not independent formal proof",
+  "result": {
+    "cyclotomic_polynomial": "t^4-t^2+1",
+    "lambda_sixth_power": [
+      -1,
+      0,
+      0,
+      0
+    ],
+    "linear_equations_rank": 3,
+    "scope": "polynomial substitution only; geometric plane and codimension argument analytic; Betti bridge open",
+    "substitution_coefficients": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "result_sha256": "20481d7a809b44a5432a7b888ad8f22883340f68aef0a35a8d5c5869a291ec05",
+  "schema": "wst-hodge-evidence/v1",
+  "source_sha256": "32344a4c115bab78df5b216d3a7c429605956a9e3a3901e02bdac478836ec859",
+  "status": "passed",
+  "verified_at": "2026-12-27T10:43:10.248659+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "toolchain": "/home/tbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+  "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "stdout": "'WST.Hodge.sexticMiddleCount' does not depend on any axioms\n'WST.Hodge.pairedSum' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.rationalBlockTraceOne' does not depend on any axioms\n'WST.Hodge.rationalBlockTraceMinusOne' does not depend on any axioms\n'WST.Hodge.cycleRankTotal' does not depend on any axioms\n'WST.Hodge.planeScaledNorm' does not depend on any axioms\n",
+  "stderr": "",
+  "scope": "finite arithmetic only; not geometric comparison"
+}

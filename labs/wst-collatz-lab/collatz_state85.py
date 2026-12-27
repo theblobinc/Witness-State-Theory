@@ -1,0 +1,5 @@
+st = open("/datastore2/xavi-wg/math/wst-collatz-lab/STATE.md").read()
+print("STATE_LEN", len(st))
+print("HEAD", st[:1100].replace("\n", " | "))
+print("TAIL", st[-1300:].replace("\n", " | "))
+print("HEAD071", "071 direct/recursive equivalence PROMOTED" in st)

@@ -1,0 +1,12 @@
+import json, sys
+sys.path.insert(0, "src")
+from centroid_snf_der_hadj import analyse541
+
+EXPECTED = {'centroid_snf': {'sl2': {'snf_diag': [1, 1, 1, 1, 1, 1, 2, 2], 'centroid_Q': 1, 'centroid_mod': {'2': 3, '3': 1, '5': 1, '7': 1, '11': 1}, 'snf_matches_direct': True}, 'h3': {'snf_diag': [1, 1, 1, 1, 1, 1], 'centroid_Q': 3, 'centroid_mod': {'2': 3, '3': 3, '5': 3, '7': 3, '11': 3}, 'snf_matches_direct': True}}, 'der_sl3': {'2': {'centre': 0, 'der': 8, 'innder': 8, 'h1': 0}, '3': {'centre': 1, 'der': 8, 'innder': 7, 'h1': 1}, '5': {'centre': 0, 'der': 8, 'innder': 8, 'h1': 0}, '7': {'centre': 0, 'der': 8, 'innder': 8, 'h1': 0}}, 'h_adjoint_r3': {'p5_lam0': {'centre': 1, 'z1': 4, 'der': 4, 'innder': 2, 'h1': 2, 'z2': 6, 'b2': 5, 'h2': 1, 'h3': 0}, 'p5_lam1': {'centre': 0, 'z1': 6, 'der': 6, 'innder': 3, 'h1': 3, 'z2': 6, 'b2': 3, 'h2': 3, 'h3': 0}, 'p5_lam2': {'centre': 0, 'z1': 4, 'der': 4, 'innder': 3, 'h1': 1, 'z2': 6, 'b2': 5, 'h2': 1, 'h3': 0}, 'p5_lam3': {'centre': 0, 'z1': 4, 'der': 4, 'innder': 3, 'h1': 1, 'z2': 6, 'b2': 5, 'h2': 1, 'h3': 0}, 'p5_lam4': {'centre': 0, 'z1': 4, 'der': 4, 'innder': 3, 'h1': 1, 'z2': 7, 'b2': 5, 'h2': 2, 'h3': 1}, 'p3_lam0': {'centre': 1, 'z1': 4, 'der': 4, 'innder': 2, 'h1': 2, 'z2': 6, 'b2': 5, 'h2': 1, 'h3': 0}, 'p3_lam1': {'centre': 0, 'z1': 6, 'der': 6, 'innder': 3, 'h1': 3, 'z2': 6, 'b2': 3, 'h2': 3, 'h3': 0}, 'p3_lam2': {'centre': 0, 'z1': 4, 'der': 4, 'innder': 3, 'h1': 1, 'z2': 7, 'b2': 5, 'h2': 2, 'h3': 1}, 'p2_lam0': {'centre': 1, 'z1': 4, 'der': 4, 'innder': 2, 'h1': 2, 'z2': 6, 'b2': 5, 'h2': 1, 'h3': 0}, 'p2_lam1': {'centre': 0, 'z1': 6, 'der': 6, 'innder': 3, 'h1': 3, 'z2': 7, 'b2': 3, 'h2': 4, 'h3': 1}}, 'summary': {'records': 9, 'snf_sl2_diag': [1, 1, 1, 1, 1, 1, 2, 2], 'centQ_sl2': 1, 'cent_sl2_p2': 3, 'cent_sl2_p3': 1, 'cent_sl2_p5': 1, 'snf_h3_diag': [1, 1, 1, 1, 1, 1], 'centQ_h3': 3, 'cent_h3_p2': 3, 'cent_h3_p3': 3, 'cent_h3_p5': 3, 'der_sl3_p2': 8, 'der_sl3_p3': 8, 'der_sl3_p5': 8, 'der_sl3_p7': 8, 'h1_sl3_p3': 1, 'h1_sl3_p5': 0, 'adj_lam0_h1': 2, 'adj_lam0_h2': 1, 'adj_lam1_h1': 3, 'adj_lam1_h2': 3, 'adj_lam2_h1': 1, 'adj_lam2_h2': 1, 'adj_lam4_h1': 1, 'adj_lam4_h2': 2, 'adj_p3_lam1_h2': 3, 'adj_p2_lam1_h2': 4}}
+fails = 0
+got = analyse541()
+if got != EXPECTED:
+    fails += 1; print("MISMATCH", got, EXPECTED)
+outj = {"failures": fails, "cases": 9, "summary": got["summary"]}
+print(json.dumps(outj))
+assert fails == 0, outj

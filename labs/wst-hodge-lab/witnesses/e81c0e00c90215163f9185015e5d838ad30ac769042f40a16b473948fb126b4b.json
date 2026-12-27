@@ -1,0 +1,126 @@
+{
+  "claim_id": "e81c0e00c90215163f9185015e5d838ad30ac769042f40a16b473948fb126b4b",
+  "evidence_kind": "finite_exact_replay",
+  "geometric_bridge_verified": false,
+  "kernel_verified": false,
+  "lab": "wst-hodge-lab",
+  "lane": "rational-projector",
+  "production_authority": false,
+  "replay": "fresh deterministic recomputation; not independent formal proof",
+  "result": {
+    "examples": [
+      {
+        "character": [
+          1,
+          5,
+          1,
+          5,
+          1,
+          5
+        ],
+        "denominator": 7776,
+        "group_order": 7776,
+        "numerator_histogram": {
+          "-2": 1296,
+          "-1": 2592,
+          "1": 2592,
+          "2": 1296
+        },
+        "orbit": [
+          [
+            1,
+            5,
+            1,
+            5,
+            1,
+            5
+          ],
+          [
+            5,
+            1,
+            5,
+            1,
+            5,
+            1
+          ]
+        ],
+        "orthogonality_checked": true,
+        "rational_coefficients_checked": true,
+        "scope": "finite rational group-ring projector; no Betti realization or nonzero cycle projection asserted"
+      },
+      {
+        "character": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "denominator": 7776,
+        "group_order": 7776,
+        "numerator_histogram": {
+          "-1": 3888,
+          "1": 3888
+        },
+        "orbit": [
+          [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "orthogonality_checked": true,
+        "rational_coefficients_checked": true,
+        "scope": "finite rational group-ring projector; no Betti realization or nonzero cycle projection asserted"
+      },
+      {
+        "character": [
+          1,
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        "denominator": 7776,
+        "group_order": 7776,
+        "numerator_histogram": {
+          "-2": 1296,
+          "-1": 2592,
+          "1": 2592,
+          "2": 1296
+        },
+        "orbit": [
+          [
+            1,
+            1,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            5,
+            5,
+            2,
+            2,
+            2,
+            2
+          ]
+        ],
+        "orthogonality_checked": true,
+        "rational_coefficients_checked": true,
+        "scope": "finite rational group-ring projector; no Betti realization or nonzero cycle projection asserted"
+      }
+    ]
+  },
+  "result_sha256": "a39912de7150db75324ab2f8d6171b322544dcbb197b6a2cb1f43d3ad2108ce1",
+  "schema": "wst-hodge-evidence/v1",
+  "source_sha256": "d277a778a5a94e901a0f83d7f142af108e31ffd2a36511807b3863d06c3e0038",
+  "status": "passed",
+  "verified_at": "2026-12-27T09:25:55.294503+00:00"
+}

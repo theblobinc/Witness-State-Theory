@@ -1,0 +1,5 @@
+# DRAFT -- Prefix-residue bound + proper-prefix separation (run 670, statement only, uncompiled)
+Definitions per prefix j: P_j=3^j, D_j=2^{A_j}, S_j exact; r_j(W) = (D_j-S_j)*P_j^{-1} mod 2^{A_j+1} (Lean 067/068 form); U_Q(W)=S_k/(D_k-P_k) (U_Q-typed).
+Lemma A (prefix-residue bound): R_g(W) >= max_j r_j(W). Analytically derived from 067/068; Lean draft owed in lean-modular (imports CollatzModular.Realizability, namespace CollatzLab, core-only conventions per CoreArith).
+Conjecture B' (one-step-back separation, run 670 sharpening of run-669 Conjecture B): for every genuine first-crossing word W of length k>=2, r_{k-1}(W) > U_Q(W). Then R_g(W) >= r_{k-1} > U_Q(W) gives P2 at W. Verified 106/106 on the run-664 merge cluster, min ratio r_{k-1}/U_Q = 1.7472395084 at (63,34,54). Universal form OPEN.
+Auxiliary verified facts (run 670, same cluster): tau(W)=k for 106/106 (no proper prefix crosses); r_1 > U_Q for 91/106, failing exactly when a_1=1 (r_1=3) and U_Q>3 (15 classes); stabilisation r_j=R_g at a proper prefix holds only 46/106 -- NOT the mechanism.

@@ -1,0 +1,543 @@
+{
+ "schema": "xavi-memory-chronology-manifest/v1",
+ "generated_at_utc": "2026-12-20T09:45:23Z",
+ "repository": "/datastore2/xavi-wg/xavi-memory",
+ "snapshot": {
+  "kind": "git",
+  "earliest_commit": "3b708f8e8340f9a087d4b2af6c0364d1dccc9df8",
+  "earliest_commit_date": "2026-09-13T13:05:55-07:00",
+  "earliest_commit_subject": "Initial WG-RNN source baseline",
+  "tree_hash": "2f2296e04416582fbe388acc02e14b8100e5a5f7",
+  "commit_count_at_generation": 357,
+  "latest_commit": "02f9dbba2c34065b8b8cf522f1e4fec8c77c2240"
+ },
+ "build_evidence": {
+  "containerfile_mtime_utc": "2026-11-28T04:45:53Z",
+  "prod3_image_tag_reported_by_review": "20261119",
+  "image_to_source_match": "not established: the review (2026-12-19) records that no immutable source revision was matched to the 20261119 image tag"
+ },
+ "claims": [
+  {
+   "id": "unified-memory-lifecycle",
+   "claim": "Unified memory lifecycle in one management framework",
+   "review_assessment": "Low (review section 3)",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/memory_core.py",
+     "present": true,
+     "sha256": "eaec271ca490cdd88a6b1bda73deddd475124ed6c433d3fb3aa9defc6229589f",
+     "mtime_utc": "2026-12-20T07:55:46Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/memory_cell.py",
+     "present": true,
+     "sha256": "a54588be8a5ea2485a8a7808140ed9b4b80f48bbb9db4d2f46cb4b4df6436d70",
+     "mtime_utc": "2026-12-20T08:21:57Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  },
+  {
+   "id": "separable-belief-evidence-permissions",
+   "claim": "Belief, evidence and permissions are separable decisions",
+   "review_assessment": "Low for the principle",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/witness_gate.py",
+     "present": true,
+     "sha256": "cc96c44a5f8b402274a72cd73e026221acbe8d03aa90a429c3c3588a5bd76935",
+     "mtime_utc": "2026-12-20T07:21:12Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  },
+  {
+   "id": "witnessed-recurrent-transition",
+   "claim": "Witnessed change to an explicit recurrent vector bound to prior state, graph, checkpoint and policy outcomes in one transition receipt",
+   "review_assessment": "Plausibly distinctive integration (strongest candidate)",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/memory_core.py",
+     "present": true,
+     "sha256": "eaec271ca490cdd88a6b1bda73deddd475124ed6c433d3fb3aa9defc6229589f",
+     "mtime_utc": "2026-12-20T07:55:46Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/witness_gate.py",
+     "present": true,
+     "sha256": "cc96c44a5f8b402274a72cd73e026221acbe8d03aa90a429c3c3588a5bd76935",
+     "mtime_utc": "2026-12-20T07:21:12Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  },
+  {
+   "id": "prediction-gap-learning-gate",
+   "claim": "Recurrent learning gate driven by prediction discrepancy (novelty veto on training)",
+   "review_assessment": "Moderate for the specific policy",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/memory_core.py",
+     "present": true,
+     "sha256": "eaec271ca490cdd88a6b1bda73deddd475124ed6c433d3fb3aa9defc6229589f",
+     "mtime_utc": "2026-12-20T07:55:46Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  },
+  {
+   "id": "temporal-hypergraphs-recursive-objects",
+   "claim": "Temporal hypergraphs and recursive objects",
+   "review_assessment": "Low",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/faiss_meta_graph_bridge_v1.py",
+     "present": true,
+     "sha256": "d515ec38a7c74762ccb76c8ec6b9c29d9c9dd8d332429888669fd99bf183514e",
+     "mtime_utc": "2026-11-26T09:32:07Z",
+     "first_commit": null,
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/faiss_candidate_index_v1.py",
+     "present": true,
+     "sha256": "5ffa75778f4e05f2332de7ca95443916ae80498d61756365d1287ebe96ea49fc",
+     "mtime_utc": "2026-11-26T09:13:18Z",
+     "first_commit": null,
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  },
+  {
+   "id": "typed-states-one-origin-ordinals",
+   "claim": "Typed states and one-origin (DUO) ordinals",
+   "review_assessment": "Low for the ingredients",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/duo_external_count_law_monitor.py",
+     "present": true,
+     "sha256": "56436df4b43a1cec813a291502032483145f05e9bcade19c4b99aae6a622557e",
+     "mtime_utc": "2026-10-31T03:48:04Z",
+     "first_commit": {
+      "commit": "b8830755e90b5f7e996670e2c25bfe50c3a37cc9",
+      "date": "2026-10-30T20:49:15-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_external_count_law_segmentation.py",
+     "present": true,
+     "sha256": "e1ee1d4ab8c303aa2949bae46b543909633f6f8468d7fc26b284a4894ce87dc1",
+     "mtime_utc": "2026-10-31T06:20:54Z",
+     "first_commit": {
+      "commit": "1d561da6bc8a87cec19a9f94af6dfb037a585a03",
+      "date": "2026-10-30T23:34:18-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_external_count_schedule_order.py",
+     "present": true,
+     "sha256": "6a14c39a4c5044f56fa1ef0e172cfdd92e0eca6bbd654ff5d9408891ece4e96a",
+     "mtime_utc": "2026-10-31T01:19:08Z",
+     "first_commit": {
+      "commit": "fcbaf1c91d5b853be0e7fb0d1062fa7d6a89a9af",
+      "date": "2026-10-30T17:54:37-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_finite_difference_modulus.py",
+     "present": true,
+     "sha256": "2eb0bc3ac0499e072bc70d4cabb5256fdb0c84c51d5298d5287771c14fd44913",
+     "mtime_utc": "2026-10-31T00:09:51Z",
+     "first_commit": {
+      "commit": "defebf93c5be98792a7836e65cdecb90f5046004",
+      "date": "2026-10-30T17:04:24-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence.py",
+     "present": true,
+     "sha256": "60cb95d3422650a53395e051d67d455696eddc1390149c103b78ddd5eb7e10d0",
+     "mtime_utc": "2026-10-31T03:55:07Z",
+     "first_commit": {
+      "commit": "4719a34fec331ad4a13ae5561a453344373fbefd",
+      "date": "2026-10-30T20:55:55-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain.py",
+     "present": true,
+     "sha256": "0912646bf04ef5610e6defc25aa8f5873d0ddc90851d474ecf0361749ba6ee3d",
+     "mtime_utc": "2026-10-31T05:04:48Z",
+     "first_commit": {
+      "commit": "4326ee912025142f08705411a00460b978db0877",
+      "date": "2026-10-30T22:08:49-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain_continuation.py",
+     "present": true,
+     "sha256": "4a90a453ac05c0d033e3a15a7d87f7ecd8811c067a1e78a350bcb2c003540cc3",
+     "mtime_utc": "2026-10-31T06:46:31Z",
+     "first_commit": {
+      "commit": "b3cda4466a9c753919a5bd5abbaf9be540fa2adc",
+      "date": "2026-10-30T23:48:03-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain_extension.py",
+     "present": true,
+     "sha256": "de4c6445bf13d7f143a5e1faf5876cc86887280480d226320caca29b0a220fb2",
+     "mtime_utc": "2026-10-31T06:20:56Z",
+     "first_commit": {
+      "commit": "cedc15af7e693cc61794c14f3cca62a44854901e",
+      "date": "2026-10-30T23:22:30-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain_lineage.py",
+     "present": true,
+     "sha256": "96b9d3c4cf2227acd8b4868b93b85f72f4562b2c8508a66554ea88516b26bfdc",
+     "mtime_utc": "2026-10-31T11:49:57Z",
+     "first_commit": {
+      "commit": "41b6fefbb931279349d3b369d611efa6a28cd28c",
+      "date": "2026-10-31T04:55:51-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain_projection.py",
+     "present": true,
+     "sha256": "9ca94ebc97f0bd1585f0f7266e0a1e60b90a39b5fd67e3547576922b1bbad8f3",
+     "mtime_utc": "2026-10-31T12:07:00Z",
+     "first_commit": {
+      "commit": "65fb5c0171d7bceae95b5f960fddd0e5d2a62b82",
+      "date": "2026-10-31T05:10:20-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain_projection_path_independence.py",
+     "present": true,
+     "sha256": "e696ca033c6713555b92a4597d4200470d6ed3233e6c3947002a35788e153c90",
+     "mtime_utc": "2026-11-01T01:32:53Z",
+     "first_commit": {
+      "commit": "73438b8dc2e96e3df7e2cc80fbab2f1d32e32f63",
+      "date": "2026-10-31T18:56:10-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain_projection_path_refinement_invariance.py",
+     "present": true,
+     "sha256": "9224fac170db3fcfd5d8577a395dd6d00ef9d30cf77c30b6c0c8524e27c7ff11",
+     "mtime_utc": "2026-11-01T02:22:38Z",
+     "first_commit": {
+      "commit": "78a5f75729dc093aa6091a3db06aa04704ea0c37",
+      "date": "2026-10-31T19:31:25-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_monitor_evidence_chain_projection_transitivity.py",
+     "present": true,
+     "sha256": "1bf6feb168b0a8b144338d4e017222f2fdc85d6ea23eee101986cca35366e26b",
+     "mtime_utc": "2026-10-31T14:04:45Z",
+     "first_commit": {
+      "commit": "0f09beace1e910527df940a825a50fb0ab4f1c33",
+      "date": "2026-10-31T18:21:46-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_segmentation_evidence.py",
+     "present": true,
+     "sha256": "3a899e505ffb3242b6bd2489b9402304fbf2739678ad74c50bef7cb642e4d6d1",
+     "mtime_utc": "2026-10-31T11:50:51Z",
+     "first_commit": {
+      "commit": "0f1cea5952ed17930440cb53fc5ad1a7c644ca51",
+      "date": "2026-10-31T05:04:31-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_law_segmentation_memory_admission.py",
+     "present": true,
+     "sha256": "da6a2d6ad36b07789efc59ae0007f4fb12924442aa995618f449474b00f67eff",
+     "mtime_utc": "2026-10-31T13:56:43Z",
+     "first_commit": {
+      "commit": "520db2637a4944e62f9c8a23fa5e472390e508da",
+      "date": "2026-10-31T17:46:02-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_math.py",
+     "present": true,
+     "sha256": "cb622851d111825086978fd667ec945698e0375675e9f28e9b2f99bc4f14288d",
+     "mtime_utc": "2026-10-30T22:12:38Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_forecast.py",
+     "present": true,
+     "sha256": "51add4e572a6d6aa0450b7b483df3f6d2b6f1bad4a874a260444c32488a5d513",
+     "mtime_utc": "2026-10-31T01:27:30Z",
+     "first_commit": {
+      "commit": "a33dc9ba93a93040969cd51c8e9aec1941179e6f",
+      "date": "2026-10-30T18:37:30-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_forecast_validation.py",
+     "present": true,
+     "sha256": "c748e601e8473d4cf8846ca9510e194f64aac188195b124549f754307081b477",
+     "mtime_utc": "2026-10-31T01:34:48Z",
+     "first_commit": {
+      "commit": "c5325cfc76988c4a0276a07fe530d8ca03993dac",
+      "date": "2026-10-30T18:37:32-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_law_monitor.py",
+     "present": true,
+     "sha256": "fe5d3f65bd76849ab8f3768641e1ae31b2938e8d91b65582da2f32d35255e3ab",
+     "mtime_utc": "2026-10-31T03:37:54Z",
+     "first_commit": {
+      "commit": "7574142957ff81fe396d21fa1875bc22f9b4b6d3",
+      "date": "2026-10-30T20:41:32-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_law_segmentation.py",
+     "present": true,
+     "sha256": "318fe6dc4928d11e31fa396578f7bf92c88b54f9ff1fe1978fbee048e9375ae8",
+     "mtime_utc": "2026-10-31T04:46:16Z",
+     "first_commit": {
+      "commit": "86f6146c3dc0e017ce9308d554cd4455f83954cb",
+      "date": "2026-10-30T21:49:39-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_law_stability.py",
+     "present": true,
+     "sha256": "ac6d74abb155ba5e82df7e0206ca013549e4f37df2368c3c11efc703d781e741",
+     "mtime_utc": "2026-10-31T02:13:32Z",
+     "first_commit": {
+      "commit": "11fd46da87e15700a4ec87f5b6c98b13bccaf217",
+      "date": "2026-10-30T19:16:54-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_rolling_forecast_validation.py",
+     "present": true,
+     "sha256": "d86b3f17a59792f7ccc01077b42282624d01005e2c6504bbfcd9fd01d64e13b7",
+     "mtime_utc": "2026-10-31T02:07:37Z",
+     "first_commit": {
+      "commit": "201809a28d4850e27a534dcb5c01e0f486012a4e",
+      "date": "2026-10-30T18:59:57-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_schedule_order.py",
+     "present": true,
+     "sha256": "f23ae06791ebafe49bf9b8757cf203088489f20fb3f7ef30da198e4e1e29ea3a",
+     "mtime_utc": "2026-10-31T01:21:59Z",
+     "first_commit": {
+      "commit": "0cc6c99289801038381c8434c29bac057f273985",
+      "date": "2026-10-30T18:21:11-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_modulus_history_walk_forward_validation.py",
+     "present": true,
+     "sha256": "536ae9618de1e3cee732c83f130de56e40abd05d95a7124aaee76f4e4d3ab4ec",
+     "mtime_utc": "2026-10-31T01:54:03Z",
+     "first_commit": {
+      "commit": "6ca1d5bb0b6aff92efa7a980e61db92d27b558cc",
+      "date": "2026-10-30T19:03:56-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_relative_modulus.py",
+     "present": true,
+     "sha256": "207ee98f926bc21ce6e019e44ac4a89f6ff833d3ef7ea8d79c6c9e3b732df0b4",
+     "mtime_utc": "2026-10-30T22:49:49Z",
+     "first_commit": {
+      "commit": "6e696ca59c588773f017de28cd2bf07c96a519e2",
+      "date": "2026-10-30T15:53:46-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_relative_sequence.py",
+     "present": true,
+     "sha256": "58d8d2cc11489680b25364d1fc2c36f5fbe5554cfa4859c723e2fa20dca8efb5",
+     "mtime_utc": "2026-10-30T23:11:42Z",
+     "first_commit": {
+      "commit": "f38a8f883a28eeb4892952a27a61bb1a144db080",
+      "date": "2026-10-30T16:13:50-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_rotating_modulus.py",
+     "present": true,
+     "sha256": "759d2bc9c3b795ce6f014d7e7061c07f47e1675fc49669d2ffde0d2b7c32076b",
+     "mtime_utc": "2026-10-30T23:28:47Z",
+     "first_commit": {
+      "commit": "9e4dacfe51227a1c39da3bb1ad43e3dddf4f10c1",
+      "date": "2026-10-30T16:20:48-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_schedule_identifiability.py",
+     "present": true,
+     "sha256": "203a80c92ae0c49a31e1d58389691cc0284f02c7684aaff1ed64bea726b7862a",
+     "mtime_utc": "2026-10-31T00:49:03Z",
+     "first_commit": {
+      "commit": "55333f8bbea4232c93da76be2c51c098ec626c00",
+      "date": "2026-10-30T17:49:39-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_sequence_ambiguity.py",
+     "present": true,
+     "sha256": "1078da95a2a8207a9651a8c50fad914860bf90417e5d5543c40e4c2b5ea4f5c1",
+     "mtime_utc": "2026-10-30T22:58:03Z",
+     "first_commit": {
+      "commit": "2b6670fa58410653a98fe6a0b8690dd89479b749",
+      "date": "2026-10-30T16:00:48-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/duo_shared_modulus.py",
+     "present": true,
+     "sha256": "a4fc3f1708f0001f1fd694b4dd6e2cecaeac0d0fb888b2f111305c66a7b8a6c4",
+     "mtime_utc": "2026-10-30T22:43:09Z",
+     "first_commit": {
+      "commit": "50de96d5703653ea2cd0ab4a1986df31801fb51b",
+      "date": "2026-10-30T15:40:05-07:00"
+     },
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  },
+  {
+   "id": "learning-evidence-and-lineage",
+   "claim": "Learned changes require evidence of outcome and lineage",
+   "review_assessment": "Moderate for the conjunction",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/witness_gate.py",
+     "present": true,
+     "sha256": "cc96c44a5f8b402274a72cd73e026221acbe8d03aa90a429c3c3588a5bd76935",
+     "mtime_utc": "2026-12-20T07:21:12Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    },
+    {
+     "path": "src/xavi_memory/memory_cell.py",
+     "present": true,
+     "sha256": "a54588be8a5ea2485a8a7808140ed9b4b80f48bbb9db4d2f46cb4b4df6436d70",
+     "mtime_utc": "2026-12-20T08:21:57Z",
+     "first_commit": {
+      "commit": "4705aa2adc8138a4f5d07721080f4109104fe816",
+      "date": "2026-10-23T07:22:29-07:00"
+     },
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  },
+  {
+   "id": "mathematical-pattern-admission",
+   "claim": "Mathematical pattern admission (recomputed, non-authoritative observation)",
+   "review_assessment": "Plausibly distinctive narrow application",
+   "evidence_files": [
+    {
+     "path": "src/xavi_memory/duo_law_segmentation_memory_admission.py",
+     "present": true,
+     "sha256": "da6a2d6ad36b07789efc59ae0007f4fb12924442aa995618f449474b00f67eff",
+     "mtime_utc": "2026-10-31T13:56:43Z",
+     "first_commit": {
+      "commit": "520db2637a4944e62f9c8a23fa5e472390e508da",
+      "date": "2026-10-31T17:46:02-07:00"
+     },
+     "in_earliest_snapshot": false
+    }
+   ],
+   "precedence_status": "unestablished"
+  }
+ ],
+ "test_logs": [
+  {
+   "run": "fix5-full-suite-2026-12-20",
+   "summary": "30 failed, 662 passed, 92 skipped, 1 warning, 151 subtests passed in 18.67s",
+   "failed_count": 30,
+   "baseline_failed_count": 30,
+   "new_failures_vs_baseline": 0,
+   "failed_list_file_on_prod4": "/tmp/xm_failed_after_fix5.txt",
+   "baseline_file_on_prod4": "/tmp/xm_failed_baseline.txt"
+  }
+ ],
+ "precedence_assertion": null,
+ "note": "This manifest records dated evidence only. It asserts precedence in neither direction for any claim, per Novelty Review section 3."
+}

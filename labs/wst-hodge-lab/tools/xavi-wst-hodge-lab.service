@@ -1,0 +1,11 @@
+[Unit]
+Description=WST Hodge lab bounded finite evidence replay
+[Service]
+Type=oneshot
+WorkingDirectory=/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab
+ExecStart=/bin/sh /datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/tools/worker.sh
+Nice=10
+CPUQuota=50%
+MemoryMax=512M
+TimeoutStartSec=120
+NoNewPrivileges=true

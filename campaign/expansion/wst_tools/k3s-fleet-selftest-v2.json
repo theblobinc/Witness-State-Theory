@@ -1,0 +1,12 @@
+{
+  "rc": 0,
+  "stdout": "delta_state PASS\nverify_and_summarize PASS\nast_slice PASS\nkill_and_cache_lookup BLOCKED (authoritative registry unavailable; fail-closed guard PASS)\nlean_emit_and_check PASS (status=CHECKED)\nfleet_dispatch PASS (mocked k3s contract, NOT a live job)\nserver_stdio PASS (initialize + tools/list=6 + tools/call)\nSELF-TESTS COMPLETE; registry remains blocked if flagged above\n",
+  "stderr": "",
+  "at": 1798256418.5215135,
+  "files": {
+    "tools.json": "bde546ea58a1de46442a1eedb46baf509d975fd8112f0c0ef05e349249648c24",
+    "server_stdio.py": "624c9ba199444e65f91861c062a3e36dcd4dcfae0cb2bf8d840ae854283ea71d",
+    "selftest.py": "f7a0e756b74b20e2336d443e9c8933792e42aeaf1b4d1224c3fdbfd0ceb96132",
+    "wst_tools.py": "44ff01315595bcec26d7103dd13d3fa1a575e8b34ecfdc4cfed892bdbb71c7bf"
+  }
+}

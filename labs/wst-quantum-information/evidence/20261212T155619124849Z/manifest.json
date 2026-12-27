@@ -1,0 +1,85 @@
+{
+  "packages": {
+    "mpmath": "0.0.0",
+    "numpy": "2.4.6",
+    "sympy": "1.12"
+  },
+  "passed": false,
+  "platform": "Linux-6.8.0-149-lowlatency-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "results": [
+    {
+      "exit": 0,
+      "name": "verify_bloch.py",
+      "output_sha256": "de3b3933a8327a7409b9066b3fa0ec6e9a792b02e743b8058525e21c1830a119"
+    },
+    {
+      "exit": 0,
+      "name": "verify_channels.py",
+      "output_sha256": "a1aa57a7666018f0c7a0e46385d6e12c8c500b2b280c4240ca5878acf0d50e9c"
+    },
+    {
+      "exit": 0,
+      "name": "verify_circuit.py",
+      "output_sha256": "6ea40071ae81eecc988b73aeeb0c3deb4fbf24df86affcf99b3776d3368164b4"
+    },
+    {
+      "exit": 0,
+      "name": "verify_codec.py",
+      "output_sha256": "d22d267b9859a36f84975bda127a418e50513eb28a49fbea0f5c13cc7e88966f"
+    },
+    {
+      "exit": 0,
+      "name": "verify_entanglement.py",
+      "output_sha256": "30d60caeb181687338358a443652d66d25358562e59275afe281987f3a54c5b8"
+    },
+    {
+      "exit": 0,
+      "name": "verify_geometry.py",
+      "output_sha256": "d2ecc7beb86aa34899bcad51f8a9a30b9a0c75af07c639c6604bc19b6548c750"
+    },
+    {
+      "exit": 0,
+      "name": "verify_symbolic.py",
+      "output_sha256": "e2f4c48aa49ebbc77673eae035deb914428b1f182b228a11ff7279066d1e9e12"
+    },
+    {
+      "exit": 0,
+      "name": "verify_tensor.py",
+      "output_sha256": "a955e2f15cb64b907b7fec9eb47866527e1afaae3a5bfc0a719bba1f4b0ecc30"
+    },
+    {
+      "exit": 1,
+      "name": "lean_version",
+      "output_sha256": "882d1dd9ac8209576b7c1d5b433cd708f1538a21cb8b1aaef9823d3e64ce7eaa"
+    },
+    {
+      "exit": 1,
+      "name": "QuantumWitness.lean",
+      "output_sha256": "882d1dd9ac8209576b7c1d5b433cd708f1538a21cb8b1aaef9823d3e64ce7eaa"
+    }
+  ],
+  "source_sha256": {
+    "README.md": "33b46d49cb7972ea3142b7b0c942ee68d4ad697887e164a99ece745cbcd36651",
+    "benchmarks/pauli_scaling.py": "f58a3c7ee119855e410a77dda3543de8c75e1c50304a18d5d910b5218b3efb09",
+    "formal/QuantumWitness.lean": "063168d465a0c5051483be6a6c9f2b1b8c09ccfd1f3a30afe551b1cbe8652259",
+    "geometry/README.md": "30f9ab48a02ef2614cc1ce1da4995a76b9d149eda1a56fa9bbfa64f264ab8b9b",
+    "manuscript/FOUNDATIONS.md": "911b89fde670701062017830323c15a1772aff2110b9a8d57576d92912809055",
+    "requirements.txt": "4b9e8258d2945cac6b69a295c9871188b18adf1233b8920bc0677d86dfc5e723",
+    "run_harness.py": "161f822407cecac8f81b8260cd8667c1035d000f35545abc3e838378de22c871",
+    "simulations/bell_geometry.py": "e406b42c10902d12dd6f8a991b9edf4e53a5dd869001d1dbd36b9733536e92dc",
+    "verification/verify_bloch.py": "4e22db8ebcd32a4c7783cee184b5767e19e5bfb5369efdf8ded8b58015d03cc6",
+    "verification/verify_channels.py": "250c4c00d757a2efe8995f406bd335303e7971d7af69af8c8a9b3297cff27ca2",
+    "verification/verify_circuit.py": "66c83c71dd8650280d391b3bf6966c9db21ff7e7e42cfd138323fc675c7812d7",
+    "verification/verify_codec.py": "c12ea55490267317e1072125f968f2750906fdc33580a8de5a0cd96fcf570d5a",
+    "verification/verify_entanglement.py": "0e4ada7605bd20796b5a53324598bdc2acd54027d48c4c1eeb23429c4af6c34b",
+    "verification/verify_geometry.py": "fd65fb37cb1f068fd648ab5de96748aa716ce88d77a415244f4d93d5c9464b71",
+    "verification/verify_symbolic.py": "e7580bf06b1fe8c02950fa669a6202c6726b2c4d7cf8664889c520956be62f81",
+    "verification/verify_tensor.py": "db0fa8e91ec8176b15b2ccbbc8260ea92fa7f87b67e6d567097a24f4c8e1d7cb",
+    "wsqit/__init__.py": "8204a049212e80e4f221e386b9537faea1bf0f8257b14949e1de0e796e77ea2f",
+    "wsqit/codec.py": "94476515f423709127155d102a5bb89d15258f0c71d39a0dd6337e04be99109c",
+    "wsqit/core.py": "ad589179b96d635c01855df295e252c0eb7ecd499db493301b5564831691c06f",
+    "wsqit/geometry.py": "9a6b9d665c47621f1e511ee8aaa7af3ffcdf81dab2213be18d6dae06c39d7caf"
+  },
+  "time_utc": "20261212T155619124849Z"
+}

@@ -1,0 +1,9 @@
+theorem margin_mono562 (Rd S P D M t : Int) (hD : P < D) (hM : 0 < M) (ht : 0 <= t)
+    (hpos : 0 < Rd * (D - P) - S) :
+    0 < (Rd + t * M) * (D - P) - S := by
+  have hDP : 0 <= D - P := by omega
+  have htm : 0 <= t * M := Int.mul_nonneg ht hM.le
+  have h1 : 0 <= t * M * (D - P) := Int.mul_nonneg htm hDP
+  have h2 : (Rd + t * M) * (D - P) - S = (Rd * (D - P) - S) + t * M * (D - P) := by ring
+  rw [h2]
+  omega

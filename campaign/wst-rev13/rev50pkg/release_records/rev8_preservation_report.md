@@ -1,3 +1,0 @@
-# Structural preservation
-
-All nine source chapters and all eleven illustration files are retained. The new manuscript includes three additional equation tags and two additional propositions. Chapter 2's 68 local tags were bijectively remapped in source order; the source lecture concordance numbers were not renumbered. Section headings and selected formulas/prose were edited in response to the review; no chapter or substantive derivation was intentionally removed. Chapter 7 is unchanged. The release manifest gives the actual inventories and hashes. This is a structural and targeted review, not an independent line-by-line proof audit.

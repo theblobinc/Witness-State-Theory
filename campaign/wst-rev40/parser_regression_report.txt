@@ -1,7 +1,0 @@
-CH8: {'rc': 0, 'pass1_rc': 0, 'pages': 21, 'pages_source': 'pdfinfo', 'errs': 0, 'sha16': '52a208053358ca38', 'bytes': 162438, 'pdf_exists': True} -> OK
-CH9: {'rc': 0, 'pass1_rc': 0, 'pages': 10, 'pages_source': 'pdfinfo', 'errs': 0, 'sha16': 'a923c54d04a3e0e2', 'bytes': 86035, 'pdf_exists': True} -> OK
-CH11: {'rc': 0, 'pass1_rc': 0, 'pages': 60, 'pages_source': 'pdfinfo', 'errs': 0, 'sha16': '4ffa155c6ae5411e', 'bytes': 362974, 'pdf_exists': True} -> OK
-SYNTH_RC1: ch9_failed=True ch8_failed=False -> OK
-SYNTH_NOPDF: parsed=3 all_failed=True -> OK
-FM_PARSE (pdf absent in texdir, fields only): {'fm_rc': 0, 'fm_rc2': 0, 'errs': 0, 'sha16': '41dd127dd92d7aee', 'bytes': 28210, 'nchunks': 30, 'pdf_exists': False}
-REGRESSION: PASS
