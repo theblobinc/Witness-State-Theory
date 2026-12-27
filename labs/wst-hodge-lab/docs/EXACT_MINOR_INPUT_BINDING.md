@@ -90,3 +90,6 @@ The second isolated signed pilot, modulo 2 ordinal 7, passed (120.404 s, two sta
 
 
 The paired namespaced runner now exists: `src/qualify_namespaced_minor.py --lean /path/to/lean --generated /tmp/namespaced-p2 --work /tmp/new-p2-shard --start 0 --stop 4 --jobs 4`. Its input is the complete transformed-source directory with `namespace-map.json`. It compiles each renamed rank and exact pair, checkpoints each result, and supports reassembly using repeated `--import-shard` arguments, with exact source/artifact/dependency provenance checks. Seven synthetic tests and actual full source-map validation pass. The first renamed rank pilot passed; the renamed paired exact pilot remains pending at this snapshot. Do not reuse old p2 rank artifacts under new names.
+
+
+Terminal follow-up: the modulo-2 renamed pilot (ordinal 7) and modulo-3 standard shard [6,9) passed. The combined namespace now has five concrete signed chunks (140,160 entries) with separate receipts. The standard mod3 runner was exercised successfully in the fleet; standard paired modulo-2 runner integration is still pending.

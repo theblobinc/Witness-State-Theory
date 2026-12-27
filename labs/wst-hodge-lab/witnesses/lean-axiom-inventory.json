@@ -4,10 +4,10 @@
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 160
+    "standard_only": 164
   },
-  "declaration_count": 190,
-  "module_count": 27,
+  "declaration_count": 194,
+  "module_count": 28,
   "modules": {
     "HodgeBlowupPairing.lean": {
       "counts": {
@@ -154,6 +154,12 @@
       },
       "source_sha256": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9"
     },
+    "HodgePrimeAnnihilatorArithmetic.lean": {
+      "counts": {
+        "standard_only": 4
+      },
+      "source_sha256": "bc2b8937aff03df98d097ef2caef9a2c425a4890659c5f148650a5ce4df250ac"
+    },
     "HodgeProjectiveConeCharts.lean": {
       "counts": {
         "standard_only": 7
@@ -183,7 +189,7 @@
     "lean-cone-geometry-receipt.json": "b7d3267df1625cde410e8112ac73336bcc79c41a1d9e75dd0fad9d2f524bc8fa",
     "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
     "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5",
-    "lean-packed-list-qualification.json": "2737d94bb020a378243a63a8249dcd2450ccc91874495f207dafe1f5b00b961c"
+    "lean-packed-list-qualification.json": "01e7215782c19001599eafd9e4171d7fe09c8e60943bb17fdd2488e11918d74b"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",
   "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."

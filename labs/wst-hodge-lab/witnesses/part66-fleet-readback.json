@@ -1,0 +1,174 @@
+{
+  "schema": "wst-hodge-part66-fleet-readback/v1",
+  "host": "vm1",
+  "rank": {
+    "receipt_sha256": "49c57b6a7336ad8977df4019397192da46a8575d82b00b18bdcb12a9492f343d",
+    "prime": 3,
+    "range": [
+      9,
+      13
+    ],
+    "qualified_shard": true,
+    "modules": [
+      [
+        "RowChunk0144.lean",
+        "e1e1dddf7ab2569c203e33b60bf0634ff27418ef44338697301a81a0ac32694b",
+        "0859e8f7bcf2dd688a5231e187ac059fdbc1fc802e722158c02a67fb49261d4e",
+        236.496,
+        0,
+        true,
+        true,
+        true,
+        1
+      ],
+      [
+        "RowChunk0160.lean",
+        "b1ac26223de8743df9444f06c1f76d2e29fc26d3ab28db8818fee85d73afe3ef",
+        "2e0d70b7a68928ff32263c84131d6b388ecd384f8cb08a1830be871f4d67dc90",
+        231.887,
+        0,
+        true,
+        true,
+        true,
+        1
+      ],
+      [
+        "RowChunk0176.lean",
+        "7901deb7014713f73c944f0b232d5d7245a8253cf22f772ed49f466e6c916039",
+        "29383ea92db712fa404b75329640855dbdc52cfe3daf23a6209ffe894130ad53",
+        240.034,
+        0,
+        true,
+        true,
+        true,
+        1
+      ],
+      [
+        "RowChunk0192.lean",
+        "b15438b2bb7ba5f9e2d30963601c9cf3d753bbaaa8d853e3b032cf621913d7fb",
+        "ae42b865bb457c03e8c0a3fed76bd21f5035facfa9b7b7844f10c7069e24d4e1",
+        229.36,
+        0,
+        true,
+        true,
+        true,
+        1
+      ]
+    ],
+    "readback_execution_id": "f2a4253f424d4fa799300dfd6f9ce4b4",
+    "columns": [
+      "source",
+      "source_sha256",
+      "olean_sha256",
+      "seconds",
+      "returncode",
+      "qualified",
+      "source_matches",
+      "olean_matches",
+      "axiom_count"
+    ]
+  },
+  "exact3": {
+    "receipt_sha256": "2221d90fe513ce807b4b77d703697cc2abbc71bef134bdb39c1226e04173caf1",
+    "qualified_shard": true,
+    "modules": [
+      [
+        "ExactChunk0096.lean",
+        "21f10b1d94e48a545fee2e8249785597b34603780e8e2abfd85e65dc714aa76c",
+        "d2c10632c37bed97cdf74f6de2b611b16cdb09dbbed6d69a6a41c4068cdc7c29",
+        82.344,
+        {
+          "ExactChunk0096.checked": [
+            "propext"
+          ],
+          "ExactChunk0096.packed_eq": [
+            "propext"
+          ]
+        },
+        true,
+        true
+      ],
+      [
+        "ExactChunk0112.lean",
+        "f61e5d6f69f49ba2beec350b629c131cf4e9c480f2cf74cf2f8cd7f64c1cb876",
+        "a5c01b53b6cb34c2b75b7d5e69e4aa43ab2b7e7d5757f770646d7c54e0c51f17",
+        96.058,
+        {
+          "ExactChunk0112.checked": [
+            "propext"
+          ],
+          "ExactChunk0112.packed_eq": [
+            "propext"
+          ]
+        },
+        true,
+        true
+      ],
+      [
+        "ExactChunk0128.lean",
+        "4a5e55da8c8aa22c86d7264669621d072c695795b93cc0adb38aab405633101d",
+        "87f3b75c2dec6e8f000f2a99f5d35bd880d3a66712baf784c201423e487ce2c8",
+        93.494,
+        {
+          "ExactChunk0128.checked": [
+            "propext"
+          ],
+          "ExactChunk0128.packed_eq": [
+            "propext"
+          ]
+        },
+        true,
+        true
+      ]
+    ],
+    "range": [
+      6,
+      9
+    ],
+    "readback_execution_id": "0a5a4442784f45a58debed2a80f2aec5",
+    "columns": [
+      "source",
+      "source_sha256",
+      "olean_sha256",
+      "seconds",
+      "axioms",
+      "source_matches",
+      "olean_matches"
+    ]
+  },
+  "namespace2": {
+    "receipt_sha256": "d018738184c72f6d5209f132ad72b210e2b794484a02a65a78a43c9a171c21ac",
+    "records": [
+      [
+        "SexticP2RowChunk0112.lean",
+        "c0bac7d2bbfe2c96c352cd151c0187f4da7be5a9c77b373e7ad9c364b8090dd6",
+        "0b095dd18053c7d5f32672d0c3d56151e802c71c329597e10be8cb94f65d5411",
+        127.868,
+        [
+          "/tmp/wst-hodge-namespaced-p2-pilot-7/SexticP2RowChunk0112.lean:24:100: warning: exponent 1752 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold",
+          "'SexticP2RowChunk0112.checked' depends on axioms: [propext, Quot.sound]"
+        ]
+      ],
+      [
+        "SexticP2ExactChunk0112.lean",
+        "a01cc3bd4e752731d43923014c6705344298dc6dbad186ed2464e03cf64b02a9",
+        "3fbe0955a2e3baf75fd2e8c5d69a99a0a344a4643ce2a80ebf8c57ff2c696e42",
+        119.205,
+        [
+          "'SexticP2ExactChunk0112.packed_eq' depends on axioms: [propext]",
+          "'SexticP2ExactChunk0112.checked' depends on axioms: [propext]"
+        ]
+      ]
+    ],
+    "ordinal": 7,
+    "readback_execution_id": "0a5a4442784f45a58debed2a80f2aec5",
+    "columns": [
+      "source",
+      "source_sha256",
+      "olean_sha256",
+      "seconds",
+      "audit_output"
+    ],
+    "scope": "Both terminal-qualified renamed pilot modules; pilot format, not standard import-shard receipt."
+  }
+}

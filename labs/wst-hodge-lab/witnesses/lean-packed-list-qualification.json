@@ -544,6 +544,50 @@
         "HodgePackedInputBinding.lean": "3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663",
         "HodgePackedListAssembly.lean": "ba58fea89d99b692f1942576277abc8fcd7ee580d0edc55a2df8f0a3d5f0e54b"
       }
+    },
+    "HodgePrimeAnnihilatorArithmetic.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgePrimeAnnihilatorArithmetic.lean",
+      "source_sha256": "bc2b8937aff03df98d097ef2caef9a2c425a4890659c5f148650a5ce4df250ac",
+      "olean_sha256": "b11eaf014ef033d337883f50e80d8a2a89c7490caab51c4ef771e3045f568458",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.48,
+      "remote_compile_root": "/tmp/wst-hodge-prime-arithmetic-ofm94orz",
+      "source_receipt": "/tmp/wst-hodge-prime-arithmetic-ofm94orz/receipt.json",
+      "receipt_read_execution_id": "c56d10f2650e436b902138279bc181f9",
+      "scope": "Explicit integer Bezout coefficients for annihilator 20155392 and nonzero residues modulo 2 and 3. Not geometric or matrix determinant proof.",
+      "stdout": "'WST.Hodge.PrimeAnnihilatorArithmetic.geom_identity' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PrimeAnnihilatorArithmetic.int_mul_pow' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PrimeAnnihilatorArithmetic.sextic_bezout' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.PrimeAnnihilatorArithmetic.determinant_bezout' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PrimeAnnihilatorArithmetic.geom_identity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PrimeAnnihilatorArithmetic.int_mul_pow": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PrimeAnnihilatorArithmetic.sextic_bezout": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WST.Hodge.PrimeAnnihilatorArithmetic.determinant_bezout": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "expected_count": 4,
+        "printed_count": 4,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {}
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",

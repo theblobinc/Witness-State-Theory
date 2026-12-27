@@ -97,3 +97,6 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 
 
 **Namespaced qualification lane.** The first renamed modulo-2 rank chunk qualifies, and four additional modulo-3 rank chunks qualify (22/220 isolated ranks; 12/220 in the target combined namespace). The paired bounded runner and assembly integrity tests are published. Both signed matrices regenerated from descriptors and their manifests matched.
+
+
+**Explicit arithmetic closure.** Core Lean now qualifies the universal integer Bezout identity for the sextic annihilator and both nonzero mod-3 determinant residues. Recent inventory 28/194. First renamed p2 rank/input pair and standard mod3 [6,9) signed shard passed; 5 distinct exact-input chunks qualify in compatible namespaces.
