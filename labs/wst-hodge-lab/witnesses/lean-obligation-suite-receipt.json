@@ -177,6 +177,102 @@
       "stderr": "",
       "stdout": "'WST.Hodge.ConePeriodTransfer.index_bound' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ConePeriodTransfer.transfer_add' depends on axioms: [propext]\n'WST.Hodge.ConePeriodTransfer.sum_mul' depends on axioms: [propext]\n'WST.Hodge.ConePeriodTransfer.transfer_compact_relation' depends on axioms: [propext, Quot.sound]\n"
     },
+    "HodgeLineComponentData.lean": {
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.LineComponentData.blocksMinus": [],
+          "WST.Hodge.LineComponentData.blocksPlus": [],
+          "WST.Hodge.LineComponentData.coverageMinus": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.coveragePlus": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock0_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock10_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock1_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock2_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock3_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock4_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock5_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock6_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock7_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock8_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.minusBlock9_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock0_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock10_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock1_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock2_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock3_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock4_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock5_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock6_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock7_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock8_check": [
+            "propext"
+          ],
+          "WST.Hodge.LineComponentData.plusBlock9_check": [
+            "propext"
+          ]
+        },
+        "expected_count": 26,
+        "missing": [],
+        "passed": true,
+        "printed_count": 26,
+        "unexpected_axioms": []
+      },
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "qualified": true,
+      "returncode": 0,
+      "schema": "wst-hodge-lean-qualification/v1",
+      "scope": "Finite line component closure chains and coverage; geometric incidence/target identification remains separate",
+      "seconds": 51.065,
+      "source": "HodgeLineComponentData.lean",
+      "source_sha256": "0b6fefbf8b1fd50a22bc62b9f7edaca0d3344205c0bbd68816cff4bc0f687036",
+      "stderr": "",
+      "stdout": "'WST.Hodge.LineComponentData.coveragePlus' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock0_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock1_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock2_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock3_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock4_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock5_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock6_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock7_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock8_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock9_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.plusBlock10_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.blocksPlus' does not depend on any axioms\n'WST.Hodge.LineComponentData.coverageMinus' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock0_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock1_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock2_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock3_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock4_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock5_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock6_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock7_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock8_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock9_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.minusBlock10_check' depends on axioms: [propext]\n'WST.Hodge.LineComponentData.blocksMinus' does not depend on any axioms\n"
+    },
     "HodgeModularRank.lean": {
       "axiom_audit": {
         "axioms": {

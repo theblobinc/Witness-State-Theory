@@ -198,3 +198,99 @@ Rank-one/two quadrics and deferred candidates are not resolved by this
 argument; general non-diagonal characteristic-zero quadrics, non-CI
 curves and the bounded Hilbert-scheme construction remain open.
 No explicit new divisor equation is claimed.
+
+## Integral representative reduction to a (2,3) complete intersection
+
+This narrows the geometric search **if the effective degree-six genus-four
+representative is integral**. It does not justify assuming that it is
+integral, reduced, or irreducible. The same argument also excludes a
+representative scheme contained in a plane without an integrality
+assumption.
+
+Let E be either effective Cartier representative from the RR pair, so
+deg E=6, E^2=-6, arithmetic genus 4. If its scheme were contained in a
+plane, the corresponding hyperplane divisor H would contain E.
+Since H and E have degree 6 and every nonzero effective divisor has
+positive degree, H-E would be zero. But H^2=6 differs from E^2=-6.
+Thus the scheme is nonplanar.
+
+Suppose E is integral. A Cartier divisor on a smooth surface is
+Gorenstein, with dualizing sheaf omega_E=(K_S+E)|_E=O_E(2H+E).
+Its degree is 6. For j=2,3, omega_E(-jH) has negative degree
+(6-6j). On an integral projective curve a negative-degree line bundle
+has no nonzero sections; curve Serre duality thus gives
+H^1(E,O_E(jH))=0. Curve Riemann--Roch yields h^0(O_E(2H))=9 and
+h^0(O_E(3H))=15. The restriction maps from the 10-dimensional
+quadrics and 20-dimensional cubics respectively have kernels of
+dimension at least 1 and 5. A quadric q in the first kernel is
+irreducible, because an integral nonplanar curve cannot be contained
+in the union of two planes (or a double plane). The subspace q times
+linears has dimension 4, so a cubic c in the second kernel exists
+outside that subspace. Thus (q,c) is a regular sequence with
+complete-intersection curve of degree 6 containing E. This curve is
+pure, and E has the same degree; their generic lengths coincide,
+so the inclusion is equality (unmixedness excludes a finite-length
+difference). Therefore every integral effective representative must
+be a (2,3) complete intersection, including a possible singular
+irreducible quadric.
+
+This promotes the (2,3) search from a convenient ansatz to a necessary
+search for the integral case. It leaves reducible and nonreduced
+representatives, and their possible planar components, genuinely open.
+It does not eliminate the remaining characteristic-zero quadrics.
+The geometric Riemann--Roch, Serre duality, adjunction and purity results
+used here require their usual hypotheses and are not formalized by
+the numerical Lean bridge.
+
+## Exact line-component exclusion (both effective signs)
+
+For each of the 108 known Fermat lines L, the target intersection E.L is
+0, 1, or 2. If L occurs with multiplicity m, write E=mL+R where R
+does not contain L. Since L^2=-4 and 0 <= R.L <= deg R=6-m
+(the upper bound follows by intersecting R with a general plane
+through L), E.L <= 6-5m. Hence m=1 and a line with E.L=2 cannot
+occur at all. A target made entirely of known lines is already
+excluded by its nonzero order-three coset.
+
+For a hypothetical nonempty set S of line components and any known
+line J outside S, positivity gives
+E.J >= sum_{L in S} L.J. Whenever the inequality fails, J is forced
+to be in S. Iterate this monotone rule starting from each of the
+88 possible single line components. There is no loss of candidates:
+every actual component set must contain the closure of each of
+its members.
+
+The 108 x 108 incidence matrix is independently reconstructed
+directly from the exact linear equations. Edges encode
+x_j=mu^k x_i with mu a primitive twelfth root; a connected component
+of the union graph has one free coordinate exactly when all cyclic
+exponent sums vanish. Two distinct lines meet iff there is one free
+coordinate. Distinct intersecting lines have local intersection
+multiplicity one on the smooth surface, and self-intersection -4.
+Each line meets 22 others, an additional incidence check.
+
+For **each** sign, all 88 starts are excluded: 40 force an impossible
+line with E.J=2 (possibly also exceeding the degree budget); the other
+48 exceed the five-line budget. The only feasible component set is
+empty. All forced chains are stored in
+witnesses/divisor-line-components.json. The 20 lines whose target
+intersection is two and which were used in the quadric restriction
+screen cannot be components of E, whether or not q contains them.
+
+Thus neither effective representative has any of the 108 known
+Fermat lines as a component, even if reducible or nonreduced.
+This is conditional on the exact target intersections and the
+classical lattice comparison. It does not show that E is integral:
+degree partitions without line components remain possible, including
+2+4 and 3+3 or multiple components of degree >=2.
+
+References for the curve RR and duality step:
+Stacks Project, tag 0BS6, https://stacks.math.columbia.edu/tag/0BS6;
+effective Cartier divisors, tag 01WQ,
+https://stacks.math.columbia.edu/tag/01WQ.
+
+The 176 forced chains and coverage checks were also exported to
+lean/HodgeLineComponentData.lean, which compiled with kernel decide
+(26 audited declarations, 2 axiom-free, other 24 standard propext,
+no native_decide or sorryAx). This qualifies the finite chain data,
+not the geometric comparison or the general implication for divisors.

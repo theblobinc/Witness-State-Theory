@@ -117,3 +117,28 @@ prove scheme-level purity, or instantiate the final quotient theorem
 with a formally verified rank certificate. See PROJECTIVE_CONE_RESOLUTION.md
 for the classical global resolution and derived pairing; all those
 geometric interfaces still require Lean formalization.
+
+## Follow-up: line-component closure data (2026-12-27)
+
+HodgeLineComponentData.lean compiled on Production-4 with Lean 4.35.0
+in 51.065 seconds (exit 0, source-bound receipt in the suite).
+It uses only Init and kernel decide. Its 26 audited declarations check
+all 176 forced-component chains for the two divisor signs, their initial
+singleton coverage and the binding of the blocks to the complete
+starter lists. Two are axiom-free and the other 24 depend only on
+propext. The running totals for these recent batches are now 14 modules,
+104 declarations, 27 axiom-free. No sorryAx/native_decide/nonstandard
+axioms were found in these batches. The existing RankData disclosure
+remains unchanged. This is finite data verification, not a proof that
+the cell data represent all geometric intersection products.
+
+Two further candidate interfaces, HodgeIntegralSpanningBridge.lean and
+HodgeDivisorRRBridge.lean, are in lean/drafts. The remote Mathlib
+compilation did not return a successful source-bound receipt and the
+subsequent targeted read found no receipt; they are explicitly
+unqualified and excluded from the above counts. The former attempts
+to turn integral subgroup lifting modulo 2 and 3 plus an annihilator
+into equality with the ambient group and cancel three via integral
+coordinate injection. The latter attempts numerical RR/Serre-duality
+effectivity and integral class reconstruction. Neither asserts the
+geometric hypotheses, and compilation may require corrections.
