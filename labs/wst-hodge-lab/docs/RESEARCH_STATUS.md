@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Recent qualified Lean modules | 43 |
-| Recent audited declarations | 263 |
+| Recent qualified Lean modules | 44 |
+| Recent audited declarations | 265 |
 | Axiom-free declarations | 30 |
-| Standard-axiom-only declarations | 233 |
+| Standard-axiom-only declarations | 235 |
 | Unexpected axioms / sorryAx / native_decide in this recent inventory | 0 |
 | Distinct isolated rank chunks | 31 / 220 |
 | Combined namespace rank chunks | 24 / 220 |
@@ -56,3 +56,7 @@ The corrected cycle-entry draft compiled rc0 with five standard-only theorem aud
 ## Actual singular geometry and unified endpoint
 
 Four new modules / 13 standard-only declarations. The Fermat complex projective point quotient and actual singular integral homology are constructed; an actual homology basis gives evaluation dual coordinates. Affine principal open localization is qualified. Unified coordinate Chow endpoint derives determinant congruences, Fourier annihilator and integral hyperplane correction from the checked row and geometric entry/profile inputs. The actual Pham/residue, UCT, Hodge-type and Chow fundamental-class comparisons, full gluing, purity and complete concrete assembly still stand. See [finish-line map](GEOMETRIC_FINISH_LINE.md) and [paired readback](../witnesses/p2-namespaced-paired-11-20-readback.json).
+
+## Pham chain and scheme follow-up
+
+Qualified signed-word face and norm coefficients (80+480) in Production-4 Lean. Classical actual continuous simplex and alternating boundary calculation documented; actual singular chain identification and Pham presentation still open. Global reduced closed Proj scheme, diagonal action and actual standard-simplex drafts unqualified after VM1 timeouts. [20,28) paired p2 reserved/dispatched, observed 14 modules but not terminal; counts above unchanged. See [Pham chain and scheme](PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md).

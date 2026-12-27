@@ -30,3 +30,7 @@ We have removed the previously separately supplied determinant, primitive-kernel
 ## Release status
 
 43 qualified recent modules / 263 audited declarations, 30 axiom-free and 233 standard-only. Classical conditional sextic candidates stand; general Hodge conjecture remains open. No self-contained kernel-checked geometric sextic theorem is claimed.
+
+## New Pham route
+
+The explicit continuous standard-simplex parametrization and commuting diagonal action now have corrected Lean drafts. The finite 32-term signed-word face and norm certificate is kernel-qualified; classical actual boundary cancellation is derived in [PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md](PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md). Actual singular-chain proof, orientation/basis identification, residue comparison, and ideal-sheaf/global bundle/purity formalization remain. Current inventory 44/265. No unconditional theorem is claimed.

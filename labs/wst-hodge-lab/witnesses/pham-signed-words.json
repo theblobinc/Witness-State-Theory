@@ -1,0 +1,20 @@
+{
+  "dimension": 4,
+  "degree": 6,
+  "chain_terms": 32,
+  "face_zero": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "norm_zero": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "scope": "formal signed words; geometric comparison remains separate"
+}

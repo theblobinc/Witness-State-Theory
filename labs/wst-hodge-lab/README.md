@@ -118,3 +118,7 @@ The recent audited inventory is now 39 qualified modules / 250 declarations (30 
 ### Actual singular geometry and unified certificate endpoint
 
 43 recent qualified modules / 263 declarations (30 axiom-free, 233 standard-only). Actual complex projective point space and Mathlib integral singular homology are defined, dual coordinates are proved for an actual basis, and affine overlap basic opens are qualified. The unified conditional coordinate Chow endpoint derives determinant congruences and the Fourier annihilator from checked data and geometric comparison inputs. Full geometric identification and full certificate assembly remain open. [Finish-line dependency map](docs/GEOMETRIC_FINISH_LINE.md).
+
+### Pham chain and projective scheme frontier
+
+A new kernel-qualified finite signed-word proof checks all 80 face coefficients and 480 norm coefficients of the 32-term Pham chain. Actual singular simplex and diagonal action and global reduced projective scheme drafts are documented in [Pham chain and projective scheme](docs/PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md). Recent qualified inventory: 44 modules / 265 declarations (30 axiom-free, 235 standard-only). Geometric identification and full concrete certificate assembly are outstanding.

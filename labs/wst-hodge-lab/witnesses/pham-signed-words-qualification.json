@@ -1,0 +1,9 @@
+{
+  "root": "/tmp/wst-hodge-close-word-88sonv9_",
+  "rc": 0,
+  "seconds": 13.386,
+  "source_sha256": "ed3b0b46d30318f0ae1ad3250cf48807bc6591c5d0c44653065c128401faf11a",
+  "olean_sha256": "b71974a31f7a2992f93e1f90b0f9ac3103b1d3b7b6eb94af483ebcc27f6f0a58",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "output": "'WST.Hodge.PhamSignedWords.face_checks' depends on axioms: [propext]\n'WST.Hodge.PhamSignedWords.norm_checks' depends on axioms: [propext]\n"
+}

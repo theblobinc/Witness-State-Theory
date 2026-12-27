@@ -337,3 +337,7 @@ All exited rc0 with exact source hashes and no nonstandard axioms. Raw receipts 
 | HodgeFermatBettiBasis | 3 | 2.492 |
 
 All 13 use only standard axioms; exact source and olean readbacks verified, rc0. Current inventory 43/263 (30 axiom-free, 233 standard-only). The actual singular homology definition is not the Pham or UCT comparison. The endpoint is conditional at checked data and geometric entries/profile inputs. Nine additional paired p2 rank and signed-input chunks qualified; see source-bound readback certificate.
+
+## Pham signed-word coefficient audit
+
+HodgePhamSignedWords.lean compiled rc0 in 13.386 s on Production-4, two declarations audited (propext only), exact source/olean hashes read back. 80 face coefficients and 480 norm coefficients checked by kernel decide; 44/265 (30 axiom-free, 235 standard-only). The three geometry drafts are not included; their corrected qualification was not observed.

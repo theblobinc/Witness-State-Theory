@@ -1364,6 +1364,40 @@
       "dependency_source_sha256": {
         "HodgeFermatSingularBetti.lean": "c4debc424fc9cf557539f6a0f7071a615da680727cab0808a97b2e4d9eaad46d"
       }
+    },
+    "HodgePhamSignedWords.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgePhamSignedWords.lean",
+      "source_sha256": "ed3b0b46d30318f0ae1ad3250cf48807bc6591c5d0c44653065c128401faf11a",
+      "olean_sha256": "b71974a31f7a2992f93e1f90b0f9ac3103b1d3b7b6eb94af483ebcc27f6f0a58",
+      "host": "tbi-production-4",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 13.386,
+      "remote_compile_root": "/tmp/wst-hodge-close-word-88sonv9_",
+      "source_receipt": "/tmp/wst-hodge-close-word-88sonv9_/receipt.json",
+      "receipt_read_execution_id": "3f35c1dd7ef243d0bb82e2475f8c6334",
+      "scope": "Finite signed-word face and norm coefficients, not actual singular-chain comparison.",
+      "stdout": "'WST.Hodge.PhamSignedWords.face_checks' depends on axioms: [propext]\n'WST.Hodge.PhamSignedWords.norm_checks' depends on axioms: [propext]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PhamSignedWords.face_checks": [
+            "propext"
+          ],
+          "WST.Hodge.PhamSignedWords.norm_checks": [
+            "propext"
+          ]
+        },
+        "expected_count": 2,
+        "printed_count": 2,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {}
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",
