@@ -126,17 +126,6 @@ theorem integral_projection_injective {V : Type*} [AddCommGroup V]
   funext i
   rw [commutes,commutes,eq]
 
--- If e_Q applied to actual selected rational cycle generators is
--- surjective and source/target have the same finite dimension, the
--- selected coordinate evaluation is injective on the whole Hodge space.
--- This is the only rank comparison needed by the determinant route.
-theorem rational_projection_injective {V W : Type*}
-    [AddCommGroup V] [Module ℚ V] [FiniteDimensional ℚ V]
-    [AddCommGroup W] [Module ℚ W] [FiniteDimensional ℚ W]
-    (e : V →ₗ[ℚ] W) (h : Function.Surjective e)
-    (dim : Module.finrank ℚ V = Module.finrank ℚ W) :
-    Function.Injective e :=
-  (LinearMap.injective_iff_surjective_of_finrank_eq_finrank dim).mpr h
 end Minor
 
 -- Exact specialization: the numerical annihilator is not the determinant
@@ -186,6 +175,5 @@ theorem determinant_chow_surjective {C : Type*} [AddCommGroup C]
 #print axioms det_annihilates_cycle_rows
 #print axioms rational_projection_surjective
 #print axioms integral_projection_injective
-#print axioms rational_projection_injective
 #print axioms sextic_close
 end WST.Hodge.DeterminantAnnihilator

@@ -1,6 +1,6 @@
 import HodgePrimeAnnihilatorArithmetic
 import Mathlib.Algebra.Group.Subgroup.Basic
-import Mathlib.Algebra.Group.Action.Basic
+import Mathlib.Algebra.Group.Basic
 
 /-! Quotient-free additive subgroup closure from the qualified explicit
 integer Bezout identity. No matrices, cohomology, or geometric claim. -/
@@ -19,9 +19,12 @@ theorem close_from_bezout (L : AddSubgroup A) (D2 D3 t2 t3 : Int)
   have hx := L.add_mem (L.add_mem (L.zsmul_mem (h2 x) u) (L.zsmul_mem (h3 x) v))
     (L.zsmul_mem (kill x) w)
   have hc : u*D2 + v*D3 + w*20155392 = 1 := by
-    simpa only [mul_comm u D2, mul_comm v D3, mul_comm w 20155392] using hu
+    calc
+      _ = D2*u + D3*v + 20155392*w := by ac_rfl
+      _ = 1 := hu
   have he : u • (D2 • x) + v • (D3 • x) + w • ((20155392 : Int) • x) = x := by
-    rw [← mul_smul, ← mul_smul, ← add_smul, ← mul_smul, ← add_smul, hc, one_smul]
+    rw [← mul_zsmul x u D2, ← mul_zsmul x v D3, ← mul_zsmul x w 20155392,
+        ← add_zsmul x (u*D2) (v*D3), ← add_zsmul x (u*D2+v*D3) (w*20155392), hc, one_zsmul]
   rwa [he] at hx
 
 #print axioms close_from_bezout

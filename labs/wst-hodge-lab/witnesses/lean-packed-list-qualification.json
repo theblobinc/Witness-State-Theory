@@ -588,6 +588,161 @@
         "passed": true
       },
       "dependency_source_sha256": {}
+    },
+    "HodgeDeterminantAnnihilator.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "receipt_read_execution_id": "7355a99d322c45e3862a4d3b3661e5d0",
+      "metadata_read_execution_id": "1bdbb4ad8a824223ad65a19f9c9eadce",
+      "stderr": "",
+      "source": "HodgeDeterminantAnnihilator.lean",
+      "source_sha256": "3789ab7bf1cc15fd366ddc98e3d3470da68b0a37777e0a045e5e7b54220119c4",
+      "olean_sha256": "d7a067ae71517cad83a2fa9ac95e696162f4e3c23000495de554ef4f823a617d",
+      "seconds": 2.289,
+      "remote_compile_root": "/tmp/wst-hodge-det-split-h0qwuwnv",
+      "source_receipt": "/tmp/wst-hodge-det-split-h0qwuwnv/receipt.json",
+      "scope": "Conditional adjugate determinant annihilator and closure: actual cycle map, evaluation injection, and exact matrices remain premises.",
+      "stdout": "'WST.Hodge.DeterminantAnnihilator.determinant_chow_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.sextic_close_nonzero_residue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.annihilator_mul' depends on axioms: [propext]\n'WST.Hodge.DeterminantAnnihilator.geometric_annihilator' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.eliminate_bad_primes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.det_annihilates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.det_annihilates_cycle_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.rational_projection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.integral_projection_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.DeterminantAnnihilator.sextic_close' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.DeterminantAnnihilator.determinant_chow_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.sextic_close_nonzero_residue": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.annihilator_mul": [
+            "propext"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.geometric_annihilator": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.eliminate_bad_primes": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.det_annihilates": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.det_annihilates_cycle_rows": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.rational_projection_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.integral_projection_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.DeterminantAnnihilator.sextic_close": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 10,
+        "printed_count": 10,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {},
+      "mathlib_manifest_sha256": "6fcb8417bf0d6056cebf3c9f9bacd4569f21f3b9c571c60649150b9118b55147"
+    },
+    "HodgePrimeAnnihilatorClosure.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "receipt_read_execution_id": "7355a99d322c45e3862a4d3b3661e5d0",
+      "metadata_read_execution_id": "1bdbb4ad8a824223ad65a19f9c9eadce",
+      "stderr": "",
+      "source": "HodgePrimeAnnihilatorClosure.lean",
+      "source_sha256": "dfb56c05f4b24faa8af24507d06c54a4bfa9714c0fa8dd8da513af7c76c8f1bb",
+      "olean_sha256": "d1862f94a42fd4904991ab03572ce5c029b63804fb9c4a43403cc393ae3a8c55",
+      "seconds": 2.021,
+      "remote_compile_root": "/tmp/wst-hodge-bezout-closure-v2-32l1wnpb",
+      "source_receipt": "/tmp/wst-hodge-bezout-closure-v2-32l1wnpb/receipt.json",
+      "scope": "Generic additive subgroup closure given determinant and Fourier annihilators; not its geometric instantiation.",
+      "stdout": "'WST.Hodge.PrimeAnnihilatorClosure.close_from_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PrimeAnnihilatorClosure.close_from_bezout": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 1,
+        "printed_count": 1,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgePrimeAnnihilatorArithmetic.lean": "bc2b8937aff03df98d097ef2caef9a2c425a4890659c5f148650a5ce4df250ac"
+      }
+    },
+    "HodgeAnalyticWitnessAlgebra.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeAnalyticWitnessAlgebra.lean",
+      "source_sha256": "75a6b5a3d5404cc5c7975336629e625df683627e22c78952bf85d0dcef5968de",
+      "olean_sha256": "4bb4e58fd33d00649c1a17668905467942b837f268d1b8db4b372b616e5939c9",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 1.706,
+      "remote_compile_root": "/tmp/wst-hodge-analytic-algebra-v2-y7d5bkxt",
+      "source_receipt": "/tmp/wst-hodge-analytic-algebra-v2-y7d5bkxt/receipt.json",
+      "receipt_read_execution_id": "c893c9471e2548f99ab15ff6cf28cbd7",
+      "scope": "Finite even/odd reindexing and conditional algebraic duplication weight. Does not qualify infinite sum convergence, special-function comparison, or geometry.",
+      "stdout": "'WST.Hodge.AnalyticWitnessAlgebra.even_odd_partial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.AnalyticWitnessAlgebra.duplication_from_splits' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.AnalyticWitnessAlgebra.order_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.AnalyticWitnessAlgebra.even_odd_partial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AnalyticWitnessAlgebra.duplication_from_splits": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AnalyticWitnessAlgebra.order_weight": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 3,
+        "printed_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {}
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",

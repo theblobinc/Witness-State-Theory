@@ -100,3 +100,8 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 
 
 **Explicit arithmetic closure.** Core Lean now qualifies the universal integer Bezout identity for the sextic annihilator and both nonzero mod-3 determinant residues. Recent inventory 28/194. First renamed p2 rank/input pair and standard mod3 [6,9) signed shard passed; 5 distinct exact-input chunks qualify in compatible namespaces.
+
+
+**Analytic witnesses and determinant closure.** All-order Hurwitz bounds and exact Taylor/Riccati and pointed Carleman checks are documented in [ANALYTIC_WITNESS_ENGINE.md](docs/ANALYTIC_WITNESS_ENGINE.md). Terminal determinant-annihilator and subgroup closure qualify 11 additional declarations (30 modules / 205 declarations across recent batches); remain conditional on geometric inputs.
+
+The analytic finite reindexing and duplication algebra module also passed (3 declarations); current recent-batch total **31 modules / 208 declarations**, not the full analytic limit.
