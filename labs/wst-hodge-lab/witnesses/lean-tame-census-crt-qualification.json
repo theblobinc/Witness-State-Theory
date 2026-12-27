@@ -1,0 +1,119 @@
+{
+  "schema": "wst-hodge-tame-census-crt-qualification/v1",
+  "scope": "Two new shared finite-algebra modules only (10 axiom-free census, 10 standard-only CRT declarations); no additional literal rank block, projected entry, determinant, signed source binding or geometric theorem. Exact original draft bytes are retained in qualified sources, including historic draft comments. Independent readback rehashed source, log and actual olean artifacts; previously-qualified LocalDFT was rebuilt with same olean hash and is not counted again.",
+  "input_manifest_git_blobs": {
+    "witnesses/tame-block-rank.json": "a8f28264103c6be795b600a8d6dd3a9d5a6d1898",
+    "witnesses/tame-block-lean-manifest.json": "9e16580a19ed76f26c524fdf7a1679e32c0f0e2c"
+  },
+  "local_dft_dependency": {
+    "source_git_blob_sha1": "5b0052182653d676842ba7ad47a68aa1ff388089",
+    "source_sha256": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44",
+    "olean_sha256": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+    "log_sha256": "cd89c051b0458cc4b37b51aeb71166b45a565fd8bdaef59f38e38e54acf247ec",
+    "returncode": 0,
+    "seconds": 4.275,
+    "audited_declarations": 12,
+    "standard_only": true,
+    "already_counted": true
+  },
+  "modules": {
+    "HodgeTameCharacterCensus.lean": {
+      "source": "HodgeTameCharacterCensus.lean",
+      "git_blob_sha1": "53d18e7d72c2b3adf335a3ad41ad116346376564",
+      "source_sha256": "d5f110e36f3c87e6cdb53f65fe799e6f32b98df91cc975e14e0b6d36f0f73296",
+      "olean_sha256": "9b1e5040ae3fae656293cd6429172a6dcee0d70a3bcb3b455621c7921dd66c97",
+      "log_sha256": "40b20cd50bd670110cb6fbd61cc70807ea3510bce9c4f10af328f7fd2c35afb0",
+      "receipt_sha256": "a9318fd05540c04b022ca4e3b900d9e420b812f756ffe4fa7b2cb5c224852063",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "dependency_olean_sha256": null,
+      "seconds": 16.207,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 10,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgeTameCharacterCensus.labels2_bind": [],
+          "HodgeTameCharacterCensus.labels3_bind": [],
+          "HodgeTameCharacterCensus.orbit_cover2": [],
+          "HodgeTameCharacterCensus.orbit_cover3": [],
+          "HodgeTameCharacterCensus.orbit_ranks2": [],
+          "HodgeTameCharacterCensus.orbit_ranks3": [],
+          "HodgeTameCharacterCensus.counts2": [],
+          "HodgeTameCharacterCensus.counts3": [],
+          "HodgeTameCharacterCensus.weighted2": [],
+          "HodgeTameCharacterCensus.weighted3": []
+        }
+      },
+      "output": "'HodgeTameCharacterCensus.labels2_bind' does not depend on any axioms\n'HodgeTameCharacterCensus.labels3_bind' does not depend on any axioms\n'HodgeTameCharacterCensus.orbit_cover2' does not depend on any axioms\n'HodgeTameCharacterCensus.orbit_cover3' does not depend on any axioms\n'HodgeTameCharacterCensus.orbit_ranks2' does not depend on any axioms\n'HodgeTameCharacterCensus.orbit_ranks3' does not depend on any axioms\n'HodgeTameCharacterCensus.counts2' does not depend on any axioms\n'HodgeTameCharacterCensus.counts3' does not depend on any axioms\n'HodgeTameCharacterCensus.weighted2' does not depend on any axioms\n'HodgeTameCharacterCensus.weighted3' does not depend on any axioms\n"
+    },
+    "HodgeTameCanonicalCRT.lean": {
+      "source": "HodgeTameCanonicalCRT.lean",
+      "git_blob_sha1": "8b1b176a15e7a40972bfe8672dc7a26661b3041f",
+      "source_sha256": "dfc3b9a6064f39af14b60239efa5780349c69a88bd5c8d67908918f950d1e95c",
+      "olean_sha256": "ebb2b1c734b28a543dd5eef63e301695578e993d196594bfb2eb5d1144e6222c",
+      "log_sha256": "a168159463548b61a5ae6b4e365b3335c58f49e2333af56489d0583594bd3e2c",
+      "receipt_sha256": "46bc971d1d6af9c88300aa37e0de57340ab9bfad9f503f63fd288dba05b9123d",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "dependency_olean_sha256": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+      "seconds": 1.618,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 10,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgeTameCanonicalCRT.decode_crt4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.decode_crt3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.crt_decode4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.crt_decode3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.crt_add4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.crt_add3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.canonical4_index": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.canonical3_index": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.canonical4_shift": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameCanonicalCRT.canonical3_shift": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'HodgeTameCanonicalCRT.decode_crt4' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.decode_crt3' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.crt_decode4' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.crt_decode3' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.crt_add4' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.crt_add3' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.canonical4_index' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.canonical3_index' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.canonical4_shift' depends on axioms: [propext, Quot.sound]\n'HodgeTameCanonicalCRT.canonical3_shift' depends on axioms: [propext, Quot.sound]\n"
+    }
+  }
+}
