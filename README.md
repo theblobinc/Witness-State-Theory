@@ -27,7 +27,7 @@ The manuscript covers relativistic particles and strings, conformal field theory
 - `revisions/early-*/` — earlier named manuscript, draft and chapter outputs.
 - `REVISION_INDEX.md` — exact available artifact inventory.
 
-The production-4 import inventories the available numbered manuscript and source bundles through Rev 57 in the [server revision manifest](SERVER_REVISION_MANIFEST.json). Missing revision numbers are not invented; source-only revisions are not described as final releases. Preserve historical files byte-for-byte rather than merging incompatible manuscript revisions. Do not change the repository's private visibility without explicit authorization.
+The production-4 import inventories the available numbered manuscript and source bundles through Rev 57 in the [server revision manifest](SERVER_REVISION_MANIFEST.json). Missing revision numbers are not invented; source-only revisions are not described as final releases. Historical revisions are preserved byte-for-byte rather than merged into incompatible manuscript versions. The repository is public; its visibility should not be changed without the owner's explicit authorization.
 
 
 ## Research laboratories
@@ -42,12 +42,19 @@ The following source-only lab snapshots are included; full execution data remain
 - [wst-prize-lab](labs/wst-prize-lab/)
 - [wst-quantum-information](labs/wst-quantum-information/)
 
-Selected campaign Lean sources, expansion and type-linter code are included under campaign/. The corpus, full campaign trees, installed dependencies, external reference/vendor copies (except first-party xavi-memory source), private environment files, operational state, logs, bulk outputs and release copies are deliberately excluded. Newly selected files are limited to 1 MiB each (up to 5 MiB for Hodge evidence and source) and screened for common credential patterns. Small selected Hodge evidence files are exceptions to the generated-results exclusion. This is a source snapshot, not a complete runnable cluster backup; follow individual lab requirements and supply local datasets/toolchains separately. Existing manuscript revisions are unchanged. No blanket source licence is granted.
+Selected campaign Lean sources, expansion and type-linter code are included under campaign/. The corpus, full campaign trees, installed dependencies, external reference/vendor copies (except first-party xavi-memory source), private environment files, operational state, logs, bulk outputs and release copies are deliberately excluded. Newly selected files are limited to 1 MiB each (up to 5 MiB for Hodge evidence and source) and screened for common credential patterns. Small selected Hodge evidence files are exceptions to the generated-results exclusion. This is a source snapshot, not a complete runnable cluster backup; follow individual lab requirements and supply local datasets/toolchains separately. Existing manuscript revisions are unchanged. Licensing is described in the section below.
 
 ## Verification and citation
 
 Run `sha256sum -c SHA256SUMS` from the repository root to verify imported artifacts. For mathematical verification, follow the requirements and documented tool versions within the particular manuscript archive. Cite the revision, section and scope; see [CITATION.cff](CITATION.cff).
 
-## Copyright
+## Copyright and licensing
 
-Original copyrightable material is reserved to Hugh Armstrong. There is no blanket open-source licence. See [COPYRIGHT.md](COPYRIGHT.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Copyright © 2026 Hugh Armstrong - ThEbLoBiNc.
+
+The repository uses separate licences for its original copyrightable material, as specified in [COPYRIGHT.md](COPYRIGHT.md):
+
+- **Software and source code:** MIT License.
+- **Research manuscripts, documentation, diagrams, figures and other non-code research material:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+These licences apply only to material for which the applicable copyright rights are held. Third-party materials retain their own terms and attribution; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Mathematical facts, ideas and standard equations are not claimed as exclusive copyrighted material. AI-assisted material is subject to applicable authorship and ownership law. Refer to [COPYRIGHT.md](COPYRIGHT.md) for the full permissions and exclusions.
