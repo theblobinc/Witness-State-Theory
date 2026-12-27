@@ -57,8 +57,21 @@ A second [independent checker](../src/degree6_nonlinear_plane_intersections.py) 
 
 Negative pairings arise in the excess cases resolved by cycle identities, not negative scheme lengths. These checks now cover all reference-plane pairings for the three degree-six nonlinear seed orbits by covariance; other nonlinear seeds and the explicit signed cone combination still need independent plane-column checks.
 
-## 5. Next nonlinear families
+## 5. Degree-twelve Type3 full replay
 
-For types with two quadratics and a cubic, restrict to the plane and work in its ternary homogeneous coordinate ring. If the two quadratic restrictions are coprime, their intersection is a finite degree-four complete intersection; the degree-five quotient by the additional cubic computes the zero-dimensional intersection length. Otherwise, if a linear combination of the quadratics is coprime to the cubic, use that degree-six complete intersection and quotient by the other quadratic. Degree five again suffices by the complete-intersection Hilbert function. In the absence of a coprime pair, retain the excess case and use six-phase identities if sufficient. This is a proposed extension, not a replay result.
+For types with two quadratics and a cubic, restrict to the plane and work in its ternary homogeneous coordinate ring. If the two quadratic restrictions are coprime, their intersection is a finite degree-four complete intersection; the degree-five quotient by the additional cubic computes the zero-dimensional intersection length. Otherwise, if a linear combination of the quadratics is coprime to the cubic, use that degree-six complete intersection and quotient by the other quadratic. Degree five again suffices by the complete-intersection Hilbert function: for a complete intersection of degrees $a,b$ on the plane, the Hilbert function stabilizes at $ab$ in degree $a+b-2$. Since the finite scheme has no higher cohomology, taking sections of its quotient by the third equation gives the length at degree $a+b-2+d_3=5$.
+
+Coprimeness of homogeneous forms of degrees $a,b$ is checked by injectivity of the coefficient multiplication map in degree $a+b-1$. If the quadratics are not coprime, try $q_1+kq_2$ for $k=0,1,2,3$ against the cubic. Each irreducible factor of the cubic not common to both quadratics makes at most one value of $k$ bad; the cubic has at most three distinct factors. If none of the four choices works, retain the case as potentially excess. The rank of the degree-five ideal component is computed over the exact coefficient field with fraction-free row operations, followed by independent determinant comparison. Six-phase sums now equal 12.
+
+The [Type3 checker](../src/type3_plane_intersections.py) verifies all 3,240 phase planes in 20.494 seconds on Production-4, exit 0.
+
+| Result | Count |
+|---|---:|
+| Proper exact Hilbert lengths | 3,204 |
+| Excess cases resolved by six-phase identities | 36 |
+| Independent determinant comparisons matched | 3,240 / 3,240 |
+| Remaining unresolved | 0 |
+
+The pairing histogram is −2:36, 0:216, 1:288, 2:2160, 3:288, 4:216, 6:36. Together with the three degree-six seed families, **12,960/12,960** plane-column comparisons are now independently verified (12,600 proper geometric lengths, 360 excess cases resolved). Remaining degree-twelve families and the explicit signed cone still need this direct check.
 
 The actual integral Pham basis, nonlinear primitive period signs, general cycle-class construction, literal Lean certificate assembly and full unconditional geometric sextic theorem remain outstanding. The general Hodge conjecture remains open.
