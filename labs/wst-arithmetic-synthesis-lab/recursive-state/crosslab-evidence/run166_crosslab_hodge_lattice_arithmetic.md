@@ -1,0 +1,11 @@
+# WCAS run166 crosslab — Hodge integral-lattice discriminant/saturation arithmetic: exact consistency verified
+
+- Lab: WCAS (wst-arithmetic-synthesis-lab), 2026-12-27, run 166. Provenance: Hodge lab ledger values (programme record Dec 27, Parts 33-35): full lattice disc = 2^1740 * 3^2493; primitive disc = 2^1741 * 3^2494; saturation index of the selected lattice [Sat:L] = 2^21 * 3^606 with disc(Sat) = 2^1698 * 3^1281; enlarged lattice saturation index cut to 3^45 (quotient (Z/3)^45, 2-primary obstruction eliminated). Hodge STATE.md read live on prod4 this run (220,378 chars); enlarged-lattice matrix SHA256 e6fdcac380c737f... confirmed present in tree.
+- Related-work / corpus query: QR165 this run (--corpus wcas-crosslab) for the run165 Collatz threshold-mismatch note.
+- EXACT VERIFICATION (pure integer exponent arithmetic, recomputed this run):
+  1. prim/full discriminant ratio: 2^(1741-1740) * 3^(2494-2493) = 2*3 = 6 exactly — matches the ledger's claimed ratio 6 = (h^2)^2.
+  2. Saturation identity disc(L) = disc(Sat) * [Sat:L]^2: 2-adic: 1698 + 2*21 = 1740 = full exponent, EXACT. 3-adic: 1281 + 2*606 = 2493 = full exponent, EXACT. The published (disc full, disc Sat, index) triple is internally consistent at both primes — no arithmetic defect in the saturation line.
+  3. Enlarged lattice (index 3^45, same saturation): derived disc(L_new) = 2^1698 * 3^(1281+2*45) = 2^1698 * 3^1371. Recorded as a derived prediction for the Hodge lab to check against its stored enlarged-lattice data; NOT a lab-verified value.
+- VERDICT: the Hodge integral-lattice arithmetic layer is CONSISTENT (checks 1-2 exact). This does not touch the geometric claims (spanning, Target A, single-cone completion) — those remain the lab's receipts to verify.
+- BLANK B-HODGE-MOD3-REPLAY: still OPEN at the rank layer (matrix e6fdcac3 replay owed; fleet prerequisite). This run fills the arithmetic-consistency sub-blank only.
+- Typed signature note: discriminant exponent pairs (e2,e3) are the lattice's typed fingerprint; the saturation identity is a bijective bookkeeping transport (disc, index) <-> disc(Sat) that must hold in ANY lattice line — a reusable signature check for Projection SNF torsion data as well. Framework-level only, no numeric transport claimed.
