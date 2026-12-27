@@ -1,0 +1,235 @@
+{
+  "schema": "wst-hodge-tame-dft-qualification/v1",
+  "modules": {
+    "HodgeTameLocalDFT.lean": {
+      "source": "HodgeTameLocalDFT.lean",
+      "source_sha256": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44",
+      "olean_sha256": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "dependency_olean_sha256": null,
+      "host": "tbi-production-4",
+      "root": "/tmp/wst-hodge-tame-dft-gt60vc43",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 3.0407415798399597,
+      "receipt_sha256": "7ffabe36268e60e37562cbe491956fec477fa5ef599d2f154b61bd5aab0d1da0",
+      "receipt_readback_execution_id": "628ede1139494fac9aa0547ef9f51d1a",
+      "artifact_readback_execution_id": "12bd0224fa09469ba86484eab7ea5f5e",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 12,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgeTameLocalDFT.inverse4_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.inverse3_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.triple_eta": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.pair_eta": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.inverse4_forward4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.inverse3_forward3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.translation4_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.translation3_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.translation4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.translation3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.fiberInverse4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameLocalDFT.fiberInverse3": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'HodgeTameLocalDFT.inverse4_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.inverse3_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.triple_eta' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.pair_eta' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.inverse4_forward4' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.inverse3_forward3' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.translation4_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.translation3_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.translation4' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.translation3' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.fiberInverse4' depends on axioms: [propext, Quot.sound]\n'HodgeTameLocalDFT.fiberInverse3' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgeTameTensorDFT.lean": {
+      "source": "HodgeTameTensorDFT.lean",
+      "source_sha256": "089f54c2e3ec6939b1b63f162516b633da3b08943c821fd4a19a0c0a34ea855a",
+      "olean_sha256": "f3e1236a7877bfdfc8b611529720552d798cdb6b815f360dd0ce7503731b5fdd",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "dependency_olean_sha256": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+      "host": "tbi-production-4",
+      "root": "/tmp/wst-hodge-tame-tensor-_od31n4f",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 4.220490355975926,
+      "receipt_sha256": "7197586bbd31ae8dd02afe8f61de9ade38d151cf529a652886f107dc67e21760",
+      "receipt_readback_execution_id": "99482dc5c23040a38c8bdaa17ccd5964",
+      "artifact_readback_execution_id": "12bd0224fa09469ba86484eab7ea5f5e",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 20,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgeTameTensorDFT.transform_inverse": [
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.composition_inverse": [],
+          "HodgeTameTensorDFT.orthogonality4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.orthogonality3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.add4_assoc": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.mul4_assoc": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.mul4_add4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.frobenius4_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.frobenius4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.scalar4_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.additive3_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.scalar3_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.axis0_inverse": [
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.axis1_inverse": [
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.axis2_inverse": [
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.axis3_inverse": [
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.axis4_inverse": [
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.five_inverse": [
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.five_inverse4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameTensorDFT.five_inverse3": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'HodgeTameTensorDFT.transform_inverse' depends on axioms: [Quot.sound]\n'HodgeTameTensorDFT.composition_inverse' does not depend on any axioms\n'HodgeTameTensorDFT.orthogonality4' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.orthogonality3' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.add4_assoc' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.mul4_assoc' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.mul4_add4' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.frobenius4_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.frobenius4' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.scalar4_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.additive3_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.scalar3_table' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.axis0_inverse' depends on axioms: [Quot.sound]\n'HodgeTameTensorDFT.axis1_inverse' depends on axioms: [Quot.sound]\n'HodgeTameTensorDFT.axis2_inverse' depends on axioms: [Quot.sound]\n'HodgeTameTensorDFT.axis3_inverse' depends on axioms: [Quot.sound]\n'HodgeTameTensorDFT.axis4_inverse' depends on axioms: [Quot.sound]\n'HodgeTameTensorDFT.five_inverse' depends on axioms: [Quot.sound]\n'HodgeTameTensorDFT.five_inverse4' depends on axioms: [propext, Quot.sound]\n'HodgeTameTensorDFT.five_inverse3' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "HodgeTameProjectionPilot.lean": {
+      "source": "HodgeTameProjectionPilot.lean",
+      "source_sha256": "21ac6b8c783b9dbf38693e0ade40577d1f1f8ff70b0ccdc36b2c1fa9012128d5",
+      "olean_sha256": "47f72b2458733e6c7ab2f7d9f4b982bca0bb2e899b0413781f23a80fcc813197",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "dependency_olean_sha256": {
+        "HodgeTameLocalDFT.olean": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e",
+        "HodgeTameTensorDFT.olean": "f3e1236a7877bfdfc8b611529720552d798cdb6b815f360dd0ce7503731b5fdd"
+      },
+      "host": "tbi-production-4",
+      "root": "/tmp/wst-hodge-tame-input-pilot-91e44ut9",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 35.415269936202094,
+      "receipt_sha256": "136bea4b85fffe2f6baecd25e261ac0edf387860d8966e90163e1cecec39d617",
+      "receipt_readback_execution_id": "8452faa76af044bc84bdd450d6888005",
+      "artifact_readback_execution_id": "8452faa76af044bc84bdd450d6888005",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 9,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgeTameProjectionPilot.p2b0r0c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p2b1r0c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p2b1r0c1_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p2b1r1c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p2b1r1c1_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p3b0r0c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p3b0r0c1_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p3b0r1c0_checked": [
+            "propext",
+            "Quot.sound"
+          ],
+          "HodgeTameProjectionPilot.p3b0r1c1_checked": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'HodgeTameProjectionPilot.p2b0r0c0_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p2b1r0c0_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p2b1r0c1_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p2b1r1c0_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p2b1r1c1_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p3b0r0c0_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p3b0r0c1_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p3b0r1c0_checked' depends on axioms: [propext, Quot.sound]\n'HodgeTameProjectionPilot.p3b0r1c1_checked' depends on axioms: [propext, Quot.sound]\n"
+    }
+  },
+  "scope": "Terminal Lean 4.35.0 local and five-axis DFT plus nine literal projection pilot checks, source/olean readback. No full projected rank source or geometric qualification."
+}

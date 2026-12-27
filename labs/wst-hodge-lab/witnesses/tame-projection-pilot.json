@@ -1,0 +1,197 @@
+{
+  "entries": [
+    {
+      "block": 0,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "literal_sha256": "b0ba9e50b73b2ed0271c84ec25e24a9a961b778c46576a1667084bdb0aaa9332",
+      "name": "p2b0r0c0",
+      "position": [
+        0,
+        0
+      ],
+      "prime": 2,
+      "projected_value": 1,
+      "signed_input_count": 243,
+      "source_row": 0,
+      "wild_column": 0
+    },
+    {
+      "block": 1,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "literal_sha256": "b0ba9e50b73b2ed0271c84ec25e24a9a961b778c46576a1667084bdb0aaa9332",
+      "name": "p2b1r0c0",
+      "position": [
+        0,
+        0
+      ],
+      "prime": 2,
+      "projected_value": 1,
+      "signed_input_count": 243,
+      "source_row": 0,
+      "wild_column": 0
+    },
+    {
+      "block": 1,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "literal_sha256": "5b4b53ac53e7b2bcdbe3c029bdef117537f236b6297039b232113878c146a10e",
+      "name": "p2b1r0c1",
+      "position": [
+        0,
+        1
+      ],
+      "prime": 2,
+      "projected_value": 2,
+      "signed_input_count": 243,
+      "source_row": 0,
+      "wild_column": 1
+    },
+    {
+      "block": 1,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "literal_sha256": "f2e92b8deb7f08899696c9b7180ea03f62d237fa79b015a16041ea8d0f256932",
+      "name": "p2b1r1c0",
+      "position": [
+        1,
+        0
+      ],
+      "prime": 2,
+      "projected_value": 1,
+      "signed_input_count": 243,
+      "source_row": 8,
+      "wild_column": 0
+    },
+    {
+      "block": 1,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "literal_sha256": "93183a6d8ca44b9eb7e6b9dd91414a279239bf62c911b4d59868904e13269202",
+      "name": "p2b1r1c1",
+      "position": [
+        1,
+        1
+      ],
+      "prime": 2,
+      "projected_value": 3,
+      "signed_input_count": 243,
+      "source_row": 8,
+      "wild_column": 1
+    },
+    {
+      "block": 0,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "literal_sha256": "669fe20905a8cbdcae0621fb9f815cc03e73874fb71b8721425d6fe140dcd1c6",
+      "name": "p3b0r0c0",
+      "position": [
+        0,
+        0
+      ],
+      "prime": 3,
+      "projected_value": 2,
+      "signed_input_count": 32,
+      "source_row": 0,
+      "wild_column": 0
+    },
+    {
+      "block": 0,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "literal_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+      "name": "p3b0r0c1",
+      "position": [
+        0,
+        1
+      ],
+      "prime": 3,
+      "projected_value": 0,
+      "signed_input_count": 32,
+      "source_row": 0,
+      "wild_column": 1
+    },
+    {
+      "block": 0,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "literal_sha256": "ce8e8967346516f6203222b0c39ac00f91706ecfc465979b521a4844c936fd08",
+      "name": "p3b0r1c0",
+      "position": [
+        1,
+        0
+      ],
+      "prime": 3,
+      "projected_value": 2,
+      "signed_input_count": 32,
+      "source_row": 10,
+      "wild_column": 0
+    },
+    {
+      "block": 0,
+      "character": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "literal_sha256": "64d0a8842bd0e4605b9db0c588525d222036eec4ae3255eb90a08fe9cfd8feeb",
+      "name": "p3b0r1c1",
+      "position": [
+        1,
+        1
+      ],
+      "prime": 3,
+      "projected_value": 1,
+      "signed_input_count": 32,
+      "source_row": 10,
+      "wild_column": 1
+    }
+  ],
+  "schema": "wst-hodge-tame-projection-pilot/v1",
+  "scope": "Kernel evaluates literal signed rows through all five coordinate transforms; no geometric period identification or full rank assembly inferred.",
+  "signed_input_literals": 1343,
+  "source_sha256": "21ac6b8c783b9dbf38693e0ade40577d1f1f8ff70b0ccdc36b2c1fa9012128d5"
+}

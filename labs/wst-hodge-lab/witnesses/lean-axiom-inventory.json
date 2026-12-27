@@ -1,13 +1,13 @@
 {
   "categories": {
-    "axiom_free": 32,
+    "axiom_free": 33,
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 237
+    "standard_only": 277
   },
-  "declaration_count": 269,
-  "module_count": 45,
+  "declaration_count": 310,
+  "module_count": 48,
   "modules": {
     "HodgeAffineOverlapOpens.lean": {
       "counts": {
@@ -286,13 +286,33 @@
         "standard_only": 2
       },
       "source_sha256": "f8d80a934b8ed11017dcf1fa558714ccdf7686e415b5a420db096d95300cf13d"
+    },
+    "HodgeTameLocalDFT.lean": {
+      "counts": {
+        "standard_only": 12
+      },
+      "source_sha256": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44"
+    },
+    "HodgeTameProjectionPilot.lean": {
+      "counts": {
+        "standard_only": 9
+      },
+      "source_sha256": "21ac6b8c783b9dbf38693e0ade40577d1f1f8ff70b0ccdc36b2c1fa9012128d5"
+    },
+    "HodgeTameTensorDFT.lean": {
+      "counts": {
+        "axiom_free": 1,
+        "standard_only": 19
+      },
+      "source_sha256": "089f54c2e3ec6939b1b63f162516b633da3b08943c821fd4a19a0c0a34ea855a"
     }
   },
   "receipt_sha256": {
     "lean-cone-geometry-receipt.json": "b7d3267df1625cde410e8112ac73336bcc79c41a1d9e75dd0fad9d2f524bc8fa",
     "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
     "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5",
-    "lean-packed-list-qualification.json": "2c743c4baa99c01aa85a24cc0257e08c763154b920a0aa07b8c377481d9b01dd"
+    "lean-packed-list-qualification.json": "2c743c4baa99c01aa85a24cc0257e08c763154b920a0aa07b8c377481d9b01dd",
+    "lean-tame-dft-qualification.json": "dd7e1cefa54e6f11686711b262f94f644b9992e445acc15d5084ff7f37c1a336"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",
   "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."

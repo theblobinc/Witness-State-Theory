@@ -7,6 +7,6 @@ class AxiomInventory(unittest.TestCase):
     def test_receipts_and_sources(self):
         r=run(ROOT)
         self.assertEqual(r,json.loads((ROOT/"witnesses/lean-axiom-inventory.json").read_text()))
-        self.assertEqual((r["module_count"],r["declaration_count"]),(45,269))
-        self.assertEqual(r["categories"],{"axiom_free":32,"standard_only":237,"native_decide":0,"sorryAx":0,"other_nonstandard":0})
+        self.assertEqual((r["module_count"],r["declaration_count"]),(48,310))
+        self.assertEqual(r["categories"],{"axiom_free":33,"standard_only":277,"native_decide":0,"sorryAx":0,"other_nonstandard":0})
 if __name__=="__main__":unittest.main()
