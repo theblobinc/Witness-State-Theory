@@ -1,0 +1,46 @@
+{
+  "schema": "wst-hodge-plane-fiber-correction-qualification/v1",
+  "scope": "One shared finite-algebra module (five standard-only declarations). Proves phase cancellation and reference sum one, then a conditional correction for six plane evaluation functions. Actual geometric plane class, intersection formula, and Chow/Betti binding remain separate premises. No rank, projection, or geometry qualification is asserted. Exact historical draft bytes retained with old comment; artifact readback independently rehashed source, log, actual olean.",
+  "modules": {
+    "HodgePlaneFiberCorrection.lean": {
+      "source": "HodgePlaneFiberCorrection.lean",
+      "git_blob_sha1": "5eaa9b7a842488be505fe17f1a13557f8493e6a4",
+      "source_sha256": "7c6b86335565cb8cd2d2c8c8dd1cf63215d993fb709b197c16f5b0c906269eb8",
+      "olean_sha256": "37670ea018f90a4af30a37758ba419757a419f6138edb83ecae1aa6be75bca8f",
+      "log_sha256": "8d2063e71b544c9f45c688ed627eb817d8aedac57875c404c714c79cf0663108",
+      "receipt_sha256": "522d6cc5c3b4a05260844d8665d1f28d2e523a2e02df5845ca761c00aadc1d04",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "dependency_olean_sha256": null,
+      "seconds": 0.716,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgePlaneFiberCorrection.six_phase_cancels": [
+            "propext"
+          ],
+          "HodgePlaneFiberCorrection.six_reference_one": [
+            "propext"
+          ],
+          "HodgePlaneFiberCorrection.add_scaled_sum": [
+            "propext"
+          ],
+          "HodgePlaneFiberCorrection.six_primitive_zero": [
+            "propext"
+          ],
+          "HodgePlaneFiberCorrection.six_plane_correction": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'HodgePlaneFiberCorrection.six_phase_cancels' depends on axioms: [propext]\n'HodgePlaneFiberCorrection.six_reference_one' depends on axioms: [propext]\n'HodgePlaneFiberCorrection.add_scaled_sum' depends on axioms: [propext]\n'HodgePlaneFiberCorrection.six_primitive_zero' depends on axioms: [propext]\n'HodgePlaneFiberCorrection.six_plane_correction' depends on axioms: [propext, Quot.sound]\n"
+    }
+  }
+}
