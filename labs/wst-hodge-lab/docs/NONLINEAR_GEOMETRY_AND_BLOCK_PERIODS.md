@@ -52,7 +52,7 @@ An independent exact block-formula calculation produced 69,984 candidate signed 
 | Diagonal-weighted | 7008 | 384 | 384 |
 | Weighted-weighted | 6240 | 768 | 768 |
 
-See the separate [independent nonlinear plane intersection check](NONLINEAR_PLANE_INTERSECTION_CHECK.md) for the three degree-six nonlinear seed/linear-plane columns, already compared across 9,720 plane intersections.
+See the separate [independent nonlinear plane intersection check](NONLINEAR_PLANE_INTERSECTION_CHECK.md) for the three degree-six seeds and degree-twelve Type3 nonlinear seed/linear-plane columns, already compared across 12,960 plane intersections.
 
 ## Qualification boundary
 
