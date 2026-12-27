@@ -105,3 +105,5 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 **Analytic witnesses and determinant closure.** All-order Hurwitz bounds and exact Taylor/Riccati and pointed Carleman checks are documented in [ANALYTIC_WITNESS_ENGINE.md](docs/ANALYTIC_WITNESS_ENGINE.md). Terminal determinant-annihilator and subgroup closure qualify 11 additional declarations (30 modules / 205 declarations across recent batches); remain conditional on geometric inputs.
 
 The analytic finite reindexing and duplication algebra module also passed (3 declarations); current recent-batch total **31 modules / 208 declarations**, not the full analytic limit.
+
+**Paired shard readback:** modulo-2 ordinals 8–10 completed and content-bound, bringing combined rank to 15/220 and exact signed inputs to 8/220 (224,256 entries); legacy distinct rank remains 22/220.

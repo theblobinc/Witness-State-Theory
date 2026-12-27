@@ -1,0 +1,73 @@
+{
+  "schema": "wst-hodge-namespaced-shard-readback/v1",
+  "host": "vm1",
+  "range_ordinals": [
+    8,
+    11
+  ],
+  "prime": 2,
+  "qualified_shard": true,
+  "qualified_full_input": false,
+  "source_manifest_matched": true,
+  "source_pin": "52a7e755774b50dfa00f527bcbe15f465711e921",
+  "remote_receipt": "/tmp/wst-hodge-p2-ns-8-11/receipt.json",
+  "remote_receipt_sha256": "9cba73122fdde1f1fcd385e18b9d344b149915d55f5cc25e32ed1f19a31901f1",
+  "receipt_read_execution_id": "c817094a715b4fecb10b48e588d236d4",
+  "modules": {
+    "SexticP2ExactChunk0128.lean": {
+      "qualified": true,
+      "returncode": 0,
+      "seconds": 113.82,
+      "source_sha256": "bd4af77c90c509d9b900fa6f79ac6f5e019eb2d2dd191cbae8f35b6bfbeaea3a",
+      "olean_sha256": "8a5eabfa8222d3b6b7421a4db3bfc7e504046ddce898c19edfb62483dac71df9",
+      "axiom_audit_count": 2,
+      "axiom_union": "['propext']"
+    },
+    "SexticP2ExactChunk0144.lean": {
+      "qualified": true,
+      "returncode": 0,
+      "seconds": 139.242,
+      "source_sha256": "fa1129b8d6b7b30feb48ae28240b3be3822b2fdf665a98ec8a08f0c77a807cb8",
+      "olean_sha256": "2b6718c9c13f87b7f4a628b01ff009b4217890631a28dcef2dab90247add3e87",
+      "axiom_audit_count": 2,
+      "axiom_union": "['propext']"
+    },
+    "SexticP2ExactChunk0160.lean": {
+      "qualified": true,
+      "returncode": 0,
+      "seconds": 128.985,
+      "source_sha256": "e4663ff9e9829a27821f9c2a972b8eb95fa22c6b687c2048ef12ca891b48a8e2",
+      "olean_sha256": "00a582fb69f1491e745cd7daf1e9ef7bb424763e3db11ad879c4fa892cd4ce3e",
+      "axiom_audit_count": 2,
+      "axiom_union": "['propext']"
+    },
+    "SexticP2RowChunk0128.lean": {
+      "qualified": true,
+      "returncode": 0,
+      "seconds": 124.544,
+      "source_sha256": "11bf8b747bdefd2850d972b73ef6a07f04a8af9a4f457ced65a79225a77880b0",
+      "olean_sha256": "1784b33da07f58b2c0f72c6e5a7fda0656e81e4e7f41f3a78a4b333354d9cb8b",
+      "axiom_audit_count": 1,
+      "axiom_union": "['Quot.sound', 'propext']"
+    },
+    "SexticP2RowChunk0144.lean": {
+      "qualified": true,
+      "returncode": 0,
+      "seconds": 127.443,
+      "source_sha256": "3de94acb7f40a003985d8a48bf8e721bfe1e478d562407e0ee908805172f5c54",
+      "olean_sha256": "f68abeaef8bc13525d5131ed6dcd9f75a4826701a5ce6fc3caac8c67858dc6d8",
+      "axiom_audit_count": 1,
+      "axiom_union": "['Quot.sound', 'propext']"
+    },
+    "SexticP2RowChunk0160.lean": {
+      "qualified": true,
+      "returncode": 0,
+      "seconds": 120.225,
+      "source_sha256": "043522b9f29a4bd2b9808cbaaa14febf2ec5e23393612d8d36f5824016ce915d",
+      "olean_sha256": "5637eb58ef647ed8827846e9df8986b413f8e7879dff74f40a7b41c52dcd2704",
+      "axiom_audit_count": 1,
+      "axiom_union": "['Quot.sound', 'propext']"
+    }
+  },
+  "scope": "Six source and olean hashes compared to terminal runner receipt; published rename manifest independently matches each source hash. Three new combined ranks replace already qualified legacy p2 ranks, three new signed input blocks; no full assembly or geometry claim."
+}

@@ -93,3 +93,9 @@ The paired namespaced runner now exists: `src/qualify_namespaced_minor.py --lean
 
 
 Terminal follow-up: the modulo-2 renamed pilot (ordinal 7) and modulo-3 standard shard [6,9) passed. The combined namespace now has five concrete signed chunks (140,160 entries) with separate receipts. The standard mod3 runner was exercised successfully in the fleet; standard paired modulo-2 runner integration is still pending.
+
+
+### Paired namespaced modulo-2 shard terminal follow-up
+
+- VM1 paired runner [8,11) terminal `qualified_shard=true`; `qualified_full_input=false` as expected for a proper subset. Rank and exact chunks for ordinals 8,9,10 (row starts 128,144,160) each compile rc0. Source/olean hashes matched terminal receipt and canonical namespace-map hashes; all six have only standard axioms. Readback `c817094a715b4fecb10b48e588d236d4`, receipt hash `9cba73122fdde1f1fcd385e18b9d344b149915d55f5cc25e32ed1f19a31901f1`; compact binding receipt `witnesses/p2-namespaced-paired-8-11.json`.
+- Updated combined-namespace rank **15/220**, distinct isolated rank remains **22/220** (these p2 ordinal ranks were previously qualified in legacy namespace); exact input **8/220**, all compatible, **224,256 signed entries**. Three newly matched pairs. No new general-module declarations counted; inventory remains 31/208. This is the first terminal standard paired shard; full endpoint still outstanding. The synchronous transport timed out but subsequent durable receipt readback proves success; do not rerun this range.
