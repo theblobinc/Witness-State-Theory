@@ -1,0 +1,11 @@
+{
+  "root": "/tmp/wst-hodge-betti-coordinate-cz18zael",
+  "rc": 0,
+  "seconds": 2.951,
+  "source_sha256": "20a7c737d2eee8543601cfdae664be8915d974dcf64a9dc56970f12a88e4a7a3",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "olean_sha256": "82e2e8aa7092a6e00dc8e6228de8d6a18285b50237a2c1aaa23720105713d0c5",
+  "dep_source_sha256": "3789ab7bf1cc15fd366ddc98e3d3470da68b0a37777e0a045e5e7b54220119c4",
+  "dep_olean_sha256": "d7a067ae71517cad83a2fa9ac95e696162f4e3c23000495de554ef4f823a617d",
+  "output": "'WST.Hodge.CoordinateLattice.coordCast_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.rationalize_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.integralHodge_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selected_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selected_qCombination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selectedQ_injective_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selectedZ_injective_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

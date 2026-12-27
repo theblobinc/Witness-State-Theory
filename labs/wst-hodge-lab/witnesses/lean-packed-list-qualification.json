@@ -743,6 +743,444 @@
         "passed": true
       },
       "dependency_source_sha256": {}
+    },
+    "HodgePackedZModBridge.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgePackedZModBridge.lean",
+      "source_sha256": "e319b34859361803f67313622db7273dd4265eade6857eb07c74d907de2aee8e",
+      "olean_sha256": "f2264f3b4bc04acf9230b31fc1ab4cf68117333f4a3446125fde5bd510b4d0b6",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.683,
+      "remote_compile_root": "/tmp/wst-hodge-parallel-det-v1",
+      "source_receipt": "parallel-receipt-zmod.json",
+      "scope": "Generic theorem at explicit premises; does not certify the complete geometric spanning argument.",
+      "stdout": "/tmp/wst-hodge-parallel-det-v1/HodgePackedZModBridge.lean:40:33: warning: This simp argument is unused:\n  ZMod.natCast_zmod_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp [representatives, j.isLt]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/tmp/wst-hodge-parallel-det-v1/HodgePackedZModBridge.lean:66:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'WST.Hodge.PackedZModBridge.cast_dot_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.natural_dot_eq_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.decoded_zero_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.decoded_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.checked_list_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedZModBridge.cast_dot_prefix": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedZModBridge.natural_dot_eq_mulVec": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedZModBridge.decoded_zero_kernel": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedZModBridge.decoded_det_ne_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedZModBridge.checked_list_det_ne_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 5,
+        "printed_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgePackedListKernel.lean": "a98ab4d76622f2f72f917b875607e8d60acec678db2a8dec4406652be433e4f8",
+        "HodgePackedTraceModularSound.lean": "e830470c33c2f9a1958140f8813d5f545de43734af0563bf6ed74e06b86561f1"
+      }
+    },
+    "HodgePackedIntegerEndpoint.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgePackedIntegerEndpoint.lean",
+      "source_sha256": "fa1a89d3900ac33eafa42e329935ce8585a26fbb60a537137103771901f006ac",
+      "olean_sha256": "99b7f350ddf3ae5e115232867d598c7d58301ccf5dd86619fa7959a7c68415a1",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.779,
+      "remote_compile_root": "/tmp/wst-hodge-parallel-det-v2",
+      "source_receipt": "parallel-receipt-integer-bound.json",
+      "scope": "Generic theorem at explicit premises; does not certify the complete geometric spanning argument.",
+      "stdout": "'WST.Hodge.PackedIntegerEndpoint.integer_input_cast_of_remainders' depends on axioms: [propext,  Classical.choice,  Quot.sound]\n'WST.Hodge.PackedIntegerEndpoint.checked_integer_input_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedIntegerEndpoint.close_from_checked_minors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedIntegerEndpoint.integer_det_cast_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedIntegerEndpoint.residue_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedIntegerEndpoint.residue_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedIntegerEndpoint.close_from_casts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedIntegerEndpoint.integer_input_cast_of_remainders": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedIntegerEndpoint.checked_integer_input_cast": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedIntegerEndpoint.close_from_checked_minors": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedIntegerEndpoint.integer_det_cast_ne_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedIntegerEndpoint.residue_two": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedIntegerEndpoint.residue_three": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedIntegerEndpoint.close_from_casts": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 7,
+        "printed_count": 7,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgePackedInputBinding.lean": "3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663",
+        "HodgePackedZModBridge.lean": "e319b34859361803f67313622db7273dd4265eade6857eb07c74d907de2aee8e",
+        "HodgeDeterminantAnnihilator.lean": "3789ab7bf1cc15fd366ddc98e3d3470da68b0a37777e0a045e5e7b54220119c4"
+      }
+    },
+    "HodgePackedBoundRowsEndpoint.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgePackedBoundRowsEndpoint.lean",
+      "source_sha256": "db8f6f47cb80f49cd257dae6b76f6c79d9a83dd02c1d725eeb5bd2de6aed7f31",
+      "olean_sha256": "09e4c50efc418bc76bb3919f91f4390419d3db6bf096ab99f4e37da7dfdb7d7b",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.912,
+      "remote_compile_root": "/tmp/wst-hodge-parallel-det-v2",
+      "source_receipt": "parallel-receipt-integer-bound.json",
+      "scope": "Generic theorem at explicit premises; does not certify the complete geometric spanning argument.",
+      "stdout": "'WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_cast_ne_zero' depends on axioms: [propext,  Classical.choice,  Quot.sound]\n'WST.Hodge.PackedBoundRowsEndpoint.int_mod_ne_zero_of_cast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_mod_ne_zero' depends on axioms: [propext,  Classical.choice,  Quot.sound]\n'WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_mod_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_cast_ne_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedBoundRowsEndpoint.int_mod_ne_zero_of_cast": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_mod_ne_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_mod_two": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.PackedBoundRowsEndpoint.exact_list_det_mod_three": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 5,
+        "printed_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgePackedExactRows.lean": "912713c29a93ccc0515a183d41a7382696c257d4a3a09b63cfa18a7723c24f50",
+        "HodgePackedIntegerEndpoint.lean": "fa1a89d3900ac33eafa42e329935ce8585a26fbb60a537137103771901f006ac"
+      }
+    },
+    "HodgeCoordinateLattice.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeCoordinateLattice.lean",
+      "source_sha256": "20a7c737d2eee8543601cfdae664be8915d974dcf64a9dc56970f12a88e4a7a3",
+      "olean_sha256": "82e2e8aa7092a6e00dc8e6228de8d6a18285b50237a2c1aaa23720105713d0c5",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.951,
+      "remote_compile_root": "/tmp/wst-hodge-betti-coordinate-cz18zael",
+      "source_receipt": "parallel-coordinate-lattice-qualification.json",
+      "scope": "Generic theorem at explicit premises; does not certify the complete geometric spanning argument.",
+      "stdout": "'WST.Hodge.CoordinateLattice.coordCast_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.rationalize_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.integralHodge_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selected_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selected_qCombination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selectedQ_injective_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateLattice.selectedZ_injective_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.CoordinateLattice.coordCast_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateLattice.rationalize_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateLattice.integralHodge_saturated": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateLattice.selected_commutes": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateLattice.selected_qCombination": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateLattice.selectedQ_injective_of_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateLattice.selectedZ_injective_of_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 7,
+        "printed_count": 7,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgeDeterminantAnnihilator.lean": "3789ab7bf1cc15fd366ddc98e3d3470da68b0a37777e0a045e5e7b54220119c4"
+      }
+    },
+    "HodgeCoordinateChowAssembly.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeCoordinateChowAssembly.lean",
+      "source_sha256": "de9d9841fc5a02e7678c8b5328d0e614df7d560fcbb35fb525490109b3bdf7e2",
+      "olean_sha256": "4fee865d056260fef17bc5a12d7701c6ee55c744ed664461087ba92c3376ec81",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 3.16,
+      "remote_compile_root": "/tmp/wst-hodge-betti-coordinate-cz18zael",
+      "source_receipt": "parallel-coordinate-chow-qualification.json",
+      "scope": "Generic theorem at explicit premises; does not certify the complete geometric spanning argument.",
+      "stdout": "'WST.Hodge.CoordinateChowAssembly.divisorRelations_le_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.zCombination_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.selected_zCombination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.coordinateDetAnn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.coordinateChowSurjective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.CoordinateChowAssembly.divisorRelations_le_kernel": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateChowAssembly.zCombination_mem_range": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateChowAssembly.selected_zCombination": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateChowAssembly.coordinateDetAnn": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CoordinateChowAssembly.coordinateChowSurjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 5,
+        "printed_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgeCoordinateLattice.lean": "20a7c737d2eee8543601cfdae664be8915d974dcf64a9dc56970f12a88e4a7a3"
+      }
+    },
+    "HodgeHurwitzDuplication.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeHurwitzDuplication.lean",
+      "source_sha256": "8407a61b05fa3a6423afa5b3be3a6b9e19a307bf93a50932423263472d968114",
+      "olean_sha256": "ecb69476bd0be77aaa4ddb42a682cd2c00ed71d96861493597c7f6a808c2cf52",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.879,
+      "remote_compile_root": "/tmp/wst-hodge-hurwitz-duplication-v2-phk28sl9",
+      "source_receipt": "parallel-hurwitz-duplication.json",
+      "scope": "Generic theorem at explicit premises; does not certify the complete geometric spanning argument.",
+      "stdout": "{\"root\": \"/tmp/wst-hodge-hurwitz-duplication-v2-phk28sl9\", \"rc\": 0, \"seconds\": 2.879, \"source_sha256\": \"8407a61b05fa3a6423afa5b3be3a6b9e19a307bf93a50932423263472d968114\", \"lean_sha256\": \"bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38\", \"olean_sha256\": \"ecb69476bd0be77aaa4ddb42a682cd2c00ed71d96861493597c7f6a808c2cf52\", \"dep_source_sha256\": \"75a6b5a3d5404cc5c7975336629e625df683627e22c78952bf85d0dcef5968de\", \"dep_olean_sha256\": \"4bb4e58fd33d00649c1a17668905467942b837f268d1b8db4b372b616e5939c9\"}\n'WST.Hodge.HurwitzDuplication.term_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.term_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.hurwitz_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.sextic_summable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.sextic_duplication' depends on axioms: [propext, Classical.choice, Quot.sound]\nshard False 9\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.HurwitzDuplication.term_even": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.HurwitzDuplication.term_odd": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.HurwitzDuplication.hurwitz_split": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.HurwitzDuplication.sextic_summable": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.HurwitzDuplication.sextic_duplication": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 5,
+        "printed_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      },
+      "dependency_source_sha256": {
+        "HodgeAnalyticWitnessAlgebra.lean": "75a6b5a3d5404cc5c7975336629e625df683627e22c78952bf85d0dcef5968de"
+      }
+    },
+    "HodgeFourierGeometricLift.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeFourierGeometricLift.lean",
+      "source_sha256": "7ba7e8a8a99283b1097e2b2a1e9b0ce3fed77a4f0d7764320557198535f8728c",
+      "olean_sha256": "2f06fe7dc6116d4a7be1cb9b83b5b4b73490e5ca6241d5ce533f57664b56f855",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.058,
+      "remote_compile_root": "/tmp/wst-hodge-fourier-geolift-parallel-v4-vsgtql87",
+      "source_receipt": "/tmp/wst-hodge-fourier-geolift-parallel-v4-vsgtql87/receipt.json",
+      "receipt_read_execution_id": "8ef54459217045b59a36f2ebef897ae7",
+      "scope": "Generic integral Fourier lifting at explicit cycle/period premises.",
+      "stdout": "'WST.Hodge.FourierGeometricLift.retract_mul_int' depends on axioms: [propext]\n'WST.Hodge.FourierGeometricLift.representative_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierGeometricLift.integral_profile_lift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierGeometricLift.corrected_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierGeometricLift.primitive_kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.FourierGeometricLift.retract_mul_int": [
+            "propext"
+          ],
+          "WST.Hodge.FourierGeometricLift.representative_profile": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FourierGeometricLift.integral_profile_lift": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FourierGeometricLift.corrected_cycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FourierGeometricLift.primitive_kernel_integral": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 5,
+        "printed_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      }
+    },
+    "HodgeFourierPairCoordinates.lean": {
+      "schema": "wst-hodge-lean-qualification/v1",
+      "source": "HodgeFourierPairCoordinates.lean",
+      "source_sha256": "afa534091ec8987fc0436e10a09a83be5ebd14ae72649d49ea44d1f968863234",
+      "olean_sha256": "e2a3f4b459d67fd5dce244577981e21214979ab95f322dfe1b5703bb07235c67",
+      "host": "vm1",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lean_executable_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "returncode": 0,
+      "qualified": true,
+      "seconds": 2.067,
+      "remote_compile_root": "/tmp/wst-hodge-fourier-paircoord-parallel-v4-umn0lqvz",
+      "source_receipt": "/tmp/wst-hodge-fourier-paircoord-parallel-v4-umn0lqvz/receipt.json",
+      "receipt_read_execution_id": "8ef54459217045b59a36f2ebef897ae7",
+      "scope": "Generic integral Fourier lifting at explicit cycle/period premises.",
+      "stdout": "'WST.Hodge.FourierPairCoordinates.pair_const_mul' depends on axioms: [propext]\n'WST.Hodge.FourierPairCoordinates.lift_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierPairCoordinates.lift_from_pair_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "axiom_audit": {
+        "axioms": {
+          "WST.Hodge.FourierPairCoordinates.pair_const_mul": [
+            "propext"
+          ],
+          "WST.Hodge.FourierPairCoordinates.lift_eval": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.FourierPairCoordinates.lift_from_pair_coordinates": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "expected_count": 3,
+        "printed_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "passed": true
+      }
     }
   },
   "schema": "wst-hodge-lean-obligation-suite/v1",

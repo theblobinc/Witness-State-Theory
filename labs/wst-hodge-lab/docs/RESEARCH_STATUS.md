@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |---|---:|
-| Recent qualified Lean modules | 31 |
-| Recent audited declarations | 208 |
+| Recent qualified Lean modules | 39 |
+| Recent audited declarations | 250 |
 | Axiom-free declarations | 30 |
-| Standard-axiom-only declarations | 178 |
+| Standard-axiom-only declarations | 220 |
 | Unexpected axioms / sorryAx / native_decide in this recent inventory | 0 |
 | Distinct isolated rank chunks | 22 / 220 |
 | Combined namespace rank chunks | 15 / 220 |
@@ -24,12 +24,12 @@ See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired s
 |---|---|
 | Fermat sextic classical integral spanning | Conditional proof candidates; no general Hodge claim |
 | Exact computational lattice and cycle certificates | Replayed; kernel assembly incomplete |
-| Determinant-annihilator and subgroup closure | Kernel-qualified at explicit premises |
-| Integral Betti / residue comparison | Partial; genuine geometric identification outstanding |
-| Projective scheme gluing, Chow cycle-class map | Partial / conditional |
+| Determinant-annihilator and subgroup closure | Kernel-qualified at explicit premises, including checked rows to integer remainder |
+| Integral Betti / residue comparison | Saturated coordinate model and conditional injectivity qualified; genuine geometric identification outstanding |
+| Projective scheme gluing, Chow cycle-class map | Classical bundle plan; free cycle group and quotient assembly qualified conditionally |
 | Full geometric Lean theorem | Outstanding |
-| Analytic QCR and Hurwitz lane | 20 rational cells, 104 Taylor holdouts, 7 regression tests; finite reindexing qualified |
-| Infinite analytic convergence & special-function bridge | In progress |
+| Analytic QCR and Hurwitz lane | 20 rational cells, 104 Taylor holdouts, 7 regression tests; finite reindexing and infinite-series duplication qualified |
+| Infinite analytic convergence & special-function bridge | Discrete enclosure proof; full Lean limit and polygamma bridge open |
 
 ## Read the history
 
@@ -41,10 +41,14 @@ See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired s
 
 - Complete disjoint rank/input shards and source-bound combined assembly.
 - Connect the actual signed evaluations and cycle-class map to the formal determinant hypotheses.
-- Qualify the exact convergent Hurwitz split; retain analytic work separate from geometry.
+- Formalize discrete Hurwitz enclosure coefficient identities and limiting step; retain analytic work separate from geometry.
 - Preserve Muse's historical append rather than overwrite it during concurrent GitHub publication.
 
 
 ## New terminal observations (pending content binding)
 
-The corrected cycle-entry draft compiled rc0 with five standard-only theorem audits, and the next VM1 paired p2 [11,14) shard reports qualified_shard=true. The separate source/olean hash readback is pending; counters above are deliberately unchanged. The full Hurwitz series draft is not yet qualified. See the latest append in STATE for receipt paths.
+The corrected cycle-entry draft compiled rc0 with five standard-only theorem audits, and the next VM1 paired p2 [11,14) shard reports qualified_shard=true. The separate source/olean hash readback is pending; counters above are deliberately unchanged. The Hurwitz duplication is now qualified separately; see below. See the latest append in STATE for receipt paths.
+
+## Parallel proof advances
+
+[Packed determinant endpoint](PACKED_BOUND_ROWS_ENDPOINT.md), [coordinate Betti/Chow](COORDINATE_BETTI_BRIDGE.md), [integral Fourier lift](FOURIER_GEOMETRIC_LIFT.md), [projective gluing plan](PROJECTIVE_BUNDLE_GLUE_PLAN.md), [Hurwitz enclosure](HURWITZ_TELESCOPING.md). Eight additional modules and 42 standard-only declarations qualified. The generic modular-to-integer determinant bridge is no longer open; literal assembly and geometric entry binding still are. The VM1 paired p2 [14,20) range is reserved and dispatched; no additional chunks counted without readback.

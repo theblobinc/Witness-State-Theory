@@ -1,0 +1,8 @@
+{
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "rc": 0,
+  "seconds": 2.683,
+  "source_sha256": "e319b34859361803f67313622db7273dd4265eade6857eb07c74d907de2aee8e",
+  "olean_sha256": "f2264f3b4bc04acf9230b31fc1ab4cf68117333f4a3446125fde5bd510b4d0b6",
+  "output": "/tmp/wst-hodge-parallel-det-v1/HodgePackedZModBridge.lean:40:33: warning: This simp argument is unused:\n  ZMod.natCast_zmod_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp [representatives, j.isLt]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/tmp/wst-hodge-parallel-det-v1/HodgePackedZModBridge.lean:66:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'WST.Hodge.PackedZModBridge.cast_dot_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.natural_dot_eq_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.decoded_zero_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.decoded_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.PackedZModBridge.checked_list_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

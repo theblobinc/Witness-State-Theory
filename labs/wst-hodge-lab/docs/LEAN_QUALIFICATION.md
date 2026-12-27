@@ -311,3 +311,18 @@ VM1 terminal PASS for the determinant-annihilator module (10 declarations; 2.289
 ### Paired namespaced modulo-2 shard terminal qualification
 
 The standard paired runner qualified rank and exact chunks for modulo-2 ordinals 8–10, in the combined namespace. All six exact source and `.olean` hashes match the namespace map and terminal receipt; audits contain standard axioms only. See [paired shard receipt](../witnesses/p2-namespaced-paired-8-11.json) and `bd7ce71c`. Distinct isolated rank coverage remains **22/220** (no double-counting renamed legacy ranks); combined-namespace rank coverage is **15/220**, and compatible signed-input coverage now **8/220 (224,256 literal entries)**. The shard does not qualify the full input endpoint. Generic inventory remains 31 modules / 208 audited declarations. Full concrete assembly, geometric binding and the full theorem remain outstanding.
+
+## Parallel campaign: eight source-bound VM1 modules
+
+| Module | Audited declarations | Scope |
+|---|---:|---|
+| HodgePackedZModBridge | 5 | Checked finite-field matrix nonvanishing |
+| HodgePackedIntegerEndpoint | 7 | Integer determinant remainder/conditional closure |
+| HodgePackedBoundRowsEndpoint | 5 | Exact signed row binding to modular determinant |
+| HodgeCoordinateLattice | 7 | Saturated coordinate lattice and conditional evaluation injectivity |
+| HodgeCoordinateChowAssembly | 5 | Free cycle group, generated relations and conditional closure |
+| HodgeFourierGeometricLift | 5 | Integral additive retraction and plane correction |
+| HodgeFourierPairCoordinates | 3 | Concrete coefficient pair arithmetic lift |
+| HodgeHurwitzDuplication | 5 | Infinite-series duplication |
+
+All exited rc0 with exact source hashes and no nonstandard axioms. Raw receipts under witnesses/parallel-*.json. Current inventory 39 modules / 250 declarations, 30 axiom-free + 220 standard-only; inventory test passed. HodgeSexticBoundMinorEndpoint, HodgeAffineOverlapOpens and HodgeHurwitzTelescopingAlgebra remain drafts. Missing OpenImmersion/Positivity cache artifacts have not been counted as successful compilation. The generic theorem statements are conditional, not a kernel-checked geometric spanning result.

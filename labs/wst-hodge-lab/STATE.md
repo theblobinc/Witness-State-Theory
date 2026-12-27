@@ -1608,3 +1608,18 @@ Submitted the first namespaced modulo-2 pilot (ordinal 7), using the already che
 - Disk: math_bytes 52,625,300,871 - over 50 GB alert, under 100 GB cap.
 - Check: results/claude-mini-1453.json + results/claude-scalars-1453.json. Receipt: results/claude-run-1453.json.
 - Verdict: PLATEAU (no obligation discharged by this run, no shrinkage; corpus/geometry/fleet state unchanged).
+
+
+## Parallel research campaign — 2026-12-27 (Part 67 follow-up)
+
+Eight independently compiled VM1 Lean modules, 42 audited declarations, source-bound rc0 receipts. Updated recent qualification inventory: **39 modules / 250 declarations = 30 axiom-free + 220 standard-only**, no unexpected axioms. Historical RankData remains separately disclosed.
+
+- Packed determinant stream: HodgePackedZModBridge (5), HodgePackedIntegerEndpoint (7), HodgePackedBoundRowsEndpoint (5). Generic checked-row → finite-field injectivity → determinant nonvanishing → signed integer determinant remainder chain is kernel-qualified. Exact literal assemblies for both primes remain needed; the sextic endpoint draft is not counted.
+- Betti/Chow stream: HodgeCoordinateLattice (7), HodgeCoordinateChowAssembly (5). Integral Hodge coordinates are the saturated preimage of a rational subspace. Canonical evaluations have joint kernel zero given a nonzero selected minor and rational dimension upper bound. Free abelian cycle group, generated divisor-relation subgroup, quotient map and conditional surjectivity constructed. Actual geometric cycle generators, principal-divisor relation proofs, fundamental classes, Hodge-type identification and geometric signed entries remain open.
+- Fourier/descent stream: HodgeFourierGeometricLift (5), HodgeFourierPairCoordinates (3). Additive constant-coordinate retraction gives integral signed cycle combinations without trace division; degree-one plane gives integral correction. Actual period action and cycle/cohomology binding remain to be proved. Global rank-two projective-bundle transitions and purity/generic multiplicity plan documented; HodgeAffineOverlapOpens remains unqualified (missing Mathlib OpenImmersion artifact).
+- Analytic stream: HodgeHurwitzDuplication (5), exact infinite-series duplication for positive real argument and integer order >1. New discrete Hurwitz enclosure proof via cleared-denominator nonnegative binomial coefficients; 100 exact polynomial coefficient tests and 80 rational point checks passed. HodgeHurwitzTelescopingAlgebra remains a draft (missing Mathlib Positivity artifact); full coefficient/limit and polygamma-identification proof remains open.
+- Distributed certificate stream: VM1 paired p2 [14,20) reserved/dispatched in coordination with Muse. [11,14) and cycle-entry bridge readback delegated to Muse; no duplicate dispatch. Until source/olean hash readbacks complete, verified counters stay 22 distinct rank, 15 combined rank, 8 signed input / 220 each, 224,256 entries. No premature qualification.
+- Inventory regenerated from receipts and source hashes; exact inventory regression passed. Sources, compact receipts and docs only; no large matrices, .env files, venvs or corpus data.
+- Most consequential remaining research: actual geometric Betti/residue comparison, genuine Chow cycle-class construction and naturality, geometric binding of signed matrix entries and Fourier translates, scheme-level projective gluing/purity; concrete full certificate assembly and final geometric theorem are not discharged. General Hodge conjecture remains open.
+
+References: docs/PACKED_BOUND_ROWS_ENDPOINT.md, COORDINATE_BETTI_BRIDGE.md, FOURIER_GEOMETRIC_LIFT.md, PROJECTIVE_BUNDLE_GLUE_PLAN.md, HURWITZ_TELESCOPING.md; raw `witnesses/parallel-*.json` receipts and updated qualification inventory.

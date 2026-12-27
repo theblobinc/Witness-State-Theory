@@ -1,0 +1,11 @@
+{
+  "root": "/tmp/wst-hodge-betti-coordinate-cz18zael",
+  "rc": 0,
+  "seconds": 3.16,
+  "source_sha256": "de9d9841fc5a02e7678c8b5328d0e614df7d560fcbb35fb525490109b3bdf7e2",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "olean_sha256": "4fee865d056260fef17bc5a12d7701c6ee55c744ed664461087ba92c3376ec81",
+  "dep_source_sha256": "20a7c737d2eee8543601cfdae664be8915d974dcf64a9dc56970f12a88e4a7a3",
+  "dep_olean_sha256": "82e2e8aa7092a6e00dc8e6228de8d6a18285b50237a2c1aaa23720105713d0c5",
+  "output": "'WST.Hodge.CoordinateChowAssembly.divisorRelations_le_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.zCombination_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.selected_zCombination' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.coordinateDetAnn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.CoordinateChowAssembly.coordinateChowSurjective' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

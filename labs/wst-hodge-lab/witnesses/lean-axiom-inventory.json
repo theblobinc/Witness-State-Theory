@@ -4,10 +4,10 @@
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 178
+    "standard_only": 220
   },
-  "declaration_count": 208,
-  "module_count": 31,
+  "declaration_count": 250,
+  "module_count": 39,
   "modules": {
     "HodgeAnalyticWitnessAlgebra.lean": {
       "counts": {
@@ -53,6 +53,18 @@
       },
       "source_sha256": "db30c43c88cafa6871cf2ab42cfe13ed4208e65dd6b28c311bca77ec524bc307"
     },
+    "HodgeCoordinateChowAssembly.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "de9d9841fc5a02e7678c8b5328d0e614df7d560fcbb35fb525490109b3bdf7e2"
+    },
+    "HodgeCoordinateLattice.lean": {
+      "counts": {
+        "standard_only": 7
+      },
+      "source_sha256": "20a7c737d2eee8543601cfdae664be8915d974dcf64a9dc56970f12a88e4a7a3"
+    },
     "HodgeDeterminantAnnihilator.lean": {
       "counts": {
         "standard_only": 10
@@ -72,6 +84,24 @@
         "standard_only": 35
       },
       "source_sha256": "59594e5dc3932851e5ad85e9ebe62dd4b5388809ade4b3a4edf41a0a8e91fa76"
+    },
+    "HodgeFourierGeometricLift.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "7ba7e8a8a99283b1097e2b2a1e9b0ce3fed77a4f0d7764320557198535f8728c"
+    },
+    "HodgeFourierPairCoordinates.lean": {
+      "counts": {
+        "standard_only": 3
+      },
+      "source_sha256": "afa534091ec8987fc0436e10a09a83be5ebd14ae72649d49ea44d1f968863234"
+    },
+    "HodgeHurwitzDuplication.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "8407a61b05fa3a6423afa5b3be3a6b9e19a307bf93a50932423263472d968114"
     },
     "HodgeLineComponentData.lean": {
       "counts": {
@@ -106,6 +136,12 @@
       },
       "source_sha256": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a"
     },
+    "HodgePackedBoundRowsEndpoint.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "db8f6f47cb80f49cd257dae6b76f6c79d9a83dd02c1d725eeb5bd2de6aed7f31"
+    },
     "HodgePackedExactRows.lean": {
       "counts": {
         "standard_only": 4
@@ -117,6 +153,12 @@
         "standard_only": 5
       },
       "source_sha256": "3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663"
+    },
+    "HodgePackedIntegerEndpoint.lean": {
+      "counts": {
+        "standard_only": 7
+      },
+      "source_sha256": "fa1a89d3900ac33eafa42e329935ce8585a26fbb60a537137103771901f006ac"
     },
     "HodgePackedListAssembly.lean": {
       "counts": {
@@ -166,6 +208,12 @@
       },
       "source_sha256": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9"
     },
+    "HodgePackedZModBridge.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "e319b34859361803f67313622db7273dd4265eade6857eb07c74d907de2aee8e"
+    },
     "HodgePrimeAnnihilatorArithmetic.lean": {
       "counts": {
         "standard_only": 4
@@ -207,7 +255,7 @@
     "lean-cone-geometry-receipt.json": "b7d3267df1625cde410e8112ac73336bcc79c41a1d9e75dd0fad9d2f524bc8fa",
     "lean-divisor-data-receipt.json": "4eef0ec911a5eea4d49fd864d4d9ae8190382f088deeed348769a918516a3e35",
     "lean-obligation-suite-receipt.json": "dc9061a2a5d91b880f6fbb792b66558d1afd147d15410d4af4031c07e03440e5",
-    "lean-packed-list-qualification.json": "6928f54ade56f5de7d568b79883d3f71bbbdb6c3a1e1cbac6c140a82d2715240"
+    "lean-packed-list-qualification.json": "865876b00b8ccfe04a07bb9ed346838d6da98041ca05215ba61d10412b7ac28d"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",
   "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."

@@ -110,3 +110,7 @@ The analytic finite reindexing and duplication algebra module also passed (3 dec
 
 
 **Current status and history:** See [RESEARCH_STATUS.md](docs/RESEARCH_STATUS.md) for the compact current evidence snapshot; [STATE.md](STATE.md) remains the full historical archive. See [CYCLE_ENTRY_BRIDGE.md](docs/CYCLE_ENTRY_BRIDGE.md) for the conditional entrywise bridge to the determinant endpoint.
+
+### Parallel formalization advance (2026-12-27)
+
+The recent audited inventory is now 39 qualified modules / 250 declarations (30 axiom-free, 220 standard-only). Generic packed-to-integer determinant bridge, coordinate lattice and conditional Chow quotient, integral Fourier lift and convergent Hurwitz duplication are qualified. The actual geometric instantiation and full concrete certificate assembly remain open. See [research status](docs/RESEARCH_STATUS.md) and the latest STATE append.

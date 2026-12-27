@@ -60,3 +60,7 @@ The general packed ordered-list-to-natural-kernel proof is now qualified (25 mod
 
 
 **Entrywise interface draft.** [CYCLE_ENTRY_BRIDGE.md](CYCLE_ENTRY_BRIDGE.md) specifies how actual named cycle representatives and per-entry cohomological evaluation equalities construct the combination map, evaluation map and transpose matrix equality. The corrected Lean draft is not yet qualified. It eliminates abstract map-construction premises, not actual geometric map or signed pairing obligations.
+
+## Parallel campaign update (2026-12-27)
+
+The generic ZMod determinant bridge, exact signed integer remainder endpoint, saturated coordinate Hodge lattice, conditional evaluation injectivity, generated cycle/divisor quotient and integral Fourier lift are now kernel-qualified. See [packed rows](PACKED_BOUND_ROWS_ENDPOINT.md), [coordinate bridge](COORDINATE_BETTI_BRIDGE.md), [Fourier lift](FOURIER_GEOMETRIC_LIFT.md), and [global projective bundle plan](PROJECTIVE_BUNDLE_GLUE_PLAN.md). These supersede the generic-algebra gaps above, not the geometric premises. Actual Betti/residue comparison, signed entry identification, cycle class/naturality, global Lean gluing and purity and concrete full rank assemblies remain open. Updated inventory 39/250 (30 axiom-free, 220 standard-only). No general Hodge claim.

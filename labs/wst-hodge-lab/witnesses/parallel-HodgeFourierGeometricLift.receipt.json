@@ -1,0 +1,10 @@
+{
+  "root": "/tmp/wst-hodge-fourier-geolift-parallel-v4-vsgtql87",
+  "rc": 0,
+  "seconds": 2.058,
+  "source_sha256": "7ba7e8a8a99283b1097e2b2a1e9b0ce3fed77a4f0d7764320557198535f8728c",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "olean_sha256": "2f06fe7dc6116d4a7be1cb9b83b5b4b73490e5ca6241d5ce533f57664b56f855",
+  "output": "'WST.Hodge.FourierGeometricLift.retract_mul_int' depends on axioms: [propext]\n'WST.Hodge.FourierGeometricLift.representative_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierGeometricLift.integral_profile_lift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierGeometricLift.corrected_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierGeometricLift.primitive_kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "readback_execution_id": "8ef54459217045b59a36f2ebef897ae7"
+}

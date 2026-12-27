@@ -1,0 +1,10 @@
+{
+  "root": "/tmp/wst-hodge-fourier-paircoord-parallel-v4-umn0lqvz",
+  "rc": 0,
+  "seconds": 2.067,
+  "source_sha256": "afa534091ec8987fc0436e10a09a83be5ebd14ae72649d49ea44d1f968863234",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "olean_sha256": "e2a3f4b459d67fd5dce244577981e21214979ab95f322dfe1b5703bb07235c67",
+  "output": "'WST.Hodge.FourierPairCoordinates.pair_const_mul' depends on axioms: [propext]\n'WST.Hodge.FourierPairCoordinates.lift_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.FourierPairCoordinates.lift_from_pair_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "readback_execution_id": "8ef54459217045b59a36f2ebef897ae7"
+}

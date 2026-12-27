@@ -1,0 +1,11 @@
+{
+  "root": "/tmp/wst-hodge-hurwitz-duplication-v2-phk28sl9",
+  "rc": 0,
+  "seconds": 2.879,
+  "source_sha256": "8407a61b05fa3a6423afa5b3be3a6b9e19a307bf93a50932423263472d968114",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "olean_sha256": "ecb69476bd0be77aaa4ddb42a682cd2c00ed71d96861493597c7f6a808c2cf52",
+  "dep_source_sha256": "75a6b5a3d5404cc5c7975336629e625df683627e22c78952bf85d0dcef5968de",
+  "dep_olean_sha256": "4bb4e58fd33d00649c1a17668905467942b837f268d1b8db4b372b616e5939c9",
+  "output": "'WST.Hodge.HurwitzDuplication.term_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.term_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.hurwitz_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.sextic_summable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.HurwitzDuplication.sextic_duplication' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
