@@ -94,3 +94,6 @@ The [source-bound list qualification receipt](witnesses/lean-packed-list-qualifi
 
 
 **Combined-prime integration.** Both isolated signed-input pilots now qualify (56,064 entries). A reversible modulo-2 namespace map permits a future simultaneous two-prime Lean import; renamed sources require their own qualification receipts. The combined literal arithmetic endpoint and exact-residue kernel are drafts.
+
+
+**Namespaced qualification lane.** The first renamed modulo-2 rank chunk qualifies, and four additional modulo-3 rank chunks qualify (22/220 isolated ranks; 12/220 in the target combined namespace). The paired bounded runner and assembly integrity tests are published. Both signed matrices regenerated from descriptors and their manifests matched.
