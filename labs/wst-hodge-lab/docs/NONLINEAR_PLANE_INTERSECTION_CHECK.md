@@ -38,7 +38,26 @@ Production-4 run: exit 0, 4.401 seconds.
 
 Consequently the Aoki–Shioda seed and all diagonal/permutation translates have zero *primitive* pairing with every linear plane, since $\deg Z/6=1$. This is a direct geometric verification of the corresponding reference-plane entries, including cases where the naive scheme-theoretic intersection is not proper.
 
-## 4. Next nonlinear families
+## 4. All three degree-six nonlinear seeds
+
+A second [independent checker](../src/degree6_nonlinear_plane_intersections.py) constructs weighted-linear and cubic-triple-linear factor identities explicitly, then applies precisely the same homogeneous length and six-phase completion algorithm. The right linear coordinate pair is $(4,5)$ for weighted-linear and $(3,4)$ for cubic-triple-linear. The residue determinant comparison is separate from the geometric computation. Production-4 returned exit 0 in 7.945 seconds for both families.
+
+| Family | Proper | Six-phase completion | Matched | Unresolved |
+|---|---:|---:|---:|---:|
+| Aoki–Shioda | 3,132 | 108 | 3,240 | 0 |
+| Weighted-linear | 3,132 | 108 | 3,240 | 0 |
+| Cubic-triple-linear | 3,132 | 108 | 3,240 | 0 |
+| **Total** | **9,396** | **324** | **9,720** | **0** |
+
+| Family / pairing | −4 | 0 | 1 | 2 | 6 |
+|---|---:|---:|---:|---:|---:|
+| Aoki–Shioda | 0 | 0 | 3240 | 0 | 0 |
+| Weighted-linear | 12 | 348 | 2520 | 348 | 12 |
+| Cubic-triple-linear | 36 | 1044 | 1080 | 1044 | 36 |
+
+Negative pairings arise in the excess cases resolved by cycle identities, not negative scheme lengths. These checks now cover all reference-plane pairings for the three degree-six nonlinear seed orbits by covariance; other nonlinear seeds and the explicit signed cone combination still need independent plane-column checks.
+
+## 5. Next nonlinear families
 
 For types with two quadratics and a cubic, restrict to the plane and work in its ternary homogeneous coordinate ring. If the two quadratic restrictions are coprime, their intersection is a finite degree-four complete intersection; the degree-five quotient by the additional cubic computes the zero-dimensional intersection length. Otherwise, if a linear combination of the quadratics is coprime to the cubic, use that degree-six complete intersection and quotient by the other quadratic. Degree five again suffices by the complete-intersection Hilbert function. In the absence of a coprime pair, retain the excess case and use six-phase identities if sufficient. This is a proposed extension, not a replay result.
 
