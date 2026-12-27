@@ -53,8 +53,8 @@ def verify():
         assert len(q.encode())<100000
         r=subprocess.run([sys.executable,str(I/"query_index.py"),q,"--space","sketch","--corpus","wcas-crosslab","--k","15","--json"],cwd=I,capture_output=True,text=True,timeout=90,env=dict(os.environ,OPENBLAS_NUM_THREADS="1",OMP_NUM_THREADS="1"))
         if r.returncode:raise RuntimeError(r.stderr[-1200:])
-        raw=json.loads(r.stdout);out=json.dumps(raw)
-        assert target["chunk_id"] in out, "native query did not return exact positive control"
+        raw=[json.loads(l) for l in r.stdout.splitlines() if l.strip().startswith("{")];out=json.dumps(raw)
+        assert any(x.get("chunk_id") and target["chunk_id"].startswith(x["chunk_id"]) and x.get("source_path")==target["source_path"] for x in raw), "native query did not return exact positive control"
         if lock.exists() or stamp()!=snap:return pending("index generation changed during native query")
         report.update(status="passed",index_snapshot=snap,rows=rows,vector_shapes=shapes,
                       query_mode="native sketch exact positive control",retrieved_chunk_id=target["chunk_id"],

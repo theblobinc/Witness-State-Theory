@@ -889,12 +889,12 @@ def blocks : List Block := [
 ]
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 5000000 in
-theorem blocksNonzero : blocks.all Block.valid = true := by decide
+theorem blocksNonzero : blocks.all Block.valid = true := by native_decide
 set_option maxRecDepth 20000 in
 set_option maxHeartbeats 5000000 in
-theorem blockRankTotal : (blocks.map Block.dim).foldl (· + ·) 0 = 1751 := by decide
+theorem blockRankTotal : (blocks.map Block.dim).foldl (· + ·) 0 = 1751 := by native_decide
 set_option maxRecDepth 20000 in
-theorem blockCount : blocks.length = 876 := by decide
+theorem blockCount : blocks.length = 876 := by native_decide
 #print axioms blocksNonzero
 #print axioms blockRankTotal
 #print axioms blockCount

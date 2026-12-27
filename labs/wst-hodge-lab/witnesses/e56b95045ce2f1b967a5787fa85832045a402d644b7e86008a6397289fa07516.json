@@ -1,0 +1,79 @@
+{
+  "claim_id": "e56b95045ce2f1b967a5787fa85832045a402d644b7e86008a6397289fa07516",
+  "evidence_kind": "finite_exact_replay",
+  "geometric_bridge_verified": false,
+  "kernel_verified": false,
+  "lab": "wst-hodge-lab",
+  "lane": "sextic-census",
+  "production_authority": false,
+  "replay": "fresh deterministic recomputation; not independent formal proof",
+  "result": {
+    "counts": {
+      "fully_paired": 1001,
+      "partially_paired": 720,
+      "unpaired": 30
+    },
+    "degree": 6,
+    "hodge_count": 1751,
+    "non_full_orbits": [
+      {
+        "ordered_count": 360,
+        "pair": true,
+        "representative": [
+          1,
+          1,
+          3,
+          4,
+          4,
+          5
+        ],
+        "zero_sum_triple": true
+      },
+      {
+        "ordered_count": 30,
+        "pair": false,
+        "representative": [
+          1,
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        "zero_sum_triple": true
+      },
+      {
+        "ordered_count": 240,
+        "pair": true,
+        "representative": [
+          1,
+          2,
+          3,
+          4,
+          4,
+          4
+        ],
+        "zero_sum_triple": true
+      },
+      {
+        "ordered_count": 120,
+        "pair": true,
+        "representative": [
+          1,
+          3,
+          3,
+          3,
+          4,
+          4
+        ],
+        "zero_sum_triple": false
+      }
+    ],
+    "ordered_candidates": 15625
+  },
+  "result_sha256": "7ef1bd183e8c241d1461d4c643f02daca087218ea38a612cf76ddebcd9708ef4",
+  "schema": "wst-hodge-evidence/v1",
+  "source_sha256": "a3b8598ad0be07ccad50374df4c2766a0ef6d0e3b553b43d8457a4280b787278",
+  "status": "passed",
+  "verified_at": "2026-12-27T11:29:22.941697+00:00"
+}
