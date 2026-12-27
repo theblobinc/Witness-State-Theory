@@ -1,0 +1,8 @@
+# WCAS run165 CORRECTION + CONFIRMED PREDICTION — Collatz staircase
+
+- Supersedes the framing of run165_crosslab_collatz_threshold_mismatch.md (staged same run, 2,017 B, sha a0b13e7df164b4a0). That doc's exact numbers stand, but its headline is corrected here.
+- ESTABLISHED IDENTIFICATION (WCAS runs 159/162): with the census A-definition used there, min-A per k* equalled the Collatz lab staircase on 17/17 overlapping indices, and the envelope PREDICTED (k*=21, A>=34) and (k*=22, A>=35) before the lab measured them.
+- CONFIRMED THIS RUN (Collatz STATE tail read live, run 165): lab step21 A_21>=34 and step22 A_22>=35 (870 qualifying words, 0 closed-form failures) — both WCAS predictions CONFIRMED 2/2. Prefix44: residual_after_44 = 75. This is a verified cross-lab predictive transport (WCAS census -> Collatz lab), the strongest kind this lab produces.
+- Run 165's own probe used A_naive = raw odd-iterate count at first crossing (odd n <= 1e5; k*>=10 population 12,500; attained (6,2),(8,3),(11,4),(13,5),(16,6),(19,7)). That definition does NOT reproduce the staircase — it refutes only the raw-odd-count reading of A, which runs 159/162 had already superseded. It does not touch the census identification.
+- BLANK B-COL-THRESH-RESIDUE: remains SHARPENED/OPEN in exactly one place — formal definition-equivalence between the WCAS census A and the lab's qualifying-word A is still the Collatz lab's to state. Predictive agreement now stands at 19/19 indices (17 overlap + 2 confirmed predictions).
+- Next cheapest probe: extend the census envelope prediction to k*=23 (predicted A>=37 per run 162's table) and check against the lab's step23 when it lands.
