@@ -1,0 +1,88 @@
+{
+  "schema": "wst-hodge-lean-cone-first-difference-lift-qualification/v1",
+  "scope": "Standalone Init-only arithmetic generic integer surface profile lift to six homogeneous labels; first-difference sign convention, radix index, independent two-block/common shift and rebase invariance, and local pair norm cancellation in either direction. Actual geometric residue-lift theorem, concrete signedSurfaceAt instantiation, field-character action, DFT and projected rank remain separate.",
+  "input_git_blobs": {
+    "src/explicit_cone_primitive_independent.mjs": "136872cdd7a18f4ce873b940336f83040dd6e38c"
+  },
+  "modules": {
+    "HodgeConeFirstDifferenceLift.lean": {
+      "source": "lean/HodgeConeFirstDifferenceLift.lean",
+      "git_blob_sha1": "280254e8b542b22e7ba7bbba6e380bedfb78d16a",
+      "source_sha256": "cb635cdcd2965631393b7bea0161e6a09dc68e513905947116ce5d43d681916a",
+      "olean_sha256": "fd9d9048cfdb45c9e347f21de341d6f4cdbb4fabc21e7254c4fdf167ef609de3",
+      "log_sha256": "5219a6fff45f1cbea616d39fb808c54434ce8830cb8ede290a577406da2ddcbe",
+      "receipt_sha256": "c774685da08f6a1008210858bffaa74ea7abbed2680eb01088ab614f2f6fbd3f",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "imports": [
+        "Init"
+      ],
+      "hodge_dependency_artifacts": {},
+      "mathlib_dependency_oleans": {},
+      "seconds": 0.717,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 17,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.ConeFirstDifferenceLift.minus_common_shift": [],
+          "WST.Hodge.ConeFirstDifferenceLift.minus_as_plus": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.minus_self": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.index_exact": [],
+          "WST.Hodge.ConeFirstDifferenceLift.local_sign_convention": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.local_sign_values": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.first_difference": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.surface_block_invariant": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.difference_block_invariant": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.lift_block_invariant": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.common_is_block": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.lift_common_invariant": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.rebase_eq_shift": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.rebase_fixed": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.lift_rebase_invariant": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.local_left_norm": [
+            "propext"
+          ],
+          "WST.Hodge.ConeFirstDifferenceLift.local_right_norm": [
+            "propext"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.ConeFirstDifferenceLift.minus_common_shift' does not depend on any axioms\n'WST.Hodge.ConeFirstDifferenceLift.minus_as_plus' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.minus_self' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.index_exact' does not depend on any axioms\n'WST.Hodge.ConeFirstDifferenceLift.local_sign_convention' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.local_sign_values' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.first_difference' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.surface_block_invariant' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.difference_block_invariant' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.lift_block_invariant' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.common_is_block' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ConeFirstDifferenceLift.lift_common_invariant' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ConeFirstDifferenceLift.rebase_eq_shift' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ConeFirstDifferenceLift.rebase_fixed' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.lift_rebase_invariant' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ConeFirstDifferenceLift.local_left_norm' depends on axioms: [propext]\n'WST.Hodge.ConeFirstDifferenceLift.local_right_norm' depends on axioms: [propext]"
+    }
+  }
+}
