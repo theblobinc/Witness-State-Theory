@@ -1,0 +1,79 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportMayerVietoris",
+  "source_path": "lean/HodgeSupportMayerVietoris.lean",
+  "source_commit": "8bfc7400a1136f1b338f761c7b8d0bdad45ab7d6",
+  "source_blob": "79b5785f5b82c42e3327258034565cc509f6937d",
+  "source_sha256": "e7ac962cf1e54a33530b8d03513ad93ffcd3f52de9cf77c39c44f23c332caa7e",
+  "kernel_exit_code": 0,
+  "olean_sha256": "aedfaadf21aeaf6486922247a90799749990bc4c845367e9aba81cde0d32cb83",
+  "compile_log_sha256": "82af3f0cdcfb6d874b28975b2ce371f5c3efbf256abf9f9aba2651916be3f89a",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeOpenFamilyRelativeComparison": "23072cd6a3fd292c199c751c49d6f2aa1b2a31e93bf87c7334c79861f1dd1519",
+    "HodgeSmallCoverIntersection": "1ede3ee28dea3390f18fa14d59f2ee20ed1ab0ba69901311d6ea9f31d5bc1bd0"
+  },
+  "audits": {
+    "WST.Hodge.SupportMayerVietoris.denominator_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.middle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.left_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.right_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.exact_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.cover_subset": [],
+    "WST.Hodge.SupportMayerVietoris.cover_covers": [],
+    "WST.Hodge.SupportMayerVietoris.comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.homologyIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportMayerVietoris.cohomologyIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 12,
+    "axiom_free": 2,
+    "standard_only": 10,
+    "unexpected": 0
+  },
+  "scope": "Actual two-member singular quotient chain row, degreewise exactness and open-family homotopy comparison, including integral dual homology. Does not establish LES or global supported fundamental classes."
+}
