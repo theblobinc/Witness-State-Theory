@@ -1709,3 +1709,11 @@ This append-only summary records the reported finite mathematical findings, omit
 - P1/P2 remain open. Neither the finite clearance nor the margin probes establish the general Collatz conjecture or completed Lean qualification.
 
 - Supplemental verified step 63 receipt: 16 qualifying words, zero closed-form failures, maximum non-descending A=98, no descending class. Like step 64, this establishes no new threshold; the finite clearance and P1/P2 scope above are unchanged.
+
+
+## Public research summary of runs 796–798 (2026-12-27)
+
+This append-only publication summarizes the reported finite mathematical results, omitting operational records; the source ledger is unchanged.
+
+- Steps 65, 66 and 67 report respectively 16, 13 and 13 qualifying words, all with zero closed-form failures. Maximum non-descending A values are 103, 104 and 106, respectively; no descending class is reported at any of those steps within the tested range. Thus these probes establish no new descending threshold, and the reported staircase remains through A_48≥77.
+- The previously reported finite clearance of the census through prefix 85 is unchanged; these later step probes are additional finite evidence only. P1/P2 remain open; no general Collatz proof or completed Lean qualification is claimed.
