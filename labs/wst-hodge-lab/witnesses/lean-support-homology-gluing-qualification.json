@@ -1,0 +1,76 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportHomologyGluing",
+  "source_path": "lean/HodgeSupportHomologyGluing.lean",
+  "source_commit": "edb3ebd0298e02baac6e4fd8a771c97a96036b77",
+  "source_blob": "fa1e9819bad3cc68ed4abfa96d660032f7035d41",
+  "source_sha256": "2b391ba86644514ed904806886ec62f02a5d02bf2385a565907d955686315d93",
+  "kernel_exit_code": 0,
+  "olean_sha256": "e13ade7b10780ea22d48dfe02332e4136308899555a506c6baa290c03d505221",
+  "compile_log_sha256": "57a615f364732bfe1ce1cf49b5f19c627a52b0afbf6d55e5aa547fc2fe71105d",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportMayerVietoris": "aedfaadf21aeaf6486922247a90799749990bc4c845367e9aba81cde0d32cb83"
+  },
+  "audits": {
+    "WST.Hodge.SupportHomologyGluing.bnd_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.mapH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.q_eq_of_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.exact_middle_representatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.exact_middle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.injective_if_next_vanishes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.supported_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.supported_glue_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.supported_glue_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyGluing.supported_glue_unique_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 10,
+    "axiom_free": 0,
+    "standard_only": 10,
+    "unexpected": 0
+  },
+  "scope": "Actual positive-degree integral relative homology chain row exactness on explicit homology quotients, existence of a union-support class if small-quotient difference vanishes, and uniqueness under next-degree small-quotient homology vanishing. Open-union comparison remains to be transported to these explicit quotients. No actual compact support vanishing or global fundamental class asserted."
+}
