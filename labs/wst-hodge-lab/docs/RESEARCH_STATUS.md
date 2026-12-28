@@ -250,3 +250,8 @@ The revised [Pham simplex](../lean/drafts/HodgePhamSimplex.lean) and [integral s
 ### Actual local Thom fibre disk/puncture homotopy — draft
 
 [HodgeLocalThomFiber](../lean/drafts/HodgeLocalThomFiber.lean) drafts actual normed-real-vector-space disk, puncture and sphere subtype maps, radial deformation retraction fixing the sphere and absolute disk contraction, including Euclidean rank-two/four instances. [Local Thom fibre comparison](LOCAL_THOM_FIBER.md) makes the crucial distinction that the puncture deformation cannot extend across the origin, derives the classical relative-pair comparison by natural long exact sequence and homotopy invariance, and fixes outward-first disk orientation and positive real determinant for orientation-preserving complex frame changes. Eleven audit commands remain unqualified. Actual singular homotopy invariance, sphere orientation generator, relative comparison and Thom gluing still need qualification; no rank or declaration count changes.
+
+
+### Actual small singular chains — Mayer–Vietoris algebra draft
+
+[HodgeSmallSingularChains](../lean/drafts/HodgeSmallSingularChains.lean) drafts actual subspace singular-simplex range identification and coproduct coordinate projectors with intersection identity, giving C(U)∩C(V)=C(U∩V), the image-sum small-chain complex and short exact sequence via (x,−x) and sum maps. The projection construction also descends through the actual relative quotient C(T)/C(A), with relative image intersection and differential preservation. The relative full short exact sequence, integral dual/cohomology exactness, barycentric subdivision chain homotopy and small→full excision comparison are still separate. The source imports unqualified relative pair drafts; no new qualifier or rank claim.
