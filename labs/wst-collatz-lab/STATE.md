@@ -1725,3 +1725,12 @@ This append-only summary records reported finite mathematical results, omitting 
 
 - Steps 68–71 report respectively 12, 11, 10 and 10 qualifying words, all with zero closed-form failures. Maximum non-descending A values are 107, 109, 110 and 111; no descending class is reported within the tested range. Thus no new descending threshold is established; the staircase stays through A_48≥77.
 - The four finite q-ladder probes (q=2,3,4,5) each report 5,186 classes and zero identity failures for rel(q)−rel(0)=q·increment. Reported minimum relative margins are respectively 36.1739130435, 50.0869565217, 64 and 77.9130434783, attained at the same reported class (Rg=43, A=5). These are bounded computational findings, not a uniform margin theorem. The minimal-realizer q=0 open core, P1/P2 and general Collatz conjecture remain open; finite clearance through prefix 85 is unchanged.
+
+
+## Public research summary of runs 803–805 (2026-12-27)
+
+This append-only summary records finite mathematical findings and the reported algebraic reduction; operational records are omitted. Source ledger snapshot SHA-256 5ab6eaa6386e34e2ccd01a8934b4a644cc3de6bd54491d5bd2b9b1d642ac4969.
+
+- Steps 72–74 report respectively 10, 9 and 9 qualifying words, zero closed-form failures, maximum non-descending A values 114, 115 and 117, and no descending class within the tested range. No new threshold: the staircase stays through A_48≥77.
+- Run803 q=6 reports 5,186 finite classes, zero identity failures and minimum relative margin 91.8260869565 at reported class Rg=43, A=5. Run804 redirects to the q=0 core: 5,185 classes with Rg>1, zero N≤0 failures, min relative margin 0.7472395084 at Rg=63,A=54,k=34; minimum absolute numerator 64 at Rg=3,A=5,k=2.
+- Run805 corrects the apparent new bound. With closed form S=D*n_k−P*Rg, N=Rg*(D−P)−S=D*(Rg−n_k)=D*Q. At a first crossing D>P>0, hence N≥D−P iff Q≥1, i.e. strict descent; it is not an independent stronger hypothesis. Both odd start and odd iterate imply Q even, so a positive descent has Q≥2 and N≥2D. In the reported finite census, identity failures 0, min Q=2, six classes Q≤4, min v2(N)=6. This exact factorisation and parity do not prove positivity of Q in general; P1/P2 remain open, finite clearance through prefix85 unchanged.
