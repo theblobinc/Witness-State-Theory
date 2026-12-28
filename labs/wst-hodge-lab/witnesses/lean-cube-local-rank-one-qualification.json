@@ -1,0 +1,95 @@
+{
+  "schema": "wst-hodge-cube-local-rank-one-qualification/v1",
+  "scope": "Unconditional actual cubical point-support integral relative homology in degree n+1 is infinite cyclic for every n≥0. The actual closed integral orientation functional is a canonical isomorphism with inverse the actual original ordered signed cube homology class, whose evaluation is +1 for 0<epsilon<1/2. This is the actual local cube theorem; no global manifold orientation, fundamental class, Chow, Thom/Chern, or Hodge conjecture asserted.",
+  "modules": {
+    "HodgeCubeLocalRankOne.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeCubeLocalRankOne.lean",
+      "source_commit": "939ceec03aa6f1cc14336a41e2ffaac1f9235a6d",
+      "git_blob_sha1": "0728389bb54b738e2e09f90711d36e21190e8fb3",
+      "source_sha256": "325ffac7e3fea3fb61b940e7bd986a06a16720d4b580223953d841112bae97a8",
+      "olean_sha256": "976b19eecd2d3aabaef71a79b07ad5acce47e85fae9ef05cb8d0204b1f6ef66d",
+      "log_sha256": "fde57ee46f2cf0e39f5813683738b332125f5b0ae396e4fef5351052da6d9db0",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeCubeLocalSphereReduction.lean": {
+          "source_sha256": "cccca9a1fc98b8c94bda10a52423314fe1184d99e992389ac4d7b7c66f7c3a73",
+          "olean_sha256": "89ad064b4ed3e4f42acc537e2deeaa0539ed6aa27ab0b33ad7b82a997296dbda"
+        },
+        "HodgeCubeAugmentedAcyclicity.lean": {
+          "source_sha256": "fff21d6482e18a69760eb0f7307b9db610f01946953b757599f6c59eab845fdb",
+          "olean_sha256": "587ff4142ed679062cb2250ba0f9eaed7aa8a2f36d242967b4b4e667c019906d"
+        },
+        "HodgeSphereRankOne.lean": {
+          "source_sha256": "e15ecaef91c42fd483c203661bec7aeb311a2b6fbf832870a486973711d336f8",
+          "olean_sha256": "8e62d351ea10f7a62121d2ca401f0764850835b0c908dab929f1ef0b514690e0"
+        },
+        "HodgeCubePunctureOrientedRankOne.lean": {
+          "source_sha256": "16b49d6668ddd24baf8719921d7aa25eee60c06123b02ab4617abb0856211167",
+          "olean_sha256": "27c73b10742612fb7f4194a0958b0e6db2945f4430d0df3dab6366bd5e8d1a91"
+        },
+        "HodgeOpenFamilyRelativeComparison.lean": {
+          "source_sha256": "94e6354adcb5e4119b62ed4a07dbcf5e2d153010368d0a175d03717d7c7e3977",
+          "olean_sha256": "23072cd6a3fd292c199c751c49d6f2aa1b2a31e93bf87c7334c79861f1dd1519"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib.Tactic.Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Mathlib.GroupTheory.Perm.Sign": "2203318d20d2d951cf9a09ab12531ca8ee0a97bf1eced025816cc9d5ca018061",
+        "Mathlib.Topology.Order.Lattice": "2df3806dc63bcaf61a05c3b6f51e464c3f5fdabb6f9557bffef6660d225daf95",
+        "Mathlib.Tactic.Linarith": "ff06a7dd7e1dad7f0b361e2d9a3ed46d9444c1be90cd656130cc8e41db0fdadb",
+        "Mathlib.Tactic.Ring": "d63e8217a9f5786c3f673020dd6db2ac45b5d72ff1185a899d431b3e80005c7e",
+        "Mathlib.Analysis.Real.Sqrt": "dccf40c23b01c4af18501fcf9c482b9529bc558de2cbed92e9ab9eba7492a52f",
+        "Mathlib.Tactic.FieldSimp": "b723e31f1be028b59f70a8085799ed4ba8af06b702a2691a796cc07a67ff73d2",
+        "Mathlib.Algebra.BigOperators.Intervals": "c396aff316bccfef726e56a7278bce470b8f6eb8ac8ee351a2571d0af6f36a0c",
+        "Mathlib.Algebra.BigOperators.Ring.Finset": "cb6bbc7bb64dcfb91cd93bc6d782b492b7500932586d3283d7a880b7f75e47ce",
+        "Mathlib.AlgebraicTopology.SingularHomology.Basic": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Mathlib.Algebra.Category.ModuleCat.Abelian": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Mathlib.Algebra.Category.ModuleCat.Colimits": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "Mathlib.AlgebraicTopology.SimplexCategory.Basic": "c9f76594ecabd3027bcbcb31c8c9f11f31c1c501e9097fee1430078fed1d8803",
+        "Mathlib.Tactic.NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "Mathlib.LinearAlgebra.Quotient.Basic": "0b7ca7d9a0ddceb00f9891bb8a763b379c175a123c506e9237bcb32a12e024ff",
+        "Mathlib.Data.List.Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Mathlib.Data.Fintype.Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Mathlib.Data.Fintype.BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Mathlib.Data.Fintype.Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Mathlib.Data.Fintype.Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 5.792,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.CubeLocalRankOne.actualLocalRankOne": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubeLocalRankOne.actualLocalOrientedIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubeLocalRankOne.actualLocalOrientedIso_unit": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "prior_terminal": {
+        "returncode": 1,
+        "scope": "pre-elaboration missing transitive search path HodgeOpenFamilyRelativeComparison",
+        "source_unchanged": true,
+        "repair": "included exact qualified family comparison stage and verified its source and artifact hashes"
+      }
+    }
+  }
+}
