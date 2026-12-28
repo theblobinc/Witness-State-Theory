@@ -208,3 +208,8 @@ The revised [Pham simplex](../lean/drafts/HodgePhamSimplex.lean) and [integral s
 ### Actual categorical homology quotient comparison — draft
 
 [HodgeFermatHomologyQuotientBridge](../lean/drafts/HodgeFermatHomologyQuotientBridge.lean) is a separate draft connecting the actual singular homology functor's degree-four categorical object to the concrete integral quotient of cycles by boundaries, with the cycle-representative and evaluation-function compatibility. The Mathlib v4.35.0 release source confirms the abstract `HomologicalComplex.homologyIsoSc'` and `ShortComplex.moduleCatHomologyIso` APIs. The necessary pre-existing VM1 olean artifacts were not verified, so the draft is not qualified. It does not assert the integral UCT isomorphism or H3 vanishing; the peer-owned cohomology source repair is unchanged.
+
+
+### Actual singular Alexander–Whitney cap/cup prerequisites — draft
+
+[HodgeSingularAlexanderWhitney](../lean/drafts/HodgeSingularAlexanderWhitney.lean) constructs actual front and back restriction maps on the singular simplicial set of Mathlib's pinned version, and extends integral cap and cup maps on its genuine chain groups by the coproduct universal property. The [classical cap differential derivation](SINGULAR_ALEXANDER_WHITNEY_CAP.md) and [independent exact finite audit](../src/audit_aw_cap_faces.mjs) establish 68 face-composition equations (266 vertex checks) and four symbolic signed identities at (p,n) = (2,4), (2,6), (2,8), (4,8). The Lean draft remains unqualified (17 audit anchors); full chain differential, cohomology descent, relative small-chain/excision, orientation, Thom and Chern comparison are still outstanding. No rank or audited-declaration count changes.
