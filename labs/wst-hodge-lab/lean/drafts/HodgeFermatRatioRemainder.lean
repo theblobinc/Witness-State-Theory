@@ -65,7 +65,7 @@ theorem graphLinear_add {j k : Fin 6} (hjk : j ≠ k) (a : ℂ) (v h q : V) (i :
   by_cases hij : i=j
   · simp [graphLinear,hij]
   · by_cases hik : i=k
-    · simp [graphLinear,hij,hik,rootLinear_add]
+    · simp [graphLinear,hik,Ne.symm hjk,rootLinear_add]
     · simp [graphLinear,hij,hik,extendFour_add,Pi.add_apply]
 
 theorem graphLinear_smul {j k : Fin 6} (hjk : j ≠ k) (a : ℂ) (v h : V) (i : Fin 6) (c : ℂ) :
@@ -208,6 +208,7 @@ theorem ratioResidual_ratio_bound {j k : Fin 6} (hjk : j ≠ k) (a : ℂ) (v h :
     _ ≤ _ := add_le_add (mul_le_mul_of_nonneg_right hR (norm_nonneg _))
       (mul_le_mul_of_nonneg_right hL (norm_nonneg _))
 
+set_option maxHeartbeats 800000 in
 theorem ratioResidual_ratio_limit {j k : Fin 6} (hjk : j ≠ k) {a : ℂ} (ha : a ≠ 0)
     {v : V} (hv : v ∈ parameterOpenFour hjk a) (i l : Fin 6)
     (hb : graphCoord hjk a v l ≠ 0) :
@@ -232,7 +233,11 @@ theorem ratioResidual_ratio_limit {j k : Fin 6} (hjk : j ≠ k) {a : ℂ} (ha : 
     exact mul_ne_zero hb hb
   have hFinv : Tendsto (fun h => (F h l)⁻¹) (𝓝 0) (𝓝 d⁻¹) := by
     have hc := hFcont.inv₀ hF0
-    simpa [F,d,ratioFactor,ratioDen,add_zero] using hc.tendsto
+    have he : F 0 l = d := by
+      change graphCoord hjk a v l * graphCoord hjk a (v+0) l = graphCoord hjk a v l * graphCoord hjk a v l
+      rw [add_zero]
+    rw [← he]
+    exact hc.tendsto
   have hFinv' : Tendsto (fun h => (F h l)⁻¹) L (𝓝 d⁻¹) :=
     hFinv.mono_left nhdsWithin_le_nhds
   have hnF : Tendsto (fun h => ‖(F h l)⁻¹‖) L (𝓝 ‖d⁻¹‖) :=
@@ -254,7 +259,9 @@ theorem ratioResidual_ratio_limit {j k : Fin 6} (hjk : j ≠ k) {a : ℂ} (ha : 
     simpa using (((hcb.mul hu).add (hcu.mul hbr)).mul hnF).add (hCL.mul hdiff)
   have hbn0 : ∀ᶠ h in 𝓝 (0 : V), graphCoord hjk a (v+h) l ≠ 0 := by
     have hs0 : {z : ℂ | z ≠ 0} ∈ 𝓝 (graphCoord hjk a (v+0) l) := by
-      simpa using (isOpen_ne_fun continuous_id continuous_const).mem_nhds hb
+      have hs : IsOpen {z : ℂ | z ≠ 0} := isOpen_ne_fun continuous_id continuous_const
+      rw [add_zero]
+      exact hs.mem_nhds hb
     exact hb1.preimage_mem_nhds hs0
   have hbn : ∀ᶠ h in L, graphCoord hjk a (v+h) l ≠ 0 :=
     Filter.Eventually.filter_mono nhdsWithin_le_nhds hbn0
