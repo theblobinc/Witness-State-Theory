@@ -1,0 +1,48 @@
+{
+  "source_repository": "theblobinc/Witness-State-Theory",
+  "source_ref": "main at retrieval",
+  "entries": [
+    {
+      "source": "labs/wst-collatz-lab/ROADMAP.md",
+      "destination": "evidence/copied/wst-collatz-lab/ROADMAP.md",
+      "git_blob_sha": "f0119c6921a93793d3f39c391ec7c51f9b3a0b55",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-collatz-lab/docs/P2_TERMINAL_MINIMUM_BOUND.md",
+      "destination": "evidence/copied/wst-collatz-lab/docs/P2_TERMINAL_MINIMUM_BOUND.md",
+      "git_blob_sha": "577e7a5c8f8f69a9e7c03340e9889708a4123604",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-collatz-lab/docs/P2_TERMINAL_MINIMUM_CUTOFF_EVAL.md",
+      "destination": "evidence/copied/wst-collatz-lab/docs/P2_TERMINAL_MINIMUM_CUTOFF_EVAL.md",
+      "git_blob_sha": "f502820f7dd892217a0c7ecb9786e600f214f069",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-collatz-lab/docs/MINIMUM_REALIZERS.md",
+      "destination": "evidence/copied/wst-collatz-lab/docs/MINIMUM_REALIZERS.md",
+      "git_blob_sha": "993b31a809ef34ffb628befb53af905a4e12b073",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-collatz-lab/lean-modular/CollatzModular/CoreArith.lean",
+      "destination": "evidence/copied/wst-collatz-lab/lean-modular/CollatzModular/CoreArith.lean",
+      "git_blob_sha": "9159ad2464c1e68f2b2e8b0e5ec9870a6b9c9b75",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-collatz-lab/lean-modular/CollatzModular/P2Assembly691.lean",
+      "destination": "evidence/copied/wst-collatz-lab/lean-modular/CollatzModular/P2Assembly691.lean",
+      "git_blob_sha": "6308048482478526e793e9ff42051026cbc52949",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-collatz-lab/src/minimum_realizer.py",
+      "destination": "evidence/copied/wst-collatz-lab/src/minimum_realizer.py",
+      "git_blob_sha": "ca8ab47d4a4a58a158f3154678555cf524cf6b53",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    }
+  ]
+}
