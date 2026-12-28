@@ -1,0 +1,71 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportLongExact",
+  "source_path": "lean/HodgeSupportLongExact.lean",
+  "source_commit": "8a8ee1d838658641d1bdd210ceb2f63de6d00485",
+  "source_blob": "a88fd14a8a3fe09c799275df32956f500dd9d578",
+  "source_sha256": "a668c427ece75bd94624bd5fc4a7b923b90c792a7c284d190c825f7e4bb25e86",
+  "kernel_exit_code": 0,
+  "olean_sha256": "6f32c31d40d846990f6b6d5de92faf5ec7ca207350eef40fc42f0a9788dadee8",
+  "compile_log_sha256": "547ed94069e7b402cb042e621056a918e07383825d88ed9e767a895b87323fc3",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportConnectingQuotient": "28dfa9b990ae9307d07f02955742651bb770dd2c0d580e3bce1d19909988e3a0"
+  },
+  "audits": {
+    "WST.Hodge.SupportLongExact.mapH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.mapH_mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.q_eq_of_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.exact_C_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.exact_A_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.exact_B_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.supported_exact_C_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.supported_exact_A_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExact.supported_exact_B_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 9,
+    "axiom_free": 0,
+    "standard_only": 9,
+    "unexpected": 0
+  },
+  "scope": "Actual positive-degree cohomology quotient long exact sequence of supported dual row, explicit integral linear connecting map and both induced maps with exact range=kernel at all three terms. Separate family-to-union comparison on categorical homology remains to be transported to these explicit quotients. Degree zero/global supported class not asserted."
+}
