@@ -214,3 +214,8 @@ The revised [Pham simplex](../lean/drafts/HodgePhamSimplex.lean) and [integral s
 ### Actual singular Alexander–Whitney cap/cup prerequisites — draft
 
 [HodgeSingularAlexanderWhitney](../lean/drafts/HodgeSingularAlexanderWhitney.lean) constructs actual front and back restriction maps on the singular simplicial set of Mathlib's pinned version, and extends integral cap and cup maps on its genuine chain groups by the coproduct universal property. The [classical cap differential derivation](SINGULAR_ALEXANDER_WHITNEY_CAP.md) and [independent exact finite audit](../src/audit_aw_cap_faces.mjs) establish 68 face-composition equations (266 vertex checks) and four symbolic signed identities at (p,n) = (2,4), (2,6), (2,8), (4,8). The Lean draft remains unqualified (17 audit anchors); full chain differential, cohomology descent, relative small-chain/excision, orientation, Thom and Chern comparison are still outstanding. No rank or audited-declaration count changes.
+
+
+### Relative integral singular cohomology — actual topological pair draft
+
+[HodgeRelativeSingularCohomology](../lean/drafts/HodgeRelativeSingularCohomology.lean) uses the actual subspace inclusion and its induced Mathlib singular chain morphism. The relative quotient by its degreewise image, descended differential, projection chain map, surjectivity and ambient kernel/image comparison, cocycle/coboundary quotient, and ambient cochain annihilator comparison are drafted for positive degrees including H² (Cartier support) and H⁴ (middle cohomology). This remains unqualified. Left injectivity, relative and triple exact sequences, excision, local Thom classes, orientation and supported duality are still formally open. No rank or audited-declaration count changes.
