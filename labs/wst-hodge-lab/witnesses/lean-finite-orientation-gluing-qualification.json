@@ -1,0 +1,84 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeFiniteOrientationGluing",
+  "source": "lean/HodgeFiniteOrientationGluing.lean",
+  "source_commit": "87f93c1555f58e9ceb95d963e7637c875c19e67c",
+  "source_sha256": "3b692a89aa3af4982ae1e7c6aae0913e886da8c44238ae2cd8a6deee2b35c899",
+  "olean_sha256": "560af834d5f0f433a4e5e216190c07763713c938841a84bb175ffa014228c0c3",
+  "log_sha256": "e0c861f4e90d7d7e8097319d8b9ba1e9fbe04e635a1003fd16d817b71d47340b",
+  "source_git_blob_sha1": "e49f34c28a108fc659ed4142204b1216df41baa8",
+  "direct_dependencies": {
+    "HodgeFiniteSupportGluing": {
+      "source_sha256": "6a889544754c483ad8116edbd80e7c7b6b08efbaaccb24034c8d6df173378ae8",
+      "olean_sha256": "1a26a2f13c17f5cf7a113a9aee18f6ef2483bd39ac293de4060880959150a136"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 7,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 7,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FiniteOrientationGluing.Oriented",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FiniteOrientationGluing.oriented_restriction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FiniteOrientationGluing.oriented_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FiniteOrientationGluing.oriented_empty",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FiniteOrientationGluing.union_oriented",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FiniteOrientationGluing.finite_oriented",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FiniteOrientationGluing.orientation_on_cover",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual finite union and whole-space orientation class existence and uniqueness from local supported relative classes with consistent literal point restrictions, closed-piece and intersection Good hypotheses. Concrete Fermat chart support detection and cover instantiation separate."
+}
