@@ -1,0 +1,99 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatChartOverlapHomology",
+  "source": "lean/HodgeFermatChartOverlapHomology.lean",
+  "source_commit": "d1a8009393058b5bab75dbdce31e344eccbd7a63",
+  "source_blob": "d285c8c870210b911088c4450a62e2a8afbb5eac",
+  "source_sha256": "f4d0a851e86ab2520054e27c52af8934f3a6cea62599b3fa0c01030bf01c4c95",
+  "olean_sha256": "20fbe5f56b31afb73874faa4181061f1dfbdd9916e351a4f15597fef6ff3972d",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 8,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 8,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.actualChart_overlap_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.actualChart_centered_hom_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.ballParam_target",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.sourceBallMap_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.ballGlobalPair_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.sourceBall_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.targetBall_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartOverlapHomology.actualChart_overlap_comparison",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatCoefficientHomology",
+      "source_sha256": "2daa685a57e9ce89e353ce55bea4db5fd69684ca950ec3d33b106bfa1727e815",
+      "olean_sha256": "0eb550af86005e0020f617c47cadea4b996574fbebf331db35ec5488deb06d5c"
+    },
+    {
+      "module": "HodgeFermatCenteredChartNaturality",
+      "source_sha256": "f631ec7f0015f5dce6738a77b42435f205be232b40e06647e0c76443687bd4d5",
+      "olean_sha256": "b466493b2509c5a94e50560250e4d70db7773eae77d45f60895953e41e48fbac"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 71,
+  "scope": "Actual overlapping centered Fermat chart point-relative homology isomorphisms compare via the same small source-ball points in FermatX, canonical chart neighborhood maps, exact centered ratio transition and its puncture-preserving linear interpolation. The comparison equals the full coefficient homology map, and qualified GL path proves identity; consequently the two actual centered global-to-ambient point homology isomorphism hom maps coincide in every degree. This is pointwise chart independence, not moving-center local constancy or construction of a global orientation/fundamental class. One unused-tactic lint only, no errors."
+}
