@@ -1,0 +1,48 @@
+{
+  "schema": "wst-hodge-isolated-author-compile-v1",
+  "module": "HodgeOrientedTopChain",
+  "source_path": "lean/drafts/HodgeOrientedTopChain.lean",
+  "source_commit": "58f53d883034066e04aade82357bfab3b7120bb0",
+  "git_blob": "aa8c4a1a775091b0f2ade200e17c86ead82e5648",
+  "source_sha256": "2f6c957ad7e1cb8205794090229262bff6692f69e6faf02bd22747c81b9de0c5",
+  "olean_sha256": "f2cb2454b2f537bf1473c8b7abe6dab70016a76ac21bd84052b08e0b1949e97a",
+  "host": "vm1",
+  "workspace": "/tmp/wst-hodge-topology-author-1blq91ev",
+  "compiler_path": "/tmp/wst-hodge-fleet-lean-4.35.0/lean-4.35.0-linux/bin/lean",
+  "rc": 0,
+  "source_readback_match": true,
+  "axiom_audits": [
+    {
+      "declaration": "WST.Hodge.OrientedTopChain.boundary_eq_difference",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.OrientedTopChain.top_cycle_iff_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.OrientedTopChain.fundamental_coefficients",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "prior_failed_attempt": {
+    "workspace": "/tmp/wst-hodge-topology-author-039nrdc1",
+    "rc": 1,
+    "error": "line 38: simp made no progress",
+    "excluded": true
+  },
+  "scope": "generic finite oriented incidence and connected coefficient generator, not actual manifold orientation",
+  "inventory_status": "isolated successful compile/audit; dependency and toolchain hash reconciliation pending; not added to shared counters"
+}
