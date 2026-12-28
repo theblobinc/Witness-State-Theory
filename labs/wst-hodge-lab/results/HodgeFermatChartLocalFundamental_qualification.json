@@ -1,0 +1,45 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatChartLocalFundamental.lean",
+  "source_commit": "e05cd6cebd1cb86ae2d7ae32f3ceb784bb0e14a3",
+  "source_git_blob_sha1": "d99f51bcdc9d1b95e03e7d320949a12c8a12da81",
+  "source_sha256": "72d487345ab78492d906740f7f696550360192701312e8ffe93b732cc7c0e5e0",
+  "olean_sha256": "25294c351983349e9f75363ed5502ee623674683aeae298ef9e19df482f5e8a9",
+  "compile_log_sha256": "317405efd27e11a48269dad93d7c3c3314b9307532eebef0b1a26aee4f31c7a4",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeFermatCompactChartCube",
+      "source_sha256": "82540c93d5cb67a6ba4c2ec28161800b6599e9101ecc3c21996e3fb6e6b6fea6",
+      "olean_sha256": "4063f8371c90abb6004b51b4a0e6cab825487da04e3b0e90182944fbc5e53451"
+    },
+    {
+      "module": "HodgeFermatAffineCubeOrientation",
+      "olean_sha256": "c2bddf4525910d3de764696d8d9af20f1b3a9a78580624ea2c345f243cee48c1"
+    },
+    {
+      "module": "HodgeFermatAmbientPointOrientation",
+      "source_sha256": "fa2d367176708ca856edbba4eae808a82c92934baa81d8cd8bb6dd53cd45d12f",
+      "olean_sha256": "1ed43536f0ec0bbf0f928c0ccb83f7e9101b87953ec3658c29b21c2191735c18"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "localFundamentalClass",
+    "localCubePoint_interior",
+    "localCubePair",
+    "localCubePair_inclusion",
+    "localCubePair_centered",
+    "localCubePoint_centered_homology",
+    "localCubePoint_restrict",
+    "localFundamentalClass_restrict"
+  ],
+  "scope": "The actual Fermat chart-cube common signed boundary-relative class is pushed by the literal map of topological pairs into H8(X,X\\interior). Its restriction to every point of the open chart-cube interior is the actual canonical chart-independent Fermat point orientation generator. The identity is proved by literal centered chart naturality, affine scaling/translation orientation and the common cube boundary class. It gives a genuine local orientation family with common witnesses, not global gluing or a global fundamental class."
+}
