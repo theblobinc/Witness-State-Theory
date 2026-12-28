@@ -52,13 +52,15 @@ theorem coneSimplex_continuous (eta : ℂ) (heta : eta ^ 6 = -1) :
   apply continuous_pi
   intro i
   refine Fin.lastCases ?_ (fun j => ?_) i
-  · simpa [coneSimplex, vector] using (continuous_const : Continuous (fun _ : Bary4 => (1 : ℂ)))
+  · change Continuous (fun w : Bary4 => vector eta w (Fin.last 5))
+    simp only [vector, Fin.snoc_last]
+    exact continuous_const
   · change Continuous (fun w : Bary4 => vector eta w j.castSucc)
     simp only [vector, Fin.snoc_castSucc]
     apply continuous_const.mul
     apply Complex.continuous_ofReal.comp
     exact Real.continuous_rpow_const (by norm_num : 0 ≤ (1 / 6 : ℝ)) |>.comp
-      (StdSimplex.continuous_weights_apply j)
+      (by apply StdSimplex.continuous_weights_apply)
 
 noncomputable def phamSimplex (eta : ℂ) (heta : eta ^ 6 = -1) :
     C(Bary4, FermatX) :=
