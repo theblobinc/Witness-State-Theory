@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "composite": 36056,
+    "even_factor_two": 27260,
+    "half_residue_pair_cancellations": 139476,
+    "odd_composite": 8796,
+    "prime_base_aoki": 19590,
+    "prime_base_aoki_degree_pullback": 6006,
+    "prime_base_order_two_paired": 2107,
+    "prime_base_surface": 9800
+  },
+  "max_degree": 200,
+  "schema": "wst-aoki-composite-reduction/v1",
+  "scope": "Exact arithmetic of recursive standard-type gluing; geometry is classical, not machine-checked."
+}

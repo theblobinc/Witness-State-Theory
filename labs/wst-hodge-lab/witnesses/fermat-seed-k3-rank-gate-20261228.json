@@ -1,0 +1,4062 @@
+{
+  "rows": [
+    {
+      "degree": 70,
+      "minimum_simple_rank": 24,
+      "passing_splits": 0,
+      "representative": [
+        1,
+        20,
+        24,
+        42,
+        61,
+        62
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            1,
+            20,
+            24,
+            25
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            42,
+            61,
+            62,
+            45
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            1,
+            20,
+            42,
+            7
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            61,
+            62,
+            63
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            1,
+            20,
+            61,
+            58
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            42,
+            62,
+            12
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            1,
+            20,
+            62,
+            57
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            42,
+            61,
+            13
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            1,
+            24,
+            42,
+            3
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              5,
+              14,
+              5
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            20,
+            61,
+            62,
+            67
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              5,
+              14,
+              5
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            1,
+            24,
+            61,
+            54
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            20,
+            42,
+            62,
+            16
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            1,
+            24,
+            62,
+            53
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            20,
+            42,
+            61,
+            17
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            1,
+            42,
+            61,
+            36
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            20,
+            24,
+            62,
+            34
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            1,
+            42,
+            62,
+            35
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            20,
+            24,
+            61,
+            35
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            1,
+            61,
+            62,
+            16
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            20,
+            24,
+            42,
+            54
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "degree": 110,
+      "minimum_simple_rank": 40,
+      "passing_splits": 0,
+      "representative": [
+        1,
+        24,
+        62,
+        71,
+        81,
+        91
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            1,
+            24,
+            62,
+            23
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            71,
+            81,
+            91,
+            87
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            1,
+            24,
+            71,
+            14
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            62,
+            81,
+            91,
+            96
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            1,
+            24,
+            81,
+            4
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              28,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            62,
+            71,
+            91,
+            106
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              28,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            1,
+            24,
+            91,
+            104
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              32,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            62,
+            71,
+            81,
+            6
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              32,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            1,
+            62,
+            71,
+            86
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              8,
+              24,
+              8
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            81,
+            91,
+            24
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              8,
+              24,
+              8
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            1,
+            62,
+            81,
+            76
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              28,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            71,
+            91,
+            34
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              28,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            1,
+            62,
+            91,
+            66
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              32,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            71,
+            81,
+            44
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              32,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            1,
+            71,
+            81,
+            67
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            62,
+            91,
+            43
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            1,
+            71,
+            91,
+            57
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            62,
+            81,
+            53
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            1,
+            81,
+            91,
+            47
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            24,
+            62,
+            71,
+            63
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "degree": 110,
+      "minimum_simple_rank": 40,
+      "passing_splits": 0,
+      "representative": [
+        1,
+        31,
+        55,
+        71,
+        81,
+        91
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            1,
+            31,
+            55,
+            23
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            71,
+            81,
+            91,
+            87
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            1,
+            31,
+            71,
+            7
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            55,
+            81,
+            91,
+            103
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            1,
+            31,
+            81,
+            107
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            55,
+            71,
+            91,
+            3
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            1,
+            31,
+            91,
+            97
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            55,
+            71,
+            81,
+            13
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            1,
+            55,
+            71,
+            93
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            31,
+            81,
+            91,
+            17
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            1,
+            55,
+            81,
+            83
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            31,
+            71,
+            91,
+            27
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            1,
+            55,
+            91,
+            73
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            31,
+            71,
+            81,
+            37
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            1,
+            71,
+            81,
+            67
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            31,
+            55,
+            91,
+            43
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            1,
+            71,
+            91,
+            57
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            31,
+            55,
+            81,
+            53
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            1,
+            81,
+            91,
+            47
+          ],
+          "left_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            31,
+            55,
+            71,
+            63
+          ],
+          "right_type": {
+            "conductor": 110,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              36,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 40,
+            "simple_rank": 40,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "degree": 114,
+      "minimum_simple_rank": 36,
+      "passing_splits": 0,
+      "representative": [
+        1,
+        7,
+        78,
+        79,
+        86,
+        91
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            1,
+            7,
+            78,
+            28
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              8,
+              20,
+              8
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            79,
+            86,
+            91,
+            86
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              8,
+              20,
+              8
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            1,
+            7,
+            79,
+            27
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              24,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            78,
+            86,
+            91,
+            87
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              24,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            1,
+            7,
+            86,
+            20
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            78,
+            79,
+            91,
+            94
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            1,
+            7,
+            91,
+            15
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            78,
+            79,
+            86,
+            99
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            1,
+            78,
+            79,
+            70
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            7,
+            86,
+            91,
+            44
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            1,
+            78,
+            86,
+            63
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            7,
+            79,
+            91,
+            51
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            1,
+            78,
+            91,
+            58
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            7,
+            79,
+            86,
+            56
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            1,
+            79,
+            86,
+            62
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            7,
+            78,
+            91,
+            52
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            1,
+            79,
+            91,
+            57
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            7,
+            78,
+            86,
+            57
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            1,
+            86,
+            91,
+            50
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            7,
+            78,
+            79,
+            64
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "degree": 114,
+      "minimum_simple_rank": 36,
+      "passing_splits": 0,
+      "representative": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            1,
+            13,
+            43,
+            57
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            72,
+            103,
+            110,
+            57
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            1,
+            13,
+            72,
+            28
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              24,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            43,
+            103,
+            110,
+            86
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              24,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            1,
+            13,
+            103,
+            111
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            43,
+            72,
+            110,
+            3
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            1,
+            13,
+            110,
+            104
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            43,
+            72,
+            103,
+            10
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            1,
+            43,
+            72,
+            112
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            103,
+            110,
+            2
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            1,
+            43,
+            103,
+            81
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            72,
+            110,
+            33
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            1,
+            43,
+            110,
+            74
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            72,
+            103,
+            40
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            1,
+            72,
+            103,
+            52
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            43,
+            110,
+            62
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            1,
+            72,
+            110,
+            45
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            43,
+            103,
+            69
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            1,
+            103,
+            110,
+            14
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            43,
+            72,
+            100
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "degree": 114,
+      "minimum_simple_rank": 36,
+      "passing_splits": 0,
+      "representative": [
+        1,
+        13,
+        43,
+        80,
+        102,
+        103
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            1,
+            13,
+            43,
+            57
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            80,
+            102,
+            103,
+            57
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            1,
+            13,
+            80,
+            20
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              24,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            43,
+            102,
+            103,
+            94
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              6,
+              24,
+              6
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            1,
+            13,
+            102,
+            112
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            43,
+            80,
+            103,
+            2
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            1,
+            13,
+            103,
+            111
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            43,
+            80,
+            102,
+            3
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            1,
+            43,
+            80,
+            104
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            102,
+            103,
+            10
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            1,
+            43,
+            102,
+            82
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            80,
+            103,
+            32
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            1,
+            43,
+            103,
+            81
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            80,
+            102,
+            33
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            1,
+            80,
+            102,
+            45
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            43,
+            103,
+            69
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            1,
+            80,
+            103,
+            44
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            43,
+            102,
+            70
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              32,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            1,
+            102,
+            103,
+            22
+          ],
+          "left_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            13,
+            43,
+            80,
+            92
+          ],
+          "right_type": {
+            "conductor": 114,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              28,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 36,
+            "simple_rank": 36,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "degree": 140,
+      "minimum_simple_rank": 24,
+      "passing_splits": 0,
+      "representative": [
+        2,
+        40,
+        48,
+        84,
+        122,
+        124
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            2,
+            40,
+            48,
+            50
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            84,
+            122,
+            124,
+            90
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            2,
+            40,
+            84,
+            14
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            48,
+            122,
+            124,
+            126
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            2,
+            40,
+            122,
+            116
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            48,
+            84,
+            124,
+            24
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            2,
+            40,
+            124,
+            114
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            48,
+            84,
+            122,
+            26
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            2,
+            48,
+            84,
+            6
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              5,
+              14,
+              5
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            40,
+            122,
+            124,
+            134
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              5,
+              14,
+              5
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            2,
+            48,
+            122,
+            108
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            40,
+            84,
+            124,
+            32
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            2,
+            48,
+            124,
+            106
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            40,
+            84,
+            122,
+            34
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            2,
+            84,
+            122,
+            72
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            40,
+            48,
+            124,
+            68
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            2,
+            84,
+            124,
+            70
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            40,
+            48,
+            122,
+            70
+          ],
+          "right_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              1,
+              22,
+              1
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            2,
+            122,
+            124,
+            32
+          ],
+          "left_type": {
+            "conductor": 70,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            40,
+            48,
+            84,
+            108
+          ],
+          "right_type": {
+            "conductor": 35,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              2,
+              20,
+              2
+            ],
+            "necessary_k3_gate": false,
+            "phi": 24,
+            "simple_rank": 24,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "degree": 168,
+      "minimum_simple_rank": 8,
+      "passing_splits": 1,
+      "representative": [
+        1,
+        25,
+        79,
+        121,
+        127,
+        151
+      ],
+      "splits": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "left": [
+            1,
+            25,
+            79,
+            63
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 24,
+            "stabilizer": [
+              1,
+              41
+            ]
+          },
+          "right": [
+            121,
+            127,
+            151,
+            105
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 24,
+            "stabilizer": [
+              1,
+              41
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3
+          ],
+          "left": [
+            1,
+            25,
+            121,
+            21
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": 14,
+            "hodge_numbers": [
+              1,
+              6,
+              1
+            ],
+            "necessary_k3_gate": true,
+            "phi": 48,
+            "simple_rank": 8,
+            "stabilizer": [
+              1,
+              17,
+              25,
+              41,
+              89,
+              121
+            ]
+          },
+          "right": [
+            79,
+            127,
+            151,
+            147
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": 14,
+            "hodge_numbers": [
+              1,
+              6,
+              1
+            ],
+            "necessary_k3_gate": true,
+            "phi": 48,
+            "simple_rank": 8,
+            "stabilizer": [
+              1,
+              17,
+              25,
+              41,
+              89,
+              121
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "left": [
+            1,
+            25,
+            127,
+            15
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            79,
+            121,
+            151,
+            153
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5
+          ],
+          "left": [
+            1,
+            25,
+            151,
+            159
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            79,
+            121,
+            127,
+            9
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "left": [
+            1,
+            79,
+            121,
+            135
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            25,
+            127,
+            151,
+            33
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4
+          ],
+          "left": [
+            1,
+            79,
+            127,
+            129
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            25,
+            121,
+            151,
+            39
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5
+          ],
+          "left": [
+            1,
+            79,
+            151,
+            105
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 24,
+            "stabilizer": [
+              1,
+              41
+            ]
+          },
+          "right": [
+            25,
+            121,
+            127,
+            63
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 24,
+            "stabilizer": [
+              1,
+              41
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4
+          ],
+          "left": [
+            1,
+            121,
+            127,
+            87
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            25,
+            79,
+            151,
+            81
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5
+          ],
+          "left": [
+            1,
+            121,
+            151,
+            63
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 24,
+            "stabilizer": [
+              1,
+              41
+            ]
+          },
+          "right": [
+            25,
+            79,
+            127,
+            105
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              3,
+              18,
+              3
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 24,
+            "stabilizer": [
+              1,
+              41
+            ]
+          }
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5
+          ],
+          "left": [
+            1,
+            127,
+            151,
+            57
+          ],
+          "left_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          },
+          "right": [
+            25,
+            79,
+            121,
+            111
+          ],
+          "right_type": {
+            "conductor": 168,
+            "forced_k3_picard_rank": null,
+            "hodge_numbers": [
+              4,
+              40,
+              4
+            ],
+            "necessary_k3_gate": false,
+            "phi": 48,
+            "simple_rank": 48,
+            "stabilizer": [
+              1
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "schema": "wst-fermat-seed-k3-rank-gate/v1",
+  "scope": "Necessary rational Hodge-type and rank gate only; no cycle, period match or geometric realization claimed."
+}
