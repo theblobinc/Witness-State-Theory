@@ -1,0 +1,30 @@
+{
+  "module": "HodgeFermatLocalRoot",
+  "source_path": "lean/drafts/HodgeFermatLocalRoot.lean",
+  "source_commit": "b9af92ea29d0bda84ff1aa39800e02a44fae6ac9",
+  "source_sha256": "f1826cafb5e551115953f79294358526e1d73bf2caee35023549d1b0c04ba4b3",
+  "olean_sha256": null,
+  "rc": 1,
+  "qualification": "UNQUALIFIED",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependency": {
+    "module": "HodgeFermatCoordinateChart",
+    "olean_sha256": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "rc": 0
+  },
+  "errors": [
+    {
+      "line": 146,
+      "declaration": "localRoot_continuousAt",
+      "message": "ContinuousAt.comp elaborates incorrect inner function: hc has ContinuousAt (fun z => g z / a^6) v, expected ContinuousAt (HDiv.hDiv (g v)) (a^6). Explicit function arguments needed."
+    },
+    {
+      "line": 241,
+      "declaration": "graphOpen_isOpen",
+      "message": "ContinuousAt.comp elaborates incorrect inner function: hp continuous at x for pair (coordinate,branch), expected partial Prod.mk at branch value. Explicit function arguments needed."
+    }
+  ],
+  "audits": "Failed module; graphOpen_isOpen and graphHomeomorph depend on sorryAx. Do not count any declarations from this failed compile.",
+  "scope": "Draft actual normalized slice graph chart. No qualified graph homeomorphism, smooth structure, orientation or fundamental-class theorem. Terminal rc1 after reduced openness proof; no duplicate full-module retry."
+}
