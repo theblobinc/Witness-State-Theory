@@ -17,6 +17,10 @@ CHECKOUT = Path("/work/client")
 BWRAP = ["bwrap", "--unshare-all", "--die-with-parent", "--ro-bind", "/", "/",
          "--dev", "/dev", "--proc", "/proc", "--tmpfs", "/tmp", "true"]
 
+def source_scope():
+    p=Path("/opt/wst-checker/source-scope.json")
+    return json.loads(p.read_text()) if p.is_file() else {"kind":"full"}
+
 def probe():
     approved_checkout(CHECKOUT, CLIENT)
     toolchain_path(CHECKOUT)
@@ -27,7 +31,7 @@ def probe():
         raise ValueError("refuse root checker")
     result = subprocess.run(BWRAP, capture_output=True, text=True, timeout=30)
     return {"kind": "sandbox-probe", "lean": version, "uid": os.getuid(),
-            "client_commit": CLIENT, "sandbox_rc": result.returncode,
+            "client_commit": CLIENT, "source_scope": source_scope()["kind"], "sandbox_rc": result.returncode,
             "sandbox_stderr": result.stderr[-2000:], "ready": result.returncode == 0}
 
 def main():
@@ -44,6 +48,9 @@ def main():
     if a.mode == "probe":
         return 0
     ident = problem_id(a.id)
+    scope=source_scope()
+    if scope["kind"]!="full" and (scope["kind"]!="pinned-target-smoke" or scope.get("fixture")!="proofs/"+ident+".lean" or scope.get("proof_sha256")!=a.sha256):
+        raise ValueError("diagnostic image only permits its pinned fixture")
     if not a.candidate or not a.candidate.is_file():
         raise ValueError("missing candidate")
     data = a.candidate.read_bytes()
