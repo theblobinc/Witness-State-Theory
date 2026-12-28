@@ -1,0 +1,107 @@
+{
+  "schema": "wst-hodge-relative-singular-cohomology-qualification/v1",
+  "scope": "One kernel-qualified shared module, 14 standard-only audited declarations. Actual integral singular chains for a universe-zero topological pair, actual inclusion-induced chain morphism, quotient complex and degreewise projection exactness, integral dual cocycle/coboundary quotient in all positive degrees (including H²/H⁴), ambient-annihilator equivalence, quotient beta and differential intertwining. No degreewise left injectivity or pair/cohomology LES, excision, Thom, cap, duality, Chern or geometric identification claimed. Prior failed sources not counted; no dependent draft compiled.",
+  "modules": {
+    "HodgeRelativeSingularCohomology.lean": {
+      "source": "HodgeRelativeSingularCohomology.lean",
+      "git_blob_sha1": "90c1b0e70790973647776de515f2657db1d14409",
+      "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+      "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd",
+      "log_sha256": "40156086744a8ee770207597c1fcb5090f3d66c49d5b278073addb85ee78131c",
+      "receipt_sha256": "fe1334c8f784d3bdb9083fbf7e7f90b61d0abf11e0118fcb425c0dfa37b14d48",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {},
+      "mathlib_dependency_oleans": {
+        "Mathlib/AlgebraicTopology/SingularHomology/Basic.olean": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Mathlib/Algebra/Category/ModuleCat/Abelian.olean": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Mathlib/Algebra/Category/ModuleCat/Colimits.olean": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "Mathlib/LinearAlgebra/Quotient/Basic.olean": "0b7ca7d9a0ddceb00f9891bb8a763b379c175a123c506e9237bcb32a12e024ff"
+      },
+      "seconds": 3.676,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 14,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.RelativeSingularCohomology.relativeToAmbient_delta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.image_preserved": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.relD_squared": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.relD_shape": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.relativeComplex": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.projectionChains": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.projection_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.image_eq_projection_ker": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.delta_squared": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.relativeCohomologySucc": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.relativeCohomology2": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.relativeCohomology4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.ambientToRelative_mkQ": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSingularCohomology.relativeCochainEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.RelativeSingularCohomology.relativeToAmbient_delta' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.image_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.relD_squared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.relD_shape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.relativeComplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.projectionChains' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.projection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.image_eq_projection_ker' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.delta_squared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.relativeCohomologySucc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.relativeCohomology2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.relativeCohomology4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.ambientToRelative_mkQ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSingularCohomology.relativeCochainEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
