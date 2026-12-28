@@ -1,0 +1,135 @@
+{
+  "schema": "wst-hodge-lean-small-relative-deformation-retract-qualification/v1",
+  "qualified": true,
+  "scope": "Actual B=C(X)/C(A), Q=C(X)/(C(A)+C(U)+C(V)), q actual quotient chain morphism. The kernel complex K equals the actual image of the three-image denominator in B, and uses actual restricted differential. Qualified complement-basis graded section Q→B. Under a supplied actual Mathlib Homotopy (identity Q) 0, constructs H=s h q and R=id−dH−Hd, proves chain commutation, qR=0, R fixes K, actual restricted retraction, inclusion/retraction inverse on K, actual Mathlib HomotopyEquiv K B and categorical homology iso every degree. No long exact sequence, no assumption that graded section is a chain map, and no actual quotient contraction/geometric exactness/mesh premise discharged here. Dual cohomology comparison not asserted by this module. Draft retained as provenance.",
+  "modules": {
+    "HodgeSmallRelativeDeformationRetract.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSmallRelativeDeformationRetract.lean",
+      "git_blob_sha1": "2ba4b15e81bdd3a4b1425be8f220679b2ce1db21",
+      "source_commit": "a55c1619dd6b59e2be9e3d028a01ca825f7a6667",
+      "source_sha256": "c67882a79c198cc462fdbda521160109b7a33d733fd65f19174c477a8a7a0149",
+      "olean_sha256": "7c70d8e49f347a71354d888738b59bb711d550b252f7ad06945687bd6eb72b5f",
+      "log_sha256": "9994b8378ba627b44ff9f615bc98d573dcb1a31df19bd4cc89724fa16f434162",
+      "receipt_sha256": "89a05c501d90c162688361a727cb62fbf3ddd210c2047c71b432bfc707aee899",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeSmallQuotientFreeCore": {
+          "source_sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8",
+          "olean_sha256": "9a09e34d8cecb30a6b6bf6deaf59d359783ce627e4e0a296dbd6f2315584b369"
+        },
+        "HodgeActualSmallQuotientContraction": {
+          "source_sha256": "4cf0836834caa36683bce630709ed75123d86bfdafc9916058e06e6bc022ecef",
+          "olean_sha256": "09d53ed0600a64b0ecf8a23f3151a27457ab9bd62c3f1ab03841975a295849ee"
+        }
+      },
+      "seconds": 8.514,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 18,
+        "actual_count": 18,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SmallRelativeDeformationRetract.qAt_comm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.qAt_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.qAt_beta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.sAt_qAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.K_eq_denominator_image": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.K_preserved": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.smallRelativeComplex": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.iAt_qAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.liftAt_beta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.iAt_liftAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.retractAt_comm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.retractAt_qAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.retract_incl": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.iAt_retractAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.incl_retract": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.retractHomotopy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.relativeHomotopyEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeDeformationRetract.relativeHomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.SmallRelativeDeformationRetract.qAt_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.qAt_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.qAt_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.sAt_qAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.K_eq_denominator_image' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.K_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.smallRelativeComplex' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.iAt_qAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.liftAt_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.iAt_liftAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.retractAt_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.retractAt_qAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.retract_incl' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.iAt_retractAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.incl_retract' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.retractHomotopy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.relativeHomotopyEquiv' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.SmallRelativeDeformationRetract.relativeHomologyIso' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+      }
+    }
+  }
+}
