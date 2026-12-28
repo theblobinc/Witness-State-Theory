@@ -1,0 +1,25 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeNormalCubeCoordinates.lean",
+  "source_commit": "92ce766b5dfa8e15506c8caabd07e8e2955e4f07",
+  "source_git_blob_sha1": "25c1d067af3f6503f85779633191a719c2180158",
+  "source_sha256": "f6418140e5d2757436273135fcae99b9ca561cd3abcbf1213fac669659a6c3fb",
+  "olean_sha256": "b9349717ff9667fa167d4b6e2491c950e1d53d14e1bf5e111049c2f3b52a51c3",
+  "lean_version": "4.35.0",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "qualification_method": "Exact compiled source and olean reconciled; separately imported hash-pinned olean and audited declarations (rc 0).",
+  "audit_source_sha256": "ae8b55108c7fd4467cfd1c387459fd4a19c61c1bd8ae212eb19ed11a027e5d7e",
+  "audit_rc": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "normalRealHomeomorph",
+    "cubeIntoBall",
+    "cubeIntoBall_continuous",
+    "cubeIntoBall_injective"
+  ],
+  "scope": "Actual complex normal vector space homeomorphism with four real coordinates and continuous injective genuine cube embedding into every positive open normal ball. No radial retract, homology rank, or Thom claim."
+}
