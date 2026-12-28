@@ -1,0 +1,44 @@
+{
+  "schema": "wst-hodge-research-job/v1",
+  "id": "020-five-character-v2",
+  "source_scope": "Split character orthogonality from failed covariance draft; qualification of exact encoded five-axis character sums only",
+  "sources": [
+    {
+      "name": "HodgeTameLocalDFT.lean",
+      "sha256": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44"
+    },
+    {
+      "name": "HodgeTameTensorDFT.lean",
+      "sha256": "089f54c2e3ec6939b1b63f162516b633da3b08943c821fd4a19a0c0a34ea855a"
+    },
+    {
+      "name": "HodgeTameTraceDual.lean",
+      "sha256": "a8918e64a26b41e6542c0db2e1a6ef473763203cc2a87aa07c35a1b007a70d26"
+    },
+    {
+      "name": "HodgeTameFiveCharacter.lean",
+      "sha256": "d84b75840b6378ab8b42bcba7a062066d4e4ab72f47b7d35644639ae7b47f504"
+    }
+  ],
+  "audit_names": [
+    "HodgeTameFiveCharacter.scalar4",
+    "HodgeTameFiveCharacter.mul4_comm",
+    "HodgeTameFiveCharacter.mul4_zero",
+    "HodgeTameFiveCharacter.zero_mul4",
+    "HodgeTameFiveCharacter.mul4_one",
+    "HodgeTameFiveCharacter.one_mul4",
+    "HodgeTameFiveCharacter.scalar4_right",
+    "HodgeTameFiveCharacter.five_character_product4",
+    "HodgeTameFiveCharacter.five_character4",
+    "HodgeTameFiveCharacter.scalar3",
+    "HodgeTameFiveCharacter.mul3_comm",
+    "HodgeTameFiveCharacter.mul3_zero",
+    "HodgeTameFiveCharacter.zero_mul3",
+    "HodgeTameFiveCharacter.mul3_one",
+    "HodgeTameFiveCharacter.one_mul3",
+    "HodgeTameFiveCharacter.scalar3_right",
+    "HodgeTameFiveCharacter.five_character_product3",
+    "HodgeTameFiveCharacter.five_character3",
+    "HodgeTameFiveCharacter.mul3_assoc"
+  ]
+}

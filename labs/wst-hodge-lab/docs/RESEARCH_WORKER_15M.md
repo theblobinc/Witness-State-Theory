@@ -38,3 +38,8 @@ Three local worker tests use an isolated fake compiler to check one-job-per-tick
 ## Deployment readback (2026-12-27 Pacific / 2026-12-28 UTC)
 
 Production-4 returned rc0 for daemon reload and timer enable/start; independent `systemctl show` confirmed `ActiveState=active`, `UnitFileState=enabled`, next calendar activation 2026-12-28 00:30Z (Dec 27 16:30 Pacific). The manual smoke job returned genuine Lean rc0 in 12.724 seconds, one axiom-free declaration. [Smoke receipt](../witnesses/research-worker-smoke-receipt.json). The first proof candidate's manifest SHA-256 is `d4fc6331e42ea6404cd9268a419ed70a4e5d31f5aacb6d6fc283e9722b9d581d`; it was queued with verified source hashes. No rank counts or proof inventory changed.
+
+
+### Research worker first real job and next queued revision
+
+`010-five-action-v1` returned terminal `failed` at 00:19:36Z: the three previously qualified dependencies rebuilt rc0 with identical olean hashes; `HodgeTameFiveAction.lean` rc1 (two five-axis translation goals remain unsolved). The character-product and character-orthogonality statements reported standard-only axiom audits, but the full module failed and no declarations are counted. The worker correctly stayed operational and retained the terminal failure. A new immutable job `020-five-character-v2` isolates the character-product/orthogonality subproofs from the failed translation goals (19 expected audits). Manifest hash independently read back `99d563b38ee833772d947daf8b26a308ee9dddfb5dd924b53eb1117f6c714a58`. This is queued, not yet qualified. The timer remains enabled and active. Other MCP sessions can replenish the queue with disjoint approved candidates; no automatic AI proof synthesis is asserted.
