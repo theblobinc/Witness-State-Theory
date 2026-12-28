@@ -1,0 +1,109 @@
+{
+  "schema": "wst-hodge-relative-pair-degreewise-qualification/v1",
+  "scope": "One kernel-qualified shared module, 12 standard-only audited declarations. Actual singular simplex inclusion is injective; explicit coproduct degreewise retraction, actual inclusion→ambient→relative chains degreewise injective/exact/surjective, integral cochain restriction extension and annihilator factorization, nested actual subspace image P≤Q, exact degreewise Q/P→C/P→C/Q and actual right quotient chain morphism. Reduced-import core does not claim categorical ShortExact, triple/cohomology LES, subdivision/excision, Thom, cap/duality or geometric identification. Stronger HodgeRelativePairExact draft retained separately; two missing categorical import oleans not downloaded.",
+  "modules": {
+    "HodgeRelativePairDegreewiseExact.lean": {
+      "source": "HodgeRelativePairDegreewiseExact.lean",
+      "git_blob_sha1": "174c35da8bd24a703cdcf86eb4439d9836e05a93",
+      "source_sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77",
+      "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03",
+      "log_sha256": "e0d79803612bf078cde6fdb7e9b0930bf58d4ae0ec576b61f8cb4b470a1d10b1",
+      "receipt_sha256": "ae0be6fb8d8cfe82ecfc4851600db0df7f6984565954a87345349207deb46087",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeRelativeSingularCohomology.lean": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/Topology/Category/TopCat/EpiMono.olean": "13f48efd4081fe3d0ab653691ac6deb3327a18e409a8b578e10ffe9aa7f79674",
+        "Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.olean": "2b87851e7f5707f6241d60f96ed06bc15b506e8f5c8a24b573994755a85ec4f9"
+      },
+      "seconds": 3.748,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 12,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.RelativePairDegreewiseExact.simplexRetraction_spec": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.actualSimplexInclusion_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.actualRetraction_spec": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.pair_degreewise_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.inclusion_degree_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.restrict_extend": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.restrict_kernel_lift": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.nestedImages": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.tripleLeft_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.tripleRight_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.triple_range_eq_ker": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativePairDegreewiseExact.tripleRightChains": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output_scope": "Exact axiom audit excerpt; harmless deprecation/style warnings omitted. Full transcript SHA-256 above.",
+      "output": "'WST.Hodge.RelativePairDegreewiseExact.simplexRetraction_spec' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.actualSimplexInclusion_injective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.actualRetraction_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.pair_degreewise_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.inclusion_degree_injective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.restrict_extend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.restrict_kernel_lift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.nestedImages' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.tripleLeft_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.tripleRight_surjective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.triple_range_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativePairDegreewiseExact.tripleRightChains' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "prior_failed_attempt": {
+        "source_blob": "1ad0c018aa140f31cd69ac66043cfd59707389b4",
+        "source_sha256": "e5864997da08a7b173b928e0b0c869bfa8ebe755602163f0da3d6c5dfa4cdc1a",
+        "log_sha256": "5b04b4a551eb024cd10f9b23bf683463069f222f79c1d87fc3d553431a2f15d6",
+        "returncode": 1,
+        "seconds": 3.742,
+        "reason": "Missing explicit nesting hypothesis binder; corrected in this successful source, failed audits not counted."
+      }
+    }
+  }
+}
