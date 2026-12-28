@@ -1,0 +1,80 @@
+{
+  "schema": "wst-hodge-cube-local-sphere-reduction-qualification/v1",
+  "scope": "Actual cubical boundary and point-support relative homology equivalent to actual reduced Euclidean sphere homology, under explicitly stated ambient augmented acyclicity. Conditional rank-one composition. No unconditional whole-group claim until the stated acyclicity and sphere induction are supplied.",
+  "modules": {
+    "HodgeCubeLocalSphereReduction.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeCubeLocalSphereReduction.lean",
+      "git_blob_sha1": "3534995c76031eef6c4a888b721b4bb226d62eb7",
+      "source_sha256": "cccca9a1fc98b8c94bda10a52423314fe1184d99e992389ac4d7b7c66f7c3a73",
+      "olean_sha256": "89ad064b4ed3e4f42acc537e2deeaa0539ed6aa27ab0b33ad7b82a997296dbda",
+      "log_sha256": "cff78e3fb913588cf89a7eb74b23c83ce0a11cc5103e5175a05272837446de9e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeCubeBoundaryAugmented.lean": {
+          "source_sha256": "7207d377e00a4dc02e5d79746c31d562ff93d202ba77328f8c7643871ce9f36f",
+          "olean_sha256": "ddd3e0c4f69082c8b11c2e950a8377ab9e14b4ca5556efbb7f7befe3aacb1da3"
+        },
+        "HodgeAugmentedRelativePair.lean": {
+          "source_sha256": "86c0f92fa9fcce0c585ec7c4d92874bd038119424772c224511defd4056fb2ee",
+          "olean_sha256": "5ee868fb714e0b37d00de12d78f7992cb0a395150c98726464894e730dac7838"
+        },
+        "HodgeCubePunctureRelative.lean": {
+          "source_sha256": "6045a880572e21d51b0c2ead35a55aad86f73c9655ce9e806ca9339ad1466b91",
+          "olean_sha256": "779f4e8fcc1c3541c0a9763c9e689888b83560f82db37ad71640e6b31483f347"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib.Tactic.Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Mathlib.GroupTheory.Perm.Sign": "2203318d20d2d951cf9a09ab12531ca8ee0a97bf1eced025816cc9d5ca018061",
+        "Mathlib.Topology.Order.Lattice": "2df3806dc63bcaf61a05c3b6f51e464c3f5fdabb6f9557bffef6660d225daf95",
+        "Mathlib.Tactic.Linarith": "ff06a7dd7e1dad7f0b361e2d9a3ed46d9444c1be90cd656130cc8e41db0fdadb",
+        "Mathlib.Tactic.Ring": "d63e8217a9f5786c3f673020dd6db2ac45b5d72ff1185a899d431b3e80005c7e",
+        "Mathlib.Analysis.Real.Sqrt": "dccf40c23b01c4af18501fcf9c482b9529bc558de2cbed92e9ab9eba7492a52f",
+        "Mathlib.Tactic.FieldSimp": "b723e31f1be028b59f70a8085799ed4ba8af06b702a2691a796cc07a67ff73d2",
+        "Mathlib.Algebra.BigOperators.Intervals": "c396aff316bccfef726e56a7278bce470b8f6eb8ac8ee351a2571d0af6f36a0c",
+        "Mathlib.Algebra.BigOperators.Ring.Finset": "cb6bbc7bb64dcfb91cd93bc6d782b492b7500932586d3283d7a880b7f75e47ce",
+        "Mathlib.AlgebraicTopology.SingularHomology.Basic": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Mathlib.Algebra.Category.ModuleCat.Abelian": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Mathlib.Algebra.Category.ModuleCat.Colimits": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "Mathlib.AlgebraicTopology.SimplexCategory.Basic": "c9f76594ecabd3027bcbcb31c8c9f11f31c1c501e9097fee1430078fed1d8803",
+        "Mathlib.Tactic.NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "Mathlib.LinearAlgebra.Quotient.Basic": "0b7ca7d9a0ddceb00f9891bb8a763b379c175a123c506e9237bcb32a12e024ff",
+        "Mathlib.Data.List.Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Mathlib.Data.Fintype.Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Mathlib.Data.Fintype.BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Mathlib.Data.Fintype.Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Mathlib.Data.Fintype.Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 13.123,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.CubeLocalSphereReduction.cubeBoundarySphereEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubeLocalSphereReduction.cubeLocalSphereEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubeLocalSphereReduction.cubeLocalRankOneOfSphere": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
