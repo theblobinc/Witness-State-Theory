@@ -35,9 +35,7 @@ even \(n\) and zero for odd \(n\)). Combining this with the
 prism gives a contraction of \(D(Y)\) without treating its H₀
 as zero in the unaugmented complex.
 
-The actual all-degree prism face laws are qualified, but the
-general signed chain homotopy, actual augmented wrapping and this
-contraction must still be formally assembled.
+The actual [all-degree prism homotopy](../lean/drafts/HodgeGeneralPrismHomotopy.lean) and [shifted augmented singular complex](../lean/HodgeAugmentedSingularComplex.lean) are now kernel-qualified. The point basis and alternating contraction, then the shifted augmentation-compatible prism wrapping, remain to be formally qualified.
 
 ## 2. Actual small-cover short exact sequence
 
@@ -95,8 +93,7 @@ since the middle is exact at that degree; its preimage \(m\)
 projects to the required cycle. For injectivity, if \(a=db\),
 subtract \(i(b)\) from \(m\), leaving a middle cycle, which
 bounds by exactness at the other pertinent degree; project the
-bounding chain. This is the actual algebraic mechanism to
-formalize if the abstract LES imports are unavailable.
+bounding chain. This is now kernel-qualified, both as an [explicit additive connecting isomorphism](../lean/drafts/HodgeAdditiveConnecting.lean) and as a [categorical integral ModuleCat connecting equivalence](../lean/drafts/HodgeModuleCatConnecting.lean) with the exact short-exact and acyclic-middle hypotheses. Concrete augmented small-cover exactness and contractibility still must be instantiated.
 
 ## 3. Sphere induction using the actual Euclidean sphere
 
@@ -111,9 +108,7 @@ its open set with \(\mathbb R^m\), which has the literal linear
 contraction to zero. Their intersection, in either chart, is
 \(\mathbb R^m\setminus\{0\}\), and actual continuous radial
 normalization yields deformation retraction onto \(S^{m-1}\).
-These are explicit geometric maps, whose actual continuity,
-inverse identities, nonzero denominator and homotopy endpoints
-are being formalized.
+These explicit geometric maps, their actual continuity, inverse identities, nonzero denominators and homotopy endpoints are now [kernel-qualified](../lean/HodgeSphereCoverDeformation.lean). The discrete signed zero sphere and ordered boundary homeomorphism are also [qualified](../lean/HodgeSphereZeroModel.lean); its actual augmented H₁ computation remains in progress.
 
 Apply §2 and actual homotopy invariance to obtain
 \[
@@ -147,15 +142,7 @@ ambient augmented complex is contractible. The actual interval
 relative generator has already been kernel-qualified, so \(d=1\)
 also has the direct proof.
 
-The qualified collar pair homotopies identify the boundary-relative
-model with the actual collar-union-relative model once the general
-pair prism is applied. The actual punctured cube deformation to the
-boundary and nested relative exact sequence then identify
-point-support relative homology, without asserting a continuous
-retraction of the entire cube onto the boundary. For the latter
-step note the actual puncture relative endpoint chain maps have
-already been qualified as zero; the general relative prism must
-give their homotopy to identity to contract the kernel.
+The actual [closed cube contraction](../lean/HodgeCubeAmbientContraction.lean) to its center is now qualified. The [general relative signed prism](../lean/drafts/HodgeGeneralPrismRelative.lean), together with actual punctured-cube deformation and the nested relative exact sequence, now independently qualifies actual [boundary and collar to point-support relative chain and cochain equivalences](../lean/HodgeCubePunctureRelative.lean), with induced homology and cohomology isomorphisms. This does not assert a continuous retraction of the closed cube to its boundary.
 
 In a group isomorphic to \(\mathbb Z\), an element with an
 integral evaluation +1 is the full primitive generator, not merely
@@ -163,12 +150,6 @@ a split primitive element. Thus the actual cubical cup route and
 this rank-one induction are complementary and essential: neither
 is a substitute for the other.
 
-The remaining Lean slices are actual augmented complex and
-constant-point contraction; actual two-open-cover exact image
-sequence and augmentation extension; generic explicit connecting
-isomorphism; actual stereographic cover, contractions and
-intersection sphere deformation; actual general prism and relative
-transport; then actual rank-one induction and primitive-generator
-identification. This plan concerns local orientation and does not
+The [actual full-relative cubical orientation](../lean/HodgeCubePairPrimitive.lean) is now qualified, including evaluation +1, nonzero class and split integral summand. The remaining Lean slices are actual augmented point contraction and prism wrapper; actual two-open-cover exact image sequence and augmentation extension; actual shifted augmented relative sequence; actual reduced H₀ of the zero sphere and sphere induction; then actual entire-group rank-one and signed generator identification. All other dependencies listed above have exact public receipts. This plan concerns local orientation and does not
 yet prove a global fundamental class, Thom class, Poincaré duality,
 Chern comparison or Hodge theorem.
