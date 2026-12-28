@@ -1,0 +1,43 @@
+{
+  "schema": "wst-hodge-primitive-integer-relation-qualification/v1",
+  "scope": "One standard-only shared theorem: if every integral linear relation has all coefficients divisible by p>1, then every relation has all coefficients zero, by exact strong induction on natAbs. This is the modular-to-integral relation descent, conditional on the divisibility premise. Actual modular independence, rank assembly, lifted lattice bound and geometry remain separate. No additional literal rank/DFT/source-binding qualification. Existing prebuilt cache only; source/log/olean and four direct Mathlib dependency artifacts independently rehashed.",
+  "modules": {
+    "HodgePrimitiveIntegerRelation.lean": {
+      "source": "HodgePrimitiveIntegerRelation.lean",
+      "git_blob_sha1": "4227fc9da88a86d88f75cc10c7dca2621952bdde",
+      "original_draft_git_blob_sha1": "e25c455e4fd8380f5e5f24d3698de03e8dcb6b47",
+      "source_change": "Only umbrella import Mathlib.Tactic replaced by cached targeted Ring.Finset, ByContra, Data.Int.Basic, Std imports; theorem statement/proof unchanged.",
+      "source_sha256": "29d1b4bdaf5ee464fca43753c727a7819be4fceb21b8d1403b3d2eb9526b11d6",
+      "olean_sha256": "7c5d3a7f293a051c14ff7c04d7ebba4fb85b68dad86dd9f4b5f4eb7cfef105d2",
+      "log_sha256": "19a8f20294b6fa73f0dcc5949cd965c08d9e567da08fba8f4c84a9d458b2b60f",
+      "receipt_sha256": "ae270b34be961230c3e3c1211cbd8f1fee3a78d3614f1d53dc1532c2667be408",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_oleans": {
+        "Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643",
+        "Mathlib/Algebra/BigOperators/Ring/Finset.olean": "cb6bbc7bb64dcfb91cd93bc6d782b492b7500932586d3283d7a880b7f75e47ce",
+        "Mathlib/Tactic/ByContra.olean": "bd9a54fa6f11957fe730c0f91770cddb42b91d6538d82ad37be8ddcac163ba49",
+        "Mathlib/Data/Int/Basic.olean": "b4efea0f25ce53819ff30fd3c7c5dfa2de4d433a6669ab89d38359e429fc7337"
+      },
+      "seconds": 24.007,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 1,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.PrimitiveIntegerRelation.relation_coeff_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.PrimitiveIntegerRelation.relation_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
