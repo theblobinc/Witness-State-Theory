@@ -1,0 +1,56 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportCochainGluing",
+  "source_path": "lean/HodgeSupportCochainGluing.lean",
+  "source_commit": "a0d8f86becda13c49cffec95c4b1a49ca0226e83",
+  "source_blob": "14147e7215a3c05cf974350e6953b13bf7627e69",
+  "source_sha256": "d7f424d53288ef41dd2e0a15a50ae26f006c1a838240ea1cc6bb854dfcd76ea1",
+  "kernel_exit_code": 0,
+  "olean_sha256": "2c32425e4d7f0aedcb2093019ac5ebfacaf5e39b4921e3a36183551d22bf4d13",
+  "compile_log_sha256": "9d47d7055b6db447ccaca872ba9c08e5e26787e0ddf58ca02a49131b8b866c4e",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportMayerVietoris": "aedfaadf21aeaf6486922247a90799749990bc4c845367e9aba81cde0d32cb83"
+  },
+  "audits": {
+    "WST.Hodge.SupportCochainGluing.keepU_mem_inter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportCochainGluing.retract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportCochainGluing.retract_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportCochainGluing.dual_right_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportCochainGluing.dual_left_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportCochainGluing.dual_exact_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 6,
+    "axiom_free": 0,
+    "standard_only": 6,
+    "unexpected": 0
+  },
+  "scope": "Actual degreewise split supported relative cochain exact sequence using singular-simplex projectors and quotient descent. Splitting is only degreewise, not a chain splitting. No LES, global supported class or geometric cycle claim."
+}
