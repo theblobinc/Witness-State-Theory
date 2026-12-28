@@ -1,0 +1,127 @@
+{
+  "schema": "wst-hodge-lean-projective-exact-contraction-qualification/v1",
+  "qualified": true,
+  "scope": "For an N-indexed degreewise projective integral chain complex of additive commutative groups, under explicit surjectivity of the bottom differential and range(d_{n+1})=ker(d_n) in every degree, constructs actual additive and Z-linear contracting homotopy maps h_n:C_n→C_{n+1}. Proves d_0 h_0=id and d_{n+1} h_{n+1}+h_n d_n=id for every n, including the degree-one and degree-two endpoint specializations, and the dual additive-functional identities by precomposition at bottom and every positive degree. Uses previously qualified projective cycle-section and adjacent-chain modules. No actual small-quotient exactness, singular-chain comparison, geometry, UCT, cap or integral evaluation is asserted.",
+  "modules": {
+    "HodgeProjectiveExactContraction.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeProjectiveExactContraction.lean",
+      "git_blob_sha1": "3c5fae419f0f90ea22f4232913cbab9f4a3d9517",
+      "source_commit": "828ea1364765302fdb0beb65198d40debe9dba6c",
+      "source_sha256": "5117eb38eabc166d801ea49767d3963b4266240bc5918549fc899efe1b3ebbb4",
+      "olean_sha256": "836db423649b1e0c68f298a7d2d2143ffc633ea935897ed70737f897d6d6d0db",
+      "log_sha256": "b08855385c091c9b35dccf39e5947a4f8b818a7c37f4b20f12dfcf0ea806460e",
+      "receipt_sha256": "e226ba5d619f578d833046c7964dc72a7a1558032bf0622cef48412ca1916c2d",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeProjectiveCycleSection": {
+          "source_sha256": "a2a0b9b9c36fb6bb9cb339768a5ed58fb9a57fadde57d7527140aa85ef50cb19",
+          "olean_sha256": "d03082cad233457b8a993debfbf87509466babbb73fa9cd28eb40dde19e0b3b9"
+        },
+        "HodgeAdjacentChainContraction": {
+          "source_sha256": "c5e570feeb9062e056718416646c23f3ce255c52d39fea268f9cbecebee638bb",
+          "olean_sha256": "0a6c7e97571da166f50dcf12d92dc776a4049652d31afc8d435151bd15eeb21a"
+        }
+      },
+      "seconds": 3.658,
+      "audit_seconds": 1.886,
+      "returncode": 0,
+      "compile_stdout": "",
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "returncode": 0,
+        "expected_count": 16,
+        "actual_count": 16,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.ProjectiveExactContraction.chain_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.addKerToLinKer": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.sectionAdd": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.sectionAdd_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.bottomAdd": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.bottomAdd_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.bottomKerAdd": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.bottomKerAdd_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.contraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.contraction_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.contraction_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.contractionLinear": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.contractionLinear_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.contractionLinear_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.dual_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ProjectiveExactContraction.dual_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.ProjectiveExactContraction.chain_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.addKerToLinKer' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.sectionAdd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.sectionAdd_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.bottomAdd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.bottomAdd_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.bottomKerAdd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.bottomKerAdd_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.contraction_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.contraction_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.contractionLinear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.contractionLinear_bottom' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.contractionLinear_positive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.dual_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ProjectiveExactContraction.dual_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    }
+  }
+}
