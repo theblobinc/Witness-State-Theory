@@ -1,0 +1,125 @@
+{
+  "schema": "wst-hodge-lean-small-quotient-free-core-qualification/v1",
+  "qualified": true,
+  "scope": "Actual integral singular chains for arbitrary TopCat universe-zero X and subsets A,U,V. The degreewise quotient by the sum of the three actual subspace inclusion images is linearly isomorphic to the free finite-support integer module on singular simplex indices outside all three actual inclusion images. Explicit coproduct projection, quotient/ambient sections, both inverse identities, basis generators, denominator equals projection kernel, degreewise Module.Free and Module.Projective. The actual denominator is preserved by the boundary, yielding actual quotient chain complex and quotient chain map. Degreewise section is not asserted to be a chain map. No acyclicity of the quotient, small-chain comparison, subdivision/mesh, excision, topological Thom/duality or geometric integral conclusion is asserted. Unqualified original drafts retained unchanged.",
+  "derived_from_draft": {
+    "git_blob_sha1": "cf5e57659b2436ce799d69516388dc8694a3278d",
+    "path": "labs/wst-hodge-lab/lean/drafts/HodgeSmallQuotientFree.lean",
+    "commit": "81da3f8aef0663d539f04ea9f948307e94fb9a05"
+  },
+  "modules": {
+    "HodgeSmallQuotientFreeCore.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSmallQuotientFreeCore.lean",
+      "git_blob_sha1": "80628074d3e5b38b31a8e2c70aef0a22bf20f5a2",
+      "source_commit": "78811e51a0898b773abea7063f9792b75a7696ec",
+      "source_sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8",
+      "olean_sha256": "9a09e34d8cecb30a6b6bf6deaf59d359783ce627e4e0a296dbd6f2315584b369",
+      "log_sha256": "c9a9df9725a2e755aeee9107f9c9eb15da50b2f85baa92d247e66e4de36b5206",
+      "receipt_sha256": "d28a6feece53df3a855b0a26cdd1983ff01d4e54c66ffd15eb97ae2e77562c0b",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeRelativeSingularCohomology": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd"
+        },
+        "HodgeRelativePairDegreewiseExact": {
+          "source_sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77",
+          "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib.Algebra.Module.Projective": "2d8951473771af53688fd2032bc9850754ad68adf00620150239b0b0ede7b31d",
+        "Mathlib.LinearAlgebra.Finsupp.VectorSpace": "b823fe776fb435fda090822294b639fa2aaf93bcde28b3cb77bc203d313e51aa"
+      },
+      "seconds": 4.078,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "returncode": 0,
+        "expected_count": 14,
+        "actual_count": 14,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SmallQuotientFreeCore.ambientProjection_generator": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.denominator_le_projection_ker": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.ambientSection_projection": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientProjection_section": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientBasis_generator": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.denominator_eq_projection_ker": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientBasis": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientFree": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientProjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.splitSection_spec": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientComplex": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientChainMap": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientFreeCore.quotientComplex_degreewiseProjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.SmallQuotientFreeCore.ambientProjection_generator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.denominator_le_projection_ker' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.ambientSection_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientProjection_section' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientIso' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientBasis_generator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.denominator_eq_projection_ker' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientBasis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientFree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientProjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.splitSection_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientComplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientChainMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientFreeCore.quotientComplex_degreewiseProjective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+      }
+    }
+  }
+}
