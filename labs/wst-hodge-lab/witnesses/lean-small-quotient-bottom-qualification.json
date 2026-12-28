@@ -1,0 +1,85 @@
+{
+  "schema": "wst-hodge-lean-small-quotient-bottom-qualification/v1",
+  "qualified": true,
+  "scope": "Actual singular quotient C(T)/(C(A)+C(U)+C(V)) with arbitrary universe-zero T and subsets A,U,V, under explicit set cover forall t:T, t∈U or t∈V. Proves standard zero-simplex uniqueness, actual continuous representative postcomposition and lift into a supporting subspace, every actual zero-simplex generator excluded by U or V, actual quotientMap degree zero vanishes, each actual Q0 element is zero, categorical IsZero Q0, and actual bottom differential d(1,0) is surjective. No openness needed for this bottom result. No positive-degree exactness, acyclicity, mesh, excision or integral geometric conclusion asserted.",
+  "modules": {
+    "HodgeSmallQuotientBottom.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSmallQuotientBottom.lean",
+      "git_blob_sha1": "a8cad82fe84da179f9995129aeac3258d13c2851",
+      "source_commit": "c129ff863d1b34787a73161e8ed8bd306c3dcb34",
+      "source_sha256": "4176e9d556ddafe381baf1ed423d3930c26a9b124c3bc1ec257b934df42e16a9",
+      "olean_sha256": "d29b0b50d4c107b19ecad9c7c8e50eaf6f251e7481c5212130080775f43791d2",
+      "log_sha256": "45d53852364a9701b0e136bc5074b085d349211bb4bad21339fe2d7b34bb0a1b",
+      "receipt_sha256": "fd1152e8115eac47799d8ca0c17158232edf9aa282ee131f7e2255b2100d1723",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeSmallQuotientFreeCore": {
+          "source_sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8",
+          "olean_sha256": "9a09e34d8cecb30a6b6bf6deaf59d359783ce627e4e0a296dbd6f2315584b369"
+        },
+        "HodgeActualSmallQuotientContraction": {
+          "source_sha256": "4cf0836834caa36683bce630709ed75123d86bfdafc9916058e06e6bc022ecef",
+          "olean_sha256": "09d53ed0600a64b0ecf8a23f3151a27457ab9bd62c3f1ab03841975a295849ee"
+        }
+      },
+      "seconds": 4.356,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 8,
+        "actual_count": 8,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SmallQuotientBottom.standardZero_single": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientBottom.representative_postcomp": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientBottom.inside_of_support": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientBottom.zeroSimplex_excluded": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientBottom.quotientMap_zero_degree": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientBottom.quotientZero_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientBottom.quotientZero_isZero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallQuotientBottom.actual_bottom_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.SmallQuotientBottom.standardZero_single' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientBottom.representative_postcomp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientBottom.inside_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientBottom.zeroSimplex_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientBottom.quotientMap_zero_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientBottom.quotientZero_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientBottom.quotientZero_isZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallQuotientBottom.actual_bottom_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    }
+  }
+}
