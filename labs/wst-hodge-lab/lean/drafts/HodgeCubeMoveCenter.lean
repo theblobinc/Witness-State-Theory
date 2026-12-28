@@ -1,6 +1,6 @@
 import HodgeCubeRealCoordinates
 
-/-! Actual coordinatewise moving-center homeomorphisms of the closed real cube.
+/-! UNQUALIFIED DRAFT (no kernel compile receipt). Actual coordinatewise moving-center homeomorphisms of the closed real cube.
 For an interior coordinate a, the Mobius map (x+a)/(1+a*x) is a genuine
 homeomorphism of [-1,1] fixing both endpoints. Product maps move the center
 to every interior point; this module does not yet assert a homology transport. -/
