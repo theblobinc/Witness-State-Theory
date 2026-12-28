@@ -1,0 +1,131 @@
+{
+  "schema": "wst-hodge-lean-radial-disk-core-qualification/v1",
+  "scope": "Generic actual continuous maps on closed unit disk, punctured disk and sphere subtypes of real normed vector spaces. Radial radius positive and bounded, exact continuous radial map on unit interval times puncture, time zero identity, time one actual boundary retraction, pointwise fixed sphere and retract-inclusion identity. Actual continuous absolute disk contraction map with endpoints. No packaged Mathlib Homotopy/ContractibleSpace claim, Euclidean rank specialization, relative singular homology, Thom generator or global Thom isomorphism.",
+  "input_git_blobs": {
+    "lean/drafts/HodgeLocalThomFiber.lean": "2539690a18852650001583e88b149a49c11088a9"
+  },
+  "finite_checks": {
+    "actual_normed_vector_space_generic": true,
+    "continuous_subtype_radial_map": true,
+    "actual_boundary_retract": true,
+    "fixed_sphere": true,
+    "continuous_absolute_disk_map": true,
+    "homotopy_type_not_instantiated": true
+  },
+  "modules": {
+    "HodgeRadialDiskCore.lean": {
+      "source": "lean/HodgeRadialDiskCore.lean",
+      "git_blob_sha1": "cd33c83c6a1330eb3751b747fa23e6cfbec952d7",
+      "source_sha256": "4030cfd5f7529c440d74aa912cf6552b4effc3c98e487bb9e4f503482392ff3d",
+      "olean_sha256": "3a08f1f7a1fb376bef0c0dfa6419cd847c49edd39e65b75620e3d3f5a55b8bbd",
+      "log_sha256": "bd745af1b611e83e2b22483934dfc5226224739238a15dd6a2f430c1f885b1b2",
+      "receipt_sha256": "5daea3b71a3d3a33a57179bd9bf1df71b9386d1c930b112d2439568f0c79fa0f",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {},
+      "mathlib_dependency_oleans": {
+        "Analysis/Normed/Module/Basic": "2a26ff71059b021e63ddf91cc8169ace878d39148c854ea9feb2175ea5eac647",
+        "Topology/UnitInterval": "757eb8128c7d4af378eda1d5d24da0090232801beb7f20254384235d73c51bcd",
+        "Topology/ContinuousMap/Basic": "26f23d7ac7da55951dfac270bc46b70ff2c6538edb083a7443ecba49430f343b",
+        "Topology/Algebra/Module/Basic": "970fdb0c4c2e85393b6a676c5d302e82617111f5b7e2f316876f135d6dbb779b",
+        "Tactic/Linarith": "ff06a7dd7e1dad7f0b361e2d9a3ed46d9444c1be90cd656130cc8e41db0fdadb",
+        "Tactic/Ring": "d63e8217a9f5786c3f673020dd6db2ac45b5d72ff1185a899d431b3e80005c7e",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 2.925,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 15,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "HodgeRadialDiskCore.radius_pos": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.radius_le_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.norm_radialValue": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.continuous_radialValue": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.radialMap": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.radial_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.radial_one_norm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.radial_fixed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.retract": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.retract_inclusion": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.radial_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.norm_contractionValue": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.diskContractionMap": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.diskContraction_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "HodgeRadialDiskCore.diskContraction_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "15 audited declarations; all standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
