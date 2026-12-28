@@ -1,0 +1,65 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatNormalBox.lean",
+  "source_commit": "915d3cef332e0331c8dc2049efcbdb974e26c3cb",
+  "source_git_blob_sha1": "65c386258e50bb2efbc1311806cf3e333351f3bf",
+  "source_sha256": "bf876f50dc28d7b158ea1b1e292166adbac32559eeeb17f7f3ada0d2ce090e35",
+  "olean_sha256": "0534adddaba33e4caeb75c478b256429c3f2de0be5aaa38fafb51f2cb978cc33",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatCommonSurface": "5dcdb94b2291280c3ab0a1c226a753d2187e8c51bb047043b101728ab4954cf6",
+    "HodgeFermatHyperplaneSquare": "d34a1ddca5277d7931402b06d214c8065fd042fb74fb2b1d11c99611174ca5f8",
+    "HodgeFermatFourCharts": "d4caafc12acaeb9b6a2aae14577b15796f80bd9330f208041be494b3d0e3c849"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "warnings": [
+    "Lean deprecation warnings for dif_pos/dif_neg/if_pos/if_neg syntax; no errors."
+  ],
+  "axioms": {
+    "WST.Hodge.FermatNormalBox.splitHomeomorph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalBox.split_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalBox.splitParamHomeomorph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalBox.normalBox_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalBox.normalChart_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalBox.boxDomain_isOpen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalBox.boxHomeomorph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalBox.box_map_of_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual local four-coordinate Fermat chart split into two complementary complex coordinates and two normal coordinates. Continuous mutually inverse split/join, positive-radius tangent and normal product balls contained in the actual open chart at a common-zero point, actual open box domain and homeomorphism, map of pairs: commonZero iff normal coordinate zero.",
+  "not_claimed": "No deformation retraction, smooth or holomorphic normal bundle, orientation, excision/Thom class, Chern class, cycle-class comparison or Hodge theorem."
+}
