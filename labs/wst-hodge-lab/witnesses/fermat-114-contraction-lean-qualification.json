@@ -1,0 +1,17 @@
+{
+  "scope": "arithmetic only; no formal geometric realization",
+  "results": {
+    "HodgeKalmarBoundaryConvolution.lean": {
+      "returncode": 0,
+      "stdout": "/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/HodgeKalmarBoundaryConvolution.lean:48:52: warning: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335f\u0335a\u0335l\u0335s\u0335e\u0335i\u0332t\u0332e\u0332_\u0332f\u0332a\u0332l\u0332s\u0332e\u0332\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/HodgeKalmarBoundaryConvolution.lean:59:51: warning: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335f\u0335a\u0335l\u0335s\u0335e\u0335i\u0332t\u0332e\u0332_\u0332f\u0332a\u0332l\u0332s\u0332e\u0332\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/HodgeKalmarBoundaryConvolution.lean:123:52: warning: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335f\u0335a\u0335l\u0335s\u0335e\u0335i\u0332t\u0332e\u0332_\u0332f\u0332a\u0332l\u0332s\u0332e\u0332\n'WST.Hodge.KalmarBoundary.geometricWeight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.KalmarBoundary.oneConvolution_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.KalmarBoundary.twoConvolution_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.KalmarBoundary.geometricWeight_eq_totient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.KalmarBoundary.totient_product_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.KalmarBoundary.kalmar_boundary_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.KalmarBoundary.first_five_boundary_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sha256": "d0f1105fd9d594d4813c74abe4cf3d5e924db4465875730c67ccccbf9f93b39c"
+    },
+    "Fermat114CMDiagonal.lean": {
+      "returncode": 0,
+      "stdout": "'WST.Fermat114CMDiagonal.complementary_types' depends on axioms: [propext]\n'WST.Fermat114CMDiagonal.finite_geom_telescopes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Fermat114CMDiagonal.finite_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sha256": "16ea67dd8f5898ef6a57b110c956d8c524dc1a2f3544b4f37b76c455ee048d02"
+    }
+  }
+}
