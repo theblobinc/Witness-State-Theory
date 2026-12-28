@@ -1,0 +1,30 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgePrismSignedSum.lean",
+  "source_commit": "6443c7259cfd4dcb03a809131fded663ca27a664",
+  "source_git_blob_sha1": "91b8a9789bf50f29aa78303434697e2992617a8c",
+  "source_sha256": "7793b8d4f3a7c7f4131ed7dd1cd6e18daca5084fcd780e908529ddba761f2da1",
+  "olean_sha256": "3122bf1c6590d3d420546e6f42d991154504bf20eee90cea1faffaa23ec29106",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma": "e849be0c86b36345042fa65f64f6cb76a3c80819a3c49b5d3dfd17a1fb031375"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.PrismSignedSum.row_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.PrismSignedSum.signed_face_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "All-degree finite-sum cancellation in any additive commutative group, assuming exact signed endpoint, diagonal and bottom/top side face identities. Row partition, index reindexing, side sum interchange and signed cancellation yield the abstract prism identity.",
+  "not_claimed": "No actual singular chain map instantiation, relative quotient descent, homotopy invariance theorem, local generator, Thom/Chern class or Hodge theorem."
+}
