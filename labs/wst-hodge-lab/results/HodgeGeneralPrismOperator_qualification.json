@@ -1,0 +1,40 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeGeneralPrismOperator.lean",
+  "source_commit": "c69f8425def9f075aaa37a4e15f4ac43abfd232b",
+  "source_git_blob_sha1": "b67147fe1908cf867300a5132ee26e274091ffba",
+  "source_sha256": "99b2d9b8faeefab6387f9263bddee6aba2c0f940d928fbcda03be22a8ceb8d10",
+  "olean_sha256": "368352ace874bef45f4f7ee504956fce788382b157f328cd7755e3935447f635",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeGeneralPrismGenerator": "bf9799f3c68a326ba68a708361ea85bb7dc01193d05aeb02a4714b21ff0e54c6"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.GeneralPrismOperator.absGen_prism": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismOperator.prismGen_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismOperator.boundary_prismGen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismOperator.prism_chain_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual signed prism linear coproduct extension on integral singular chains; for all positive degrees n+1, P_(n+1) followed by boundary plus boundary followed by P_n equals the difference of the actual endpoint singular chain maps. Fully instantiated on actual singular chains.",
+  "not_claimed": "Degree-zero identity, relative support or quotient descent, packaged categorical chain homotopy, relative homology invariance, local generator or Thom/Chern class."
+}
