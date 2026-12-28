@@ -111,7 +111,7 @@ converts this to cl(tZ)=(t^{-1})^*cl(Z), with the inverse essential to the signe
 action convention. This applies in particular to permutations and diagonal
 sixth-root transformations.
 
-For an explicit smooth degree-six surface curve E, a projective line bundle
+For an explicit smooth degree-six divisor curve E on the Fermat sextic surface, a projective P¹-bundle
 resolution of its cone is a smooth projective surface mapping generically
 one-to-one to the cone. Its pushed fundamental class is already b(cone(E)).
 An exceptional curve over the vertex contributes no dimension-two cycle.
