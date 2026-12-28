@@ -1,0 +1,94 @@
+{
+  "schema": "wst-hodge-lean-actual-locally-nilpotent-quotient-qualification/v1",
+  "qualified": true,
+  "scope": "Actual integral singular small quotient C(X)/(C(A)+C(U)+C(V)), genuine descended subdivision S and homotopy T with their already-qualified differential identities. Under explicit pointwise local nilpotence of actual S alone, specializes the qualified cutoff-independent direct additive contraction, bridges to actual ModuleCat maps, obtains Mathlib Homotopy (identity quotientComplex) 0 and categorical homology IsZero in every degree. Does not assume projectivity or exactness. Proves iteration equals function iteration. Actual geometric local nilpotence remains an explicit premise; no mesh/support/excision claim is made here. Earlier draft retained as unqualified provenance.",
+  "modules": {
+    "HodgeActualLocallyNilpotentQuotient.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeActualLocallyNilpotentQuotient.lean",
+      "git_blob_sha1": "ff555c3c2a204804f2c9fa3b0cb4ded97bfa1762",
+      "source_commit": "e4e8ddec47398cce105a0be778cd492b5f5972b4",
+      "source_sha256": "67c70b2238f912fd283fd1ed58caf75554da685d239beadc515377f9cbe3578a",
+      "olean_sha256": "f17f45ab3a9f80326dde02edc747610eda4e5f73f1b87c668fe773b1d3901563",
+      "log_sha256": "27469e6a30ade34d15939338bc815a2f58eeb44d936a29585c228f8b1b3fda15",
+      "receipt_sha256": "70634d8039b616bffc2e21954b990c621e97c4f6a15a45d284a06a5dfcc620ad",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeSmallQuotientSubdivision": {
+          "source_sha256": "c67ca769ca2d74112c9e007ba2ac1f13a559fcf39591aa67e55afd5baf0be36a",
+          "olean_sha256": "e898744240be5fdfafebb798a3803c426de36ad21e0533951f18bc5f430ff294"
+        },
+        "HodgeActualSmallQuotientContraction": {
+          "source_sha256": "4cf0836834caa36683bce630709ed75123d86bfdafc9916058e06e6bc022ecef",
+          "olean_sha256": "09d53ed0600a64b0ecf8a23f3151a27457ab9bd62c3f1ab03841975a295849ee"
+        },
+        "HodgeLocallyNilpotentContraction": {
+          "source_sha256": "f9a80e3f24bcb22277348d833c5633c72b65d003957e934423a0bdaa00d4dcaf",
+          "olean_sha256": "3f85c5754a49ad7deec935700fbbd795259117eed14306955cda143dd1c3897d"
+        }
+      },
+      "seconds": 3.725,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 9,
+        "actual_count": 9,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.ActualLocallyNilpotentQuotient.dS": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.dT_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.dT_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.iter_eq_function": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.localAt_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.localAt_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.localQuotientContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.localHomology_id_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualLocallyNilpotentQuotient.localHomology_isZero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.ActualLocallyNilpotentQuotient.dS' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.dT_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.dT_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.iter_eq_function' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.localAt_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.localAt_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.localQuotientContraction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.localHomology_id_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualLocallyNilpotentQuotient.localHomology_isZero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+      }
+    }
+  }
+}
