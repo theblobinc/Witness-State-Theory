@@ -1,0 +1,99 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeFermatRatioRemainder",
+  "source_path": "lean/drafts/HodgeFermatRatioRemainder.lean",
+  "source_commit": "1266e6c15499c4fa990c4af0deca7b34d0ab078f",
+  "source_git_blob": "a4599464f1655efd8ad9cd87734891de1bcf48af",
+  "source_sha256": "226bbd87b8a1262fa66831f87129c0f47fca28959f168d73cefb47acca924de3",
+  "olean_sha256": "bf10d89e34468dff4ddcdf692a9ddc1a8ed164dd8b31dc55a52795d487570bdc",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.graphResidual_ratio_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.graphCoord_continuousAt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.graphLinear_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.graphLinear_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.graphLinear_norm_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.quotient_remainder_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.ratioLinear_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.ratioLinear_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.ratioResidual_ratio_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatRatioRemainder.ratioResidual_ratio_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Componentwise normalized residual limits for the actual local graph coordinate formula and nonzero-coordinate ratios; complex-linear coefficients, continuity, quotient identity, exact residual bound. Actual overlap equality with the target chart, whole-vector transition derivative/inverse and orientation/fundamental class remain open. No Mathlib calculus claim; not fleet promotion.",
+  "supersedes": "witnesses/fermat-ratio-remainder-unconfirmed-status.json (historical unqualified attempt)"
+}
