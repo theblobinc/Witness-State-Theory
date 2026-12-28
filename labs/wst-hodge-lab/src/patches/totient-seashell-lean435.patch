@@ -1,0 +1,48 @@
+--- HodgeConjecture/FiniteSearchReduction.lean
++++ HodgeConjecture/FiniteSearchReduction.lean
+@@ -15,7 +15,7 @@
+ namespace HodgeConjecture.FiniteReduction
+ 
+ /-- Shioda's proposed finite dimension cutoff for a fixed Fermat degree. -/
+-def shiodaCutoff (m : Nat) : Nat :=
++@[expose] def shiodaCutoff (m : Nat) : Nat :=
+   2 * (Nat.totient m - 1)
+ 
+ /-- Boolean conjunction over a finite candidate list. -/
+--- HodgeConjecture/TotientSeashellCompat.lean
++++ HodgeConjecture/TotientSeashellCompat.lean
+@@ -35,7 +35,7 @@
+ 
+ theorem shiodaCutoff_even (m : Nat) : Even (shiodaCutoff m) := by
+   refine ⟨Nat.totient m - 1, ?_⟩
+-  rfl
++  simp [shiodaCutoff, HodgeConjecture.FiniteReduction.shiodaCutoff, two_mul]
+ 
+ theorem shiodaCutoff_small_values :
+     shiodaCutoff 3 = 2 ∧ shiodaCutoff 4 = 2 ∧
+@@ -151,14 +151,15 @@
+ theorem kphi23_origin : kphi23 0 0 = 1 := by
+   rfl
+ 
++set_option maxRecDepth 100000 in
++set_option maxHeartbeats 5000000 in
+ /-- All 24 non-origin cells of the stored `(2,3)` table satisfy the exact
+ Euler-totient divisor recurrence.  This is a kernel-checkable finite
+ certificate, not an extrapolation to all exponents. -/
+ theorem kphi23_finite_recurrence
+     (i j : Nat) (hi : i ≤ 4) (hj : j ≤ 4) (hpos : 0 < i + j) :
+     kphi23 i j = totientGridStep kphi23 i j := by
+-  interval_cases i <;> interval_cases j <;>
+-    norm_num [kphi23, kphi23Rows, totientGridStep, Nat.totient] at *
++  interval_cases i <;> interval_cases j <;> first | omega | decide
+ 
+ /-- Exchange-axis defect: it measures the handedness of the `(2,3)` grid. -/
+ def axisDefect (K : Nat → Nat → Int) (i j : Nat) : Int :=
+@@ -171,7 +172,6 @@
+ theorem axisDefect_antisymmetric (K : Nat → Nat → Int) (i j : Nat) :
+     axisDefect K j i = -axisDefect K i j := by
+   simp [axisDefect]
+-  ring
+ 
+ def kphi23Int (i j : Nat) : Int := (kphi23 i j : Int)
+ 

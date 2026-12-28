@@ -1,0 +1,36 @@
+{
+  "schema": "wst-totient-seashell-compat-v1",
+  "archive_sha256": "8891de5333a2778c315fccfc3ae680588bed035eb14a334cb15af4fc3cdf8fcc",
+  "source_sha256": "13eb7aefe636aaeee1add40c083b8bc5169b8e02237252c95d310e4ac294bd26",
+  "dependency_git_blob": "a51e96e4266e5d438e976b9da95a620854a93937",
+  "patch_sha256": "053ae4f7fa3ac1fede2b9d0506568a83364b9a63347d4a0d3f6d104d9bfbc3df",
+  "patched_sources": {
+    "HodgeConjecture/FiniteSearchReduction.lean": "c2be3d71b41105614bf0e4fd16164787e559ee60800253797d301c5e0732c0d6",
+    "HodgeConjecture/TotientSeashellCompat.lean": "2173400a832d3c0c0ebb2acecc04f1cbf802ceb7d654e54501c05dcf4854f0aa"
+  },
+  "original_replay": "did not complete within execution budget; intermediate port had four diagnostics",
+  "patched_exit": 0,
+  "axioms": {
+    "HodgeConjecture.TotientSeashell.WeightedTotientCertificate.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HodgeConjecture.TotientSeashell.kphi23_finite_recurrence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HodgeConjecture.TotientSeashell.reflectionOdd_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HodgeConjecture.TotientSeashell.paritySeashell_has_hidden_door": [
+      "propext"
+    ]
+  },
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "scope": "Compatibility port of uploaded finite combinatorics; existence of global recurrence supplied separately by WST. No algebraic cycle follows."
+}
