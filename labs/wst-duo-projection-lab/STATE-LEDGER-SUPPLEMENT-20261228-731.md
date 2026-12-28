@@ -1,0 +1,16 @@
+# Run 2026-12-28 11:28 AM America/Whitehorse — Step 731 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (step 448/451), temporal claims scoped accordingly.
+- coordination.sync OK (step731_sync_raw.json).
+- Receipt collect host_command rc 0 (execution c07066de51284020b9228bdceec6af08 via collect731.py): COUNT 6,914 unchanged.
+  - Step 672 ids 26767af673889a70ae2c, 46270ff4de091e2cd4e3, f3965d8061a914686c98, ca41ad0acf4c7463f711: all submitted-only, node None, exit None. Nodes r3(171)/r3(172) Unresolved, probe "receipt re-glob". NOT resubmitted (one operation, one identity).
+  - r3(150) stub 21bec2cf4978d759b5b8 submitted-only. QUEUED-UNKNOWN unchanged.
+  - CE r3(81) cross-node VERIFIED (prod3 c5b58354063cafeb608e passed exit 0; vm1 e2d098b6fe32635a7058 passed exit 0). Realized.
+  - CE r3(82) prod3 0b3e9a5941fb28c771ee passed exit 0; vm1 62bacb0e MISSING. Unresolved.
+  - CE r3(83) prod3 444851ee23d3ad9cca0e passed exit 0; vm1 511bb152 submitted-only. Unresolved.
+  - CE r3(84) prod3 ca7ae94e9e48baa547a2 passed exit 0; vm1 be2ecdfb submitted-only. Unresolved.
+  - Steps 673–731 receipts absent = never dispatched (prerequisite chain behind 672); persisted ids remain pristine/QUEUED.
+- Disk: total 86,027 MB; WCAS corpus 29,824 MB excluded → quota 56,203 MB (<100 GB cap).
+- Step 731 seeded LOCAL: fleet_code_r3289.py / r3290.py rc 0: r3(289) d1 (1,1,1,288,288), d2 (1,1,290); r3(290) d1 (1,1,1,289,289), d2 (1,1,291); by_p tables + collapsed-algebra cross-validation pass. Pattern r3(λ): d1 (1,1,1,λ−1,λ−1), d2 (1,1,λ+1) holds. LOCAL only; fleet verification owed.
+- Fleet ids persisted BEFORE dispatch in step731_fleet_ids.json: 289-prod3 a2c988ec57dec5fc000567cd0c119048, 289-vm1 b99ac5606e0b3b30191b8c1e37f0dd57, 290-prod3 c47de21b310085e43c3105f19e786c17, 290-vm1 54e555c880a4f1bb7dda7ad4abb96874. dispatch731.py staged, py_compile OK.
+- PROJ-DEPLOY-608 (steps 608–620) and PROJ-STATE-MERGE: Extendible, not executed this run; siblings not parked by the 672 block. No heavy compute ran on prod4.
+- Verdict: EXTENDING (B.8 SNF certificates / M(P,X,C)) — step 731 seeded and locally validated; step 672 still submitted-only, no node Realized and no core hypothesis discharged this run. Next run: re-glob 672 receipts first; on terminal pass, dispatch 673 under its same persisted ids, then 674–731 in order.

@@ -1,0 +1,17 @@
+# Run 2026-12-28 11:03 AM America/Whitehorse — Step 726 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (step 448/451), temporal claims scoped accordingly.
+- coordination.sync OK (step726_sync_raw.json).
+- Receipt collect host_command rc 0 via collect726.py: COUNT 6,914 unchanged.
+  - Step 672 ids 26767af673889a70ae2c, 46270ff4de091e2cd4e3, f3965d8061a914686c98, ca41ad0acf4c7463f711: all submitted-only, node None, exit None. Nodes r3(171)/r3(172) Unresolved, probe "receipt re-glob". NOT resubmitted (one operation, one identity).
+  - r3(150) stub 21bec2cf4978d759b5b8 submitted-only. QUEUED-UNKNOWN unchanged.
+  - CE r3(81) cross-node VERIFIED (prod3 c5b58354063cafeb608e passed exit 0; vm1 e2d098b6fe32635a7058 passed exit 0). Realized.
+  - CE r3(82) prod3 0b3e9a5941fb28c771ee passed exit 0; vm1 62bacb0e MISSING. Unresolved.
+  - CE r3(83) prod3 444851ee23d3ad9cca0e passed exit 0; vm1 511bb152 submitted-only. Unresolved.
+  - CE r3(84) prod3 ca7ae94e9e48baa547a2 passed exit 0; vm1 be2ecdfb submitted-only. Unresolved.
+  - Step 725 ids (r3(277)/r3(278), all four) MISSING = persisted in step725_fleet_ids.json but never dispatched (prerequisite chain behind 672); ids remain pristine/QUEUED.
+  - Steps 673–726 receipts absent = never dispatched (chain behind 672); persisted ids remain pristine/QUEUED.
+- Disk: total 86,024 MB; WCAS corpus 29,824 MB excluded → quota 56,200 MB (<100 GB cap).
+- Step 726 seeded LOCAL: fleet_code_r3279.py / r3280.py rc 0: r3(279) d1 (1,1,1,278,278), d2 (1,1,280); r3(280) d1 (1,1,1,279,279), d2 (1,1,281); by_p tables + collapsed-algebra cross-validation pass. Pattern r3(λ): d1 (1,1,1,λ−1,λ−1), d2 (1,1,λ+1) holds. LOCAL only; fleet verification owed.
+- Fleet ids persisted BEFORE dispatch in step726_fleet_ids.json: 279-prod3 63508ee660b0ae4fb7755348ec81748b, 279-vm1 5e34895e2d78e9f66f23d0c5ced22964, 280-prod3 1fc52d1609aa0adf924ef13d7c4c4028, 280-vm1 142db4212ac5e569351e00d9adb6afe0. dispatch726.py staged, py_compile OK.
+- PROJ-DEPLOY-608 (steps 608–620) and PROJ-STATE-MERGE: Extendible, not executed this run; siblings not parked by the 672 block. No heavy compute ran on prod4.
+- Verdict: EXTENDING (B.8 SNF certificates / M(P,X,C)) — step 726 seeded and locally validated; step 672 still submitted-only, no node Realized and no core hypothesis discharged this run. Next run: re-glob 672 receipts first; on terminal pass, dispatch 673 under its same persisted ids, then 674–726 in order.

@@ -1,0 +1,17 @@
+# Run 2026-12-28 11:08 AM America/Whitehorse — Step 727 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (step 448/451), temporal claims scoped accordingly.
+- coordination.sync OK (step727_sync_raw.json).
+- Receipt collect host_command rc 0 (execution 9b7940e0e0864f6ea982372f59a4378c via collect727.py): COUNT 6,914 unchanged.
+  - Step 672 ids 26767af673889a70ae2c, 46270ff4de091e2cd4e3, f3965d8061a914686c98, ca41ad0acf4c7463f711: all submitted-only, node None, exit None. Nodes r3(171)/r3(172) Unresolved, probe "receipt re-glob". NOT resubmitted (one operation, one identity).
+  - r3(150) stub 21bec2cf4978d759b5b8 submitted-only. QUEUED-UNKNOWN unchanged.
+  - CE r3(81) cross-node VERIFIED (prod3 c5b58354063cafeb608e passed exit 0; vm1 e2d098b6fe32635a7058 passed exit 0). Realized.
+  - CE r3(82) prod3 0b3e9a5941fb28c771ee passed exit 0; vm1 62bacb0e MISSING. Unresolved.
+  - CE r3(83) prod3 444851ee23d3ad9cca0e passed exit 0; vm1 511bb152 submitted-only. Unresolved.
+  - CE r3(84) prod3 ca7ae94e9e48baa547a2 passed exit 0; vm1 be2ecdfb submitted-only. Unresolved.
+  - Step 726 ids (r3(279)/r3(280), all four) MISSING = persisted in step726_fleet_ids.json but never dispatched (prerequisite chain behind 672); ids remain pristine/QUEUED.
+  - Steps 673–727 receipts absent = never dispatched (chain behind 672); persisted ids remain pristine/QUEUED.
+- Disk: total 86,024 MB; WCAS corpus 29,824 MB excluded → quota 56,200 MB (<100 GB cap).
+- Step 727 seeded LOCAL: fleet_code_r3281.py / r3282.py rc 0: r3(281) d1 (1,1,1,280,280), d2 (1,1,282); r3(282) d1 (1,1,1,281,281), d2 (1,1,283); by_p tables + collapsed-algebra cross-validation pass. Pattern r3(λ): d1 (1,1,1,λ−1,λ−1), d2 (1,1,λ+1) holds. LOCAL only; fleet verification owed.
+- Fleet ids persisted BEFORE dispatch in step727_fleet_ids.json: 281-prod3 0a58dd3ebbf58633dcdcab2102151f31, 281-vm1 e026a15079e745c81608b8b611c9ab7b, 282-prod3 8f0191fabb1bc5b933a1b03c8e43ffad, 282-vm1 a3f3106b9e7cd8ed52dad63fbc280f17. dispatch727.py staged, py_compile OK.
+- PROJ-DEPLOY-608 (steps 608–620) and PROJ-STATE-MERGE: Extendible, not executed this run; siblings not parked by the 672 block. No heavy compute ran on prod4.
+- Verdict: EXTENDING (B.8 SNF certificates / M(P,X,C)) — step 727 seeded and locally validated; step 672 still submitted-only, no node Realized and no core hypothesis discharged this run. Next run: re-glob 672 receipts first; on terminal pass, dispatch 673 under its same persisted ids, then 674–727 in order.
