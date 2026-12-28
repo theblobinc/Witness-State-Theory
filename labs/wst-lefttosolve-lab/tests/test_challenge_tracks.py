@@ -13,6 +13,14 @@ class TrackTests(unittest.TestCase):
             f=p/"answer.lean"; f.write_text("theorem candidate : True := True.intro")
             self.assertEqual(stage("collatz","abc",p,f)["id"],"abc")
             with self.assertRaises(ValueError): stage("collatz","other",p,f)
+    def test_hodge_confirmation(self):
+        class Client:
+            def brief(self, ident): return b'proposed exact target'
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d); ident='wp-hodge-conjecture'; b=intake('hodge',ident,p,Client())
+            f=p/'candidate.lean'; f.write_text('theorem candidate : True := True.intro')
+            with self.assertRaises(ValueError): stage('catalogue',ident,p,f)
+            self.assertEqual(stage('hodge',ident,p,f,b['brief_sha256'])['id'],ident)
     def test_snapshot_no_overwrite(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"e";save_exact(p,b"a")
