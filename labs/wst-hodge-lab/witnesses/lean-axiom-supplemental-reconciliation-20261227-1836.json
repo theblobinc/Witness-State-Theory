@@ -1,0 +1,159 @@
+{
+  "schema": "wst-hodge-supplemental-public-qualification-reconciliation/v1",
+  "scope": "Independent readback of eleven public source-bound qualification receipts and their corresponding current main Git source blobs, disjoint from the pinned reconciled recent-batch base inventory. Counts are a supplemental recount, not replacement of the base inventory or a new compilation. Excludes peer-local FiveCharacter receipt pending publication, projected rank and input shards, and historical RankData.",
+  "base_inventory": {
+    "path": "witnesses/lean-axiom-inventory.json",
+    "git_blob_sha1": "499c7a211f7f7621a61b510333326c0e989a49ef",
+    "module_count": 55,
+    "declaration_count": 366,
+    "axiom_free": 43,
+    "standard_only": 323
+  },
+  "supplemental": {
+    "module_count": 11,
+    "declaration_count": 117,
+    "axiom_free": 40,
+    "standard_only": 77,
+    "unexpected_axioms": 0
+  },
+  "union_of_pinned_base_and_verified_supplement": {
+    "module_count": 66,
+    "declaration_count": 483,
+    "axiom_free": 83,
+    "standard_only": 400
+  },
+  "modules": {
+    "HodgePrimitiveIntegerRelation.lean": {
+      "receipt_path": "witnesses/lean-primitive-integer-relation-qualification.json",
+      "receipt_git_blob_sha1": "cd53530f0395445cd0db9e5ffd65943007f2deec",
+      "source_git_blob_sha1": "4227fc9da88a86d88f75cc10c7dca2621952bdde",
+      "source_sha256_as_reported": "29d1b4bdaf5ee464fca43753c727a7819be4fceb21b8d1403b3d2eb9526b11d6",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 0,
+      "standard_only": 1
+    },
+    "HodgeTameLiftEndpoint.lean": {
+      "receipt_path": "witnesses/lean-tame-lift-endpoint-qualification.json",
+      "receipt_git_blob_sha1": "97369cfa015701a47a83e9d7fb1384d5a30b0f97",
+      "source_git_blob_sha1": "e78ba7c602d2e59b8686a71cf11e400a0d0fee7a",
+      "source_sha256_as_reported": "ae2fdf095240f2a850c11615e59c2f8bca5cfcb1fb93e91db6c2f4f2c204f4e3",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 0,
+      "standard_only": 6
+    },
+    "HodgeActualEvaluationCovariance.lean": {
+      "receipt_path": "witnesses/lean-actual-evaluation-covariance-qualification.json",
+      "receipt_git_blob_sha1": "8764f0a44e85b5044de5c8fd1af2028b5e11c27b",
+      "source_git_blob_sha1": "101f2e4ae778b9d4b71d5fb69b45c9bbd29bb150",
+      "source_sha256_as_reported": "bf663ef944467e2f9a8f811d08b579ec282064351588bd9271b30a242c103974",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 0,
+      "standard_only": 3
+    },
+    "HodgeTameRankCover.lean": {
+      "receipt_path": "witnesses/lean-tame-rank-cover-qualification.json",
+      "receipt_git_blob_sha1": "828e15cf4bea88834d7f9640a3b54c37e4f5eeba",
+      "source_git_blob_sha1": "8a9763a0e5eead3f07d942d589b672d530ea1af3",
+      "source_sha256_as_reported": "788169c2862f57ca7bdd66982253c53f0dee300d3561062dff0da23c5534f443",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 0,
+      "standard_only": 4
+    },
+    "HodgeTameRankToChowEndpoint.lean": {
+      "receipt_path": "witnesses/lean-tame-rank-to-chow-endpoint-qualification.json",
+      "receipt_git_blob_sha1": "7f1bc936fe5e67b10220a5fe2446adbfe873121e",
+      "source_git_blob_sha1": "cd3e1c353a544afedd215abdd7fa8ce5350a6c37",
+      "source_sha256_as_reported": "bdbf893b82698b77140adbded8b5ea393914783f4286772c77f443687388c4ba",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 0,
+      "standard_only": 1
+    },
+    "HodgeTameManifestSelectors.lean": {
+      "receipt_path": "witnesses/lean-tame-manifest-selectors-qualification.json",
+      "receipt_git_blob_sha1": "4a5583dd57ad73bbf721db942fa6002559791572",
+      "source_git_blob_sha1": "2ebdc7db2f915595675ae3bfb1dc4854724e2420",
+      "source_sha256_as_reported": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 4,
+      "standard_only": 14
+    },
+    "HodgeTameSourceDescriptorRegistry.lean": {
+      "receipt_path": "witnesses/lean-tame-source-descriptor-registry-qualification.json",
+      "receipt_git_blob_sha1": "3ca6bf0ef2560d4575881674ecc6f16e95d71493",
+      "source_git_blob_sha1": "77dbeebeb09f474170757832663aea030cb5d5a1",
+      "source_sha256_as_reported": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 13,
+      "standard_only": 8
+    },
+    "HodgeTameSourceQueryIndex.lean": {
+      "receipt_path": "witnesses/lean-tame-source-query-index-qualification.json",
+      "receipt_git_blob_sha1": "bf7ffcec8efc42938a8fa0369d0b0b1bd2246f48",
+      "source_git_blob_sha1": "6c8122caed54825490eb0610a273273ef1776f14",
+      "source_sha256_as_reported": "1c6b731cada504eee05665c20f02096b2fd760026dc8ba7f91bfa384ba5e7613",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 0,
+      "standard_only": 26
+    },
+    "HodgeReferencePlaneArithmetic.lean": {
+      "receipt_path": "witnesses/lean-reference-plane-arithmetic-qualification.json",
+      "receipt_git_blob_sha1": "dd5c5b5ecafa726ffe96216260650011cb86a766",
+      "source_git_blob_sha1": "0bc2be822eefc31eef9c98e016cff29340fb9691",
+      "source_sha256_as_reported": "d206c32937f1da3a231eb02558171c57000a847de273d887c724cbb434f5a49a",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 12,
+      "standard_only": 2
+    },
+    "HodgeLinearReferencePlaneArithmetic.lean": {
+      "receipt_path": "witnesses/lean-linear-reference-plane-arithmetic-qualification.json",
+      "receipt_git_blob_sha1": "7a2c975f571dcd38a8f8025623e5e5cacb31757a",
+      "source_git_blob_sha1": "2fb2896f3a03b7a0b0d71212f45a1046b5ba63df",
+      "source_sha256_as_reported": "a4530daed987183c28d51798270ef82b61be4acca5cb90e66b4d79b88e14cb5c",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 8,
+      "standard_only": 4
+    },
+    "HodgeLinearSignedWordArithmetic.lean": {
+      "receipt_path": "witnesses/lean-linear-signed-word-arithmetic-qualification.json",
+      "receipt_git_blob_sha1": "ec96f2e96ec76e4cc99728ecb49112fc8f27e2b5",
+      "source_git_blob_sha1": "e8bbbc6f02c169bf1c2c68da05c1fcca2f1d045e",
+      "source_sha256_as_reported": "c6440ad5442be35940c378e606295cf1d69fa39d75fb7f5d3b54115fbb0fef1a",
+      "receipt_terminal_and_rehash_passed": true,
+      "current_public_source_matches_receipt": true,
+      "not_in_pinned_base": true,
+      "unique_supplemental_declarations": true,
+      "axiom_free": 3,
+      "standard_only": 8
+    }
+  }
+}
