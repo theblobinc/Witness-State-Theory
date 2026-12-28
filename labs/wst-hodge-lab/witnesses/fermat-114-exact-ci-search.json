@@ -1,0 +1,251 @@
+{
+  "positive_controls": [
+    {
+      "degree": 114,
+      "character": [
+        1,
+        113
+      ],
+      "prime": 137,
+      "specialization": {
+        "t": 37
+      },
+      "equations": [
+        "-t*x1 + x0"
+      ],
+      "identity_exact": true,
+      "special_fiber_height": 1,
+      "leading_monomials_reversed_variables": [
+        [
+          1,
+          0
+        ]
+      ],
+      "det_coeff": 108,
+      "complement_coeff": 108,
+      "socle_product_mod_p": 19,
+      "nonzero_intersection_certificate": true
+    },
+    {
+      "degree": 114,
+      "character": [
+        6,
+        63,
+        102,
+        57
+      ],
+      "prime": 137,
+      "specialization": {
+        "t": 8,
+        "j": 37
+      },
+      "equations": [
+        "-t*x0*x1 + x2**2",
+        "-j*(x0**57 - x1**57) + x3**57"
+      ],
+      "identity_exact": true,
+      "special_fiber_height": 2,
+      "leading_monomials_reversed_variables": [
+        [
+          57,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "det_coeff": 26,
+      "complement_coeff": 13,
+      "socle_product_mod_p": 64,
+      "nonzero_intersection_certificate": true
+    },
+    {
+      "degree": 114,
+      "character": [
+        7,
+        45,
+        83,
+        93
+      ],
+      "prime": 127,
+      "specialization": {
+        "t": 11
+      },
+      "equations": [
+        "-t*x0*x1*x2 + x3**3",
+        "x0**38 + x1**38 + x2**38"
+      ],
+      "identity_exact": true,
+      "special_fiber_height": 2,
+      "leading_monomials_reversed_variables": [
+        [
+          0,
+          38,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0
+        ]
+      ],
+      "det_coeff": 3,
+      "complement_coeff": 104,
+      "socle_product_mod_p": 58,
+      "nonzero_intersection_certificate": true
+    },
+    {
+      "degree": 114,
+      "character": [
+        6,
+        63,
+        102,
+        57,
+        1,
+        113
+      ],
+      "prime": 137,
+      "specialization": {
+        "t0": 8,
+        "j0": 37,
+        "t4": 37
+      },
+      "equations": [
+        "-t0*x0*x1 + x2**2",
+        "-j0*(x0**57 - x1**57) + x3**57",
+        "-t4*x5 + x4"
+      ],
+      "identity_exact": true,
+      "special_fiber_height": 3,
+      "leading_monomials_reversed_variables": [
+        [
+          0,
+          0,
+          57,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "det_coeff": 68,
+      "complement_coeff": 34,
+      "socle_product_mod_p": 120,
+      "nonzero_intersection_certificate": true
+    }
+  ],
+  "exact_template_support": [
+    {
+      "kind": "line",
+      "term_count": 113,
+      "identity_verified_in_characteristic_zero": true
+    },
+    {
+      "kind": "d2",
+      "term_count": 112,
+      "identity_verified_in_characteristic_zero": true
+    },
+    {
+      "kind": "d3",
+      "term_count": 222,
+      "identity_verified_in_characteristic_zero": true
+    }
+  ],
+  "bounded_search": [
+    {
+      "word": [
+        39,
+        80,
+        109,
+        5,
+        108,
+        1,
+        43,
+        103,
+        82,
+        25,
+        32,
+        57
+      ],
+      "all_unit_hodge": true,
+      "template_partition_count": 0,
+      "partitions": []
+    },
+    {
+      "word": [
+        1,
+        7,
+        78,
+        79,
+        86,
+        91
+      ],
+      "all_unit_hodge": true,
+      "template_partition_count": 0,
+      "partitions": []
+    },
+    {
+      "word": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ],
+      "all_unit_hodge": true,
+      "template_partition_count": 0,
+      "partitions": []
+    },
+    {
+      "word": [
+        1,
+        13,
+        43,
+        80,
+        102,
+        103
+      ],
+      "all_unit_hodge": true,
+      "template_partition_count": 0,
+      "partitions": []
+    },
+    {
+      "word": [
+        23,
+        41,
+        64,
+        66,
+        71,
+        77
+      ],
+      "all_unit_hodge": true,
+      "template_partition_count": 0,
+      "partitions": []
+    }
+  ],
+  "search_scope": "All coordinate-block concatenations of linear and d2/d3 Fermat CI templates. Generic CI verifier accepts external sparse equations.",
+  "negative_scope": "No claim of vanishing for arbitrary complete intersections or algebraic cycles."
+}
