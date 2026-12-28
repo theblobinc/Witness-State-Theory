@@ -1,0 +1,102 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeRelativeOpenCoverProjectors",
+  "source": "lean/HodgeRelativeOpenCoverProjectors.lean",
+  "source_commit": "e8613f2c97dd0af2d06b92705696de7298362937",
+  "source_blob": "08d6ee2ac6175d4f87d83bf4a981c468f4ac414d",
+  "source_sha256": "4cc9e94e8abe039e96c330b806191abf03ffa9aba350e9a062052577dccacc5b",
+  "olean_sha256": "a711dac4b906334b7578f2a962a4fd9faab47a051e0febc7593c4884f2888375",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 9,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 9,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.projector_preserves_marked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.relativeProjector_inter",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.singleK_eq_image",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.singleK_projector_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.singleK_projector_fixes",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.singleK_mono",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.singleK_inter",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.twoK_eq_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeOpenCoverProjectors.projector_from_single_into_inter",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeOpenNeighborhoodExcision",
+      "source_sha256": "3d939ed18d90fd154cca64b0beafee4fff4ca552d16ab0303fbd881671607428",
+      "olean_sha256": "2a78d852d76b7d09c15705ad47785ba136d33da6081a614f907beeaf0933b36f"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 156,
+  "scope": "Actual singular simplex projectors descend to the integral relative chain quotient by arbitrary marked A. The degreewise small relative submodules for U and V intersect precisely in the actual intersection small submodule and sum to the two-set small-relative submodule; a component projector sends the other component into intersection. These are exact algebraic prerequisites for relative open-cover Mayer–Vietoris, no openness needed and no global gluing claimed yet."
+}
