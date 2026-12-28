@@ -1,0 +1,195 @@
+{
+  "schema": "wst-kalmar-quadratic-field-graph-sieve-v1",
+  "controls": [
+    {
+      "name": "generic",
+      "projective_pairs": 820,
+      "square_survivors": 0
+    },
+    {
+      "name": "square",
+      "projective_pairs": 820,
+      "square_survivors": 820
+    },
+    {
+      "name": "zero",
+      "projective_pairs": 820,
+      "square_survivors": 820
+    }
+  ],
+  "rows": [
+    {
+      "primes": [
+        2,
+        3
+      ],
+      "checks": [
+        {
+          "prime": 13,
+          "q": 169,
+          "delta": 2,
+          "projective_pairs": 4855540,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        2,
+        5
+      ],
+      "checks": [
+        {
+          "prime": 11,
+          "q": 121,
+          "delta": 2,
+          "projective_pairs": 1786324,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        2,
+        7
+      ],
+      "checks": [
+        {
+          "prime": 17,
+          "q": 289,
+          "delta": 3,
+          "projective_pairs": 24221380,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        2,
+        11
+      ],
+      "checks": [
+        {
+          "prime": 17,
+          "q": 289,
+          "delta": 3,
+          "projective_pairs": 24221380,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        2,
+        19
+      ],
+      "checks": [
+        {
+          "prime": 11,
+          "q": 121,
+          "delta": 2,
+          "projective_pairs": 1786324,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        3,
+        7
+      ],
+      "checks": [
+        {
+          "prime": 11,
+          "q": 121,
+          "delta": 2,
+          "projective_pairs": 1786324,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        3,
+        19
+      ],
+      "checks": [
+        {
+          "prime": 11,
+          "q": 121,
+          "delta": 2,
+          "projective_pairs": 1786324,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        5,
+        7
+      ],
+      "checks": [
+        {
+          "prime": 11,
+          "q": 121,
+          "delta": 2,
+          "projective_pairs": 1786324,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    },
+    {
+      "primes": [
+        5,
+        11
+      ],
+      "checks": [
+        {
+          "prime": 11,
+          "q": 121,
+          "delta": 2,
+          "projective_pairs": 1786324,
+          "character_filter_survivors": 0,
+          "square_survivors": 0,
+          "zero_survivors": 0,
+          "surviving_pairs": []
+        }
+      ],
+      "all_degree_at_most_two_number_fields_excluded": true
+    }
+  ],
+  "discriminants_sha256": "0cb1381542a6c47e0afa78e865ce70e58a1edcaf44945e393e6bc1f1107c69c2",
+  "scope": "All degree-one splitting graphs over number fields of degree <=2 on rows with zero survivors. Includes degenerate pairs and zero reductions. No arbitrary-degree number-field, higher multisection, or Picard-rank result."
+}
