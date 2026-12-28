@@ -1,0 +1,91 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportConnecting",
+  "source_path": "lean/HodgeSupportConnecting.lean",
+  "source_commit": "2fd3c143e1f98a3bc1f5fa5897dcc26e4ecd485b",
+  "source_blob": "e4ea1b2e801ac7174b90d85f7a1a6d8bb0917fca",
+  "source_sha256": "34b8b4c996b4942a5e35a5178caa30bb249353745533635959d7c4c6b8cc4e44",
+  "kernel_exit_code": 0,
+  "olean_sha256": "9c2f9185f1d71df51627746110d6e1f719f2700cee5c83df14206420d2b66026",
+  "compile_log_sha256": "179a5c39c7c67815f6108dbaf8f45eca62fa778dc70387d4a1693b33e2f443c9",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportCochainGluing": "2c32425e4d7f0aedcb2093019ac5ebfacaf5e39b4921e3a36183551d22bf4d13"
+  },
+  "audits": {
+    "WST.Hodge.SupportConnecting.connect_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.connect_cocycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.connect_difference_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.connect_adjust_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.connect_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.exact_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.exact_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.exact_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.supported_connect_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.supported_connect_cocycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.supported_exact_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.supported_exact_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnecting.supported_exact_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 13,
+    "axiom_free": 0,
+    "standard_only": 13,
+    "unexpected": 0
+  },
+  "scope": "Connecting cocycle relation for the actual supported dual row, additivity and independence modulo coboundaries, exactness at the three terms in positive degrees by actual representative witnesses. A named quotient-level connecting homomorphism is separate; no global class claim."
+}
