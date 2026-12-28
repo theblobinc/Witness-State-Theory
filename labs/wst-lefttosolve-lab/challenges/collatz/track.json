@@ -1,0 +1,9 @@
+{
+  "track": "collatz",
+  "title": "Collatz conjecture",
+  "problem_id": "CollatzConjecture.collatz_conjecture",
+  "upstream_status": "open; formalized catalogue item",
+  "source_lab": "wst-collatz-lab",
+  "search_query": "Collatz conjecture odd descent terminal minimum realizer prefix stabilization",
+  "submission_enabled": false
+}
