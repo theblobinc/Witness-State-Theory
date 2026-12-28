@@ -1,0 +1,83 @@
+{
+  "schema": "wst-hodge-lean-adjacent-chain-contraction-qualification/v1",
+  "scope": "General adjacent-degree additive chain contraction from explicit additive sections of boundaries onto actual adjacent kernels and two adjacent zero-composition hypotheses. Constructs additive cycle corestriction/projection and homotopy, proves dh+hd=id pointwise and arbitrary dual additive-functional contraction by precomposition. Independent readback confirms all three section equations (including the upper section explicitly included) in theorem types. Does not assert existence of sections, projectivity/freeness, acyclicity, finite/singular-chain comparison, topology or UCT.",
+  "finite_checks": {
+    "actual_additive_kernels": true,
+    "additive_homotopy": true,
+    "explicit_section_hypotheses": 3,
+    "adjacent_zero_compositions": 2,
+    "dual_functional_precomposition": true,
+    "statement_readback_verified": true
+  },
+  "modules": {
+    "HodgeAdjacentChainContraction.lean": {
+      "source": "lean/HodgeAdjacentChainContraction.lean",
+      "git_blob_sha1": "8a6fe679f7d67e29c4ca8bbef8b21657a40c6311",
+      "source_sha256": "c5e570feeb9062e056718416646c23f3ce255c52d39fea268f9cbecebee638bb",
+      "olean_sha256": "0a6c7e97571da166f50dcf12d92dc776a4049652d31afc8d435151bd15eeb21a",
+      "log_sha256": "02997d5f5dfda7090041da31c4041b40f2d773721520933916fd275e4d40e60f",
+      "receipt_sha256": "5c9bc0c30f9ac8b3112fb498b7956a07e0071a8eb7680af8ae639c727cefd27a",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {},
+      "mathlib_dependency_oleans": {
+        "Algebra/Group/Subgroup/Ker": "1ae50ab41b22cac8ce4b43b381a4ce2284b9a7b48087b581231079864aca3ed8",
+        "Algebra/Group/Hom/Basic": "accbd5bb6583baf8149ec4ba246b01bc0131ee82e6430350abdb47d912e2e913",
+        "Tactic/Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 2.821,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 7,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.AdjacentChainContraction.toCycles_value": [
+            "propext"
+          ],
+          "WST.Hodge.AdjacentChainContraction.projection_cycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AdjacentChainContraction.project_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AdjacentChainContraction.projection_on_cycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AdjacentChainContraction.homotopy_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AdjacentChainContraction.adjacent_contraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AdjacentChainContraction.dual_contraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "7 audited declarations; all standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
