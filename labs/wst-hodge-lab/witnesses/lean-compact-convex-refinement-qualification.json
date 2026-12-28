@@ -1,0 +1,52 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeCompactConvexRefinement",
+  "source": "lean/HodgeCompactConvexRefinement.lean",
+  "source_commit": "a461c31ed9670394d9fd331ddeec8c2eca16fe81",
+  "source_sha256": "c9a3e50956134e7e34394fc3242697d8b4793f27465914c744f154ca5319d5f7",
+  "olean_sha256": "b78149e55eabe8470dcef7f64ba6884b0499d282cde271c1c811377f68a18757",
+  "log_sha256": "3b02448dcb86dc97a96b6d1e7c75b1d0bd15feb5b315ec19fd6c4946d3937204",
+  "source_git_blob_sha1": "7feeb7145e6c12cc318cdcdaf5cd245aff559d72",
+  "direct_dependencies": {
+    "HodgeCompactBoxSupport": {
+      "source_sha256": "73c82e639f9af4a53833319fd5c99be5d5f4d9ec43f0a5b865da6e1941188093",
+      "olean_sha256": "9713b98230ed6a0c4e0d6219192e69daea77d23693c7e15585dae4c39a572d5e"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 3,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 3,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.CompactConvexRefinement.smallClosedBall",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactConvexRefinement.finiteConvexRefinement",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactConvexRefinement.finiteConvexRefinement_piece",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual finite compact convex closed-ball refinement around every assigned point neighborhood on any compact set in a proper real normed space. The open balls already cover K. No global class asserted."
+}
