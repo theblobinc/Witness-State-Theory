@@ -1,0 +1,97 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeModuleCatConnecting",
+  "source_path": "lean/drafts/HodgeModuleCatConnecting.lean",
+  "source_commit": "4ecad8ebf7bd186ff72e0bd9ef7e8f4e73abd525",
+  "source_git_blob": "7d6bdd38c6bd46012c719e28e4bc72ed0118a82a",
+  "source_sha256": "22b01adc9fb69524e89fb0124f174c56ace71265274e39048e44570444fbcd01",
+  "olean_sha256": "77ba5adaa87e71d4f4bacc0613df338b8d85154c186f4b8dc5f6435b5674e73a",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.isoAddEquiv",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.explicitLeftData",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.explicitHomologyIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.classLinear_surj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.classLinear_kernel",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.additiveToShortHomology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.additiveToShortHomology_class",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.middleExact_of_isZero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.gradedSegment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ModuleCatConnecting.gradedConnectingIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual Mathlib ModuleCat chain complexes, explicit kernel/cokernel LeftHomologyData identifies actual homology objects with additive cycle/boundary quotient. gradedConnectingIso produces actual L.homology(k+2) ≃+ I.homology(k+1) from degreewise injective/surjective/exact chain maps and actual IsZero middle homology at adjacent degrees. Shifted augmented complex at k=0 permitted. No actual geometric cover exactness or local rank-one claim absent the specified hypotheses."
+}
