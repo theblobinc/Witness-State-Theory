@@ -1,0 +1,71 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportConnectingQuotient",
+  "source_path": "lean/HodgeSupportConnectingQuotient.lean",
+  "source_commit": "37e93ccfbd899d8bdbee0aca8e448c26bc858748",
+  "source_blob": "9d16ea901974923c6e9f2598ca7c00b158e7c0ac",
+  "source_sha256": "beb60520c400ddc4b9b91f742785b9ee31a08973f50383477980cfc770a09f37",
+  "kernel_exit_code": 0,
+  "olean_sha256": "28dfa9b990ae9307d07f02955742651bb770dd2c0d580e3bce1d19909988e3a0",
+  "compile_log_sha256": "ffcaae26ed741b0506bb47be0631ad4474dc8822e769b9e233b1185dbeed45cc",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportConnecting": "9c2f9185f1d71df51627746110d6e1f719f2700cee5c83df14206420d2b66026"
+  },
+  "audits": {
+    "WST.Hodge.SupportConnectingQuotient.bnd_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.picked_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.picked_eq_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.toClass_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.toClass_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.connecting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.connecting_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.connecting_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportConnectingQuotient.supportedConnecting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 9,
+    "axiom_free": 0,
+    "standard_only": 9,
+    "unexpected": 0
+  },
+  "scope": "Actual linear positive-degree connecting homomorphism on explicit integral cocycle/boundary quotients, representative agreement, kernel characterized by lift to middle cocycles. No categorical homology comparison, degree-zero extension or global class claim."
+}
