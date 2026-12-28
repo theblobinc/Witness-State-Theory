@@ -1,0 +1,86 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "scope": "Actual arbitrary index family U_i⊆B in TopCat X with A⊆B, all U_i open in X, and B⊆⋃_i U_i. Canonical chain map from C(X)/(C(A)+∑ C(U_i)) to C(X)/C(B) and actual dual map are homotopy equivalences, with actual all-degree homology and integral dual cohomology isos. No additional algebraic hypotheses; no Thom/Hodge theorem claimed.",
+  "modules": {
+    "HodgeOpenFamilyRelativeComparison": {
+      "source": "labs/wst-hodge-lab/lean/HodgeOpenFamilyRelativeComparison.lean",
+      "git_blob_sha1": "f59f376919bab716f9c85bd7269a98162b3a09f3",
+      "source_sha256": "94e6354adcb5e4119b62ed4a07dbcf5e2d153010368d0a175d03717d7c7e3977",
+      "olean_sha256": "23072cd6a3fd292c199c751c49d6f2aa1b2a31e93bf87c7334c79861f1dd1519",
+      "log_sha256": "6c76b925e7a93486cfc9f2e58bddd9608e480639d24aee25a73e0d727ea77a30",
+      "receipt_sha256": "1ff2920ef0b3ae7acd943f34d9ed50710a7abfc38b21ad23194cb54bf4c808f6",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeOpenFamilyContraction": {
+          "source_sha256": "bb04a59bfa0acab719d79391367ef6a67e42dce138b6b1a12ae15a8330844045",
+          "olean_sha256": "d10e97f118d4b3a47b7da0454e76270e307b36cbfd86d66a7c0799b7f5ef4269"
+        },
+        "HodgeOpenFamilyKernel": {
+          "source_sha256": "c5bf3b2b1bf9291f9e273dc9c9c8f595e745aebf1b023738f8a12f19e1dcacc1",
+          "olean_sha256": "6374bf7ba1d04394ddfd401b7e8ece31b97cef7ac2e9eba8f7a851d6296a0b87"
+        },
+        "HodgeOpenFamilySection": {
+          "source_sha256": "e5bbd251872a1c7ed2bdc637948911d92ac42b481b715d7d2ac63a9f730c6086",
+          "olean_sha256": "1d7dfe2a69a0de2b187c00153c9f73938b9f4e29cfa960375d73384806436af3"
+        },
+        "HodgeSmallRelativeIntegralCochains": {
+          "source_sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da",
+          "olean_sha256": "e3ffaba770bdbff90cdfe75502e8371c2bc65c463d6921985aed768b3f771f49"
+        },
+        "HodgeContractibleKernelComparison": {
+          "source_sha256": "26d0a263f64fe19fbcae6ec7664511ed7c8e681b2a0437c064fe974b9ac6c48d",
+          "olean_sha256": "e4d41f422a060eb01f31145074c70a7108ab4ad7c1c92a97b5c9cfa639ddac7e"
+        }
+      },
+      "seconds": 3.8779266859637573,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 7,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.OpenFamilyRelativeComparison.insideContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyRelativeComparison.familyComparisonEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyRelativeComparison.familyComparison_hom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyRelativeComparison.familyComparisonHomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyRelativeComparison.familyComparisonCochainEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyRelativeComparison.familyComparisonCochain_hom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyRelativeComparison.familyComparisonCohomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
