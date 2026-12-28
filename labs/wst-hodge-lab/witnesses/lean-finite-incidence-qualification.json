@@ -1,0 +1,49 @@
+{
+  "schema": "wst-hodge-finite-incidence-qualification/v1",
+  "scope": "Pure finite integral incidence regrouping and coefficient cancellation under a face-preserving weight-reversing permutation. No triangulation realization, fundamental class, topological or Thom theorem qualified.",
+  "modules": {
+    "HodgeFiniteIncidence.lean": {
+      "source": "lean/drafts/HodgeFiniteIncidence.lean",
+      "source_commit": "5fd56b15d6983935f0724ac72cd2fcef352e5693",
+      "git_blob_sha1": "8cf19152feda507812738be9ae8d6fe505ecfb6f",
+      "source_sha256": "2499dcbe0f2781ea4ab0102dc1015276fd817ea76a6fdda7b79009459064e0bb",
+      "olean_sha256": "72d3590c766200e19d5bd17b805c9dce9dfa89891da77eb153b2ce54186eb8ca",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0 (pinned binary hash)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "mathlib_dependency_oleans": {
+        "Mathlib/Algebra/Module/BigOperators.olean": "3a169067fc310ba3cf4a7986a0c34788789440879295ba4a2e293890095eb64b",
+        "Mathlib/Data/Int/Basic.olean": "b4efea0f25ce53819ff30fd3c7c5dfa2de4d433a6669ab89d38359e429fc7337",
+        "Mathlib/Data/Fintype/BigOperators.olean": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Mathlib/Algebra/BigOperators/Group/Finset/Sigma.olean": "e849be0c86b36345042fa65f64f6cb76a3c80819a3c49b5d3dfd17a1fb031375"
+      },
+      "compile_returncode": 0,
+      "artifact_rehash_passed": true,
+      "qualified": true,
+      "axiom_audit_returncode": 0,
+      "axiom_audit_method": "Fresh Lean session imports produced olean, not source recompilation; prints axioms for each declaration",
+      "declarations": {
+        "WST.Hodge.FiniteIncidence.sum_by_incidence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.FiniteIncidence.paired_incidence_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "modules": 1,
+    "declarations": 2,
+    "axiom_free": 0,
+    "standard_only": 2,
+    "native_decide_trust": 0,
+    "sorryAx": 0,
+    "other_nonstandard": 0
+  },
+  "qualification_limit": "The compilation was isolated against the cached pinned Mathlib artifacts. Tool preview truncated the original compilation stdout; a separate exact artifact rehash and successful import-only axiom audit independently confirmed the compiled output. No compiled binary or operational paths are published."
+}
