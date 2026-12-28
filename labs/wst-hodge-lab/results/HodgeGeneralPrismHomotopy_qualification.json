@@ -1,0 +1,35 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeGeneralPrismHomotopy.lean",
+  "source_commit": "1c074fe3a8950791b2c334b1386b9f29956cf95f",
+  "source_git_blob_sha1": "f64a6bc0c6cdb44e171915760f4e218be553afc2",
+  "source_sha256": "dff30736cd433fa78e6979b14ff6ef381811a45918ad8dda6c8dd3f87854e0d7",
+  "olean_sha256": "6d4d690e45f549ae9a773bbdb6b6032a03b1269a473b1021ebf7775f3cf28b07",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeGeneralPrismOperator": "368352ace874bef45f4f7ee504956fce788382b157f328cd7755e3935447f635"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.GeneralPrismHomotopy.prism_chain_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismHomotopy.prismComponent_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismHomotopy.actualSingularHomotopy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Degree-zero actual signed prism boundary identity and genuine Mathlib categorical Homotopy between the two actual endpoint ordinary integral singular chain maps, in every degree. No SingHomotopy invariance library axiom or external assumption.",
+  "not_claimed": "Relative support or quotient descent; relative homology comparison, local generator, Thom/Chern class or Hodge theorem."
+}
