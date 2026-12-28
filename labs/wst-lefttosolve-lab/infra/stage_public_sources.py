@@ -35,7 +35,7 @@ def write_verified_blob(objects,oid,content):
     if not dest.exists():
         with dest.open("xb") as f:f.write(zlib.compress(raw))
 
-def restore_archive(archive,objects,entries,missing):
+def restore_archive(archive,objects,entries,missing,stop_when_complete=False):
     by_path={}
     for entry in entries.split(b"\0"):
         if not entry:continue
@@ -66,6 +66,7 @@ def restore_archive(archive,objects,entries,missing):
             else:raise ValueError("archive member type differs from Git tree")
             write_verified_blob(objects,oid,content)
             missing.remove(oid);restored+=1
+            if stop_when_complete and not missing:break
     return restored
 
 def materialize(source,dest,scratch,commit,url,archive=None):
