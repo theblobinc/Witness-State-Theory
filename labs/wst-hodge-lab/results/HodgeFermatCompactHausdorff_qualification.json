@@ -1,0 +1,34 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatCompactHausdorff.lean",
+  "source_commit": "8182f7ff1ba91993a6c4fb4e4971b82bd06927b3",
+  "source_git_blob_sha1": "6a0745514968dfb3039734bf99394d094a743299",
+  "source_sha256": "6d3658d2729e7b493ccca74c701b6b0285b38633c8cdf215884631a2e7a80698",
+  "olean_sha256": "b0da958e3bade2dcabd8e5f1bcf279d3e81b02fbb14fd3ceb6874965583822dd",
+  "compile_log_sha256": "71278f1b81bc97e7daf87e45856d3b411bb0c0e88e96f653bb5ddf33e7ec0922",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeFermatPointOrientationTransport",
+      "olean_sha256": "75a55b27d64033443f3f2b1b2c04d0cc015e8e0d29c43731613c5cdcc93e9b48"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "project_open",
+    "project_eq_iff_wedge",
+    "project_relation_closed",
+    "fermat_t2",
+    "unitFermat_compact",
+    "unit_project_surjective",
+    "fermat_compact"
+  ],
+  "scope": "Actual quotient-topological complex Fermat fourfold is compact Hausdorff without additional geometric hypotheses. The scalar-orbit quotient is open via scalar saturation; equality of projective classes is equivalent to coordinate wedge vanishing, a closed relation. Unit-norm Fermat representatives form a compact set surjecting onto the same quotient."
+}
