@@ -1653,3 +1653,12 @@ This append-only publication summarizes the reported finite mathematical results
 - Prefix exclusions for depths 57–65 respectively: 1, 2, 0, 1, 0, 0, 1, 0, 0. Residual counts after each depth: 20, 18, 18, 17, 17, 17, 16, 16, 16. No shrinkage is claimed at the zero-exclusion steps. The finite residual frontier is 16 after prefix 65 (odd initial values ≤100001).
 - Steps 35–43 report respectively 232, 215, 198, 175, 167, 152, 139, 123, 107 qualifying words; zero closed-form failures at every step. Maximum non-descending/minimum descending values are respectively 55/56, 57/58, 58/59, 60/61, 61/62, 63/64, 64/65, 66/67, 68/69. The reported computational threshold staircase therefore extends to A_43≥69.
 - The finite census and staircase are supporting evidence, not a proof of P1/P2 or completed Lean qualification. The analytic SGR extremal-margin mechanism and general hypotheses remain open.
+
+
+## Public research summary of runs 775–776 (2026-12-27)
+
+This append-only publication records the reported finite mathematical findings; operational records are omitted and the source ledger is unchanged.
+
+- Prefix 66 excludes 3 of the prior 16 survivors, leaving 13. Prefix 67 excludes none, leaving 13; no shrinkage is claimed at that zero-exclusion step.
+- Step 44: 95 qualifying words, zero closed-form failures, maximum non-descending A_44=69 and minimum descending A_44=70, giving the reported computational threshold A_44≥70. Step 45: 75 qualifying words, zero closed-form failures, corresponding bounds 71/72, giving A_45≥72.
+- The reported finite frontier is 13 after prefix 67, with threshold staircase through A_45≥72. These finite checks do not establish P1/P2, the general Collatz conjecture, or a Lean-qualified theorem. The analytic extremal-margin problem remains open.
