@@ -153,3 +153,8 @@ The divisor cap comparison, singular dimension bound, resolutions, PD,
 integral Betti identification and all signed residue comparisons remain open
 in Lean. The sextic classical conditional result and the general conjecture
 retain their previous status.
+
+
+## Follow-up: integral divisor and finite evaluation proofs
+
+The classical Cartier-divisor comparison (including singular supports and nonreduced fibre lengths) is now derived via localized Thom classes and supported Poincare–Alexander duality in [INTEGRAL_DIVISOR_THOM_COMPARISON.md](INTEGRAL_DIVISOR_THOM_COMPARISON.md). Its topology dependencies are still unqualified in Lean. A parallel [finite triangulation evaluation route](FINITE_TRIANGULATION_EVALUATION_ROUTE.md) replaces the arbitrary-rank PID subgroup step with finite projective splitting and actual chain comparison. These are reductions of the formalization burden, not claims that the genuine Chow map or signed Pham/residue comparison have been instantiated.
