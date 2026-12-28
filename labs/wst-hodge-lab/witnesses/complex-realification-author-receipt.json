@@ -1,0 +1,70 @@
+{
+  "module": "HodgeComplexRealification",
+  "source_path": "lean/drafts/HodgeComplexRealification.lean",
+  "source_commit": "c1cea9e75eea24161645fb3483ddc60db6a60444",
+  "source_sha256": "7e53227560585bd39e72baa13f47e391ba85388158688786ef8b93ea0f94f509",
+  "olean_sha256": "e0e77bf43c55e1d6d84a2387aca43adc3587b1a9ecd9233cbb1a6fb48c302906",
+  "rc": 0,
+  "source_hash_verified_against_main": true,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "audits": [
+    {
+      "declaration": "WST.Hodge.ComplexRealification.scalar_real_coordinates",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexRealification.complexification_blocks",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexRealification.basisChange_mul_reverse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexRealification.basisChange_det_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexRealification.intertwining",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexRealification.realify_det_norm_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexRealification.realify_det_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Isolated author build pending fleet inventory reconciliation. Arbitrary finite complex square matrix explicit real/imaginary block realification, conjugate block intertwining, real determinant equals norm squared of complex determinant, positive when complex determinant nonzero. Algebraic orientation prerequisite only; no actual chart derivative, degree/local orientation, manifold or fundamental-class theorem asserted."
+}
