@@ -240,7 +240,8 @@ theorem full_eq_diagonal_add_proper
         (∑ d ∈ S.erase (0, 0), F d) + F (0, 0) := by
           exact (Finset.sum_erase_add S F h0).symm
     _ = f i j + ∑ d ∈ S.erase (0, 0), F d := by
-          simp [F, Nat.totient_one, add_comm]
+          simp [F, Nat.totient_one]
+          ring
 
 /-- The explicit candidate has full convolution equal to the Kronecker
 delta, in every bidegree. -/
