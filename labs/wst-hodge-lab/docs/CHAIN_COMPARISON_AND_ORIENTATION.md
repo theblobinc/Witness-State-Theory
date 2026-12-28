@@ -180,3 +180,7 @@ an unconditional sextic Lean theorem or the general Hodge conjecture.
 ## Orientation Lean author compile
 
 The explicit singleton-sum revision (`58f53d88`) has terminal VM1 compile exit 0 and three target axiom audits with only standard axioms. [Source-bound author receipt](../witnesses/oriented-top-chain-author-receipt.json). This is a kernel-checked finite incidence calculation at its stated premises; reconciliation into the aggregate inventory, the actual geometric orientation and the triangulation/comparison remain separate. The initial failed revision is excluded.
+
+### Projective contraction author qualification
+
+The repaired `lean/drafts/HodgeProjectiveChainContraction.lean` compiled successfully on VM1 (rc 0), with source hash independently checked against main. The audited declarations `next_of_exact`, `exists_contraction`, and `cone_middle_exact` use only `propext`, `Classical.choice`, and `Quot.sound`; see [author receipt](../witnesses/projective-chain-contraction-author-receipt.json). The prior compile failed solely on a command documentation comment; the repaired source is commit `b1478e90`. Together with the orientation author receipt this gives six audited statements in two isolated author builds, pending inventory reconciliation. No new geometric comparison or rank block is claimed.
