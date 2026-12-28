@@ -1,0 +1,77 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeThomFiniteCoverCore",
+  "source": "lean/HodgeThomFiniteCoverCore.lean",
+  "source_commit": "e6491530a7f63001e2bea470711c0a7196d7580a",
+  "compiled_draft_commit": "8354417541e493da3c719de8a97e59af39377bdf",
+  "source_sha256": "21f26c7ac4f4ded509d4afdd4d89e5ec1157c183b9df6ec46a54fe0b4a571379",
+  "source_git_blob_sha1": "fac374b45b2d2f4e6112d7add52b4809352ff6eb",
+  "olean_sha256": "2ac215ee3c0fdc2733d112a9bdc5945db57ced629be6b352791f29c1635dc7c7",
+  "direct_dependencies": {
+    "Lean": {
+      "kind": "core",
+      "binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": null,
+  "mathlib_imports": false,
+  "runner": "tbi-production-3 rootless Podman",
+  "image_id": "24ab7792f38abaefa6b951b90fa69f95d4bc90527035a2e3f3b282736a295839",
+  "image_digest": "sha256:8495e38c8a8a9410d16e5ffa351f05d9508bbc0f148d013929c58b5200931a42",
+  "execution_id": "7c3844bb9ecf443d9ac20e95af51673b",
+  "compile_returncode": 0,
+  "duration_ms": 33424,
+  "qualified_declarations": 8,
+  "axiom_free_declarations": 4,
+  "standard_only_declarations": 4,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.oriented_restrict",
+      "axioms": []
+    },
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.oriented_unique",
+      "axioms": []
+    },
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.union_good",
+      "axioms": []
+    },
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.union_oriented",
+      "axioms": []
+    },
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.inter_unionList",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.unionList_open",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.finite_good",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ThomFiniteCoverCore.finite_oriented",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Core predicate finite-cover gluing with explicit relative MV hypotheses; not actual Thom class, geometric correspondence or additional rank certificate. Source and olean rehashed on prod3; source bytes verified on main.",
+  "isolation": "nonroot 1000:1000, rootless keep-id, network none, cap drop ALL, no new privileges, read-only image and source, dedicated output mount only"
+}
