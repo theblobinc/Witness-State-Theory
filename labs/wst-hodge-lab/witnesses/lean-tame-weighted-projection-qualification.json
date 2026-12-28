@@ -1,0 +1,53 @@
+{
+  "schema": "wst-hodge-tame-weighted-projection-qualification/v1",
+  "modules": {
+    "HodgeTameWeightedProjection.lean": {
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "olean_sha256": "0a6ca3e2735fcd9523915acb11f8f724f61606aa17dabd8f77855f37eac6d392",
+      "output": "'WST.Hodge.TameWeightedProjection.weighted_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameWeightedProjection.trace_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameWeightedProjection.trace_project_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameWeightedProjection.trace_project_offblock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameWeightedProjection.normalized_project' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "returncode": 0,
+      "root": "/tmp/wst-hodge-weighted-projection-v2-xhg75qoa",
+      "seconds": 4.798674368998036,
+      "source_sha256": "4888d4eba74a1a1bbe9ef12821857605ea9efad8a4cb04c48a46064d0b491a18",
+      "source": "HodgeTameWeightedProjection.lean",
+      "host": "vm1",
+      "qualified": true,
+      "receipt_sha256": "e91ca1eb64b3b254b953e4f271f58fb8d0dc7d1c002d8326792f689232001830",
+      "receipt_readback_execution_id": "97f3ec385c97490188dff5aa8fe764c9",
+      "artifact_readback_execution_id": "97f3ec385c97490188dff5aa8fe764c9",
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TameWeightedProjection.weighted_evaluation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameWeightedProjection.trace_weight_sum": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameWeightedProjection.trace_project_diagonal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameWeightedProjection.trace_project_offblock": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameWeightedProjection.normalized_project": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}

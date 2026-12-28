@@ -1989,3 +1989,8 @@ Ledger Part 80: Muse's independent replay (own exact code, hidden_files/replays/
 - Next: symbolic binding of the actual ground translate and probe equalities, distributed local determinant/source aliases, integral Pham/UCT, genuine Chow cycle-class/fundamental classes, projective gluing and geometric instantiation. No unconditional sextic theorem or general Hodge claim.
 
 [Derivation and receipts](docs/TAME_GROUND_DIRECT_SUM.md).
+
+
+## Weighted translate evaluation follow-up
+
+HodgeTameWeightedProjection qualified on VM1 (rc0, 4.799 seconds, five standard-only declarations; artifact rehash verified). It derives extension-valued evaluation of a ground-weighted translate sum from R-linearity and character covariance, and diagonal/off-block evaluation from the trace expansion and orthogonality sums; no separate scalar extension dimension premise. This is a conditional symbolic adapter to the qualified packed direct-sum endpoint; actual five-axis orthogonality/algebra-instance and geometry binding still remain. The public source-bound shared inventory is now **55 modules / 366 declarations (43 axiom-free, 323 standard-only, zero unexpected)**. No new concrete rank or input counts are inferred. [Proof and receipt](docs/TAME_WEIGHTED_PROJECTION.md).

@@ -83,3 +83,8 @@ Use `python src/export_tame_projection_shards.py --help` and `python src/qualify
 ## Next
 
 Bind the exact list aliases and tame translate action symbolically; finish all local determinant receipts; instantiate the modular-lift endpoint with the true integral Betti Hodge lattice and cycle class map. Do not promote computational equality to the genuine Chow/Betti correspondence. General Hodge remains open.
+
+
+## Weighted translate evaluation follow-up
+
+HodgeTameWeightedProjection qualified on VM1 (rc0, 4.799 seconds, five standard-only declarations; artifact rehash verified). It derives extension-valued evaluation of a ground-weighted translate sum from R-linearity and character covariance, and diagonal/off-block evaluation from the trace expansion and orthogonality sums; no separate scalar extension dimension premise. This is a conditional symbolic adapter to the qualified packed direct-sum endpoint; actual five-axis orthogonality/algebra-instance and geometry binding still remain. The public source-bound shared inventory is now **55 modules / 366 declarations (43 axiom-free, 323 standard-only, zero unexpected)**. No new concrete rank or input counts are inferred. [Proof and receipt](TAME_WEIGHTED_PROJECTION.md).

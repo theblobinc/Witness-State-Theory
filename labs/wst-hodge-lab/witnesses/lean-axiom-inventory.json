@@ -4,10 +4,10 @@
     "native_decide": 0,
     "other_nonstandard": 0,
     "sorryAx": 0,
-    "standard_only": 318
+    "standard_only": 323
   },
-  "declaration_count": 361,
-  "module_count": 54,
+  "declaration_count": 366,
+  "module_count": 55,
   "modules": {
     "HodgeAffineOverlapOpens.lean": {
       "counts": {
@@ -341,6 +341,12 @@
         "standard_only": 15
       },
       "source_sha256": "a8918e64a26b41e6542c0db2e1a6ef473763203cc2a87aa07c35a1b007a70d26"
+    },
+    "HodgeTameWeightedProjection.lean": {
+      "counts": {
+        "standard_only": 5
+      },
+      "source_sha256": "4888d4eba74a1a1bbe9ef12821857605ea9efad8a4cb04c48a46064d0b491a18"
     }
   },
   "receipt_sha256": {
@@ -351,7 +357,8 @@
     "lean-plane-fiber-correction-qualification.json": "94d86d59f934f18474096fcbc71698d5f339db6840934de0705686bd53bd0ab5",
     "lean-tame-assembly-qualification.json": "2d219e6abd892218b2cd1c0451dce2bc5c2c18fb250605e1be5d27be0cdb2ef7",
     "lean-tame-census-crt-qualification.json": "b88baf4d42a1500aa2e21e13d5d56715a7d19adbbd2ad894b7addc98aadd7772",
-    "lean-tame-dft-qualification.json": "dd7e1cefa54e6f11686711b262f94f644b9992e445acc15d5084ff7f37c1a336"
+    "lean-tame-dft-qualification.json": "dd7e1cefa54e6f11686711b262f94f644b9992e445acc15d5084ff7f37c1a336",
+    "lean-tame-weighted-projection-qualification.json": "7f02789c6f3eabaa99d9a0ddfc7a012d65b1d2fcf83d7bdea667cf61069c06dc"
   },
   "schema": "wst-hodge-lean-axiom-inventory/v1",
   "scope": "Recount of public recent-batch receipts and source hashes, not a new compilation. Historical RankData is excluded."
