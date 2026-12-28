@@ -1,0 +1,131 @@
+{
+  "schema": "wst-hodge-lean-nonlinear-jacobian-evaluator-bridge-qualification/v1",
+  "scope": "Exact equality of the qualified custom six-coordinate formal Jacobian term evaluator to the independent Mathlib Matrix.det via same two 3×3 block determinant factors. Arbitrary supplied block matrices and actual sparse derivative matrix evaluation of published defining-equation blocks, including cubic unscaled pair and complement. Any commutative ring interpretation. Sparse formal derivative evaluation is explicit; no separate Mathlib pderiv equivalence, geometric residue/Betti theorem or projected field/rank asserted.",
+  "input_git_blobs": {
+    "src/nonlinear_block_period_independent.mjs": "fc99045ce181a382742e130c469c680a06af5ed5"
+  },
+  "finite_checks": {
+    "families": 9,
+    "distinct_layouts": 4,
+    "block_dimension": 3,
+    "full_dimension": 6,
+    "exact_small_permutation_list": 6,
+    "arbitrary_block_entries": true,
+    "sparse_defining_equation_derivative_instantiation": true,
+    "dense_replay": false
+  },
+  "modules": {
+    "HodgeNonlinearJacobianEvaluatorBridge.lean": {
+      "source": "lean/HodgeNonlinearJacobianEvaluatorBridge.lean",
+      "git_blob_sha1": "c4c92c9620b10bb07cf8a83db7487ba91692041a",
+      "source_sha256": "d0b32d9ea7005831cbcf8771396094a85cf270e2072d988f39457bddd78733f5",
+      "olean_sha256": "93ff7811e817e7973c65942239040a34e4b46ec2b7bc1ff49feb9b58625d8004",
+      "log_sha256": "364b13f0814d028a8e58509b6904dfdd82beb79a08e76eb0c70a39d94cf708c0",
+      "receipt_sha256": "904789f19b733a21e9a8379efd8baa351f2b711634c2da2adf932153cc0a410c",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeNonlinearFamilyProfiles": {
+          "source_sha256": "30a2d041f6e4a06ef38d300b78146af7a10438ce355d473e3ca03eea8fbf81a2",
+          "olean_sha256": "41fa7c6c388dcfcc222c7653ede8a30a0b74f6bf267466080388453a958e6b55"
+        },
+        "HodgeNonlinearIntegralBlockProfiles": {
+          "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+          "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450"
+        },
+        "HodgeNonlinearSixJacobianTerms": {
+          "source_sha256": "8ef71790daf3977e648533c0f5d6de0c838dff9139a817298b341f01dbd8c91e",
+          "olean_sha256": "03471c66d9764862efa1c992ce5b7bd21afecb977c00697feaf3297cbe50f0f0"
+        },
+        "HodgeNonlinearSixJacobianMatrix": {
+          "source_sha256": "5b1d8ab5293c45ad4d6c506353f7c2e87420e96b0eb2177f36c0565fc8f9ed56",
+          "olean_sha256": "401e1578b948cad5bb7b42a23b34d43a5e7619a731fe3d4d65163b2ae188187d"
+        },
+        "HodgeNonlinearBlockJacobianArithmetic": {
+          "source_sha256": "9f0ef912b85ff153d98e4d4ee4c3d7f14f8920599ddb758350ac584663383d54",
+          "olean_sha256": "4074e6a1222d77bc367c32c9286f8d2fc3885701746fbe67c549cc2d09b277c7"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Tactic/NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "LinearAlgebra/Matrix/Determinant/Basic": "ac0b587d767f6a4d283b504a4426f813dc24a747acd927585ec11b47fc3d071b",
+        "Tactic/Ring": "d63e8217a9f5786c3f673020dd6db2ac45b5d72ff1185a899d431b3e80005c7e",
+        "Algebra/Ring/Basic": "158665c660ecd1c2430c23982e446c91110863d9351abd363cded506bb6142cc",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 3.074,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 13,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.small_perms_exact": [],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.left_sum_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.right_sum_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.pair_eval": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.inner_sum": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.outer_sum": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.factor_eval_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.custom_matrix_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.fin3_cases": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.entries_left": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.entries_right": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.arbitrary_blocks_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearJacobianEvaluatorBridge.sparse_family_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "13 audited declarations; 1 axiom-free,12 standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
