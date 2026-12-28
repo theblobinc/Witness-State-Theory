@@ -1698,3 +1698,12 @@ This append-only publication summarizes the reported finite mathematical results
 - Prefixes 82, 83 and 84 each report zero exclusions. The finite residual remains 1 after prefix 84; no shrinkage or complete clearance is claimed.
 - Steps 60, 61 and 62 each report 17 qualifying words and zero closed-form failures. The maximum non-descending A values are 94, 96 and 98, respectively; none reports a descending class at that step within the tested range. These finite probes establish no new descending threshold. The reported staircase remains through A_48≥77.
 - These finite results do not establish P1/P2, a general Collatz proof, or completed Lean qualification.
+
+
+## Public research summary of runs 794–795 (2026-12-27)
+
+This append-only summary records the reported finite mathematical findings, omitting operational records. The source ledger is unchanged (source snapshot SHA-256 1199d285c4427daa4b7870ea5e38d72bc220b82b9802f52840dadf2d8bf65dea).
+
+- Run 794 completes the finite prefix ladder: 1 survivor after depth 84; depth 85 excludes 1, descending at its first crossing, leaving 0 residual starts; no crossing-cap failures. The last start is n=35655, k*=85, A=135; independent exact arithmetic confirms x_85=29405<35655 (descent 6250), with every proper positive prefix D<P. The reported finite census covers 50,000 positive odd starts 3≤n≤100001; all have a descending first crossing at depth ≤85. The separate empty residual check (count 0, no residual maximum) corroborates clearance, not an additional descent test. Start 1 is excluded as the trivial fixed point.
+- Run 795 step 64 reports 16 qualifying words, zero closed-form failures, maximum non-descending A_64=101, and no descending class at that step; no new threshold is established and A_48≥77 remains the last reported threshold. The six-band finite margin probe reports the minimum-relative-margin realizer below its band's median realizer in every band; this is finite empirical evidence, not a uniform margin theorem.
+- P1/P2 remain open. Neither the finite clearance nor the margin probes establish the general Collatz conjecture or completed Lean qualification.
