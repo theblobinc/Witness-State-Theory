@@ -1,0 +1,75 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeFiniteSupportGluing",
+  "source_path": "lean/HodgeFiniteSupportGluing.lean",
+  "source_commit": "f301cd47a7c3d852afe4a8fdc15b6a5f96e10f84",
+  "source_blob": "b46e129c4c1a37064b9145b89615ffefffafee47",
+  "source_sha256": "6a889544754c483ad8116edbd80e7c7b6b08efbaaccb24034c8d6df173378ae8",
+  "kernel_exit_code": 0,
+  "olean_sha256": "1a26a2f13c17f5cf7a113a9aee18f6ef2483bd39ac293de4060880959150a136",
+  "compile_log_sha256": "07f1d195a97023231e52a46760da03108460670e2c59728654d125ec6bdef020",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportHomologyLocalPair": "0472ec81cdd7eb82c0a27710b989c4124b6c0e413519eb429fadda50123d141a"
+  },
+  "audits": {
+    "WST.Hodge.FiniteSupportGluing.restrict_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.restr_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.pointRestr_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.univImage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.emptyVanishing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.good_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.union_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.unionList_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.inter_unionList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteSupportGluing.finite_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 10,
+    "axiom_free": 0,
+    "standard_only": 10,
+    "unexpected": 0
+  },
+  "scope": "Actual nested relative homology restriction composition, empty support vanishing, binary closed-support union preserves above-D vanishing and degree-D pointwise joint injectivity, finite-list induction for intersection-closed families of good closed sets. Positive H index n means actual degree n+1. Convex-support specialization and point concentration separate."
+}
