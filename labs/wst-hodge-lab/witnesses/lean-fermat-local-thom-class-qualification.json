@@ -1,0 +1,107 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatLocalThomClass",
+  "source": "lean/HodgeFermatLocalThomClass.lean",
+  "source_commit": "e254b65bd0eb3259578d22303357a22f8ad3c353",
+  "source_blob": "2eba4c46e3e200018860a1f225799c66175b2e8a",
+  "source_sha256": "7d152012c9ea9bd5613a82be73e3012cfe0ce7570bdc4ddb6623edd345db877b",
+  "olean_sha256": "17ac2bf74b543a9ffae43daac780941bd1b98be5c96e159892a7eda0b62ddbdb",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 9,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 9,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.fullNormalCohomologyIso_hom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.fullNormalCohomologyIso_radius",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.fullNormalThomClassAt_independent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.fullNormalThomClass_pullback",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.fullNormalThomClass_ordered_eval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.fullNormalThomClass_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.cubeIntoBox_pullback",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.boxThomClass_ordered_eval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatLocalThomClass.boxThomClass_overlap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatNormalCohomology",
+      "source_sha256": "c0236953907301d97419224cc924757ef74fce371695b677e8f1af737be97e94",
+      "olean_sha256": "44603c33e729ab5d29864598b42352ce7a325c342190f20938e4c37f7b422e89"
+    },
+    {
+      "module": "HodgeCubeLocalOrderedCohomology",
+      "source_sha256": "7dbd52cf19014cebec1a79d8958a76a375e9a0671cb7a55a14b3a180bda6c8fd",
+      "olean_sha256": "f0ee5bc0b82dee085e6729f074d548c7ab267338961ca96415f71c661166325b"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 156,
+  "scope": "Constructs the canonical ordered degree-four Thom generator of the actual ambient punctured complex normal pair. Its pullback on each genuine normal cube is precisely the closed ordered cube class, evaluating +1 and uniquely normalized; arbitrary positive radii and collar parameters agree. Actual local Fermat normal-box pullback evaluates +1 on the genuine cube inclusion and agrees with actual target ordered normal-coordinate pullback in any common normal box. Global supported Thom class and global gluing are not asserted."
+}
