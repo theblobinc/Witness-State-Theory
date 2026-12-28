@@ -1,0 +1,98 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "date": "2026-12-27",
+  "qualified": true,
+  "scope": "Pure algebra: for an N-indexed degreewise projective chain complex with bottom differential surjective and explicit range(next d)=ker(d) exactness, every actual positive-degree cycle kernel is projective and a chosen family of linear sections onto these actual kernels exists, satisfying adjacent degree identities. Bottom section separately. Applies over a ring, in particular Z. No geometric acyclicity, small-chain topology, singular chain applicability, cap or integral evaluation conclusion is established.",
+  "modules": {
+    "HodgeProjectiveCycleSection": {
+      "source": "labs/wst-hodge-lab/lean/HodgeProjectiveCycleSection.lean",
+      "git_blob_sha1": "c59c4183f5f3bd9768a5259d0405f463ce091c34",
+      "source_commit": "1d90c2201550adb7659f5196c3cf59313012365f",
+      "source_sha256": "a2a0b9b9c36fb6bb9cb339768a5ed58fb9a57fadde57d7527140aa85ef50cb19",
+      "olean_sha256": "d03082cad233457b8a993debfbf87509466babbb73fa9cd28eb40dde19e0b3b9",
+      "log_sha256": "9d4d413a1e22f3c32487a6f0aefee3eecfa8d4c36861004adb506734f02e5d21",
+      "receipt_sha256": "a1aa675826d4a76e09cd530e621a95eb727d046fde616ad0e85a894bc34c859e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {},
+      "mathlib_dependency_oleans": {
+        "Mathlib.Algebra.Module.Projective": "2d8951473771af53688fd2032bc9850754ad68adf00620150239b0b0ede7b31d"
+      },
+      "observed_compile_wrapper_seconds": 3.789,
+      "audit_seconds": 2.005,
+      "returncode": 0,
+      "compile_stdout": "",
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "returncode": 0,
+        "expected_count": 11,
+        "actual_count": 11,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.projective_ker_of_section": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.projective_ker_of_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.exactToKer": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.exactToKer_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.exact_next_section": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.exactToKer_ker": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.projective_cycles": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.cycle_sections": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.chosenCycleSection": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.chosenCycleSection_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.bottom_section": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.projective_ker_of_section' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.projective_ker_of_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.exactToKer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.exactToKer_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.exact_next_section' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.exactToKer_ker' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.projective_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.cycle_sections' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.chosenCycleSection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.chosenCycleSection_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.bottom_section' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    }
+  }
+}
