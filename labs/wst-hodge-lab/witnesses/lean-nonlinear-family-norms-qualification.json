@@ -1,0 +1,116 @@
+{
+  "schema": "wst-hodge-lean-nonlinear-family-norms-qualification/v1",
+  "scope": "Six-coordinate nonlinear integer family norm from weighted frequency block identities, exact cyclic right order, arbitrary homogeneous shift cancellation of both anti-periodic factors. Integer source arithmetic, not actual singular/Pham correspondence, field action or projected rank.",
+  "finite_checks": {
+    "family_count": 9,
+    "axis_count": 6,
+    "right_orders": 2,
+    "common_shift_phases": 6,
+    "dense_replay": false
+  },
+  "modules": {
+    "HodgeNonlinearFamilyNorms.lean": {
+      "source": "lean/HodgeNonlinearFamilyNorms.lean",
+      "git_blob_sha1": "01a285f25ba8db18b047bd875016e8cfba5047f3",
+      "source_sha256": "11561d013fb5137709dc70807392521fea6d2c6f8813cb80d3b542120bd61f22",
+      "olean_sha256": "655409fce56bfb1c57b648a5fe28661a6a01eadeb62ff5eca1561bfaeb160574",
+      "log_sha256": "eb7e57a9a6d4182c5ac0222401fb61822791119f068683f90db99694270ed8bc",
+      "receipt_sha256": "d0c4ae2c4f90ba3b1725daeb7c78c0e720d7f60b87ee5de93d2ca21111eec7b2",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeConeFirstDifferenceLift": {
+          "source_sha256": "cb635cdcd2965631393b7bea0161e6a09dc68e513905947116ce5d43d681916a",
+          "olean_sha256": "fd9d9048cfdb45c9e347f21de341d6f4cdbb4fabc21e7254c4fdf167ef609de3"
+        },
+        "HodgeNonlinearWeightedNorms": {
+          "source_sha256": "f76224098503ac22efc048e895bec7f1b66a2feabc1dce1e5077e660ffaf8755",
+          "olean_sha256": "2ebe782be6d0f8f365426e41a39ba830ed5009c0243dd1907496203f3b8c4ba2"
+        },
+        "HodgeNonlinearFamilyProfiles": {
+          "source_sha256": "30a2d041f6e4a06ef38d300b78146af7a10438ce355d473e3ca03eea8fbf81a2",
+          "olean_sha256": "41fa7c6c388dcfcc222c7653ede8a30a0b74f6bf267466080388453a958e6b55"
+        },
+        "HodgeNonlinearIntegralBlockProfiles": {
+          "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+          "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450"
+        },
+        "HodgeIntegerProfileTransport": {
+          "source_sha256": "035f9e58e877cf15398e06bed33c1c7cd99941024d0dd90e97de71400a6c5e66",
+          "olean_sha256": "4951a4e9aefda47b3d2e4fee20ff306f23894358f6e4320058144ed2b8d2a258"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Logic/Equiv/Basic": "208c102bc3396bcdb6af85a293244346fc22aee611fe41a6e2b3587e2288372f",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 1.871,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 13,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NonlinearFamilyNorms.pair_binding": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.scaled_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.index_cases": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.pair_norm": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.step_is_shift": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.shift_zero": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.shift_next": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.pair_step": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.common_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.common_comp": [
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.pair_common": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.family_norm": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearFamilyNorms.family_common": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "13 audited declarations; all standard Lean axioms only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
