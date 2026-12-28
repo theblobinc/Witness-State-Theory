@@ -1,0 +1,98 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeFermatNormalTransition",
+  "source_path": "lean/drafts/HodgeFermatNormalTransition.lean",
+  "source_commit": "ae3760c46e55bd20286cb721ef0ffd4f71f29c62",
+  "source_git_blob": "12f41ff75a30d470c86e80537896d00b58a16493",
+  "source_sha256": "6477e8899d59be8225fd0086ab38a5183fa6aa930bd4b6522d09e063f7f99280",
+  "olean_sha256": "5ee5021ad0f20d8b234d4b50840aecc4df9fbe090310b3c7c2731c1641876e6f",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.actualOrderedNormal_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.actualOrderedNormal_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.actualCommonZero_normal_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.scalarPath_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.scalarPath_finish",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.normalPath_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.normalPath_start",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.normalPath_finish",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.normalPath_center",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalTransition.normalPath_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual ordered two ambient section normal coordinate transition on overlapping charts with both components free; at actual commonZero surface, first-order normal quotient coefficient equals common nonzero scalar x_l^{-1} in both ordered slots. Explicit pointwise fixed scalar exp(t log c) path on complex two-plane: continuous jointly in t and normal coordinate for each fixed c, endpoints identity/scalar, center fixed, puncture preserved. Not a globally continuous logarithm in base c, global normal-bundle isomorphism, Thom/Chern/local homology orientation or fundamental class."
+}
