@@ -1,0 +1,96 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "source": "lean/HodgeOpenNeighborhoodExcision.lean",
+  "source_commit": "267db4cd258e287f7b57a486b09069f637ed1386",
+  "source_blob": "0262cffa232d11f85ab6bc2992a69ef817d41697",
+  "source_sha256": "3d939ed18d90fd154cca64b0beafee4fff4ca552d16ab0303fbd881671607428",
+  "olean_sha256": "2a78d852d76b7d09c15705ad47785ba136d33da6081a614f907beeaf0933b36f",
+  "terminal_rc": 0,
+  "log_sha256": "9d270c954ee7bb21fb42d29dd4faf905c42f23b24cafe06e463394f17ebe97ce",
+  "elapsed_seconds": 4.480952696001623,
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependency_oleans": {
+    "HodgeOpenCoverSmallRelative": "89af0d96f5f7349c85256817965adb926c156f2462ec7e534aa4222f314c0cd7",
+    "HodgeSmallCoverIntersection": "1ede3ee28dea3390f18fa14d59f2ee20ed1ab0ba69901311d6ea9f31d5bc1bd0",
+    "HodgeOpenFamilyKernel": "6374bf7ba1d04394ddfd401b7e8ece31b97cef7ac2e9eba8f7a851d6296a0b87",
+    "HodgeRelativePairMap": "901430a966dea6df271b4deca85187214867c367d9383daf94cf9d604b3f4031"
+  },
+  "dependency_source_hashes": {
+    "HodgeOpenCoverSmallRelative": "e4f6268d9e397f7083dce3c4cb83c038106f6f3199288f6c727b35f73f0dbc67",
+    "HodgeSmallCoverIntersection": "2f16137edf1593aef0980cb68e604a135e900a571390ac5df2d91c0590231ac2",
+    "HodgeOpenFamilyKernel": "c5bf3b2b1bf9291f9e273dc9c9c8f595e745aebf1b023738f8a12f19e1dcacc1",
+    "HodgeRelativePairMap": "a9e3fef10ea753e80ba9e781c3f0165cd4329dc052b1d9208b79be3c3c7abfba"
+  },
+  "axioms": {
+    "WST.Hodge.OpenNeighborhoodExcision.pull_inter_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.inside_image_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.j_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.j_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.toSmall_incl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.toSmall_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.toSmall_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.toSmallIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.neighborhoodEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.neighborhoodEquiv_hom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.neighborhoodHomologyIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.neighborhood_point_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenNeighborhoodExcision.pointNeighborhoodHomologyIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "For open U,V covering X, the actual canonical continuous-pair inclusion (U,U∩V)→(X,V) is a chain homotopy equivalence of integral relative singular chains and gives an isomorphism on every relative homology degree. Specialization V=X\\{x} for any closed singleton x∈U proves actual neighborhood point excision. No actual chart, oriented-ball generator, geometric Thom, Pham or Chow-to-Betti identification proved here.",
+  "readback": "exact published source equality; independently read terminal receipt on VM1; 13 audited declarations, standard Lean axioms only."
+}
