@@ -1,0 +1,113 @@
+{
+  "schema": "wst-hodge-lean-integer-profile-transport-qualification/v1",
+  "scope": "Generic six-coordinate integer profile axis-norm transport under any coordinate equivalence, phase shift, scalar and common-invariant rebase. Independent integer label arithmetic, not actual geometry, field-character action, or projected rank.",
+  "finite_checks": {
+    "coordinate_axis_rotation": "all six phases",
+    "negation_permutation": true,
+    "modular_associativity_commutativity": "all Fin 6",
+    "general_profile": true,
+    "arbitrary_coordinate_equivalence": true
+  },
+  "modules": {
+    "HodgeIntegerProfileTransport.lean": {
+      "source": "lean/HodgeIntegerProfileTransport.lean",
+      "git_blob_sha1": "fe19f1ea45d327c6e31e67527e94367b7b693cc5",
+      "source_sha256": "035f9e58e877cf15398e06bed33c1c7cd99941024d0dd90e97de71400a6c5e66",
+      "olean_sha256": "4951a4e9aefda47b3d2e4fee20ff306f23894358f6e4320058144ed2b8d2a258",
+      "log_sha256": "e6b4e50f04f65ca9863213f9e1c10b6b76641ac57f1c37de55f24c4e5bede951",
+      "receipt_sha256": "19f41f6a1104ae942980dee8f6e890e2d47f594df2e5e912a6362077eb849e7a",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeConeFirstDifferenceLift": {
+          "source_sha256": "cb635cdcd2965631393b7bea0161e6a09dc68e513905947116ce5d43d681916a",
+          "olean_sha256": "fd9d9048cfdb45c9e347f21de341d6f4cdbb4fabc21e7254c4fdf167ef609de3"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Logic/Equiv/Basic": "208c102bc3396bcdb6af85a293244346fc22aee611fe41a6e2b3587e2288372f",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 1.77,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 18,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.IntegerProfileTransport.plus_comm": [],
+          "WST.Hodge.IntegerProfileTransport.plus_assoc": [],
+          "WST.Hodge.IntegerProfileTransport.phase_shift": [],
+          "WST.Hodge.IntegerProfileTransport.phase_perm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.neg_phase_perm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.perm_sum_map": [
+            "propext"
+          ],
+          "WST.Hodge.IntegerProfileTransport.phase_sum": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.neg_phase_sum": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.affine_setLabel": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.affine_commonShift": [
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.affine_norm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.affine_common": [
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.rebase_invariant": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.sum_mul": [
+            "propext"
+          ],
+          "WST.Hodge.IntegerProfileTransport.scale_norm": [
+            "propext"
+          ],
+          "WST.Hodge.IntegerProfileTransport.scale_common": [],
+          "WST.Hodge.IntegerProfileTransport.affine_rebase_norm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.IntegerProfileTransport.affine_rebase_common": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "18 audited declarations; 4 axiom-free, 14 standard Lean axioms; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
