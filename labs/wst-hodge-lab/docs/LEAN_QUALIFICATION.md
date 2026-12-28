@@ -1,5 +1,7 @@
 # Lean qualification — Fermat sextic Hodge lab
 
+**Current audited counts and receipts:** see [the maintained research status](RESEARCH_STATUS.md), which distinguishes the reconciled inventory, independently source-bound supplemental modules, generated concrete rank/input shards, and peer-local terminal observations awaiting publication. Historical batch counts below are retained for reproducibility and should not be summed.
+
 ## Evidence policy
 
 A module is qualified only if the exact source SHA-256 matched the input
