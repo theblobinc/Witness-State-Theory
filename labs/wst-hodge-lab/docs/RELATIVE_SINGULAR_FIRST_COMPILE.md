@@ -42,3 +42,13 @@ The prior universe mismatch, quotient-module diamond, and differential compatibi
 Lean reports that the target is not type-correct at implicit transparency: the argument has the type `ambientAnnihilator T A n` while its unfolded subtype is expected. This points to the semireducible `ambientAnnihilator` alias. Make the alias reducible (for example, an `abbrev`) or expose a dedicated quotient beta theorem before using it in the inverse laws. This is a repair suggestion, not a verified fix.
 
 The remaining relative chain, differential, projection, and degree-two/four cohomology audit reports list only the standard Lean axioms. However, the **entire module failed** and the cochain equivalence audit contains `sorryAx` from elaboration failure. **No declarations qualify**, and no dependent draft was compiled. This pass stopped after the one permitted corrected attempt.
+
+## Final corrected compile: qualified
+
+The final explicitly authorized correction made `ambientAnnihilator` an abbreviation and introduced the direct typed `ambientToRelative_mkQ` beta theorem. A new isolated compile of those exact source bytes succeeded at exit code **0**, 3.676 seconds, with all 14 expected axiom audits reporting only `propext`, `Classical.choice`, and `Quot.sound`. Source, olean, receipt, and transcript hashes were independently read back.
+
+- Qualified source: [lean/HodgeRelativeSingularCohomology.lean](../lean/HodgeRelativeSingularCohomology.lean), blob `90c1b0e70790973647776de515f2657db1d14409`, publication commit `bc22aa8522b74dc6d506b13881075d9110a380a2`.
+- Qualification receipt: [lean-relative-singular-cohomology-qualification.json](../witnesses/lean-relative-singular-cohomology-qualification.json), blob `445cb3aa7a21177d3266bf4ae377291379061dbc`, publication commit `17e43bf1c5881cc0f0cac5bb74fbaf45f9df4de7`.
+- The preceding two failures are retained above as history, not as qualifications. The published draft is a historical pre-qualification revision; the qualified source is the top-level Lean module linked here.
+
+The qualified module is the actual integral relative singular chain/cochain construction for universe-zero topology, including positive-degree H²/H⁴ quotients and the ambient-annihilator comparison. It does not discharge the subsequent relative-pair or small-chain draft dependencies, exact cohomology sequence, excision, Thom, cap product, duality, geometric comparison or full theorem. No downstream compilation was started.
