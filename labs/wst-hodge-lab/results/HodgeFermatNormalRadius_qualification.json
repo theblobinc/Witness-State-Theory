@@ -1,0 +1,47 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatNormalRadius.lean",
+  "source_commit": "5324512fbb5c4bc2897b939d75d61d9132716e9d",
+  "source_git_blob_sha1": "f3e2c47bdb4958dc48fc3e0f24d7049b2a6d5f65",
+  "source_sha256": "ffe6ce426605cb6447a1d5274ea27300529b6d3dc7365989c73f300d4d505176",
+  "olean_sha256": "a7ae836895f45ccd04be26f789d94d7a66c6ceabaed4a190fdfd7614050b951f",
+  "compile_log_sha256": "96f9c4ca7f03c67bca827d315e95073f7fa18d13c84018c90a4e1d794e2ed22c",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeFermatNormalLocalRankOne",
+      "source_sha256": "3c87f0c7d0e193d19134e9505e8d2a77628adfbc075c83f867c8a70253c5a831",
+      "olean_sha256": "aae8eabbbd57563263bea6cab6c14383b9f708b063cc5d2b4f34fed82cedf32c"
+    },
+    {
+      "module": "HodgeOpenNeighborhoodExcision",
+      "source_sha256": "3d939ed18d90fd154cca64b0beafee4fff4ca552d16ab0303fbd881671607428",
+      "olean_sha256": "2a78d852d76b7d09c15705ad47785ba136d33da6081a614f907beeaf0933b36f"
+    },
+    {
+      "module": "HodgeFermatNormalHomology",
+      "olean_sha256": "4b31018172f64d86a6d10a3d4f644bbd8cc4a09c3403e4b51f278d7c7d00ad51"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "normalBallExcisionIso",
+    "normalBallExcisionIso_hom",
+    "cubeInFull_coord",
+    "complexReal_coord",
+    "cubeInFull_scale",
+    "cubeInFull_homology_radius",
+    "fullNormalClass_cube",
+    "fullNormalClass_radius",
+    "fullNormalOrientedIso",
+    "fullNormalOrientedIso_unit"
+  ],
+  "scope": "Canonical inclusion of every positive open normal ball into the full complex two-space puncture pair is an actual relative integral homology isomorphism at every degree. The ordered cube embeddings differ by a nonzero scalar, hence their homology maps coincide for arbitrary positive radii. Transported ordered H4 generators have equal ambient images for all positive radii (fixed collar parameter), and any full normal orientation isomorphism evaluates every such element to +1. No global Thom class or actual chart-overlap compatibility asserted."
+}
