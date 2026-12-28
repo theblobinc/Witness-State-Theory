@@ -1,0 +1,7 @@
+**
+!src/
+!src/*.py
+!infra/
+!infra/prepare.sh
+!infra/entrypoint.py
+!infra/Containerfile
