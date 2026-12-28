@@ -1,0 +1,23 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeNormalCubeRetraction.lean",
+  "source_commit": "a9ba9befba774b80682b41f2c9698a91a72d8e20",
+  "source_git_blob_sha1": "c4f4984deeb2019d269c5499e7a6cea2bcb49ce3",
+  "source_sha256": "881ef13ed58366d334e9ad17c45e57ba587d5b9380e2bb5e979399930ae45ff7",
+  "olean_sha256": "4e604e4a3618ca4831eb49c5324b1bd67becde8d21800aa5e2aed88b0b3b8172",
+  "lean_version": "4.35.0",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "ballToCube_continuous",
+    "strict_retract",
+    "cubeIntoBall_center_iff",
+    "ballToCube_center_iff"
+  ],
+  "scope": "Actual continuous radial clipping using positive maximum finite coordinate radius; genuine closed cube strict retraction, both centre-detection iff. No chain homotopy or rank yet."
+}
