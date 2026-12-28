@@ -1,0 +1,344 @@
+{
+  "canonical_upper_bound": -114,
+  "degree": 114,
+  "good_reduction_prime": 1000003,
+  "irreducible": true,
+  "multidegrees": [
+    40,
+    19,
+    57,
+    92
+  ],
+  "patterns": [
+    {
+      "count": 16,
+      "gcd": 114,
+      "pattern": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight": 114
+    },
+    {
+      "count": 24,
+      "gcd": 114,
+      "pattern": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "weight": 114
+    },
+    {
+      "count": 20,
+      "gcd": 114,
+      "pattern": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "weight": 228
+    },
+    {
+      "count": 19,
+      "gcd": 114,
+      "pattern": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "weight": 114
+    },
+    {
+      "count": 21,
+      "gcd": 38,
+      "pattern": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "weight": 152
+    },
+    {
+      "count": 19,
+      "gcd": 6,
+      "pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "weight": 108
+    },
+    {
+      "count": 19,
+      "gcd": 114,
+      "pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight": 342
+    },
+    {
+      "count": 57,
+      "gcd": 114,
+      "pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight": 114
+    },
+    {
+      "count": 92,
+      "gcd": 57,
+      "pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "weight": 57
+    }
+  ],
+  "polynomial_degrees": [
+    16,
+    24,
+    20,
+    19,
+    21,
+    19,
+    19,
+    57,
+    92
+  ],
+  "reward": 23826,
+  "rho": [
+    23,
+    41,
+    64,
+    66,
+    71,
+    77
+  ],
+  "schema": "wst-fermat-114-four-curve/v1",
+  "scope": "Exact polynomial instance and formal residue identity. Covering family and cycle realization use geometric theorems; not Lean geometry.",
+  "source": "https://rstation.ai/problems/hodge_conjecture/papers/184",
+  "standard_relation": [
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      25,
+      1
+    ],
+    [
+      2,
+      39,
+      1
+    ],
+    [
+      2,
+      43,
+      2
+    ],
+    [
+      2,
+      37,
+      1
+    ],
+    [
+      2,
+      11,
+      -1
+    ],
+    [
+      2,
+      23,
+      -1
+    ],
+    [
+      2,
+      41,
+      -1
+    ],
+    [
+      3,
+      4,
+      1
+    ],
+    [
+      3,
+      8,
+      -1
+    ],
+    [
+      3,
+      10,
+      1
+    ],
+    [
+      3,
+      14,
+      1
+    ],
+    [
+      3,
+      26,
+      -1
+    ],
+    [
+      3,
+      32,
+      1
+    ],
+    [
+      19,
+      2,
+      1
+    ]
+  ],
+  "total_degree": 208,
+  "triples_0_inf_1": [
+    [
+      39,
+      80,
+      109
+    ],
+    [
+      5,
+      108,
+      1
+    ],
+    [
+      43,
+      103,
+      82
+    ],
+    [
+      25,
+      32,
+      57
+    ]
+  ]
+}
