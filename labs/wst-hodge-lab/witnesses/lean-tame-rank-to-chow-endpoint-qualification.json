@@ -1,0 +1,129 @@
+{
+  "schema": "wst-hodge-tame-rank-to-chow-endpoint-qualification/v1",
+  "scope": "One shared module and one standard-only declaration. Composes two separately-qualified bridges: rank-to-modular-lift at the two bad primes (possibly different finite cycle families) and conditional tame Chow surjectivity. Explicit modular lifting assumptions are eliminated. Actual integral geometric cycle rows, their modular independence, rational Hodge dimension caps, integral hyperplane correction, Fourier identity and divisor-relation vanishing remain premises. No new literal rank/DFT/source-binding or geometry qualification. Own source/olean/log, 21 previously qualified Hodge dependency source/olean pairs and six prebuilt Mathlib artifacts independently rehashed. No cache downloads.",
+  "modules": {
+    "HodgeTameRankToChowEndpoint.lean": {
+      "source": "HodgeTameRankToChowEndpoint.lean",
+      "git_blob_sha1": "cd3e1c353a544afedd215abdd7fa8ce5350a6c37",
+      "source_sha256": "bdbf893b82698b77140adbded8b5ea393914783f4286772c77f443687388c4ba",
+      "olean_sha256": "c9e6db8225988adbee2c5cc2ffd8475e1155a21f05a68a7deff9f51cd06863e2",
+      "log_sha256": "0b713b6267db8af425b7b075804c31ed55882f207fc13fdc3b27fa6294543372",
+      "receipt_sha256": "6ad16606403049b607486b8240f81514b338ae486efa5d1a6e562e8912577ad3",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeCoordinateCertificateEndpoint": {
+          "source": "87b85fe5e03cd3807c01286c67722f94d0799a321972ad3fa141ef8effe41a5e",
+          "olean": "42cdb7884731ba4263a4311cb0e79a1dea47f1eaa7171c9a92656490792b0ac1"
+        },
+        "HodgeCoordinateChowAssembly": {
+          "source": "de9d9841fc5a02e7678c8b5328d0e614df7d560fcbb35fb525490109b3bdf7e2",
+          "olean": "4fee865d056260fef17bc5a12d7701c6ee55c744ed664461087ba92c3376ec81"
+        },
+        "HodgeCoordinateLattice": {
+          "source": "20a7c737d2eee8543601cfdae664be8915d974dcf64a9dc56970f12a88e4a7a3",
+          "olean": "82e2e8aa7092a6e00dc8e6228de8d6a18285b50237a2c1aaa23720105713d0c5"
+        },
+        "HodgePackedBoundRowsEndpoint": {
+          "source": "db8f6f47cb80f49cd257dae6b76f6c79d9a83dd02c1d725eeb5bd2de6aed7f31",
+          "olean": "09e4c50efc418bc76bb3919f91f4390419d3db6bf096ab99f4e37da7dfdb7d7b"
+        },
+        "HodgePackedIntegerEndpoint": {
+          "source": "fa1a89d3900ac33eafa42e329935ce8585a26fbb60a537137103771901f006ac",
+          "olean": "99b7f350ddf3ae5e115232867d598c7d58301ccf5dd86619fa7959a7c68415a1"
+        },
+        "HodgeFourierPairCoordinates": {
+          "source": "afa534091ec8987fc0436e10a09a83be5ebd14ae72649d49ea44d1f968863234",
+          "olean": "e2a3f4b459d67fd5dce244577981e21214979ab95f322dfe1b5703bb07235c67"
+        },
+        "HodgeDeterminantAnnihilator": {
+          "source": "3789ab7bf1cc15fd366ddc98e3d3470da68b0a37777e0a045e5e7b54220119c4",
+          "olean": "d7a067ae71517cad83a2fa9ac95e696162f4e3c23000495de554ef4f823a617d"
+        },
+        "HodgePackedAtom": {
+          "source": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311",
+          "olean": "20052846b181abebfeddf0873d7a960b9095c6d5f1843fd8dabfcb2581060c47"
+        },
+        "HodgePackedBitLaws": {
+          "source": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a",
+          "olean": "b4ee8eb3452139c78c2fa5c87876e6ab2c15958f9d27bb068454d7c12eeae2e4"
+        },
+        "HodgePackedExactRows": {
+          "source": "912713c29a93ccc0515a183d41a7382696c257d4a3a09b63cfa18a7723c24f50",
+          "olean": "cbbe0cd4e82ef3f61dec8b7350a932ef6967f6107dcbb29d6e9009957d3aed66"
+        },
+        "HodgePackedInputBinding": {
+          "source": "3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663",
+          "olean": "69819e7d4e7c8fd14a6f0994e11e6a883c5c663fde6a027eeadf2075d4f71ebd"
+        },
+        "HodgePackedListAssembly": {
+          "source": "ba58fea89d99b692f1942576277abc8fcd7ee580d0edc55a2df8f0a3d5f0e54b",
+          "olean": "62e705916414674c5dd255323fbb96acb00eaaf42254311c15c0dd44d817d657"
+        },
+        "HodgePackedListKernel": {
+          "source": "a98ab4d76622f2f72f917b875607e8d60acec678db2a8dec4406652be433e4f8",
+          "olean": "3a60ee13b7c7753f919f4cdccd61eaf187b5f3b9fdff6e571edfc5b4441e6ebd"
+        },
+        "HodgePackedModularDot": {
+          "source": "14c7000e4e2db18dcb3b26d86a75c582bac320dc39c3f233485c091e97bc22a1",
+          "olean": "2800fe1a70f26571ac68ec7e8544e7a44edfd1127f9f92cad959bb34da52f5c6"
+        },
+        "HodgePackedRowTrace": {
+          "source": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b",
+          "olean": "e315a73b769b9ac45ae816fa99e3fe3dd0467c902dca675f407f2646e9190294"
+        },
+        "HodgePackedTraceModularSound": {
+          "source": "e830470c33c2f9a1958140f8813d5f545de43734af0563bf6ed74e06b86561f1",
+          "olean": "f1825d982a020d2616d17399cb929a91230dbfdd5d307dab7dd9b1776bb9a049"
+        },
+        "HodgePackedTraceStructure": {
+          "source": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9",
+          "olean": "072a4bb34c02bebe381c715b2ed560e3ba17c8b6a8f65c1783cf6c21b9d190d8"
+        },
+        "HodgePackedZModBridge": {
+          "source": "e319b34859361803f67313622db7273dd4265eade6857eb07c74d907de2aee8e",
+          "olean": "f2264f3b4bc04acf9230b31fc1ab4cf68117333f4a3446125fde5bd510b4d0b6"
+        },
+        "HodgePrimitiveIntegerRelation": {
+          "source": "29d1b4bdaf5ee464fca43753c727a7819be4fceb21b8d1403b3d2eb9526b11d6",
+          "olean": "7c5d3a7f293a051c14ff7c04d7ebba4fb85b68dad86dd9f4b5f4eb7cfef105d2"
+        },
+        "HodgeTameLiftEndpoint": {
+          "source": "ae2fdf095240f2a850c11615e59c2f8bca5cfcb1fb93e91db6c2f4f2c204f4e3",
+          "olean": "7f831012146a5bccff69950f16b8e5ac68a2758db273d411b77b2d0d1746c915"
+        },
+        "HodgeTameRankCover": {
+          "source": "788169c2862f57ca7bdd66982253c53f0dee300d3561062dff0da23c5534f443",
+          "olean": "003543dee6fef92dce1930640c8d05da18fba35fa2093b506bd224518eb9b7ed"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/RingTheory/Localization/Module.olean": "7cf16e3122c449b15c4a5dace99eaac08df2b29047f1fa30f3e013fadb4afc1e",
+        "Mathlib/RingTheory/Localization/FractionRing.olean": "b869ce04f17dd1e6b16a2c095a6a297311f7c9b29d99e6cef9c9077deb499358",
+        "Mathlib/Data/ZMod/Basic.olean": "184e41a946bee128b6f25075800c65c7306082fdfc1db11f3c6353cf08174d59",
+        "Mathlib/LinearAlgebra/LinearIndependent/Lemmas.olean": "4ed9df7fb279033507feb9b9c0f3fec265d7b1d1597739877693cc4b25875d5e",
+        "Mathlib/LinearAlgebra/Finsupp/LinearCombination.olean": "cf57c5caa9f3b53475e24d8bef96c284b9b4fbe440aa9d2a0cbd602224b1f49a",
+        "Mathlib/LinearAlgebra/Dimension/Finite.olean": "ebbf34650c2fb81c91918ed02eeb1178b9bf9e9c777fa6a010e849b7a08c28de"
+      },
+      "seconds": 3.776,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 1,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TameRankToChowEndpoint.tameCoordinateChowSurjective_of_rank": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.TameRankToChowEndpoint.tameCoordinateChowSurjective_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
