@@ -37,8 +37,7 @@ theorem evaluation_shift (D : G → (fermatTop ⟶ fermatTop))
       alpha (orbitGenerator D delta (g+u)) := by
   change alpha (action4 D u (action4 D g delta)) =
     alpha (action4 D (g+u) delta)
-  rw [action4_add D comp g u]
-  rfl
+  rw [action4_add D comp g u] <;> rfl
 
 -- The sign of the geometric action is deliberate:
 -- inverse pushforward of cycles corresponds to positive pullback on
