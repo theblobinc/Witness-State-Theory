@@ -1,0 +1,51 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatAmbientLocalRankOne.lean",
+  "source_commit": "9019803641bd0872878e63ed2241fb2e867f8848",
+  "source_git_blob_sha1": "3694ed56ce697b89252f71418d3c6b3e0e952970",
+  "source_sha256": "2014cd7be390856f4bec59c4d8acd9e9ee25ac85b01f611a82027d01f1ae211d",
+  "olean_sha256": "da68cc16161c552e226591138d7a93b0e7ec431e1b9bc8cbbc0c839c24d11b12",
+  "compile_log_sha256": "d0cffec807ea92788fc22c5376fb13208d1e98b88ba3566c49ceb3ffd029cc87",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeFermatChartLinearizationHomology",
+      "olean_sha256": "7c0783ae05d390c722b483a8387802430178e0c4219df4778469716f946e8394"
+    },
+    {
+      "module": "HodgeCubeLocalRankOne",
+      "olean_sha256": "976b19eecd2d3aabaef71a79b07ad5acce47e85fae9ef05cb8d0204b1f6ef66d"
+    },
+    {
+      "module": "HodgeFermatNormalRelativeIso",
+      "olean_sha256": "7ac162e6fa45795e490c2f57e95ab10aac297c2b144b0e2a819e2df7c604e724"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "eightRealHomeo",
+    "denom_continuous",
+    "toCube_continuous",
+    "fromCube_continuous",
+    "to_from",
+    "from_to",
+    "fromCube_center_iff",
+    "toCube_center_iff",
+    "strict_pair_retract",
+    "clipH_support",
+    "clipChainHomotopy",
+    "ambientCubeIso",
+    "ambientOrientedIso",
+    "ambientOrientedClass",
+    "ambientOrientedClass_cube",
+    "ambientOrientedClass_unit"
+  ],
+  "scope": "Actual full complex four-space punctured at origin deformation retracts as a pair onto closed real eight-cube, in ordered coordinates Re z0, Im z0, ..., Re z3, Im z3. Genuine integral singular relative homology isomorphism in every degree; actual H8 is isomorphic to integers with the transported signed cube class evaluating +1. No degree concentration or global chart-transition compatibility claimed."
+}
