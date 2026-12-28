@@ -1,0 +1,24 @@
+{
+  "branch": "q^-5*u*v*w^2 + q^4*u*v^3 + u^3*w + w^4",
+  "chart": "v=l*u+m*w",
+  "degrees": [
+    27,
+    10
+  ],
+  "equations": [
+    "-24*l**2*m*q**19 + 12*l*m**5*q**23 + 16*l*m**3*q**14 + 4*l*m*q**5 - m**9*q**27 - 3*m**7*q**18 - 3*m**5*q**9 - m**3 - 8*q**15",
+    "-64*l**3*q**24 + 144*l**2*m**4*q**28 + 96*l**2*m**2*q**19 + 16*l**2*q**10 - 24*l*m**8*q**32 - 56*l*m**6*q**23 - 40*l*m**4*q**14 - 8*l*m**2*q**5 + m**12*q**36 + 4*m**10*q**27 + 6*m**8*q**18 + 4*m**6*q**9 + m**4"
+  ],
+  "exceptional_curves": 56,
+  "generic_bitangents": 28,
+  "l_formula": "(33*m**13*q**45 + 110*m**11*q**36 + 134*m**9*q**27 + 72*m**7*q**18 + 17*m**5*q**9 + 336*m**4*q**33 + 2*m**3 + 160*m**2*q**24 + 16*q**15)/(8*q**5*(39*m**9*q**36 + 60*m**7*q**27 + 28*m**5*q**18 + 8*m**3*q**9 + m + 24*q**24))",
+  "p": "m**3*q**4/2 + m/(2*q**5)",
+  "r": "3*l*m**2*q**4/2 + l/(2*q**5) - (m**3*q**4/2 + m/(2*q**5))**2/2",
+  "resultant": "m**27*q**81 + 12*m**25*q**72 + 60*m**23*q**63 + 168*m**21*q**54 + 294*m**19*q**45 - 1344*m**18*q**69 + 336*m**17*q**36 - 5568*m**16*q**60 + 252*m**15*q**27 - 8832*m**14*q**51 + 120*m**13*q**18 - 6528*m**12*q**42 + 33*m**11*q**9 - 2112*m**10*q**33 - 40704*m**9*q**57 + 4*m**9 - 192*m**8*q**24 - 38400*m**7*q**48 - 12288*m**5*q**39 - 2560*m**3*q**30 - 256*m*q**21 - 4096*q**45",
+  "schema": "wst-fermat-114-bitangent-elimination/v1",
+  "scope": "Exact elimination; geometric identification uses smooth degree-two del Pezzo theory. No explicit seven-curve selection or contraction computed.",
+  "specialization_linear_subresultant_coprime": true,
+  "specialization_resultant": "m**27 + 12*m**25 + 60*m**23 + 168*m**21 + 294*m**19 - 1344*m**18 + 336*m**17 - 5568*m**16 + 252*m**15 - 8832*m**14 + 120*m**13 - 6528*m**12 + 33*m**11 - 2112*m**10 - 40700*m**9 - 192*m**8 - 38400*m**7 - 12288*m**5 - 2560*m**3 - 256*m - 4096",
+  "specialization_squarefree": true,
+  "square": "(w^2+p*u*w+r*u^2)^2"
+}
