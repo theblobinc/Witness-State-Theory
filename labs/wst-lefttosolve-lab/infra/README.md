@@ -33,8 +33,28 @@ If the K3s `RuntimeDefault` sandbox denies nested namespace creation, use an exp
 
 ## Exact-brief Podman adapter
 
-After a successful full image probe, run the staged candidate without creating a live upstream checkout on the host:
+After a successful full image qualification (below), run the staged candidate without creating a live upstream checkout on the host:
 
-    python3 src/container_workflow.py catalogue --problem <exact-id> --image-id sha256:<verified-local-image-id> --proof-sha <approved-proof-sha> --brief-sha <approved-brief-sha> --allow-reviewed-client
+    python3 src/container_workflow.py catalogue --problem <exact-id> --image-id sha256:<verified-local-image-id> --qualification /private/path/qualification.json --proof-sha <approved-proof-sha> --brief-sha <approved-brief-sha> --allow-reviewed-client
 
 The adapter reuses the existing exact-template, source/brief/proof hash checks and stages only a temporary read-only copy of the selected proof into the container. It writes the matching official check receipt beneath the challenge's private runtime checks directory. The local image ID must come from the qualified build; a receipt alone does not authorize upstream submission. The existing submission gate remains separate.
+
+## Known-proof qualification and private fleet distribution
+
+After the build completes, obtain the exact image ID using `podman image inspect`. On the actual worker run:
+
+    python3 src/image_qualification.py --image-id sha256:<image-id> --receipt /private/path/qualification.json --allow-reviewed-client
+
+This uses the exact Bubblewrap probe and then the official checker on a small, tracked, previously published proof selected deterministically from the pinned upstream client. It records the fixture path and SHA, pinned client and formal-conjectures commits, fresh verdict and host. The fixture is not our answer or a submission. No credentials or private research are mounted. A failed or incomplete receipt does not qualify the worker. Every destination worker must rerun this after loading the image.
+
+Export only after qualification:
+
+    python3 src/fleet_artifact.py export --image-id sha256:<image-id> --qualification /private/path/qualification.json --archive /approved/private/artifacts/lts.oci --manifest /approved/private/artifacts/lts.json
+
+Transfer those two files through the approved WG private artifact lane. Do not commit OCI archives or private receipts to Git. Independently record the archive SHA-256 in the worker handoff; on the destination:
+
+    python3 src/fleet_artifact.py load --archive /approved/private/artifacts/lts.oci --manifest /approved/private/artifacts/lts.json --approved-sha <sha256>
+
+The destination must qualify its own rootless Podman runtime; a loaded archive is not a qualified worker. K3s containerd distribution is a separate approved image-registry/import operation and requires genuine nested-sandbox qualification too. Keep the existing RuntimeDefault restriction intact.
+
+For an already qualified candidate, optionally add `--handoff-checkout /dedicated/pinned/client` to the container workflow. This stages only the exact hash-reviewed proof and generates the existing handoff if the real checker returned a fresh accepted verdict; the actual `submit_review.py` gate still requires owner authority, verified identity, upstream lease and a separately sandbox-capable publication environment. No external publication is automated. Known fixture receipts are never candidate handoffs.
