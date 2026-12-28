@@ -1,0 +1,133 @@
+{
+  "schema": "wst-hodge-relative-simplex-cycle-qualification/v1",
+  "scope": "One kernel-qualified shared module, 13 standard-only audited declarations. Actual standard real simplex with barycentric boundary subset, its identity singular simplex, actual continuous face lift into that boundary, representative postcomposition and actual singular coface image, ambient chain generator map and alternating boundary, each face and identity boundary projects to zero in the actual integral relative quotient. The resulting relative chain is a cycle, its actual categorical cycle lift satisfies the representative beta law, and its class is constructed in actual relative singular homology. Positive degree n+1; no claim of nonvanishing, primitive/fundamental/orientation generator, geometric transport, local normalization, excision, cap/Thom/duality or full Hodge theorem. First two failed attempts retained by hashes and not counted.",
+  "modules": {
+    "HodgeRelativeSimplexCycle.lean": {
+      "source": "HodgeRelativeSimplexCycle.lean",
+      "git_blob_sha1": "9c34e90a0b0ae3f32f67bbb9cc95443c991628b7",
+      "source_sha256": "111c6f235a0fcf176d2947663050db2cf0c20988104e0ffbf47a8df057ab1c21",
+      "olean_sha256": "1c9456e4b04b86b1f607d80ed484536fdfe2c79ded1535c269b5229aa860a8d9",
+      "log_sha256": "a59cda9ba6f85496b3610235357bc50a4683744ef9d80da9a098ecc2ae75a0b8",
+      "receipt_sha256": "a3c15e1816a0629f31ac830d6ea2d015cb1abe275302d3a27ec4fca0b80f5ba0",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeAffineSimplex.lean": {
+          "source_sha256": "c321a763f7493a88718479b9758c3e0315b70aa501e27c2e0da684bd755c27f6",
+          "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1"
+        },
+        "HodgeAffineSingularBoundary.lean": {
+          "source_sha256": "e43e116cd26fba5fcd5577e324389bb3e775036d560758f3250ef169caa9b85e",
+          "olean_sha256": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18"
+        },
+        "HodgeRelativeSingularCohomology.lean": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd"
+        },
+        "HodgeRelativePairDegreewiseExact.lean": {
+          "source_sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77",
+          "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03"
+        }
+      },
+      "mathlib_dependency_oleans": {},
+      "seconds": 3.096,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 13,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.RelativeSimplexCycle.identitySimplex": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.face_mem_boundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.faceLift_projects": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.representative_postcomp": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.absGen_map": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.absGen_boundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.boundary_inclusion_killed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.projected_face_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.projected_identity_boundary_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.relativeSimplexGenerator_cycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.relativeSimplexChain_boundary_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.relativeSimplexCycleLift_beta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.RelativeSimplexCycle.relativeSimplexClass": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output_scope": "Exact axiom audit excerpt; harmless tactic style warnings omitted. Full transcript SHA-256 above.",
+      "output": "'WST.Hodge.RelativeSimplexCycle.identitySimplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.face_mem_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.faceLift_projects' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.representative_postcomp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.absGen_map' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.absGen_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.boundary_inclusion_killed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.projected_face_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.projected_identity_boundary_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.relativeSimplexGenerator_cycle' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.relativeSimplexChain_boundary_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.relativeSimplexCycleLift_beta' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.RelativeSimplexCycle.relativeSimplexClass' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "prior_failed_attempts": [
+        {
+          "source_blob": "62b4848d6e7417374eb7db1f961af9e32d2be1df",
+          "source_sha256": "fbe39548c917a1113bebe32e5588c0c37f5d62472a32d6ba94500110c44cfd35",
+          "returncode": 1,
+          "seconds": 2.953,
+          "log_sha256": "2ad30608ef87cb7aa011cddd3f30cb4c786e1035d052bf00d4c8121c3d4a9843",
+          "reason": "Implicit transparency mismatch between qualified actual chain aliases; resolved by typed ambient generator adapter."
+        },
+        {
+          "source_blob": "92c2ecca630e1fd06b278a4ba01c67f77e53bbba",
+          "source_sha256": "a83a1a08a533544b52732172faae1973dc7077ade7eee7ddedd4ba96c19e6d48",
+          "returncode": 1,
+          "seconds": 3.207,
+          "log_sha256": "6875472a860c18a2af21f5e0037ec08230ff9ee6a118e8e2814ecf06606d3378",
+          "reason": "One missing comp_zero identifier; replaced by simp after exact typed chain rewrites."
+        }
+      ]
+    }
+  }
+}
