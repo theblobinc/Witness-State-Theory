@@ -1,0 +1,140 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeFermatAffineCubeOrientation",
+  "source": "lean/HodgeFermatAffineCubeOrientation.lean",
+  "source_commit": "d6f68a88d96ae2abf1941f84d21876ae52095a89",
+  "source_sha256": "c0760f8ef07ab35a015c91da6ef28791e6ac0ae902b116f0bb9c5678449b66e0",
+  "olean_sha256": "c2bddf4525910d3de764696d8d9af20f1b3a9a78580624ea2c345f243cee48c1",
+  "log_sha256": "229892fbc4284bfb9b812e986151934d5a8fccefb09e816c2741d1f7b3a1b498",
+  "source_git_blob_sha1": "4ce776e29e4157e8a80fa372d8eb6c7d13dcff3d",
+  "direct_dependencies": {
+    "HodgeFermatAmbientCubeOrientation": {
+      "source_sha256": "f56a2173303c54d27e45d9cd2be7e4cc0fd0c363960dd0803074ee29c4635bcc",
+      "olean_sha256": "1e32a01d125dcafea9ffb7bc16832ffdf7b68a5c034902ecabbfbd10845de8a1"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 14,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 14,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.scaleWeight_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.scalePair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.scaleHomotopy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.scaleHomotopy_support",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.scaleHomotopy_bottom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.scaleHomotopy_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.scaleHomology_id",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.affineCube_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.affineCube_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.affineAtPointPair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.affine_center_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.affine_center_homology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.affineInteriorClass_ambient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatAffineCubeOrientation.affineBoundaryClass_ambient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual positively scaled and translated closed eight-cube retains the common boundary-relative class restriction to canonical local ambient orientation for each interior point. No global geometric fundamental class."
+}
