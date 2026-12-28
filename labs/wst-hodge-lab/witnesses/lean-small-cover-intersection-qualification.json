@@ -1,0 +1,73 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "scope": "Actual singular chain image intersection equality for arbitrary subspaces, proof via actual simplex lift and commuting degreewise projectors.",
+  "modules": {
+    "HodgeSmallCoverIntersection": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSmallCoverIntersection.lean",
+      "git_blob_sha1": "f224da5d81cd5b93c6cfb5eaf4c72df20ff8803a",
+      "source_sha256": "2f16137edf1593aef0980cb68e604a135e900a571390ac5df2d91c0590231ac2",
+      "olean_sha256": "1ede3ee28dea3390f18fa14d59f2ee20ed1ab0ba69901311d6ea9f31d5bc1bd0",
+      "log_sha256": "9ccf3037abcd5af141e68b0956c2d3261a89ac4c1b62c2afa20ee40ccbfe0bbc",
+      "receipt_sha256": "a534e77b08aa6cc45cfdb86be42b4c193f505f0f43a0710b5e6f817dc4162ebf",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeRelativeSimplexCycle": {
+          "olean_sha256": "1c9456e4b04b86b1f607d80ed484536fdfe2c79ded1535c269b5229aa860a8d9"
+        },
+        "HodgeRelativePairDegreewiseExact": {
+          "source_sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77",
+          "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03"
+        }
+      },
+      "seconds": 3.007404105970636,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 7,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SmallCoverIntersection.simplex_lift_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallCoverIntersection.proj_gen_in": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallCoverIntersection.proj_gen_out": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallCoverIntersection.projectors_inter": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallCoverIntersection.projector_fixes": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallCoverIntersection.projector_mem": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallCoverIntersection.image_inter": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
