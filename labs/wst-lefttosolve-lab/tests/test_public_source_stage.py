@@ -20,3 +20,22 @@ class PublicStageTests(unittest.TestCase):
             self.assertEqual(stage.git("-C",p/"dest","rev-parse","HEAD"),pin)
             self.assertEqual((p/"dest/file").read_text(),"public data")
             self.assertFalse((p/"dest/secret-untracked").exists())
+    def test_archive_blob_recovery_rejects_wrong_bytes(self):
+        import io, hashlib, tarfile
+        with tempfile.TemporaryDirectory() as t:
+            p=Path(t);objects=p/"objects";objects.mkdir()
+            data=b"expected";oid=hashlib.sha1(b"blob 8\0"+data).hexdigest()
+            entries=f"100644 blob {oid}\tproofs/example.lean\0".encode()
+            for name,body in [("bad",b"modified"),("good",data)]:
+                archive=p/(name+".tar.gz")
+                with tarfile.open(archive,"w:gz") as tar:
+                    member=tarfile.TarInfo("pinned/proofs/example.lean");member.size=len(body)
+                    tar.addfile(member,io.BytesIO(body))
+                missing={oid}
+                if name=="bad":
+                    with self.assertRaises(ValueError):stage.restore_archive(archive,objects,entries,missing)
+                    self.assertEqual(missing,{oid})
+                else:
+                    self.assertEqual(stage.restore_archive(archive,objects,entries,missing),1)
+                    self.assertFalse(missing)
+                    self.assertTrue((objects/oid[:2]/oid[2:]).is_file())
