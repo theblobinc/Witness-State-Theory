@@ -1,0 +1,7 @@
+{
+  "wst-hodge-lab": ["hodge","fermat","cohomology","algebraic","cyclotomic","fourier","homology","intersection"],
+  "wst-collatz-lab": ["collatz","modular","congruence","integer","divisibility","recurrence"],
+  "wst-arithmetic-synthesis-lab": ["arithmetic","addition","chain","optimization","complexity","circuit"],
+  "wst-quantum-information": ["quantum","entropy","hilbert","matrix","operator"],
+  "wst-prize-lab": ["arithmetic","polynomial","expression","combinatorial"]
+}
