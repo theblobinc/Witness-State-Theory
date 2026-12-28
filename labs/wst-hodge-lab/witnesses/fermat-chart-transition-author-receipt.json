@@ -1,0 +1,82 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeFermatChartTransition",
+  "source_path": "lean/drafts/HodgeFermatChartTransition.lean",
+  "source_commit": "ca39671ff2a31e034dc23a4a35dfcceae4aeeb90",
+  "source_git_blob": "9ecd32bec334e79f06f371dc0d02f2c4bee8a317",
+  "source_sha256": "ddcffbd7182ba0a91586520ce478dc0667b6c36ea7fa1cfdeac98454dd32ce14",
+  "olean_sha256": "ae7677abf3d81824deab0ddb513cc34749e4a940581bc21501f8930ba8f07db9",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.sourceSlice_coord",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.sourceSlice_projection",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.overlap_denom_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.actualOverlap_ratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.overlap_inverse_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.transitionLinear_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.transitionLinear_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatChartTransition.transition_remainder_vector_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual normalized source representative projects to actual Fermat quotient; actual overlap equality with target four-coordinate output, nonzero target denominator, pointwise chart inverse, complex-linear first-order vector and product-topology limit of four component absolute normalized residuals. Does not yet establish Mathlib HasFDerivAt, derivative inverse composition, orientation, geometric fundamental class or Hodge."
+}
