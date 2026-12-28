@@ -9,3 +9,11 @@ For type A_55, determinant 56 and non-unit Smith entries [56] give cokernel Z/56
 ## Collatz crossing branch
 
 At first crossing k, let t_k=min{A:2^A>3^k} and s=t_k−A_{k−1}. In the new odd-start interval 2,600,003..2,800,001 (100,000 starts), 30,371 classified crossings with a_{k−1}=1 have minimum s=3 and zero s≤2 violations. The first example is n0=2,600,003, k=2, exponent tail [1,4], s=3. The other branch has 19,629 classified crossings and minimum s=2. The combined reported tested odd-start range is 3..2,800,001. The implication a_{k−1}=1 => s≥3 remains unproved in general; the results are bounded evidence.
+
+## Update: A58/D59 and 3,400,001-start frontier (2026-12-28)
+
+Source-note SHA-256: `6ed2c2934de73fb00b6c0875250b1764a6e0143b5616d4e0754aaf254bcfa87a`.
+
+Exact integer Smith normal forms now give A_58 determinant 59 and non-unit entry [59], cokernel Z/59; D_59 determinant 4 and non-unit entry [4], cokernel Z/4. Controls A_57 and D_58 reproduce Z/58 and Z/2 × Z/2. The reported ladder now covers A_n for n=8..58 and D_n for n=11..59. Next predictions A_59 -> Z/60 and D_60 -> Z/2 × Z/2 are not yet checked in this note. No witness-state projection transport is claimed.
+
+The exact odd-start census in 3,200,003..3,400,001 (100,000 starts) reports 30,476 classified crossings in the a_{k−1}=1 branch, minimum s=3 and zero s≤2 exceptions; witness n0=3,200,003, k=2 attains s=3. The other branch has 19,524 classified crossings and minimum s=2 (example n0=3,200,011). The cumulative reported tested range is 3..3,400,001. This is bounded computational evidence, not a general proof.
