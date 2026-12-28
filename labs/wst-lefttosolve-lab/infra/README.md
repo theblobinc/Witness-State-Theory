@@ -58,3 +58,12 @@ Transfer those two files through the approved WG private artifact lane. Do not c
 The destination must qualify its own rootless Podman runtime; a loaded archive is not a qualified worker. K3s containerd distribution is a separate approved image-registry/import operation and requires genuine nested-sandbox qualification too. Keep the existing RuntimeDefault restriction intact.
 
 For an already qualified candidate, optionally add `--handoff-checkout /dedicated/pinned/client` to the container workflow. This stages only the exact hash-reviewed proof and generates the existing handoff if the real checker returned a fresh accepted verdict; the actual `submit_review.py` gate still requires owner authority, verified identity, upstream lease and a separately sandbox-capable publication environment. No external publication is automated. Known fixture receipts are never candidate handoffs.
+
+## Cached public sources when upstream rate-limits the build
+
+If the public Git fetch receives HTTP 429, stop the fetch lane. Use existing reviewed, clean pinned checkouts instead of retrying the rate-limited request:
+
+    python3 infra/stage_public_sources.py --source /private/pinned/official-review --context /private/build-context
+    podman build --pull=never --build-arg BASE_IMAGE=<approved-immutable-ubuntu-digest> -f infra/Containerfile.cached -t localhost/wst-lts-checker:<unique-build-tag> .
+
+Run in the staged context. The helper creates independent clones with fresh Git configuration and no working-tree `.oma` state, untracked files, alternate object store, or shared hardlinks. It verifies both pins before and after cloning. `public-source/` is excluded from Git. This only removes the initial public Git fetches; Lean and Mathlib dependency/cache installation may still require the documented upstream access. Honor rate limits, preserve build logs, and do not disable sandboxing.
