@@ -78,3 +78,5 @@
 - Existing upstream AgohGiuga diagnostic fixture verified against pinned Git blob and SHA-256. Scoped source staging/entrypoint changes are designed for replay of that fixture only, never general fleet qualification or new proof credit. Local tests 35/35; deployed earlier snapshot 33/33.
 - VM1 original Bubblewrap build ceased without producing an image. Follow-up package probe had no directory on readback (execution unconfirmed). Production-4 exact sandbox still fails mounting proc. No security policy relaxed.
 - Official acceptance and fleet distribution remain outstanding; require actual checker output, isolation and exact immutable image readback. No external proof submitted.
+
+Follow-up readback: all **8,690/8,690** Mathlib cache downloads reported complete; last visible decompression count 1,378 and receipt still running. This is download completion, not completed installation or final image qualification. Scoped diagnostic staging request returned a transport error and context was absent on readback; source code is published, deployment not verified.
