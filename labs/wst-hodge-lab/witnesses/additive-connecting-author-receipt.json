@@ -1,0 +1,96 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeAdditiveConnecting",
+  "source_path": "lean/drafts/HodgeAdditiveConnecting.lean",
+  "source_commit": "85f967806363ea5dc9f8585f6da2806760dad2a5",
+  "source_git_blob": "8e1730e92c1f848c54e134fcf15c08484e3ac61e",
+  "source_sha256": "9e725f2c732bfaabef4d726555c280ca762f9ec7dbb84199330ab1ff7c313b03",
+  "olean_sha256": "220e64b5a49e14fabe256fc25b96c6a43c2080872fd5487e778b03937685a15c",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.boundaryCycles",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.class_eq_of_diff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.class_zero_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.connect_independent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.connectHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.connect_boundary",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.connect_ker_eq_boundaries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.connect_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.connectingIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AdditiveConnecting.connectingIso_class",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "For actual additive group short exact chain segment satisfying stated differential/commuting/injectivity/surjectivity/exactness and middle exactness at both adjacent degrees, actual additive quotient homology cycle ker / lifted boundary range has explicit connecting AddEquiv, with lift independence, additivity, boundaries killed, kernel equals boundary and surjectivity. Degree-relative labels support augmented complexes. No actual geometric two-cover exactness, middle contractibility, local rank-one or fundamental class claim from this module alone."
+}
