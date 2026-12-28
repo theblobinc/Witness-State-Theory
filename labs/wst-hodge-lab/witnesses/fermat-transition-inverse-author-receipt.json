@@ -1,0 +1,50 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeFermatTransitionInverse",
+  "source_path": "lean/drafts/HodgeFermatTransitionInverse.lean",
+  "source_commit": "8b91ff39ad00e6d1d3b66a3d50b3d57bd9ab163c",
+  "source_git_blob": "e014b2f2add0595c3cfaa895d9a3fbe1e9fea405",
+  "source_sha256": "10f1359f0d93b99dccf2dafabb4930c341ebad0ca066cb6688261502a9c94246",
+  "olean_sha256": "17580ca3dbbed8d19b25556ef9a506be6c4b3d74a9c544b94a1a05f0a4120720",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.FermatTransitionInverse.targetGraph_normalized",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionInverse.sourceGraph_eq_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionInverse.targetGraphLinear_normalized",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionInverse.actualTransition_linear_leftInverse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual overlap full target graph equals normalization of actual source graph; source satisfies Fermat form; target first-order ambient lift equals normalized source tangent; actual reverse first-order coefficient composed with forward coefficient is identity. No calculus typeclass claim, determinant/degree or geometric fundamental class yet."
+}
