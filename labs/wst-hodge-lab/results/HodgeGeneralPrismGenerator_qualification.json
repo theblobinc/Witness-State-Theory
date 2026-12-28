@@ -1,0 +1,36 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeGeneralPrismGenerator.lean",
+  "source_commit": "d11d436f4fc7d2f6cce3f0575e5fe29ce5ee9018",
+  "source_git_blob_sha1": "712a45ffcbfedc04921b0a2e4c33bb60be528a9f",
+  "source_sha256": "a45019c4e3e584c9e89aa9db8a804686d6a1d33c71ec7bdb1514a7c5811f933b",
+  "olean_sha256": "bf9799f3c68a326ba68a708361ea85bb7dc01193d05aeb02a4714b21ff0e54c6",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeGeneralPrismFaces": "5f0bb474153115ca348b945a6da4a5e69720e8a8f5b40a80382a370bbce2989e",
+    "HodgePrismSignedSum": "3122bf1c6590d3d420546e6f42d991154504bf20eee90cea1faffaa23ec29106"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.GeneralPrismGenerator.sum_range_of_fin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismGenerator.sum_extendTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismGenerator.actual_signed_faces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual signed prism on singular generators and exact all-degree signed cancellation of actual singular faces in the chain-module morphism group, using Fin/range extension and the qualified abstract finite-sum identity. Every endpoint, diagonal and side is an actual singular simplex face under a continuous homotopy.",
+  "not_claimed": "No coproduct extension/chain operator, degree-zero identity, categorical chain homotopy, relative quotient descent, relative homology isomorphism, local generator or Thom/Chern class."
+}
