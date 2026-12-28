@@ -22,8 +22,8 @@ theorem subUnionRight {U V : Pred X} : Sub V (union U V) := fun _ h => Or.inr h
 theorem interSubLeft {U V : Pred X} : Sub (inter U V) U := fun _ h => h.1
 theorem interSubRight {U V : Pred X} : Sub (inter U V) V := fun _ h => h.2
 
-structure Data (X : Type u) (d : ℕ) where
-  H : Pred X → ℕ → Type
+structure Data (X : Type u) (d : Nat) where
+  H : Pred X → Nat → Type
   zero : ∀ U n, H U n
   res : ∀ {U V : Pred X}, Sub V U → ∀ n, H U n → H V n
   Fibre : X → Type
@@ -32,7 +32,7 @@ structure Data (X : Type u) (d : ℕ) where
     (hx : V x) (a : H U d),
     fibre V x hx (res h d a) = fibre U x (h hx) a
 
-variable {d : ℕ} (S : Data X d)
+variable {d : Nat} (S : Data X d)
 
 def Low (U : Pred X) : Prop :=
   ∀ n, n < d → ∀ z : S.H U n, z = S.zero U n
@@ -76,6 +76,7 @@ structure PairGluing (S : Data X d) (Op : Pred X → Prop) where
 
 variable {Op : Pred X → Prop} (M : PairGluing S Op)
 
+include M in
 theorem union_good (U V : Pred X) (hU : Op U) (hV : Op V)
     (gU : Good S U) (gV : Good S V) (gI : Good S (inter U V)) :
     Good S (union U V) := by
@@ -93,6 +94,7 @@ theorem union_good (U V : Pred X) (hU : Op U) (hV : Op V)
         S.fibre_res subUnionRight x hx b]
     exact he x (subUnionRight hx)
 
+include M in
 theorem union_oriented (o : ∀ x, S.Fibre x) (U V : Pred X)
     (hU : Op U) (hV : Op V) (gI : Good S (inter U V))
     (a : S.H U d) (b : S.H V d)
@@ -142,6 +144,7 @@ theorem unionList_open (opEmpty : Op empty)
     exact opUnion U (unionList vs) (ho U (by simp))
       (ih (fun V hV => ho V (by simp [hV])))
 
+include M in
 theorem finite_good (P : Pred X → Prop)
     (pOpen : ∀ U, P U → Op U)
     (pInter : ∀ U V, P U → P V → P (inter U V))
@@ -150,7 +153,7 @@ theorem finite_good (P : Pred X → Prop)
     (opUnion : ∀ U V, Op U → Op V → Op (union U V))
     (us : List (Pred X)) (hp : ∀ U ∈ us, P U) :
     Good S (unionList us) := by
-  have h : ∀ n : ℕ, ∀ vs : List (Pred X), vs.length = n →
+  have h : ∀ n : Nat, ∀ vs : List (Pred X), vs.length = n →
       (∀ V ∈ vs, P V) → Good S (unionList vs) := by
     intro n
     induction n using Nat.strongRecOn with
@@ -177,6 +180,7 @@ theorem finite_good (P : Pred X → Prop)
           (pGood U hU) gW gI
   exact h us.length us rfl hp
 
+include M in
 theorem finite_oriented (P : Pred X → Prop)
     (pOpen : ∀ U, P U → Op U)
     (pInter : ∀ U V, P U → P V → P (inter U V))
