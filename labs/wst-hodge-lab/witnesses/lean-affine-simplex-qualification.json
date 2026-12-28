@@ -1,0 +1,105 @@
+{
+  "schema": "wst-hodge-affine-simplex-qualification/v1",
+  "scope": "Actual continuous affine interpolation on standard real simplices, exact coordinate formula, vertex and face compatibility, first-apex cone deletion, actual continuous singular image preservation and transported face equality via TopCat.toSSetObjEquiv. The transported representativeFace is not yet identified with actual SSet.δ. No recursive singular-chain subdivision, chain homotopy, Lebesgue number, small-chain theorem, excision or triangulation is qualified.",
+  "modules": {
+    "HodgeAffineSimplex.lean": {
+      "source": "lean/drafts/HodgeAffineSimplex.lean",
+      "source_commit": "b273884f3aa01803811e96bc667829f45eb3d4de",
+      "git_blob_sha1": "e422a47028b307f99c06939f206fed3f2fafcd82",
+      "source_sha256": "c321a763f7493a88718479b9758c3e0315b70aa501e27c2e0da684bd755c27f6",
+      "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1",
+      "terminal_receipt_sha256": "d242ca84b5907f63e0ab6fed37add87075966ae247532597dfced1c84806c98b",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0 (pinned binary hash)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "mathlib_dependency_oleans": {
+        "Mathlib/AlgebraicTopology/SingularSet.olean": "da072c280722734eb019f8390276fc5fed5390aa6169f6f179c5f89ff208f775",
+        "Mathlib/Geometry/Convex/ConvexSpace/Topology.olean": "e69c2e2f57817eba75505d43a2080a61353c503484a943f288cbf79af310aef4",
+        "Mathlib/Data/Fin/Tuple/Basic.olean": "aca43817142f6191d0dc23e9249de92423d34427df4975619a4e28ffd64f9667",
+        "Mathlib/Data/Fin/SuccPred.olean": "a995e4418bd04d36ccfa75f3558e7ee43976315720ac427ca56aec2b192fc57c"
+      },
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "stderr": "",
+      "axiom_audit_method": "All 13 explicit print axioms commands executed during successful source compilation; exact terminal output read back from receipt and independent SHA-256 rehash of source, olean, receipt.",
+      "declarations": {
+        "WST.Hodge.AffineSimplex.affine_weights": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.affine_coord": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.affineMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.affine_vertex": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.affine_face": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.cone_delete_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.cone_delete_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.cone_face_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.cone_face_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.realized_image": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.realized_face": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.realizeSingular_rep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.AffineSimplex.representativeFace_realize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "modules": 1,
+    "declarations": 13,
+    "axiom_free": 0,
+    "standard_only": 13,
+    "native_decide_trust": 0,
+    "sorryAx": 0,
+    "other_nonstandard": 0
+  },
+  "notes": "Initial draft compile returned rc1 on affine_vertex's ambiguous scalar type. Corrected source explicitly binds R := ℝ; one isolated corrected compile returned rc0. The initial header says unqualified draft because the exact compiled bytes were retained; this receipt establishes qualification of only the 13 explicitly audited declarations. No new downloads or shared source edits. See docs/SMALL_CHAIN_SUBDIVISION_EXCISION.md for the separate classical chain-level argument."
+}
