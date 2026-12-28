@@ -1,0 +1,76 @@
+{
+  "schema": "wst-hodge-sphere-lower-vanishing-qualification/v1",
+  "scope": "Actual augmented integral singular homology of every finite Euclidean sphere vanishes in every degree other than shifted top n+1: IsZero ((sphereD n).homology k) for k ≠ n+1. Nonempty overlap makes bottom augmentations surjective: correcting degree-one chain lifts yields exactness there, and the qualified arbitrary positive-degree Mayer–Vietoris connecting equivalence then completes below-top vanishing. Uses previous upper-vanishing result for full concentration. This statement is the actual sphere homology concentration, not identification of a geometric sphere orientation generator and not a global Thom or geometric Hodge theorem.",
+  "module_count": 1,
+  "declaration_count": 8,
+  "modules": {
+    "HodgeSphereLowerVanishing.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSphereLowerVanishing.lean",
+      "source_commit": "c8072322eeaec4f702354494c66dff8a51bd3c95",
+      "git_blob_sha1": "0b3bccc2577c3a386f1a014da23f745464034630",
+      "source_sha256": "d915ec6b609aa82542a83572ece95c4151be348d80b8ec16e46b164b1f266e1a",
+      "olean_sha256": "e860a8ce310382c3815869a33f62b84bbd7ef536f9840b188181b191242461a3",
+      "log_sha256": "dade0a293991aef9ac02eeacecf594e9e23f9566f1574062be1881f29e814567",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 4.987431049346924,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeSphereUpperVanishing.lean": {
+          "source_sha256": "6300ab6855377a61b380b41657a2d7feb345e4dfbe46917beaa987bedc4a7df6",
+          "olean_sha256": "b9e9d7842a70a7edcfa6f75ef8b0b474e24b5e6511757397021fcc89ac3ee60e",
+          "qualification_receipt": "labs/wst-hodge-lab/witnesses/lean-sphere-upper-vanishing-qualification.json",
+          "qualification_receipt_blob": "38d240e92f5527138476e13a5dcc3880ff945029"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.SphereLowerVanishing.nonemptySphere": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereLowerVanishing.aug_surj_of_point": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereLowerVanishing.bottom_zero_of_surj": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereLowerVanishing.sphere_bottom_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereLowerVanishing.exact_bottom_degree_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereLowerVanishing.sphere_first_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereLowerVanishing.sphere_below_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereLowerVanishing.sphere_off_top_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 8,
+      "unexpected_count": 0
+    }
+  }
+}
