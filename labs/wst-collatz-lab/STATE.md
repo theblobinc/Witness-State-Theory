@@ -1717,3 +1717,11 @@ This append-only publication summarizes the reported finite mathematical results
 
 - Steps 65, 66 and 67 report respectively 16, 13 and 13 qualifying words, all with zero closed-form failures. Maximum non-descending A values are 103, 104 and 106, respectively; no descending class is reported at any of those steps within the tested range. Thus these probes establish no new descending threshold, and the reported staircase remains through A_48≥77.
 - The previously reported finite clearance of the census through prefix 85 is unchanged; these later step probes are additional finite evidence only. P1/P2 remain open; no general Collatz proof or completed Lean qualification is claimed.
+
+
+## Public research summary of runs 799–802 (2026-12-27)
+
+This append-only summary records reported finite mathematical results, omitting operational records; the source ledger is unchanged.
+
+- Steps 68–71 report respectively 12, 11, 10 and 10 qualifying words, all with zero closed-form failures. Maximum non-descending A values are 107, 109, 110 and 111; no descending class is reported within the tested range. Thus no new descending threshold is established; the staircase stays through A_48≥77.
+- The four finite q-ladder probes (q=2,3,4,5) each report 5,186 classes and zero identity failures for rel(q)−rel(0)=q·increment. Reported minimum relative margins are respectively 36.1739130435, 50.0869565217, 64 and 77.9130434783, attained at the same reported class (Rg=43, A=5). These are bounded computational findings, not a uniform margin theorem. The minimal-realizer q=0 open core, P1/P2 and general Collatz conjecture remain open; finite clearance through prefix 85 is unchanged.
