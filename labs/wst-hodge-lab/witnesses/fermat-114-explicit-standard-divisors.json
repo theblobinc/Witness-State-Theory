@@ -1,0 +1,53 @@
+{
+  "d2": {
+    "equations": [
+      "x2^2=lambda*x0*x1",
+      "x3^57=i*(x0^57-x1^57)"
+    ],
+    "field": [
+      "lambda^57=-2",
+      "i^2=-1"
+    ],
+    "nonzero_projection": -57,
+    "self_intersection": -6270,
+    "translates": 228,
+    "words": 112
+  },
+  "d3": {
+    "equations": [
+      "x3^3=lambda*x0*x1*x2",
+      "x0^38+x1^38+x2^38=0"
+    ],
+    "field": [
+      "lambda^38=-3",
+      "omega^2+omega+1=0"
+    ],
+    "nonzero_projection": -38,
+    "self_intersection": -8322,
+    "translates": 342,
+    "words": 111
+  },
+  "degree": 114,
+  "intersection_table_summary": {
+    "d2_j0": [
+      -6270,
+      6498
+    ],
+    "d2_j_nonzero_even": [
+      228,
+      0
+    ],
+    "d2_j_odd": [
+      114,
+      114
+    ],
+    "d3_j0": [
+      -8322,
+      4332,
+      4332
+    ],
+    "d3_j_nonzero": "114*(indicator(r=s)+indicator(r=0)+indicator(s=0)), r+s=j mod3"
+  },
+  "schema": "wst-fermat-114-explicit-standard-divisors/v1",
+  "scope": "Exact Fourier sums for intersection tables justified by the smooth complete-intersection and local intersection argument in companion note. These are actual supplemental surface divisors, not the exceptional beta cycle."
+}

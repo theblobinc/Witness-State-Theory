@@ -1,0 +1,1192 @@
+{
+  "K_degree": 36,
+  "K_polynomial": "x**36 + x**35 - x**33 - x**32 + x**30 + x**29 - x**27 - x**26 + x**24 + x**23 - x**21 - x**20 + x**18 - x**16 - x**15 + x**13 + x**12 - x**10 - x**9 + x**7 + x**6 - x**4 - x**3 + x + 1",
+  "bridge_relations": {
+    "carrier": {
+      "relative_exponents": {
+        "2": -12,
+        "3": 0,
+        "19": 0
+      },
+      "relative_sign": 0,
+      "signed_pairs_excess": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          32,
+          1
+        ]
+      ],
+      "standards": [
+        [
+          2,
+          6
+        ]
+      ],
+      "unit": 1
+    },
+    "rho": {
+      "relative_exponents": {
+        "2": -18,
+        "3": -9,
+        "19": 0
+      },
+      "relative_sign": 1,
+      "signed_pairs_excess": [
+        [
+          3,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "standards": [
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "unit": 35
+    },
+    "seed1": {
+      "relative_exponents": {
+        "2": -42,
+        "3": -21,
+        "19": 0
+      },
+      "relative_sign": 1,
+      "signed_pairs_excess": [
+        [
+          21,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          45,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "standards": [
+        [
+          2,
+          21
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "unit": 31
+    },
+    "seed2": {
+      "relative_exponents": {
+        "2": -12,
+        "3": -141,
+        "19": 0
+      },
+      "relative_sign": 1,
+      "signed_pairs_excess": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "standards": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          34
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "unit": 1
+    },
+    "seed3": {
+      "relative_exponents": {
+        "2": -12,
+        "3": -39,
+        "19": 0
+      },
+      "relative_sign": 1,
+      "signed_pairs_excess": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "standards": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "unit": 1
+    }
+  },
+  "degree": 114,
+  "distinct_kernel_pairs_checked": [
+    [
+      "beta",
+      "carrier"
+    ],
+    [
+      "beta",
+      "seed1"
+    ],
+    [
+      "beta",
+      "seed2"
+    ],
+    [
+      "beta",
+      "seed3"
+    ],
+    [
+      "carrier",
+      "seed1"
+    ],
+    [
+      "carrier",
+      "seed2"
+    ],
+    [
+      "carrier",
+      "seed3"
+    ],
+    [
+      "seed1",
+      "seed2"
+    ],
+    [
+      "seed1",
+      "seed3"
+    ],
+    [
+      "seed2",
+      "seed3"
+    ]
+  ],
+  "double_beta": {
+    "relative_exponents": {
+      "2": -730,
+      "3": -186,
+      "19": -38
+    },
+    "relative_sign": 0,
+    "signed_pairs_excess": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        22,
+        1
+      ],
+      [
+        26,
+        1
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        28,
+        1
+      ],
+      [
+        30,
+        1
+      ],
+      [
+        32,
+        -1
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        37,
+        1
+      ],
+      [
+        38,
+        1
+      ],
+      [
+        40,
+        1
+      ],
+      [
+        42,
+        1
+      ],
+      [
+        44,
+        1
+      ],
+      [
+        46,
+        1
+      ],
+      [
+        49,
+        1
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        51,
+        1
+      ],
+      [
+        52,
+        1
+      ],
+      [
+        54,
+        1
+      ],
+      [
+        56,
+        1
+      ],
+      [
+        57,
+        5
+      ]
+    ],
+    "standards": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        25
+      ],
+      [
+        2,
+        30
+      ],
+      [
+        2,
+        37
+      ],
+      [
+        2,
+        43
+      ],
+      [
+        2,
+        46
+      ],
+      [
+        2,
+        49
+      ],
+      [
+        2,
+        51
+      ],
+      [
+        2,
+        52
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        3,
+        27
+      ],
+      [
+        19,
+        2
+      ]
+    ]
+  },
+  "fields": {
+    "beta": {
+      "radicand_exponents": {
+        "2": 34,
+        "3": 78,
+        "19": 38
+      },
+      "radicand_sign": 0
+    },
+    "carrier": {
+      "radicand_exponents": {
+        "2": 22,
+        "3": 78,
+        "19": 38
+      },
+      "radicand_sign": 0
+    },
+    "rho": {
+      "radicand_exponents": {
+        "2": 32,
+        "3": 99,
+        "19": 76
+      },
+      "radicand_sign": 1
+    },
+    "seed1": {
+      "radicand_exponents": {
+        "2": 100,
+        "3": 3,
+        "19": 38
+      },
+      "radicand_sign": 1
+    },
+    "seed2": {
+      "radicand_exponents": {
+        "2": 22,
+        "3": 51,
+        "19": 38
+      },
+      "radicand_sign": 1
+    },
+    "seed3": {
+      "radicand_exponents": {
+        "2": 22,
+        "3": 39,
+        "19": 38
+      },
+      "radicand_sign": 1
+    }
+  },
+  "individual_field_degree_over_Q": 4104,
+  "individual_kernel_degree_over_K": 114,
+  "joint_field_degree_over_K": 2166,
+  "joint_field_degree_over_Q": 77976,
+  "joint_odd_field_radicals": [
+    "722^(1/3)",
+    "2^(1/19)",
+    "3^(1/19)"
+  ],
+  "joint_primary_ranks": [
+    1,
+    1,
+    2
+  ],
+  "quadratic_candidate": {
+    "exponents": [
+      1,
+      2,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17,
+      38
+    ],
+    "status": "finite congruence match only; not proven equal to theta class field",
+    "tests": 1152
+  },
+  "ray_modulus_integer": 12996,
+  "schema": "wst-fermat-114-jacobi-fields/v1",
+  "scope": "Finite arithmetic + HD and Weil/class-field theorems as documented. Field is kernel of normalized Jacobi character over K; cycle descent conditional on geometric algebraicity proof. No final cycle equations or explicit polynomial for theta supplied.",
+  "split_primes": [
+    {
+      "log_2_3_19_minus1": [
+        21,
+        94,
+        92,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 85,
+        "carrier": 61,
+        "rho": 41,
+        "seed1": 7,
+        "seed2": 31,
+        "seed3": 43
+      },
+      "p": 229,
+      "primitive_root": 6,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        48,
+        52,
+        32,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 64,
+        "carrier": 58,
+        "rho": 110,
+        "seed1": 16,
+        "seed2": 22,
+        "seed3": 82
+      },
+      "p": 457,
+      "primitive_root": 13,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        89,
+        1,
+        1,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 64,
+        "carrier": 22,
+        "rho": 2,
+        "seed1": 106,
+        "seed2": 52,
+        "seed3": 40
+      },
+      "p": 571,
+      "primitive_root": 3,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        29,
+        75,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 73,
+        "carrier": 61,
+        "rho": 53,
+        "seed1": 73,
+        "seed2": 19,
+        "seed3": 13
+      },
+      "p": 1483,
+      "primitive_root": 2,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        63,
+        48,
+        98,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 91,
+        "carrier": 19,
+        "rho": 23,
+        "seed1": 79,
+        "seed2": 91,
+        "seed3": 85
+      },
+      "p": 1597,
+      "primitive_root": 11,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        40,
+        106,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 0,
+        "carrier": 102,
+        "rho": 78,
+        "seed1": 30,
+        "seed2": 48,
+        "seed3": 24
+      },
+      "p": 2053,
+      "primitive_root": 2,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        54,
+        32,
+        110,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 19,
+        "carrier": 55,
+        "rho": 89,
+        "seed1": 43,
+        "seed2": 103,
+        "seed3": 61
+      },
+      "p": 2281,
+      "primitive_root": 7,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        69,
+        35,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 20,
+        "carrier": 8,
+        "rho": 4,
+        "seed1": 98,
+        "seed2": 26,
+        "seed3": 110
+      },
+      "p": 2851,
+      "primitive_root": 2,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        106,
+        9,
+        29,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 107,
+        "carrier": 89,
+        "rho": 103,
+        "seed1": 101,
+        "seed2": 17,
+        "seed3": 23
+      },
+      "p": 3079,
+      "primitive_root": 6,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        103,
+        87,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 88,
+        "carrier": 76,
+        "rho": 26,
+        "seed1": 10,
+        "seed2": 88,
+        "seed3": 106
+      },
+      "p": 3307,
+      "primitive_root": 2,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        80,
+        62,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 23,
+        "carrier": 11,
+        "rho": 67,
+        "seed1": 17,
+        "seed2": 17,
+        "seed3": 83
+      },
+      "p": 3877,
+      "primitive_root": 2,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        101,
+        15,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 46,
+        "carrier": 34,
+        "rho": 56,
+        "seed1": 4,
+        "seed2": 100,
+        "seed3": 28
+      },
+      "p": 4219,
+      "primitive_root": 2,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        88,
+        1,
+        111,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 106,
+        "carrier": 76,
+        "rho": 8,
+        "seed1": 82,
+        "seed2": 106,
+        "seed3": 94
+      },
+      "p": 4447,
+      "primitive_root": 3,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        112,
+        38,
+        18,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 103,
+        "carrier": 13,
+        "rho": 107,
+        "seed1": 85,
+        "seed2": 13,
+        "seed3": 13
+      },
+      "p": 4561,
+      "primitive_root": 11,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        64,
+        48,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 67,
+        "carrier": 55,
+        "rho": 41,
+        "seed1": 7,
+        "seed2": 37,
+        "seed3": 67
+      },
+      "p": 4789,
+      "primitive_root": 2,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        104,
+        1,
+        113,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 42,
+        "carrier": 48,
+        "rho": 102,
+        "seed1": 48,
+        "seed2": 78,
+        "seed3": 66
+      },
+      "p": 4903,
+      "primitive_root": 3,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        22,
+        36,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 97,
+        "carrier": 85,
+        "rho": 101,
+        "seed1": 109,
+        "seed2": 61,
+        "seed3": 25
+      },
+      "p": 5701,
+      "primitive_root": 2,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        19,
+        87,
+        5,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 98,
+        "carrier": 98,
+        "rho": 82,
+        "seed1": 14,
+        "seed2": 86,
+        "seed3": 68
+      },
+      "p": 6043,
+      "primitive_root": 5,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        24,
+        9,
+        77,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 55,
+        "carrier": 109,
+        "rho": 101,
+        "seed1": 109,
+        "seed2": 37,
+        "seed3": 43
+      },
+      "p": 6271,
+      "primitive_root": 11,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        64,
+        28,
+        78,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 85,
+        "carrier": 1,
+        "rho": 89,
+        "seed1": 43,
+        "seed2": 43,
+        "seed3": 49
+      },
+      "p": 6841,
+      "primitive_root": 22,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        108,
+        98,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 41,
+        "carrier": 29,
+        "rho": 103,
+        "seed1": 101,
+        "seed2": 77,
+        "seed3": 35
+      },
+      "p": 7069,
+      "primitive_root": 2,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        2,
+        38,
+        62,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 30,
+        "carrier": 6,
+        "rho": 102,
+        "seed1": 48,
+        "seed2": 6,
+        "seed3": 6
+      },
+      "p": 7297,
+      "primitive_root": 5,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        109,
+        75,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 100,
+        "carrier": 88,
+        "rho": 50,
+        "seed1": 28,
+        "seed2": 52,
+        "seed3": 112
+      },
+      "p": 7411,
+      "primitive_root": 2,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        60,
+        93,
+        3,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 60,
+        "carrier": 24,
+        "rho": 12,
+        "seed1": 66,
+        "seed2": 78,
+        "seed3": 102
+      },
+      "p": 7639,
+      "primitive_root": 7,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        18,
+        32,
+        84,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 30,
+        "carrier": 42,
+        "rho": 96,
+        "seed1": 72,
+        "seed2": 90,
+        "seed3": 48
+      },
+      "p": 7753,
+      "primitive_root": 10,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        9,
+        1,
+        71,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 4,
+        "carrier": 10,
+        "rho": 26,
+        "seed1": 10,
+        "seed2": 40,
+        "seed3": 28
+      },
+      "p": 7867,
+      "primitive_root": 3,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        58,
+        76,
+        110,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 110,
+        "carrier": 98,
+        "rho": 70,
+        "seed1": 62,
+        "seed2": 98,
+        "seed3": 98
+      },
+      "p": 8209,
+      "primitive_root": 7,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        111,
+        105,
+        67,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 32,
+        "carrier": 68,
+        "rho": 58,
+        "seed1": 110,
+        "seed2": 26,
+        "seed3": 20
+      },
+      "p": 8779,
+      "primitive_root": 11,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        111,
+        60,
+        82,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 113,
+        "carrier": 35,
+        "rho": 49,
+        "seed1": 89,
+        "seed2": 11,
+        "seed3": 89
+      },
+      "p": 8893,
+      "primitive_root": 5,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        50,
+        1,
+        49,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 106,
+        "carrier": 76,
+        "rho": 8,
+        "seed1": 82,
+        "seed2": 106,
+        "seed3": 94
+      },
+      "p": 9007,
+      "primitive_root": 3,
+      "theta": 0
+    },
+    {
+      "log_2_3_19_minus1": [
+        1,
+        64,
+        46,
+        0
+      ],
+      "normalized_exponents": {
+        "beta": 105,
+        "carrier": 93,
+        "rho": 3,
+        "seed1": 45,
+        "seed2": 75,
+        "seed3": 105
+      },
+      "p": 9349,
+      "primitive_root": 2,
+      "theta": 1
+    },
+    {
+      "log_2_3_19_minus1": [
+        24,
+        1,
+        89,
+        57
+      ],
+      "normalized_exponents": {
+        "beta": 58,
+        "carrier": 112,
+        "rho": 50,
+        "seed1": 28,
+        "seed2": 28,
+        "seed3": 16
+      },
+      "p": 9463,
+      "primitive_root": 3,
+      "theta": 0
+    }
+  ]
+}
