@@ -194,3 +194,154 @@ theorem first_five_boundary_coefficients (p : ℤ) :
 #print axioms first_five_boundary_coefficients
 
 end WST.Hodge.KalmarBoundary
+
+
+/-!
+## The bivariate signed recurrence at z = -1
+
+The inverse-convolution identity above is equivalent to the bivariate
+signed Kalmár recurrence on the p,q-prime grid.  The following definitions
+make that recurrence explicit and prove that its solution is unique.
+-/
+
+/-- Explicit boundary coefficient array A_p(i) A_q(j). -/
+def boundaryCandidate (p q : ℕ) (i j : ℕ) : ℤ :=
+  inverseGeometricCoeff (p : ℤ) i * inverseGeometricCoeff (q : ℤ) j
+
+/-- Full rectangular convolution against an arbitrary bivariate array. -/
+def fullTotientRectConvolution
+    (p q : ℕ) (f : ℕ → ℕ → ℤ) (i j : ℕ) : ℤ :=
+  ∑ d ∈ (Finset.range (i + 1) ×ˢ Finset.range (j + 1)),
+    (Nat.totient (p ^ d.1 * q ^ d.2) : ℤ) * f (i - d.1) (j - d.2)
+
+/-- The same convolution with the identity divisor (0,0) removed. -/
+def properTotientRectConvolution
+    (p q : ℕ) (f : ℕ → ℕ → ℤ) (i j : ℕ) : ℤ :=
+  ∑ d ∈ (Finset.range (i + 1) ×ˢ Finset.range (j + 1)).erase (0, 0),
+    (Nat.totient (p ^ d.1 * q ^ d.2) : ℤ) * f (i - d.1) (j - d.2)
+
+/-- Splitting off the identity divisor gives the current coefficient plus
+the proper-divisor convolution. -/
+theorem full_eq_diagonal_add_proper
+    (p q : ℕ) (f : ℕ → ℕ → ℤ) (i j : ℕ) :
+    fullTotientRectConvolution p q f i j =
+      f i j + properTotientRectConvolution p q f i j := by
+  classical
+  unfold fullTotientRectConvolution properTotientRectConvolution
+  let S : Finset (ℕ × ℕ) :=
+    Finset.range (i + 1) ×ˢ Finset.range (j + 1)
+  let F : ℕ × ℕ → ℤ := fun d =>
+    (Nat.totient (p ^ d.1 * q ^ d.2) : ℤ) * f (i - d.1) (j - d.2)
+  have h0 : (0, 0) ∈ S := by simp [S]
+  change (∑ d ∈ S, F d) =
+    f i j + ∑ d ∈ S.erase (0, 0), F d
+  calc
+    (∑ d ∈ S, F d) =
+        (∑ d ∈ S.erase (0, 0), F d) + F (0, 0) := by
+          exact (Finset.sum_erase_add S F h0).symm
+    _ = f i j + ∑ d ∈ S.erase (0, 0), F d := by
+          simp [F, Nat.totient_one, add_comm]
+
+/-- The explicit candidate has full convolution equal to the Kronecker
+delta, in every bidegree. -/
+theorem boundaryCandidate_full_convolution
+    (p q : ℕ) (hp : p.Prime) (hq : q.Prime)
+    (hcop : Nat.Coprime p q) (i j : ℕ) :
+    fullTotientRectConvolution p q (boundaryCandidate p q) i j =
+      (if i = 0 then 1 else 0) * (if j = 0 then 1 else 0) := by
+  classical
+  unfold fullTotientRectConvolution
+  rw [Finset.sum_product]
+  simpa [boundaryCandidate, mul_assoc] using
+    kalmar_boundary_convolution p q hp hq hcop i j
+
+/-- A bivariate array is a solution of the signed Kalmár recurrence at
+z = -1 when its origin is 1 and every other coefficient is minus the
+proper-divisor totient convolution. -/
+def IsSignedBoundarySolution (p q : ℕ) (f : ℕ → ℕ → ℤ) : Prop :=
+  f 0 0 = 1 ∧
+    ∀ i j, ¬ (i = 0 ∧ j = 0) →
+      f i j = - properTotientRectConvolution p q f i j
+
+/-- The explicit boundary coefficient array solves the bivariate
+z = -1 signed Kalmár recurrence. -/
+theorem boundaryCandidate_solves_signed_recurrence
+    (p q : ℕ) (hp : p.Prime) (hq : q.Prime)
+    (hcop : Nat.Coprime p q) :
+    IsSignedBoundarySolution p q (boundaryCandidate p q) := by
+  refine ⟨?_, ?_⟩
+  · simp [boundaryCandidate, inverseGeometricCoeff]
+  · intro i j hne
+    have hsplit := full_eq_diagonal_add_proper p q
+      (boundaryCandidate p q) i j
+    have hfull := boundaryCandidate_full_convolution p q hp hq hcop i j
+    rw [hsplit] at hfull
+    have hzero :
+        (if i = 0 then 1 else 0) * (if j = 0 then 1 else 0) = 0 := by
+      by_cases hi : i = 0
+      · have hj : j ≠ 0 := by
+          intro hj
+          exact hne ⟨hi, hj⟩
+        simp [hi, hj]
+      · simp [hi]
+    rw [hzero] at hfull
+    linarith
+
+/-- Uniqueness of the bivariate signed Kalmár recurrence.  The induction
+parameter is i+j; every non-identity divisor strictly lowers it. -/
+theorem signedBoundaryRecurrence_unique
+    (p q : ℕ) (f g : ℕ → ℕ → ℤ)
+    (hf : IsSignedBoundarySolution p q f)
+    (hg : IsSignedBoundarySolution p q g) :
+    f = g := by
+  funext i
+  funext j
+  have aux : ∀ n i j, i + j = n → f i j = g i j := by
+    intro n
+    induction n using Nat.strong_induction_on with
+    | h n ih =>
+        intro i j hij
+        by_cases h00 : i = 0 ∧ j = 0
+        · rcases h00 with ⟨rfl, rfl⟩
+          exact hf.1.trans hg.1.symm
+        · rw [hf.2 i j h00, hg.2 i j h00]
+          have hsum :
+              properTotientRectConvolution p q f i j =
+                properTotientRectConvolution p q g i j := by
+            unfold properTotientRectConvolution
+            apply Finset.sum_congr rfl
+            intro d hd
+            have hneD := (Finset.mem_erase.mp hd).1
+            have hprod := (Finset.mem_erase.mp hd).2
+            rcases d with ⟨a, b⟩
+            have hnePair : (a, b) ≠ (0, 0) := by simpa using hneD
+            rcases Finset.mem_product.mp hprod with ⟨ha, hb⟩
+            simp only [Finset.mem_range] at ha hb
+            have hnonzero : a ≠ 0 ∨ b ≠ 0 := by
+              by_contra h
+              push_neg at h
+              apply hnePair
+              simp [h.1, h.2]
+            have hlt : (i - a) + (j - b) < n := by omega
+            have hrec :=
+              ih ((i - a) + (j - b)) hlt (i - a) (j - b) rfl
+            simpa using congrArg
+              (fun z : ℤ => (Nat.totient (p ^ a * q ^ b) : ℤ) * z) hrec
+          rw [hsum]
+  exact aux (i + j) i j rfl
+
+/-- The explicit boundary array is the unique solution of the bivariate
+z = -1 signed Kalmár recurrence on every coprime prime pair. -/
+theorem boundaryCandidate_is_unique_solution
+    (p q : ℕ) (hp : p.Prime) (hq : q.Prime)
+    (hcop : Nat.Coprime p q) (f : ℕ → ℕ → ℤ)
+    (hf : IsSignedBoundarySolution p q f) :
+    f = boundaryCandidate p q :=
+  signedBoundaryRecurrence_unique p q f (boundaryCandidate p q)
+    hf (boundaryCandidate_solves_signed_recurrence p q hp hq hcop)
+
+#print axioms full_eq_diagonal_add_proper
+#print axioms boundaryCandidate_full_convolution
+#print axioms boundaryCandidate_solves_signed_recurrence
+#print axioms signedBoundaryRecurrence_unique
+#print axioms boundaryCandidate_is_unique_solution
