@@ -1680,3 +1680,12 @@ This append-only publication summarizes reported finite mathematical results, om
 - Prefix depths 71–78 excluded respectively 0, 0, 1, 0, 1, 1, 1, 2 starts from the earlier residual 10. The corresponding residual counts are 10, 10, 9, 9, 8, 7, 6, 4. No shrinkage is claimed at zero-exclusion depths. The reported finite residual is now 4 after prefix 78.
 - Steps 49–56 report respectively 39, 35, 31, 29, 29, 26, 25, 21 qualifying words, all with zero closed-form failures. Maximum non-descending A values are 77, 79, 80, 82, 84, 85, 87, 88, respectively. Every one of these step probes reports no descending class at that step in the finite range. Thus they establish no new descending threshold beyond A_48≥77; envelope extrapolations are predictions, not verified thresholds.
 - The earlier ledger reports computational verification of the modular-realizer formula over 5,186 classes and of the dual inequality R_g>U_Q over 5,185 nontrivial classes. These finite results neither prove P1/P2 nor establish the general Collatz conjecture or a completed Lean-qualified theorem. The analytic extremal-margin mechanism remains open.
+
+
+## Public research summary of runs 788–790 (2026-12-27)
+
+This append-only publication summarizes reported finite mathematical results, omitting operational records; the source ledger is unchanged.
+
+- Prefixes 79, 80 and 81 each exclude one start, reducing the previous finite residual 4 to 3, 2 and 1 respectively. The reported finite residual is 1 after prefix 81.
+- Steps 57, 58 and 59 report respectively 20, 18 and 18 qualifying words, all with zero closed-form failures. Maximum non-descending A values are 90, 91 and 93 respectively, but each step reports no descending class at that step within the tested finite range. These probes establish no new threshold; the reported staircase remains through A_48≥77.
+- These finite checks do not establish a general Collatz proof, a universal analytic margin bound, or completed Lean qualification. P1/P2 remain open.
