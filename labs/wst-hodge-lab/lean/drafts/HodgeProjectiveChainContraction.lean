@@ -57,7 +57,7 @@ variable {K : ℕ → Type*}
 variable [∀ n, AddCommGroup (K n)] [∀ n, Module R (K n)]
 variable [∀ n, Module.Projective R (K n)]
 
-/-- d n is the differential from degree n+1 to n. -/
+/- d n is the differential from degree n+1 to n. -/
 variable (d : ∀ n : ℕ, K (n+1) →ₗ[R] K n)
 
 structure Step (n : ℕ) where
