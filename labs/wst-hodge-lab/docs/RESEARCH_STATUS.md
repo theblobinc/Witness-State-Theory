@@ -379,3 +379,8 @@ The extracted [HodgeRadialDiskCore](../lean/HodgeRadialDiskCore.lean) now qualif
 
 
 [HodgeFermatFourCharts](../lean/drafts/HodgeFermatFourCharts.lean) now qualifies actual open sets in the Fermat quotient with homeomorphisms to actual open subsets of ℂ⁴, including cardinality-four reindex proof and continuous zero-extension/restriction (seven standard-only audits). The packaged ChartedSpace dependency is unavailable and no complex-smooth atlas, transition derivatives or orientation/fundamental class claim is made. [HodgeSingularCapCochainLinearity](../lean/HodgeSingularCapCochainLinearity.lean) separately closes both previously omitted cochain-subtraction and representative-boundary statements with two clean standard-only audits. Together with Neighbor, all actual chain- and cochain-representative cycle/boundary identities for (2,4) are qualified; the actual bilinear quotient pairing and relative supported cap remain open. No rank changes.
+
+
+### Mesh estimate on the literal recursive subdivision pieces
+
+[Recursive barycentric mesh estimate](BARYCENTRIC_MESH_RECURSIVE_PIECES.md) gives the classical proof directly on the qualified ordered affine tuple recursion, using finite coordinate supremum diameter, uniform-center difference as an average of n nontrivial terms, convex combination bounds and induction on cone apex/base. It yields the exact n/(n+1) contraction factor independent of degeneracy or a global triangulation. The actual affine substitution map then gives iteration mesh decay and the finite Lebesgue-number argument at compact standard-simplex premises. Formal metric/compactness, mesh/iteration, finite supports and small-to-full comparison remain separate from the qualified global homotopy. No count change.
