@@ -1,0 +1,102 @@
+{
+  "schema": "wst-hodge-lean-small-relative-integral-cochains-qualification/v1",
+  "qualified": true,
+  "scope": "Actual integral dual cochain complex of any integral chain complex, explicit linear precomposition reverses composition, preserves addition/zero/id, reverses chain maps and genuine Mathlib chain homotopies including endpoints, yielding actual dual cochain HomotopyEquiv. Binds its relative coboundary to the earlier actual relative delta evaluation. Specializes qualified two-open-cover small-relative chain homotopy equivalence to genuine actual integral cochain homotopy equivalence and categorical cohomology iso every degree for arbitrary A and open U,V covering X. No comparison to a separately constructed quotient cohomology presentation beyond the explicit coboundary binding; no cap, Thom, Chern, Poincare duality or geometric cycle claim.",
+  "modules": {
+    "HodgeSmallRelativeIntegralCochains.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSmallRelativeIntegralCochains.lean",
+      "git_blob_sha1": "8bb8d0062dac56c7af07a83816f41f0ceeb2056c",
+      "source_commit": "eb9b200011a5ab5338c17f2f81631a7472728ea0",
+      "source_sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da",
+      "olean_sha256": "e3ffaba770bdbff90cdfe75502e8371c2bc65c463d6921985aed768b3f771f49",
+      "log_sha256": "7c373c2c55d322c4e2b96d12b62d3d87eb62f7375f8ff53a9cfb8bda2e0592b1",
+      "receipt_sha256": "636f4789bd045c9945f5f40e4383c3a38dda7d33f9fafa164f4ab925bd739cb1",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeOpenCoverSmallRelative": {
+          "source_sha256": "e4f6268d9e397f7083dce3c4cb83c038106f6f3199288f6c727b35f73f0dbc67",
+          "olean_sha256": "89af0d96f5f7349c85256817965adb926c156f2462ec7e534aa4222f314c0cd7"
+        }
+      },
+      "seconds": 4.33,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 13,
+        "actual_count": 13,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SmallRelativeIntegralCochains.precomp_id": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.precomp_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.precomp_comp": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.precomp_add": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.dualComplex": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.dualMap": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.dualMap_id": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.dualMap_comp": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.dualHomotopy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.dualHomotopyEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.relativeDual_delta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.openCoverIntegralCochainEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SmallRelativeIntegralCochains.openCoverIntegralCohomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.SmallRelativeIntegralCochains.precomp_id' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.precomp_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.precomp_comp' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.precomp_add' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.dualComplex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.dualMap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.dualMap_id' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.dualMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.dualHomotopy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.dualHomotopyEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.relativeDual_delta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.openCoverIntegralCochainEquiv' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.SmallRelativeIntegralCochains.openCoverIntegralCohomologyIso' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+      }
+    }
+  }
+}
