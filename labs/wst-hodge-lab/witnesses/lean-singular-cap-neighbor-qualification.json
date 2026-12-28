@@ -1,0 +1,223 @@
+{
+  "schema": "wst-hodge-lean-singular-cap-neighbor-qualification/v1",
+  "scope": "Independently compiled reduced source: actual integral singular cap differential neighboring morphism identities (p,n)=(2,5) even and (1,4) odd with negative sign. Actual representative-level cycle landing, cap of a chain boundary is boundary for a cocycle, cap of a cochain coboundary on a cycle is boundary, and chain representative difference. Cochain subtraction map and cochain representative-difference corollary excluded and not counted. Actual homology/cohomology quotient assembly, relative support, Thom/Chern comparison remain open.",
+  "finite_checks": {
+    "actual_singular_chains": true,
+    "actual_coproduct_extensionality": true,
+    "neighbor_degree_pairs": [
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "odd_degree_minus_sign": true,
+    "whole_chain_morphism_identities": 2,
+    "finite_actual_face_equations": 6,
+    "lifted_face_identities": 12,
+    "cycle_landing": true,
+    "chain_boundary_input": true,
+    "cochain_coboundary_input": true,
+    "chain_representative_difference": true,
+    "cochain_subtraction_excluded": true,
+    "actual_quotient_not_constructed": true
+  },
+  "modules": {
+    "HodgeSingularCapNeighbor.lean": {
+      "source": "lean/HodgeSingularCapNeighbor.lean",
+      "git_blob_sha1": "2e9e4699d80e553cf927f05195b3ebbfa85257c9",
+      "source_sha256": "7d367816f6b31e8f2d7f8e5d010ee3aa65b5f97eb7d5ab326039759818506168",
+      "olean_sha256": "9782bffa6c56533151ef56086de227ca7fa52a19590b828c9e1015924970cc07",
+      "log_sha256": "6a52d4c502401774218a6fc9c563c8751e7641ede9590b4f7881051cb034b165",
+      "receipt_sha256": "d763e2f2b5a558603a457792e0b7ab785aafc750e6dd76a032d3d7fb0dca3d61",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSingularAlexanderWhitney": {
+          "source_sha256": "f600d4bffca9339d62cc2e2ab2e21022436f1573078ae1bde286fa5dba5be5d9",
+          "olean_sha256": "0ba6a22a76e86702b3b5a3702c489fa8e7645932499e4dbd6d8b63086a5d6b63"
+        },
+        "HodgeSingularCapDifferential": {
+          "source_sha256": "12695ff03fc7e0935949bd47c5d3546d22e60a2cce1bbbe7381bacc5ff6b1024",
+          "olean_sha256": "ef5624f25e3857a47f20c09be61a6b3cb4807a718c83643f1f452729ad97a3c6"
+        },
+        "HodgeSingularCapDifferentialEven": {
+          "source_sha256": "714116d7ff113cbe9eb5624a52dfdf8839158054331f55b5b8a6629b22fdf67f",
+          "olean_sha256": "2174e4b9ff60228b27e607657751a0799c3d297799ce27eff633a2468ad7d044"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Tactic/Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Tactic/NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "AlgebraicTopology/SingularHomology/Basic": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Algebra/Category/ModuleCat/Abelian": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Algebra/Category/ModuleCat/Colimits": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "AlgebraicTopology/SimplexCategory/Basic": "c9f76594ecabd3027bcbcb31c8c9f11f31c1c501e9097fee1430078fed1d8803",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 4.63,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 29,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SingularCapNeighbor.aw_early_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.aw_late_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.aw_overlap_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.early_front_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.early_back_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.late_front_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.late_back_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.overlap_front_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.overlap_back_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.integer_cancel_2_5": [
+            "propext"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_differential_generator_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_differential_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.aw_early_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.aw_late_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.aw_overlap_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.early_front_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.early_back_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.late_front_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.late_back_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.overlap_front_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.overlap_back_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.integer_cancel_1_4": [
+            "propext"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_differential_generator_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_differential_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_cycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_chain_boundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.cap_coboundary_on_cycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularCapNeighbor.chain_representative_difference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "29 audited declarations; all standard-only; no sorryAx, native-decision or nonstandard axioms. Independently compiled after removing two unqualified declarations."
+    }
+  }
+}
