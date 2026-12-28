@@ -1,0 +1,116 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeFermatFundamentalAssembly",
+  "source": "lean/HodgeFermatFundamentalAssembly.lean",
+  "source_commit": "7341b953e63c3926cced83bf71de6f285182328d",
+  "source_sha256": "57c911e67f2a51f48bbed6f1e6fc80bd7eca627ed694323bc642c6a6d685a03b",
+  "olean_sha256": "05ebd59d7ad40931f2597234585b75b37283f25552910610f8eafd949f8d9d3d",
+  "log_sha256": "5827f059f0340f176b5802acef039685935cdf6746435b1e8a5b6527b0c95d6f",
+  "source_git_blob_sha1": "428d00749d587dedccf42d980efe73e233557288",
+  "direct_dependencies": {
+    "HodgeEmptyRelativeHomology": {
+      "source_sha256": "a428599643cafcb8b9230b833a9ea3c8f4ab30a8ba6fe96d77636bcb08a53a96",
+      "olean_sha256": "8c19c67d42e24588b1978671a3974227d7a5d2315aac4c1c6451a6e1276268f3"
+    },
+    "HodgeFermatFiniteChartAssembly": {
+      "source_sha256": "494362eb054fc546ae10ea9bc9c8b0fdd568b28c624b8cca098fef6686fcc11f",
+      "olean_sha256": "8370378840f02b3c943b7e24d852031d2f58f0bcf80dc6b4e7b7f6c3274950e5"
+    },
+    "HodgeFermatLocalSupportedOrientation": {
+      "source_sha256": "5104e05f58dc9e41c2f8ad9456c1ea2d2cfa93ef9a76ecb4790bc50e54b38b68",
+      "olean_sha256": "86bf08930f28df30749bb60226ba7b60ef0eca85472833d506d0685c83bd75c6"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 10,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 10,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.chartPiece_oriented",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.wholeSupportClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.wholeSupportClass_oriented",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.wholeSupportClass_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.absoluteNoMarkIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.absoluteNoMarkIso_restrict",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.wholeAbsoluteIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.absoluteFundamentalClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.absoluteFundamentalClass_relative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalAssembly.absoluteFundamentalClass_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual global absolute integral H8 class of Fermat quotient, restricting to actual canonical point-relative classes, constructed from already qualified actual chart geometry, orientation and finite gluing. Only remaining hypothesis Good on compact chart subsets, to be instantiated by actual chart excision."
+}
