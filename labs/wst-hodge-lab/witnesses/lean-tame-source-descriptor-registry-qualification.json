@@ -1,0 +1,122 @@
+{
+  "schema": "wst-hodge-tame-source-descriptor-registry-qualification/v1",
+  "scope": "One shared module and 21 audited declarations (13 axiom-free,8 standard-only). Finite exact row registry with checked segment lengths and permutation/translate/cone-word ranges, typed total row route (Fin2293) and nonambient proofs for both previously-qualified manifest-selected row functions. Constructors retain actual family, permutation Equiv Fin6, phase/translate index Fin7776, or cone generator list Fin10; ambient only at index1751. This is finite metadata binding, not the actual group action, period evaluation, source projection, rank, or geometric theorem. Own source/log/actual olean, existing manifest selector source/olean and six prebuilt Mathlib direct dependency artifacts independently rehashed. Adjacent ordinary descriptors with identical family/permutation compressed; exact public source order independently reconstructed and extracted literal groups expanded and compared all 2293 rows without discrepancy.",
+  "input_git_blobs": {
+    "src/explicit_spanning_replay.py": "98a03cdea9d7be7e86908de516e43398b2c623bb",
+    "src/tame_selected_source_binding.mjs": "ec1548c5f56e52f88d928e9037a6da462018182b",
+    "witnesses/translate-basis-certificate.json": "5813d4b9e4a8c83b03a2bc29e2ffb8342f913638",
+    "witnesses/orbit-enlargement.json": "98c527a491789bc85e707e047b0d760e607cb4e1",
+    "witnesses/orbit-closure-3.json": "3bb631c3f683388be2863e05bf996f95452dd48e",
+    "witnesses/new-family-search.json": "b5d38861ad6ed4b3f5564deb6a26e8ab7bdcac77",
+    "witnesses/contact-conic-search.json": "8b5b4492fe4e02947073e63e1c1ae7f6709d26b6",
+    "witnesses/cone-completion.json": "8188801a8db40171eb8c1aa766a6cf58730f22c8",
+    "witnesses/explicit-spanning-replay.json": "d147c5b06d963c24e43d1b93c1db91c462b31600",
+    "lean/HodgeTameManifestSelectors.lean": "2ebdc7db2f915595675ae3bfb1dc4854724e2420",
+    "witnesses/lean-tame-manifest-selectors-qualification.json": "4a5583dd57ad73bbf721db942fa6002559791572"
+  },
+  "independent_registry_extraction_check": {
+    "basis_groups": 125,
+    "basis_rows": 1751,
+    "ambient_index": 1751,
+    "orbit_enlargement_rows": 8,
+    "orbit_closure_rows": 8,
+    "new_family_rows": 0,
+    "contact_conic_rows": 480,
+    "base_rows": 2248,
+    "cone_words": 45,
+    "total_rows": 2293,
+    "rows_matched": 2293,
+    "invalid_descriptors": 0,
+    "max_translate_index": 7213,
+    "max_cone_word_length": 9
+  },
+  "modules": {
+    "HodgeTameSourceDescriptorRegistry.lean": {
+      "source": "HodgeTameSourceDescriptorRegistry.lean",
+      "git_blob_sha1": "77dbeebeb09f474170757832663aea030cb5d5a1",
+      "source_sha256": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+      "olean_sha256": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8",
+      "log_sha256": "1eb618a4e648af4f6b236bebc93ade75c3990d80e320ed07a5d829a37d724285",
+      "receipt_sha256": "efdeefe7d2ffb364a637cd77c3c81c0471daebd4f9c585b21865f195254ac379",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeTameManifestSelectors.lean": {
+          "source_sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean_sha256": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/Data/List/Nodup.olean": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Mathlib/Data/Fintype/Sigma.olean": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Mathlib/Data/Fintype/BigOperators.olean": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Mathlib/Data/Fintype/Option.olean": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Mathlib/Data/Fintype/Card.olean": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 33.609,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 21,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TameSourceDescriptorRegistry.validSeedAt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceDescriptorRegistry.validWordAt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceDescriptorRegistry.basis_group_count": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.basisRows_len": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.enlargement_len": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.closure_len": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.newFamily_len": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.contactConic_len": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.extraRows_len": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.coneWords_len": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.row_total": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.basisRows_valid": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.extraRows_valid": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.coneWords_valid": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.rawRow_valid": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceDescriptorRegistry.rawRow_ambient_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceDescriptorRegistry.typedSeed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceDescriptorRegistry.typedWord": [],
+          "WST.Hodge.TameSourceDescriptorRegistry.typedDescriptor_ne_ambient": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceDescriptorRegistry.selectedDescriptor2_nonambient": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceDescriptorRegistry.selectedDescriptor3_nonambient": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.TameSourceDescriptorRegistry.validSeedAt' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceDescriptorRegistry.validWordAt' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceDescriptorRegistry.basis_group_count' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.basisRows_len' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.enlargement_len' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.closure_len' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.newFamily_len' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.contactConic_len' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.extraRows_len' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.coneWords_len' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.row_total' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.basisRows_valid' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.extraRows_valid' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.coneWords_valid' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.rawRow_valid' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceDescriptorRegistry.rawRow_ambient_iff' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceDescriptorRegistry.typedSeed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameSourceDescriptorRegistry.typedWord' does not depend on any axioms\n'WST.Hodge.TameSourceDescriptorRegistry.typedDescriptor_ne_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameSourceDescriptorRegistry.selectedDescriptor2_nonambient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameSourceDescriptorRegistry.selectedDescriptor3_nonambient' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
