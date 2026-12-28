@@ -1,0 +1,95 @@
+{
+  "schema": "wst-hodge-lean-linear-reference-plane-arithmetic-qualification/v1",
+  "scope": "Exact finite ordinary-plane reference arithmetic (weighted union graph and classical excess intersection formula); complete typed reference column combining previously qualified nonlinear and signed-cone arithmetic, and classical h^2.P = 1. No formal geometric intersection theorem, primitive signed periods, or projected rank claim.",
+  "input_git_blobs": {
+    "src/plane_signed_pham.py": "0e07a279e3a6aa2befcc092d42141736bb4c1967",
+    "src/plane_cross_matching.py": "00966df623aad50882711f18994ae501b3f68525",
+    "src/fourfold_cold_replay.py": "c1531076457dffc2f29837c62a0f8760f3d37d37",
+    "lean/HodgeReferencePlaneArithmetic.lean": "0bc2be822eefc31eef9c98e016cff29340fb9691",
+    "lean/HodgeTameSourceDescriptorRegistry.lean": "77dbeebeb09f474170757832663aea030cb5d5a1"
+  },
+  "linear_rows": 1003,
+  "independent_weighted_graph_and_residue_numerator_comparisons": 1003,
+  "ordinary_intersection_histogram": {
+    "0": 747,
+    "1": 236,
+    "21": 1,
+    "-4": 19
+  },
+  "reference_column": {
+    "total": 2293,
+    "ordinary": 1003,
+    "nonlinear": 1244,
+    "cone": 45,
+    "ambient": 1,
+    "exact_order_and_coverage": true
+  },
+  "modules": {
+    "HodgeLinearReferencePlaneArithmetic.lean": {
+      "source": "lean/HodgeLinearReferencePlaneArithmetic.lean",
+      "git_blob_sha1": "2fb2896f3a03b7a0b0d71212f45a1046b5ba63df",
+      "source_sha256": "a4530daed987183c28d51798270ef82b61be4acca5cb90e66b4d79b88e14cb5c",
+      "olean_sha256": "d58ee953a74ed9598954385666f8d6f90a1ca7b001b713e99c5b514bfc8619ac",
+      "log_sha256": "6bdbb8646ed4c9707378b988d371529675bfcf69c4c1f23fb3f110f08718522c",
+      "receipt_sha256": "1c09de19a6ba6e896cdef4ad4953a9c68e1fff3aafdaf0f51958a647e2591518",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeReferencePlaneArithmetic": {
+          "source_sha256": "d206c32937f1da3a231eb02558171c57000a847de273d887c724cbb434f5a49a",
+          "olean_sha256": "8df40c4aebe9bb8ffe186abbba060a7bc1c819f685f4f309a6b004c6f28619f6"
+        },
+        "HodgeTameSourceDescriptorRegistry": {
+          "source_sha256": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+          "olean_sha256": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8"
+        },
+        "HodgeTameManifestSelectors": {
+          "source_sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean_sha256": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 66.711,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 12,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.LinearReferencePlaneArithmetic.reference_edge_binding": [
+            "propext"
+          ],
+          "WST.Hodge.LinearReferencePlaneArithmetic.reference_valid": [],
+          "WST.Hodge.LinearReferencePlaneArithmetic.linear_count": [],
+          "WST.Hodge.LinearReferencePlaneArithmetic.linear_matchings_valid": [
+            "propext"
+          ],
+          "WST.Hodge.LinearReferencePlaneArithmetic.all_records_exact": [
+            "propext"
+          ],
+          "WST.Hodge.LinearReferencePlaneArithmetic.all_components_bounded": [],
+          "WST.Hodge.LinearReferencePlaneArithmetic.intersection_values": [
+            "propext"
+          ],
+          "WST.Hodge.LinearReferencePlaneArithmetic.intersection_counts": [],
+          "WST.Hodge.LinearReferencePlaneArithmetic.fullColumn_len": [],
+          "WST.Hodge.LinearReferencePlaneArithmetic.fullColumn_exact_addresses": [],
+          "WST.Hodge.LinearReferencePlaneArithmetic.referenceValueAt": [],
+          "WST.Hodge.LinearReferencePlaneArithmetic.ambient_reference_value": []
+        }
+      },
+      "output": "'WST.Hodge.LinearReferencePlaneArithmetic.reference_edge_binding' depends on axioms: [propext]\n'WST.Hodge.LinearReferencePlaneArithmetic.reference_valid' does not depend on any axioms\n'WST.Hodge.LinearReferencePlaneArithmetic.linear_count' does not depend on any axioms\n'WST.Hodge.LinearReferencePlaneArithmetic.linear_matchings_valid' depends on axioms: [propext]\n'WST.Hodge.LinearReferencePlaneArithmetic.all_records_exact' depends on axioms: [propext]\n'WST.Hodge.LinearReferencePlaneArithmetic.all_components_bounded' does not depend on any axioms\n'WST.Hodge.LinearReferencePlaneArithmetic.intersection_values' depends on axioms: [propext]\n'WST.Hodge.LinearReferencePlaneArithmetic.intersection_counts' does not depend on any axioms\n'WST.Hodge.LinearReferencePlaneArithmetic.fullColumn_len' does not depend on any axioms\n'WST.Hodge.LinearReferencePlaneArithmetic.fullColumn_exact_addresses' does not depend on any axioms\n'WST.Hodge.LinearReferencePlaneArithmetic.referenceValueAt' does not depend on any axioms\n'WST.Hodge.LinearReferencePlaneArithmetic.ambient_reference_value' does not depend on any axioms"
+    }
+  }
+}
