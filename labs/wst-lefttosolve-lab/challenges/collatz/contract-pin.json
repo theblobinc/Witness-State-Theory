@@ -1,0 +1,10 @@
+{
+  "id": "CollatzConjecture.collatz_conjecture",
+  "agent_txt": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture/agent.txt",
+  "brief_sha256": "2eff5d32fde85a9760cc3d4ce758fbf4427e66e9c884e218ca7fa12814b29750",
+  "exact_target_sha256": "28fbe28dadf0960f1a920e868c12f5cce4488eaad2c5255ccfb7d361a0532e90",
+  "required_import": "FormalConjectures.Wikipedia.CollatzConjecture",
+  "upstream_declaration": "CollatzConjecture.collatz_conjecture",
+  "status": "Live brief template extraction passed on Production-4; proof not checker qualified",
+  "scope": "Source-bound metadata only; full agent.txt retained in private runtime contract snapshot."
+}
