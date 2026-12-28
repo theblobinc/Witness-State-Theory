@@ -1,0 +1,58 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeFermatTangentNormalization",
+  "source_path": "lean/drafts/HodgeFermatTangentNormalization.lean",
+  "source_commit": "553ea105e7ef38b5f3c6de6c729779c1656bdb3a",
+  "source_git_blob": "f312b5c271c17e5475d645fff480a28335b69aa7",
+  "source_sha256": "a71a20ea83e0d190256955ea3f9ea49c921ee5a3a663c7d637af3428639ef65c",
+  "olean_sha256": "3b11403a6be19f960a213e9ce16c85771e9f54993157a4a6c703d1bd0764af33",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.FermatTangentNormalization.graphLinear_tangent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTangentNormalization.graphLinear_free",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTangentNormalization.normalizedTangent_tangent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTangentNormalization.normalizedTangent_inverse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTangentNormalization.tangent_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual graphLinear tangent equation and free coordinate recovery; normalized ambient tangent preserves Fermat linearized equation, inverse normalization with source coordinate one and tangent coordinate zero, unique tangent lift with nonzero eliminated coordinate. Actual overlap derivative inverse and determinant/orientation still separate."
+}
