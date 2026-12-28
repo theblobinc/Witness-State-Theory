@@ -2,27 +2,20 @@
 import argparse
 import hashlib
 import json
-import os
 from pathlib import Path
-import re
 import subprocess
 import tempfile
 
 from answer_workflow import verified_stage
-from challenge_tracks import TRACKS, config
-from lean_verify import FORMAL_COMMIT
+from challenge_tracks import TRACKS, config, save_exact
+from lean_verify import FORMAL_COMMIT, approved_checkout, toolchain_path, sha
 from lease_manager import locked, write_json
 from problem_discovery import problem_id
-
-CLIENT = "9356e4118f8ba744ef59f28a282f25b087a11be7"
-IMAGE_ID = re.compile(r"sha256:[0-9a-f]{64}")
+from image_qualification import CLIENT, IMAGE_ID, runtime_args, validate_qualification
+from submission import prepare
 
 def command(image, candidate, ident, digest):
-    if not IMAGE_ID.fullmatch(image):
-        raise ValueError("exact local Podman image ID required")
-    return ["podman", "run", "--rm", "--pull=never", "--network=none",
-            "--cap-drop=ALL", "--security-opt=no-new-privileges", "--user=10001:10001",
-            "--memory=8g", "--cpus=2", "--pids-limit=512",
+    return runtime_args(image)+[
             "--mount", f"type=bind,src={candidate},target=/input/candidate.lean,ro",
             image, "check", "--id", ident, "--sha256", digest, "--candidate", "/input/candidate.lean"]
 
@@ -33,7 +26,10 @@ def valid_receipt(result, ident, digest, rc):
             and result.get("formal_conjectures_commit") == FORMAL_COMMIT
             and result.get("checked_file") == "proofs/" + ident + ".lean")
 
-def run(base, ident, image, proof_sha, brief_sha):
+def run(base, ident, image, proof_sha, brief_sha, qualification):
+    q = json.loads(Path(qualification).read_text())
+    if not validate_qualification(q,image):
+        raise ValueError("same-host successful pinned image qualification required")
     proof, _, _ = verified_stage(base, ident, proof_sha, brief_sha)
     receipt = base / "checks" / (proof_sha + ".json")
     write_json(receipt, {"id": ident, "accepted": False, "scope": "container check in progress or failed"})
@@ -55,7 +51,7 @@ def run(base, ident, image, proof_sha, brief_sha):
         out = {}
     accepted = valid_receipt(out, ident, proof_sha, p.returncode)
     if accepted:
-        out.update(image_id=image, brief_sha256=brief_sha, backend="rootless-podman")
+        out.update(image_id=image, brief_sha256=brief_sha, backend="rootless-podman", image_qualification=q)
     else:
         out = {"id": ident, "proof_sha256": proof_sha, "brief_sha256": brief_sha,
                "image_id": image, "accepted": False, "rc": p.returncode,
@@ -63,11 +59,37 @@ def run(base, ident, image, proof_sha, brief_sha):
     write_json(receipt, out)
     return out
 
+def handoff(base, ident, checkout, proof_sha, brief_sha):
+    """Copy only the reviewed proof into a dedicated pinned publication checkout."""
+    proof, _, _ = verified_stage(base, ident, proof_sha, brief_sha)
+    receipt=base/"checks"/(proof_sha+".json")
+    v=json.loads(receipt.read_text())
+    if not valid_receipt(v,ident,proof_sha,v.get("rc")) or v.get("brief_sha256")!=brief_sha:
+        raise ValueError("exact accepted candidate receipt required")
+    q=v.get("image_qualification",{})
+    if not validate_qualification(q,v.get("image_id"),q.get("host")):
+        raise ValueError("missing image qualification")
+    p=approved_checkout(checkout,CLIENT)
+    toolchain_path(p)
+    dest=p/"proofs"/(ident+".lean")
+    if dest.is_symlink() or dest.resolve().parent!=(p/"proofs").resolve():
+        raise ValueError("unsafe proof destination")
+    with locked(p/".oma/wst-answer-check.lock",blocking=False):
+        data=proof.read_bytes()
+        if hashlib.sha256(data).hexdigest()!=proof_sha:
+            raise ValueError("staged proof changed")
+        save_exact(dest,data)
+        target=base/"handoffs"/(proof_sha+".json")
+        prepare(p,ident,receipt,target,proof_sha,"theblobinc")
+        return str(target)
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("track", choices=["collatz", "hodge", "catalogue"])
     p.add_argument("--problem")
     p.add_argument("--image-id", required=True)
+    p.add_argument("--qualification",required=True,type=Path)
+    p.add_argument("--handoff-checkout",type=Path)
     p.add_argument("--proof-sha", required=True)
     p.add_argument("--brief-sha", required=True)
     p.add_argument("--allow-reviewed-client", action="store_true")
@@ -77,7 +99,9 @@ def main():
     ident = problem_id(a.problem or config(a.track)["problem_id"])
     base = TRACKS / a.track / "runtime" / ident
     with locked(base / "track.lock", blocking=False):
-        result = run(base, ident, a.image_id, a.proof_sha, a.brief_sha)
+        result = run(base, ident, a.image_id, a.proof_sha, a.brief_sha, a.qualification)
+        if result["accepted"] and a.handoff_checkout:
+            result["handoff"]=handoff(base,ident,a.handoff_checkout,a.proof_sha,a.brief_sha)
     print(json.dumps(result, indent=2))
     raise SystemExit(0 if result["accepted"] else 1)
 
