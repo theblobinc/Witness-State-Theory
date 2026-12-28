@@ -1,0 +1,92 @@
+{
+  "schema": "wst-hodge-projective-homology-splitting-qualification/v1",
+  "scope": "Actual relative integral singular chains have projective terms in arbitrary degree. For any bounded-below integral chain complex with degreewise projective terms and actual homology, all actual cycles and boundaries are projective and actual cycle inclusions split. Proof uses degreewise projectivity of the actual three-subspace quotient, specialization with all three subspaces equal, and recursive projective splittings of actual homology and actual boundary maps. No general arbitrary-rank PID subgroup freeness claimed. Dual cohomology evaluation and cubical local cohomology concentration remain separate.",
+  "module_count": 1,
+  "declaration_count": 10,
+  "modules": {
+    "HodgeProjectiveHomologySplitting.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeProjectiveHomologySplitting.lean",
+      "source_commit": "40cd0414f6337dab0d55dcf456acb7ebe8de58c8",
+      "git_blob_sha1": "68c3dbd7de1653cc0f78d2ceb12a04b835316081",
+      "source_sha256": "dc54b9a9313255f2aab4cfeb5f1e01c8db70b2d38e94862684614f68384d1f4f",
+      "olean_sha256": "638a9738e952bb2fff8cc7a6caa1c442f9e2b9736821d182b8a3d2d8140109d7",
+      "log_sha256": "ce46b78879ea5d49e7b020df3082b8c13399a8e541cda148b535ffc954c3d080",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 6.240078449249268,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeCubeLocalConcentration.lean": {
+          "source_sha256": "18698b401fb1d9311a1e9739459bc009b3641dfc7e541d3672394528b30e97ae",
+          "olean_sha256": "b2c260d250d6137019552992eef739bb0c6fa1df4186d21ac29d40d586307874"
+        },
+        "HodgeSmallQuotientFreeCore.lean": {
+          "source_sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8",
+          "olean_sha256": "9a09e34d8cecb30a6b6bf6deaf59d359783ce627e4e0a296dbd6f2315584b369"
+        },
+        "HodgeProjectiveCycleSection.lean": {
+          "source_sha256": "a2a0b9b9c36fb6bb9cb339768a5ed58fb9a57fadde57d7527140aa85ef50cb19",
+          "olean_sha256": "d03082cad233457b8a993debfbf87509466babbb73fa9cd28eb40dde19e0b3b9"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.ProjectiveHomologySplitting.relative_degree_projective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.boundaryTo_surjective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.homologyπ_surjective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.sectionOfSurj_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.boundarySection_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.nextCycleProjector_closed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.nextCycleRetraction_id": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.projective_cycles_all": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.projective_boundaries_all": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologySplitting.cyclesRetraction_id": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 10,
+      "unexpected_count": 0
+    }
+  }
+}
