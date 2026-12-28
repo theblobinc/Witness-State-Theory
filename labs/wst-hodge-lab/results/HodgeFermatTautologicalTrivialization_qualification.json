@@ -1,0 +1,82 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatTautologicalTrivialization.lean",
+  "source_commit": "2e7c9d1a4ff0baf2ad5bd498e0f7f008b9fd04ef",
+  "source_git_blob_sha1": "38911cb6def62345e1c7558262130b16e59ab8f2",
+  "source_sha256": "6d5a2fefda0c59291f1db29f42fca93bd6b554a061c1696fb14155b40a79c50e",
+  "olean_sha256": "49df89fe142566e35fe56405e4ac9c4f4315d67f789f2456702504a1794ac6a2",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatCoordinateChart": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "HodgeFermatHausdorff": "81cb3ee2c9562371f9cfcf9a027ddbd5db37eb647468ea9cf1efc056665993cc",
+    "HodgeFermatProjectorAction": "65f40589bde63c24c12efae1ad9646e76825d8884c0713fe664f8fc0c829e373"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.FermatTautologicalTrivialization.to_from": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.from_to": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.fromFrame_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.toFrame_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.trivialization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.chartRestriction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.totalTrivialization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.totalChart_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.totalChart_isOpen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.overlap_frame": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.overlap_coordinate_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatTautologicalTrivialization.overlap_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual fixed-space subtype of FermatX × (Fin 6 → ℂ), chart restriction homeomorphic to Chart j × ℂ via normalized frame and inverse coordinate evaluation. Six chart restrictions cover and are open; pairwise overlap frame and scalar-change formulas, nonzero transition multiplier on overlap.",
+  "not_claimed": "No abstract vector bundle instance, algebraic Proj, characteristic/Chern class, rational Hodge or cycle theorem."
+}
