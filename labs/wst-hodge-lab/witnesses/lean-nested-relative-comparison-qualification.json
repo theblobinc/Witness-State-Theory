@@ -1,0 +1,101 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "scope": "Actual nested relative split exact sequence C(B)/C(pull A)→C(X)/C(A)→C(X)/C(B), A⊆B. Left map injection, actual range=ker right quotient, actual degreewise linear right section. Under supplied actual Homotopy(id kernel) 0, canonical right chain map and its dual are homotopy equivalences. No assertion of geometric contractibility or actual puncture comparison.",
+  "modules": {
+    "HodgeNestedRelativeComparison": {
+      "source": "labs/wst-hodge-lab/lean/HodgeNestedRelativeComparison.lean",
+      "git_blob_sha1": "daa4f1f30578dd01d2d4e85f7be9df9cf1486655",
+      "source_sha256": "9767980f68968d185d1553a8a17d0753050d10d79807557a3492531441b02171",
+      "olean_sha256": "2379d4d4c1bd596b5bd607610d15477f671b5e699f6cdff97eca3e81c4e28521",
+      "log_sha256": "ed9bd9e41296da7cba5f3c587f32cc488c6a9d7e328fa30fc37d1c803aa7c164",
+      "receipt_sha256": "457bfc693acbfee57895a43db5d6881a6617b1a9b553a75c434cedf7abd2077e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeRelativePairDegreewiseExact": {
+          "source_sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77",
+          "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03"
+        },
+        "HodgeOpenFamilyKernel": {
+          "source_sha256": "c5bf3b2b1bf9291f9e273dc9c9c8f595e745aebf1b023738f8a12f19e1dcacc1",
+          "olean_sha256": "6374bf7ba1d04394ddfd401b7e8ece31b97cef7ac2e9eba8f7a851d6296a0b87"
+        },
+        "HodgeOpenFamilySection": {
+          "source_sha256": "e5bbd251872a1c7ed2bdc637948911d92ac42b481b715d7d2ac63a9f730c6086",
+          "olean_sha256": "1d7dfe2a69a0de2b187c00153c9f73938b9f4e29cfa960375d73384806436af3"
+        },
+        "HodgeSmallRelativeIntegralCochains": {
+          "source_sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da",
+          "olean_sha256": "e3ffaba770bdbff90cdfe75502e8371c2bc65c463d6921985aed768b3f771f49"
+        },
+        "HodgeContractibleKernelComparison": {
+          "source_sha256": "26d0a263f64fe19fbcae6ec7664511ed7c8e681b2a0437c064fe974b9ac6c48d",
+          "olean_sha256": "e4d41f422a060eb01f31145074c70a7108ab4ad7c1c92a97b5c9cfa639ddac7e"
+        }
+      },
+      "seconds": 4.331010494963266,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 10,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NestedRelativeComparison.leftMap_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.nested_range_eq_ker": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.leftChains": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.right_beta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.rightSection_spec": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.nestedComparisonEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.nestedComparison_hom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.nestedComparisonHomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.nestedComparisonCochainEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NestedRelativeComparison.nestedComparisonCohomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
