@@ -18,6 +18,7 @@
 | Projected tame rank blocks (separate namespace) | 4 / 154 |
 | Direct projected field-input proofs (not rank blocks) | 17 |
 | Additional separately qualified modules awaiting inventory reconciliation | 11 modules / 117 declarations (40 axiom-free, 77 standard-only) |
+| Independently verified union of pinned inventory and supplemental public receipts | 66 modules / 483 declarations (83 axiom-free, 400 standard-only) |
 
 See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired shard receipt](../witnesses/p2-namespaced-paired-8-11.json), [Lean qualification](LEAN_QUALIFICATION.md) and [input binding](EXACT_MINOR_INPUT_BINDING.md). The distinct and combined rank metrics overlap; they must **not** be added. Historical RankData native_decide is separately disclosed and excluded from the recent audit inventory.
 
@@ -154,7 +155,7 @@ Production-4 user systemd timer `xavi-wst-hodge-research-15m.timer` installed; i
 
 ## Separately qualified modular-to-geometric endpoint adapters
 
-The reconciled inventory above remains 55 modules / 366 declarations. The following eleven additional source-bound terminal receipts have been independently verified and published; 40 of the 117 new declarations are axiom-free and 77 use only standard Lean axioms. They are separate from the reconciled inventory until its next audited regeneration, and add no projected-rank blocks or geometric comparison claims.
+The reconciled inventory above remains 55 modules / 366 declarations. The following eleven additional source-bound terminal receipts have been independently verified and published; 40 of the 117 new declarations are axiom-free and 77 use only standard Lean axioms. They are separate from the reconciled inventory until its next audited regeneration, and add no projected-rank blocks or geometric comparison claims. The [supplemental public receipt reconciliation](../witnesses/lean-axiom-supplemental-reconciliation-20261227-1836.json) independently verifies all eleven exact main source blobs and distinct supplemental audit names, disjoint from the pinned 55-module inventory. The verified union is 66 modules / 483 declarations; the base inventory file is unchanged. The peer-local character-only receipt remains excluded until publication.
 
 | Module | Audited declarations | Result |
 |---|---:|---|
