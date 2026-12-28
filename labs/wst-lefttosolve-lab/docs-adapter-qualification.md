@@ -20,3 +20,9 @@ The conservative renderer accepts the official single-theorem template with expl
 The workflow binds the staged exact candidate and brief, copies only identical bytes into a dedicated checker checkout without overwriting existing work, obtains a fresh official checker receipt, and calls the separately gated submission-handoff preparation only on accepted verdict. It never publishes or acquires a lease automatically. Review actual upstream lease, identity, proof, other queued files and explicit approval before invoking the upstream submit command. The client may flush pending work. A handoff is not a submission.
 
 Use a reviewed current upstream client, formal-conjectures pin 9097e2f90e66d2f6244209cb1c07f7120d17ec53, Lean 4.33.1, and its mandatory sandbox (OMA_SANDBOX=on). Do not turn it off to work around host restrictions. Qualification requires a real terminal accepted verdict matching bytes, not just an elan install, a clone or unit tests.
+
+For a genuinely checked fresh candidate, the explicit publication gate is:
+
+    python3 src/submit_review.py <exact-id> --checkout /dedicated/client --receipt /private/accepted-check.json --approved-proof-sha <sha256> --owner theblobinc --attempt /private/new-attempt.json --confirm-external-publication
+
+Do not schedule this command. It checks the recorded lease, authenticated GitHub identity, dedicated checkout single-proof change, no existing batch, fresh checker receipt and approved source hash; it uses the reviewed client's PR submission lane and records an attempt before any network mutation. A client return is not upstream acceptance, and unknown outcomes must be reconciled before any retry. No real submission was made while developing this gate.
