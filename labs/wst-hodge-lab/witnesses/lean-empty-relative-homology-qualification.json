@@ -1,0 +1,108 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeEmptyRelativeHomology",
+  "source": "lean/HodgeEmptyRelativeHomology.lean",
+  "source_commit": "31da871723a37883270d62dbd1a43f0b82493ba7",
+  "source_sha256": "a428599643cafcb8b9230b833a9ea3c8f4ab30a8ba6fe96d77636bcb08a53a96",
+  "olean_sha256": "8c19c67d42e24588b1978671a3974227d7a5d2315aac4c1c6451a6e1276268f3",
+  "log_sha256": "39c9530d1189ca1c06b748aae57988b8376a6a603effd967456cb1d0be73f278",
+  "source_git_blob_sha1": "69854681d2d4fa857e305b1899874a9240fb2188",
+  "direct_dependencies": {
+    "HodgeRelativeSimplexCycle": {
+      "source_sha256": "111c6f235a0fcf176d2947663050db2cf0c20988104e0ffbf47a8df057ab1c21",
+      "olean_sha256": "1c9456e4b04b86b1f607d80ed484536fdfe2c79ded1535c269b5229aa860a8d9"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 10,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 10,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.empty_simplex_false",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.empty_inc_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.empty_image",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.emptyInverseDegree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.emptyInverse_mkQ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.emptyInverseChains",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.absoluteRelativeEmptyIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.absoluteRelativeEmptyHomologyIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.absolute_restrict_chain",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.EmptyRelativeHomology.absolute_restrict_homology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual empty-space relative integral singular chain/homology isomorphism to absolute singular complex and genuine restriction naturality in all degrees."
+}
