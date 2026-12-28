@@ -1,0 +1,74 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeFermatTransitionPair",
+  "source_path": "lean/drafts/HodgeFermatTransitionPair.lean",
+  "source_commit": "64a9510a2c63045e4e14082fbea7a53ab7e3725a",
+  "source_git_blob": "6d2adff9fbf924116fd86b5f252a6f0caf95d479",
+  "source_sha256": "1b0869e3abf923da9bff10cd75ae3a492713d710d07ca22c0557f128166a72c3",
+  "olean_sha256": "0ed2d2b9a73f28c0bfd6eed7f87de220b5d00909baf218675a6d9dc63f163162",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.FermatTransitionPair.sourceOverlap_isOpen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionPair.sourceOverlap_domain",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionPair.interpolation_zero_time",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionPair.interpolation_one_time",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionPair.interpolation_center",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionPair.interpolation_continuousAt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatTransitionPair.actualOverlap_pair_radius",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual source overlap open with nonzero denominator; straight interpolation between actual centered ratio (qualified actual overlap identity in HodgeFermatChartTransition) and invertible first-order coefficient, center fixed, continuous on actual overlap, positive radius with whole ball in overlap and every nonzero point avoids zero for all times. Supplies pair homotopy data into (C^4,C^4 minus zero), not singular-chain prism, local degree, orientation transport or geometric fundamental class."
+}
