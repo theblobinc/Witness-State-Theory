@@ -1,0 +1,79 @@
+{
+  "schema": "wst-fermat-totient-flux-lean-v1",
+  "source_sha256": "120da4e4e72ca10a84a03ef0e103091cdee6233a5363b9b265257fe18d6546e0",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "exit": 0,
+  "theorem_axioms": {
+    "WST.Hodge.TotientFlux.residue_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.balanced_carry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.carry_cocycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.unit_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.balanced_iff_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.balanced_step_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_70_0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_110_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_110_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_114_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_114_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_114_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_140_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.TotientFlux.frontier_168_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

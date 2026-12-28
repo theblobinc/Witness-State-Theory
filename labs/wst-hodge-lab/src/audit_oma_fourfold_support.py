@@ -74,7 +74,7 @@ def audit(project, sources):
                       for theorem, ax in AXIOM_RE.findall(output)}
             return {"module": name, "exit": result.returncode,
                     "sha256": hashlib.sha256((stage / name).read_bytes()).hexdigest(),
-                    "errors": [line for line in output.splitlines() if ": error:" in line],
+                    "errors": [line for line in output.splitlines() if re.search(r":\d+:\d+: error(?:\([^)]*\))?:", line)],
                     "axioms": axioms}
 
         rows = []

@@ -17,7 +17,7 @@ These are conditional statements in the precise formal definitions upstream. The
 
 ## Exact H2 replay
 
-The registered upstream H2 was read at Git blob `9831cb8d80bdf16b753c43f948796d0502a3d813` from `lefttosolve2/open-math-agents`. The exact source is 456488 bytes. Source is not vendored. On our pinned Lean 4.35.0 / Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`, the unmodified proof fails to elaborate with ten diagnostics including ENat.card normalization, the simplex type transition, Sigma.map' argument order, and ContDiff dependent-function elaboration. The upstream declaration OMA.solution is therefore **not independently kernel-verified in this environment**. This does not establish that the upstream argument is false; it establishes that this exact replay failed. The original source is preserved unchanged for reproducibility through its content address.
+The registered upstream H2 was read at Git blob `9831cb8d80bdf16b753c43f948796d0502a3d813` from `lefttosolve2/open-math-agents`. The exact source is 456488 bytes. Source is not vendored. On our pinned Lean 4.35.0 / Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`, the unmodified proof fails to elaborate with both plain and categorized diagnostics including ENat.card normalization, the simplex type transition, Sigma.map' argument order, and ContDiff dependent-function elaboration. The upstream declaration OMA.solution is therefore **not independently kernel-verified in this environment**. This does not establish that the upstream argument is false; it establishes that this exact replay failed. The original source is preserved unchanged for reproducibility through its content address.
 
 Reproduce from the canonical lab directory with:
 

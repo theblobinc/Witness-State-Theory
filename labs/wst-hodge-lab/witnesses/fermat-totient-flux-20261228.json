@@ -1,0 +1,5775 @@
+{
+  "schema": "wst-fermat-totient-flux-v1",
+  "frontier_sha256": "bf7ff6106638bd21f0349e9c8be1420e4b3012c871fddf82c7cf3aea8feec15f",
+  "records": [
+    {
+      "degree": 70,
+      "representative": [
+        1,
+        20,
+        24,
+        42,
+        61,
+        62
+      ],
+      "totient": 24,
+      "balanced_units": 24,
+      "endpoint_pairs": 576,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 24,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 3,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 2,
+          "unit_endpoint_count": 15,
+          "carry": 2
+        },
+        {
+          "t": 5,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 2,
+          "unit_endpoint_count": 15,
+          "carry": 2
+        },
+        {
+          "t": 7,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 9,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 11,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 2,
+          "unit_endpoint_count": 15,
+          "carry": 2
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 2,
+          "unit_endpoint_count": 18,
+          "carry": 2
+        },
+        {
+          "t": 15,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 19,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 21,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 2,
+          "unit_endpoint_count": 15,
+          "carry": 2
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 25,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 27,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 3,
+          "unit_endpoint_count": 18,
+          "carry": 3
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 33,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 35,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 39,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 2,
+          "unit_endpoint_count": 18,
+          "carry": 2
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 45,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 4,
+          "unit_endpoint_count": 15,
+          "carry": 4
+        },
+        {
+          "t": 49,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 51,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 55,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 3,
+          "unit_endpoint_count": 18,
+          "carry": 3
+        },
+        {
+          "t": 57,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 4,
+          "unit_endpoint_count": 15,
+          "carry": 4
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 63,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 4,
+          "unit_endpoint_count": 15,
+          "carry": 4
+        },
+        {
+          "t": 65,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 4,
+          "unit_endpoint_count": 15,
+          "carry": 4
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 3,
+          "unit_endpoint_count": 15,
+          "carry": 3
+        },
+        {
+          "t": 69,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    },
+    {
+      "degree": 110,
+      "representative": [
+        1,
+        24,
+        62,
+        71,
+        81,
+        91
+      ],
+      "totient": 40,
+      "balanced_units": 40,
+      "endpoint_pairs": 1600,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 40,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 3,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 5,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 7,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 9,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 11,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 15,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 19,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 21,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 25,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 27,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 33,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 35,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 39,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 45,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 49,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 51,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 55,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 57,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 63,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 65,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 69,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 70,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 71,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 72,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 73,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 74,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 75,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 76,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 77,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 78,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 79,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 80,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 81,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 82,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 83,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 84,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 85,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 86,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 87,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 88,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 89,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 90,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 91,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 92,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 93,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 94,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 95,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 96,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 97,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 98,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 99,
+          "age": 5,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 100,
+          "age": 4,
+          "unit_endpoint_count": 36,
+          "carry": 4
+        },
+        {
+          "t": 101,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 102,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 103,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 104,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 105,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 106,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 107,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 108,
+          "age": 4,
+          "unit_endpoint_count": 27,
+          "carry": 4
+        },
+        {
+          "t": 109,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    },
+    {
+      "degree": 110,
+      "representative": [
+        1,
+        31,
+        55,
+        71,
+        81,
+        91
+      ],
+      "totient": 40,
+      "balanced_units": 40,
+      "endpoint_pairs": 1600,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 40,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 3,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 5,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 7,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 9,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 11,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 15,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 19,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 21,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 1,
+          "unit_endpoint_count": 30,
+          "carry": 1
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 25,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 27,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 33,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 35,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 39,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 45,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 49,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 51,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 55,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 57,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 63,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 65,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 69,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 70,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 71,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 72,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 73,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 74,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 75,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 76,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 77,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 78,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 79,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 80,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 81,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 82,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 83,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 84,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 85,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 86,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 87,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 88,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 89,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 90,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 91,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 92,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 93,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 94,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 95,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 96,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 97,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 98,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 99,
+          "age": 5,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 100,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 101,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 102,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 103,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 104,
+          "age": 2,
+          "unit_endpoint_count": 27,
+          "carry": 2
+        },
+        {
+          "t": 105,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 106,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 107,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 108,
+          "age": 3,
+          "unit_endpoint_count": 27,
+          "carry": 3
+        },
+        {
+          "t": 109,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    },
+    {
+      "degree": 114,
+      "representative": [
+        1,
+        7,
+        78,
+        79,
+        86,
+        91
+      ],
+      "totient": 36,
+      "balanced_units": 36,
+      "endpoint_pairs": 1296,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 36,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 3,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 5,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 7,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 9,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 11,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 15,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 19,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 21,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 25,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 27,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 33,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 35,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 2,
+          "unit_endpoint_count": 18,
+          "carry": 2
+        },
+        {
+          "t": 39,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 45,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 49,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 51,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 55,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 57,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 63,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 65,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 69,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 70,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 71,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 72,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 73,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 74,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 75,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 76,
+          "age": 3,
+          "unit_endpoint_count": 18,
+          "carry": 3
+        },
+        {
+          "t": 77,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 78,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 79,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 80,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 81,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 82,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 83,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 84,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 85,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 86,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 87,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 88,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 89,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 90,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 91,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 92,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 93,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 94,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 95,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 96,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 97,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 98,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 99,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 100,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 101,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 102,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 103,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 104,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 105,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 106,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 107,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 108,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 109,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 110,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 111,
+          "age": 5,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 112,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 113,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    },
+    {
+      "degree": 114,
+      "representative": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ],
+      "totient": 36,
+      "balanced_units": 36,
+      "endpoint_pairs": 1296,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 36,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 3,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 5,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 7,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 9,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 11,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 15,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 19,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 21,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 25,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 27,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 33,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 35,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 2,
+          "unit_endpoint_count": 18,
+          "carry": 2
+        },
+        {
+          "t": 39,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 45,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 49,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 51,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 55,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 57,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 63,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 65,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 69,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 70,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 71,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 72,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 73,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 74,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 75,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 76,
+          "age": 3,
+          "unit_endpoint_count": 18,
+          "carry": 3
+        },
+        {
+          "t": 77,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 78,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 79,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 80,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 81,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 82,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 83,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 84,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 85,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 86,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 87,
+          "age": 5,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 88,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 89,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 90,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 91,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 92,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 93,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 94,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 95,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 96,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 97,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 98,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 99,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 100,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 101,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 102,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 103,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 104,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 105,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 106,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 107,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 108,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 109,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 110,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 111,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 112,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 113,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    },
+    {
+      "degree": 114,
+      "representative": [
+        1,
+        13,
+        43,
+        80,
+        102,
+        103
+      ],
+      "totient": 36,
+      "balanced_units": 36,
+      "endpoint_pairs": 1296,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 36,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 3,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 5,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 7,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 9,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 11,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 15,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 19,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 21,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 25,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 27,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 33,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 35,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 2,
+          "unit_endpoint_count": 18,
+          "carry": 2
+        },
+        {
+          "t": 39,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 45,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 49,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 51,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 55,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 57,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 63,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 65,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 69,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 70,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 71,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 72,
+          "age": 2,
+          "unit_endpoint_count": 34,
+          "carry": 2
+        },
+        {
+          "t": 73,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 74,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 75,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 76,
+          "age": 3,
+          "unit_endpoint_count": 18,
+          "carry": 3
+        },
+        {
+          "t": 77,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 78,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 79,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 80,
+          "age": 2,
+          "unit_endpoint_count": 17,
+          "carry": 2
+        },
+        {
+          "t": 81,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 82,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 83,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 84,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 85,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 86,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 87,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 88,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 89,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 90,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 91,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 92,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 93,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 94,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 95,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 96,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 97,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 98,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 99,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 100,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 101,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 102,
+          "age": 3,
+          "unit_endpoint_count": 34,
+          "carry": 3
+        },
+        {
+          "t": 103,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 104,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 105,
+          "age": 5,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 106,
+          "age": 4,
+          "unit_endpoint_count": 17,
+          "carry": 4
+        },
+        {
+          "t": 107,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 108,
+          "age": 4,
+          "unit_endpoint_count": 34,
+          "carry": 4
+        },
+        {
+          "t": 109,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 110,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 111,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 112,
+          "age": 3,
+          "unit_endpoint_count": 17,
+          "carry": 3
+        },
+        {
+          "t": 113,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    },
+    {
+      "degree": 140,
+      "representative": [
+        2,
+        40,
+        48,
+        84,
+        122,
+        124
+      ],
+      "totient": 48,
+      "balanced_units": 48,
+      "endpoint_pairs": 2304,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 48,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 3,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 5,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 7,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 9,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 11,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 15,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 19,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 21,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 25,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 27,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 33,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 35,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 39,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 45,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 49,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 51,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 55,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 57,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 63,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 65,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 69,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 70,
+          "age": 0,
+          "unit_endpoint_count": 48,
+          "carry": 0
+        },
+        {
+          "t": 71,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 72,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 73,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 74,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 75,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 76,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 77,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 78,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 79,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 80,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 81,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 82,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 83,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 84,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 85,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 86,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 87,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 88,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 89,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 90,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 91,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 92,
+          "age": 2,
+          "unit_endpoint_count": 30,
+          "carry": 2
+        },
+        {
+          "t": 93,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 94,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 95,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 96,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 97,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 98,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 99,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 100,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 101,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 102,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 103,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 104,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 105,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 106,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 107,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 108,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 109,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 110,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 111,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 112,
+          "age": 2,
+          "unit_endpoint_count": 36,
+          "carry": 2
+        },
+        {
+          "t": 113,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 114,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 115,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 116,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 117,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 118,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 119,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 120,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 121,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 122,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 123,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 124,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 125,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 126,
+          "age": 3,
+          "unit_endpoint_count": 36,
+          "carry": 3
+        },
+        {
+          "t": 127,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 128,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 129,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 130,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 131,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 132,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 133,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 134,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 135,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 136,
+          "age": 4,
+          "unit_endpoint_count": 30,
+          "carry": 4
+        },
+        {
+          "t": 137,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 138,
+          "age": 3,
+          "unit_endpoint_count": 30,
+          "carry": 3
+        },
+        {
+          "t": 139,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    },
+    {
+      "degree": 168,
+      "representative": [
+        1,
+        25,
+        79,
+        121,
+        127,
+        151
+      ],
+      "totient": 48,
+      "balanced_units": 48,
+      "endpoint_pairs": 2304,
+      "steps": [
+        {
+          "t": 0,
+          "age": 0,
+          "unit_endpoint_count": 48,
+          "carry": 0
+        },
+        {
+          "t": 1,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 2,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 3,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 4,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 5,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 6,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 7,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 8,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 9,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 10,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 11,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 12,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 13,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 14,
+          "age": 2,
+          "unit_endpoint_count": 24,
+          "carry": 2
+        },
+        {
+          "t": 15,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 16,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 17,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 18,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 19,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 20,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 21,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 22,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 23,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 24,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 25,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 26,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 27,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 28,
+          "age": 1,
+          "unit_endpoint_count": 24,
+          "carry": 1
+        },
+        {
+          "t": 29,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 30,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 31,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 32,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 33,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 34,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 35,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 36,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 37,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 38,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 39,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 40,
+          "age": 4,
+          "unit_endpoint_count": 20,
+          "carry": 4
+        },
+        {
+          "t": 41,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 42,
+          "age": 3,
+          "unit_endpoint_count": 48,
+          "carry": 3
+        },
+        {
+          "t": 43,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 44,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 45,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 46,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 47,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 48,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 49,
+          "age": 1,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 50,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 51,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 52,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 53,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 54,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 55,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 56,
+          "age": 2,
+          "unit_endpoint_count": 24,
+          "carry": 2
+        },
+        {
+          "t": 57,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 58,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 59,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 60,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 61,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 62,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 63,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 64,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 65,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 66,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 67,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 68,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 69,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 70,
+          "age": 4,
+          "unit_endpoint_count": 24,
+          "carry": 4
+        },
+        {
+          "t": 71,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 72,
+          "age": 4,
+          "unit_endpoint_count": 40,
+          "carry": 4
+        },
+        {
+          "t": 73,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 74,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 75,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 76,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 77,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 78,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 79,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 80,
+          "age": 4,
+          "unit_endpoint_count": 20,
+          "carry": 4
+        },
+        {
+          "t": 81,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 82,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 83,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 84,
+          "age": 3,
+          "unit_endpoint_count": 48,
+          "carry": 3
+        },
+        {
+          "t": 85,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 86,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 87,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 88,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 89,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 90,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 91,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 92,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 93,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 94,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 95,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 96,
+          "age": 2,
+          "unit_endpoint_count": 40,
+          "carry": 2
+        },
+        {
+          "t": 97,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 98,
+          "age": 2,
+          "unit_endpoint_count": 24,
+          "carry": 2
+        },
+        {
+          "t": 99,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 100,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 101,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 102,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 103,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 104,
+          "age": 4,
+          "unit_endpoint_count": 20,
+          "carry": 4
+        },
+        {
+          "t": 105,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 106,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 107,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 108,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 109,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 110,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 111,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 112,
+          "age": 4,
+          "unit_endpoint_count": 24,
+          "carry": 4
+        },
+        {
+          "t": 113,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 114,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 115,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 116,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 117,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 118,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 119,
+          "age": 5,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 120,
+          "age": 4,
+          "unit_endpoint_count": 40,
+          "carry": 4
+        },
+        {
+          "t": 121,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 122,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 123,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 124,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 125,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 126,
+          "age": 3,
+          "unit_endpoint_count": 48,
+          "carry": 3
+        },
+        {
+          "t": 127,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 128,
+          "age": 2,
+          "unit_endpoint_count": 20,
+          "carry": 2
+        },
+        {
+          "t": 129,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 130,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 131,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 132,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 133,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 134,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 135,
+          "age": 2,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 136,
+          "age": 4,
+          "unit_endpoint_count": 20,
+          "carry": 4
+        },
+        {
+          "t": 137,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 138,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 139,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 140,
+          "age": 5,
+          "unit_endpoint_count": 24,
+          "carry": 5
+        },
+        {
+          "t": 141,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 142,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 143,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 144,
+          "age": 4,
+          "unit_endpoint_count": 40,
+          "carry": 4
+        },
+        {
+          "t": 145,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 146,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 147,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 148,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 149,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 150,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 151,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 152,
+          "age": 4,
+          "unit_endpoint_count": 20,
+          "carry": 4
+        },
+        {
+          "t": 153,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 154,
+          "age": 4,
+          "unit_endpoint_count": 24,
+          "carry": 4
+        },
+        {
+          "t": 155,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 156,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 157,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 158,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 159,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 160,
+          "age": 4,
+          "unit_endpoint_count": 20,
+          "carry": 4
+        },
+        {
+          "t": 161,
+          "age": 5,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 162,
+          "age": 3,
+          "unit_endpoint_count": 40,
+          "carry": 3
+        },
+        {
+          "t": 163,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 164,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 165,
+          "age": 4,
+          "unit_endpoint_count": 0,
+          "carry": null
+        },
+        {
+          "t": 166,
+          "age": 3,
+          "unit_endpoint_count": 20,
+          "carry": 3
+        },
+        {
+          "t": 167,
+          "age": 3,
+          "unit_endpoint_count": 0,
+          "carry": null
+        }
+      ]
+    }
+  ],
+  "scope": "Exact arithmetic only; no algebraic cycle, rank or correspondence follows."
+}
