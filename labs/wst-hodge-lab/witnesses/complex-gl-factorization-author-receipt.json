@@ -1,0 +1,106 @@
+{
+  "schema": "wst-lean-source-bound-receipt-v1",
+  "module": "HodgeComplexGLFactorization",
+  "host": "vm1",
+  "source": "lean/drafts/HodgeComplexGLFactorization.lean",
+  "source_commit": "bbc2986e3433d7156e6f864d8d6c3679786c7c56",
+  "rc": 0,
+  "elapsed_s": 5.399308000050951,
+  "stage": "/tmp/wst-hodge-glfactor-author-6b314f74-0200",
+  "source_sha256": "35bdedf0f30cf8fc1c5e3615460dda7476f09bc32cf75db2c3f05498437b7884",
+  "source_git_blob_sha1": "179c09b8ab6204be3a840f2c8d349ab69c0f30ea",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "console_sha256": "e9a08ab99833bc72fcddbdcf134bd6d36e86394835bb13b62b72a081bf42062d",
+  "olean_sha256": "e02cd7950d7840ddfcf02e59f9bac5049b6f8476a73c1192ff6f280337539ce8",
+  "dependency_oleans": {
+    "HodgeFermatCoordinateChart": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "HodgeFermatLocalRootCore": "745b223fddf1a53c213cda96ac84fc1b01c78ddf0d1e2988dac3b2daa4fcd687",
+    "HodgeFermatLocalGraph": "e4bc2017bfbefb08119e2704203b56ab8f318bcf89429ab963be79215870172f",
+    "HodgeFermatFourCharts": "d4caafc12acaeb9b6a2aae14577b15796f80bd9330f208041be494b3d0e3c849",
+    "HodgeFermatRootSlope": "1b1252937f78bc44c80519c0cf6b86675f3ce72e1ed71402538758e10360dba0",
+    "HodgeFermatParameterRemainder": "92e474e985772ef74150b190bf7cb74c82c924809c78f738374f23b16be69c02",
+    "HodgeFermatRootRemainder": "d15787ef9347ba875f23bc6e26de1248028287c4d4b859141f1658eb1792afe5",
+    "HodgeFermatRatioRemainder": "bf10d89e34468dff4ddcdf692a9ddc1a8ed164dd8b31dc55a52795d487570bdc",
+    "HodgeFermatChartTransition": "ae7677abf3d81824deab0ddb513cc34749e4a940581bc21501f8930ba8f07db9",
+    "HodgeFermatTangentNormalization": "3b11403a6be19f960a213e9ce16c85771e9f54993157a4a6c703d1bd0764af33",
+    "HodgeFermatTransitionInverse": "17580ca3dbbed8d19b25556ef9a506be6c4b3d74a9c544b94a1a05f0a4120720",
+    "HodgeComplexRealification": "e0e77bf43c55e1d6d84a2387aca43adc3587b1a9ecd9233cbb1a6fb48c302906",
+    "HodgeFermatTransitionOrientation": "ff40651b74d51a15184486e3a9daa7af8998ec274ebda8a7b5b444b8f1ed4c69",
+    "HodgeFermatTransitionNorm": "206e2fce2998a841a6b70469183b1a7a945378be633e6b52c216bb3721f69eaa",
+    "HodgeFermatTransitionPair": "0ed2d2b9a73f28c0bfd6eed7f87de220b5d00909baf218675a6d9dc63f163162",
+    "HodgeFermatHyperplaneSquare": "d34a1ddca5277d7931402b06d214c8065fd042fb74fb2b1d11c99611174ca5f8",
+    "HodgeFermatDualLine": "843c8a764367d168519f3d056450a254126926547a65a01b6a91343fe1bc8d21",
+    "HodgeFermatTautologicalTrivialization": "49df89fe142566e35fe56405e4ac9c4f4315d67f789f2456702504a1794ac6a2",
+    "HodgeFermatProjectorAction": "65f40589bde63c24c12efae1ad9646e76825d8884c0713fe664f8fc0c829e373",
+    "HodgeFermatNormalTransition": "5ee5021ad0f20d8b234d4b50840aecc4df9fbe090310b3c7c2731c1641876e6f",
+    "HodgeComplexElementaryPath": "0edb3c154be16f4cea27210b4e329cb5f0657b0906c19b93d2b2fbf8bc7d6f74",
+    "HodgeComplexElementaryWord": "c3afb93abbd094b0ab281cd87e5c4978b85ff5c9e0a8294e9e08418b021ac3cc",
+    "Mathlib.LinearAlgebra.Matrix.Transvection": "ebd89070973683000155784045b3f931f4aaf125c0d2db8e8420c78b04de424d"
+  },
+  "audit_count": 7,
+  "axiom_free": 0,
+  "standard_only": 7,
+  "unexpected_axioms": [],
+  "axioms": [
+    {
+      "declaration": "WST.Hodge.ComplexElementaryWord.wordMatrix_append",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexElementaryWord.opMatrix_add_transvection",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexElementaryWord.opMatrix_scale_diagonal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexElementaryWord.diagonal_partial_word",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexElementaryWord.invertible_diagonal_word",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexElementaryWord.invertible_matrix_word",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ComplexElementaryWord.actualCoefficient_unconditional_word_path",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "qualification": "rc0, source-bound, all seven requested declarations audited; general finite complex GL factorization into typed elementary words and actual overlap coefficient puncture path only, not global orientation homology",
+  "stdout": "HodgeComplexGLFactorization.lean:29:54: warning: This simp argument is unused:\n  Ne.symm hr\n\nHint: Omit it from the simp argument list.\n  [apply] simp [opMatrix, unitRow, Matrix.updateRow_ne, hr, Matrix.one_apply, eq_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'WST.Hodge.ComplexElementaryWord.wordMatrix_append' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ComplexElementaryWord.opMatrix_add_transvection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ComplexElementaryWord.opMatrix_scale_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ComplexElementaryWord.diagonal_partial_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ComplexElementaryWord.invertible_diagonal_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ComplexElementaryWord.invertible_matrix_word' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ComplexElementaryWord.actualCoefficient_unconditional_word_path' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n\n",
+  "stderr": ""
+}
