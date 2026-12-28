@@ -1,0 +1,156 @@
+{
+  "schema": "wst-hodge-lean-signed-cone-surface-norms-qualification/v1",
+  "scope": "Exact sparse bucket cancellation for four homogeneous integer surface coordinate directions, 216 signed source values bound once to sparse nonzero entries, 144 exact ordered fibres and generic zero-preserving summation/reindexing. Actual singular/Pham norm relation realization, geometric residue correspondence, field projection and rank separate.",
+  "input_git_blobs": {
+    "lean/HodgeSignedConeSurfaceArithmetic.lean": "4ca347d13fae5ce4c3efc20b91d550ab08a20beb",
+    "witnesses/cone-completion.json": "8188801a8db40171eb8c1aa766a6cf58730f22c8"
+  },
+  "finite_checks": {
+    "dense_entries": 216,
+    "sparse_nonzeros": 161,
+    "zeros": 55,
+    "axis_bucket_fibres": 108,
+    "diagonal_bucket_fibres": 36,
+    "total_fibres": 144,
+    "fibre_length": 6,
+    "arbitrary_diagonal_shift_reindexed": true
+  },
+  "modules": {
+    "HodgeSignedConeSurfaceNorms.lean": {
+      "source": "lean/HodgeSignedConeSurfaceNorms.lean",
+      "git_blob_sha1": "28cac1e1cb2edb7ed187bb8b622a4e2f5da4fe44",
+      "source_sha256": "beda673694e259c9f847e5fe28461c7b98c1ae78b48f157b1fdc68f3d75803d6",
+      "olean_sha256": "9743c2c194c64c7a5d280de1822c3a5b61f35cdbf9cd3b8573be7693f0a0838b",
+      "log_sha256": "cf9fed0369c11550f35ab96e4acb4e3162b9df69f1ecf5c5748825bca8fcdab4",
+      "receipt_sha256": "143e9a06d4bc1f2ae232175c3fc9bde47a94e29d716506e12a6dc06c8dcdbd98",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSignedConeSurfaceArithmetic": {
+          "source_sha256": "89c9007c4019bc3cad365c730abb360da5b1e4171e8516a6521f03a5b9796d9f",
+          "olean_sha256": "948ae0cb656c769fb72487b6913625087056c0a7138e8dccfccca86d4fc441e8"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 22.733,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 25,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SignedConeSurfaceNorms.sparse_count": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.sparse_exact": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.key0_pair": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.key1_pair": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_x_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_y_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_z_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_diag_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_addresses_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_x_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_y_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_z_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.bucket_diag_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.all_buckets_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.sum_drop_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.sum_filter_int": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.sparse_bucket_eq_dense": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.fiber_norm": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.surface_norm0": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.surface_norm1": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.surface_norm2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.rotation_perm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.plus_minus_common": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.perm_sum_map": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceNorms.surface_diagonal_norm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.SignedConeSurfaceNorms.sparse_count' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceNorms.sparse_exact' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceNorms.key0_pair' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.key1_pair' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_x_exact' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_y_exact' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_z_exact' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_diag_exact' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_addresses_exact' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_x_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_y_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_z_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.bucket_diag_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.all_buckets_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.sum_drop_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.sum_filter_int' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceNorms.sparse_bucket_eq_dense' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.fiber_norm' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.surface_norm0' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.surface_norm1' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.surface_norm2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.rotation_perm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.plus_minus_common' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceNorms.perm_sum_map' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceNorms.surface_diagonal_norm' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  }
+}
