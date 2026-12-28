@@ -1,0 +1,9 @@
+[Unit]
+Description=WST Hodge research qualification every 15 minutes
+[Timer]
+OnCalendar=*:0/15
+AccuracySec=1s
+Persistent=true
+Unit=xavi-wst-hodge-research-15m.service
+[Install]
+WantedBy=timers.target

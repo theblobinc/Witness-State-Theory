@@ -1,0 +1,12 @@
+[Unit]
+Description=WST Hodge dedicated source-bound research qualification worker
+[Service]
+Type=oneshot
+WorkingDirectory=%h/.local/share/xavi/hodge-research-15m
+ExecStart=/usr/bin/python3 %h/.local/share/xavi/hodge-research-15m/worker.py
+TimeoutStartSec=700
+Nice=10
+UMask=0077
+NoNewPrivileges=true
+CPUQuota=150%
+MemoryMax=6G

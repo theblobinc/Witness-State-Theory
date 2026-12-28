@@ -1,0 +1,46 @@
+{
+  "schema": "wst-hodge-research-job/v1",
+  "id": "010-five-action-v1",
+  "source_scope": "five-axis encoded DFT covariance, explicit draft; no geometric conclusion",
+  "sources": [
+    {
+      "name": "HodgeTameLocalDFT.lean",
+      "sha256": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44"
+    },
+    {
+      "name": "HodgeTameTensorDFT.lean",
+      "sha256": "089f54c2e3ec6939b1b63f162516b633da3b08943c821fd4a19a0c0a34ea855a"
+    },
+    {
+      "name": "HodgeTameTraceDual.lean",
+      "sha256": "a8918e64a26b41e6542c0db2e1a6ef473763203cc2a87aa07c35a1b007a70d26"
+    },
+    {
+      "name": "HodgeTameFiveAction.lean",
+      "sha256": "a719f7f808775cc6c8247f4f3b84fbf1f7411045b8e64cf89d8ffc50bfe3b7f5"
+    }
+  ],
+  "audit_names": [
+    "HodgeTameFiveAction.scalar4",
+    "HodgeTameFiveAction.mul4_comm",
+    "HodgeTameFiveAction.mul4_zero",
+    "HodgeTameFiveAction.zero_mul4",
+    "HodgeTameFiveAction.mul4_one",
+    "HodgeTameFiveAction.one_mul4",
+    "HodgeTameFiveAction.scalar4_right",
+    "HodgeTameFiveAction.five_translation4",
+    "HodgeTameFiveAction.five_character_product4",
+    "HodgeTameFiveAction.five_character4",
+    "HodgeTameFiveAction.scalar3",
+    "HodgeTameFiveAction.mul3_comm",
+    "HodgeTameFiveAction.mul3_zero",
+    "HodgeTameFiveAction.zero_mul3",
+    "HodgeTameFiveAction.mul3_one",
+    "HodgeTameFiveAction.one_mul3",
+    "HodgeTameFiveAction.scalar3_right",
+    "HodgeTameFiveAction.five_translation3",
+    "HodgeTameFiveAction.five_character_product3",
+    "HodgeTameFiveAction.five_character3",
+    "HodgeTameFiveAction.mul3_assoc"
+  ]
+}
