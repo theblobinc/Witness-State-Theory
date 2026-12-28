@@ -1,0 +1,76 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportHomologyLocalPair",
+  "source_path": "lean/HodgeSupportHomologyLocalPair.lean",
+  "source_commit": "b25c57021f25cc60755d30c8648ad233aa1d74f1",
+  "source_blob": "bdf3ac6981826a659fffce46f202405b10c3f3a1",
+  "source_sha256": "8ded0d46e5f24de369466704c2d6470f632d7c502c2987b66de1e2c77d633217",
+  "kernel_exit_code": 0,
+  "olean_sha256": "0472ec81cdd7eb82c0a27710b989c4124b6c0e413519eb429fadda50123d141a",
+  "compile_log_sha256": "09191299029778ec921852b1a73b9e87a9f6e25a131eade840d50849d34977e0",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportHomologyComparison": "ca214df2f198cc91dd34ab206bcbc217c21143de12b67ee763c858ee15bae914"
+  },
+  "audits": {
+    "WST.Hodge.SupportHomologyLocalPair.pairZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.pairU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.pairV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.proj_joint_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.restrictU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.restrictV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.actual_difference_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.local_glue_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.local_glue_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyLocalPair.local_glue_unique_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 10,
+    "axiom_free": 0,
+    "standard_only": 10,
+    "unexpected": 0
+  },
+  "scope": "Literal pairs of actual local positive-degree relative homology classes. Nested quotient restriction maps are identified with product projections and actual relative intersection difference. If two classes agree on intersection, a union class exists; if next-degree intersection homology vanishes, unique existence. Applies to closed compact supports via open complements; does not establish geometric vanishing or actual fundamental class."
+}
