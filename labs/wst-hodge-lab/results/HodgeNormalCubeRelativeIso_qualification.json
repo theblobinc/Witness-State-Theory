@@ -1,0 +1,25 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeNormalCubeRelativeIso.lean",
+  "source_commit": "006a0eb2e746a7457df8634f7e0cb6185e4aaf41",
+  "source_git_blob_sha1": "b20f523e83f489f48b078fb885a103733619915f",
+  "source_sha256": "d556edf5f5ab97271c1d583d9ee6d8170732b4a942f69be623b587ac81afd437",
+  "olean_sha256": "71aef4e8ff2714398ecd91cb3ed23291cb3d32f9b5f28b7ea9a4c4c728d5fac6",
+  "lean_version": "4.35.0",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "cube_clip_val",
+    "clipHomotopy_continuous",
+    "clipHomotopy_support",
+    "strict_pair_retract",
+    "actualClipChainHomotopy",
+    "normalCubeRelativeIso"
+  ],
+  "scope": "Actual positive scalar puncture-preserving deformation of open complex normal ball to embedded genuine closed real four-cube; strict pair retract, actual relative chain homotopy by general prism and relative homology iso in all degrees. Rank-one composition not yet performed; no Thom/Chern claim."
+}
