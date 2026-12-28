@@ -1,0 +1,111 @@
+{
+  "schema": "wst-hodge-lean-linear-signed-word-arithmetic-qualification/v1",
+  "scope": "Pointwise typed ordinary-plane arithmetic chart-to-raw-profile equality with local orientation, edge inversion and sign convention; actual topological intersection/Pham/Betti correspondence, canonical geometric signed periods, source-to-projection and projected rank not qualified.",
+  "input_git_blobs": {
+    "src/plane_signed_pham.py": "0e07a279e3a6aa2befcc092d42141736bb4c1967",
+    "lean/HodgeLinearReferencePlaneArithmetic.lean": "2fb2896f3a03b7a0b0d71212f45a1046b5ba63df",
+    "lean/HodgePhamOrientationWords.lean": "85f65c4ef7ebc72ed23f203bb4f08ec109da9b8e"
+  },
+  "ordinary_source_rows": 1003,
+  "independent_canonical_vs_raw_chart_parity_checks": 1003,
+  "raw_sign_histogram": {
+    "positive": 539,
+    "negative": 464
+  },
+  "local_difference_cube": {
+    "positive": 4,
+    "negative": 4,
+    "zero": 208,
+    "scope": "Independent three local phase differences; does not prove geometric label fibre counts."
+  },
+  "modules": {
+    "HodgeLinearSignedWordArithmetic.lean": {
+      "source": "lean/HodgeLinearSignedWordArithmetic.lean",
+      "git_blob_sha1": "e8bbbc6f02c169bf1c2c68da05c1fcca2f1d045e",
+      "source_sha256": "c6440ad5442be35940c378e606295cf1d69fa39d75fb7f5d3b54115fbb0fef1a",
+      "olean_sha256": "60731a47d88ae40ff6f475c0bc7ea99fc9e58c1a330d32858ddcaa465dbd65ef",
+      "log_sha256": "84a77ffad5612f78b98f425689c4ea1fca2d2480c8eb4203d073eb3bbb42a3b3",
+      "receipt_sha256": "b6e6b3f94cd402113384744ddc503588aec54951f18127d3c2cebc2cb25cc02c",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeLinearReferencePlaneArithmetic": {
+          "source_sha256": "a4530daed987183c28d51798270ef82b61be4acca5cb90e66b4d79b88e14cb5c",
+          "olean_sha256": "d58ee953a74ed9598954385666f8d6f90a1ca7b001b713e99c5b514bfc8619ac"
+        },
+        "HodgeReferencePlaneArithmetic": {
+          "source_sha256": "d206c32937f1da3a231eb02558171c57000a847de273d887c724cbb434f5a49a",
+          "olean_sha256": "8df40c4aebe9bb8ffe186abbba060a7bc1c819f685f4f309a6b004c6f28619f6"
+        },
+        "HodgeTameSourceDescriptorRegistry": {
+          "source_sha256": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+          "olean_sha256": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8"
+        },
+        "HodgeTameManifestSelectors": {
+          "source_sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean_sha256": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        },
+        "HodgePhamOrientationWords": {
+          "source_sha256": "9dc88939276d2162179efc6ee52db77c3efba0f12ef01b69f857a6e5af9120b6",
+          "olean_sha256": "592fb2bb33c010fd6140f8620a5b7105eb0ed6d6ada8abfbb191cff0588778cb"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 31.01,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 11,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.LinearSignedWordArithmetic.side_neg": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.side_local": [],
+          "WST.Hodge.LinearSignedWordArithmetic.chartFactor_eq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.reverseEdge_factor": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.orientation_all": [
+            "propext"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.orientation_at": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.chart_factor_product": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.chartProfile_eq_raw": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.rawSeedAt": [],
+          "WST.Hodge.LinearSignedWordArithmetic.typed_profile_eq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LinearSignedWordArithmetic.differenceCube_counts": []
+        }
+      },
+      "output": "'WST.Hodge.LinearSignedWordArithmetic.side_neg' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LinearSignedWordArithmetic.side_local' does not depend on any axioms\n'WST.Hodge.LinearSignedWordArithmetic.chartFactor_eq' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LinearSignedWordArithmetic.reverseEdge_factor' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LinearSignedWordArithmetic.orientation_all' depends on axioms: [propext]\n'WST.Hodge.LinearSignedWordArithmetic.orientation_at' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LinearSignedWordArithmetic.chart_factor_product' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LinearSignedWordArithmetic.chartProfile_eq_raw' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LinearSignedWordArithmetic.rawSeedAt' does not depend on any axioms\n'WST.Hodge.LinearSignedWordArithmetic.typed_profile_eq' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LinearSignedWordArithmetic.differenceCube_counts' does not depend on any axioms"
+    }
+  }
+}
