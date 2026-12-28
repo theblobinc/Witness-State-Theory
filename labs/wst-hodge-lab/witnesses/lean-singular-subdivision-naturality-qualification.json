@@ -1,0 +1,146 @@
+{
+  "schema": "wst-hodge-singular-subdivision-naturality-qualification/v1",
+  "scope": "Actual integer singular subdivision chain endomorphism and adjacent chain homotopy components natural under arbitrary universe-zero continuous map; postcomposition on actual singular representative, actual generator image, naturality on entire ambient chain groups and actual chain maps; actual C(A) inclusion-image preservation by S and T, generic sup preservation, and actual three-way C(A)+C(U)+C(V) denominator preserved. No relative quotient S/T homotopy (separate unqualified draft), metric mesh, small-chain comparison or excision qualified.",
+  "modules": {
+    "HodgeSingularSubdivisionNaturality.lean": {
+      "source": "lean/drafts/HodgeSingularSubdivisionNaturality.lean",
+      "source_commit": "f0220b8bd1fa8ce5ef6aecb77b2a78e32d6d216b",
+      "git_blob_sha1": "9226df28fb46e43ad427bb451088ba569ce350cc",
+      "source_sha256": "707c2f09efbf6c1605900235cabb0e125f54c53551d6234e4ea37b1b92b062ab",
+      "olean_sha256": "2a9d0239111e807ba409258887e123724a28c5c4d00c2e8cd6fe009c9a2882fb",
+      "terminal_receipt_sha256": "171bca70a9f6e07b4324ac46d678502fedf93dd0049c60c3b74341d25fbccc77",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0 (pinned binary hash)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeAffineSimplex.lean": {
+          "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1",
+          "qualification_commit": "a41ba5217f9f189b27ec2f79d9f5886fe4ad46cb"
+        },
+        "HodgeAffineSingularBoundary.lean": {
+          "olean_sha256": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18",
+          "qualification_commit": "2b2983565b6180de1603132b91c4ed5e569f3887"
+        },
+        "HodgeAffineSubdivision.lean": {
+          "olean_sha256": "64f0c4f96d42b1d66becd02f3b74663b492f67c25146ef016b9fcaea1d3995a8",
+          "qualification_commit": "243eb93f43a68135101e0f948f709e6a5d1f8685"
+        },
+        "HodgeAffineSubdivisionChainMap.lean": {
+          "olean_sha256": "6508e5db33715ae3d51d2eae090e411ee291c8f1b5674626ade46cc480e6b38f",
+          "qualification_commit": "3d4dd530ad9c77c225bd62d80949ca70bffb8428"
+        },
+        "HodgeSingularSubdivisionMap.lean": {
+          "olean_sha256": "a09c8d2ee3babbb90cb7fcbd3efe0f3d62d633442b2f69a4efc83a713e4cdba7",
+          "qualification_commit": "91eb5b2684f62f71639ad7d7a6d38ef0049e0cc7"
+        },
+        "HodgeAffineSubdivisionHomotopy.lean": {
+          "olean_sha256": "d39500a6a94ae6f6c57734b55e560a62637838d0ad841e47d72d1441cc1994eb",
+          "qualification_commit": "b820d938adbde9b32565129c95f64aa134d79ec7"
+        },
+        "HodgeSingularSubdivisionHomotopy.lean": {
+          "source_sha256": "b459052bf397d18e1c5311f08b59ca771ccb289600a75c28b1b729a9d3eeb14b",
+          "olean_sha256": "27b26d02f1387eee4e2af23020fd2cfd1a8a01b974aaa8df06bd2929bb026e64",
+          "qualification_commit": "3372b0ba87de3cbfb701053ca6163b241a4641dd"
+        },
+        "HodgeRelativeSingularCohomology.lean": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd",
+          "qualification_commit": "17e43bf1c5881cc0f0cac5bb74fbaf45f9df4de7"
+        }
+      },
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "stderr": "",
+      "axiom_audit_method": "All fifteen explicit print axioms commands during isolated successful compilation of the independent ambient naturality and image-preservation fragment; exact terminal receipt read back and source, olean, terminal receipt independently rehashed.",
+      "declarations": {
+        "WST.Hodge.SingularSubdivisionNaturality.postSingular_rep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.gen_induced": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.realizeSingular_postcomp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.subdivision_postcomp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.affineHomotopy_postcomp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.globalGenerator_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.homotopyGenerator_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.subdivisionAt_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.singularSubdivision_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.homotopyAt_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.image_subdivision_preserved": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.image_homotopy_preserved": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.preserved_sup": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.small_denominator_subdivision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionNaturality.small_denominator_homotopy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "modules": 1,
+    "declarations": 15,
+    "axiom_free": 0,
+    "standard_only": 15,
+    "native_decide_trust": 0,
+    "sorryAx": 0,
+    "other_nonstandard": 0
+  },
+  "qualification_history": "Initial and corrected larger source including relative quotient homotopy had rc1 on quotient carrier aliases at implicit rewrite transparency. No partial audit counted. This independent ambient naturality/support fragment was extracted and compiled separately with rc0. Relative quotient descent pending separate proof; no claim made from failed full source.",
+  "mathematical_boundary": "S/T preserve actual images of C(A), C(U), C(V), and their sum via naturality of inclusion, exactly denominator (imageSub A ⊔ imageSub U) ⊔ imageSub V. This is the prerequisite for quotient descent but does not yet construct the descended homotopy or prove acyclicity. Next: relative quotient equations with explicitly typed ambient linear maps, metric mesh, compact Lebesgue witness, and small-chain quasi-isomorphism."
+}
