@@ -38,6 +38,7 @@ The following source-only lab snapshots are included; full execution data remain
 - [wst-collatz-lab](labs/wst-collatz-lab/)
 - [wst-duo-projection-lab](labs/wst-duo-projection-lab/)
 - [wst-hodge-lab](labs/wst-hodge-lab/) — known rational Fermat sextic replication; explicit conditional integral-spanning candidates and ongoing Lean geometric formalization. See the [current status and proof boundaries](labs/wst-hodge-lab/README.md), [linear-plane vertical slice](labs/wst-hodge-lab/docs/LINEAR_PLANE_VERTICAL_SLICE.md), and [classical premise map](labs/wst-hodge-lab/docs/CLASSICAL_PREMISE_MAP.md).
+- [wst-lefttosolve-lab](labs/wst-lefttosolve-lab/) — read-only external problem discovery, WST topic matching, local reservations and reviewed proof handoffs; external checker and submission not yet qualified.
 - [wst-memory-stack](labs/wst-memory-stack/)
 - [wst-prize-lab](labs/wst-prize-lab/)
 - [wst-quantum-information](labs/wst-quantum-information/)
