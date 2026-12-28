@@ -1,0 +1,326 @@
+{
+  "blocks": [
+    {
+      "block": "a",
+      "count": 3,
+      "gcd": 114,
+      "pattern": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight": 228
+    },
+    {
+      "block": "b",
+      "count": 7,
+      "gcd": 114,
+      "pattern": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "weight": 114
+    },
+    {
+      "block": "f",
+      "count": 2,
+      "gcd": 114,
+      "pattern": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight": 342
+    },
+    {
+      "block": "g",
+      "count": 10,
+      "gcd": 114,
+      "pattern": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "weight": 114
+    },
+    {
+      "block": "h",
+      "count": 17,
+      "gcd": 114,
+      "pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "weight": 114
+    },
+    {
+      "block": "r",
+      "count": 19,
+      "gcd": 6,
+      "pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "weight": 102
+    },
+    {
+      "block": "q",
+      "count": 24,
+      "gcd": 57,
+      "pattern": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "weight": 57
+    },
+    {
+      "block": "l",
+      "count": 1,
+      "gcd": 1,
+      "pattern": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "weight": 1
+    },
+    {
+      "block": "m",
+      "count": 1,
+      "gcd": 1,
+      "pattern": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "weight": 43
+    },
+    {
+      "block": "n",
+      "count": 1,
+      "gcd": 2,
+      "pattern": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "weight": 70
+    }
+  ],
+  "canonical_threshold": 5928,
+  "canonical_upper_bound": -4,
+  "character": [
+    1,
+    25,
+    43,
+    57,
+    102
+  ],
+  "connected": true,
+  "degree": 114,
+  "evaluation_point": -1,
+  "evaluations_mod_prime": [
+    361515,
+    756767,
+    962219
+  ],
+  "f1_scalar": "38333403199/1826550",
+  "f2_scalar": 3,
+  "f3_scalar": 5,
+  "gcd_reward": 5932,
+  "good_reduction_prime": 1000003,
+  "kummer_generator_multiplier": "(1-x)*(1-y)*(w-1)^2",
+  "multidegrees": [
+    11,
+    17,
+    24
+  ],
+  "normalized_cyclic_pullback_genus": 1766,
+  "polynomial_roots": {
+    "a": [
+      1,
+      2,
+      3
+    ],
+    "b": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "f": [
+      13,
+      14
+    ],
+    "l": [
+      41
+    ],
+    "m": [
+      43
+    ],
+    "n": [
+      0
+    ],
+    "r": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "quotient_chart_order": [
+    1,
+    43,
+    25,
+    102,
+    57
+  ],
+  "quotient_kummer_sign": -1,
+  "quotient_monomial_exponents": [
+    1,
+    25,
+    69,
+    -44,
+    -69,
+    -171
+  ],
+  "scalar_jacobian_determinant_mod_prime": 372753,
+  "scalar_jacobian_diagonal_mod_prime": [
+    434329,
+    585590,
+    592445
+  ],
+  "schema": "wst-fermat-114-B-covering-family/v1",
+  "scope": "Exact polynomial and exponent checks; geometric covering-family dominance and log canonical formula documented separately. Pullbacks are higher-genus covering curves, not rational curves.",
+  "special_points": 85,
+  "total_degree": 52,
+  "triples_zero_pole_one": [
+    [
+      1,
+      43,
+      70
+    ],
+    [
+      25,
+      44,
+      45
+    ],
+    [
+      69,
+      102,
+      57
+    ]
+  ]
+}
