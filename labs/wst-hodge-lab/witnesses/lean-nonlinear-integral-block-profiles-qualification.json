@@ -1,0 +1,76 @@
+{
+  "schema": "wst-hodge-lean-nonlinear-integral-block-profiles-qualification/v1",
+  "scope": "Exact upstream integer arithmetic for supplied closed nonlinear A,D,L,W block Jacobian formulas: expansion in truncated exponent quotient, weighted coefficient calculation in stated sparse mu,k basis, and exact signed integer profiles. Does not establish actual geometric determinant/Pham/residue comparison, field DFT, projected rank or Hodge conjecture.",
+  "input_git_blobs": {
+    "src/nonlinear_block_period_independent.mjs": "fc99045ce181a382742e130c469c680a06af5ed5"
+  },
+  "finite_checks": {
+    "closed_block_formulas": 4,
+    "admissible_monomials_per_block": 19,
+    "weighted_distinct_terms": 19,
+    "integer_profiles_and_lengths": {
+      "A": 216,
+      "D": 216,
+      "L": 216,
+      "W": 216
+    },
+    "total_signed_entries": 864,
+    "support_counts": {
+      "A": 72,
+      "D": 48,
+      "L": 72,
+      "W": 96
+    },
+    "exact_profile_reparse": true
+  },
+  "modules": {
+    "HodgeNonlinearIntegralBlockProfiles.lean": {
+      "source": "lean/HodgeNonlinearIntegralBlockProfiles.lean",
+      "git_blob_sha1": "2357ddb0c06026867d2ee564c80d74d949f9d426",
+      "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+      "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450",
+      "log_sha256": "e4eea543a833865b2e5a764490ef1d7d615729d962899741eccc84925f543a7d",
+      "receipt_sha256": "2069b6033e9634dd2ba1b06b362f53f9ce2497601bab56fc535f8efe824d6d57",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "imports": [
+        "Init"
+      ],
+      "hodge_dependency_artifacts": {},
+      "mathlib_dependency_oleans": {},
+      "seconds": 10.748,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 20,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NonlinearIntegralBlockProfiles.mu_relation": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.mu_period": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.k_relation": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.closed_a_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.closed_d_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.closed_l_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.closed_w_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.block_term_counts": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.all_powers_valid": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.weighted_a_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.weighted_d_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.weighted_l_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.weighted_w_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.odd_rotation_closed": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.profile_a_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.profile_d_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.profile_l_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.profile_w_exact": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.all_integer_signs": [],
+          "WST.Hodge.NonlinearIntegralBlockProfiles.profile_support_counts": []
+        }
+      },
+      "output": "'WST.Hodge.NonlinearIntegralBlockProfiles.mu_relation' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.mu_period' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.k_relation' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.closed_a_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.closed_d_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.closed_l_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.closed_w_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.block_term_counts' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.all_powers_valid' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.weighted_a_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.weighted_d_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.weighted_l_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.weighted_w_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.odd_rotation_closed' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.profile_a_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.profile_d_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.profile_l_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.profile_w_exact' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.all_integer_signs' does not depend on any axioms\n'WST.Hodge.NonlinearIntegralBlockProfiles.profile_support_counts' does not depend on any axioms"
+    }
+  }
+}
