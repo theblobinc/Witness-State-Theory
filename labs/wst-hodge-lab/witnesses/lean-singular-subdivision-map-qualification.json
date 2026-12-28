@@ -1,0 +1,126 @@
+{
+  "schema": "wst-hodge-singular-subdivision-map-qualification/v1",
+  "scope": "Barycentric subdivision as a genuine endomorphism of the actual integer-coefficient singular chain complex of arbitrary topological space X. Canonical simplex affine map is identity; canonical face affine map is actual face embedding; affine substitution preserves centers, each recursive piece and their actual continuous singular realization; actual generator boundary commutes with subdivision; coproduct linear extension via Sigma.desc; chain-complex morphism via ChainComplex.ofHom, degree zero identity. No homotopy to identity, mesh reduction, small chain comparison, excision, or geometric triangulation qualified.",
+  "modules": {
+    "HodgeSingularSubdivisionMap.lean": {
+      "source": "lean/drafts/HodgeSingularSubdivisionMap.lean",
+      "source_commit": "02934722c4082253e29223f8ead03585cd719da5",
+      "git_blob_sha1": "4031ccdfa80a123333933d3e9ad20b2db0fe98b6",
+      "source_sha256": "49de17b64083f74bb3c1a354a5d49ab229b1c3c678d2eee38918f7d3b1688f4b",
+      "olean_sha256": "a09c8d2ee3babbb90cb7fcbd3efe0f3d62d633442b2f69a4efc83a713e4cdba7",
+      "terminal_receipt_sha256": "1b55449c2c6d9dce8bbb255fdc374706d907ec3c7982b7099b57f3c6ef634ec4",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0 (pinned binary hash)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeAffineSimplex.lean": {
+          "source_sha256": "c321a763f7493a88718479b9758c3e0315b70aa501e27c2e0da684bd755c27f6",
+          "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1",
+          "qualification_commit": "a41ba5217f9f189b27ec2f79d9f5886fe4ad46cb"
+        },
+        "HodgeAffineSingularBoundary.lean": {
+          "source_sha256": "e43e116cd26fba5fcd5577e324389bb3e775036d560758f3250ef169caa9b85e",
+          "olean_sha256": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18",
+          "qualification_commit": "2b2983565b6180de1603132b91c4ed5e569f3887"
+        },
+        "HodgeAffineSubdivision.lean": {
+          "source_sha256": "c1f25080f7d696eaf764b2af0c9368d80b88af33a1df98c3e4ed49485f408d99",
+          "olean_sha256": "64f0c4f96d42b1d66becd02f3b74663b492f67c25146ef016b9fcaea1d3995a8",
+          "qualification_commit": "243eb93f43a68135101e0f948f709e6a5d1f8685"
+        },
+        "HodgeAffineSubdivisionChainMap.lean": {
+          "source_sha256": "512a0500df7dc5b21c6927973bf35def321e15df4932b1851a04dbc63133d3d3",
+          "olean_sha256": "6508e5db33715ae3d51d2eae090e411ee291c8f1b5674626ade46cc480e6b38f",
+          "qualification_commit": "3d4dd530ad9c77c225bd62d80949ca70bffb8428"
+        }
+      },
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "stderr": "",
+      "axiom_audit_method": "All fourteen explicit print axioms commands during one bounded successful isolated compilation; exact terminal receipt read back and source, olean, terminal receipt independently rehashed.",
+      "declarations": {
+        "WST.Hodge.SingularSubdivisionMap.canonical_affine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.canonical_face_affine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.affine_comp_value": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.affine_comp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.center_substitution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.piece_substitution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.subdivision_substitution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.representative_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.globalGenerator_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.globalGenerator_boundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.gen_subdivisionAt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.subdivisionAt_comm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.subdivisionAt_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionMap.singularSubdivision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "modules": 1,
+    "declarations": 14,
+    "axiom_free": 0,
+    "standard_only": 14,
+    "native_decide_trust": 0,
+    "sorryAx": 0,
+    "other_nonstandard": 0
+  },
+  "mathematical_boundary": "The qualified morphism singularSubdivision X : chains X ⟶ chains X exists for arbitrary X; no non-linear chart or geometric hypothesis is required. To use it in excision one still needs actual chain homotopy to identity with image support, metric mesh decay/Lebesgue number and finite small-chain witness, and then relative comparison. The current result alone does not establish subdivision acts as identity on homology."
+}
