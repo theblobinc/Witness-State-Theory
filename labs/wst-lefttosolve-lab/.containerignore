@@ -5,3 +5,6 @@
 !infra/prepare.sh
 !infra/entrypoint.py
 !infra/Containerfile
+!infra/Containerfile.cached
+!public-source/
+!public-source/**
