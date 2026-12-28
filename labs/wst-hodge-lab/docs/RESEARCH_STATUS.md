@@ -17,7 +17,7 @@
 | Kernel-verified signed entries | 700,800 |
 | Projected tame rank blocks (separate namespace) | 4 / 154 |
 | Direct projected field-input proofs (not rank blocks) | 17 |
-| Additional separately qualified modules awaiting inventory reconciliation | 8 modules / 80 declarations (17 axiom-free, 63 standard-only) |
+| Additional separately qualified modules awaiting inventory reconciliation | 9 modules / 94 declarations (29 axiom-free, 65 standard-only) |
 
 See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired shard receipt](../witnesses/p2-namespaced-paired-8-11.json), [Lean qualification](LEAN_QUALIFICATION.md) and [input binding](EXACT_MINOR_INPUT_BINDING.md). The distinct and combined rank metrics overlap; they must **not** be added. Historical RankData native_decide is separately disclosed and excluded from the recent audit inventory.
 
@@ -154,7 +154,7 @@ Production-4 user systemd timer `xavi-wst-hodge-research-15m.timer` installed; i
 
 ## Separately qualified modular-to-geometric endpoint adapters
 
-The reconciled inventory above remains 55 modules / 366 declarations. The following eight additional source-bound terminal receipts have been independently verified and published; 17 of the 80 new declarations are axiom-free and 63 use only standard Lean axioms. They are separate from the reconciled inventory until its next audited regeneration, and add no projected-rank blocks or geometric comparison claims.
+The reconciled inventory above remains 55 modules / 366 declarations. The following nine additional source-bound terminal receipts have been independently verified and published; 29 of the 94 new declarations are axiom-free and 65 use only standard Lean axioms. They are separate from the reconciled inventory until its next audited regeneration, and add no projected-rank blocks or geometric comparison claims.
 
 | Module | Audited declarations | Result |
 |---|---:|---|
@@ -166,5 +166,6 @@ The reconciled inventory above remains 55 modules / 366 declarations. The follow
 | [TameManifestSelectors](https://github.com/theblobinc/Witness-State-Theory/commit/c68f6157190a75ea0d34c6025f69e71969712300) | 18 | All 154 records checked in kernel, typed row and wild-column indices, within-block uniqueness, pivot equivalences and exact 1,752 index cardinalities at both primes; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/b312c2813bc088f1d27bac5d1c03b0a60ff22e49) |
 | [TameSourceDescriptorRegistry](https://github.com/theblobinc/Witness-State-Theory/commit/bd3e187016a15e040649d9e867496abb04e31c15) | 21 | Exact 2,293-row registry, typed permutations and phase indices, all 45 signed cone orbit words, typed selected nonambient row descriptors; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/03e230d363b48b6b8155e1b7900cf86ca5e4e6bd) |
 | [TameSourceQueryIndex](https://github.com/theblobinc/Witness-State-Theory/commit/de7bf86a940869de5b80813e0762c88866ba8bc5) | 26 | Exact full-grid CRT bijections and typed signed-input address/list-getter theorems (7,776 labels at each prime); [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/646c87b9a0f796648047a3c9796c69c16f6d0d52) |
+| [ReferencePlaneArithmetic](https://github.com/theblobinc/Witness-State-Theory/commit/6af19f28a621ffdf3d629938aea5d3ed88e24b1b) | 14 | Checks 47 Hilbert-numerator patterns, 1,244 nonlinear seed reference-plane values and 1,710 summand contributions to 45 signed cone rows, conditional on reported leading monomial ideals and classical intersection formulas; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/28d29248e5d967f235dd800ef7983a961087682d) |
 
 Actual geometric rows and cycle-class map, integral Pham and singular cohomology identification, actual character action and the concrete rank certificates remain required. The conditional modular-to-Chow composition does not settle the unconditional sextic theorem or general Hodge conjecture.
