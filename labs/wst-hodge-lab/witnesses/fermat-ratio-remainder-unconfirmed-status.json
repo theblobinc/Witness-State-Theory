@@ -1,0 +1,18 @@
+{
+  "module": "HodgeFermatRatioRemainder",
+  "source_path": "lean/drafts/HodgeFermatRatioRemainder.lean",
+  "source_commit": "1398c95180ced3a648aaab04b1a10ebb4b2f1f66",
+  "source_blob": "0599c2a922f2c59d0a9a0882a8ec86aa17a42bf3",
+  "source_sha256": null,
+  "olean_sha256": null,
+  "rc": null,
+  "qualification": "UNQUALIFIED_TERMINAL_UNCONFIRMED",
+  "dependency": {
+    "module": "HodgeFermatRootRemainder",
+    "source_sha256": "3d41c925a7410bda8cfd98f9b9f46b92cc084a97d2160478062fc0048b7eb5e2",
+    "olean_sha256": "d15787ef9347ba875f23bc6e26de1248028287c4d4b859141f1658eb1792afe5",
+    "rc": 0
+  },
+  "status": "Bounded isolated compile request timed out at MCP connector; follow-up scoped receipt/process query also connection timed out. Execution/terminal status not established, no duplicate dispatch. Published source readback exact; source-bound compiler receipt not available.",
+  "scope": "Draft actual graph coordinate residual/linearity and normalized ratio first-order limit. Not qualified: no proven ratio limit, actual chart transition equivalence, smooth structure, orientation or fundamental class claimed. Do not count any declarations until exact successful isolated receipt and standard-only audits are obtained."
+}
