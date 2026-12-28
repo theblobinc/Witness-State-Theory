@@ -1,0 +1,108 @@
+{
+  "module": "HodgeFermatLocalRootCore",
+  "source_path": "lean/drafts/HodgeFermatLocalRootCore.lean",
+  "source_commit": "ce4593aef4877ca1cdee05590136b53c083f34f4",
+  "source_sha256": "5e99df2c2f24970855614eff31f92787fa7bfb066843d390923aa57858742b27",
+  "olean_sha256": "745b223fddf1a53c213cda96ac84fc1b01c78ddf0d1e2988dac3b2daa4fcd687",
+  "rc": 0,
+  "source_hash_verified_against_main": true,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependency": {
+    "module": "HodgeFermatCoordinateChart",
+    "source_sha256": "87d5c93acd371abb34449f831d8cdc403980a10f4acfff35921dc530251e29d8",
+    "olean_sha256": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "rc": 0
+  },
+  "audits": [
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.exists_other_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.root6_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.root6_continuousAt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.fermatForm_insert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.g_drop",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.parameterOpen_isOpen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.localRoot_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.drop_graphPoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.factor6_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.graph_root_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatLocalRootCore.local_graph_cover",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Independently compiled reduced module; pending fleet inventory reconciliation. Actual normalized slice second nonzero coordinate, principal root6 continuity and sixth-power identity, parameter equation/open domain, actual insertion and factor uniqueness/graph-match cover. Excludes graph openness, graph homeomorphism, smoothness, orientation and fundamental class. Failed full draft remains separately unqualified."
+}
