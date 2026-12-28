@@ -1,0 +1,140 @@
+{
+  "schema": "wst-hodge-lean-nonlinear-weighted-norms-qualification/v1",
+  "scope": "Symbolic upstream integer nonlinear block coordinate norm cancellation and common one-step shift anti-period from the exact 19 previously qualified weighted characters; no dense source table replay or field DFT. Actual singular/Pham relation realization, geometric residue correspondence and projected-rank proof separate.",
+  "input_git_blobs": {
+    "lean/HodgeNonlinearFamilyProfiles.lean": "201eff4cd6d317affada2166e776efa49b6135df",
+    "lean/HodgeNonlinearIntegralBlockProfiles.lean": "2357ddb0c06026867d2ee564c80d74d949f9d426"
+  },
+  "verified_local_axis_count": 3,
+  "weighted_characters": 19,
+  "unit_frequency_offset_cases_each": 30,
+  "common_single_shift_law": true,
+  "modules": {
+    "HodgeNonlinearWeightedNorms.lean": {
+      "source": "lean/HodgeNonlinearWeightedNorms.lean",
+      "git_blob_sha1": "5d2694459e329200020c4663522feefd8261ff85",
+      "source_sha256": "f76224098503ac22efc048e895bec7f1b66a2feabc1dce1e5077e660ffaf8755",
+      "olean_sha256": "2ebe782be6d0f8f365426e41a39ba830ed5009c0243dd1907496203f3b8c4ba2",
+      "log_sha256": "e4b8c9e3c8f4ab14466d207d0a9190201d5b92867f41c9e2bf3e67638aaca9df",
+      "receipt_sha256": "c301cb9a5c25e26dd6dbc4838d81a36bcc0817754cae9f1f97486c10f75bc3de",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeNonlinearFamilyProfiles": {
+          "source_sha256": "30a2d041f6e4a06ef38d300b78146af7a10438ce355d473e3ca03eea8fbf81a2",
+          "olean_sha256": "41fa7c6c388dcfcc222c7653ede8a30a0b74f6bf267466080388453a958e6b55"
+        },
+        "HodgeNonlinearIntegralBlockProfiles": {
+          "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+          "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 6.537,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 26,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NonlinearWeightedNorms.sum_map_add_int": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.sum_map_mul_int": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.sum_terms_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.sum_map_neg_of": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.fold_snd": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.index_decode0": [],
+          "WST.Hodge.NonlinearWeightedNorms.index_decode1": [],
+          "WST.Hodge.NonlinearWeightedNorms.index_decode2": [],
+          "WST.Hodge.NonlinearWeightedNorms.weighted_eq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.unitA_norm": [],
+          "WST.Hodge.NonlinearWeightedNorms.unitB_norm": [],
+          "WST.Hodge.NonlinearWeightedNorms.rotate_snd_linear": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.local_axis_norm": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.valid_term_power": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.mod_offset": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.term_norm0": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.term_norm1": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.term_norm2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.block_norm0": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.block_norm1": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.block_norm2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.phase_laws": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.rotA_shift": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.rotB_shift": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.rotate_shift_snd": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearWeightedNorms.block_shift_step": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.NonlinearWeightedNorms.sum_map_add_int' depends on axioms: [propext]\n'WST.Hodge.NonlinearWeightedNorms.sum_map_mul_int' depends on axioms: [propext]\n'WST.Hodge.NonlinearWeightedNorms.sum_terms_zero' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.sum_map_neg_of' depends on axioms: [propext]\n'WST.Hodge.NonlinearWeightedNorms.fold_snd' depends on axioms: [propext]\n'WST.Hodge.NonlinearWeightedNorms.index_decode0' does not depend on any axioms\n'WST.Hodge.NonlinearWeightedNorms.index_decode1' does not depend on any axioms\n'WST.Hodge.NonlinearWeightedNorms.index_decode2' does not depend on any axioms\n'WST.Hodge.NonlinearWeightedNorms.weighted_eq' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.unitA_norm' does not depend on any axioms\n'WST.Hodge.NonlinearWeightedNorms.unitB_norm' does not depend on any axioms\n'WST.Hodge.NonlinearWeightedNorms.rotate_snd_linear' depends on axioms: [propext]\n'WST.Hodge.NonlinearWeightedNorms.local_axis_norm' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.valid_term_power' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.mod_offset' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.term_norm0' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.term_norm1' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.term_norm2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.block_norm0' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.block_norm1' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.block_norm2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.phase_laws' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.rotA_shift' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.rotB_shift' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.rotate_shift_snd' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearWeightedNorms.block_shift_step' depends on axioms: [propext, Quot.sound]"
+    }
+  }
+}
