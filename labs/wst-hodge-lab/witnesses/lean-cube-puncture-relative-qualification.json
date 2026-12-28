@@ -1,0 +1,110 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "scope": "Actual positive-dimensional cube, genuine cubical boundary and open collar (0<ε<1/2), actual punctured cube complement of center. Actual relative complexes on punctured subspace modulo pulled boundary/collar contract through qualified signed general prism and literal zero endpoint. Actual canonical chain maps full cube boundary and collar pairs to puncture pair are homotopy equivalences; all-degree integral homology/cohomology isos. No rank-one assertion.",
+  "modules": {
+    "HodgeCubePunctureRelative": {
+      "source": "labs/wst-hodge-lab/lean/HodgeCubePunctureRelative.lean",
+      "git_blob_sha1": "ffd7ba9b620c6c7f5038f904760df4620b8ad194",
+      "source_sha256": "6045a880572e21d51b0c2ead35a55aad86f73c9655ce9e806ca9339ad1466b91",
+      "olean_sha256": "779f4e8fcc1c3541c0a9763c9e689888b83560f82db37ad71640e6b31483f347",
+      "log_sha256": "52596e38b5f46b9defa110d947579640415ea42293ab5a0f059b36eb3192f9c8",
+      "receipt_sha256": "d700631c1b10534627fb34b0f014aedb3ad6d927bc8581f7c5ef0fe0cfaf58a7",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeCubePuncturePairSupport": {
+          "source_sha256": "8a69ba9e8a47c5d6f070d201f2eab76eb89aa2d1070b83a2c75a97f8a30ade22",
+          "olean_sha256": "cfcfdb2be1ef76378d8f5d172b55b6f96447e2be6cc7d248afa8ade1d714bf1d"
+        },
+        "HodgeGeneralPrismRelative": {
+          "olean_sha256": "6a8835325f834f1f7f9647e150e385d9432b0bf1337d8720c4fbab15aae515ca"
+        },
+        "HodgeCubeRadialHomotopy": {
+          "source_sha256": "127b8304de6511d7c3dc2f2bee67851695f0e683a948ad1b0a7338ae3a40e75e",
+          "olean_sha256": "afffde94d9a93a8d0d715cf626ccc1bb06b4432c4bffb721917c1de1b3ee3254"
+        },
+        "HodgeNestedRelativeComparison": {
+          "source_sha256": "9767980f68968d185d1553a8a17d0753050d10d79807557a3492531441b02171",
+          "olean_sha256": "2379d4d4c1bd596b5bd607610d15477f671b5e699f6cdff97eca3e81c4e28521"
+        },
+        "HodgeSmallRelativeIntegralCochains": {
+          "source_sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da",
+          "olean_sha256": "e3ffaba770bdbff90cdfe75502e8371c2bc65c463d6921985aed768b3f771f49"
+        }
+      },
+      "seconds": 5.247111701988615,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 12,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.CubePunctureRelative.boundaryContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.collarContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.boundaryPunctureEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.collarPunctureEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.boundaryPuncture_hom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.collarPuncture_hom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.boundaryPunctureHomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.collarPunctureHomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.boundaryPunctureCochainEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.collarPunctureCochainEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.boundaryPunctureCohomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePunctureRelative.collarPunctureCohomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
