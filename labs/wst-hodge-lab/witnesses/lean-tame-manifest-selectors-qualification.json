@@ -1,0 +1,119 @@
+{
+  "schema": "wst-hodge-tame-manifest-selectors-qualification/v1",
+  "scope": "One qualified shared module, 18 audited declarations (4 axiom-free, 14 standard-only). The kernel checks 154 concrete literal manifest records: block ordinal, lengths, expansion stride and dimension, source row bounds with ambient excluded, wild column bounds, uniqueness scoped within each block, and pivot permutation bounds and uniqueness. Typed Fin row/wild selectors and injectivity, pivot equivalence, field-slot splitting and both Option(Sigma) concrete index-cardinality theorems give 1752. Repeated source row choices across different blocks are valid and preserved. Exact extraction independently matches all 154 literal records to the two pinned public input manifests. No projected entry, source geometry, rank or actual family linear independence is asserted. Source/log/actual olean and six cached direct Mathlib dependencies independently rehashed; no cache downloads.",
+  "input_manifest_git_blobs": {
+    "witnesses/tame-block-rank.json": "a8f28264103c6be795b600a8d6dd3a9d5a6d1898",
+    "witnesses/tame-block-lean-manifest.json": "9e16580a19ed76f26c524fdf7a1679e32c0f0e2c"
+  },
+  "independent_manifest_extraction_check": {
+    "records_matched": 154,
+    "p2": {
+      "blocks": 122,
+      "selected_row_occurrences": 876,
+      "cross_block_repeat_occurrences": 544,
+      "ground_dimension_sum": 1751,
+      "corrected_family_cardinality": 1752
+    },
+    "p3": {
+      "blocks": 32,
+      "selected_row_occurrences": 1751,
+      "cross_block_repeat_occurrences": 888,
+      "ground_dimension_sum": 1751,
+      "corrected_family_cardinality": 1752
+    },
+    "within_block_discrepancies": 0
+  },
+  "modules": {
+    "HodgeTameManifestSelectors.lean": {
+      "source": "HodgeTameManifestSelectors.lean",
+      "git_blob_sha1": "2ebdc7db2f915595675ae3bfb1dc4854724e2420",
+      "source_sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+      "olean_sha256": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e",
+      "log_sha256": "8d059dcb0d068f3a09ca79df6d4a51b27929d7f1494721a3b59100f3fe3f0fb0",
+      "receipt_sha256": "7e63d14deecb844f071fef44a16bae3ab823bfa25c7fe34dcc5d72b94dd53fc8",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "mathlib_dependency_oleans": {
+        "Mathlib/Data/List/Nodup.olean": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Mathlib/Data/Fintype/Sigma.olean": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Mathlib/Data/Fintype/BigOperators.olean": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Mathlib/Data/Fintype/Option.olean": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Mathlib/Data/Fintype/Card.olean": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 150.705,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 18,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TameManifestSelectors.checkedLookup_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.rowSelector_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.wildSelector_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.rowSelector_avoids_ambient": [
+            "propext"
+          ],
+          "WST.Hodge.TameManifestSelectors.pivotSelector_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.pivotEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.fieldSlot": [
+            "propext"
+          ],
+          "WST.Hodge.TameManifestSelectors.validAt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.published2_len": [],
+          "WST.Hodge.TameManifestSelectors.published3_len": [],
+          "WST.Hodge.TameManifestSelectors.published2_valid": [
+            "propext"
+          ],
+          "WST.Hodge.TameManifestSelectors.published3_valid": [
+            "propext"
+          ],
+          "WST.Hodge.TameManifestSelectors.block2_ordinal": [],
+          "WST.Hodge.TameManifestSelectors.block3_ordinal": [],
+          "WST.Hodge.TameManifestSelectors.block2_valid": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.block3_valid": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.cardGroundIndex2": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameManifestSelectors.cardGroundIndex3": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.TameManifestSelectors.checkedLookup_injective' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameManifestSelectors.rowSelector_injective' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameManifestSelectors.wildSelector_injective' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameManifestSelectors.rowSelector_avoids_ambient' depends on axioms: [propext]\n'WST.Hodge.TameManifestSelectors.pivotSelector_injective' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameManifestSelectors.pivotEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameManifestSelectors.fieldSlot' depends on axioms: [propext]\n'WST.Hodge.TameManifestSelectors.validAt' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameManifestSelectors.published2_len' does not depend on any axioms\n'WST.Hodge.TameManifestSelectors.published3_len' does not depend on any axioms\n'WST.Hodge.TameManifestSelectors.published2_valid' depends on axioms: [propext]\n'WST.Hodge.TameManifestSelectors.published3_valid' depends on axioms: [propext]\n'WST.Hodge.TameManifestSelectors.block2_ordinal' does not depend on any axioms\n'WST.Hodge.TameManifestSelectors.block3_ordinal' does not depend on any axioms\n'WST.Hodge.TameManifestSelectors.block2_valid' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameManifestSelectors.block3_valid' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameManifestSelectors.cardGroundIndex2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TameManifestSelectors.cardGroundIndex3' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
