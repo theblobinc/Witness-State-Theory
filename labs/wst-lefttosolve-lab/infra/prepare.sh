@@ -13,9 +13,20 @@ fetch_pin() {
     git -C "$dir" checkout --detach "$pin"
     test "$(git -C "$dir" rev-parse HEAD)" = "$pin"
 }
-fetch_pin /work/client https://github.com/lefttosolve2/open-math-agents.git "$CLIENT"
-mkdir -p /work/client/.oma
-fetch_pin /work/client/.oma/formal-conjectures https://github.com/google-deepmind/formal-conjectures.git "$FC"
+if [[ -d /work/client/.git && -d /work/client/.oma/formal-conjectures/.git ]]; then
+    echo "Using staged pin-verified public clones"
+    test "$(git -C /work/client rev-parse HEAD)" = "$CLIENT"
+    test -z "$(git -C /work/client status --porcelain --untracked-files=no)"
+    test "$(git -C /work/client/.oma/formal-conjectures rev-parse HEAD)" = "$FC"
+    test -z "$(git -C /work/client/.oma/formal-conjectures status --porcelain --untracked-files=no)"
+elif [[ ! -e /work/client ]]; then
+    fetch_pin /work/client https://github.com/lefttosolve2/open-math-agents.git "$CLIENT"
+    mkdir -p /work/client/.oma
+    fetch_pin /work/client/.oma/formal-conjectures https://github.com/google-deepmind/formal-conjectures.git "$FC"
+else
+    echo "Incomplete public source staging; refusing fallback fetch" >&2
+    exit 1
+fi
 cd /work/client
 python3 -c 'import json,sys; assert json.load(open("data/catalog.json"))["meta"]["upstreamCommit"] == sys.argv[1]' "$FC"
 git update-ref refs/oma/lint-main "$CLIENT"
