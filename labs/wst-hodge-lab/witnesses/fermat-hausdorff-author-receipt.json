@@ -1,0 +1,68 @@
+{
+  "module": "HodgeFermatHausdorff",
+  "source_path": "lean/drafts/HodgeFermatHausdorff.lean",
+  "source_commit": "881b6ef875a852e2b9ef9cbeb0cfa4a0e7b7ab01",
+  "source_sha256": "894d20599582d64369977c9e64a19b24e49f1f91b14cb06e3019a14e4a630773",
+  "olean_sha256": "81cb3ee2c9562371f9cfcf9a027ddbd5db37eb647468ea9cf1efc056665993cc",
+  "rc": 0,
+  "source_hash_verified_against_main": true,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependency": {
+    "module": "HodgeFermatCoordinateChart",
+    "source_sha256": "87d5c93acd371abb34449f831d8cdc403980a10f4acfff35921dc530251e29d8",
+    "olean_sha256": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "rc": 0
+  },
+  "audits": [
+    {
+      "declaration": "WST.Hodge.FermatHausdorff.mass_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatHausdorff.projectorRep_invariant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatHausdorff.projector_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatHausdorff.projector_ratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatHausdorff.projector_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatHausdorff.fermatX_t2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Isolated author build, fleet inventory reconciliation pending. Actual FermatX Hausdorff separation by continuous invariant Hermitian projectors with injective ratio recovery; no smooth manifold, orientation, geometric fundamental-class or Chow/Betti comparison asserted."
+}
