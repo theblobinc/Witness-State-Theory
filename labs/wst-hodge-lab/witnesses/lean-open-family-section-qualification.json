@@ -1,0 +1,76 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "source": "lean/HodgeOpenFamilySection.lean",
+  "source_commit": "f7588ef858a797e0760725b59fccdf1bd8780bf9",
+  "source_blob": "df1b78dcddc3282646ab7b29f4518db65ae84532",
+  "source_sha256": "e5bbd251872a1c7ed2bdc637948911d92ac42b481b715d7d2ac63a9f730c6086",
+  "olean_sha256": "1d7dfe2a69a0de2b187c00153c9f73938b9f4e29cfa960375d73384806436af3",
+  "terminal_rc": 0,
+  "log_sha256": "7623d34214b85edd3ebbc9357ca1d87344731806c576ea32ad491c5a5afc80e8",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependency_oleans": {
+    "HodgeAffineSimplex": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1",
+    "HodgeAffineSingularBoundary": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18",
+    "HodgeAffineSubdivision": "64f0c4f96d42b1d66becd02f3b74663b492f67c25146ef016b9fcaea1d3995a8",
+    "HodgeAffineSubdivisionChainMap": "6508e5db33715ae3d51d2eae090e411ee291c8f1b5674626ade46cc480e6b38f",
+    "HodgeSingularSubdivisionMap": "a09c8d2ee3babbb90cb7fcbd3efe0f3d62d633442b2f69a4efc83a713e4cdba7",
+    "HodgeAffineSubdivisionHomotopy": "d39500a6a94ae6f6c57734b55e560a62637838d0ad841e47d72d1441cc1994eb",
+    "HodgeSingularSubdivisionHomotopy": "27b26d02f1387eee4e2af23020fd2cfd1a8a01b974aaa8df06bd2929bb026e64",
+    "HodgeRelativeSingularCohomology": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd",
+    "HodgeSingularSubdivisionNaturality": "2a9d0239111e807ba409258887e123724a28c5c4d00c2e8cd6fe009c9a2882fb",
+    "HodgeAffineSubdivisionMesh": "64c6200fe8bbbcdb69a888c463d4fc03194008c7c6ce4255533bca132bc569bb",
+    "HodgeSingularSubdivisionPowers": "e48c1c52c1a01b8aabb2f3a04781966a1dc966e75a0f12a80dfe800d9ce22b80",
+    "HodgeSingularSubdivisionLebesgue": "fabc7b9dc6b4a512a99ad3d339bf6dd434b1460375e18895d908f659d50bcdf4",
+    "HodgeOpenFamilySubdivision": "b094b80da4d04a9233a81ec252477bf41f3446ac75c11bc953b7e193a82f39fd",
+    "HodgeOpenFamilyQuotient": "e134db0185f60ed3d059f560b77afb33760db90604f4fc3bacb16d4a22ba3d2d",
+    "HodgeRelativePairDegreewiseExact": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03",
+    "HodgeOpenFamilyKernel": "6374bf7ba1d04394ddfd401b7e8ece31b97cef7ac2e9eba8f7a851d6296a0b87"
+  },
+  "axioms": {
+    "WST.Hodge.OpenFamilySection.complement_kills": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenFamilySection.complement_inclusion_ker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenFamilySection.pairSection_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenFamilySection.inc_projection_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenFamilySection.complement_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenFamilySection.pairSection_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenFamilySection.familyRight_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.OpenFamilySection.familyRightSection_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual degreewise right section of family-to-full pair projection using actual singular inclusion retraction. Section is graded, no assertion it commutes with the differential; contractible kernel deformation remains separate.",
+  "readback": "exact source equality; independently read terminal receipt"
+}
