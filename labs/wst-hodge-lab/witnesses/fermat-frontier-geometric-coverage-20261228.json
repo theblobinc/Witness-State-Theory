@@ -1,0 +1,123 @@
+{
+  "arithmetic_receipts": [
+    "fermat-frontier-geometric-rescues-20261228.json",
+    "fermat-114-fine-interior-20261228.json"
+  ],
+  "frontier_sha256": "bf7ff6106638bd21f0349e9c8be1420e4b3012c871fddf82c7cf3aea8feec15f",
+  "records": [
+    {
+      "degree": 70,
+      "kernel_verified_geometry": false,
+      "representative": [
+        1,
+        20,
+        24,
+        42,
+        61,
+        62
+      ],
+      "route": "toric quotient",
+      "status": "paper_level_realization_argument"
+    },
+    {
+      "degree": 110,
+      "kernel_verified_geometry": false,
+      "representative": [
+        1,
+        24,
+        62,
+        71,
+        81,
+        91
+      ],
+      "route": "surface exchange",
+      "status": "paper_level_realization_argument"
+    },
+    {
+      "degree": 110,
+      "kernel_verified_geometry": false,
+      "representative": [
+        1,
+        31,
+        55,
+        71,
+        81,
+        91
+      ],
+      "route": "permutation quotient",
+      "status": "paper_level_realization_argument"
+    },
+    {
+      "degree": 114,
+      "kernel_verified_geometry": false,
+      "representative": [
+        1,
+        7,
+        78,
+        79,
+        86,
+        91
+      ],
+      "route": "Fine-interior coniveau transfer",
+      "status": "paper_level_realization_argument"
+    },
+    {
+      "degree": 114,
+      "kernel_verified_geometry": false,
+      "representative": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ],
+      "route": "Fine-interior coniveau transfer",
+      "status": "paper_level_realization_argument"
+    },
+    {
+      "degree": 114,
+      "kernel_verified_geometry": false,
+      "representative": [
+        1,
+        13,
+        43,
+        80,
+        102,
+        103
+      ],
+      "route": "Fine-interior coniveau transfer",
+      "status": "paper_level_realization_argument"
+    },
+    {
+      "degree": 140,
+      "kernel_verified_geometry": false,
+      "representative": [
+        2,
+        40,
+        48,
+        84,
+        122,
+        124
+      ],
+      "route": "power-map pullback",
+      "status": "paper_level_realization_argument"
+    },
+    {
+      "degree": 168,
+      "kernel_verified_geometry": false,
+      "representative": [
+        1,
+        25,
+        79,
+        121,
+        127,
+        151
+      ],
+      "route": "Aoki and surfaces join/cancel",
+      "status": "paper_level_realization_argument"
+    }
+  ],
+  "schema": "wst-fermat-frontier-geometric-coverage/v1",
+  "scope": "All eight prior frontier records have paper-level arguments; census completeness, independent review, formal geometry and general Hodge conjecture not asserted."
+}
