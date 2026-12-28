@@ -41,7 +41,8 @@ def back (p q : ℕ) : SimplexCategory.mk q ⟶ SimplexCategory.mk (p+q) :=
   interval q (p+q) p (by omega)
 
 theorem front_val (p q : ℕ) (i : Fin (p+1)) :
-    ((front p q).toOrderHom i).val = i.val := rfl
+    ((front p q).toOrderHom i).val = i.val := by
+  simp [front, interval, SimplexCategory.mkHom]
 
 theorem back_val (p q : ℕ) (i : Fin (q+1)) :
     ((back p q).toOrderHom i).val = p+i.val := rfl
