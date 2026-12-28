@@ -1,0 +1,107 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeSupportHomologyCategorical",
+  "source": "lean/HodgeSupportHomologyCategorical.lean",
+  "source_commit": "564ab462e1dd255a34ebf1e7ebb5751841c0a7ed",
+  "source_blob": "f9bc280a1da36a16d30e64c4fab123ef92ab92ee",
+  "source_sha256": "76f181b24ba1b0e40870ddd0b196c929ea1273429b7ba19c3f6925196a7884de",
+  "olean_sha256": "89a4123659e2a33f22d0de10301026392a081d359c8b0ebac9904e0285d60a5d",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 9,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 9,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.liftCycle_i",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.liftCycle_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.liftCycle_intoZ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.quotientMap_mk",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.quotientMap_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.quotientMap_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.explicitHomologyEquiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.explicitHomologyEquiv_natural",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportHomologyCategorical.explicitHomology_zero_of_isZero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeSupportHomologyGluing",
+      "source_sha256": "2b391ba86644514ed904806886ec62f02a5d02bf2385a565907d955686315d93",
+      "olean_sha256": "e13ade7b10780ea22d48dfe02332e4136308899555a506c6baa290c03d505221"
+    },
+    {
+      "module": "HodgeProjectiveHomologySplitting",
+      "source_sha256": "dc54b9a9313255f2aab4cfeb5f1e01c8db70b2d38e94862684614f68384d1f4f",
+      "olean_sha256": "638a9738e952bb2fff8cc7a6caa1c442f9e2b9736821d182b8a3d2d8140109d7"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 155,
+  "scope": "For arbitrary integral nonnegative chain complexes, the precise positive-degree explicit cycle/boundary quotient used in supported homology gluing equals Mathlib categorical homology via a natural linear equivalence, with literal cycle representative beta. The comparison transports induced chain-map quotient maps and categorical IsZero into elementwise vanishing of the explicit quotient for gluing uniqueness. No geometric compact-support vanishing or fundamental class asserted."
+}
