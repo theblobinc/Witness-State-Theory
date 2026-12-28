@@ -1,0 +1,54 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatCenteredChartNaturality",
+  "source": "lean/HodgeFermatCenteredChartNaturality.lean",
+  "source_commit": "b0c789fb4b219cc6699a9e85b99097c39029041b",
+  "source_blob": "b6122a141a0f479df9c7732eb7ee444504a13241",
+  "source_sha256": "f631ec7f0015f5dce6738a77b42435f205be232b40e06647e0c76443687bd4d5",
+  "olean_sha256": "b466493b2509c5a94e50560250e4d70db7773eae77d45f60895953e41e48fbac",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 3,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 3,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatCenteredChartNaturality.centerIso_hom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatCenteredChartNaturality.chartCoordinatePair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatCenteredChartNaturality.centeredChartIso_natural",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatPointChartHomology",
+      "source_sha256": "920b6eb68ac96515ffb705dc67225cee3459e97548743ea83067aefd363d617f",
+      "olean_sha256": "e3f6a104ab26bf2381bf5a3f6b8be3b0757ac57f29cbd69fce4175d8c85cc131"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 66,
+  "scope": "The actual centered global Fermat chart point isomorphism is constructed from genuine chart point excision and translation of the chart center to zero. Its homology map, precomposed with the actual inclusion of its chart neighborhood into FermatX, equals precisely the induced map of the literal centered coordinate map on that chart. Does not yet compare distinct chart choices, claim rank, or assert global orientation."
+}
