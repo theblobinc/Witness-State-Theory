@@ -1,0 +1,93 @@
+{
+  "schema": "wst-hodge-lean-actual-small-quotient-contraction-qualification/v1",
+  "qualified": true,
+  "scope": "Actual integral singular quotient chain complex C(X)/(C(A)+C(U)+C(V)), arbitrary universe-zero TopCat and subsets. The already qualified actual complement basis provides all-degree module projectivity. Transfer to canonical integer action by uniqueness of Z-module structure, transfer actual differential exactness to canonical carriers, and instantiate the qualified projective exact contraction. Under explicitly assumed actual bottom differential surjectivity and actual range(next differential)=ker(current differential) at every degree, constructs actual Mathlib Homotopy (identity quotientComplex) 0, categorical homology identity zero and IsZero in every degree, and actual dual additive-functional contraction identities at bottom and positive degrees. No assumption of projectivity remains beyond the qualified actual module. No actual exactness, subdivision/mesh, open-cover excision, geometric cycle or integral comparison conclusion is established.",
+  "modules": {
+    "HodgeActualSmallQuotientContraction.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeActualSmallQuotientContraction.lean",
+      "git_blob_sha1": "f1cab23537e5212271337df5cbaa630849086dd1",
+      "source_commit": "7100ecd1195df99c72b96f583a26d04c28136dff",
+      "source_sha256": "4cf0836834caa36683bce630709ed75123d86bfdafc9916058e06e6bc022ecef",
+      "olean_sha256": "09d53ed0600a64b0ecf8a23f3151a27457ab9bd62c3f1ab03841975a295849ee",
+      "log_sha256": "50d40c6af83286acc08fa9f312bf68bff201efd8ae63cee50e6b349b2ace3b34",
+      "receipt_sha256": "1b95c011d22b1727bedb2186ef3a0850caed6eb84409d52ce85fdae05ae5804f",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeSmallQuotientFreeCore": {
+          "source_sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8",
+          "olean_sha256": "9a09e34d8cecb30a6b6bf6deaf59d359783ce627e4e0a296dbd6f2315584b369"
+        },
+        "HodgeProjectiveExactContraction": {
+          "source_sha256": "5117eb38eabc166d801ea49767d3963b4266240bc5918549fc899efe1b3ebbb4",
+          "olean_sha256": "836db423649b1e0c68f298a7d2d2143ffc633ea935897ed70737f897d6d6d0db"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib.Algebra.Homology.Homotopy": "54b14c33023456d9a6a381beb90c21049e104dbdcca6e0f2c0c3273b4b258a21"
+      },
+      "seconds": 4.756,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 9,
+        "actual_count": 9,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.ActualSmallQuotientContraction.canonical_bottom_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.canonical_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.contractionAt_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.contractionAt_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.quotientContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.quotientHomology_id_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.quotientHomology_isZero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.quotientDual_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualSmallQuotientContraction.quotientDual_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.ActualSmallQuotientContraction.canonical_bottom_surjective' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.canonical_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.contractionAt_bottom' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.contractionAt_positive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.quotientContraction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.quotientHomology_id_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.quotientHomology_isZero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.quotientDual_bottom' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.ActualSmallQuotientContraction.quotientDual_positive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+      }
+    }
+  }
+}
