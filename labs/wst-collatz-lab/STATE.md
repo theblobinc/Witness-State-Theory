@@ -1689,3 +1689,12 @@ This append-only publication summarizes reported finite mathematical results, om
 - Prefixes 79, 80 and 81 each exclude one start, reducing the previous finite residual 4 to 3, 2 and 1 respectively. The reported finite residual is 1 after prefix 81.
 - Steps 57, 58 and 59 report respectively 20, 18 and 18 qualifying words, all with zero closed-form failures. Maximum non-descending A values are 90, 91 and 93 respectively, but each step reports no descending class at that step within the tested finite range. These probes establish no new threshold; the reported staircase remains through A_48≥77.
 - These finite checks do not establish a general Collatz proof, a universal analytic margin bound, or completed Lean qualification. P1/P2 remain open.
+
+
+## Public research summary of runs 791–793 (2026-12-27)
+
+This append-only publication summarizes the reported finite mathematical results, omitting operational records; the source ledger is unchanged.
+
+- Prefixes 82, 83 and 84 each report zero exclusions. The finite residual remains 1 after prefix 84; no shrinkage or complete clearance is claimed.
+- Steps 60, 61 and 62 each report 17 qualifying words and zero closed-form failures. The maximum non-descending A values are 94, 96 and 98, respectively; none reports a descending class at that step within the tested range. These finite probes establish no new descending threshold. The reported staircase remains through A_48≥77.
+- These finite results do not establish P1/P2, a general Collatz proof, or completed Lean qualification.
