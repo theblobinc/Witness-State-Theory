@@ -1,0 +1,84 @@
+{
+  "module": "HodgeFermatRootSlope",
+  "source_path": "lean/drafts/HodgeFermatRootSlope.lean",
+  "source_commit": "15f0e05a9843ed9101591ed360320bc6f3a1d454",
+  "source_sha256": "f5b941ac95ab9c005f7b44cd79ca235fb4106012ec503c58f9ea8cff049f74d7",
+  "olean_sha256": "1b1252937f78bc44c80519c0cf6b86675f3ce72e1ed71402538758e10360dba0",
+  "rc": 0,
+  "source_hash_verified_against_main": true,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependencies": [
+    {
+      "module": "HodgeFermatLocalGraph",
+      "source_sha256": "a55d8844ff03dc4bac824455e797130c6b087e26433359dccfc771b28efc34af",
+      "olean_sha256": "e4bc2017bfbefb08119e2704203b56ab8f318bcf89429ab963be79215870172f",
+      "rc": 0
+    },
+    {
+      "module": "HodgeFermatLocalRootCore",
+      "source_sha256": "5e99df2c2f24970855614eff31f92787fa7bfb066843d390923aa57858742b27",
+      "olean_sha256": "745b223fddf1a53c213cda96ac84fc1b01c78ddf0d1e2988dac3b2daa4fcd687",
+      "rc": 0
+    }
+  ],
+  "audits": [
+    {
+      "declaration": "WST.Hodge.FermatRootSlope.slope_factor_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatRootSlope.sixthRoot_slope_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatRootSlope.root6_slope_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatRootSlope.scaledDomain_isOpen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatRootSlope.scaledRoot_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatRootSlope.scaledRoot_continuousOn",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatRootSlope.scaledRoot_slope_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Isolated author build, inventory reconciliation pending. Ordinary complex difference quotient in punctured neighborhoods for actual sixth-root branch and scaled root, using exact factor identity/nonzero denominator and continuity. Pinned Complex.LogDeriv and FDeriv/Deriv calculus oleans unavailable, so no Mathlib HasDerivAt/DifferentiableOn, actual chart transition, manifold structure, orientation or fundamental-class theorem asserted."
+}
