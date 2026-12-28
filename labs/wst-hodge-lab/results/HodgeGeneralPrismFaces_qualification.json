@@ -1,0 +1,60 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeGeneralPrismFaces.lean",
+  "source_commit": "ebfe3f1daf4c678b984f5ace9d4897b1bb70a1e5",
+  "source_git_blob_sha1": "b494029bac267b3d6d1cd4f44d7440637f6da984",
+  "source_sha256": "8247a04b5c0e0152503d217e2d2ea53dad591aef2abe68344813cf74d41bc1c3",
+  "olean_sha256": "5f0bb474153115ca348b945a6da4a5e69720e8a8f5b40a80382a370bbce2989e",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeGeneralPrismAffine": "3f6ad5716b3a260ccfe265e74d351ce98040555fc2f9925356acc18d2936c427"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.GeneralPrismFaces.affine_single_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismFaces.affine_single_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismFaces.singularRep_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismFaces.prism_top_face": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismFaces.prism_bottom_face": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismFaces.prism_diagonal_face": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismFaces.prism_bottom_side_face": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismFaces.prism_top_side_face": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Arbitrary-degree actual singular simplex prism face laws under arbitrary continuous homotopy: endpoint simplices are actual singular functor maps, diagonal faces literally agree, bottom/top side faces are actual prism simplices of the corresponding actual singular face. Affine simplex interpolation identity and map composition are proved.",
+  "not_claimed": "No signed actual chain operator, relative quotient descent, homotopy invariance, local generator, Thom/Chern class or Hodge theorem."
+}
