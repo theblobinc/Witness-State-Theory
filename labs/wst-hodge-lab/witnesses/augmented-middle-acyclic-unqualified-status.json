@@ -1,0 +1,38 @@
+{
+  "status": "UNQUALIFIED_TERMINAL_WALL_TIMEOUT",
+  "scope": "Direct actual categorical zero-homology converse and actual augmented product middle acyclicity draft. No qualified declarations from these attempts; existing actual ModuleCatConnecting and AugmentedSmallCover are separately qualified. No source error asserted: each bounded Lean attempt reached wall-time cap without diagnostic output or olean.",
+  "attempts": [
+    {
+      "module": "HodgeAugmentedMiddleAcyclic",
+      "source_path": "lean/drafts/HodgeAugmentedMiddleAcyclic.lean",
+      "source_commit": "cdc36f1444c5d2a345eac529ad87c77fec372001",
+      "source_git_blob": "37cc1c38267f20164a5b680d3362655e1f070d9a",
+      "source_sha256": "b5e69f6f01a1ebf9def26f43405581cc81e0bc93cf3a598955c7f94ec4936b01",
+      "rc": 124,
+      "wall_cap_seconds": 40,
+      "olean_sha256": null
+    },
+    {
+      "module": "HodgeModuleCatAcyclic",
+      "source_sha256": "3fb4c6e263dee977cbdd9ef8c896abb8283aae41af573aca96c8796f0f2ee67d",
+      "scope": "Additive quotient split attempt, superseded by direct categorical proof draft",
+      "rc": 124,
+      "wall_cap_seconds": 40,
+      "olean_sha256": null
+    },
+    {
+      "module": "HodgeModuleCatAcyclic",
+      "source_path": "lean/drafts/HodgeModuleCatAcyclic.lean",
+      "source_commit": "69d7db4367fd6a0d51b70ecb30bd62d259621fd1",
+      "source_git_blob": "b4d4f314a682c90afa955f8402e13a060a92194a",
+      "source_sha256": "019099c4b0c2760d7b81025b0011c66cd1eaa6a939db1dded941eb62b472f487",
+      "rc": 124,
+      "wall_cap_seconds": 60,
+      "olean_sha256": null
+    }
+  ],
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "next": "First separate cache/import startup from proof elaboration with bounded diagnostic; no duplicate active job. Then direct theorem and tiny product specialization if feasible."
+}
