@@ -1,0 +1,68 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportGoodOpenNeighborhood",
+  "source_path": "lean/HodgeSupportGoodOpenNeighborhood.lean",
+  "source_commit": "6d649a3371c78d7e51a2bda746ff85175cab8b4e",
+  "source_blob": "b97a26c0ff464ca7b2e6fab52c8bac2a08911df0",
+  "source_sha256": "493fc94bb4f9b6cdc05a19d806ef18321dcecbe0a225a2025c149d26b1c32688",
+  "kernel_exit_code": 0,
+  "olean_sha256": "4cd2e2f31c5e6f79c75887706ac7da5e4d1426c7b3aad4b87e6ee444245781eb",
+  "compile_log_sha256": "b3ab379158f1f239cddd894dfed0b665217280da3a69ced052cc8ef9887ad966",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeFiniteSupportGluing": "1a26a2f13c17f5cf7a113a9aee18f6ef2483bd39ac293de4060880959150a136",
+    "HodgeOpenNeighborhoodExcision": "2a78d852d76b7d09c15705ad47785ba136d33da6081a614f907beeaf0933b36f",
+    "HodgeRelativePairMap": "901430a966dea6df271b4deca85187214867c367d9383daf94cf9d604b3f4031"
+  },
+  "audits": {
+    "WST.Hodge.SupportGoodOpenNeighborhood.support_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodOpenNeighborhood.supportEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodOpenNeighborhood.supportEquiv_hom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodOpenNeighborhood.singletonLocal_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodOpenNeighborhood.singletonLocal_iso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodOpenNeighborhood.relativeRestriction_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodOpenNeighborhood.point_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodOpenNeighborhood.good_open_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 8,
+    "axiom_free": 0,
+    "standard_only": 8,
+    "unexpected": 0
+  },
+  "scope": "Actual Good support invariant under restriction to any open neighborhood of a closed support with closed point singletons. Literal neighborhood pair map yields explicit homology equivalence natural under single-point restrictions; above-top vanishing and pointwise joint injectivity transfer both directions."
+}
