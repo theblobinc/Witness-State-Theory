@@ -1,0 +1,34 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatCommonSurfaceCompact.lean",
+  "source_commit": "2435fd8726cf07a6ace1bc87276ca82d3d57b70a",
+  "source_git_blob_sha1": "23bb0d90fe0bf3c470955c06ef19af3313bdc4ff",
+  "source_sha256": "5b4b17f4437909eaac117cad71c633e761790b9774cba2eafde8669625d365ff",
+  "olean_sha256": "9789cfe93847d9fd66fadde897403aa8c2a0cc4bf04289a0117c291b7a378d20",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatCommonSurface": "5dcdb94b2291280c3ab0a1c226a753d2187e8c51bb047043b101728ab4954cf6",
+    "HodgeFermatCompact": "c945bc05b4bf5bd58bf34f00c240933c43915161cb76e5c84919cc3e71f9ce90"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "warnings": [
+    "Style linter suggests let rather than letI in proposition goal; no errors."
+  ],
+  "axioms": {
+    "WST.Hodge.FermatCommonSurfaceCompact.commonZero_isCompact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatCommonSurfaceCompact.commonSurface_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual common coordinate-hyperplane zero set is compact as a closed subset of the qualified compact Fermat point quotient; actual CommonSurface subtype has CompactSpace.",
+  "not_claimed": "No orientation, differentiability, connectedness, fundamental class, Thom/Chern class, cycle-class comparison, or Hodge conjecture result."
+}
