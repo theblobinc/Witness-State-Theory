@@ -1,0 +1,52 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeFiniteCompactConvexSupport",
+  "source_path": "lean/HodgeFiniteCompactConvexSupport.lean",
+  "source_commit": "84198cd90cfbfc087b270f524ac5b55a0138198d",
+  "source_blob": "8848c4754d3ea09fefde559135c5b97112a563e3",
+  "source_sha256": "7b4d227b30196cde4c0dde87f8078f15e150f03e5ad4e082c67738c4d56ba171",
+  "kernel_exit_code": 0,
+  "olean_sha256": "8925c8b82244ff64b66ad870a53462396652fb3edf0d0a08c420216b78429af8",
+  "compile_log_sha256": "bf064ea07b8152c48297f6fc8ee328dba02f40ed0522647acf0cebf11052bd1f",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeFiniteSupportGluing": "1a26a2f13c17f5cf7a113a9aee18f6ef2483bd39ac293de4060880959150a136",
+    "HodgeCompactConvexSupport": "88c891e6063030b7cc05bfd969ebf5035ede893bafb25636711b3fd25b0633ae"
+  },
+  "audits": {
+    "WST.Hodge.FiniteCompactConvexSupport.compactConvexPointChain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteCompactConvexSupport.compactConvexPointEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteCompactConvexSupport.compactConvexPointEquiv_hom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteCompactConvexSupport.compactConvexGood": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FiniteCompactConvexSupport.finiteCompactConvexGood": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 5,
+    "axiom_free": 0,
+    "standard_only": 5,
+    "unexpected": 0
+  },
+  "scope": "Canonical actual compact convex support to point restriction on explicit homology quotients; genuine compact convex single-piece and finite union above-D vanishing and degree-D pointwise injectivity conditional only on point above-degree concentration (actual index D+1). No global orientation assertion."
+}
