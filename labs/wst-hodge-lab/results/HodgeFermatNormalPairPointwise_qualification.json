@@ -1,0 +1,86 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatNormalPairPointwise.lean",
+  "source_commit": "ecd5c4d2a7fa9fdc29c663a60d6fd633a2e29139",
+  "source_git_blob_sha1": "3929de96d31a76bd2a483b3cc0823a7fe040151e",
+  "source_sha256": "e635441f839a926081a45bbfd601c53964abbaf59377217f6476443544d0b231",
+  "olean_sha256": "a7f844ca2db139a9f9e38ffa0a309aedbe3b7e6c78b396941580b9e5b027b80d",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatNormalDeformation": "307d16be98314e785bb4dbebbdeca9de5a0f155cc0af65cbf17527bc32f468ec",
+    "HodgeFermatNormalBox": "0534adddaba33e4caeb75c478b256429c3f2de0be5aaa38fafb51f2cb978cc33"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.FermatNormalPairPointwise.projectNormal_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.includeNormal_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.project_include": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.include_project": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actualProject_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actualInclude_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actual_projection_complement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actual_inclusion_complement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actual_project_include": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actual_include_project": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actual_contract_fixes_inclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actual_contract_endpoint_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalPairPointwise.actual_contract_complement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Explicit continuous maps between actual Fermat normal box and normal ball, both directions preserve marked complement; projection after inclusion is strict identity; inclusion after projection equals endpoint of actual continuous complement-preserving homotopy from identity; inclusion fixed throughout.",
+  "not_claimed": "No packaged PairMap categorical wrapper, induced relative chain or homology map, homotopy invariance theorem, relative homology isomorphism, local generator, Thom/Chern class or Hodge theorem."
+}
