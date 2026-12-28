@@ -1,0 +1,62 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatNormalOverlapClass",
+  "source": "lean/HodgeFermatNormalOverlapClass.lean",
+  "source_commit": "51121000e0c945690dd7636f5a930c18be2cc22d",
+  "source_blob": "a28ffba300f168ac3437d86bf0d1b1fb71470eea",
+  "source_sha256": "843987e8c1bddc505cd9f1ae2bbd722091379c32de390630467c2c0b692b8c2b",
+  "olean_sha256": "ac5b5a63cb7b6b8e8aff48b0dcf4e90643903938ad94786124f66a4c8581905b",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 4,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 4,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatNormalOverlapClass.actualNormalFullClass_overlap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalOverlapClass.actualNormalBallClass_overlap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalOverlapClass.actualNormalBallClass_overlap_unit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalOverlapClass.overlapNormalPair_actual_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatNormalRadius",
+      "source_sha256": "ffe6ce426605cb6447a1d5274ea27300529b6d3dc7365989c73f300d4d505176",
+      "olean_sha256": "a7ae836895f45ccd04be26f789d94d7a66c6ceabaed4a190fdfd7614050b951f"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 143,
+  "scope": "The actual fixed-basepoint ordered normal chart coefficient at a common-zero point is the scalar pair map. Its induced homology map transports the ordered full puncture-pair degree-four class to the same class with any other positive normal ball radius, for the fixed collar parameter. Canonical inverse target ball excision gives precisely the ordered target ball class, evaluating to +1. No identification of the literal scalar image of one ball with another, no global Thom class or local section gluing."
+}
