@@ -3,7 +3,7 @@ import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.LinearAlgebra.Quotient.Basic
 
-/-! DRAFT: relative integral singular chains and positive-degree cohomology for
+/-! Relative integral singular chains and positive-degree cohomology for
 an actual topological pair (T,A), using the subspace inclusion and the image
 of its chain morphism, not an arbitrary supplied boundary or cocycle model.
 
@@ -12,17 +12,17 @@ complement with its subspace topology). This only constructs the relative
 chain/cochain objects. Excision, Thom classes, cap products, duality,
 left injectivity at each chain degree, long exact sequence and the integral
 Chern-class comparison remain separate
-obligations. Draft against Mathlib v4.35.0 source APIs; no kernel receipt. -/
+obligations. Qualification is recorded separately by a source-bound kernel receipt. -/
 
 noncomputable section
 namespace WST.Hodge.RelativeSingularCohomology
 open CategoryTheory AlgebraicTopology
-universe u
+-- Universe-zero covers the actual Fermat projective quotient topology.
 
-noncomputable abbrev singularF : TopCat.{u} ⥤ ChainComplex (ModuleCat.{u} ℤ) ℕ :=
-  (singularChainComplexFunctor (ModuleCat.{u} ℤ)).obj (ModuleCat.of ℤ ℤ)
+noncomputable abbrev singularF : TopCat.{0} ⥤ ChainComplex (ModuleCat.{0} ℤ) ℕ :=
+  (singularChainComplexFunctor (ModuleCat.{0} ℤ)).obj (ModuleCat.of ℤ ℤ)
 
-variable (T : TopCat.{u}) (A : Set T)
+variable (T : TopCat.{0}) (A : Set T)
 
 def inclusion : TopCat.of A ⟶ T :=
   TopCat.ofHom ⟨Subtype.val, continuous_subtype_val⟩
@@ -35,6 +35,11 @@ noncomputable def inclusionChains : subC T A ⟶ absC T :=
 noncomputable abbrev inc (n : ℕ) := (inclusionChains T A).f n
 noncomputable abbrev imageSub (n : ℕ) := LinearMap.range (inc T A n).hom
 noncomputable abbrev relChains (n : ℕ) := (absC T).X n ⧸ imageSub T A n
+
+-- The canonical quotient action, not the generic Z-action reconstructed
+-- from its additive group, must be used throughout the linear-map API.
+local instance relChainsModule (n : ℕ) : Module ℤ (relChains T A n) :=
+  Submodule.Quotient.module (imageSub T A n)
 
 -- Direct proof that the actual subspace chain image is preserved by the
 -- ambient differential, using naturality of the singular chain functor.
@@ -71,7 +76,7 @@ theorem relD_shape (i j : ℕ) (h : ¬ (ComplexShape.down ℕ).Rel i j) :
   rw [relD_mkQ, (absC T).shape i j h]
   simp
 
-noncomputable def relativeComplex : ChainComplex (ModuleCat.{u} ℤ) ℕ where
+noncomputable def relativeComplex : ChainComplex (ModuleCat.{0} ℤ) ℕ where
   X n := ModuleCat.of ℤ (relChains T A n)
   d i j := ModuleCat.ofHom (relD T A i j)
   shape i j h := by
@@ -171,12 +176,15 @@ noncomputable def relativeCochainEquiv (n : ℕ) :
     apply LinearMap.ext
     intro z
     obtain ⟨x,rfl⟩ := (imageSub T A n).mkQ_surjective z
-    rfl
+    unfold ambientToRelative
+    rw [Submodule.liftQ_apply] <;> rfl
   right_inv f := by
     apply Subtype.ext
     apply LinearMap.ext
     intro x
-    rfl
+    change ambientToRelative T A n f ((imageSub T A n).mkQ x) = f.val x
+    unfold ambientToRelative
+    rw [Submodule.liftQ_apply] <;> rfl
 
 -- This comparison also intertwines the differential, not just the carriers.
 theorem relativeToAmbient_delta (n : ℕ) (f : cochains T A n)
