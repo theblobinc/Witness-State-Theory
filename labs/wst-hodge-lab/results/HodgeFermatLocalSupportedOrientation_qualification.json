@@ -1,0 +1,47 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatLocalSupportedOrientation.lean",
+  "source_commit": "632d08aca59c55b7116e95bcf298aa91b75e5a2b",
+  "source_git_blob_sha1": "112f3b85a2946d0bbc5f96ad74ee42a21ac9d0a4",
+  "source_sha256": "5104e05f58dc9e41c2f8ad9456c1ea2d2cfa93ef9a76ecb4790bc50e54b38b68",
+  "olean_sha256": "86bf08930f28df30749bb60226ba7b60ef0eca85472833d506d0685c83bd75c6",
+  "compile_log_sha256": "3a819f28fb84ff36a2befb13bf0c252e18f6cd1e86f984dd2954c9cf60dda79a",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeFermatFiniteCompactChartCover",
+      "source_sha256": "3a1c89932ca567323087968c3a81353296e79c9b140d494c09a59cc8f7904548",
+      "olean_sha256": "4aedf22b4f5892814230f9388702bac62d7523f1eb9c3df41e0c49395902d0aa"
+    },
+    {
+      "module": "HodgeSupportHomologyCategorical",
+      "source_sha256": "76f181b24ba1b0e40870ddd0b196c929ea1273429b7ba19c3f6925196a7884de",
+      "olean_sha256": "89a4123659e2a33f22d0de10301026392a081d359c8b0ebac9904e0285d60a5d"
+    },
+    {
+      "module": "HodgeFiniteOrientationGluing",
+      "olean_sha256": "560af834d5f0f433a4e5e216190c07763713c938841a84bb175ffa014228c0c3"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "restrict_chain",
+    "categorical_restr",
+    "pointOrientation",
+    "pointOrientation_categorical",
+    "patchOrientation_categorical",
+    "pointPair_eq",
+    "patchOrientation_oriented",
+    "localSupportedClass_oriented",
+    "localSupportedClass_exists",
+    "pieceOrientation_oriented"
+  ],
+  "scope": "The actual Fermat chart local fundamental class is transported into the explicit integral supported chain homology quotient used by finite gluing. Its restrictions to every subset of a chart orientation interior, including each compact chart piece, equal the canonical point orientation (fixed collar ε=1/4). Generic categorical restriction naturality is bound to the literal nested relative identity map. No global class gluing asserted."
+}
