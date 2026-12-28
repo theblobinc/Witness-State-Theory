@@ -1,0 +1,165 @@
+{
+  "schema": "wst-hodge-lean-supported-cap-relative-homology-qualification/v1",
+  "scope": "Actual relative H4 source represented by the cycle quotient of actual relative chains and boundaries, actual relative H² kernel/image quotient, and absolute H2 cycle quotient. Actual neighboring relative differential identities (2,5),(1,4) and class representative independence in both coordinates. Categorical homology identification, localized support excision, Thom/Chern class comparison and local duality not asserted.",
+  "finite_checks": {
+    "actual_relative_differentials": true,
+    "relative_cycle_quotient": true,
+    "cochain_and_chain_representative_independence": true,
+    "actual_relative_source_class_pairing": true,
+    "exact_representative_formula": true
+  },
+  "modules": {
+    "HodgeSupportedCapRelativeHomology.lean": {
+      "source": "lean/HodgeSupportedCapRelativeHomology.lean",
+      "git_blob_sha1": "37db658d71e077c4e5f3cff5aa659737103174fe",
+      "source_sha256": "8ca76b02a5b783663e49a3ddaea647d9754ab17eb762523ce5cef261266595bf",
+      "olean_sha256": "643d93d2e4e530580e9e7a918e3b6ecb824ca43ba9f3422a4bdb6319c1e38c01",
+      "log_sha256": "73401555c8d9145d9eec95e6f0c2dd2ed52f00d535d45de8bd1261aa7ea9d4de",
+      "receipt_sha256": "eae70974dfcb69cd556aeb2bf39be952d9f50f6511a7d18c4fdfefe80cabfbb6",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSingularAlexanderWhitney": {
+          "source_sha256": "f600d4bffca9339d62cc2e2ab2e21022436f1573078ae1bde286fa5dba5be5d9",
+          "olean_sha256": "0ba6a22a76e86702b3b5a3702c489fa8e7645932499e4dbd6d8b63086a5d6b63"
+        },
+        "HodgeSingularCapDifferential": {
+          "source_sha256": "12695ff03fc7e0935949bd47c5d3546d22e60a2cce1bbbe7381bacc5ff6b1024",
+          "olean_sha256": "ef5624f25e3857a47f20c09be61a6b3cb4807a718c83643f1f452729ad97a3c6"
+        },
+        "HodgeRelativeSingularCohomology": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd"
+        },
+        "HodgeSupportedSingularCap": {
+          "source_sha256": "713c123758c28730edda804cdd0d489128ac81b17e10bc7396828723eeae17fa",
+          "olean_sha256": "441ff26b17d680b194819cd9aaf700660aefcaa3b655ef2ef61371e3bd1c3dec"
+        },
+        "HodgeSingularCapDifferentialEven": {
+          "source_sha256": "714116d7ff113cbe9eb5624a52dfdf8839158054331f55b5b8a6629b22fdf67f",
+          "olean_sha256": "2174e4b9ff60228b27e607657751a0799c3d297799ce27eff633a2468ad7d044"
+        },
+        "HodgeSingularCapNeighbor": {
+          "source_sha256": "7d367816f6b31e8f2d7f8e5d010ee3aa65b5f97eb7d5ab326039759818506168",
+          "olean_sha256": "9782bffa6c56533151ef56086de227ca7fa52a19590b828c9e1015924970cc07"
+        },
+        "HodgeSingularCapCochainLinearity": {
+          "source_sha256": "2eaebeaad27d1fe408689221b012d24d1f2e2a3243e18b53513b8fb3b313ff97",
+          "olean_sha256": "530f467bfe98a7c4ac172f47ca6169532fb2e8453ce285b083c8c6044d045bc7"
+        },
+        "HodgeSingularCapQuotient": {
+          "source_sha256": "99b0c17ac293558ad5ebdde043d162f7ba96a49029172a52481eada1844a905d",
+          "olean_sha256": "2461760efd195cd79e908f9ea1573c4de69d51fbaf1406c1cd06699833a9e019"
+        },
+        "HodgeSupportedCapCohomology": {
+          "source_sha256": "1de5291670ae2107343bfb8de6c73d36bf4947ba9bc3eaae4fd8255eefcc6ac0",
+          "olean_sha256": "2b3ab4b704dabc154a3eca1405808e233bc8b655e32ea4c78c7ac0ce19585d2c"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "AlgebraicTopology/SingularHomology/Basic": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Algebra/Category/ModuleCat/Abelian": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Algebra/Category/ModuleCat/Colimits": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "AlgebraicTopology/SimplexCategory/Basic": "c9f76594ecabd3027bcbcb31c8c9f11f31c1c501e9097fee1430078fed1d8803",
+        "Tactic/Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Tactic/NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "LinearAlgebra/Quotient/Basic": "0b7ca7d9a0ddceb00f9891bb8a763b379c175a123c506e9237bcb32a12e024ff",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 5.531,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 15,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SupportedCapRelativeHomology.supported_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supported_sub": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supported_diff_2_5": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supported_diff_1_4": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supported_cycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supported_boundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supported_coboundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.relativeCycleSetoid": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supportedCapCycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supportedCapCycle_chain_related": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supportedCapCycle_cochain_related": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supportedByCocycle_mk": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supportedByCocycle_related": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supportedRelativeClassCap": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SupportedCapRelativeHomology.supportedRelativeClassCap_mk": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "15 audited declarations; all standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
