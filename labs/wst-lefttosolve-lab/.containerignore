@@ -8,3 +8,6 @@
 !infra/Containerfile.cached
 !public-source/
 !public-source/**
+!infra/Containerfile.deps
+!infra/Containerfile.from-deps
+!infra/prepare_deps.sh
