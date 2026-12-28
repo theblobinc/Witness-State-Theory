@@ -1,0 +1,40 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatFiniteCompactChartCover.lean",
+  "source_commit": "d69c05e2706807ca401c83e92950639591a8b109",
+  "source_git_blob_sha1": "d77ba29a9063ae139139505267c381d0d67f9346",
+  "source_sha256": "3a1c89932ca567323087968c3a81353296e79c9b140d494c09a59cc8f7904548",
+  "olean_sha256": "4aedf22b4f5892814230f9388702bac62d7523f1eb9c3df41e0c49395902d0aa",
+  "compile_log_sha256": "5bdd34ccf85670c365cb2abbc1d9e86101f46d96fd40b58b78688cda21709ee1",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeFermatCompactHausdorff",
+      "source_sha256": "6d3658d2729e7b493ccca74c701b6b0285b38633c8cdf215884631a2e7a80698",
+      "olean_sha256": "b0da958e3bade2dcabd8e5f1bcf279d3e81b02fbb14fd3ceb6874965583822dd"
+    },
+    {
+      "module": "HodgeFermatChartLocalFundamental",
+      "source_sha256": "72d487345ab78492d906740f7f696550360192701312e8ffe93b732cc7c0e5e0",
+      "olean_sha256": "25294c351983349e9f75363ed5502ee623674683aeae298ef9e19df482f5e8a9"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "patch_nonempty",
+    "center_mem_smallInterior",
+    "smallClosed_compact",
+    "smallClosed_subset_bigInterior",
+    "piece_compact",
+    "piece_subset_big",
+    "finite_compact_chart_cover"
+  ],
+  "scope": "Every compact subset K of the actual Fermat quotient is the exact finite union of compact pieces K∩smallClosed for genuine chart cubes at chosen finitely many points. Every small closed cube has half the large chart radius and is contained in the corresponding larger open orientation interior. The finite cover follows from literal compactness of K and the open smaller interiors. No global homology gluing claimed."
+}
