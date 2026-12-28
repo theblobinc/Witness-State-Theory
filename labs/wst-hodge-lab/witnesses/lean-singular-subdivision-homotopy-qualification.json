@@ -1,0 +1,149 @@
+{
+  "schema": "wst-hodge-singular-subdivision-homotopy-qualification/v1",
+  "scope": "Actual global Mathlib Homotopy (singularSubdivision X) (𝟙 (chains X)) for any TopCat X, with integer coefficients. Ordered affine tuple substitution preserves cone, center, recursive homotopy evaluator T and actual affine homotopy, canonical singular representative and actual face identified, canonical generator homotopy equation, Sigma.desc extension, global positive-degree and zero-degree chain homotopy identities, nonadjacent entries zero. No small-chain support subcomplex theorem, mesh/Lebesgue reduction, excision or geometric triangulation qualified.",
+  "modules": {
+    "HodgeSingularSubdivisionHomotopy.lean": {
+      "source": "lean/drafts/HodgeSingularSubdivisionHomotopy.lean",
+      "source_commit": "34ca4b0b1d332fc9ebd4a1d39185c2160934b5d6",
+      "git_blob_sha1": "11a34dbad0143fe70491cb96cbe1c50f0e4e411e",
+      "source_sha256": "b459052bf397d18e1c5311f08b59ca771ccb289600a75c28b1b729a9d3eeb14b",
+      "olean_sha256": "27b26d02f1387eee4e2af23020fd2cfd1a8a01b974aaa8df06bd2929bb026e64",
+      "terminal_receipt_sha256": "a599c291d4d051e319c10edac0c74108a22cba1bbe5af370944521384c8a1499",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0 (pinned binary hash)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeAffineSimplex.lean": {
+          "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1",
+          "qualification_commit": "a41ba5217f9f189b27ec2f79d9f5886fe4ad46cb"
+        },
+        "HodgeAffineSingularBoundary.lean": {
+          "olean_sha256": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18",
+          "qualification_commit": "2b2983565b6180de1603132b91c4ed5e569f3887"
+        },
+        "HodgeAffineSubdivision.lean": {
+          "olean_sha256": "64f0c4f96d42b1d66becd02f3b74663b492f67c25146ef016b9fcaea1d3995a8",
+          "qualification_commit": "243eb93f43a68135101e0f948f709e6a5d1f8685"
+        },
+        "HodgeAffineSubdivisionChainMap.lean": {
+          "olean_sha256": "6508e5db33715ae3d51d2eae090e411ee291c8f1b5674626ade46cc480e6b38f",
+          "qualification_commit": "3d4dd530ad9c77c225bd62d80949ca70bffb8428"
+        },
+        "HodgeSingularSubdivisionMap.lean": {
+          "olean_sha256": "a09c8d2ee3babbb90cb7fcbd3efe0f3d62d633442b2f69a4efc83a713e4cdba7",
+          "qualification_commit": "91eb5b2684f62f71639ad7d7a6d38ef0049e0cc7"
+        },
+        "HodgeAffineSubdivisionHomotopy.lean": {
+          "source_sha256": "4d21fdc8718418a912d459aa5bd7ff6b26e4da6fb7df841483c8ac2a68f251cc",
+          "olean_sha256": "d39500a6a94ae6f6c57734b55e560a62637838d0ad841e47d72d1441cc1994eb",
+          "qualification_commit": "b820d938adbde9b32565129c95f64aa134d79ec7"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/Algebra/Homology/Homotopy.olean": "54b14c33023456d9a6a381beb90c21049e104dbdcca6e0f2c0c3273b4b258a21"
+      },
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "stderr": "",
+      "axiom_audit_method": "All seventeen explicit print axioms commands during one bounded successful isolated compilation; exact terminal receipt read back and source, olean, terminal receipt independently rehashed.",
+      "declarations": {
+        "WST.Hodge.SingularSubdivisionHomotopy.mapTuple_delete": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.mapTuple_cone": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.mapTuple_center": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.coneEval_substitution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.evalSubdivision_substitution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.evalT_substitution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.affineHomotopy_substitution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.canonical_realize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.homotopyGenerator_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.homotopyGenerator_face": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.homotopyGenerator_boundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.gen_homotopyAt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.homotopyAt_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.homotopyAt_comm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.homotopyAt_comm_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.homotopyFamily_adjacent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionHomotopy.singularSubdivisionHomotopy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "modules": 1,
+    "declarations": 17,
+    "axiom_free": 0,
+    "standard_only": 17,
+    "native_decide_trust": 0,
+    "sorryAx": 0,
+    "other_nonstandard": 0
+  },
+  "mathematical_boundary": "The actual Mathlib Homotopy establishes chain-homotopy equivalence of subdivision and identity maps (same action on absolute integral singular homology via Mathlib Homotopy.homologyMap_eq). To obtain excision one still needs naturality/support in relative and small-chain subcomplexes, metric mesh decay and finite small-chain witness using compactness/Lebesgue number, and the relative comparison. The result is independent of any Hodge geometry or proof ranking."
+}
