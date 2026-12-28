@@ -37,3 +37,7 @@ Create runtime first. The nonblocking lock prevents overlapping discovery on the
 - https://lefttosolve.com/join — current API and proof acceptance contract.
 - https://github.com/lefttosolve2/open-math-agents — upstream client.
 - WST research topic profiles are manually authored and contain no private corpus contents.
+
+## Challenge answer adapter
+
+The [challenge tracks](challenges/) are independent submission workspaces: [Collatz](challenges/collatz/) and [Hodge](challenges/hodge/) contain actual immutable copies of selected WST answers with source Git blob manifests. The [general catalogue queue](challenges/catalogue/) works through other discovered targets one at a time. Use `python3 src/challenge_tracks.py list`, `python3 src/challenge_tracks.py collatz intake`, `python3 src/challenge_tracks.py collatz retrieve`, or `python3 src/challenge_tracks.py queue`. Retrieval searches bounded live lab documents and the existing local corpus/WG-FAISS sketch index; it copies matches into a private per-target runtime dossier. Existing lab results may be irrelevant or incomplete. Neither a matching result nor a historical Lean certificate proves the upstream target. Stage only an adapted exact-statement answer, then run the separately pinned official checker and reviewed submission handoff. The main Hodge catalogue item presently has an unformalized source; its general statement cannot be replaced by the conditional Fermat sextic result. This project is not a new conjecture computation engine.
