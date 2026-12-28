@@ -1,0 +1,79 @@
+{
+  "schema": "wst-hodge-lean-open-cover-small-relative-qualification/v1",
+  "qualified": true,
+  "scope": "Actual integral singular chain comparison for arbitrary universe-zero TopCat X, arbitrary subset A, and actual open subsets U,V covering X. Qualified compactness/Lebesgue/mesh/finite-support subdivision local nilpotence discharges actual quotient pointwise nilpotence by iteration bridge. Qualified locally nilpotent contraction now constructs actual Mathlib Homotopy identity small quotient Q→0 and categorical homology IsZero every degree, and actual small-relative deformation retract gives HomotopyEquiv K↔B where B=C(X)/C(A) and K is image of (C(A)+C(U)+C(V)) in B. Actual all-degree homology iso. No extra algebraic exactness, projectivity or nilpotence premises; only actual two-open-cover assumptions. No dual cohomology, arbitrary finite-family cover, geometric Thom/Chern, cap/duality, Hodge or global manuscript conclusion asserted by this module.",
+  "modules": {
+    "HodgeOpenCoverSmallRelative.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeOpenCoverSmallRelative.lean",
+      "git_blob_sha1": "5a1b71e0f05adb853ecc5a0ce36eddfc1b7893d5",
+      "source_commit": "841173f72602052995e56fb2eaaf625ce9754a27",
+      "source_sha256": "e4f6268d9e397f7083dce3c4cb83c038106f6f3199288f6c727b35f73f0dbc67",
+      "olean_sha256": "89af0d96f5f7349c85256817965adb926c156f2462ec7e534aa4222f314c0cd7",
+      "log_sha256": "c3bb277d6a25465bc5e5c7481cf41fe8af7d5bc16b7ed166368b093a552a3ec7",
+      "receipt_sha256": "1b95f9baad67dd5839fbb7ab969af3e71b31ed49a68644511a04a2044305fbba",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeSmallQuotientNilpotence": {
+          "source_sha256": "d1d58f4d998737fc230b841f4a6629504f7a45c54f13276ae650d59c56606127",
+          "olean_sha256": "f028db47f874e7fbc6a623fa936775b65d3ddf3037543391db2c30828145cbb4"
+        },
+        "HodgeActualLocallyNilpotentQuotient": {
+          "source_sha256": "67c70b2238f912fd283fd1ed58caf75554da685d239beadc515377f9cbe3578a",
+          "olean_sha256": "f17f45ab3a9f80326dde02edc747610eda4e5f73f1b87c668fe773b1d3901563"
+        },
+        "HodgeSmallRelativeDeformationRetract": {
+          "source_sha256": "c67882a79c198cc462fdbda521160109b7a33d733fd65f19174c477a8a7a0149",
+          "olean_sha256": "7c70d8e49f347a71354d888738b59bb711d550b252f7ad06945687bd6eb72b5f"
+        }
+      },
+      "seconds": 5.368,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 6,
+        "actual_count": 6,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.OpenCoverSmallRelative.iter_eq_quotientPower": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenCoverSmallRelative.openCoverNil": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenCoverSmallRelative.openCoverContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenCoverSmallRelative.openCoverQuotientHomologyZero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenCoverSmallRelative.openCoverHomotopyEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenCoverSmallRelative.openCoverHomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.OpenCoverSmallRelative.iter_eq_quotientPower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.OpenCoverSmallRelative.openCoverNil' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.OpenCoverSmallRelative.openCoverContraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.OpenCoverSmallRelative.openCoverQuotientHomologyZero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'WST.Hodge.OpenCoverSmallRelative.openCoverHomotopyEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.OpenCoverSmallRelative.openCoverHomologyIso' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    }
+  }
+}
