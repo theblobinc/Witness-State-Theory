@@ -1,0 +1,123 @@
+{
+  "schema": "wst-hodge-small-quotient-subdivision-qualification/v1",
+  "scope": "Actual quotient C(T)/(C(A)+C(U)+C(V)) of qualified integer singular chains. S/T descend by canonical mapQ from actual support naturality, exact canonical quotient beta identities, quotient map epi via mkQ_surjective, actual chain commutation, actual positive and zero-degree homotopy equations on quotient objects, actual quotientSubdivision chain endomorphism. Packaged two-index Mathlib Homotopy remains unqualified, no metric mesh/Lebesgue, small-chain finite subdivision vanishing, acyclicity, excision or geometry claimed.",
+  "modules": {
+    "HodgeSmallQuotientSubdivision.lean": {
+      "source": "lean/HodgeSmallQuotientSubdivision.lean",
+      "source_commit": "83cc89e7dde1e2278e3cd52f1b469c6bb46c49a3",
+      "git_blob_sha1": "7244e1e23bb1da885ccb21b2b15217adfddb5020",
+      "source_sha256": "c67ca769ca2d74112c9e007ba2ac1f13a559fcf39591aa67e55afd5baf0be36a",
+      "olean_sha256": "e898744240be5fdfafebb798a3803c426de36ad21e0533951f18bc5f430ff294",
+      "terminal_receipt_sha256": "3176796c884aa0045fd6deb04170a6dc1da495b167361277cd77b8160313a59e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0 (pinned binary hash)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeSmallQuotientFreeCore.lean": {
+          "source_sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8",
+          "olean_sha256": "9a09e34d8cecb30a6b6bf6deaf59d359783ce627e4e0a296dbd6f2315584b369",
+          "qualification_commit": "ce79e3a01a2eda85c7fcde1fafdab60b547f246b"
+        },
+        "HodgeSingularSubdivisionNaturality.lean": {
+          "source_sha256": "707c2f09efbf6c1605900235cabb0e125f54c53551d6234e4ea37b1b92b062ab",
+          "olean_sha256": "2a9d0239111e807ba409258887e123724a28c5c4d00c2e8cd6fe009c9a2882fb",
+          "qualification_commit": "c56144a477325af1a67985734fc085ee2775662d"
+        },
+        "HodgeRelativeSingularCohomology.lean": {
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd",
+          "qualification_commit": "17e43bf1c5881cc0f0cac5bb74fbaf45f9df4de7"
+        },
+        "HodgeRelativePairDegreewiseExact.lean": {
+          "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03"
+        },
+        "HodgeSingularSubdivisionHomotopy.lean": {
+          "olean_sha256": "27b26d02f1387eee4e2af23020fd2cfd1a8a01b974aaa8df06bd2929bb026e64",
+          "qualification_commit": "3372b0ba87de3cbfb701053ca6163b241a4641dd"
+        }
+      },
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "stderr": "",
+      "axiom_audit_method": "All thirteen explicit print axioms commands executed during a separate successful compilation of the independent quotient map/equation core; exact terminal receipt read back and source, olean, terminal receipt independently rehashed.",
+      "declarations": {
+        "WST.Hodge.SmallQuotientSubdivision.ambS_comm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.ambT_comm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.ambT_comm_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.denominator_S": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.denominator_T": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientMap_epi": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientS_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientT_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientMap_d": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientS_comm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientT_comm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientT_comm_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SmallQuotientSubdivision.quotientSubdivision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "modules": 1,
+    "declarations": 13,
+    "axiom_free": 0,
+    "standard_only": 13,
+    "native_decide_trust": 0,
+    "sorryAx": 0,
+    "other_nonstandard": 0
+  },
+  "qualification_history": "Initial larger module rc1 on canonical quotient module instance and semireducible object aliases. Corrected canonical quotient module action and explicitly quotientObj-typed differential; actual maps/equations/chain endomorphism elaborated, but packaged two-index Homotopy still failed only quotientObj vs quotientComplex.X tactic-alias rewrites. Extracted independently compiled clean prefix rc0; no partial audits from failed larger source counted.",
+  "mathematical_boundary": "The actual degreewise T maps satisfy ∂T+T∂=S-id in every degree (zero separately), so the mathematical family of chain-homotopy equations is qualified. The separately packaged Mathlib Homotopy remains unqualified; no chain acyclicity follows without finite power/subdivision smallness or further exactness. No conditional projective contraction claim."
+}
