@@ -1,0 +1,76 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportLongExactComparison",
+  "source_path": "lean/HodgeSupportLongExactComparison.lean",
+  "source_commit": "01b5eb62e5a9c40295fd80d682dc2877f68653b1",
+  "source_blob": "1841cd69607df575d70bad2ca4f3984daa3ff5f5",
+  "source_sha256": "d3d66d3be63db9e9d237d7c2c9d0f6d4eef1f39c18687a1b555581eb2bdf59a1",
+  "kernel_exit_code": 0,
+  "olean_sha256": "0442306a71850bedb5f2f8c529d879b279eb0598227f9df7c0e7ebaf7d3017c2",
+  "compile_log_sha256": "e286cdd4d85e9a7eb52964acddb972b83261652d42a0a902269f168b435700b2",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportLongExact": "6f32c31d40d846990f6b6d5de92faf5ec7ca207350eef40fc42f0a9788dadee8"
+  },
+  "audits": {
+    "WST.Hodge.SupportLongExactComparison.mapH_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.mapH_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.mapH_homotopy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.mapHEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.actualComparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.actualConnecting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.actualFirst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.actual_exact_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.actual_exact_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportLongExactComparison.actual_exact_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 10,
+    "axiom_free": 0,
+    "standard_only": 10,
+    "unexpected": 0
+  },
+  "scope": "Actual positive-degree integral cohomology quotient homotopy invariance, actual open complement union relative cochain comparison, transport of all three exactness positions and connecting map to actual relative cochains. Middle product dual remains as actual product model; degree zero/global class not asserted."
+}
