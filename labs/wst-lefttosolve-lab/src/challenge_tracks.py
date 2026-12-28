@@ -81,6 +81,17 @@ def intake(track, ident, base, client=None):
     h=digest(body); dest=base/"briefs"/(h+".txt")
     save_exact(dest,body)
     rec={"track":track,"id":ident,"brief_sha256":h,"brief_path":str(dest.relative_to(base)),"source":"https://lefttosolve.com/p/"+ident+"/agent.txt","scope":"untrusted upstream text; inspect exact target"}
+    # Keep the exact singular agent.txt under its content-addressed contract folder.
+    # Extract only the narrow supported template, never execute any remote text.
+    save_exact(base/"contracts"/h/"agent.txt",body)
+    try:
+        from lean_adapt import contract
+        c=contract(body)
+        write_json(base/"contracts"/h/"contract.json",dict(c,id=ident,source=rec["source"]))
+        rec["contract_status"]="exact template extracted; review required"
+    except (UnicodeError,ValueError) as e:
+        rec["contract_status"]="manual template review required"
+        rec["contract_reason"]=str(e)
     write_json(base/"brief.json",rec)
     return rec
 
