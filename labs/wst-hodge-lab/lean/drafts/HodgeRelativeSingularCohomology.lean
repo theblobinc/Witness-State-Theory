@@ -3,7 +3,7 @@ import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.LinearAlgebra.Quotient.Basic
 
-/-! DRAFT: relative integral singular chains and degree-four cohomology for
+/-! DRAFT: relative integral singular chains and positive-degree cohomology for
 an actual topological pair (T,A), using the subspace inclusion and the image
 of its chain morphism, not an arbitrary supplied boundary or cocycle model.
 
@@ -117,17 +117,28 @@ theorem delta_squared (n : ℕ) (f : cochains T A n) :
   change f (relD T A (n+1) n (relD T A (n+1+1) (n+1) z)) = 0
   rw [relD_squared, map_zero]
 
-noncomputable def cocycles4 : Submodule ℤ (cochains T A 4) :=
-  LinearMap.ker (delta T A 4)
+noncomputable def cocycles (n : ℕ) : Submodule ℤ (cochains T A n) :=
+  LinearMap.ker (delta T A n)
 
-local instance cocycles4Module : Module ℤ (cocycles4 T A) := (cocycles4 T A).module
+local instance cocyclesModule (n : ℕ) : Module ℤ (cocycles T A n) :=
+  (cocycles T A n).module
 
-noncomputable def coboundaryIntoCocycles : cochains T A 3 →ₗ[ℤ] cocycles4 T A :=
-  (delta T A 3).codRestrict (cocycles4 T A) (fun f =>
-    LinearMap.mem_ker.mpr (delta_squared T A 3 f))
+noncomputable def coboundaryIntoCocyclesAt (n : ℕ) :
+    cochains T A n →ₗ[ℤ] cocycles T A (n+1) :=
+  (delta T A n).codRestrict (cocycles T A (n+1)) (fun f =>
+    LinearMap.mem_ker.mpr (delta_squared T A n f))
 
-noncomputable abbrev relativeCohomology4 :=
-  cocycles4 T A ⧸ LinearMap.range (coboundaryIntoCocycles T A)
+-- Positive-degree cohomology H^(n+1)(T,A; Z). H^0 has no incoming
+-- coboundary and can be treated separately as ker(delta 0).
+noncomputable abbrev relativeCohomologySucc (n : ℕ) :=
+  cocycles T A (n+1) ⧸ LinearMap.range (coboundaryIntoCocyclesAt T A n)
+
+-- Cartier support lives in degree two, while middle-degree cohomology
+-- for the fourfold (including the hyperplane square) uses degree four.
+noncomputable abbrev relativeCohomology2 := relativeCohomologySucc T A 1
+noncomputable abbrev cocycles4 := cocycles T A 4
+noncomputable abbrev coboundaryIntoCocycles := coboundaryIntoCocyclesAt T A 3
+noncomputable abbrev relativeCohomology4 := relativeCohomologySucc T A 3
 
 -- Relative cochains are precisely the ambient linear cochains killing
 -- the image of the inclusion. Here the two inverse constructions are
@@ -185,6 +196,8 @@ theorem relativeToAmbient_delta (n : ℕ) (f : cochains T A n)
 #print axioms projection_surjective
 #print axioms image_eq_projection_ker
 #print axioms delta_squared
+#print axioms relativeCohomologySucc
+#print axioms relativeCohomology2
 #print axioms relativeCohomology4
 #print axioms relativeCochainEquiv
 end WST.Hodge.RelativeSingularCohomology
