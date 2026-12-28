@@ -1,0 +1,107 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatNormalCohomology",
+  "source": "lean/HodgeFermatNormalCohomology.lean",
+  "source_commit": "a92760876ab4c26e68d44871391c677fe3146862",
+  "source_blob": "7129db8757b2c80f0b993dbb76d8e907a4967b72",
+  "source_sha256": "c0236953907301d97419224cc924757ef74fce371695b677e8f1af737be97e94",
+  "olean_sha256": "44603c33e729ab5d29864598b42352ce7a325c342190f20938e4c37f7b422e89",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 9,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 9,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.pairRetractionCohomologyIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.normalBallCohomologyIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.fullNormalBallCohomologyIso_hom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.fullNormalCohomology_off_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.fullNormalCohomology_top_equiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.fullNormalBoxCohomologyIso_hom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.actualBoxCohomology_off_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.actualBoxCohomology_top_equiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalCohomology.actualBox_target_cohomology_iso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatNormalBoxCohomology",
+      "source_sha256": "6a6f4d7ce53303c8e59a7ab00d63ff81d844f522c6edba65505dc0a76a8c3822",
+      "olean_sha256": "da9fad8bc54b7ca807203d315b28e9d896b4a9209660c0a0e3f98c550c061638"
+    },
+    {
+      "module": "HodgeCubeLocalCohomologyConcentration",
+      "source_sha256": "ae1bc09291420423e2dda231edd6855aa61bc8f7e9281a9958e083793440cbae",
+      "olean_sha256": "05aecc70f3af6cd9ca314fd65157b27c954be35480b84f8ef74d33a217235b88"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 153,
+  "scope": "Actual integral relative cohomology from the explicit dual singular chain complexes of the full normal puncture pair and every actual Fermat normal product box equals ℤ in degree four and vanishes in all other degrees including zero. Isomorphisms use genuine point-neighborhood excision, cube/normal-ball and box/normal-ball pair deformation retractions. On an actual common source box in two chart neighborhoods the literal target ordered normal-coordinate cohomology pullback is exactly the same isomorphism as actual source projection and canonical inclusion pullback. No unique signed generator normalization or global supported Thom gluing asserted."
+}
