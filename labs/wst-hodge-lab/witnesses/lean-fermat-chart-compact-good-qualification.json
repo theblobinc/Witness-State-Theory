@@ -1,0 +1,53 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeFermatChartCompactGood",
+  "source_path": "lean/HodgeFermatChartCompactGood.lean",
+  "source_commit": "3d567186ea6fa5272c75a3376be3907ac03f5a97",
+  "source_blob": "535c10e226482bf6bc0c7c3d5ca523095dc3ed5d",
+  "source_sha256": "9a9599b9874504c1b8fb82ab6812edbf78769f1f6d7ff5020210f756be170eb2",
+  "kernel_exit_code": 0,
+  "olean_sha256": "af972416ca8788ee5a30bce8d091c80414a8a51bc6fda5223e53f12a8fabf302",
+  "compile_log_sha256": "0efe75076ece5caa80b9c61158284317f15e095cc598c406c9c23a8e35e83971",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeFermatArbitraryCompactSupport": "38dec25998d036ac9a92f72f838ef0e94b2c38dbef288e3ccd25d82557cc1b0d",
+    "HodgeSupportGoodHomeomorph": "0a55a2e8f7068cfca5dde27821718a18f883cd235317646fda7e193553247b51",
+    "HodgeFermatCompactHausdorff": "b0da958e3bade2dcabd8e5f1bcf279d3e81b02fbb14fd3ceb6874965583822dd"
+  },
+  "audits": {
+    "WST.Hodge.FermatChartCompactGood.liftedSupport_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatChartCompactGood.chartSupport_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatChartCompactGood.chartSupport_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatChartCompactGood.chartSupport_preimage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatChartCompactGood.chart_compact_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 5,
+    "axiom_free": 0,
+    "standard_only": 5,
+    "unexpected": 0
+  },
+  "scope": "Actual compact subsets of a Fermat coordinate chart satisfy supported homology above-degree-eight vanishing and degree-eight pointwise joint injectivity, with explicit compact chart-image proof, two open neighborhood excision equivalences and literal chart homeomorphism. No global fundamental class."
+}
