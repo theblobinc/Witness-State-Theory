@@ -1,0 +1,76 @@
+{
+  "schema": "wst-oma-fourfold-support-replay-v1",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "dependencies": {
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+  },
+  "source_repo": "lefttosolve2/open-math-agents",
+  "source_blobs": {
+    "OMAStatements/S_wp_hodge_conjecture.lean": "3a83d9fa72d8630839eee225f00391912cac7dac",
+    "OMAReductions/R_wp_hodge_conjecture_R2.lean": "7b0280e074290122934c65030e3b17cc2b8d0f0d",
+    "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean": "9831cb8d80bdf16b753c43f948796d0502a3d813"
+  },
+  "modules": [
+    {
+      "module": "OMAStatements/S_wp_hodge_conjecture.lean",
+      "exit": 0,
+      "sha256": "6954a057e3d9887865477bcf824615de844795b7ee87f69b761aa3e11f847ced",
+      "errors": [],
+      "axioms": {}
+    },
+    {
+      "module": "OMAReductions/R_wp_hodge_conjecture_R2.lean",
+      "exit": 0,
+      "sha256": "717133331f4f73d3f34f15bb877cfcd1098f8f18aeccf99904e486603ba42d5c",
+      "errors": [],
+      "axioms": {}
+    },
+    {
+      "module": "OMAFourfoldSupport.lean",
+      "exit": 0,
+      "sha256": "a4c89624385b84b4ac3303f1c7f6ac5475baddf39991a42903b17f15901cad7e",
+      "errors": [],
+      "axioms": {
+        "WST.Hodge.FourfoldSupport.middle_iff_steps": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WST.Hodge.FourfoldSupport.middle_of_H1_H3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean",
+      "exit": 1,
+      "sha256": "3a83eaef1e1e8a13ec18e09e73a9f2308a0e7f335693b673a4cb2370108982ca",
+      "errors": [
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:1569:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:2547:2: error: No goals to be solved",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:6181:17: error: Failed to rewrite using equation theorems for `linearForm`",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:6190:82: error: unsolved goals",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:6486:2: error: Type mismatch",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:6496:70: error: Application type mismatch: The argument",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:6503:61: error: Application type mismatch: The argument",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:6743:57: error: Application type mismatch: The argument",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:7097:4: error: Type mismatch",
+        "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean:9409:29: error: Type mismatch"
+      ],
+      "axioms": {}
+    }
+  ],
+  "fourfold_support_verified": true,
+  "H2_kernel_verified": false,
+  "scope": "Conditional OMA support equivalence; no geometric seed or general Hodge closure."
+}
