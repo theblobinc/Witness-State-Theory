@@ -1,0 +1,48 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeFermatFiniteCompactConvexSupport",
+  "source_path": "lean/HodgeFermatFiniteCompactConvexSupport.lean",
+  "source_commit": "081b8da0ba3ba6e45a778058d3ddcba586b66551",
+  "source_blob": "0d166136be38b3b9b09a6b23913eedb532a3787d",
+  "source_sha256": "e2a903741b28ba9edc4f56f9513eb8ae38020e7d710ff7054d01fb02c7707cf5",
+  "kernel_exit_code": 0,
+  "olean_sha256": "5dee02d433a87fb8b0e689d1a8b8d44e6f60e6663f5283adcc25cf5b4c6295d0",
+  "compile_log_sha256": "e38e3ba3731a7a3d78a0ef344744114f345f2169abc6963822509c7ce13ed141",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeFiniteCompactConvexSupport": "8925c8b82244ff64b66ad870a53462396652fb3edf0d0a08c420216b78429af8",
+    "HodgeSupportHomologyCategorical": "89a4123659e2a33f22d0de10301026392a081d359c8b0ebac9904e0285d60a5d",
+    "HodgeFermatAmbientPointOrientation": "1ed43536f0ec0bbf0f928c0ccb83f7e9101b87953ec3658c29b21c2191735c18"
+  },
+  "audits": {
+    "WST.Hodge.FermatFiniteCompactConvexSupport.ambientPointAbove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatFiniteCompactConvexSupport.ambientFiniteCompactConvexGood": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatFiniteCompactConvexSupport.ambientFiniteCompactConvexAbove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatFiniteCompactConvexSupport.ambientFiniteCompactConvexPointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 4,
+    "axiom_free": 0,
+    "standard_only": 4,
+    "unexpected": 0
+  },
+  "scope": "Actual finite unions of compact convex subsets of C4: homology vanishes above dimension 8 and degree-eight support restriction to all points is jointly injective, using qualified actual local point homology concentration. No global class asserted."
+}
