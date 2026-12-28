@@ -1,0 +1,94 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatNormalSliceHomology",
+  "source": "lean/HodgeFermatNormalSliceHomology.lean",
+  "source_commit": "13109e155dea5f69db33937c82ccd44811bb114d",
+  "source_blob": "c58e994f71d22d6e7ef4f416f0c86c3bfa870ad8",
+  "source_sha256": "bd94264cb595ce7ab6303ca1bc75834eace7e600093cdab3c54b07173de26dca",
+  "olean_sha256": "596558cef4ce74171bcbf6511a01601d1f06eff16c18ccead9ec9d0aff89af8f",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 8,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 8,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.actualNormalSlice_orderedClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.normalSlice_normal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.normalSlice_radius",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.sliceParam_target",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.normalSliceH_support",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.normalSliceH_start",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.normalSliceH_finish",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalSliceHomology.actualNormalSlice_homology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatNormalOverlapClass",
+      "source_sha256": "843987e8c1bddc505cd9f1ae2bbd722091379c32de390630467c2c0b692b8c2b",
+      "olean_sha256": "ac5b5a63cb7b6b8e8aff48b0dcf4e90643903938ad94786124f66a4c8581905b"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 144,
+  "scope": "At a common-zero point in two actual normal charts, a sufficiently small normal slice with fixed tangent center lies within the actual overlap. A literal continuous pair homotopy shrinks the normal argument of the nonzero chart denominator radially while retaining the output normal vector. Its endpoints bind to the actual nonlinear ordered normal coordinate formula and frozen scalar at the basepoint. The nonlinear normal-slice induced integral relative homology map therefore equals canonical inclusion in every degree, and sends the ordered normal class to the same full normal class at any positive radius for the fixed collar parameter. No global Thom class, varying tangent-center gluing or arbitrary box equality asserted."
+}
