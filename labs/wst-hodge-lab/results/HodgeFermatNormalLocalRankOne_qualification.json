@@ -1,0 +1,46 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatNormalLocalRankOne.lean",
+  "source_commit": "6d0c353f13e4355a477585ef8de832b998bba89f",
+  "source_git_blob_sha1": "902d5761d76496326fe6a0d3aa786577380ab41a",
+  "source_sha256": "3c87f0c7d0e193d19134e9505e8d2a77628adfbc075c83f867c8a70253c5a831",
+  "olean_sha256": "aae8eabbbd57563263bea6cab6c14383b9f708b063cc5d2b4f34fed82cedf32c",
+  "compile_log_sha256": "d841a366288524ec7982a1bbc960904e7d37b532315436d3ec66fb056bee896d",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeNormalCubeRelativeIso",
+      "source_sha256": "d556edf5f5ab97271c1d583d9ee6d8170732b4a942f69be623b587ac81afd437",
+      "olean_sha256": "71aef4e8ff2714398ecd91cb3ed23291cb3d32f9b5f28b7ea9a4c4c728d5fac6"
+    },
+    {
+      "module": "HodgeCubeLocalRankOne",
+      "source_sha256": "325ffac7e3fea3fb61b940e7bd986a06a16720d4b580223953d841112bae97a8",
+      "olean_sha256": "976b19eecd2d3aabaef71a79b07ad5acce47e85fae9ef05cb8d0204b1f6ef66d"
+    },
+    {
+      "module": "HodgeFermatNormalRelativeIso",
+      "source_sha256": "4dde667ed4b97d228664e63035557d706a687197367a7e94e34fe1f4cd6dccf7",
+      "olean_sha256": "7ac162e6fa45795e490c2f57e95ab10aac297c2b144b0e2a819e2df7c604e724"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "normalOrientedIso",
+    "normalOrientedClass",
+    "normalOrientedClass_cube",
+    "normalOrientedClass_unit",
+    "boxOrientedIso",
+    "boxOrientedClass",
+    "boxOrientedClass_normal",
+    "boxOrientedClass_unit"
+  ],
+  "scope": "Actual point-relative H4 of normal ball and admissible Fermat common-surface normal box is isomorphic to the integral coefficient module; primitive ordered cube generator is transported by inverse pair homology maps, and maps back to the original class and +1. No additional rank premise, no global Thom class, overlap compatibility or Chern comparison claimed."
+}
