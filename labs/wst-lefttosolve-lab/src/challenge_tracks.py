@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import subprocess
+import time
 from pathlib import Path
 from datetime import datetime, timezone
 from problem_discovery import Catalogue, problem_id
@@ -30,6 +31,7 @@ def save_exact(path, data):
         with path.open("xb") as f: f.write(data)
 
 def config(track):
+    if track=="catalogue": return {"track":"catalogue","problem_id":None,"search_query":None}
     if track not in ("collatz","hodge"): raise ValueError("unknown track")
     return json.loads((TRACKS/track/"track.json").read_text())
 
@@ -99,7 +101,7 @@ def stage(track, ident, base, proof):
     if b.get("id")!=ident or digest((base/b["brief_path"]).read_bytes())!=b["brief_sha256"]:
         raise ValueError("brief binding missing or changed")
     # Main Hodge is not formalized; domain/statement work must first have a real upstream contract.
-    if track=="hodge" and ident==config("hodge")["problem_id"]:
+    if ident==config("hodge")["problem_id"]:
         raise ValueError("Hodge main target requires confirmed formalization contract first")
     if proof.suffix!=".lean" or not proof.is_file() or proof.stat().st_size>MAX_BYTES:
         raise ValueError("expected bounded Lean candidate")
@@ -119,17 +121,25 @@ def queue_one():
         for row in rows:
             ident=problem_id(row["id"])
             base=TRACKS/"catalogue/runtime"/ident
-            if (base/"evidence/retrieval.json").is_file():
-                continue
+            attempt=base/"attempt.json"
+            if attempt.exists():
+                prev=json.loads(attempt.read_text())
+                if prev.get("corpus_status")=="returned" or time.time()-prev.get("epoch",0)<3600:
+                    continue
             query=str(row.get("title") or ident)+" "+" ".join(row.get("matched_terms",[]))
             with locked(base/"track.lock",blocking=False):
-                intake("catalogue",ident,base)
-                return retrieve("catalogue",ident,base,query)
-    return {"status":"no unseen candidate"}
+                try:
+                    intake("catalogue",ident,base)
+                    out=retrieve("catalogue",ident,base,query)
+                except (OSError,ValueError,RuntimeError) as e:
+                    out={"id":ident,"corpus_status":"failed","detail":type(e).__name__}
+                write_json(attempt,dict(out,epoch=time.time()))
+                return out
+    return {"status":"no eligible unseen or retryable candidate"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("track",choices=["list","collatz","hodge","queue"])
+    p.add_argument("track",choices=["list","collatz","hodge","catalogue","queue"])
     p.add_argument("action",nargs="?",choices=["intake","retrieve","stage"])
     p.add_argument("--problem"); p.add_argument("--query")
     p.add_argument("--limit",type=int,default=8); p.add_argument("--space",choices=["sketch"],default="sketch")
