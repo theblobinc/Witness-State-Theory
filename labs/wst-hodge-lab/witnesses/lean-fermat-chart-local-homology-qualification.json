@@ -1,0 +1,83 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatChartLocalHomology",
+  "source": "lean/HodgeFermatChartLocalHomology.lean",
+  "source_commit": "f881195a279a4f95913701e96f3abda7af592c54",
+  "source_blob": "674c39761b613ba4797166174ce9cbf792aff14e",
+  "source_sha256": "ff497d50149330617755b5b486ee450dedc9e82a6d60e743a867feffe96559de",
+  "olean_sha256": "45865414c9ff86964c349463eff76d13038a1ed04a7125aa1db0e04b4a3bc60f",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 6,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 6,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatChartLocalHomology.chartBall_open",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartLocalHomology.ambientPuncture_open",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartLocalHomology.chartBall_cover",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartLocalHomology.chartBallIso_hom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartLocalHomology.fullCoefficientPair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartLocalHomology.actualChart_local_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatChartLinearizationHomology",
+      "source_sha256": "2f5ad9e7565cbb583f67e21f1eed1e72b3ee2a84735cce3314f21d841ca7819f",
+      "olean_sha256": "7c0783ae05d390c722b483a8387802430178e0c4219df4778469716f946e8394"
+    },
+    {
+      "module": "HodgeOpenNeighborhoodExcision",
+      "source_sha256": "3d939ed18d90fd154cca64b0beafee4fff4ca552d16ab0303fbd881671607428",
+      "olean_sha256": "2a78d852d76b7d09c15705ad47785ba136d33da6081a614f907beeaf0933b36f"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 64,
+  "scope": "For each actual Fermat chart overlap, the literal centered coordinate-ratio transition on a sufficiently small source ball, after the inverse of the canonical inclusion-induced neighborhood excision isomorphism, equals the ambient full invertible complex-linear coefficient map on integral relative homology in every degree. The ambient full map preserves puncture by the actual coefficient left inverse. No assertion that this map is identity, global orientation, or that any source and target radii are equal."
+}
