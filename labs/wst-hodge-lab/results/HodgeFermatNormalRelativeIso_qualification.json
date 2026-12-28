@@ -1,0 +1,30 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatNormalRelativeIso.lean",
+  "source_commit": "91beea71fc4835938d31fb3493aad02a4cc88158",
+  "source_git_blob_sha1": "9deee56ddec726bf474afe1b7ecea5ed5b791df3",
+  "source_sha256": "4dde667ed4b97d228664e63035557d706a687197367a7e94e34fe1f4cd6dccf7",
+  "olean_sha256": "7ac162e6fa45795e490c2f57e95ab10aac297c2b144b0e2a819e2df7c604e724",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatNormalRelativeData": "4bc553ffae1425230c6a27c86f2aecb40099f0d58b354eb95541dcdaaa1d7002"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.FermatNormalRelativeIso.pairRetractionHomologyIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalRelativeIso.normalRelativeHomologyIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Reusable actual pair-deformation retraction induced relative homology Iso in every degree from strict one composite and actual categorical relative chain homotopy for the other. Instantiated on actual Fermat common-surface normal local product-box pair and actual normal-ball/punctured-normal-ball pair, with actual project/include induced maps as inverse morphisms.",
+  "not_claimed": "Determination of local normal homology rank, primitive generator, global orientation, Thom/Chern class, cycle-class comparison or Hodge theorem."
+}
