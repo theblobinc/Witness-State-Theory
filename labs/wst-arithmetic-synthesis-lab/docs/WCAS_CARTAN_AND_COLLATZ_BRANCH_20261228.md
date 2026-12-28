@@ -17,3 +17,11 @@ Source-note SHA-256: `6ed2c2934de73fb00b6c0875250b1764a6e0143b5616d4e0754aaf254b
 Exact integer Smith normal forms now give A_58 determinant 59 and non-unit entry [59], cokernel Z/59; D_59 determinant 4 and non-unit entry [4], cokernel Z/4. Controls A_57 and D_58 reproduce Z/58 and Z/2 × Z/2. The reported ladder now covers A_n for n=8..58 and D_n for n=11..59. Next predictions A_59 -> Z/60 and D_60 -> Z/2 × Z/2 are not yet checked in this note. No witness-state projection transport is claimed.
 
 The exact odd-start census in 3,200,003..3,400,001 (100,000 starts) reports 30,476 classified crossings in the a_{k−1}=1 branch, minimum s=3 and zero s≤2 exceptions; witness n0=3,200,003, k=2 attains s=3. The other branch has 19,524 classified crossings and minimum s=2 (example n0=3,200,011). The cumulative reported tested range is 3..3,400,001. This is bounded computational evidence, not a general proof.
+
+## Update: A60/D61 and 3,800,001-start frontier (2026-12-28)
+
+Source-note SHA-256: `f4d5914c1593ed310785cd18126699d4d8d018e6335eb15b31d41965bf5504ed`.
+
+Exact integer Smith normal forms give A_60 determinant 61, non-unit entry [61] and cokernel Z/61; D_61 determinant 4, non-unit entry [4] and cokernel Z/4. Controls A_59 and D_60 reproduce Z/60 and Z/2 × Z/2 respectively. The reported ladder now covers A_n for n=8..60 and D_n for n=11..61. Predictions A_61 -> Z/62 and D_62 -> Z/2 × Z/2 are not checked in this note. No witness-state projection transport is claimed.
+
+The exact odd-start census over 3,600,003..3,800,001 (100,000 starts) reports 30,442 classified crossings in the a_{k−1}=1 branch, minimum s=3 and zero s≤2 exceptions; n0=3,600,003, k=2, exponent tail [1,4] attains s=3. The other branch has 19,558 classified crossings and minimum s=2 (example n0=3,600,011, k=3, exponent tail [1,2,3]). The cumulative reported tested range is 3..3,800,001. The general implication remains unproved.
