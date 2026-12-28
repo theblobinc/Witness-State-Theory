@@ -588,3 +588,6 @@ The verified counters above are unchanged. [Actual two-cover nilpotence draft](.
 
 
 [HodgeOpenFamilySection](../lean/HodgeOpenFamilySection.lean) qualifies the actual graded right section of the family-to-full-relative projection using actual singular inclusion retraction/complement, quotient lift beta, and actual familyRightSection≫familyRightChains=id in every degree (eight standard-only audits). This is precisely the graded section premise for contractible-kernel comparison; it is not asserted to be a chain map. The generic split comparison and actual collar specialization remain next. No rank change.
+
+
+[Direct ordered point-cup cocycle telescope](ORDERED_POINT_CUP_COCYCLE_TELESCOPE.md) gives an exact classical finite-product route to the specific cubical orientation cocycle without assuming a general cup Leibniz theorem. On a (d+1)-simplex, each interior deleted-face product splits into two neighboring shifted products P_{j−1}+P_j; endpoints P₀ and P_d cancel in the alternating sum. Actual collar annihilation by a constant point-function factor and quotient-lift closure then yield the concrete relative cochain once verified. The kernel-qualified ordered endpoint formula supplies its input, not the cocycle identity itself. No new Lean count or full orientation claim.
