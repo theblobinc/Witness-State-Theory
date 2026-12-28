@@ -1,0 +1,90 @@
+{
+  "schema": "wst-hodge-lean-locally-nilpotent-contraction-qualification/v1",
+  "qualified": true,
+  "scope": "Generic bounded-below additive degree family with differential d, endomorphism S, degree-raising T. Under explicit elementwise local nilpotence of S, adjacent chain map equations and homotopy S-id=dT+Td including bottom, constructs an additive contraction as negative finite recursive sum of T S^j. Killed indices persist, partial sum stable beyond any kill index, choice-independent by common max, additive by common max for x,y,x+y, d commutes with iteration, bottom and positive telescoping imply dH+Hd=id. No global nilpotence bound, projectivity, exactness or actual geometric subdivision nilpotence is asserted. Classical.choice picks any killing index; minimality not required.",
+  "modules": {
+    "HodgeLocallyNilpotentContraction.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeLocallyNilpotentContraction.lean",
+      "git_blob_sha1": "106edded14562ec8df0ab0253e6f869406c1d84a",
+      "source_commit": "473b12db4e40f0a54746332a050db75bbdc875a8",
+      "source_sha256": "f9a80e3f24bcb22277348d833c5633c72b65d003957e934423a0bdaa00d4dcaf",
+      "olean_sha256": "3f85c5754a49ad7deec935700fbbd795259117eed14306955cda143dd1c3897d",
+      "log_sha256": "35cbe9a968059e71c240c06824d5b91537566e77d97a86414f81f9753bb00df1",
+      "receipt_sha256": "5abf25e5b40c0beae446dc98b11bce1c1449aa4115873247c6905942a578658a",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "mathlib_dependency_oleans": {
+        "Mathlib.Algebra.Group.Hom.Basic": "accbd5bb6583baf8149ec4ba246b01bc0131ee82e6430350abdb47d912e2e913",
+        "Mathlib.Tactic.Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d"
+      },
+      "seconds": 2.54,
+      "returncode": 0,
+      "compile_stderr": "",
+      "qualified": true,
+      "source_readback_exact": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 11,
+        "actual_count": 11,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.LocallyNilpotentContraction.killed_more": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.partial_stable": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.value_eq_partial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.localH": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.localH_eq_partial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.iter_d_comm": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.partial_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.partial_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.contraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.contraction_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.LocallyNilpotentContraction.contraction_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'WST.Hodge.LocallyNilpotentContraction.killed_more' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.partial_stable' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.value_eq_partial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.localH' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.localH_eq_partial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.iter_d_comm' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.partial_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.partial_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.contraction_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.LocallyNilpotentContraction.contraction_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    }
+  }
+}
