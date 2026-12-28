@@ -1,0 +1,52 @@
+{
+  "module": "HodgeFermatCompact",
+  "source_path": "lean/drafts/HodgeFermatCompact.lean",
+  "source_commit": "5d9e3e2aefde31f3de1b70711992a8a8d5dc732b",
+  "source_sha256": "b3e6d883074eab7d477e833121ed9f72d0b81e7b593528b73c3f62a13abe12f2",
+  "olean_sha256": "c945bc05b4bf5bd58bf34f00c240933c43915161cb76e5c84919cc3e71f9ce90",
+  "rc": 0,
+  "source_hash_verified_against_main": true,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependency": {
+    "module": "HodgeFermatCoordinateChart",
+    "source_sha256": "87d5c93acd371abb34449f831d8cdc403980a10f4acfff35921dc530251e29d8",
+    "olean_sha256": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "rc": 0
+  },
+  "audits": [
+    {
+      "declaration": "WST.Hodge.FermatCompact.continuous_fermatForm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatCompact.unitCone_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatCompact.unitProjection_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatCompact.fermatX_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Isolated author build, fleet inventory reconciliation pending. Actual FermatX compactness proved by continuous surjective unit cone projection; no Hausdorff, smooth manifold, orientation or fundamental-class theorem asserted here."
+}
