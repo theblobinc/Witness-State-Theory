@@ -1,0 +1,76 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportHomologyComparison",
+  "source_path": "lean/HodgeSupportHomologyComparison.lean",
+  "source_commit": "90af259f47bf37a5eda01368b5d200a2b27940bf",
+  "source_blob": "e8e4b3fee30b6463801b031d86da2c5e87d4a452",
+  "source_sha256": "d089379360afb90b4939758be7e3efeae3f0d06e4f1e17fd4dfadf53ae3eeba2",
+  "kernel_exit_code": 0,
+  "olean_sha256": "ca214df2f198cc91dd34ab206bcbc217c21143de12b67ee763c858ee15bae914",
+  "compile_log_sha256": "dfbdc9e60c8080e791edb3dc2cc19f35c0226a0ece11be17c7073ec09a39fda0",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportHomologyGluing": "e13ade7b10780ea22d48dfe02332e4136308899555a506c6baa290c03d505221"
+  },
+  "audits": {
+    "WST.Hodge.SupportHomologyComparison.mapH_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.mapH_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.mapH_homotopy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.mapHEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.actualComparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.actualDifference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.actual_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.actual_glue_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.actual_glue_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportHomologyComparison.actual_glue_unique_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 10,
+    "axiom_free": 0,
+    "standard_only": 10,
+    "unexpected": 0
+  },
+  "scope": "Actual relative homology quotient homotopy invariance, open complement union family comparison explicitly transported, gluing existence and uniqueness under actual next-degree intersection homology vanishing. Middle remains product complex; no global fundamental class or geometric vanishing asserted."
+}
