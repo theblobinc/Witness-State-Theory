@@ -1,0 +1,38 @@
+{
+  "module": "HodgeProjectiveChainContraction",
+  "source_path": "lean/drafts/HodgeProjectiveChainContraction.lean",
+  "source_commit": "b1478e90d7e261075f6ba122634ffd77e74932bb",
+  "source_sha256": "229c28d21d6dcbd0fa577a83b0c128376fc8112c72245941bef0e9371663f50d",
+  "olean_sha256": "f3d73609c245bb4c6abaf7f48849ab6188c267350269a3f5361c05460dc50546",
+  "host": "vm1",
+  "workspace": "/tmp/wst-hodge-topology-author-u5weroir",
+  "rc": 0,
+  "source_hash_verified_against_main": true,
+  "audits": [
+    {
+      "declaration": "WST.Hodge.ProjectiveChainContraction.next_of_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ProjectiveChainContraction.exists_contraction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.ProjectiveChainContraction.cone_middle_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Isolated author compile; fleet inventory reconciliation pending. Does not establish actual triangulation or chain comparison."
+}
