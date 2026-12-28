@@ -111,11 +111,29 @@ the ordered cube chain class and dual cocycle transfer together
 with their pairing value 1.
 
 Finally \((B,A)\) is a genuine neighborhood-support model around
-the central interior region. A radial identification and deformation
-of the collar complement gives the usual disk/boundary or
-point-support local model with its specified ordered real
-orientation. That comparison and the rank-one homology statement
-still need proof. A split primitive class in a group of unknown
+the central interior region. Put \(c=(1/2,\ldots,1/2)\),
+\(\rho(x)=2\max_i|x_i-1/2|\) and \(r=1-2\epsilon>0\).
+Then \(A=\{\rho>r\}\). The actual radial map
+\[
+f(c)=c,\qquad
+f(x)=c+\frac{\min(\rho(x)/r,1)}{\rho(x)}(x-c)\quad(x\ne c)
+\]
+is continuous at the center because the scalar equals \(1/r\)
+near it. It takes \(A\) to \(\partial B\), fixes \(\partial B\),
+and the straight-line radial homotopy from identity to \(f\)
+preserves \(A\) (radial parameter never decreases) and fixes
+\(\partial B\). Consequently the inclusion \((B,\partial B)\to(B,A)\)
+and \(f:(B,A)\to(B,\partial B)\) are explicit pair homotopy inverses.
+
+For the point-support pair \((B,B\setminus\{c\})\), the punctured
+subspace independently retracts radially to \(\partial B\).
+The inclusion of pairs induces the relative homology comparison
+using the corresponding relative exactness/homotopy invariance,
+rather than falsely asserting that the puncture deformation
+extends continuously across \(c\) as a map into the boundary.
+The analogous actual open normal box can use an interior norm
+sphere and this relative comparison. These comparisons and the
+rank-one homology statement still need formal proof. A split primitive class in a group of unknown
 rank cannot be silently upgraded to its generator.
 
 For the two ordered complex normal coordinates of the actual
