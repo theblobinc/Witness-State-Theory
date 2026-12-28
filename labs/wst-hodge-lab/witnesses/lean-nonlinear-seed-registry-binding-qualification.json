@@ -1,0 +1,115 @@
+{
+  "schema": "wst-hodge-lean-nonlinear-seed-registry-binding-qualification/v1",
+  "scope": "Exact 1244 previously qualified nonlinear physical source address family/typed-descriptor routing to signed integer product model, arbitrary six labels, inverse permutation, deterministic phase digits, coordinate-five rebase and parity. Actual determinant/geometric Pham/residue comparison, finite-field projected literal entries and projected rank remain separate.",
+  "input_git_blobs": {
+    "lean/HodgeNonlinearFamilyProfiles.lean": "201eff4cd6d317affada2166e776efa49b6135df",
+    "lean/HodgeReferencePlaneArithmetic.lean": "0bc2be822eefc31eef9c98e016cff29340fb9691",
+    "lean/HodgeTameSourceDescriptorRegistry.lean": "77dbeebeb09f474170757832663aea030cb5d5a1",
+    "src/fourfold_cold_replay.py": "c1531076457dffc2f29837c62a0f8760f3d37d37"
+  },
+  "nonlinear_source_addresses": 1244,
+  "structural_ordinal_proof": true,
+  "pointwise_profile_routing": true,
+  "modules": {
+    "HodgeNonlinearSeedRegistryBinding.lean": {
+      "source": "lean/HodgeNonlinearSeedRegistryBinding.lean",
+      "git_blob_sha1": "31b13aebb01103c9f7c28c5668a0fbf7109a2021",
+      "source_sha256": "d2a287e10bd53acad02953691ee49331c63e8d3ac65e2d4e278209c1953cf4b5",
+      "olean_sha256": "adf752bb5c30a1368590a72a6cd5871c18c0e2168ccb07a127b4b8393539c5ba",
+      "log_sha256": "dc31f8ca0f745a4e66e67aa809f987637f3bb9e1748252db7ec141eb45615a9b",
+      "receipt_sha256": "5460143a389cc4cc0e9acfd203f665a64be7ed8417e3d8ee7160b0e9ee24aa60",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeNonlinearFamilyProfiles": {
+          "source_sha256": "30a2d041f6e4a06ef38d300b78146af7a10438ce355d473e3ca03eea8fbf81a2",
+          "olean_sha256": "41fa7c6c388dcfcc222c7653ede8a30a0b74f6bf267466080388453a958e6b55"
+        },
+        "HodgeNonlinearIntegralBlockProfiles": {
+          "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+          "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450"
+        },
+        "HodgeReferencePlaneArithmetic": {
+          "source_sha256": "d206c32937f1da3a231eb02558171c57000a847de273d887c724cbb434f5a49a",
+          "olean_sha256": "8df40c4aebe9bb8ffe186abbba060a7bc1c819f685f4f309a6b004c6f28619f6"
+        },
+        "HodgeTameSourceDescriptorRegistry": {
+          "source_sha256": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+          "olean_sha256": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8"
+        },
+        "HodgeTameManifestSelectors": {
+          "source_sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean_sha256": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 2.625,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 11,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NonlinearSeedRegistryBinding.family_nonlin": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.seed_profile_route": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.descriptor_profile_normalization": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.address_mem_ordinal": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.basis_raw_at": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.extra_raw_at": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.raw_nonlin_address": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.typed_descriptor_seed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.typed_seed_family": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.nonlinear_row_count": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearSeedRegistryBinding.typed_nonlin_address": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.NonlinearSeedRegistryBinding.family_nonlin' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.seed_profile_route' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.descriptor_profile_normalization' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.address_mem_ordinal' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.basis_raw_at' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.extra_raw_at' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.raw_nonlin_address' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.typed_descriptor_seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.typed_seed_family' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.NonlinearSeedRegistryBinding.nonlinear_row_count' depends on axioms: [propext]\n'WST.Hodge.NonlinearSeedRegistryBinding.typed_nonlin_address' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  }
+}
