@@ -281,3 +281,8 @@ The earlier transported SSet face gap is now closed in [HodgeAffineSingularBound
 
 
 The extracted [HodgeRadialDiskCore](../lean/HodgeRadialDiskCore.lean) now qualifies actual generic normed real-space continuous disk/puncture/sphere maps, the radial norm and time endpoints, fixed-sphere and retraction-inclusion identities, and the continuous absolute disk contraction endpoints (15 standard-only audits). Pinned packaged Homotopy/Contractible and Euclidean rank-two/four dependencies were unavailable; those statements from the original local fibre draft remain unqualified. The actual singular homotopy invariance, pair comparison, oriented Thom generator and global gluing remain formal gates.
+
+
+### Clean geometric excess intersection — localized Thom pullback
+
+[Clean intersection Thom pullback](CLEAN_INTERSECTION_THOM_PULLBACK.md) derives the classical precise support-preserving tubular-coordinate rescaling homotopy from an actual clean intersection to its injective normal derivative. The normal complex bundle quotient E supplies j* u_G = u_F ∪ π* e(E) at the relative Thom product premises, then actual cap/fundamental class and Euler/top-Chern compatibility give the integral excess factor. The standard same-matching sextic plane intersections 0,1,−4,21 follow from the actual excess K-class and Euler/normal sequences. The tubular geometry, characteristic class and algebraic Gysin formalism remain open in Lean; no qualified count or projected rank claims from this note.
