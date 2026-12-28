@@ -1,0 +1,64 @@
+{
+  "schema": "wst-hodge-projective-cohomology-evaluation-qualification/v1",
+  "scope": "The actual canonical cohomology-to-dual-homology isomorphism for a bounded-below integral chain complex with projective terms and homology agrees with literal evaluation on every actual chain/cochain cycle representative in every degree. The actual chosen homology-section ambiguity is a genuine boundary, annihilated by the actual cochain cycle. This is the evaluation beta theorem, not merely an abstract group isomorphism. No unsupported arbitrary-rank PID assertion or general geometric theorem.",
+  "module_count": 1,
+  "declaration_count": 6,
+  "modules": {
+    "HodgeProjectiveCohomologyEvaluation.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeProjectiveCohomologyEvaluation.lean",
+      "source_commit": "1dc2cc174d2f29b8b473165ca7344ec496566b8b",
+      "git_blob_sha1": "102691375c15e9fc970c57f32342a84c3b160606",
+      "source_sha256": "11c5a15f555aa7b6749ed0c15dcee2d8e831abf5a5297b6a77010d9301a8ea64",
+      "olean_sha256": "90c1b26cb15e6490e6355a475d9ba813e4d6b65afc09beadd9abbdc948566e10",
+      "log_sha256": "3ff2b46ca3b292eb97de84313a81c12582ac5c4026b3a70cab7882c01dadb64e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 5.35051155090332,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeProjectiveHomologyDual.lean": {
+          "source_sha256": "089983347b25e3813d98b8ec743c4ac8bff51a079b835c4ff28885684d414ffa",
+          "olean_sha256": "d19f3e0f7879b32d782bd0e7c4c3babf86d2b9c0f41470c0f021c1b801270cdc"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.ProjectiveCohomologyEvaluation.dualZero_class": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveCohomologyEvaluation.dualIso_class": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveCohomologyEvaluation.dualIso_eval_section": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveCohomologyEvaluation.cocycle_kills_actual_boundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveCohomologyEvaluation.section_cycle_difference_boundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveCohomologyEvaluation.actualCohomologyDual_eval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 6,
+      "unexpected_count": 0
+    }
+  }
+}
