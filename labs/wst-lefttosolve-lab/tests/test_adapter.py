@@ -10,7 +10,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"src"))
 from problem_discovery import Catalogue, problem_id
 from research_matching import match
 from lease_manager import LocalReservations
-from lean_verify import sha, check
+from lean_verify import sha, check, FORMAL_COMMIT
 from submission import prepare
 
 class AdapterTests(unittest.TestCase):
@@ -53,9 +53,9 @@ class AdapterTests(unittest.TestCase):
             p=Path(tmp); (p/"proofs").mkdir(); (p/"tools").mkdir()
             proof=p/"proofs/abc.lean"; proof.write_text("theorem example : True := True.intro")
             (p/"lean-toolchain").write_text("pin"); (p/"tools/oma.sh").write_text("reviewed")
-            v={"id":"abc","accepted":True,"rc":0,"fresh_verdict":True,"checked_file":"proofs/abc.lean","proof_sha256":sha(proof),"client_commit":"0"*40,"checked_at":time.time(),"toolchain_sha256":sha(p/"lean-toolchain"),"checker_sha256":sha(p/"tools/oma.sh")}
+            v={"id":"abc","accepted":True,"rc":0,"fresh_verdict":True,"checked_file":"proofs/abc.lean","proof_sha256":sha(proof),"client_commit":"0"*40,"formal_conjectures_commit":FORMAL_COMMIT,"checked_at":time.time(),"toolchain_sha256":sha(p/"lean-toolchain"),"checker_sha256":sha(p/"tools/oma.sh")}
             receipt=p/"receipt.json"; receipt.write_text(json.dumps(v))
-            with patch("submission.approved_checkout",return_value=p):
+            with patch("submission.approved_checkout",return_value=p), patch("submission.toolchain_path",return_value=p/"lean-toolchain"):
                 out=prepare(p,"abc",receipt,p/"handoff.json",sha(proof),"theblobinc")
                 self.assertEqual(out["state"],"reviewed handoff; not sent")
                 proof.write_text("changed")
