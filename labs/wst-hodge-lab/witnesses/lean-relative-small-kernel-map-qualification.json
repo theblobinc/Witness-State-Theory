@@ -1,0 +1,59 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeRelativeSmallKernelMap",
+  "source": "lean/HodgeRelativeSmallKernelMap.lean",
+  "source_commit": "1e50cbc3cd1dc4877efee6cfbf864136a8b2ee8a",
+  "source_blob": "192a9e647a530fafa8bd90aacb8612dcba53ebf8",
+  "source_sha256": "37c487318ac122353922da3dace64b7fd55146211c4cab8388acfcaf9fe60e6e",
+  "olean_sha256": "7c3db064b4c7175ae9cfc0d911c24f2eaf52c7e40839c1dc658f71b670f1fd73",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 3,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 3,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.RelativeSmallKernelMap.smallMapAt_beta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeSmallKernelMap.inclAt_mono",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.RelativeSmallKernelMap.smallMap_incl",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeRelativeOpenCoverProjectors",
+      "source_sha256": "4cc9e94e8abe039e96c330b806191abf03ffa9aba350e9a062052577dccacc5b",
+      "olean_sha256": "a711dac4b906334b7578f2a962a4fd9faab47a051e0febc7593c4884f2888375"
+    },
+    {
+      "module": "HodgeSupportLongExact",
+      "source_sha256": "a668c427ece75bd94624bd5fc4a7b923b90c792a7c284d190c825f7e4bb25e86",
+      "olean_sha256": "6f32c31d40d846990f6b6d5de92faf5ec7ca207350eef40fc42f0a9788dadee8"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 162,
+  "scope": "A degreewise containment of actual small relative singular kernels induces a canonical chain map between the actual complexes, built via the categorical kernel universal property, with literal factorization through ambient inclusion and mono inclusion. This avoids relying on brittle underlying module-instance definitional equalities. No exact MV row or global gluing claimed yet."
+}
