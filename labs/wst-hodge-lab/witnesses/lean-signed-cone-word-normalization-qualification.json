@@ -1,0 +1,75 @@
+{
+  "schema": "wst-hodge-lean-signed-cone-word-normalization-qualification/v1",
+  "scope": "Standalone Init-only finite six-label signed affine word normalization, arbitrary supplied signed profile equality, and exact 45 literal words with normal-form permutation, phase and sign-parity checks. The typed registry linkage, actual explicit geometric cone lift/residue/Pham/Betti comparison, field-character action, DFT and projected rank are separate obligations.",
+  "input_git_blobs": {
+    "witnesses/cone-completion.json": "8188801a8db40171eb8c1aa766a6cf58730f22c8",
+    "src/tame_selected_source_binding.mjs": "ec1548c5f56e52f88d928e9037a6da462018182b"
+  },
+  "literal_words": 45,
+  "exact_literal_reparse": true,
+  "normal_forms": 45,
+  "negative_forms": 24,
+  "maximum_word_length": 9,
+  "modules": {
+    "HodgeSignedConeWordNormalization.lean": {
+      "source": "lean/HodgeSignedConeWordNormalization.lean",
+      "git_blob_sha1": "c10db8e362309e9d2c0aead7fe7cc63b3458de19",
+      "source_sha256": "316aaddf5b8e291b7db4651d6150661891f168ea96646a46d130b074b106b487",
+      "olean_sha256": "f57c294209a9510b8f76b7905b8aae3a598f415d953f6054a60de4cdff158310",
+      "log_sha256": "825cf1f80e5a6413cc97f83766eb6c36f4103a3f224d2aa1d7c2ab50a6c048cf",
+      "receipt_sha256": "8d8d8b01aea52c95191be7bd8cbd252046eaf869551c3278bde5436693bfc0b3",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "imports": [
+        "Init"
+      ],
+      "hodge_dependency_artifacts": {},
+      "mathlib_dependency_oleans": {},
+      "seconds": 2.071,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 11,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SignedConeWordNormalization.plus_assoc6": [],
+          "WST.Hodge.SignedConeWordNormalization.plus_zero6": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.initial_materialize": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.normalize_step": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.normalize_fold": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.normalized_eq_word": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.evaluate_normalized": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.literal_count": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.exact_forms": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeWordNormalization.exact_forms_valid": [],
+          "WST.Hodge.SignedConeWordNormalization.negative_forms_count": []
+        }
+      },
+      "output": "'WST.Hodge.SignedConeWordNormalization.plus_assoc6' does not depend on any axioms\n'WST.Hodge.SignedConeWordNormalization.plus_zero6' depends on axioms: [propext]\n'WST.Hodge.SignedConeWordNormalization.initial_materialize' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeWordNormalization.normalize_step' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeWordNormalization.normalize_fold' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeWordNormalization.normalized_eq_word' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeWordNormalization.evaluate_normalized' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeWordNormalization.literal_count' depends on axioms: [propext]\n'WST.Hodge.SignedConeWordNormalization.exact_forms' depends on axioms: [propext]\n'WST.Hodge.SignedConeWordNormalization.exact_forms_valid' does not depend on any axioms\n'WST.Hodge.SignedConeWordNormalization.negative_forms_count' does not depend on any axioms"
+    }
+  }
+}
