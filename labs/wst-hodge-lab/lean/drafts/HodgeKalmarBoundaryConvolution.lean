@@ -95,12 +95,19 @@ theorem twoConvolution_factor (p q : ℤ) (i j : ℕ) :
               geometricWeight q b * inverseGeometricCoeff q (j - b)) := by
         apply Finset.sum_congr rfl
         intro a ha
-        rw [← Finset.mul_sum]
-        apply Finset.sum_congr rfl
-        intro b hb
-        ring
-    _ = _ := by
-        rw [← Finset.sum_mul]
+        calc
+          (∑ b ∈ Finset.range (j + 1),
+              geometricWeight p a * geometricWeight q b *
+                inverseGeometricCoeff p (i - a) * inverseGeometricCoeff q (j - b))
+              =
+            ∑ b ∈ Finset.range (j + 1),
+              (geometricWeight p a * inverseGeometricCoeff p (i - a)) *
+                (geometricWeight q b * inverseGeometricCoeff q (j - b)) := by
+                  apply Finset.sum_congr rfl
+                  intro b hb
+                  ring
+          _ = _ := by rw [Finset.mul_sum]
+    _ = _ := by rw [← Finset.sum_mul]
 
 /-- All bivariate coefficients of G_p(X)G_q(Y)A_p(X)A_q(Y) are those
 of the constant series 1. -/
