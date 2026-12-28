@@ -6,7 +6,7 @@ This is a proof plan with explicit outstanding kernel obligations, not a theorem
 
 - Actual Fermat point-relative H8 is infinite cyclic, with the chart-independent ordered generator; all other point-relative homology vanishes (`HodgeFermatAmbientPointOrientation`).
 - Actual boundary-relative cube class restricts at every interior point to the canonical translated ambient local orientation. Arbitrary positive dilation and translation are now qualified (`HodgeCubeInteriorOrientation`, `HodgeFermatAmbientCubeOrientation`, `HodgeFermatAffineCubeOrientation`).
-- Actual positive-degree relative supported homology Mayer–Vietoris gluing is available on quotient representatives (`HodgeSupportHomologyGluing`); the open-support comparison and categorical transport must be verified before use.
+- Actual positive-degree relative supported homology Mayer–Vietoris gluing is available on quotient representatives (`HodgeSupportHomologyGluing`); the actual open-support and literal local-pair comparison are now qualified (`HodgeSupportHomologyComparison`, `HodgeSupportHomologyLocalPair`).
 - Actual positive-degree supported cohomology long exactness is independently qualified; this does not by itself prove homology fundamental class gluing.
 
 ## 1. Compact convex support in a coordinate space
@@ -33,4 +33,4 @@ Take K equal to the compact Fermat manifold. Its complement is empty. The actual
 
 ## Qualification policy
 
-Each step must be tied to actual relative complexes, true support subsets, and genuine restriction morphisms (inclusion of complements). Do not substitute external abstract ranks or assume injectivity/vanishing for general compact K. Kernel-qualified local rank and overlap identities are prerequisites but not sufficient for the global theorem. Currently Steps 1–4 are mathematical proof obligations, not completed Lean results; this document is an implementation roadmap.
+Each step must be tied to actual relative complexes, true support subsets, and genuine restriction morphisms (inclusion of complements). Do not substitute external abstract ranks or assume injectivity/vanishing for general compact K. Kernel-qualified local rank and overlap identities are prerequisites but not sufficient for the global theorem. Step 1 is now kernel-qualified by `HodgeCompactConvexSupport` and `HodgeCompactBoxSupport`: actual canonical compact convex/closed box restriction is an isomorphism in all degrees, without full-dimensionality. The finite compact chain-witness ingredient of Step 3 is also qualified by `HodgeCompactChainWitness`. The compact chart cube geometry (not the orientation-class equality yet) is qualified by `HodgeFermatCompactChartCube`. Steps 2, 3's remaining class-level continuity and finite refinement, and Step 4 remain mathematical proof obligations; this document is an implementation roadmap.
