@@ -1,0 +1,10 @@
+{
+  "id": "wp-hodge-conjecture",
+  "agent_txt": "https://lefttosolve.com/p/wp-hodge-conjecture/agent.txt",
+  "brief_sha256": "d70a9a77f3bf82f1d995cd7b610af053770b656d0579484cb0189cc0a358767d",
+  "exact_target_sha256": "9f470f9ffcf20d56ba49e87b59fb57e21ac2ae6f634ea360dcf4d3a4af14c4bd",
+  "required_import": "OMAStatements.S_wp_hodge_conjecture",
+  "upstream_declaration": "OMA.S_wp_hodge_conjecture.main",
+  "status": "Live brief template extraction passed on Production-4; proof not checker qualified",
+  "scope": "Source-bound metadata only; full agent.txt retained in private runtime contract snapshot."
+}
