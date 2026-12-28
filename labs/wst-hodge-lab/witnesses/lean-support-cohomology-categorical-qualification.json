@@ -1,0 +1,115 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeSupportCohomologyCategorical",
+  "source": "lean/HodgeSupportCohomologyCategorical.lean",
+  "source_commit": "2707782fa0ef938aaab6aa89d9ba2c8933d96f2f",
+  "source_blob": "46299d4e359befd791f4404988d822d23864ad39",
+  "source_sha256": "23dfe00c89a12e7ad5eab7084bba94cc4b5341d98bde2b12594ff9e675c2385e",
+  "olean_sha256": "fb4214b6ab25692dc6cb3b03c2b450366e8060db0625b8e2f1162e7ac1f04cd2",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 10,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 10,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.previousBoundary_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.liftCycle_i",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.liftCycle_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.liftCycle_intoZ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.quotientMap_mk",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.quotientMap_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.quotientMap_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.explicitCohomologyEquiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.explicitCohomologyEquiv_natural",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.SupportCohomologyCategorical.explicitCohomology_zero_of_isZero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeSupportLongExact",
+      "source_sha256": "a668c427ece75bd94624bd5fc4a7b923b90c792a7c284d190c825f7e4bb25e86",
+      "olean_sha256": "6f32c31d40d846990f6b6d5de92faf5ec7ca207350eef40fc42f0a9788dadee8"
+    },
+    {
+      "module": "HodgeProjectiveHomologySplitting",
+      "source_sha256": "dc54b9a9313255f2aab4cfeb5f1e01c8db70b2d38e94862684614f68384d1f4f",
+      "olean_sha256": "638a9738e952bb2fff8cc7a6caa1c442f9e2b9736821d182b8a3d2d8140109d7"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 159,
+  "scope": "For arbitrary integral nonnegative cochain complexes, the precise positive-degree explicit cocycle/coboundary quotient used in supported cohomology Mayer–Vietoris agrees naturally with Mathlib categorical cohomology. Literal representative beta, induced mapH naturality and categorical IsZero to elementwise quotient vanishing are verified. No global supported Thom-class gluing or geometric compactness is asserted."
+}
