@@ -1,0 +1,113 @@
+{
+  "schema": "wst-hodge-lean-augmented-contractible-space-qualification/v1",
+  "scope": "Actual augmented singular complex of any actual nonempty space with a supplied actual ordinary singular chain homotopy from identity to the actual constant point map is contractible; actual constant factorization through singleton, shifted Homotopy, actual id→0 and categorical homology zero in all degrees. Geometric homotopies and rank-one induction supplied separately.",
+  "finite_checks": {
+    "actual_continuous_constant_factorization": true,
+    "constant_augmented_null_homotopy": true,
+    "actual_augmented_contraction_under_ordinary_prism": true,
+    "actual_augmented_homology_zero_every_degree": true
+  },
+  "modules": {
+    "HodgeAugmentedContractibleSpace.lean": {
+      "source": "lean/HodgeAugmentedContractibleSpace.lean",
+      "git_blob_sha1": "261598d22b370ff0801727368e85139cbba64159",
+      "source_sha256": "c307d2ef4882b53b51f7ca6c44220fbfdde1fe1cea88cb84a10aeb19c3aa9e94",
+      "olean_sha256": "8c2f14c6a3396ed0d65d8783ed7bc74f6c79dc535a16b951a2c1308dcb7d544d",
+      "log_sha256": "0a055e0b934dd531f82a81b6a2aad0684bd9590a2ee6a34c0c0d5584e55c92a5",
+      "receipt_sha256": "97c1995f4c62e3629757c294c6de09a7bf7e916ab5550c5732994465e641b448",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSingularAlexanderWhitney": {
+          "source_sha256": "f600d4bffca9339d62cc2e2ab2e21022436f1573078ae1bde286fa5dba5be5d9",
+          "olean_sha256": "0ba6a22a76e86702b3b5a3702c489fa8e7645932499e4dbd6d8b63086a5d6b63"
+        },
+        "HodgeSingularCapDifferential": {
+          "source_sha256": "12695ff03fc7e0935949bd47c5d3546d22e60a2cce1bbbe7381bacc5ff6b1024",
+          "olean_sha256": "ef5624f25e3857a47f20c09be61a6b3cb4807a718c83643f1f452729ad97a3c6"
+        },
+        "HodgeOrderedSingularCup": {
+          "source_sha256": "8baa536d220a159471e6c2c070536e35e77a19170db9b3db92877c6addd67b37",
+          "olean_sha256": "b20c9e1a054ea0bbc541573ce9ff6ab78537351a07ff638c13629053846455c1"
+        },
+        "HodgeSingularPointCup": {
+          "source_sha256": "1e8f299f7dcec6ebde0838dfa27f7d898f773201035daae4447e58d36109d034",
+          "olean_sha256": "2a4fac96193f297ac1c5359c8067c0b0dcc628a1199361838cf155a32047f6fa"
+        },
+        "HodgeRelativeSingularCohomology": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd"
+        },
+        "HodgeAugmentedSingularComplex": {
+          "source_sha256": "3d96d8d750acb46d2e7a15e4bc47a0bbee51936d32b5d919e7f4318e14f92eb9",
+          "olean_sha256": "dfd2eb73d88784d387a60074d2210745974c7df6d460188ae85c445abca78cc2"
+        },
+        "HodgeAugmentedPointBasis": {
+          "source_sha256": "fbeb0768226d6506a463fb0b483742044b6a8f3ba33eecfff72c589f931f523d",
+          "olean_sha256": "10752990b94fd5ebdb28da2d7587cb726053f2ee732ccc4054f41d2c47a6ca8a"
+        },
+        "HodgeAugmentedPointContraction": {
+          "source_sha256": "ca38009f8219509dd35fdb4138e50e61476aa2ae87d8c4d4bce8e031f5723803",
+          "olean_sha256": "2f5d010c86c46fd0d262d785e0bc15b6326b80fe8659d0bb43829193f50f9600"
+        },
+        "HodgeAugmentedSingularHomotopy": {
+          "source_sha256": "793191f13d4912019ed39e77a572009e686582571e9ba95337c55c8aa581948f",
+          "olean_sha256": "14671cd4717a3aa5db16694ce4f7d102413da51849fee4c96f63936041ac5b1e"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Algebra/Homology/Homotopy": "54b14c33023456d9a6a381beb90c21049e104dbdcca6e0f2c0c3273b4b258a21",
+        "Tactic/Ring": "d63e8217a9f5786c3f673020dd6db2ac45b5d72ff1185a899d431b3e80005c7e",
+        "Algebra/BigOperators/Intervals": "c396aff316bccfef726e56a7278bce470b8f6eb8ac8ee351a2571d0af6f36a0c",
+        "Algebra/BigOperators/Ring/Finset": "cb6bbc7bb64dcfb91cd93bc6d782b492b7500932586d3283d7a880b7f75e47ce",
+        "AlgebraicTopology/SingularHomology/Basic": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Algebra/Category/ModuleCat/Abelian": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Algebra/Category/ModuleCat/Colimits": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "AlgebraicTopology/SimplexCategory/Basic": "c9f76594ecabd3027bcbcb31c8c9f11f31c1c501e9097fee1430078fed1d8803",
+        "Tactic/Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Tactic/NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "LinearAlgebra/Quotient/Basic": "0b7ca7d9a0ddceb00f9891bb8a763b379c175a123c506e9237bcb32a12e024ff",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 2.924,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 4,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.AugmentedContractibleSpace.constantAt_factor": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AugmentedContractibleSpace.constantAugNull": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AugmentedContractibleSpace.augmentedContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.AugmentedContractibleSpace.augmentedHomology_isZero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "4 audited declarations; all standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
