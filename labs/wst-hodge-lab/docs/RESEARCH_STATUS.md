@@ -453,3 +453,6 @@ The extracted [HodgeRadialDiskCore](../lean/HodgeRadialDiskCore.lean) now qualif
 
 
 [HodgeSupportedSingularCap](../lean/HodgeSupportedSingularCap.lean) now qualifies the actual relative cochain ambient annihilator, naturality of actual front-face restriction under inclusion, cap annihilation of actual inclusion images in every degree, the actual relative integral chain quotient lift to absolute target chains and supported (2,4) differential identity (nine standard-only audits). This is an actual supported chain-level cap operation, not yet descent to supported cohomology/homology classes, relative support excision, Thom or Chern comparison. No rank change.
+
+
+[Localized cap image via small-cover comparison](LOCALIZED_CAP_SMALL_COVER.md) gives a classical chain-level support reduction: for a closed support Z, A=X∖Z and open U⊃Z, represent an ambient cycle small for U,A and split into included U/A chains. The relative cochain kills the A summand; the actual local U cap class and independence of decomposition, small cycle and relative cochain representative follow by injective inclusion, small comparison and actual cap differential identities. This is the route from the qualified chain-level cap to genuine localized support, before Thom normalization and duality, not a kernel qualification. No rank change.
