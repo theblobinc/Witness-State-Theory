@@ -1,0 +1,70 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatHyperplaneSquare.lean",
+  "source_commit": "87e4c6b7594dbda84c086f3c2503d32014e21abe",
+  "source_git_blob_sha1": "27534729d56a340e254ee46c4e35982b5407b21f",
+  "source_sha256": "7cc2f5057cc42c73142c8073a6a299c88bae57f3ca0e7c4f85ab45ff02fc344e",
+  "olean_sha256": "d34a1ddca5277d7931402b06d214c8065fd042fb74fb2b1d11c99611174ca5f8",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatCoordinateChart": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "HodgeFermatHausdorff": "81cb3ee2c9562371f9cfcf9a027ddbd5db37eb647468ea9cf1efc056665993cc",
+    "HodgeFermatProjectorAction": "65f40589bde63c24c12efae1ad9646e76825d8884c0713fe664f8fc0c829e373",
+    "HodgeFermatTautologicalTrivialization": "49df89fe142566e35fe56405e4ac9c4f4315d67f789f2456702504a1794ac6a2",
+    "HodgeFermatDualLine": "843c8a764367d168519f3d056450a254126926547a65a01b6a91343fe1bc8d21",
+    "HodgeFermatFourCharts": "d4caafc12acaeb9b6a2aae14577b15796f80bd9330f208041be494b3d0e3c849",
+    "HodgeFermatLocalGraph": "e4bc2017bfbefb08119e2704203b56ab8f318bcf89429ab963be79215870172f",
+    "HodgeFermatLocalRootCore": "745b223fddf1a53c213cda96ac84fc1b01c78ddf0d1e2988dac3b2daa4fcd687"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "warnings": [
+    "One unused-variable linter warning at line 70 for existential nonzero witness ha, used in the chart construction implicitly."
+  ],
+  "axioms": {
+    "WST.Hodge.FermatHyperplaneSquare.pair_coordinateRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatHyperplaneSquare.section_zero_iff_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatHyperplaneSquare.commonZero_iff_frame": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatHyperplaneSquare.freePosition_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatHyperplaneSquare.chart_free_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatHyperplaneSquare.chart_section_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatHyperplaneSquare.chart_commonZero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatHyperplaneSquare.commonZero_chart_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual hyperplane sections associated with coordinate rows 0 and 1; common zero set chart cover with two distinct dropped coordinates different from 0 and 1, distinct free Fin 4 positions and exact normalized section scalars equal to those free coordinates. Common zero set locally corresponds exactly to their simultaneous vanishing in the open four-coordinate model.",
+  "not_claimed": "No differentiability, tangent normal bundle, transversality, Thom class, Chern class, cycle-class comparison, algebraic Proj, or Hodge theorem."
+}
