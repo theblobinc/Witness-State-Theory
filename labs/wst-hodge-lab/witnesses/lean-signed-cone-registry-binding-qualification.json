@@ -1,0 +1,118 @@
+{
+  "schema": "wst-hodge-lean-signed-cone-registry-binding-qualification/v1",
+  "scope": "Exact typed linkage of all 45 signed cone orbit words to zero-based registry rows 2248..2292, normalized-vs-direct integer profile pointwise equality, and typed selected p2/p3 descriptor routing when row is in cone segment. Actual geometric residue/Pham/Betti comparison, field projection, DFT and projected rank remain separate.",
+  "input_git_blobs": {
+    "lean/HodgeSignedConeProfileBinding.lean": "711fb86e8fa17af2214fd00d74a529d4cbf04bdb",
+    "lean/HodgeTameSourceDescriptorRegistry.lean": "77dbeebeb09f474170757832663aea030cb5d5a1",
+    "lean/HodgeSignedConeWordNormalization.lean": "c10db8e362309e9d2c0aead7fe7cc63b3458de19",
+    "witnesses/cone-completion.json": "8188801a8db40171eb8c1aa766a6cf58730f22c8"
+  },
+  "cone_rows": 45,
+  "row_interval_zero_based": [
+    2248,
+    2292
+  ],
+  "raw_and_typed_words_exact": true,
+  "selected_p2_and_p3_cone_routing": true,
+  "modules": {
+    "HodgeSignedConeRegistryBinding.lean": {
+      "source": "lean/HodgeSignedConeRegistryBinding.lean",
+      "git_blob_sha1": "37ab64e3a88c15308d210457633cdf35a8106084",
+      "source_sha256": "cc4fcd60d1da97905d6c92fc588dc534e9b773653bcf4eda5c2a222fe9f7d405",
+      "olean_sha256": "41e559d34c8b97d359450883518893e7aa9aa6b73aad5b9a264ea378e32289b2",
+      "log_sha256": "28adba273ea8b7dc166c3bfbad962e57765cfcb892496b22dec6202453cccdc8",
+      "receipt_sha256": "b6963459810e4a663ec95311e00e201d8034723cad6801f2ccdc7513030606cd",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSignedConeProfileBinding": {
+          "source_sha256": "4d51cc844610671fe875cfd91ad73cacf9ad2ee97579567122d274cd02439978",
+          "olean_sha256": "8e20ee328b4412ed8f77bac89bcfb3b56dac40bae5fe94c5cc47fab49c336937"
+        },
+        "HodgeTameSourceDescriptorRegistry": {
+          "source_sha256": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+          "olean_sha256": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8"
+        },
+        "HodgeTameManifestSelectors": {
+          "source_sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean_sha256": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        },
+        "HodgeSignedConeSurfaceArithmetic": {
+          "source_sha256": "89c9007c4019bc3cad365c730abb360da5b1e4171e8516a6521f03a5b9796d9f",
+          "olean_sha256": "948ae0cb656c769fb72487b6913625087056c0a7138e8dccfccca86d4fc441e8"
+        },
+        "HodgeConeFirstDifferenceLift": {
+          "source_sha256": "cb635cdcd2965631393b7bea0161e6a09dc68e513905947116ce5d43d681916a",
+          "olean_sha256": "fd9d9048cfdb45c9e347f21de341d6f4cdbb4fabc21e7254c4fdf167ef609de3"
+        },
+        "HodgeSignedConeWordNormalization": {
+          "source_sha256": "316aaddf5b8e291b7db4651d6150661891f168ea96646a46d130b074b106b487",
+          "olean_sha256": "f57c294209a9510b8f76b7905b8aae3a598f415d953f6054a60de4cdff158310"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 3.377,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 9,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SignedConeRegistryBinding.raw_words_exact": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.typed_words_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.raw_row_cone": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.typed_descriptor_cone": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.typed_row_cone": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.typed_row_literal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.typed_row_profile": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.selected2_cone_literal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeRegistryBinding.selected3_cone_literal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.SignedConeRegistryBinding.raw_words_exact' depends on axioms: [propext]\n'WST.Hodge.SignedConeRegistryBinding.typed_words_exact' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeRegistryBinding.raw_row_cone' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeRegistryBinding.typed_descriptor_cone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeRegistryBinding.typed_row_cone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeRegistryBinding.typed_row_literal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeRegistryBinding.typed_row_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeRegistryBinding.selected2_cone_literal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeRegistryBinding.selected3_cone_literal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  }
+}
