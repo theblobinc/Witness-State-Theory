@@ -1,0 +1,105 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "scope": "Actual punctured (n+1)-cube and its pulled-back cubical boundary and open collar. Boundary⊆puncture, collar⊆puncture for ε<1/2, straight radial homotopy fixes pulled boundary and preserves pulled collar, endpoint hits pulled boundary and collar for ε>0. Actual pair endpoint chain maps are literally zero. No induced prism or relative contraction claimed.",
+  "modules": {
+    "HodgeCubePuncturePairSupport": {
+      "source": "labs/wst-hodge-lab/lean/HodgeCubePuncturePairSupport.lean",
+      "git_blob_sha1": "61b2dbc60626550fd6076a29a7779e54885a1b7c",
+      "source_sha256": "8a69ba9e8a47c5d6f070d201f2eab76eb89aa2d1070b83a2c75a97f8a30ade22",
+      "olean_sha256": "cfcfdb2be1ef76378d8f5d172b55b6f96447e2be6cc7d248afa8ade1d714bf1d",
+      "log_sha256": "40b7fa5ec80f858d03ede421e0f6fe9b3e6dc8f1ad97f19be9d24b8a27285f7d",
+      "receipt_sha256": "61c034bfb07c1726b0bc72c9749a74dafba62f1cba8bf1acbc773740db2732ab",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeCubeRadialHomotopy": {
+          "source_sha256": "127b8304de6511d7c3dc2f2bee67851695f0e683a948ad1b0a7338ae3a40e75e",
+          "olean_sha256": "afffde94d9a93a8d0d715cf626ccc1bb06b4432c4bffb721917c1de1b3ee3254"
+        },
+        "HodgeCubeRadialPair": {
+          "source_sha256": "8a872ebe4af3ecf78b6fb1340e83889906b2329f5f180107c3a0e3b634aad41b",
+          "olean_sha256": "5160ce420c24c8f1503bb8287516e6675b5065c2d47e50880339d556dcb570b9"
+        },
+        "HodgeOpenFamilyKernel": {
+          "source_sha256": "c5bf3b2b1bf9291f9e273dc9c9c8f595e745aebf1b023738f8a12f19e1dcacc1",
+          "olean_sha256": "6374bf7ba1d04394ddfd401b7e8ece31b97cef7ac2e9eba8f7a851d6296a0b87"
+        },
+        "HodgeRelativePairMap": {
+          "olean_sha256": "901430a966dea6df271b4deca85187214867c367d9383daf94cf9d604b3f4031"
+        },
+        "HodgeNestedRelativeComparison": {
+          "source_sha256": "9767980f68968d185d1553a8a17d0753050d10d79807557a3492531441b02171",
+          "olean_sha256": "2379d4d4c1bd596b5bd607610d15477f671b5e699f6cdff97eca3e81c4e28521"
+        }
+      },
+      "seconds": 40.457686509995256,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 11,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.CubePuncturePairSupport.punctureEndpoint_eq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.relativeMap_all_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.boundaryEndpoint_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.collarEndpoint_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.boundary_subset_puncture": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.collar_subset_puncture": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.pull_boundary_fixed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.pull_boundary_preserved": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.pull_collar_preserved": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.endpoint_boundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.CubePuncturePairSupport.endpoint_collar": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
