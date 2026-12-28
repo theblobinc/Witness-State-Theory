@@ -2,7 +2,7 @@
   "track": "hodge",
   "title": "Hodge conjecture",
   "problem_id": "wp-hodge-conjecture",
-  "upstream_status": "open; catalogue source Wikipedia list (not formalized)",
+  "upstream_status": "open; catalogue unformalized-source label, actual brief contains proposed formal target requiring statement review",
   "source_lab": "wst-hodge-lab",
   "search_query": "Hodge conjecture integral Fermat sextic cycle class residue comparison algebraic cycles rational Hodge",
   "submission_enabled": false
