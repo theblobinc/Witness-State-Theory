@@ -1,0 +1,82 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeAugmentedRelativePair",
+  "source_path": "lean/drafts/HodgeAugmentedRelativePair.lean",
+  "source_commit": "ee2aa4a76d761fe2091c3251022a6dbf1ce6d57d",
+  "source_git_blob": "66270959c5b7be597d17320ec777b5e0fb967b46",
+  "source_sha256": "86c0f92fa9fcce0c585ec7c4d92874bd038119424772c224511defd4056fb2ee",
+  "olean_sha256": "5ee868fb714e0b37d00de12d78f7992cb0a395150c98726464894e730dac7838",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.shiftedRelative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.augProjection",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.augInclusion_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.augProjection_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.augPair_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.augmentedPair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.shiftedHomologyIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.AugmentedRelativePair.relativeAugmentedConnecting",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual augmented pair D(A)→D(T)→shiftedRelative, bottom affine integer identity inclusion and zero projection into zero object PUnit; actual relative quotient in degree n+1; degreewise injectivity/surjectivity/exactness and composition zero; categorical shifted homology iso and relativeAugmentedConnecting actual H_{k+1}(T,A) ≃+ augmented D(A).H(k+1) under IsZero middle adjacent homology. No ambient acyclicity or sphere rank-one assumed/proved here."
+}
