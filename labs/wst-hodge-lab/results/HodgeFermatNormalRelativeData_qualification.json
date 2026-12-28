@@ -1,0 +1,51 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatNormalRelativeData.lean",
+  "source_commit": "b79f08b454fd492fc2ea380d45c2122643a6ceae",
+  "source_git_blob_sha1": "4535f999d52b16eb3552114beb7fc483a3c44378",
+  "source_sha256": "1df829ec9f6adb5e6711945865d9705f3beb137d5432c643c5a08214f90eb1ea",
+  "olean_sha256": "4bc553ffae1425230c6a27c86f2aecb40099f0d58b354eb95541dcdaaa1d7002",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatNormalPairPointwise": "a7f844ca2db139a9f9e38ffa0a309aedbe3b7e6c78b396941580b9e5b027b80d",
+    "HodgeGeneralPrismRelative": "6a8835325f834f1f7f9647e150e385d9432b0bf1337d8720c4fbab15aae515ca"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.FermatNormalRelativeData.simplexTime_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalRelativeData.project_after_include": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalRelativeData.normalPairH_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalRelativeData.normalPairH_bottom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalRelativeData.normalPairH_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalRelativeData.normalPairChainHomotopy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual Fermat local normal-box pair to/from actual normal-ball pair, with explicit continuous simplex-time reparameterization, strict project after include, complement-preserving homotopy with actual endpoint composites, and genuine categorical relative chain Homotopy between inclusion-after-projection and identity.",
+  "not_claimed": "Packaged induced homology isomorphism, primitive normal generator, Thom/Chern classes, cycle-class comparison, Hodge theorem."
+}
