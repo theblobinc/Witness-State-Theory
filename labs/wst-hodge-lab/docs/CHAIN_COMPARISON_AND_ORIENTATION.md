@@ -175,3 +175,8 @@ an unconditional sextic Lean theorem or the general Hodge conjecture.
 ## Executable orientation witness checker
 
 [`src/oriented_top_chain.py`](../src/oriented_top_chain.py) accepts top simplex vertex tuples in increasing-vertex orientation, constructs signed facets, rejects missing or excess incidences, propagates signs from the chosen root through the dual graph, checks consistency and connectivity, and independently re-accumulates the entire boundary. It produces a primitive top-cycle coefficient vector up to the chosen root sign. This validates the finite oriented closed pseudomanifold chain conditions, not manifold links, a geometric realization, or absolute complex orientation. The latter remain external geometric bindings. `python3 -m unittest discover -s tests -p test_oriented_top_chain.py -v` passed all eight tests locally in a matching repository layout, including simplex-boundary dimensions 1–7, point, disconnected, duplicate, bad incidence and the six-vertex nonorientable RP² triangulation. These are regression controls, not a sextic triangulation certificate.
+
+
+## Orientation Lean author compile
+
+The explicit singleton-sum revision (`58f53d88`) has terminal VM1 compile exit 0 and three target axiom audits with only standard axioms. [Source-bound author receipt](../witnesses/oriented-top-chain-author-receipt.json). This is a kernel-checked finite incidence calculation at its stated premises; reconciliation into the aggregate inventory, the actual geometric orientation and the triangulation/comparison remain separate. The initial failed revision is excluded.
