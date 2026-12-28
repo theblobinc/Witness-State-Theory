@@ -1,0 +1,58 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeFermatChartLinearizationHomology",
+  "source": "lean/HodgeFermatChartLinearizationHomology.lean",
+  "source_commit": "5756fd8b8d4f340ee635dee518ba05ea884f1d06",
+  "source_blob": "393f98883596b4aaab6602b6aada139f1a21354d",
+  "source_sha256": "2f5ad9e7565cbb583f67e21f1eed1e72b3ee2a84735cce3314f21d841ca7819f",
+  "olean_sha256": "7c0783ae05d390c722b483a8387802430178e0c4219df4778469716f946e8394",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 3,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 3,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatChartLinearizationHomology.chartHomotopy_support",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartLinearizationHomology.chartHomotopy_endpoints",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatChartLinearizationHomology.actualOverlap_chart_homology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatNormalHomology",
+      "source_sha256": "7d2687d974db63a0b39c4abaa5f51bb21b228c5c4f5aeb2b27c52044d0b0be78",
+      "olean_sha256": "4b31018172f64d86a6d10a3d4f644bbd8cc4a09c3403e4b51f278d7c7d00ad51"
+    },
+    {
+      "module": "HodgeFermatTransitionPair",
+      "source_sha256": "1b0869e3abf923da9bff10cd75ae3a492713d710d07ca22c0557f128166a72c3",
+      "olean_sha256": "0ed2d2b9a73f28c0bfd6eed7f87de220b5d00909baf218675a6d9dc63f163162"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 38,
+  "scope": "At any actual Fermat chart overlap there exists a positive radius and a pair homotopy from its invertible first-order coefficient to the literal centered coordinate ratio transition, from the common small source ball and its puncture into ambient C^4 and its puncture. Actual induced relative integral homology maps agree in every degree. No equal source/target ball radii assumed; does not yet identify complex-linear coefficient homology map with integral orientation generator, nor prove global chart orientation."
+}
