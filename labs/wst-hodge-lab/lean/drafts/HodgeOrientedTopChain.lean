@@ -35,7 +35,15 @@ theorem boundary_eq_difference (l r : F → T)
   unfold boundaryCoefficient
   simp_rw [hs]
   rw [Finset.sum_sub_distrib]
-  simp
+  have hsum (a : T) : (∑ t, if t = a then c t else 0) = c a := by
+    calc
+      (∑ t, if t = a then c t else 0) = (if a = a then c a else 0) := by
+        apply Finset.sum_eq_single
+        · intro b _ hb
+          simp [hb]
+        · simp
+      _ = c a := by simp
+  rw [hsum, hsum]
 
 def Adjacent (l r : F → T) (t u : T) : Prop :=
   ∃ f, (l f = t ∧ r f = u) ∨ (l f = u ∧ r f = t)
