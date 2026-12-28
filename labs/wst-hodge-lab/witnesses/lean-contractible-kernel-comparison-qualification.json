@@ -1,0 +1,115 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "scope": "Generic split exact sequence of integral chain complexes. Given actual chain maps i,q with i injective and range i=ker q, degreewise linear section s of q, and Homotopy (id K) 0, the actual q is a chain homotopy equivalence and all-degree homology iso. No geometric premise discharged here.",
+  "modules": {
+    "HodgeContractibleKernelComparison": {
+      "source": "labs/wst-hodge-lab/lean/HodgeContractibleKernelComparison.lean",
+      "git_blob_sha1": "13e468b4ebd53e6b480f0f14f4f3f55afd6ecde0",
+      "source_sha256": "26d0a263f64fe19fbcae6ec7664511ed7c8e681b2a0437c064fe974b9ac6c48d",
+      "olean_sha256": "e4d41f422a060eb01f31145074c70a7108ab4ad7c1c92a97b5c9cfa639ddac7e",
+      "log_sha256": "82d33ecf6a3e838b73fede5d87a99bdb1b3912077dee4badd71362a2201b0345",
+      "receipt_sha256": "ce5e9ecb7aa8c5695ca6c5aa0d154a3ab4f9ca90fef36e6459b46bae7be26d7d",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {},
+      "mathlib_dependency_oleans": {
+        "Mathlib/Algebra/Homology/Homotopy.olean": "54b14c33023456d9a6a381beb90c21049e104dbdcca6e0f2c0c3273b4b258a21",
+        "Mathlib/Algebra/Category/ModuleCat/Basic.olean": "26c1f90c7b191f4269c5e0bc76b3b5b24d1bab8c5d9187c715b18544cbd70cfc",
+        "Mathlib/Algebra/Category/ModuleCat/Abelian.olean": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e"
+      },
+      "seconds": 4.827637612994295,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 16,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.ContractibleKernelComparison.iq_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.exists_projection": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.pAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.p_beta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.ip_beta": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.retractAt_comm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.retractAt_q": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.i_retractAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.r_q": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.q_r": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.rAt_comm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.inv_q": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.q_inv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.retractHomotopy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.comparisonEquiv": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ContractibleKernelComparison.comparisonHomologyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
