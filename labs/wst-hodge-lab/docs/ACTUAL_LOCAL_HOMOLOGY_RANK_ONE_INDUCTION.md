@@ -1,11 +1,8 @@
 # Actual higher local rank-one homology: sphere induction
 
-**Status (2026-12-28 UTC):** explicit classical dependency plan for
-the requested higher-dimensional local integral homology theorem.
+**Status (2026-12-28, 01:16 BC):** the actual higher-dimensional cubical local integral homology theorem is now kernel-qualified. The historical dependency plan below is retained as the proof architecture.
 It uses the already qualified actual cube/sphere homeomorphism and
-the actual two-open-cover chain comparison. It does not assume a
-kernel-qualified general Mayer–Vietoris sequence or assert that the
-higher local rank-one theorem is already qualified.
+the actual two-open-cover chain comparison. The final proof uses the explicitly qualified actual two-cover connecting equivalence, not an assumed general Mayer–Vietoris sequence.
 
 ## 1. Use a shifted augmented complex, not an ad hoc H₀ convention
 
@@ -162,3 +159,7 @@ Chern comparison or Hodge theorem.
 - [Actual relative augmented sequence](../lean/drafts/HodgeAugmentedRelativePair.lean) has degreewise exactness and the shifted relative connecting isomorphism under two adjacent ambient acyclicity premises. [Actual cube-boundary augmented sphere equivalence](../lean/HodgeCubeBoundaryAugmented.lean) qualifies induced all-degree homology transport.
 - [Actual puncture homology reduction](../lean/HodgeCubeLocalSphereReduction.lean) now composes the actual relative connecting map, cube boundary/sphere homeomorphism and actual boundary-to-puncture homology equivalence, giving H_{n+1}(B^{n+1},B^{n+1}−{0})≃H_{n+1}(D(S^n)) assuming ambient augmented acyclicity. [Actual puncture orientation](../lean/HodgeCubePuncturePrimitive.lean) proves that the ordered original cube chain's homology class splits an integral summand through the closed functional with value +1.
 - Thus the outstanding rank-one endpoint has been reduced to the actual augmented acyclicity of contractible spaces, small-cover comparison and sphere induction. The point-support orientation is not yet asserted as an isomorphism of the *entire* local group until rank one is qualified.
+
+## Final qualification, Dec 28 01:16 BC
+
+The actual [sphere rank-one theorem](../lean/HodgeSphereRankOne.lean) and [actual cubical local theorem](../lean/HodgeCubeLocalRankOne.lean) are fully kernel-qualified. The latter returns actual H_{n+1}(B^{n+1},B^{n+1}−{0}) ≃+ ℤ for all n≥0, and the canonical integral orientation isomorphism with forward actual cocycle evaluation and inverse actual ordered cube class map. The class evaluates +1. [Sphere receipt](../witnesses/lean-sphere-rank-one-qualification.json) and [local cube receipt](../witnesses/lean-cube-local-rank-one-qualification.json) verify exact pinning and 6+3 standard-only declarations, rc0, no sorryAx. The prior explicit unqualified drafts and timeout reports are retained solely as historical status. No geometric global orientation or Hodge theorem claimed. The next work is actual normal-ball and open-neighborhood transport, chart transitions, support gluing, fundamental class and Thom/Chern.
