@@ -1,0 +1,69 @@
+{
+  "schema": "wst-hodge-lean-nonlinear-family-profiles-qualification/v1",
+  "scope": "Exact upstream nine-family arithmetic product model for arbitrary six labels: source family/block order, cubic-triple-linear right cycle 5,3,4, pointwise pure 1296i coefficient, exact block normalization constant and signed integer negative product without division. Actual full determinant, geometric Pham/residue comparison, typed registry routing, field projections and rank remain separate.",
+  "input_git_blobs": {
+    "src/nonlinear_block_period_independent.mjs": "fc99045ce181a382742e130c469c680a06af5ed5",
+    "lean/HodgeNonlinearIntegralBlockProfiles.lean": "2357ddb0c06026867d2ee564c80d74d949f9d426"
+  },
+  "family_count": 9,
+  "profile_values": [
+    -1,
+    0,
+    1
+  ],
+  "normalization_multiplier": 1679616,
+  "modules": {
+    "HodgeNonlinearFamilyProfiles.lean": {
+      "source": "lean/HodgeNonlinearFamilyProfiles.lean",
+      "git_blob_sha1": "201eff4cd6d317affada2166e776efa49b6135df",
+      "source_sha256": "30a2d041f6e4a06ef38d300b78146af7a10438ce355d473e3ca03eea8fbf81a2",
+      "olean_sha256": "41fa7c6c388dcfcc222c7653ede8a30a0b74f6bf267466080388453a958e6b55",
+      "log_sha256": "6bd7cebbed2c2ccebc0ff625c4af1bbe6c5de359f95cc5ed5a88c2ca1916ef4f",
+      "receipt_sha256": "547213998f6f8442451523f0c1448903da92fa16cdea149feb5616ca60814773",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "hodge_dependency_artifacts": {
+        "HodgeNonlinearIntegralBlockProfiles": {
+          "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+          "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450"
+        }
+      },
+      "mathlib_dependency_oleans": {},
+      "seconds": 33.575,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 10,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NonlinearFamilyProfiles.family_table_exact": [],
+          "WST.Hodge.NonlinearFamilyProfiles.index_exact": [],
+          "WST.Hodge.NonlinearFamilyProfiles.cyclic_right_order": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyProfiles.integer_profile_length": [],
+          "WST.Hodge.NonlinearFamilyProfiles.block_pointwise": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyProfiles.block_sign_pointwise": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyProfiles.pure_i_product": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyProfiles.normalizer_exact": [],
+          "WST.Hodge.NonlinearFamilyProfiles.weighted_family_normalization": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearFamilyProfiles.integer_family_sign": [
+            "propext"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.NonlinearFamilyProfiles.family_table_exact' does not depend on any axioms\n'WST.Hodge.NonlinearFamilyProfiles.index_exact' does not depend on any axioms\n'WST.Hodge.NonlinearFamilyProfiles.cyclic_right_order' depends on axioms: [propext]\n'WST.Hodge.NonlinearFamilyProfiles.integer_profile_length' does not depend on any axioms\n'WST.Hodge.NonlinearFamilyProfiles.block_pointwise' depends on axioms: [propext]\n'WST.Hodge.NonlinearFamilyProfiles.block_sign_pointwise' depends on axioms: [propext]\n'WST.Hodge.NonlinearFamilyProfiles.pure_i_product' depends on axioms: [propext]\n'WST.Hodge.NonlinearFamilyProfiles.normalizer_exact' does not depend on any axioms\n'WST.Hodge.NonlinearFamilyProfiles.weighted_family_normalization' depends on axioms: [propext]\n'WST.Hodge.NonlinearFamilyProfiles.integer_family_sign' depends on axioms: [propext]"
+    }
+  }
+}
