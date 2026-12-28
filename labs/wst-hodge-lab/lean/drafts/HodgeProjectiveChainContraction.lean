@@ -77,17 +77,17 @@ theorem bottom_eq (hs : Function.Surjective (d 0)) (x : K 0) :
     (Classical.choose_spec
       (Module.projective_lifting_property (d 0) LinearMap.id hs)) x
 
-noncomputable def next (n : ℕ) (b : Step d n)
+noncomputable def advance (n : ℕ) (b : Step d n)
     (hex : LinearMap.range (d (n+1)) = LinearMap.ker (d n)) :
     Step d (n+1) :=
   let ex := next_of_exact (d n) (d (n+1)) b.h hex b.inner
   ⟨Classical.choose ex, (Classical.choose_spec ex).2⟩
 
-theorem next_eq (n : ℕ) (b : Step d n)
+theorem advance_eq (n : ℕ) (b : Step d n)
     (hex : LinearMap.range (d (n+1)) = LinearMap.ker (d n))
     (x : K (n+1)) :
-    d (n+1) ((next d n b hex).h x) = x - b.h (d n x) := by
-  unfold next
+    d (n+1) ((advance d n b hex).h x) = x - b.h (d n x) := by
+  unfold advance
   exact (Classical.choose_spec
     (next_of_exact (d n) (d (n+1)) b.h hex b.inner)).1 x
 
@@ -95,7 +95,7 @@ noncomputable def build
     (hs : Function.Surjective (d 0))
     (hex : ∀ n, LinearMap.range (d (n+1)) = LinearMap.ker (d n)) :
     ∀ n : ℕ, Step d n :=
-  Nat.rec (bottom d hs) (fun n b => next d n b (hex n))
+  Nat.rec (bottom d hs) (fun n b => advance d n b (hex n))
 
 /-- Every exact nonnegative complex of projective modules contracts. -/
 theorem exists_contraction
@@ -107,9 +107,9 @@ theorem exists_contraction
         d (n+1) (h (n+1) x) + h n (d n x) = x) := by
   refine ⟨fun n => (build d hs hex n).h, bottom_eq d hs, ?_⟩
   intro n x
-  change d (n+1) ((next d n (build d hs hex n) (hex n)).h x) +
+  change d (n+1) ((advance d n (build d hs hex n) (hex n)).h x) +
     (build d hs hex n).h (d n x) = x
-  rw [next_eq]
+  rw [advance_eq]
   abel
 
 end Recursive
