@@ -1,0 +1,60 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatPointChartHomology",
+  "source": "lean/HodgeFermatPointChartHomology.lean",
+  "source_commit": "4712256575074c50f731c8ba77202dc5ece4f2b7",
+  "source_blob": "bf3724b2f74eeae026b606bfd2ebbb4b1b0d6816",
+  "source_sha256": "920b6eb68ac96515ffb705dc67225cee3459e97548743ea83067aefd363d617f",
+  "olean_sha256": "e3f6a104ab26bf2381bf5a3f6b8be3b0757ac57f29cbd69fce4175d8c85cc131",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 4,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 4,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatPointChartHomology.fermat_singleton_closed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatPointChartHomology.homeoIso",
+      "axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatPointChartHomology.chartPointIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatPointChartHomology.fermat_every_point_has_chartHomology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatChartLocalHomology",
+      "source_sha256": "ff497d50149330617755b5b486ee450dedc9e82a6d60e743a867feffe96559de",
+      "olean_sha256": "45865414c9ff86964c349463eff76d13038a1ed04a7125aa1db0e04b4a3bc60f"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 65,
+  "scope": "Every singleton of the actual projective Fermat quotient is closed, using its genuine open four-coordinate chart cover and local point separation. For any chart containing the point, genuine relative homology iso between global Fermat point pair and ambient complex-four point pair at chart coordinate, assembled from canonical actual open-neighborhood excision, real chart homeomorphism and second ambient excision. Every point has such an iso in every degree. No rank-one, orientation compatibility, chart transition degree or geometric fundamental class asserted."
+}
