@@ -1,0 +1,166 @@
+{
+  "schema": "wst-hodge-sphere-zero-model-qualification/v1",
+  "scope": "Actual zero-dimensional Euclidean sphere has exactly two discrete signed points, with ordered homeomorphism to standard interval boundary. No augmented homology transport or higher homology theorem.",
+  "modules": {
+    "HodgeSphereZeroModel.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSphereZeroModel.lean",
+      "git_blob_sha1": "fbdf29cf71bd57f354911cf8f58e21a652eb3f26",
+      "source_sha256": "65af7f311be84a9a3a4d23e73960f1004a635943aa4a44a7fe1bfeca0cf49043",
+      "olean_sha256": "276d8bdbb1d90a2a944ebac40fe9865fbf57a14d4b6db0b67031eaf99988e8fa",
+      "log_sha256": "9cda69ac08bc4a9b6e5040c4c152634d6aa778697e19c35a564d5a086c28aa80",
+      "receipt_sha256": "a305566caf3c5749f743c0061bc1630e5aca3fe827ccae18c8c89220487304c5",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeAffineSimplex.lean": {
+          "source_sha256": "c321a763f7493a88718479b9758c3e0315b70aa501e27c2e0da684bd755c27f6",
+          "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1"
+        },
+        "HodgeAffineSingularBoundary.lean": {
+          "source_sha256": "e43e116cd26fba5fcd5577e324389bb3e775036d560758f3250ef169caa9b85e",
+          "olean_sha256": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18"
+        },
+        "HodgeRelativeSingularCohomology.lean": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd"
+        },
+        "HodgeRelativePairDegreewiseExact.lean": {
+          "source_sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77",
+          "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03"
+        },
+        "HodgeRelativeSimplexCycle.lean": {
+          "source_sha256": "111c6f235a0fcf176d2947663050db2cf0c20988104e0ffbf47a8df057ab1c21",
+          "olean_sha256": "1c9456e4b04b86b1f607d80ed484536fdfe2c79ded1535c269b5229aa860a8d9"
+        },
+        "HodgeRelativePairMap.lean": {
+          "source_sha256": "a9e3fef10ea753e80ba9e781c3f0165cd4329dc052b1d9208b79be3c3c7abfba",
+          "olean_sha256": "901430a966dea6df271b4deca85187214867c367d9383daf94cf9d604b3f4031"
+        },
+        "HodgeIntervalBoundary.lean": {
+          "source_sha256": "8b8bd5e2ee231871e45af2c616f240cc932885ba9fd6b0217cbaae0c54b749da",
+          "olean_sha256": "e4a9af16bebe96b4aca3d4caab4ec721717afd719f7501ed33665b31eb524897"
+        },
+        "HodgeRelativeIntervalConnecting.lean": {
+          "source_sha256": "8741c861a908bef1b87d7f861d8614ba875fbaecaee6a11ee4cf91f8d9fba98b",
+          "olean_sha256": "7a879edc4842f2eb6dfa65eeb01390ee76f6d611115cb2e70a98778d8f939d6d"
+        },
+        "HodgeIntervalPrism.lean": {
+          "source_sha256": "148d52711cfaafb766c420fe5822a17967f105e061f9dc8862ea9a49162e2aca",
+          "olean_sha256": "522b9131822c8b03057306887c783fd4134c352c3288ae1e4aa59605179dc6f3"
+        },
+        "HodgeCubeSimplexGeometry.lean": {
+          "source_sha256": "fed97ab005fa4866af1b2542bd775929fff5bee56756e8f5d07a2d26834aa925",
+          "olean_sha256": "e4a631f8b272143d8dbeaaf3b99a124c2b76ed5920dee650f97ae0ef6a0482f7"
+        },
+        "HodgeCubeSignedFaces.lean": {
+          "source_sha256": "cf99759c758d805d04d3611e6d685a3a48eb21cab8c27d2c9c6a3811851d165e",
+          "olean_sha256": "cb5ca5680bc74d4427a9bc4dad21fdc66cf5e5730228ff0542ace287c3d84971"
+        },
+        "HodgeCubeCollarCycle.lean": {
+          "source_sha256": "8a01502a85c227d3a448491d33cc36b4ed15688ac6b1290b35e5e704620a49cc",
+          "olean_sha256": "36e9d30405e1dca00b60f5c7fa84fd47e1df8314663cb2fa2453130fea03beee"
+        },
+        "HodgeCubeCollarComparison.lean": {
+          "source_sha256": "b66c99c5739349a28981de4066d5385c79a093eb605f9eae0f133d9fb12d0456",
+          "olean_sha256": "4a287aefe00478f6197b05c6499c63c6495fa8f4efb99e67d9349635777b0e22"
+        },
+        "HodgeCubeRadialPair.lean": {
+          "source_sha256": "8a872ebe4af3ecf78b6fb1340e83889906b2329f5f180107c3a0e3b634aad41b",
+          "olean_sha256": "5160ce420c24c8f1503bb8287516e6675b5065c2d47e50880339d556dcb570b9"
+        },
+        "HodgeCubeRadialHomotopy.lean": {
+          "source_sha256": "127b8304de6511d7c3dc2f2bee67851695f0e683a948ad1b0a7338ae3a40e75e",
+          "olean_sha256": "afffde94d9a93a8d0d715cf626ccc1bb06b4432c4bffb721917c1de1b3ee3254"
+        },
+        "HodgeCubeRealCoordinates.lean": {
+          "source_sha256": "17223a6d8ece113db3d7ae8e525f34628b1c2e37a04f40502b532f91d283d871",
+          "olean_sha256": "f73f1d57316d7c2adf28cf26e09ec46994ce895a5ce3a2211eb5d689438feb68"
+        },
+        "HodgeCubeEuclideanSphere.lean": {
+          "source_sha256": "be53d71a265332c3d3a5701a44dc44b62ca78a850b40f5b511c7c5e630c80917",
+          "olean_sha256": "6be0842b829b22702e9058cbdfb585e176aff19050ba9f39846769fbd1154006"
+        },
+        "HodgeSphereOpenCover.lean": {
+          "source_sha256": "f98041a00ab16043b9d6966c07f94e22f79ec1054c5b4b8cf5d67cdaf198fcf2",
+          "olean_sha256": "adfb1a81679dc38046e37616f92b764727fd9559ee4bfe604d6ea6983f7caf5b"
+        },
+        "HodgeSphereCoverDeformation.lean": {
+          "source_sha256": "41cd43d23f8c4c056ebda7a503a539664855f10fbf6d595bc1cf14484cb531ec",
+          "olean_sha256": "ffb5f2f221da0d3928283e0466fa7d0cd29d70204d229525c28f8c89b4ba7b9a"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib.Tactic.Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Mathlib.GroupTheory.Perm.Sign": "2203318d20d2d951cf9a09ab12531ca8ee0a97bf1eced025816cc9d5ca018061",
+        "Mathlib.Topology.Order.Lattice": "2df3806dc63bcaf61a05c3b6f51e464c3f5fdabb6f9557bffef6660d225daf95",
+        "Mathlib.Tactic.Linarith": "ff06a7dd7e1dad7f0b361e2d9a3ed46d9444c1be90cd656130cc8e41db0fdadb",
+        "Mathlib.Tactic.Ring": "d63e8217a9f5786c3f673020dd6db2ac45b5d72ff1185a899d431b3e80005c7e",
+        "Mathlib.Analysis.Real.Sqrt": "dccf40c23b01c4af18501fcf9c482b9529bc558de2cbed92e9ab9eba7492a52f",
+        "Mathlib.Tactic.FieldSimp": "b723e31f1be028b59f70a8085799ed4ba8af06b702a2691a796cc07a67ff73d2"
+      },
+      "seconds": 3.321,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 10,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SphereZeroModel.sphere0_square": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.sphere0_coordinate": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.sphereVertex": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.sphereVertex_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.sphereVertex_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.sphereVertex_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.sphereVertex_surjective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.sphereZero_discrete": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.boundarySphereZeroHomeomorph": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SphereZeroModel.boundarySphereZero_vertex": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
