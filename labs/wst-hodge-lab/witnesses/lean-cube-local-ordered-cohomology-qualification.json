@@ -1,0 +1,87 @@
+{
+  "schema": "wst-hodge-cube-local-ordered-cohomology-qualification/v1",
+  "scope": "The actual previously qualified closed ordered cube orientation functional, pulled from the collar to the actual punctured pair, is literally an actual relative integral cocycle. Its actual cohomology class is the unique top class evaluating +1 on the genuine original ordered local homology class, and both the homology and cohomology classes are independent of admissible collar radius. The canonical ordered top cohomology ℤ-linear equivalence is exactly evaluation on the actual ordered homology generator. No global supported gluing, global Thom or Chern theorem or geometric sextic theorem asserted.",
+  "module_count": 1,
+  "declaration_count": 9,
+  "modules": {
+    "HodgeCubeLocalOrderedCohomology.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeCubeLocalOrderedCohomology.lean",
+      "source_commit": "691c36eed1dfbdfc3af70e994c5e00963e9a9492",
+      "git_blob_sha1": "ff793b759a23017d41c6edf09df5da5954766951",
+      "source_sha256": "7dbd52cf19014cebec1a79d8958a76a375e9a0671cb7a55a14b3a180bda6c8fd",
+      "olean_sha256": "f0ee5bc0b82dee085e6729f074d548c7ab267338961ca96415f71c661166325b",
+      "log_sha256": "f7ef0f530e33fb4af0807dbb1e1542386f8b25eb38dd2c7506bce61aa8f3ee8b",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 9.0132315158844,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeProjectiveCohomologyEvaluation.lean": {
+          "source_sha256": "11c5a15f555aa7b6749ed0c15dcee2d8e831abf5a5297b6a77010d9301a8ea64",
+          "olean_sha256": "90c1b26cb15e6490e6355a475d9ba813e4d6b65afc09beadd9abbdc948566e10"
+        },
+        "HodgeCubeLocalCohomologyConcentration.lean": {
+          "source_sha256": "ae1bc09291420423e2dda231edd6855aa61bc8f7e9281a9958e083793440cbae",
+          "olean_sha256": "05aecc70f3af6cd9ca314fd65157b27c954be35480b84f8ef74d33a217235b88"
+        },
+        "HodgeCubeLocalRankOne.lean": {
+          "source_sha256": "325ffac7e3fea3fb61b940e7bd986a06a16720d4b580223953d841112bae97a8",
+          "olean_sha256": "976b19eecd2d3aabaef71a79b07ad5acce47e85fae9ef05cb8d0204b1f6ef66d"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.CubeLocalOrderedCohomology.orientedCochainMap_closed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.orientedCocycle_cochain": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.orderedTopClass_eval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.orderedHomologyEquiv_inv_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.orderedCohomologyEquiv_eval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.orderedTopClass_unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.orderedTopClass_inv_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.punctureClass_independent_radius": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalOrderedCohomology.orderedTopClass_independent_radius": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 9,
+      "unexpected_count": 0
+    }
+  }
+}
