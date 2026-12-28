@@ -1,0 +1,15 @@
+# Dependency build independent of the large OMA repository. Use approved base digest.
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+ARG DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bash bubblewrap ca-certificates coreutils curl elan git python3 unzip zstd \
+    && rm -rf /var/lib/apt/lists/*
+RUN groupadd -g 10001 checker && useradd -m -u 10001 -g checker -s /bin/bash checker \
+    && install -d -o checker -g checker /work/client/.oma
+COPY --chown=10001:10001 public-source/formal-conjectures/ /work/client/.oma/formal-conjectures/
+COPY infra/prepare_deps.sh /opt/wst-checker/prepare_deps.sh
+USER 10001:10001
+ENV HOME=/home/checker PATH=/home/checker/.elan/bin:/usr/local/bin:/usr/bin:/bin
+WORKDIR /work/client/.oma/formal-conjectures
+RUN /bin/bash /opt/wst-checker/prepare_deps.sh
