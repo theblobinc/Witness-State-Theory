@@ -1,0 +1,84 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeFermatFundamentalUniqueness",
+  "source": "lean/HodgeFermatFundamentalUniqueness.lean",
+  "source_commit": "8c4f10817ec8bfbc3c6170558d39ac29c4e70c1d",
+  "source_sha256": "dfa64bcc776152a50bf363c2ecbfe66071f4add57ef91d5fd6e93c9b57153036",
+  "olean_sha256": "2c2e65f62a8dc0171c162a946cb2f24021db402a3088b116fc36d8ba7e910635",
+  "log_sha256": "36f5ce1619abb54ccf70dbbfe91fe432c82fcbf0c3bfa8c2aa23d4a8256a26c7",
+  "source_git_blob_sha1": "155f402cc284a7f896b4c807af8821ef299148c0",
+  "direct_dependencies": {
+    "HodgeFermatFundamentalAssembly": {
+      "source_sha256": "57c911e67f2a51f48bbed6f1e6fc80bd7eca627ed694323bc642c6a6d685a03b",
+      "olean_sha256": "05ebd59d7ad40931f2597234585b75b37283f25552910610f8eafd949f8d9d3d"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 7,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 7,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatFundamentalUniqueness.absoluteToWhole",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalUniqueness.absoluteToWhole_categorical",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalUniqueness.absoluteToWhole_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalUniqueness.absoluteToWhole_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalUniqueness.absoluteToWhole_fundamental",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalUniqueness.absoluteFundamentalClass_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalUniqueness.absoluteFundamentalClass_unique_exists",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual absolute H8 Fermat fundamental class characterized uniquely by all point restrictions, given compact chart Good, and exact supported quotient translation. Concrete chart Good instantiation separate."
+}
