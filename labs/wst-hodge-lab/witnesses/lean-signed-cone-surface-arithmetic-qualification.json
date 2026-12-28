@@ -1,0 +1,183 @@
+{
+  "schema": "wst-hodge-lean-signed-cone-surface-arithmetic-qualification/v1",
+  "scope": "Exact finite sparse support arithmetic of the explicit signed surface source; typed four-coordinate permutation/phase rebase inverses, radix address inverse, both sign supports and zero complement, exact signed sum and degree. The independently computed determinant profiles and actual E source are literal premises, not a Lean defining-equation determinant calculation or geometric residue/Pham/Betti correspondence; no direct field projection or rank claim.",
+  "input_git_blobs": {
+    "src/explicit_cone_primitive_independent.mjs": "136872cdd7a18f4ce873b940336f83040dd6e38c",
+    "witnesses/divisor-equation-target.json": "5da53d82616194939f93622666fd3528814414a7",
+    "witnesses/cone-completion.json": "8188801a8db40171eb8c1aa766a6cf58730f22c8"
+  },
+  "exact_source_replay": {
+    "seed_profiles": 4,
+    "seed_support_counts": [
+      24,
+      72,
+      48,
+      96
+    ],
+    "signed_shift_descriptors": 37,
+    "nonzero_support_addresses": 1152,
+    "complete_term_profile_positions": 7992,
+    "zero_complement_by_proved_bijection_and_both_supports": true,
+    "explicit_E_literal_entries": 216,
+    "final_signed_surface_entries": 216,
+    "degree": 0,
+    "literal_support_and_arrays_reparse_exact": true
+  },
+  "modules": {
+    "HodgeSignedConeSurfaceArithmetic.lean": {
+      "source": "lean/HodgeSignedConeSurfaceArithmetic.lean",
+      "git_blob_sha1": "4ca347d13fae5ce4c3efc20b91d550ab08a20beb",
+      "source_sha256": "89c9007c4019bc3cad365c730abb360da5b1e4171e8516a6521f03a5b9796d9f",
+      "olean_sha256": "948ae0cb656c769fb72487b6913625087056c0a7138e8dccfccca86d4fc441e8",
+      "log_sha256": "513b6fa4fa0a639b0025833dc8f9e54fcf173c0a6ea01834059704a2dabebf0f",
+      "receipt_sha256": "24204dfe5d1315248d706d300555fd2162e33d226a0e223e31c931cabb26dd8d",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {},
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 81.656,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 32,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SignedConeSurfaceArithmetic.minus_plus": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.plus_minus": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.shift_left": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.shift_right": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.perm_code_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.perm_sign_exact": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.perm_left": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.perm_right": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.encode_decode": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.decode_encode": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.address_left": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.address_right": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.sameListSupport_mem": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.map_address_mem": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.checked_profile_eq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.seed_valid": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.swapped_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.seed_disjoint": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.oriented_seed_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.seed_support_counts": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.term_count": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.determinant_count": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.determinant_valid": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.valid_terms": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.all_support_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.term_profile_at": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.nonzero_comparison_count": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.explicit_length": [],
+          "WST.Hodge.SignedConeSurfaceArithmetic.target_length": [],
+          "WST.Hodge.SignedConeSurfaceArithmetic.signed_degree_zero": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.reconstructed_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SignedConeSurfaceArithmetic.signedSurfaceAt": []
+        }
+      },
+      "output": "'WST.Hodge.SignedConeSurfaceArithmetic.minus_plus' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.plus_minus' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.shift_left' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.shift_right' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.perm_code_exact' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.perm_sign_exact' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceArithmetic.perm_left' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.perm_right' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.encode_decode' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.decode_encode' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.address_left' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.address_right' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.sameListSupport_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.map_address_mem' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.checked_profile_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.seed_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.swapped_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.seed_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.oriented_seed_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.seed_support_counts' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceArithmetic.term_count' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceArithmetic.determinant_count' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceArithmetic.determinant_valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.valid_terms' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceArithmetic.all_support_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.term_profile_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.nonzero_comparison_count' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceArithmetic.explicit_length' does not depend on any axioms\n'WST.Hodge.SignedConeSurfaceArithmetic.target_length' does not depend on any axioms\n'WST.Hodge.SignedConeSurfaceArithmetic.signed_degree_zero' depends on axioms: [propext]\n'WST.Hodge.SignedConeSurfaceArithmetic.reconstructed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.SignedConeSurfaceArithmetic.signedSurfaceAt' does not depend on any axioms"
+    }
+  }
+}
