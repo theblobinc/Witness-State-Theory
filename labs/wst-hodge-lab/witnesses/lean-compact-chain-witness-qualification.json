@@ -1,0 +1,96 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeCompactChainWitness",
+  "source": "lean/HodgeCompactChainWitness.lean",
+  "source_commit": "ac91f2261732f860ed2dac7c4ed95e45989b67b1",
+  "source_sha256": "dd102f30da859c57e7e44481d3638256ef8f0970730efbb406bd4d2e12191985",
+  "olean_sha256": "21e1247a75a71dbfc3552ecb5db14c695cf24644ba20d5883112a83631d3e398",
+  "log_sha256": "2f231d4d94887f90de84dbdaeb911bfea0ef1f95987167f1d7d42fbb88c48e95",
+  "source_git_blob_sha1": "ca07ed5b8c031b710ac24d21cc24ce234f4768f8",
+  "direct_dependencies": {
+    "HodgeSmallCoverIntersection": {
+      "source_sha256": "2f16137edf1593aef0980cb68e604a135e900a571390ac5df2d91c0590231ac2",
+      "olean_sha256": "1ede3ee28dea3390f18fa14d59f2ee20ed1ab0ba69901311d6ea9f31d5bc1bd0"
+    },
+    "HodgeSingularSubdivisionLebesgue": {
+      "source_sha256": "cafa511630ddf40cac185b4c74b1153d16d95e57d5c03d3445ad2750d97c0048",
+      "olean_sha256": "fabc7b9dc6b4a512a99ad3d339bf6dd434b1460375e18895d908f659d50bcdf4"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 8,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 8,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.CompactChainWitness.compactImage",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactChainWitness.compactImage_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactChainWitness.gen_compact_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactChainWitness.compactProjection_kills",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactChainWitness.imageSub_le_compactImage",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactChainWitness.imageSub_eq_compactImage",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactChainWitness.compact_chain_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CompactChainWitness.point_away_open",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Every element of actual singular subspace image chain is already supported on a compact subset of that subspace. In Hausdorff spaces, actual chain supported off a point is supported off an entire open neighborhood. No geometric group vanishing claimed."
+}
