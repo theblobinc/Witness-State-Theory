@@ -1,0 +1,59 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeSupportGoodHomeomorph",
+  "source_path": "lean/HodgeSupportGoodHomeomorph.lean",
+  "source_commit": "ee9575147d5f8c00909d580fe951faa053daf3dd",
+  "source_blob": "b502f66787478306fb15f7c0e42d3c4842ae9094",
+  "source_sha256": "33bc5352a7f92d576fcb5b584c75ba6ffa6d82b16ed9501ab1ec84059e48efea",
+  "kernel_exit_code": 0,
+  "olean_sha256": "0a55a2e8f7068cfca5dde27821718a18f883cd235317646fda7e193553247b51",
+  "compile_log_sha256": "a253ce81741a52dca39d80efff7b0267762375e62e8686e37f4f91ad84b7b00d",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeSupportGoodOpenNeighborhood": "4cd2e2f31c5e6f79c75887706ac7da5e4d1426c7b3aad4b87e6ee444245781eb"
+  },
+  "audits": {
+    "WST.Hodge.SupportGoodHomeomorph.homeoIso": [
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodHomeomorph.supportIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodHomeomorph.supportEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodHomeomorph.supportEquiv_hom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodHomeomorph.pointPair_bijective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodHomeomorph.point_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.SupportGoodHomeomorph.good_preimage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 7,
+    "axiom_free": 0,
+    "standard_only": 7,
+    "unexpected": 0
+  },
+  "scope": "Actual support homology Good property transfers under literal ambient homeomorphism via actual pair homeomorphisms and point restriction naturality. No compactness needed for this transfer."
+}
