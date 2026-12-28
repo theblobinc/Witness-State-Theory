@@ -1,0 +1,42 @@
+{
+  "schema": "wst-lean-kernel-qualification-v1",
+  "module": "HodgeFermatArbitraryCompactSupport",
+  "source_path": "lean/HodgeFermatArbitraryCompactSupport.lean",
+  "source_commit": "d683c887738c65c74349fefa756bdc669c098f14",
+  "source_blob": "8eeeab7d4bfc5482eb8d2f141c0890aed7e2aa82",
+  "source_sha256": "8c3a429616dc1ee79db5b9fb7a0f5565ef375d7b0836bca51c2f3ebd89f4da88",
+  "kernel_exit_code": 0,
+  "olean_sha256": "38dec25998d036ac9a92f72f838ef0e94b2c38dbef288e3ccd25d82557cc1b0d",
+  "compile_log_sha256": "5a84f33ef410cd172359f60681717747163bbd5b5e0cfa1079ffbc9bef261fd0",
+  "toolchain": "Lean 4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "direct_import_olean_sha256": {
+    "HodgeFermatFiniteCompactConvexSupport": "5dee02d433a87fb8b0e689d1a8b8d44e6f60e6663f5283adcc25cf5b4c6295d0",
+    "HodgeArbitraryCompactSupport": "aa788c9bedbed67665d529a52c46a3aa6d7caa97ab6cdd3c6a9e5133bc99fb77"
+  },
+  "audits": {
+    "WST.Hodge.FermatArbitraryCompactSupport.ambientCompactGood": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatArbitraryCompactSupport.ambientCompactAbove": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatArbitraryCompactSupport.ambientCompactPointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "counts": {
+    "declarations": 3,
+    "axiom_free": 0,
+    "standard_only": 3,
+    "unexpected": 0
+  },
+  "scope": "Every actual compact subset of C4 has vanishing supported homology above degree eight and degree-eight pointwise joint injectivity. No convexity remains. No global Fermat manifold compact support or fundamental class asserted."
+}
