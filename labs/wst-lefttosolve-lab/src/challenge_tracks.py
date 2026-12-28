@@ -96,13 +96,14 @@ def retrieve(track, ident, base, query, limit=8, space="sketch"):
     write_json(base/"evidence"/"retrieval.json",report)
     return {"track":track,"id":ident,"lab_matches":len(rows),"corpus_status":corpus["status"],"corpus_rc":corpus.get("returncode"),"dossier":str(base/"evidence"/"retrieval.json")}
 
-def stage(track, ident, base, proof):
+def stage(track, ident, base, proof, confirm_target_sha=None):
     b=json.loads((base/"brief.json").read_text())
     if b.get("id")!=ident or digest((base/b["brief_path"]).read_bytes())!=b["brief_sha256"]:
         raise ValueError("brief binding missing or changed")
-    # Main Hodge is not formalized; domain/statement work must first have a real upstream contract.
-    if ident==config("hodge")["problem_id"]:
-        raise ValueError("Hodge main target requires confirmed formalization contract first")
+    # Catalogue source label says unformalized, but live brief provides a proposed target.
+    # Require explicit review of those precise bytes before stage, regardless of track.
+    if ident==config("hodge")["problem_id"] and confirm_target_sha!=b["brief_sha256"]:
+        raise ValueError("Hodge main candidate needs explicit exact-target brief hash confirmation")
     if proof.suffix!=".lean" or not proof.is_file() or proof.stat().st_size>MAX_BYTES:
         raise ValueError("expected bounded Lean candidate")
     raw=proof.read_bytes()
@@ -143,7 +144,7 @@ def main():
     p.add_argument("action",nargs="?",choices=["intake","retrieve","stage"])
     p.add_argument("--problem"); p.add_argument("--query")
     p.add_argument("--limit",type=int,default=8); p.add_argument("--space",choices=["sketch"],default="sketch")
-    p.add_argument("--proof",type=Path)
+    p.add_argument("--proof",type=Path); p.add_argument("--confirm-target-sha")
     a=p.parse_args()
     if a.track=="queue":
         print(json.dumps(queue_one(),indent=2));return
@@ -157,7 +158,7 @@ def main():
         elif a.action=="retrieve":
             if a.problem and not a.query: raise ValueError("provide query for alternate target")
             out=retrieve(a.track,ident,base,a.query or c["search_query"],a.limit,a.space)
-        elif a.action=="stage" and a.proof: out=stage(a.track,ident,base,a.proof)
+        elif a.action=="stage" and a.proof: out=stage(a.track,ident,base,a.proof,a.confirm_target_sha)
         else: raise ValueError("action and required arguments missing")
     print(json.dumps(out,indent=2,ensure_ascii=True))
 if __name__=="__main__":
