@@ -1,0 +1,1266 @@
+{
+  "schema": "wst-kalmar-signed-kummer-boundary-v1",
+  "rows": [
+    {
+      "primes": [
+        2,
+        3
+      ],
+      "signed_grid": [
+        [
+          1,
+          -2,
+          -2,
+          -2,
+          -2
+        ],
+        [
+          -1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          -1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          -1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          -1,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          2,
+          10,
+          50,
+          250
+        ],
+        [
+          1,
+          6,
+          38,
+          230,
+          1350
+        ],
+        [
+          3,
+          22,
+          158,
+          1062,
+          6830
+        ],
+        [
+          9,
+          78,
+          622,
+          4558,
+          31598
+        ],
+        [
+          27,
+          270,
+          2358,
+          18622,
+          137766
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          2,
+          -2,
+          -6,
+          -10
+        ],
+        [
+          1,
+          -6,
+          2,
+          10,
+          18
+        ],
+        [
+          0,
+          -2,
+          2,
+          6,
+          10
+        ],
+        [
+          -1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          -2,
+          6,
+          2,
+          -2,
+          -6
+        ]
+      ],
+      "quartic_discriminants": [
+        -563,
+        -9136
+      ],
+      "j_invariants": [
+        "702464/563",
+        "524288/571"
+      ],
+      "node_smoothing_norm": "7355827511386641",
+      "separable_resultants": [
+        "-27",
+        "-343"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 73,
+        "trace_p": 4,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        2,
+        5
+      ],
+      "signed_grid": [
+        [
+          1,
+          -4,
+          -4,
+          -4,
+          -4
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          4,
+          36,
+          324,
+          2916
+        ],
+        [
+          1,
+          12,
+          140,
+          1548,
+          16524
+        ],
+        [
+          3,
+          44,
+          588,
+          7276,
+          85644
+        ],
+        [
+          9,
+          156,
+          2332,
+          31644,
+          403484
+        ],
+        [
+          27,
+          540,
+          8892,
+          130652,
+          1785084
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          4,
+          -12,
+          -28,
+          -44
+        ],
+        [
+          1,
+          -12,
+          20,
+          52,
+          84
+        ],
+        [
+          0,
+          -4,
+          12,
+          28,
+          44
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          -2,
+          12,
+          -4,
+          -20,
+          -36
+        ]
+      ],
+      "quartic_discriminants": [
+        -563,
+        -224000
+      ],
+      "j_invariants": [
+        "702464/563",
+        "4096/7"
+      ],
+      "node_smoothing_norm": "68952523554931640625",
+      "separable_resultants": [
+        "-27",
+        "-3375"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 19,
+        "trace_p": 1,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        2,
+        7
+      ],
+      "signed_grid": [
+        [
+          1,
+          -6,
+          -6,
+          -6,
+          -6
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          6,
+          78,
+          1014,
+          13182
+        ],
+        [
+          1,
+          18,
+          306,
+          4914,
+          76050
+        ],
+        [
+          3,
+          66,
+          1290,
+          23250,
+          397722
+        ],
+        [
+          9,
+          234,
+          5130,
+          101610,
+          1886346
+        ],
+        [
+          27,
+          810,
+          19602,
+          421146,
+          8390466
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          6,
+          -30,
+          -66,
+          -102
+        ],
+        [
+          1,
+          -18,
+          54,
+          126,
+          198
+        ],
+        [
+          0,
+          -6,
+          30,
+          66,
+          102
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          -2,
+          18,
+          -18,
+          -54,
+          -90
+        ]
+      ],
+      "quartic_discriminants": [
+        -563,
+        -1749168
+      ],
+      "j_invariants": [
+        "702464/563",
+        "1769472/4049"
+      ],
+      "node_smoothing_norm": "11646329922777311412561",
+      "separable_resultants": [
+        "-27",
+        "-12167"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 11,
+        "trace_p": 4,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        2,
+        11
+      ],
+      "signed_grid": [
+        [
+          1,
+          -10,
+          -10,
+          -10,
+          -10
+        ],
+        [
+          -1,
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          -1,
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          -1,
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          -1,
+          10,
+          10,
+          10,
+          10
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          10,
+          210,
+          4410,
+          92610
+        ],
+        [
+          1,
+          30,
+          830,
+          21630,
+          542430
+        ],
+        [
+          3,
+          110,
+          3510,
+          102910,
+          2858310
+        ],
+        [
+          9,
+          390,
+          13990,
+          451590,
+          13633190
+        ],
+        [
+          27,
+          1350,
+          53550,
+          1877750,
+          60913950
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          10,
+          -90,
+          -190,
+          -290
+        ],
+        [
+          1,
+          -30,
+          170,
+          370,
+          570
+        ],
+        [
+          0,
+          -10,
+          90,
+          190,
+          290
+        ],
+        [
+          -1,
+          10,
+          10,
+          10,
+          10
+        ],
+        [
+          -2,
+          30,
+          -70,
+          -170,
+          -270
+        ]
+      ],
+      "quartic_discriminants": [
+        -563,
+        -27086000
+      ],
+      "j_invariants": [
+        "702464/563",
+        "4194304/13543"
+      ],
+      "node_smoothing_norm": "6580067382037190942729361",
+      "separable_resultants": [
+        "-27",
+        "-59319"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 7,
+        "trace_p": -1,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        2,
+        19
+      ],
+      "signed_grid": [
+        [
+          1,
+          -18,
+          -18,
+          -18,
+          -18
+        ],
+        [
+          -1,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          -1,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          -1,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          -1,
+          18,
+          18,
+          18,
+          18
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          18,
+          666,
+          24642,
+          911754
+        ],
+        [
+          1,
+          54,
+          2646,
+          121878,
+          5396598
+        ],
+        [
+          3,
+          198,
+          11214,
+          582102,
+          28586718
+        ],
+        [
+          9,
+          702,
+          44766,
+          2561598,
+          136881630
+        ],
+        [
+          27,
+          2430,
+          171558,
+          10674990,
+          613499670
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          18,
+          -306,
+          -630,
+          -954
+        ],
+        [
+          1,
+          -54,
+          594,
+          1242,
+          1890
+        ],
+        [
+          0,
+          -18,
+          306,
+          630,
+          954
+        ],
+        [
+          -1,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          -2,
+          54,
+          -270,
+          -594,
+          -918
+        ]
+      ],
+      "quartic_discriminants": [
+        -563,
+        -733280688
+      ],
+      "j_invariants": [
+        "702464/563",
+        "14155776/62867"
+      ],
+      "node_smoothing_norm": "8720778205368893309992171281",
+      "separable_resultants": [
+        "-27",
+        "-357911"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 31,
+        "trace_p": -10,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        3,
+        7
+      ],
+      "signed_grid": [
+        [
+          1,
+          -6,
+          -6,
+          -6,
+          -6
+        ],
+        [
+          -2,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          -2,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          -2,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          -2,
+          12,
+          12,
+          12,
+          12
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          6,
+          78,
+          1014,
+          13182
+        ],
+        [
+          2,
+          36,
+          612,
+          9828,
+          152100
+        ],
+        [
+          10,
+          228,
+          4548,
+          83172,
+          1438788
+        ],
+        [
+          50,
+          1380,
+          31332,
+          636708,
+          12061092
+        ],
+        [
+          250,
+          8100,
+          205380,
+          4568868,
+          93595716
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          6,
+          -30,
+          -66,
+          -102
+        ],
+        [
+          2,
+          -36,
+          108,
+          252,
+          396
+        ],
+        [
+          -2,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          -6,
+          60,
+          -84,
+          -228,
+          -372
+        ],
+        [
+          -10,
+          108,
+          -180,
+          -468,
+          -756
+        ]
+      ],
+      "quartic_discriminants": [
+        -9136,
+        -1749168
+      ],
+      "j_invariants": [
+        "524288/571",
+        "1769472/4049"
+      ],
+      "node_smoothing_norm": "303326610665644763629211521",
+      "separable_resultants": [
+        "-343",
+        "-12167"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 11,
+        "trace_p": -5,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        3,
+        19
+      ],
+      "signed_grid": [
+        [
+          1,
+          -18,
+          -18,
+          -18,
+          -18
+        ],
+        [
+          -2,
+          36,
+          36,
+          36,
+          36
+        ],
+        [
+          -2,
+          36,
+          36,
+          36,
+          36
+        ],
+        [
+          -2,
+          36,
+          36,
+          36,
+          36
+        ],
+        [
+          -2,
+          36,
+          36,
+          36,
+          36
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          18,
+          666,
+          24642,
+          911754
+        ],
+        [
+          2,
+          108,
+          5292,
+          243756,
+          10793196
+        ],
+        [
+          10,
+          684,
+          39564,
+          2084652,
+          103553676
+        ],
+        [
+          50,
+          4140,
+          273708,
+          16079724,
+          877152492
+        ],
+        [
+          250,
+          24300,
+          1799820,
+          116062956,
+          6863083020
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          18,
+          -306,
+          -630,
+          -954
+        ],
+        [
+          2,
+          -108,
+          1188,
+          2484,
+          3780
+        ],
+        [
+          -2,
+          36,
+          36,
+          36,
+          36
+        ],
+        [
+          -6,
+          180,
+          -1116,
+          -2412,
+          -3708
+        ],
+        [
+          -10,
+          324,
+          -2268,
+          -4860,
+          -7452
+        ]
+      ],
+      "quartic_discriminants": [
+        -9136,
+        -733280688
+      ],
+      "j_invariants": [
+        "524288/571",
+        "14155776/62867"
+      ],
+      "node_smoothing_norm": "227131131690502261690628246149441",
+      "separable_resultants": [
+        "-343",
+        "-357911"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 31,
+        "trace_p": 7,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        5,
+        7
+      ],
+      "signed_grid": [
+        [
+          1,
+          -6,
+          -6,
+          -6,
+          -6
+        ],
+        [
+          -4,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          -4,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          -4,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          -4,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          6,
+          78,
+          1014,
+          13182
+        ],
+        [
+          4,
+          72,
+          1224,
+          19656,
+          304200
+        ],
+        [
+          36,
+          840,
+          16968,
+          313032,
+          5450952
+        ],
+        [
+          324,
+          9288,
+          215496,
+          4447944,
+          85282632
+        ],
+        [
+          2916,
+          99144,
+          2587464,
+          58799304,
+          1225026504
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          6,
+          -30,
+          -66,
+          -102
+        ],
+        [
+          4,
+          -72,
+          216,
+          504,
+          792
+        ],
+        [
+          -12,
+          120,
+          -168,
+          -456,
+          -744
+        ],
+        [
+          -28,
+          312,
+          -552,
+          -1416,
+          -2280
+        ],
+        [
+          -44,
+          504,
+          -936,
+          -2376,
+          -3816
+        ]
+      ],
+      "quartic_discriminants": [
+        -224000,
+        -1749168
+      ],
+      "j_invariants": [
+        "4096/7",
+        "1769472/4049"
+      ],
+      "node_smoothing_norm": "2843342266303054544082275390625",
+      "separable_resultants": [
+        "-3375",
+        "-12167"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 11,
+        "trace_p": -3,
+        "trace_q": 0,
+        "supersingular_p": false,
+        "supersingular_q": true
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    },
+    {
+      "primes": [
+        5,
+        11
+      ],
+      "signed_grid": [
+        [
+          1,
+          -10,
+          -10,
+          -10,
+          -10
+        ],
+        [
+          -4,
+          40,
+          40,
+          40,
+          40
+        ],
+        [
+          -4,
+          40,
+          40,
+          40,
+          40
+        ],
+        [
+          -4,
+          40,
+          40,
+          40,
+          40
+        ],
+        [
+          -4,
+          40,
+          40,
+          40,
+          40
+        ]
+      ],
+      "unsigned_grid": [
+        [
+          1,
+          10,
+          210,
+          4410,
+          92610
+        ],
+        [
+          4,
+          120,
+          3320,
+          86520,
+          2169720
+        ],
+        [
+          36,
+          1400,
+          46200,
+          1387000,
+          39223800
+        ],
+        [
+          324,
+          15480,
+          588280,
+          19801080,
+          617653880
+        ],
+        [
+          2916,
+          165240,
+          7077240,
+          262709240,
+          8917461240
+        ]
+      ],
+      "twist_derivative_at_minus_one": [
+        [
+          0,
+          10,
+          -90,
+          -190,
+          -290
+        ],
+        [
+          4,
+          -120,
+          680,
+          1480,
+          2280
+        ],
+        [
+          -12,
+          200,
+          -600,
+          -1400,
+          -2200
+        ],
+        [
+          -28,
+          520,
+          -1880,
+          -4280,
+          -6680
+        ],
+        [
+          -44,
+          840,
+          -3160,
+          -7160,
+          -11160
+        ]
+      ],
+      "quartic_discriminants": [
+        -224000,
+        -27086000
+      ],
+      "j_invariants": [
+        "4096/7",
+        "4194304/13543"
+      ],
+      "node_smoothing_norm": "1606461763192673570002285400390625",
+      "separable_resultants": [
+        "-3375",
+        "-59319"
+      ],
+      "all_16_nodes_first_order_smooth": true,
+      "nonisogeny_good_reduction_witness": {
+        "prime": 19,
+        "trace_p": 0,
+        "trace_q": -4,
+        "supersingular_p": true,
+        "supersingular_q": false
+      },
+      "boundary_picard_rank": 18,
+      "boundary_picard_lower_bound": 18
+    }
+  ],
+  "scope": "Exact arithmetic, with standard Kummer and specialization theorems used at paper level; rank is for the resolved signed boundary only, no divisor lift or Fermat correspondence."
+}
