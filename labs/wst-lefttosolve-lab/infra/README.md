@@ -30,3 +30,11 @@ After probe qualification, use a reviewed exact-template candidate (the adapter'
 The candidate ConfigMap is immutable, consumed read-only, and bound by SHA-256. Never stage raw corpus search hits or unpublished source into it. Create the rendered resources only after reviewing the candidate bytes and policy. Each job runs one checker invocation, with no lease or submission functions, and emits the official adapter receipt as JSON. Require a terminal successful Job, fresh accepted receipt and matching proof/client/FC/toolchain hashes; preserve the logs before TTL cleanup. Delete the candidate ConfigMap and job-specific network policy after receipt archival. No automatic external submission. The existing submission gate remains separate and still requires owner authorization and upstream identity.
 
 If the K3s `RuntimeDefault` sandbox denies nested namespace creation, use an explicitly provisioned dedicated sandbox-capable WG runtime (e.g. dedicated KubeVirt guest with its own policy) after its isolation and nested-bwrap probe are qualified. Do not reuse unrelated stopped guests, disable upstream sandboxing or make host-wide policy changes. The runner does not claim to qualify such a guest automatically.
+
+## Exact-brief Podman adapter
+
+After a successful full image probe, run the staged candidate without creating a live upstream checkout on the host:
+
+    python3 src/container_workflow.py catalogue --problem <exact-id> --image-id sha256:<verified-local-image-id> --proof-sha <approved-proof-sha> --brief-sha <approved-brief-sha> --allow-reviewed-client
+
+The adapter reuses the existing exact-template, source/brief/proof hash checks and stages only a temporary read-only copy of the selected proof into the container. It writes the matching official check receipt beneath the challenge's private runtime checks directory. The local image ID must come from the qualified build; a receipt alone does not authorize upstream submission. The existing submission gate remains separate.
