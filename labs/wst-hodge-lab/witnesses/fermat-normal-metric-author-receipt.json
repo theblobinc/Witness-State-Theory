@@ -1,0 +1,66 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeFermatNormalMetric",
+  "source_path": "lean/drafts/HodgeFermatNormalMetric.lean",
+  "source_commit": "532790a88469c28296a1af36b293ea2a2ba4d62b",
+  "source_git_blob": "8b244676d64ac454bb04eea4eb81ad78e3f2b64d",
+  "source_sha256": "5a225dd711795b15b7b8ab755b7677c59316766e42f09dc30b81b689c8735789",
+  "olean_sha256": "5f683ee52c57d0910878a1245a9de17db50dd9aa26f76f65ad9f3d1ecad14fb6",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.FermatNormalMetric.normalScalarMatrix_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalMetric.normalScalarMatrix_realify_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalMetric.actualCommonZero_normal_matrix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalMetric.actualNormal_realify_det_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalMetric.scalarPath_norm_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.FermatNormalMetric.normalPath_uniform_radial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual ordered normal block on actual commonZero coordinates represented by cI_2, c=x_l^{-1}, complex determinant c^2, realification determinant |c|^4>0. Fixed-c scalar path uniform radial lower and upper factors min(1,|c|), max(1,|c|) on the entire time interval. No supported Thom class, local degree, local-to-global orientation or geometric fundamental class."
+}
