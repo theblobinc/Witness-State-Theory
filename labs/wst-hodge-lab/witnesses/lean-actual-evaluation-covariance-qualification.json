@@ -1,0 +1,57 @@
+{
+  "schema": "wst-hodge-actual-evaluation-covariance-qualification/v1",
+  "scope": "One shared module, three standard-only declarations. Induced actual singular H4 functor composition for supplied diagonal maps, evaluation-dual precomposition shift, and positive shift of evaluations assuming naturality for inverse pushforward of cycles. Does not construct actual diagonal action, Pham generator, UCT, cycle classes, or naturality; geometry and source binding remain premises. No new rank/DFT/source-binding qualification. Exact historical draft bytes retained; source/log/actual olean, exact published Betti dependency and four prebuilt Mathlib direct dependency artifacts independently rehashed.",
+  "modules": {
+    "HodgeActualEvaluationCovariance.lean": {
+      "source": "HodgeActualEvaluationCovariance.lean",
+      "git_blob_sha1": "101f2e4ae778b9d4b71d5fb69b45c9bbd29bb150",
+      "source_sha256": "bf663ef944467e2f9a8f811d08b579ec282064351588bd9271b30a242c103974",
+      "olean_sha256": "2a9a1f3c199c72d68bfea965f14147cd1716c672cc09f29962b4f82f98dd36d9",
+      "log_sha256": "9a939a4dc694b494682233523547e807ccf50e462e26b2c0cdda3069d3eacbce",
+      "receipt_sha256": "70c1153fe2b79c8a2c86b4a6302bff14b7899359bcc926e5ee4cc6b1e253c4f9",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeFermatSingularBetti.lean": {
+          "source_sha256": "c4debc424fc9cf557539f6a0f7071a615da680727cab0808a97b2e4d9eaad46d",
+          "olean_sha256": "376ab952f4d59409142573ea59a87b16312d74b410629adc28ae765b4e975906"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/Analysis/Complex/Basic.olean": "5e1a68d30f6eee7e95dcf825af399780ebd97df9f39b8303c4bf1d0f8ea28610",
+        "Mathlib/AlgebraicTopology/SingularHomology/Basic.olean": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Mathlib/Algebra/Category/ModuleCat/Abelian.olean": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Mathlib/Algebra/Category/ModuleCat/Colimits.olean": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11"
+      },
+      "seconds": 2.773,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 3,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.ActualEvaluationCovariance.action4_add": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualEvaluationCovariance.evaluation_shift": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.ActualEvaluationCovariance.inverse_cycle_positive_shift": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.ActualEvaluationCovariance.action4_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualEvaluationCovariance.evaluation_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.ActualEvaluationCovariance.inverse_cycle_positive_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
