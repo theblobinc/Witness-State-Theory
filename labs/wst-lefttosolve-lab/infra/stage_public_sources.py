@@ -1,5 +1,6 @@
 """Materialize only the pinned public commit from an existing shallow/partial repo."""
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -7,6 +8,8 @@ import re
 import shutil
 import subprocess
 import tempfile
+import tarfile
+import zlib
 
 PINS = (
     ("client","9356e4118f8ba744ef59f28a282f25b087a11be7","https://github.com/lefttosolve2/open-math-agents.git"),
@@ -21,7 +24,51 @@ def initialize(repo,commit):
     git("init","--quiet","--template=",repo)
     (repo/".git/shallow").write_text(commit+"\n")
 
-def materialize(source,dest,scratch,commit,url):
+def write_verified_blob(objects,oid,content):
+    # Git SHA-1 covers the type, byte length and exact bytes. No archive
+    # pathname is ever used as a filesystem destination.
+    raw=b"blob "+str(len(content)).encode()+b"\0"+content
+    if hashlib.sha1(raw).hexdigest()!=oid:
+        raise ValueError("pinned blob hash mismatch")
+    dest=objects/oid[:2]/oid[2:]
+    dest.parent.mkdir(exist_ok=True)
+    if not dest.exists():
+        with dest.open("xb") as f:f.write(zlib.compress(raw))
+
+def restore_archive(archive,objects,entries,missing):
+    by_path={}
+    for entry in entries.split(b"\0"):
+        if not entry:continue
+        header,rel=entry.split(b"\t",1)
+        mode,kind,oid=header.decode().split()
+        if kind=="blob" and oid in missing:by_path[os.fsdecode(rel)]=(mode,oid)
+    # Stream the public archive without extracting anything. Only tracked
+    # missing blob bytes that match the existing Git tree are accepted.
+    prefix=None;restored=0
+    with tarfile.open(archive,"r|gz") as tar:
+        for member in tar:
+            name=member.name
+            top,sep,rel=name.partition("/")
+            if not top or top in (".","..") or name.startswith("/"):
+                raise ValueError("invalid public archive root")
+            if prefix is None:prefix=top
+            if top!=prefix:raise ValueError("multiple archive roots")
+            if not sep or rel not in by_path:continue
+            mode,oid=by_path[rel]
+            if oid not in missing:continue
+            if mode=="120000" and member.issym():
+                content=os.fsencode(member.linkname)
+            elif mode in ("100644","100755") and member.isfile():
+                if member.size>110*1024*1024:raise ValueError("oversize public blob")
+                f=tar.extractfile(member)
+                if f is None:raise ValueError("archive member not readable")
+                with f:content=f.read()
+            else:raise ValueError("archive member type differs from Git tree")
+            write_verified_blob(objects,oid,content)
+            missing.remove(oid);restored+=1
+    return restored
+
+def materialize(source,dest,scratch,commit,url,archive=None):
     """No network fetch, no original config, no untracked worktree content."""
     if git("-C",source,"rev-parse","HEAD")!=commit or git("-C",source,"status","--porcelain","--untracked-files=no"):
         raise ValueError("reviewed source pin/clean tracked content mismatch")
@@ -52,15 +99,16 @@ def materialize(source,dest,scratch,commit,url):
             if not path.parent.resolve().is_relative_to(source):
                 raise ValueError("tracked path escapes source root")
             if mode=="120000":
+                if not path.is_symlink():continue
                 content=os.fsencode(os.readlink(path))
             else:
-                if path.is_symlink() or not path.is_file():
-                    raise ValueError("tracked blob not materialized")
+                if path.is_symlink() or not path.is_file():continue
                 content=path.read_bytes()
-            got=git("-C",scratch,"hash-object","-w","--stdin",data=content)
-            if got!=oid:raise ValueError("materialized blob hash mismatch")
+            write_verified_blob(target,oid,content)
             missing.remove(oid)
-        if missing:raise ValueError("pinned source still missing objects; wait for permitted upstream access")
+        if missing and archive is not None:
+            print("restored archive blobs",restore_archive(archive,target,entries,missing),flush=True)
+        if missing:raise ValueError(f"pinned source still missing {len(missing)} objects; wait for permitted upstream access")
     if any(l.startswith("?") for l in git("-C",scratch,"rev-list","--objects","--missing=print",commit).splitlines()):
         raise ValueError("incomplete pinned object graph")
     initialize(dest,commit)
@@ -74,7 +122,7 @@ def materialize(source,dest,scratch,commit,url):
     if git("-C",dest,"rev-parse","HEAD")!=commit or git("-C",dest,"status","--porcelain","--untracked-files=all"):
         raise ValueError("staged clone mismatch")
 
-def stage(source,context):
+def stage(source,context,client_archive=None,formal_only=False):
     source,context=Path(source).resolve(),Path(context).resolve()
     root=context/"public-source"
     if root.exists() or root.is_symlink():
@@ -83,11 +131,14 @@ def stage(source,context):
     with tempfile.TemporaryDirectory(dir=context,prefix=".public-stage-") as temp:
         tmp=Path(temp)/"public-source";tmp.mkdir()
         for p,(name,commit,url) in zip(sources,PINS):
-            materialize(p,tmp/name,Path(temp)/(name+"-scratch"),commit,url)
+            if formal_only and name=="client":continue
+            materialize(p,tmp/name,Path(temp)/(name+"-scratch"),commit,url,client_archive if name=="client" else None)
         tmp.rename(root)
-    return {"client_commit":PINS[0][1],"formal_conjectures_commit":PINS[1][1],
+    return {"client_commit":None if formal_only else PINS[0][1],"formal_conjectures_commit":PINS[1][1],
             "scope":"public pinned shallow object graph only","path":str(root)}
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--source",required=True);p.add_argument("--context",required=True)
-    a=p.parse_args();print(json.dumps(stage(a.source,a.context),indent=2))
+    p.add_argument("--client-archive",type=Path)
+    p.add_argument("--formal-only",action="store_true")
+    a=p.parse_args();print(json.dumps(stage(a.source,a.context,a.client_archive,a.formal_only),indent=2))
