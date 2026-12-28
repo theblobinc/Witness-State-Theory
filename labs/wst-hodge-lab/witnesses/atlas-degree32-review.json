@@ -1,0 +1,1 @@
+{"degree": 32, "gcd_primitive": 11, "grammar_counts": {"cancel1": 12, "cancel2": 1}, "kernel_verified": false, "mirror_exhaustive": true, "source_sha256": "6cdb09b4c0554ec7fcc3972ac719aa3590949c093914adddf3dd087c7432c350", "table_entries": 13, "uncovered": []}
