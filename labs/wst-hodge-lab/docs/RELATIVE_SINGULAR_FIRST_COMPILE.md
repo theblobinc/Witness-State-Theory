@@ -25,3 +25,20 @@ The isolated compilation of [HodgeRelativeSingularCohomology.lean](../lean/draft
 4. Lines 174, 179 and 186: quotient-map reduction failures in the comparison identities; repair the module-instance choice first and then use explicit quotient beta lemmas instead of relying entirely on definitional reduction.
 
 The failed elaboration caused some dependent axiom reports to include `sorryAx`. No declarations in this failed module enter the qualified inventory. No downstream relative-pair, triple, or small-chain draft was compiled during this pass. The current source remains unqualified.
+
+## Second isolated compile: narrower source blocker (failed)
+
+The corrected source was published at [3ab3e6fb](https://github.com/theblobinc/Witness-State-Theory/commit/3ab3e6fbcfde67f0ffb5bc562941f70cd7f99af2) and read back exactly. It specializes the concrete topology and module universe to zero (appropriate to the actual Fermat complex topology) and selects the canonical quotient module action explicitly.
+
+- Source blob `b7fe925421102e78fa6d8017fad98d024f88170f`, source SHA-256 `01cccd9c1282bba9d711443fc5b552a06923d1d661639e530a38da3897a5d232`.
+- The same Lean executable, Mathlib commit and four direct import SHA-256 hashes above were reverified before compiling.
+- **Terminal exit code 1**, elapsed 3.869 seconds, no olean. Compile transcript SHA-256 `0f0499d6c522fd2ed2aaaf3ad0cffe90b2a4ce6996bcaef5ea8f9097f54bccc3`.
+
+The prior universe mismatch, quotient-module diamond, and differential compatibility errors are absent. Only two source errors remain, in the inverse laws of the relative-cochain/ambient-annihilator comparison:
+
+- Line 180: the `Submodule.liftQ_apply` rewrite cannot see the quotient representative after unfolding the inverse map.
+- Line 187: the same rewrite fails in the other inverse direction.
+
+Lean reports that the target is not type-correct at implicit transparency: the argument has the type `ambientAnnihilator T A n` while its unfolded subtype is expected. This points to the semireducible `ambientAnnihilator` alias. Make the alias reducible (for example, an `abbrev`) or expose a dedicated quotient beta theorem before using it in the inverse laws. This is a repair suggestion, not a verified fix.
+
+The remaining relative chain, differential, projection, and degree-two/four cohomology audit reports list only the standard Lean axioms. However, the **entire module failed** and the cochain equivalence audit contains `sorryAx` from elaboration failure. **No declarations qualify**, and no dependent draft was compiled. This pass stopped after the one permitted corrected attempt.
