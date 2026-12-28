@@ -1,0 +1,68 @@
+{
+  "schema": "wst-hodge-cube-local-cohomology-concentration-qualification/v1",
+  "scope": "Actual integral cohomology of the relative singular chain complex of each positive-dimensional closed cube modulo its puncture is infinite cyclic in its dimension n+1 and zero in every other degree, including degree zero. Actual dual complex (linear maps into ℤ with the genuine relative coboundary) and actual chain homotopy splitting are used. All projectivity premises discharged by actual relative chain projectivity and the previously qualified actual integral homology concentration and rank. Does not identify the cohomological top generator with an independently prescribed signed geometric class, or prove global supported gluing, Thom isomorphism, Chern-class comparisons, or unconditional geometric Hodge theorem.",
+  "module_count": 1,
+  "declaration_count": 7,
+  "modules": {
+    "HodgeCubeLocalCohomologyConcentration.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeCubeLocalCohomologyConcentration.lean",
+      "source_commit": "62883e32ff6482066a39980a245d652f31b7d2da",
+      "git_blob_sha1": "90ddad07ac0b84de22935648b29e46cd461c52f5",
+      "source_sha256": "ae1bc09291420423e2dda231edd6855aa61bc8f7e9281a9958e083793440cbae",
+      "olean_sha256": "05aecc70f3af6cd9ca314fd65157b27c954be35480b84f8ef74d33a217235b88",
+      "log_sha256": "045d9c88fc51e2d6f5641228200c88289f8b4bc39edf213b93e388c76c1f0db7",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 5.540069580078125,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeProjectiveHomologyDual.lean": {
+          "source_sha256": "089983347b25e3813d98b8ec743c4ac8bff51a079b835c4ff28885684d414ffa",
+          "olean_sha256": "d19f3e0f7879b32d782bd0e7c4c3babf86d2b9c0f41470c0f021c1b801270cdc"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.CubeLocalCohomologyConcentration.localRankOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalCohomologyConcentration.homology_projective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalCohomologyConcentration.localDualIso": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalCohomologyConcentration.dual_isZero_of_isZero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalCohomologyConcentration.localCohomology_off_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalCohomologyConcentration.dualIntEquiv": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalCohomologyConcentration.localCohomology_top_equiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 7,
+      "unexpected_count": 0
+    }
+  }
+}
