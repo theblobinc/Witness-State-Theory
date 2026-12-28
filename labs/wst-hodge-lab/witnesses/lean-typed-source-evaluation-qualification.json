@@ -1,0 +1,172 @@
+{
+  "schema": "wst-hodge-lean-typed-source-evaluation-qualification/v1",
+  "scope": "Total finite integer source model on the typed physical Fin2293 registry, ordinary linear, nonlinear and signed cone arithmetic source profiles with exact ordinal linkage, ambient primitive-zero/reference-one, and reused full qualified reference column. Actual geometric signed evaluation/Chow/Betti correspondence, projected field entries and rank proof remain separate.",
+  "input_git_blobs": {
+    "lean/HodgeLinearSignedWordArithmetic.lean": "e8bbbc6f02c169bf1c2c68da05c1fcca2f1d045e",
+    "lean/HodgeNonlinearSeedRegistryBinding.lean": "31b13aebb01103c9f7c28c5668a0fbf7109a2021",
+    "lean/HodgeSignedConeRegistryBinding.lean": "37ab64e3a88c15308d210457633cdf35a8106084",
+    "lean/HodgeLinearReferencePlaneArithmetic.lean": "2fb2896f3a03b7a0b0d71212f45a1046b5ba63df"
+  },
+  "typed_source_rows": {
+    "ordinary": 1003,
+    "nonlinear": 1244,
+    "cone": 45,
+    "ambient": 1,
+    "total": 2293
+  },
+  "generic_pointwise_profile_routing": true,
+  "modules": {
+    "HodgeTypedSourceEvaluation.lean": {
+      "source": "lean/HodgeTypedSourceEvaluation.lean",
+      "git_blob_sha1": "10150a2ed6087f470ec65023cc56249885e76680",
+      "source_sha256": "4a9e3975fcf8e39888948d4b9f55799b1a2557a9eadbd926a32fc1b4b3d2e564",
+      "olean_sha256": "8c6b2755fc95f1eaf10f643e80f8b6dce64a83e60596e2c86dc2817fb978449a",
+      "log_sha256": "4eb93107a08da13e0c50502862179960ab6674d7635046e1b2ce1b39a0ee4a73",
+      "receipt_sha256": "1fda80ddc87dde2669c7fda78dd4377ac2fa63a9a2e9ab4e8407b05cafaa14cf",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeLinearSignedWordArithmetic": {
+          "source_sha256": "c6440ad5442be35940c378e606295cf1d69fa39d75fb7f5d3b54115fbb0fef1a",
+          "olean_sha256": "60731a47d88ae40ff6f475c0bc7ea99fc9e58c1a330d32858ddcaa465dbd65ef"
+        },
+        "HodgeLinearReferencePlaneArithmetic": {
+          "source_sha256": "a4530daed987183c28d51798270ef82b61be4acca5cb90e66b4d79b88e14cb5c",
+          "olean_sha256": "d58ee953a74ed9598954385666f8d6f90a1ca7b001b713e99c5b514bfc8619ac"
+        },
+        "HodgeReferencePlaneArithmetic": {
+          "source_sha256": "d206c32937f1da3a231eb02558171c57000a847de273d887c724cbb434f5a49a",
+          "olean_sha256": "8df40c4aebe9bb8ffe186abbba060a7bc1c819f685f4f309a6b004c6f28619f6"
+        },
+        "HodgeTameSourceDescriptorRegistry": {
+          "source_sha256": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+          "olean_sha256": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8"
+        },
+        "HodgeTameManifestSelectors": {
+          "source_sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean_sha256": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        },
+        "HodgePhamOrientationWords": {
+          "source_sha256": "9dc88939276d2162179efc6ee52db77c3efba0f12ef01b69f857a6e5af9120b6",
+          "olean_sha256": "592fb2bb33c010fd6140f8620a5b7105eb0ed6d6ada8abfbb191cff0588778cb"
+        },
+        "HodgeNonlinearSeedRegistryBinding": {
+          "source_sha256": "d2a287e10bd53acad02953691ee49331c63e8d3ac65e2d4e278209c1953cf4b5",
+          "olean_sha256": "adf752bb5c30a1368590a72a6cd5871c18c0e2168ccb07a127b4b8393539c5ba"
+        },
+        "HodgeNonlinearFamilyProfiles": {
+          "source_sha256": "30a2d041f6e4a06ef38d300b78146af7a10438ce355d473e3ca03eea8fbf81a2",
+          "olean_sha256": "41fa7c6c388dcfcc222c7653ede8a30a0b74f6bf267466080388453a958e6b55"
+        },
+        "HodgeNonlinearIntegralBlockProfiles": {
+          "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+          "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450"
+        },
+        "HodgeSignedConeRegistryBinding": {
+          "source_sha256": "cc4fcd60d1da97905d6c92fc588dc534e9b773653bcf4eda5c2a222fe9f7d405",
+          "olean_sha256": "41e559d34c8b97d359450883518893e7aa9aa6b73aad5b9a264ea378e32289b2"
+        },
+        "HodgeSignedConeProfileBinding": {
+          "source_sha256": "4d51cc844610671fe875cfd91ad73cacf9ad2ee97579567122d274cd02439978",
+          "olean_sha256": "8e20ee328b4412ed8f77bac89bcfb3b56dac40bae5fe94c5cc47fab49c336937"
+        },
+        "HodgeSignedConeSurfaceArithmetic": {
+          "source_sha256": "89c9007c4019bc3cad365c730abb360da5b1e4171e8516a6521f03a5b9796d9f",
+          "olean_sha256": "948ae0cb656c769fb72487b6913625087056c0a7138e8dccfccca86d4fc441e8"
+        },
+        "HodgeConeFirstDifferenceLift": {
+          "source_sha256": "cb635cdcd2965631393b7bea0161e6a09dc68e513905947116ce5d43d681916a",
+          "olean_sha256": "fd9d9048cfdb45c9e347f21de341d6f4cdbb4fabc21e7254c4fdf167ef609de3"
+        },
+        "HodgeSignedConeWordNormalization": {
+          "source_sha256": "316aaddf5b8e291b7db4651d6150661891f168ea96646a46d130b074b106b487",
+          "olean_sha256": "f57c294209a9510b8f76b7905b8aae3a598f415d953f6054a60de4cdff158310"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 5.532,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 14,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TypedSourceEvaluation.reference_component": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.family_none_iff": [],
+          "WST.Hodge.TypedSourceEvaluation.primitive_congr": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.primitive_at_congr": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.ambient_source": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.linear_mem_ordinal": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.raw_linear_address": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.ordinary_source": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.nonlinear_source": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.cone_source": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.source_class_counts": [
+            "propext"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.primitiveFrom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.primitiveAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TypedSourceEvaluation.sourceAt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.TypedSourceEvaluation.reference_component' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.family_none_iff' does not depend on any axioms\n'WST.Hodge.TypedSourceEvaluation.primitive_congr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.primitive_at_congr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.ambient_source' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.linear_mem_ordinal' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.raw_linear_address' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.ordinary_source' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.nonlinear_source' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.cone_source' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.source_class_counts' depends on axioms: [propext]\n'WST.Hodge.TypedSourceEvaluation.primitiveFrom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.primitiveAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.Hodge.TypedSourceEvaluation.sourceAt' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  }
+}
