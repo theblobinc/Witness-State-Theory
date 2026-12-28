@@ -1,0 +1,95 @@
+{
+  "schema": "wst-hodge-lean-singular-point-cup-qualification/v1",
+  "scope": "Actual point-function integral singular zero-cochain, its first coboundary cocycle, vertex evaluation after arbitrary actual simplex restriction, ordered cup of these differences evaluates as product of consecutive point differences in every positive dimension. No full cup cocycle claim, collar quotient or orientation generator asserted.",
+  "finite_checks": {
+    "actual_arbitrary_simplex_vertex_restriction": true,
+    "actual_zero_cochain_evaluation": true,
+    "point_difference_cocycle": true,
+    "ordered_consecutive_vertex_product": true
+  },
+  "modules": {
+    "HodgeSingularPointCup.lean": {
+      "source": "lean/HodgeSingularPointCup.lean",
+      "git_blob_sha1": "d149de71d66f0ddca1a4f2f04e1ee04391901b1f",
+      "source_sha256": "1e8f299f7dcec6ebde0838dfa27f7d898f773201035daae4447e58d36109d034",
+      "olean_sha256": "2a4fac96193f297ac1c5359c8067c0b0dcc628a1199361838cf155a32047f6fa",
+      "log_sha256": "adeeb152401e9ead4510f9b7287de34dd3d1aadd170415e2af68bcd361fbd0d1",
+      "receipt_sha256": "9063563de9199efa84a1e359e04ee282d66f60ac270dac46d1fcd3165530ba63",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSingularAlexanderWhitney": {
+          "source_sha256": "f600d4bffca9339d62cc2e2ab2e21022436f1573078ae1bde286fa5dba5be5d9",
+          "olean_sha256": "0ba6a22a76e86702b3b5a3702c489fa8e7645932499e4dbd6d8b63086a5d6b63"
+        },
+        "HodgeSingularCapDifferential": {
+          "source_sha256": "12695ff03fc7e0935949bd47c5d3546d22e60a2cce1bbbe7381bacc5ff6b1024",
+          "olean_sha256": "ef5624f25e3857a47f20c09be61a6b3cb4807a718c83643f1f452729ad97a3c6"
+        },
+        "HodgeOrderedSingularCup": {
+          "source_sha256": "8baa536d220a159471e6c2c070536e35e77a19170db9b3db92877c6addd67b37",
+          "olean_sha256": "b20c9e1a054ea0bbc541573ce9ff6ab78537351a07ff638c13629053846455c1"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "AlgebraicTopology/SingularHomology/Basic": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Algebra/Category/ModuleCat/Abelian": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Algebra/Category/ModuleCat/Colimits": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "AlgebraicTopology/SimplexCategory/Basic": "c9f76594ecabd3027bcbcb31c8c9f11f31c1c501e9097fee1430078fed1d8803",
+        "Tactic/Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Tactic/NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "LinearAlgebra/Quotient/Basic": "0b7ca7d9a0ddceb00f9891bb8a763b379c175a123c506e9237bcb32a12e024ff",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 3.208,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 6,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SingularPointCup.pointVertex_restrict": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCup.pointCochain_generator": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCup.pointDifference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCup.pointDifference_eval": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCup.pointDifference_cocycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCup.orderedPointCup_eval": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "6 audited declarations; all standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
