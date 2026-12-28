@@ -1,0 +1,96 @@
+{
+  "schema": "wst-hodge-lean-singular-point-cup-cocycle-qualification/v1",
+  "scope": "Actual iterated ordered integral singular cochain of point differences is a cocycle in every positive degree. Exact simplex face restriction, array extension, face evaluation and arbitrary-dimensional finite alternating telescope are bound to the genuine singular chain differential. No collar quotient or general cup Leibniz assertion.",
+  "finite_checks": {
+    "actual_face_vertex_binding": true,
+    "point_value_array_extension": true,
+    "actual_face_prods": true,
+    "actual_ordered_point_cup_cocycle": true
+  },
+  "modules": {
+    "HodgeSingularPointCupCocycle.lean": {
+      "source": "lean/HodgeSingularPointCupCocycle.lean",
+      "git_blob_sha1": "29de21e963b61d88b23adf8f53bfbcf0bc345b88",
+      "source_sha256": "4fc3958c9eab3da8ab723828a2f72a1a2051a34383951d264dec08d69a3d6bfc",
+      "olean_sha256": "6f055249abc3c0a2dc06808edeb98db37c9da7a4272fa130fd51c3cff04af66d",
+      "log_sha256": "6aae6360a44f4f179354d23e26adf4d348b1edc4f209077c1ec7f37658cd0972",
+      "receipt_sha256": "c7da358e026feef0b15a92e41797dec40353981111e1528d6f2715c92aa6f7e0",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSingularAlexanderWhitney": {
+          "source_sha256": "f600d4bffca9339d62cc2e2ab2e21022436f1573078ae1bde286fa5dba5be5d9",
+          "olean_sha256": "0ba6a22a76e86702b3b5a3702c489fa8e7645932499e4dbd6d8b63086a5d6b63"
+        },
+        "HodgeSingularCapDifferential": {
+          "source_sha256": "12695ff03fc7e0935949bd47c5d3546d22e60a2cce1bbbe7381bacc5ff6b1024",
+          "olean_sha256": "ef5624f25e3857a47f20c09be61a6b3cb4807a718c83643f1f452729ad97a3c6"
+        },
+        "HodgeOrderedSingularCup": {
+          "source_sha256": "8baa536d220a159471e6c2c070536e35e77a19170db9b3db92877c6addd67b37",
+          "olean_sha256": "b20c9e1a054ea0bbc541573ce9ff6ab78537351a07ff638c13629053846455c1"
+        },
+        "HodgeSingularPointCup": {
+          "source_sha256": "1e8f299f7dcec6ebde0838dfa27f7d898f773201035daae4447e58d36109d034",
+          "olean_sha256": "2a4fac96193f297ac1c5359c8067c0b0dcc628a1199361838cf155a32047f6fa"
+        },
+        "HodgeOrderedPointCupTelescope": {
+          "source_sha256": "a46c55ecf62567a1cfeaaa264c03fc0a90237caabee56aa788299cde593cf900",
+          "olean_sha256": "d245826d39bd5c8fa2ba61b70a7b61a5da5d53344e1a79347e707f0919b32ad2"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Tactic/Ring": "d63e8217a9f5786c3f673020dd6db2ac45b5d72ff1185a899d431b3e80005c7e",
+        "Algebra/BigOperators/Intervals": "c396aff316bccfef726e56a7278bce470b8f6eb8ac8ee351a2571d0af6f36a0c",
+        "Algebra/BigOperators/Ring/Finset": "cb6bbc7bb64dcfb91cd93bc6d782b492b7500932586d3283d7a880b7f75e47ce",
+        "AlgebraicTopology/SingularHomology/Basic": "820e80455489e545f3b30b3a34dfd1caf0352def263c1690b5a19ac736ec1f90",
+        "Algebra/Category/ModuleCat/Abelian": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e",
+        "Algebra/Category/ModuleCat/Colimits": "e3d7cc63a09b4a06181e58b65c90420abee2eddc311752689b62a8593e8f8c11",
+        "AlgebraicTopology/SimplexCategory/Basic": "c9f76594ecabd3027bcbcb31c8c9f11f31c1c501e9097fee1430078fed1d8803",
+        "Tactic/Abel": "ce7524e23547ec9e23410788c632bd442c842b393bdaf2ef4f61f4acf94c441d",
+        "Tactic/NormNum": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+        "LinearAlgebra/Quotient/Basic": "0b7ca7d9a0ddceb00f9891bb8a763b379c175a123c506e9237bcb32a12e024ff",
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 48.764,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 4,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SingularPointCupCocycle.delta_val": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCupCocycle.pointValues_at": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCupCocycle.orderedPointCup_face_eval": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.SingularPointCupCocycle.orderedPointCup_cocycle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "4 audited declarations; all standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
