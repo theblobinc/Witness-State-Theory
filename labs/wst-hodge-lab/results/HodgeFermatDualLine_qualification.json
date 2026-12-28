@@ -1,0 +1,88 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatDualLine.lean",
+  "source_commit": "aa24553ac6aab1f4147e0fa9fd6e8e8836aa88de",
+  "source_git_blob_sha1": "2a3e551fd9b9c2f02b3c344c7ce8af7bc4eca1b6",
+  "source_sha256": "ab2efdfebf900a02c4f841e68c960615ec875ac780df7b62093b0b30bb236df1",
+  "olean_sha256": "843c8a764367d168519f3d056450a254126926547a65a01b6a91343fe1bc8d21",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatCoordinateChart": "1980dd1f54b5133db68fd81f643c473af44d7e7d41d5df835ae0e24c50e6a0e2",
+    "HodgeFermatHausdorff": "81cb3ee2c9562371f9cfcf9a027ddbd5db37eb647468ea9cf1efc056665993cc",
+    "HodgeFermatProjectorAction": "65f40589bde63c24c12efae1ad9646e76825d8884c0713fe664f8fc0c829e373",
+    "HodgeFermatTautologicalTrivialization": "49df89fe142566e35fe56405e4ac9c4f4315d67f789f2456702504a1794ac6a2"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.FermatDualLine.pair_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.rowAct_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.eta_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.row_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.row_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.hyperplaneSection_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.hyperplaneSection_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.dualTrivialization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.dualChartRestriction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.dualTotalTrivialization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.dualRestriction_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.dualRestriction_isOpen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatDualLine.dual_overlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Literal row action λP on the actual Fermat projective point quotient. Row-normalized formula, dual frame pairing 1, row idempotence, continuous constant-row hyperplane sections, zero locus in normalized frame coordinates, actual dual total-space chart homeomorphisms, open cover, and dual-frame overlap multiplier.",
+  "not_claimed": "No Chern class, divisor/cycle-class comparison, abstract line bundle instance, algebraic Proj identification, or Hodge conjecture result."
+}
