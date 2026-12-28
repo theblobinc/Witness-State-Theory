@@ -1644,3 +1644,12 @@ This append-only publication records reported mathematical findings; operational
 - Prefix 52: 2 of 31 survivors descend, leaving 29; prefix 53: no crossing at this depth in the tested odd-start population, leaving 29 (an unexercised exclusion, not shrinkage); prefix 54: 3 descend, leaving 26; prefix 55: 1 descends, leaving 25; prefix 56: 4 descend, leaving 21. The finite residual frontier is 21 after prefix 56 for odd initial values ≤100001.
 - Steps 30–34 respectively report 362, 338, 318, 289 and 265 qualifying words, all with zero closed-form failures. Maximum non-descending/minimum descending values are respectively 47/48, 49/50, 50/51, 52/53, 53/54, giving reported computational thresholds A_30≥48, A_31≥50, A_32≥51, A_33≥53 and A_34≥54.
 - The reported SGR margin minimum survived the extended finite sweep over 36,021 verified classes, with none below 1.7472395084299632. In the distinct first-crossing class population of 5,186, direct modular evaluation was re-simulated with zero failures; the minimum ratio at (R_g=63, k*=34, A=54) is 1.7472395084299632, with second-smallest ratio 3.0944466471236485 at (R_g=27, k*=37, A=59). One ratio lies below 2 and below 3 in that population. This motivates extremal-class characterization but is not a universal lower-bound proof. P1/P2 remain open; verdict CONDITIONAL. These are finite computational results, not general Collatz proof or Lean qualification.
+
+
+## Public research summary of runs 766–774 (2026-12-27)
+
+This append-only publication summarizes the reported finite mathematical results, omitting operational records. The original working ledger is unchanged. Duplicate run 772 entries are counted once.
+
+- Prefix exclusions for depths 57–65 respectively: 1, 2, 0, 1, 0, 0, 1, 0, 0. Residual counts after each depth: 20, 18, 18, 17, 17, 17, 16, 16, 16. No shrinkage is claimed at the zero-exclusion steps. The finite residual frontier is 16 after prefix 65 (odd initial values ≤100001).
+- Steps 35–43 report respectively 232, 215, 198, 175, 167, 152, 139, 123, 107 qualifying words; zero closed-form failures at every step. Maximum non-descending/minimum descending values are respectively 55/56, 57/58, 58/59, 60/61, 61/62, 63/64, 64/65, 66/67, 68/69. The reported computational threshold staircase therefore extends to A_43≥69.
+- The finite census and staircase are supporting evidence, not a proof of P1/P2 or completed Lean qualification. The analytic SGR extremal-margin mechanism and general hypotheses remain open.
