@@ -1,0 +1,41 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeGeneralPrismRelative.lean",
+  "source_commit": "ece2065962f7939c1f3c61694c098e2187bf8968",
+  "source_git_blob_sha1": "c7e13a9748b8ab8283f72dd79fc134bd88927434",
+  "source_sha256": "128723ee1e735c4e68697c986fa5a71fcf4d5b18344f2ddc7cf40698e3bfb0b7",
+  "olean_sha256": "6a8835325f834f1f7f9647e150e385d9432b0bf1337d8720c4fbab15aae515ca",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeGeneralPrismSupport": "6b3ec37f5a348888a9147761660a8986f98973a3254141915eb31b9d422758c2",
+    "HodgeRelativePairMap": "901430a966dea6df271b4deca85187214867c367d9383daf94cf9d604b3f4031"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "axioms": {
+    "WST.Hodge.GeneralPrismRelative.relativePrism_mkQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismRelative.relative_prism_chain_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismRelative.relative_prism_chain_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.GeneralPrismRelative.actualRelativeHomotopy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Actual general relative singular chain homotopy for arbitrary continuous H: Δ1 × X → Y preserving actual marked subsets A→B at each time. Canonical quotient prism degreewise via Submodule.mapQ, exact positive-degree and degree-zero endpoint chain equations by quotient surjectivity, genuine Mathlib categorical Homotopy between the two induced actual relative chain maps. No generic singular-homotopy axiom used.",
+  "not_claimed": "Applied normal/collar pair relative isomorphisms, induced homology/cocohomology equality wrapper, local orientation generator, Thom/Chern class, cycle-class comparison or Hodge theorem."
+}
