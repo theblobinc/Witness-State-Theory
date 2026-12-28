@@ -1,0 +1,115 @@
+{
+  "schema": "wst-hodge-singular-subdivision-powers-qualification/v1",
+  "scope": "Actual recursive powers of global singular subdivision endomorphism, explicit finite PathIndex and exact path coefficients/affine tuples. Equality on actual integral singular generators in every dimension and iteration count, arbitrary affine representative followed by continuous sigma; canonical actual generator expansion. Coordinate mesh D*(n/(n+1))^N attached to same PathIndex and entire canonical piece image. No compactness/Lebesgue, finite support of arbitrary ambient chains, quotient smallness, acyclicity, excision or geometry qualified.",
+  "modules": {
+    "HodgeSingularSubdivisionPowers.lean": {
+      "source": "lean/drafts/HodgeSingularSubdivisionPowers.lean",
+      "source_commit": "10ed8511b3c6dd80478978ce8ff71d1d9361003c",
+      "git_blob_sha1": "ecd98b43e794c7baa12b932279f7a7dd07e3c1d8",
+      "source_sha256": "b830ca760201962af425ca8d2e33df4a1a6c8a4cbcb73e0251cd46a2b4b044a3",
+      "olean_sha256": "e48c1c52c1a01b8aabb2f3a04781966a1dc966e75a0f12a80dfe800d9ce22b80",
+      "terminal_receipt_sha256": "577264efc073aeeb5085bd6f4acd4427efb931e1388defbe71b66e12969a5c31",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0 (pinned binary hash)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeAffineSimplex.lean": {
+          "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1",
+          "qualification_commit": "a41ba5217f9f189b27ec2f79d9f5886fe4ad46cb"
+        },
+        "HodgeAffineSingularBoundary.lean": {
+          "olean_sha256": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18",
+          "qualification_commit": "2b2983565b6180de1603132b91c4ed5e569f3887"
+        },
+        "HodgeAffineSubdivision.lean": {
+          "olean_sha256": "64f0c4f96d42b1d66becd02f3b74663b492f67c25146ef016b9fcaea1d3995a8",
+          "qualification_commit": "243eb93f43a68135101e0f948f709e6a5d1f8685"
+        },
+        "HodgeAffineSubdivisionChainMap.lean": {
+          "olean_sha256": "6508e5db33715ae3d51d2eae090e411ee291c8f1b5674626ade46cc480e6b38f",
+          "qualification_commit": "3d4dd530ad9c77c225bd62d80949ca70bffb8428"
+        },
+        "HodgeSingularSubdivisionMap.lean": {
+          "source_sha256": "49de17b64083f74bb3c1a354a5d49ab229b1c3c678d2eee38918f7d3b1688f4b",
+          "olean_sha256": "a09c8d2ee3babbb90cb7fcbd3efe0f3d62d633442b2f69a4efc83a713e4cdba7",
+          "qualification_commit": "91eb5b2684f62f71639ad7d7a6d38ef0049e0cc7"
+        },
+        "HodgeAffineSubdivisionMesh.lean": {
+          "source_sha256": "24b3feb3b91b390fd9be41368c95c593933c6f8fe718ac364e726679d3d8a2bd",
+          "olean_sha256": "64c6200fe8bbbcdb69a888c463d4fc03194008c7c6ce4255533bca132bc569bb",
+          "qualification_commit": "a15b41da3cbc165636e4305348e66dff4e1b1aea"
+        }
+      },
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "stderr": "",
+      "axiom_audit_method": "All eleven explicit print axioms commands ran during one bounded successful isolated compilation; exact terminal receipt read back and source, olean, terminal receipt independently rehashed.",
+      "declarations": {
+        "WST.Hodge.SingularSubdivisionPowers.pathIndexFintype": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.pathWeight": [
+          "propext"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.pathTuple": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.subdivisionPower_zero_f": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.subdivisionPower_succ_f": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.globalGenerator_realize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.power_expansion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.singular_canonical_realize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.singular_power_expansion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.pathTuple_mesh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SingularSubdivisionPowers.canonical_path_image_mesh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "modules": 1,
+    "declarations": 11,
+    "axiom_free": 0,
+    "standard_only": 11,
+    "native_decide_trust": 0,
+    "sorryAx": 0,
+    "other_nonstandard": 0
+  },
+  "mathematical_boundary": "The mesh is attached to the actual finite summands of an N-fold generator expansion, not a numerically sampled or unrelated tuple expansion. A positive Lebesgue number for pullback cover through the actual continuous representative, finite-coordinate topology comparison and finite support of arbitrary ambient chains remain necessary for eventual smallness/quotient nilpotence. No assertion of acyclicity based solely on geometric decay."
+}
