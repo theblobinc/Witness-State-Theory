@@ -1,0 +1,73 @@
+{
+  "schema": "wst-hodge-lean-signed-cone-profile-binding-qualification/v1",
+  "scope": "Minimal specialization of already qualified signed 216-entry surface profile, generic first-difference lift and normalized-vs-direct word equality for arbitrary six labels and Fin10 words. No dense profile reduction, actual geometric residue/Pham/Betti correspondence, typed registry linkage, field-character action, DFT or projected rank proof.",
+  "input_git_blobs": {
+    "lean/HodgeSignedConeSurfaceArithmetic.lean": "4ca347d13fae5ce4c3efc20b91d550ab08a20beb",
+    "lean/HodgeConeFirstDifferenceLift.lean": "280254e8b542b22e7ba7bbba6e380bedfb78d16a",
+    "lean/HodgeSignedConeWordNormalization.lean": "c10db8e362309e9d2c0aead7fe7cc63b3458de19"
+  },
+  "modules": {
+    "HodgeSignedConeProfileBinding.lean": {
+      "source": "lean/HodgeSignedConeProfileBinding.lean",
+      "git_blob_sha1": "711fb86e8fa17af2214fd00d74a529d4cbf04bdb",
+      "source_sha256": "4d51cc844610671fe875cfd91ad73cacf9ad2ee97579567122d274cd02439978",
+      "olean_sha256": "8e20ee328b4412ed8f77bac89bcfb3b56dac40bae5fe94c5cc47fab49c336937",
+      "log_sha256": "7c08db124ee7539e1e757212f2824369f4eb7d97942008bff28f2037e3e309f3",
+      "receipt_sha256": "a7a2d270fb1ee3a4460dec7fea610e93967f3befb1a655dd881937495d60cf86",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeSignedConeSurfaceArithmetic": {
+          "source_sha256": "89c9007c4019bc3cad365c730abb360da5b1e4171e8516a6521f03a5b9796d9f",
+          "olean_sha256": "948ae0cb656c769fb72487b6913625087056c0a7138e8dccfccca86d4fc441e8"
+        },
+        "HodgeConeFirstDifferenceLift": {
+          "source_sha256": "cb635cdcd2965631393b7bea0161e6a09dc68e513905947116ce5d43d681916a",
+          "olean_sha256": "fd9d9048cfdb45c9e347f21de341d6f4cdbb4fabc21e7254c4fdf167ef609de3"
+        },
+        "HodgeSignedConeWordNormalization": {
+          "source_sha256": "316aaddf5b8e291b7db4651d6150661891f168ea96646a46d130b074b106b487",
+          "olean_sha256": "f57c294209a9510b8f76b7905b8aae3a598f415d953f6054a60de4cdff158310"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 1.871,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 5,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.SignedConeProfileBinding.coneProfile": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeProfileBinding.coneWordProfile": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeProfileBinding.coneNormalProfile": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeProfileBinding.concrete_first_difference": [
+            "propext"
+          ],
+          "WST.Hodge.SignedConeProfileBinding.concrete_word_eq": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.SignedConeProfileBinding.coneProfile' depends on axioms: [propext]\n'WST.Hodge.SignedConeProfileBinding.coneWordProfile' depends on axioms: [propext]\n'WST.Hodge.SignedConeProfileBinding.coneNormalProfile' depends on axioms: [propext]\n'WST.Hodge.SignedConeProfileBinding.concrete_first_difference' depends on axioms: [propext]\n'WST.Hodge.SignedConeProfileBinding.concrete_word_eq' depends on axioms: [propext, Quot.sound]"
+    }
+  }
+}
