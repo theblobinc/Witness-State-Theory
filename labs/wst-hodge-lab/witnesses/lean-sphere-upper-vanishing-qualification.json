@@ -1,0 +1,343 @@
+{
+  "schema": "wst-hodge-sphere-upper-vanishing-qualification/v1",
+  "scope": "Actual shifted augmented integral singular homology of every finite-dimensional Euclidean sphere vanishes strictly above its top reduced degree: IsZero ((sphereD n).homology (n+k+2)) for all n,k. Every simplex of the two-point boundary is constant, and categorical bridge maps identify the alternating differential between consecutive terms. The already-qualified actual open-cover small/full comparison, graded connecting isomorphism, chart acyclicity and overlap-to-lower-sphere equivalence give the arbitrary-degree recursion. Does not assert bottom/below-top vanishing or identify geometric orientation generators, nor prove local Thom or geometric sextic theorems.",
+  "module_count": 1,
+  "declaration_count": 9,
+  "modules": {
+    "HodgeSphereUpperVanishing.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeSphereUpperVanishing.lean",
+      "source_commit": "974bcdf5a060e6590886e66498d07a413628164d",
+      "git_blob_sha1": "5fcf6195e0ef1660645046cc4fa9943c0cd43914",
+      "source_sha256": "6300ab6855377a61b380b41657a2d7feb345e4dfbe46917beaa987bedc4a7df6",
+      "olean_sha256": "b9e9d7842a70a7edcfa6f75ef8b0b474e24b5e6511757397021fcc89ac3ee60e",
+      "log_sha256": "d957dfdfbc901b27aab31b1054d75f470d3111589cf4e283586abe1d48161758",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 5.4684717655181885,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeAffineSimplex.lean": {
+          "source_sha256": "c321a763f7493a88718479b9758c3e0315b70aa501e27c2e0da684bd755c27f6",
+          "olean_sha256": "66cac2d269219b8b96272616fbb139e54c140c693ac0d13b929ccf4d6645dad1"
+        },
+        "HodgeAffineSingularBoundary.lean": {
+          "source_sha256": "e43e116cd26fba5fcd5577e324389bb3e775036d560758f3250ef169caa9b85e",
+          "olean_sha256": "a9d4a450b4ac89b488c2628d48bd41dea092e89dac34a4833d40124be8bf6d18"
+        },
+        "HodgeRelativeSingularCohomology.lean": {
+          "source_sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98",
+          "olean_sha256": "01ab7af4ddf790814dfea9bf64262091304b78e3eb7deff94d51dab3f42349cd"
+        },
+        "HodgeRelativePairDegreewiseExact.lean": {
+          "source_sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77",
+          "olean_sha256": "e975b955b645cb1102fb0bd7dc366d855e1b6e35856236da0ed7d2a81c964b03"
+        },
+        "HodgeRelativeSimplexCycle.lean": {
+          "source_sha256": "111c6f235a0fcf176d2947663050db2cf0c20988104e0ffbf47a8df057ab1c21",
+          "olean_sha256": "1c9456e4b04b86b1f607d80ed484536fdfe2c79ded1535c269b5229aa860a8d9"
+        },
+        "HodgeRelativePairMap.lean": {
+          "source_sha256": "a9e3fef10ea753e80ba9e781c3f0165cd4329dc052b1d9208b79be3c3c7abfba",
+          "olean_sha256": "901430a966dea6df271b4deca85187214867c367d9383daf94cf9d604b3f4031"
+        },
+        "HodgeIntervalBoundary.lean": {
+          "source_sha256": "8b8bd5e2ee231871e45af2c616f240cc932885ba9fd6b0217cbaae0c54b749da",
+          "olean_sha256": "e4a9af16bebe96b4aca3d4caab4ec721717afd719f7501ed33665b31eb524897"
+        },
+        "HodgeRelativeIntervalConnecting.lean": {
+          "source_sha256": "8741c861a908bef1b87d7f861d8614ba875fbaecaee6a11ee4cf91f8d9fba98b",
+          "olean_sha256": "7a879edc4842f2eb6dfa65eeb01390ee76f6d611115cb2e70a98778d8f939d6d"
+        },
+        "HodgeIntervalPrism.lean": {
+          "source_sha256": "148d52711cfaafb766c420fe5822a17967f105e061f9dc8862ea9a49162e2aca",
+          "olean_sha256": "522b9131822c8b03057306887c783fd4134c352c3288ae1e4aa59605179dc6f3"
+        },
+        "HodgeCubeSimplexGeometry.lean": {
+          "source_sha256": "fed97ab005fa4866af1b2542bd775929fff5bee56756e8f5d07a2d26834aa925",
+          "olean_sha256": "e4a631f8b272143d8dbeaaf3b99a124c2b76ed5920dee650f97ae0ef6a0482f7"
+        },
+        "HodgeCubeSignedFaces.lean": {
+          "source_sha256": "cf99759c758d805d04d3611e6d685a3a48eb21cab8c27d2c9c6a3811851d165e",
+          "olean_sha256": "cb5ca5680bc74d4427a9bc4dad21fdc66cf5e5730228ff0542ace287c3d84971"
+        },
+        "HodgeCubeCollarCycle.lean": {
+          "source_sha256": "8a01502a85c227d3a448491d33cc36b4ed15688ac6b1290b35e5e704620a49cc",
+          "olean_sha256": "36e9d30405e1dca00b60f5c7fa84fd47e1df8314663cb2fa2453130fea03beee"
+        },
+        "HodgeCubeCollarComparison.lean": {
+          "source_sha256": "b66c99c5739349a28981de4066d5385c79a093eb605f9eae0f133d9fb12d0456",
+          "olean_sha256": "4a287aefe00478f6197b05c6499c63c6495fa8f4efb99e67d9349635777b0e22"
+        },
+        "HodgeCubeRadialPair.lean": {
+          "source_sha256": "8a872ebe4af3ecf78b6fb1340e83889906b2329f5f180107c3a0e3b634aad41b",
+          "olean_sha256": "5160ce420c24c8f1503bb8287516e6675b5065c2d47e50880339d556dcb570b9"
+        },
+        "HodgeCubeRadialHomotopy.lean": {
+          "source_sha256": "127b8304de6511d7c3dc2f2bee67851695f0e683a948ad1b0a7338ae3a40e75e",
+          "olean_sha256": "afffde94d9a93a8d0d715cf626ccc1bb06b4432c4bffb721917c1de1b3ee3254"
+        },
+        "HodgeCubeRealCoordinates.lean": {
+          "source_sha256": "17223a6d8ece113db3d7ae8e525f34628b1c2e37a04f40502b532f91d283d871",
+          "olean_sha256": "f73f1d57316d7c2adf28cf26e09ec46994ce895a5ce3a2211eb5d689438feb68"
+        },
+        "HodgeCubeEuclideanSphere.lean": {
+          "source_sha256": "be53d71a265332c3d3a5701a44dc44b62ca78a850b40f5b511c7c5e630c80917",
+          "olean_sha256": "6be0842b829b22702e9058cbdfb585e176aff19050ba9f39846769fbd1154006"
+        },
+        "HodgeSphereOpenCover.lean": {
+          "source_sha256": "f98041a00ab16043b9d6966c07f94e22f79ec1054c5b4b8cf5d67cdaf198fcf2",
+          "olean_sha256": "adfb1a81679dc38046e37616f92b764727fd9559ee4bfe604d6ea6983f7caf5b"
+        },
+        "HodgeSphereCoverDeformation.lean": {
+          "source_sha256": "41cd43d23f8c4c056ebda7a503a539664855f10fbf6d595bc1cf14484cb531ec",
+          "olean_sha256": "ffb5f2f221da0d3928283e0466fa7d0cd29d70204d229525c28f8c89b4ba7b9a"
+        },
+        "HodgeGeneralPrismAffine.lean": {
+          "source_sha256": "c9c0fdf028ea4fffa892f715fdc7bc7b40663c895112be558e919b2608478067",
+          "olean_sha256": "3f6ad5716b3a260ccfe265e74d351ce98040555fc2f9925356acc18d2936c427"
+        },
+        "HodgeGeneralPrismFaces.lean": {
+          "source_sha256": "8247a04b5c0e0152503d217e2d2ea53dad591aef2abe68344813cf74d41bc1c3",
+          "olean_sha256": "5f0bb474153115ca348b945a6da4a5e69720e8a8f5b40a80382a370bbce2989e"
+        },
+        "HodgePrismSignedSum.lean": {
+          "source_sha256": "7793b8d4f3a7c7f4131ed7dd1cd6e18daca5084fcd780e908529ddba761f2da1",
+          "olean_sha256": "3122bf1c6590d3d420546e6f42d991154504bf20eee90cea1faffaa23ec29106"
+        },
+        "HodgeGeneralPrismGenerator.lean": {
+          "source_sha256": "a45019c4e3e584c9e89aa9db8a804686d6a1d33c71ec7bdb1514a7c5811f933b",
+          "olean_sha256": "bf9799f3c68a326ba68a708361ea85bb7dc01193d05aeb02a4714b21ff0e54c6"
+        },
+        "HodgeGeneralPrismOperator.lean": {
+          "source_sha256": "99b2d9b8faeefab6387f9263bddee6aba2c0f940d928fbcda03be22a8ceb8d10",
+          "olean_sha256": "368352ace874bef45f4f7ee504956fce788382b157f328cd7755e3935447f635"
+        },
+        "HodgeGeneralPrismHomotopy.lean": {
+          "source_sha256": "dff30736cd433fa78e6979b14ff6ef381811a45918ad8dda6c8dd3f87854e0d7",
+          "olean_sha256": "6d4d690e45f549ae9a773bbdb6b6032a03b1269a473b1021ebf7775f3cf28b07"
+        },
+        "HodgeSphereCoverHomology.lean": {
+          "source_sha256": "551497bcee0491b6d6fb3440defea68db803086a6b8998a801ed00f27c4532bf",
+          "olean_sha256": "48f7271dc1fb53b14ce5c5f39f2c012b2285ff3fe53cdd603caba25fa63e9bd4"
+        },
+        "HodgeSphereZeroModel.lean": {
+          "source_sha256": "65af7f311be84a9a3a4d23e73960f1004a635943aa4a44a7fe1bfeca0cf49043",
+          "olean_sha256": "276d8bdbb1d90a2a944ebac40fe9865fbf57a14d4b6db0b67031eaf99988e8fa"
+        },
+        "HodgeSingularAlexanderWhitney.lean": {
+          "source_sha256": "f600d4bffca9339d62cc2e2ab2e21022436f1573078ae1bde286fa5dba5be5d9",
+          "olean_sha256": "0ba6a22a76e86702b3b5a3702c489fa8e7645932499e4dbd6d8b63086a5d6b63"
+        },
+        "HodgeOrderedSingularCup.lean": {
+          "source_sha256": "8baa536d220a159471e6c2c070536e35e77a19170db9b3db92877c6addd67b37",
+          "olean_sha256": "b20c9e1a054ea0bbc541573ce9ff6ab78537351a07ff638c13629053846455c1"
+        },
+        "HodgeSingularCapDifferential.lean": {
+          "source_sha256": "12695ff03fc7e0935949bd47c5d3546d22e60a2cce1bbbe7381bacc5ff6b1024",
+          "olean_sha256": "ef5624f25e3857a47f20c09be61a6b3cb4807a718c83643f1f452729ad97a3c6"
+        },
+        "HodgeSingularPointCup.lean": {
+          "source_sha256": "1e8f299f7dcec6ebde0838dfa27f7d898f773201035daae4447e58d36109d034",
+          "olean_sha256": "2a4fac96193f297ac1c5359c8067c0b0dcc628a1199361838cf155a32047f6fa"
+        },
+        "HodgeAugmentedSingularComplex.lean": {
+          "source_sha256": "3d96d8d750acb46d2e7a15e4bc47a0bbee51936d32b5d919e7f4318e14f92eb9",
+          "olean_sha256": "dfd2eb73d88784d387a60074d2210745974c7df6d460188ae85c445abca78cc2"
+        },
+        "HodgeSphereZeroReduced.lean": {
+          "source_sha256": "7a026c6f722f52bf952a76167237975464f247fb5823647028c1cdab3a274ad9",
+          "olean_sha256": "64e2dbe61b0cf057466a3d3c501a1f3ea7f27d591e8f4b22e449115edab7bb7a"
+        },
+        "HodgeAugmentedSingularHomotopy.lean": {
+          "source_sha256": "793191f13d4912019ed39e77a572009e686582571e9ba95337c55c8aa581948f",
+          "olean_sha256": "14671cd4717a3aa5db16694ce4f7d102413da51849fee4c96f63936041ac5b1e"
+        },
+        "HodgeAugmentedPointBasis.lean": {
+          "source_sha256": "fbeb0768226d6506a463fb0b483742044b6a8f3ba33eecfff72c589f931f523d",
+          "olean_sha256": "10752990b94fd5ebdb28da2d7587cb726053f2ee732ccc4054f41d2c47a6ca8a"
+        },
+        "HodgeAugmentedPointContraction.lean": {
+          "source_sha256": "ca38009f8219509dd35fdb4138e50e61476aa2ae87d8c4d4bce8e031f5723803",
+          "olean_sha256": "2f5d010c86c46fd0d262d785e0bc15b6326b80fe8659d0bb43829193f50f9600"
+        },
+        "HodgeSphereCoverAugmentedHomology.lean": {
+          "source_sha256": "fab069b671a97395c67f81a29b5c60c2fb542dcac66775f37b050a472557292f",
+          "olean_sha256": "3837d1ee986a695093efabdfca85279a5d39c812c8334ba63d99ac2f2878235e"
+        },
+        "HodgeSmallCoverIntersection.lean": {
+          "source_sha256": "2f16137edf1593aef0980cb68e604a135e900a571390ac5df2d91c0590231ac2",
+          "olean_sha256": "1ede3ee28dea3390f18fa14d59f2ee20ed1ab0ba69901311d6ea9f31d5bc1bd0"
+        },
+        "HodgeAugmentedSmallCover.lean": {
+          "source_sha256": "8067ad5409926a8026e9e379b102e1e2c939acb1d99ddb4eeee34d3cbf0581d2",
+          "olean_sha256": "bd40037621540e2908691349c886ad4f3a7217a6aba420b470e0a12cad24e9d8"
+        },
+        "HodgeAffineSubdivision.lean": {
+          "source_sha256": "c1f25080f7d696eaf764b2af0c9368d80b88af33a1df98c3e4ed49485f408d99",
+          "olean_sha256": "64f0c4f96d42b1d66becd02f3b74663b492f67c25146ef016b9fcaea1d3995a8"
+        },
+        "HodgeAffineSubdivisionChainMap.lean": {
+          "source_sha256": "512a0500df7dc5b21c6927973bf35def321e15df4932b1851a04dbc63133d3d3",
+          "olean_sha256": "6508e5db33715ae3d51d2eae090e411ee291c8f1b5674626ade46cc480e6b38f"
+        },
+        "HodgeSingularSubdivisionMap.lean": {
+          "source_sha256": "49de17b64083f74bb3c1a354a5d49ab229b1c3c678d2eee38918f7d3b1688f4b",
+          "olean_sha256": "a09c8d2ee3babbb90cb7fcbd3efe0f3d62d633442b2f69a4efc83a713e4cdba7"
+        },
+        "HodgeAffineSubdivisionMesh.lean": {
+          "source_sha256": "24b3feb3b91b390fd9be41368c95c593933c6f8fe718ac364e726679d3d8a2bd",
+          "olean_sha256": "64c6200fe8bbbcdb69a888c463d4fc03194008c7c6ce4255533bca132bc569bb"
+        },
+        "HodgeSingularSubdivisionPowers.lean": {
+          "source_sha256": "b830ca760201962af425ca8d2e33df4a1a6c8a4cbcb73e0251cd46a2b4b044a3",
+          "olean_sha256": "e48c1c52c1a01b8aabb2f3a04781966a1dc966e75a0f12a80dfe800d9ce22b80"
+        },
+        "HodgeAffineSubdivisionHomotopy.lean": {
+          "source_sha256": "4d21fdc8718418a912d459aa5bd7ff6b26e4da6fb7df841483c8ac2a68f251cc",
+          "olean_sha256": "d39500a6a94ae6f6c57734b55e560a62637838d0ad841e47d72d1441cc1994eb"
+        },
+        "HodgeSingularSubdivisionHomotopy.lean": {
+          "source_sha256": "b459052bf397d18e1c5311f08b59ca771ccb289600a75c28b1b729a9d3eeb14b",
+          "olean_sha256": "27b26d02f1387eee4e2af23020fd2cfd1a8a01b974aaa8df06bd2929bb026e64"
+        },
+        "HodgeSingularSubdivisionNaturality.lean": {
+          "source_sha256": "707c2f09efbf6c1605900235cabb0e125f54c53551d6234e4ea37b1b92b062ab",
+          "olean_sha256": "2a9d0239111e807ba409258887e123724a28c5c4d00c2e8cd6fe009c9a2882fb"
+        },
+        "HodgeSingularSubdivisionLebesgue.lean": {
+          "source_sha256": "cafa511630ddf40cac185b4c74b1153d16d95e57d5c03d3445ad2750d97c0048",
+          "olean_sha256": "fabc7b9dc6b4a512a99ad3d339bf6dd434b1460375e18895d908f659d50bcdf4"
+        },
+        "HodgeSmallQuotientFreeCore.lean": {
+          "source_sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8",
+          "olean_sha256": "9a09e34d8cecb30a6b6bf6deaf59d359783ce627e4e0a296dbd6f2315584b369"
+        },
+        "HodgeSmallQuotientSubdivision.lean": {
+          "source_sha256": "c67ca769ca2d74112c9e007ba2ac1f13a559fcf39591aa67e55afd5baf0be36a",
+          "olean_sha256": "e898744240be5fdfafebb798a3803c426de36ad21e0533951f18bc5f430ff294"
+        },
+        "HodgeSmallQuotientNilpotence.lean": {
+          "source_sha256": "d1d58f4d998737fc230b841f4a6629504f7a45c54f13276ae650d59c56606127",
+          "olean_sha256": "f028db47f874e7fbc6a623fa936775b65d3ddf3037543391db2c30828145cbb4"
+        },
+        "HodgeLocallyNilpotentContraction.lean": {
+          "source_sha256": "f9a80e3f24bcb22277348d833c5633c72b65d003957e934423a0bdaa00d4dcaf",
+          "olean_sha256": "3f85c5754a49ad7deec935700fbbd795259117eed14306955cda143dd1c3897d"
+        },
+        "HodgeProjectiveCycleSection.lean": {
+          "source_sha256": "a2a0b9b9c36fb6bb9cb339768a5ed58fb9a57fadde57d7527140aa85ef50cb19",
+          "olean_sha256": "d03082cad233457b8a993debfbf87509466babbb73fa9cd28eb40dde19e0b3b9"
+        },
+        "HodgeAdjacentChainContraction.lean": {
+          "source_sha256": "c5e570feeb9062e056718416646c23f3ce255c52d39fea268f9cbecebee638bb",
+          "olean_sha256": "0a6c7e97571da166f50dcf12d92dc776a4049652d31afc8d435151bd15eeb21a"
+        },
+        "HodgeProjectiveExactContraction.lean": {
+          "source_sha256": "5117eb38eabc166d801ea49767d3963b4266240bc5918549fc899efe1b3ebbb4",
+          "olean_sha256": "836db423649b1e0c68f298a7d2d2143ffc633ea935897ed70737f897d6d6d0db"
+        },
+        "HodgeActualSmallQuotientContraction.lean": {
+          "source_sha256": "4cf0836834caa36683bce630709ed75123d86bfdafc9916058e06e6bc022ecef",
+          "olean_sha256": "09d53ed0600a64b0ecf8a23f3151a27457ab9bd62c3f1ab03841975a295849ee"
+        },
+        "HodgeActualLocallyNilpotentQuotient.lean": {
+          "source_sha256": "67c70b2238f912fd283fd1ed58caf75554da685d239beadc515377f9cbe3578a",
+          "olean_sha256": "f17f45ab3a9f80326dde02edc747610eda4e5f73f1b87c668fe773b1d3901563"
+        },
+        "HodgeSmallRelativeDeformationRetract.lean": {
+          "source_sha256": "c67882a79c198cc462fdbda521160109b7a33d733fd65f19174c477a8a7a0149",
+          "olean_sha256": "7c70d8e49f347a71354d888738b59bb711d550b252f7ad06945687bd6eb72b5f"
+        },
+        "HodgeOpenCoverSmallRelative.lean": {
+          "source_sha256": "e4f6268d9e397f7083dce3c4cb83c038106f6f3199288f6c727b35f73f0dbc67",
+          "olean_sha256": "89af0d96f5f7349c85256817965adb926c156f2462ec7e534aa4222f314c0cd7"
+        },
+        "HodgeAugmentedSmallCoverComparison.lean": {
+          "source_sha256": "96f264898abb96cc02b56f79a51c9cdba69dd36e8c8139269569b5f184d90324",
+          "olean_sha256": "194443aebdedbbe981b23d1815ae37a9dddc88e94a873676fc0ec7c5e9515f13"
+        },
+        "HodgeAdditiveConnecting.lean": {
+          "source_sha256": "9e725f2c732bfaabef4d726555c280ca762f9ec7dbb84199330ab1ff7c313b03",
+          "olean_sha256": "220e64b5a49e14fabe256fc25b96c6a43c2080872fd5487e778b03937685a15c"
+        },
+        "HodgeModuleCatConnecting.lean": {
+          "source_sha256": "22b01adc9fb69524e89fb0124f174c56ace71265274e39048e44570444fbcd01",
+          "olean_sha256": "77ba5adaa87e71d4f4bacc0613df338b8d85154c186f4b8dc5f6435b5674e73a"
+        },
+        "HodgeAugmentedCoverMiddle.lean": {
+          "source_sha256": "7d5facb0a3b77115207fe1d7372987045625c4787665bfc06c0574597a1f9fe0",
+          "olean_sha256": "f4659403c06468bca65a24a19eff950d2cbb64096d205a5763a91e161cad637d"
+        },
+        "HodgeAugmentedContractibleSpace.lean": {
+          "source_sha256": "c307d2ef4882b53b51f7ca6c44220fbfdde1fe1cea88cb84a10aeb19c3aa9e94",
+          "olean_sha256": "8c2f14c6a3396ed0d65d8783ed7bc74f6c79dc535a16b951a2c1308dcb7d544d"
+        },
+        "HodgeSphereRankOne.lean": {
+          "source_sha256": "e15ecaef91c42fd483c203661bec7aeb311a2b6fbf832870a486973711d336f8",
+          "olean_sha256": "8e62d351ea10f7a62121d2ca401f0764850835b0c908dab929f1ef0b514690e0"
+        },
+        "HodgeModuleCatAcyclic.lean": {
+          "source_sha256": "d4bbfca211f8386f539294321c8332da71abd5daa525deefa9e33a9639fec8a6",
+          "olean_sha256": "4b105280524f755c672f578a0dc8f860713f27cb0f573e46b5d5be8cf8b32492"
+        },
+        "HodgeAugmentedMiddleAcyclic.lean": {
+          "source_sha256": "ba55706a5b1cfbb06314176838b79d1d495194fafb6c113c682ae0f5bf05514e",
+          "olean_sha256": "3129c8e675560293502e9e7027f5e6765f749812b4deb2a36c07caa46b399a70"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.SphereUpperVanishing.constSimplex_inj": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.constSimplex_surj": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.const_face": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.bridge_comp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.boundary_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.boundary_upper_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.sphereZero_upper_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.sphereStepAny": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.SphereUpperVanishing.sphere_upper_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 9,
+      "unexpected_count": 0
+    }
+  }
+}
