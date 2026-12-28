@@ -47,6 +47,50 @@ required cycle. A symmetry-adapted construction for these two seeds can start
 with eight unordered orbit representatives each; this does not itself reduce
 the required geometric spanning dimension.
 
+## Explicit stabilizer fixed fields
+
+A direct CRT audit sharpens the two degree-eight fields. Write zeta_r for a
+primitive r-th root of unity and use the classical quadratic Gauss sum
+g_p = sum_{t mod p} (t|p) zeta_p^t. Its Galois action is multiplication by
+(u|p), and g_p^2 = (-1)^((p-1)/2) p.
+
+* Degree 110: the stabilizer consists exactly of the units with u=1 mod 5
+  and u a nonzero square mod 11 (the mod 2 condition is automatic).
+  Consequently its fixed field is Q(zeta_5, sqrt(-11)). Indeed the
+  simultaneous stabilizer of these two generators is precisely H.
+* Degree 168: CRT gives H = {1,7} mod 8 × {1} mod 3 × {1,2,4} mod 7.
+  Thus the fixed field is Q(sqrt(2), zeta_3, sqrt(-7)), using
+  sqrt(2)=zeta_8+zeta_8^(-1). The even-permutation subgroup is exactly
+  the units in H with u=1 mod 8, and its fixed field is
+  Q(zeta_8, zeta_3, sqrt(-7)).
+
+These equalities follow from the Galois correspondence, since the
+stabilizer of each displayed set of generators is exactly the enumerated
+group (or its index-two even subgroup). In particular the sign twist in
+the degree-168 symmetry package lies in the quadratic extension adjoining
+zeta_8 to the degree-eight stabilizer field. These concrete fields provide
+targets for a future equivariant cycle construction and for checking its
+coefficient descent; none is yet a proved field of definition of a cycle.
+
+Replay of the CRT and parity checks:
+
+```python
+from math import gcd
+for m,a in [(110,(1,31,55,71,81,91)),(168,(1,25,79,121,127,151))]:
+    U={u for u in range(1,m) if gcd(u,m)==1}
+    H={u for u in U if sorted(u*x%m for x in a)==list(a)}
+    if m==110:
+        sq={x*x%11 for x in range(1,11)}
+        assert H=={u for u in U if u%5==1 and u%11 in sq}
+    else:
+        sq={x*x%7 for x in range(1,7)}
+        assert H=={u for u in U if u%8 in (1,7) and u%3==1 and u%7 in sq}
+        for u in H:
+            q=[a.index(u*x%m) for x in a]
+            parity=sum(q[i]>q[j] for i in range(6) for j in range(i+1,6))%2
+            assert (parity==0)==(u%8==1)
+```
+
 ## Proper-modulus reductions
 
 For each proper divisor d>1 of m, reduce the entries modulo d. Retain
