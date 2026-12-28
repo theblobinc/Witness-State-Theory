@@ -1,0 +1,110 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "scope": "Actual arbitrary index open cover of TopCat.{0}, arbitrary A, no extra exactness/projectivity; actual quotient identity homotopic to zero and all homology objects IsZero. No claim of ambient Hodge theorem.",
+  "modules": {
+    "HodgeOpenFamilyContraction": {
+      "source": "labs/wst-hodge-lab/lean/HodgeOpenFamilyContraction.lean",
+      "git_blob_sha1": "93341af8660ded03c756551ad558d32a3002c306",
+      "source_sha256": "bb04a59bfa0acab719d79391367ef6a67e42dce138b6b1a12ae15a8330844045",
+      "olean_sha256": "d10e97f118d4b3a47b7da0454e76270e307b36cbfd86d66a7c0799b7f5ef4269",
+      "log_sha256": "a7a49ed98866f680afc96c0e46402cf4850cc2ec62b5a184f0155f81c177ffca",
+      "receipt_sha256": "a6422d415bffaf26dceb3e2710f3fcedaff7c35101d7b460f9bf81f43075c1f2",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "dependency_artifacts": {
+        "HodgeOpenFamilySubdivision": {
+          "olean_sha256": "b094b80da4d04a9233a81ec252477bf41f3446ac75c11bc953b7e193a82f39fd"
+        },
+        "HodgeOpenFamilyQuotient": {
+          "source_sha256": "7adb4597f302c81700fdbb2a79a9df9fc7dcbb335ef699d2b5b2e7e6ecd4ccc3",
+          "olean_sha256": "e134db0185f60ed3d059f560b77afb33760db90604f4fc3bacb16d4a22ba3d2d"
+        },
+        "HodgeLocallyNilpotentContraction": {
+          "source_sha256": "f9a80e3f24bcb22277348d833c5633c72b65d003957e934423a0bdaa00d4dcaf",
+          "olean_sha256": "3f85c5754a49ad7deec935700fbbd795259117eed14306955cda143dd1c3897d"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/Algebra/Homology/Homotopy.olean": "54b14c33023456d9a6a381beb90c21049e104dbdcca6e0f2c0c3273b4b258a21"
+      },
+      "seconds": 3.9981360329547897,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 13,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.OpenFamilyContraction.openFamilyContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.openFamilyHomology_isZero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.dS": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.dT_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.dT_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.iter_eq_familyPower": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.familyNil": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.actualHom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.localAt_bottom": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.localAt_positive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.localQuotientContraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.localHomology_id_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.OpenFamilyContraction.localHomology_isZero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    }
+  }
+}
