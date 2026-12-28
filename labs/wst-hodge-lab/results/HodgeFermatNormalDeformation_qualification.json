@@ -1,0 +1,93 @@
+{
+  "schema": "wst-lean-source-qualification-v1",
+  "date": "2026-12-28",
+  "source": "lean/drafts/HodgeFermatNormalDeformation.lean",
+  "source_commit": "e0324f64a77fae643c4da59bf6975663dec32158",
+  "source_git_blob_sha1": "195d49eee3072e6982eb8e96f514360ec376009c",
+  "source_sha256": "7bac5dffff42105a24b2332b9bed2a256379a18fe6737997d901439b784c9196",
+  "olean_sha256": "307d16be98314e785bb4dbebbdeca9de5a0f155cc0af65cbf17527bc32f468ec",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "cached_dependency_olean_sha256": {
+    "HodgeFermatNormalBox": "0534adddaba33e4caeb75c478b256429c3f2de0be5aaa38fafb51f2cb978cc33",
+    "HodgeFermatCommonSurface": "5dcdb94b2291280c3ab0a1c226a753d2187e8c51bb047043b101728ab4954cf6",
+    "HodgeFermatHyperplaneSquare": "d34a1ddca5277d7931402b06d214c8065fd042fb74fb2b1d11c99611174ca5f8"
+  },
+  "compile_exit_code": 0,
+  "stderr": "",
+  "warnings": [],
+  "axioms": {
+    "WST.Hodge.FermatNormalDeformation.boxContract_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.boxContract_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.boxContract_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.boxContract_fixed_fibre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.boxContract_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.actualContract_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.actualContract_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.actualContract_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.actualContract_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.radial_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.radialContract_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.radialContract_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.radialContract_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WST.Hodge.FermatNormalDeformation.radialContract_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Continuous time-parameterized tangent-ball contraction to its center, with fixed normal fibre and normal coordinate preserved. Conjugation by actual Fermat box chart gives continuous local pair deformation with identity initial state, endpoint on normal fibre and exact commonZero membership preserved at every time (hence complement preserved). Continuous radial deformation inside punctured normal ball to any positive interior norm sphere, with identity initial state, exact target norm, sphere fixed and no zero crossing.",
+  "not_claimed": "No installed abstract homotopy-equivalence/relative homology functor result, Euclidean sphere identification, local generator, Thom class, Chern class, cycle-class comparison or Hodge theorem."
+}
