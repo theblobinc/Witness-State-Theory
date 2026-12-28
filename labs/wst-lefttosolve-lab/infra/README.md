@@ -86,3 +86,8 @@ The dependency image is not a checker. After the exact client graph is materiali
     podman build --pull=never --network=none --build-arg DEPS_IMAGE=sha256:<verified-deps-image-id> -f infra/Containerfile.from-deps -t localhost/wst-lts-checker:<unique-tag> .
 
 This final image still requires exact Bubblewrap probe and a fresh real upstream known-proof verdict on every worker. No credentials in either build or checker.
+
+
+## Scoped upstream diagnostic
+
+If the complete OMA object graph is not available, `stage_smoke_source.py` can prepare explicitly selected pinned client paths and the existing AgohGiuga proof fixture from hash-verified objects. `Containerfile.smoke` uses the dependency image and marks this scope. It is not a general checker image; entrypoint restricts the fixture and fleet qualification rejects a scoped receipt. A successful replay would test the upstream checker only, not qualify a new proof or the entire source graph. No partial archive is accepted as full source.
