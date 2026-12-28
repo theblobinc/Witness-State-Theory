@@ -67,3 +67,22 @@ If the public Git fetch receives HTTP 429, stop the fetch lane. Use existing rev
     podman build --pull=never --build-arg BASE_IMAGE=<approved-immutable-ubuntu-digest> -f infra/Containerfile.cached -t localhost/wst-lts-checker:<unique-build-tag> .
 
 Run in the staged context. The helper creates independent clones with fresh Git configuration and no working-tree `.oma` state, untracked files, alternate object store, or shared hardlinks. It verifies both pins before and after cloning. `public-source/` is excluded from Git. This only removes the initial public Git fetches; Lean and Mathlib dependency/cache installation may still require the documented upstream access. Honor rate limits, preserve build logs, and do not disable sandboxing.
+
+## Independent formal-conjectures dependency layer and public archive
+
+When the pinned client is a sparse/partial checkout, the full source stage must not call it complete. A single official source archive may be downloaded to private runtime storage, honoring HTTP rate limits and bounded transfer size. Use its receipt plus exact Git tree validation, not an archive filename as provenance:
+
+    python3 infra/stage_public_sources.py --source /private/pinned/official-review --context /private/client-context --client-archive /private/artifacts/client.tar.gz
+
+The helper streams the archive without extracting paths, accepts only missing blobs whose exact Git object IDs match the pinned commit, and refuses an incomplete source graph. No archive or large generated object store is committed to Git.
+
+Independently stage only the complete formal-conjectures checkout in a separate build context, then build Lean and cache dependencies:
+
+    python3 infra/stage_public_sources.py --source /private/pinned/official-review --context /private/deps-context --formal-only
+    podman build --pull=never --build-arg BASE_IMAGE=<approved-ubuntu-digest> -f infra/Containerfile.deps -t localhost/wst-lts-deps:<unique-tag> .
+
+The dependency image is not a checker. After the exact client graph is materialized, use the immutable local dependency image ID to assemble the checker offline in the full client context:
+
+    podman build --pull=never --network=none --build-arg DEPS_IMAGE=sha256:<verified-deps-image-id> -f infra/Containerfile.from-deps -t localhost/wst-lts-checker:<unique-tag> .
+
+This final image still requires exact Bubblewrap probe and a fresh real upstream known-proof verdict on every worker. No credentials in either build or checker.
