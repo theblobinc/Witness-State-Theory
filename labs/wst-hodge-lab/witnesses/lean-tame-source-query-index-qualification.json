@@ -1,0 +1,182 @@
+{
+  "schema": "wst-hodge-tame-source-query-index-qualification/v1",
+  "scope": "One shared module and 26 standard-only declarations. Exact five-digit radix encoders/decoders and Horner equality, previously-qualified cyclic CRT lifted to bijections Fin32×Fin243 ↔ Fin7776 and Fin243×Fin32 ↔ Fin7776, actual typed manifest row and wild-column source addresses, descriptor query routing and source-list length/get equalities (no default lookup). Source matrix is supplied, so no actual signed input values, field DFT, projected matrix rank, action or geometric correspondence is asserted. Independent finite replay found 7776 distinct addresses and zero inverse discrepancies for each prime. Own source/log/actual olean, four exact Hodge dependency source/oleans and seven prebuilt Mathlib artifacts independently rehashed. LocalDFT and CanonicalCRT were rebuilt to identical previously qualified olean hashes only as dependencies and not counted again.",
+  "input_git_blobs": {
+    "src/bind_signed_profiles.py": "b1c591a6bd0e810fdc8ca727d96906cfe253a0da",
+    "src/export_tame_projection_shards.py": "b78ef07bea7c566e9ca901a659cf056d1337fd73",
+    "src/fourfold_cold_replay.py": "c1531076457dffc2f29837c62a0f8760f3d37d37",
+    "lean/HodgeTameProjectionPilot.lean": "f9c9242fcaf760ff69b41fd82c7db6504afa6801",
+    "lean/HodgeTameCanonicalCRT.lean": "8b1b176a15e7a40972bfe8672dc7a26661b3041f",
+    "lean/HodgeTameSourceDescriptorRegistry.lean": "77dbeebeb09f474170757832663aea030cb5d5a1",
+    "lean/HodgeTameManifestSelectors.lean": "2ebdc7db2f915595675ae3bfb1dc4854724e2420"
+  },
+  "independent_index_replay": {
+    "p2": {
+      "addresses": 7776,
+      "distinct": 7776,
+      "roundtrip_errors": 0
+    },
+    "p3": {
+      "addresses": 7776,
+      "distinct": 7776,
+      "roundtrip_errors": 0
+    }
+  },
+  "modules": {
+    "HodgeTameSourceQueryIndex.lean": {
+      "source": "HodgeTameSourceQueryIndex.lean",
+      "git_blob_sha1": "6c8122caed54825490eb0610a273273ef1776f14",
+      "source_sha256": "1c6b731cada504eee05665c20f02096b2fd760026dc8ba7f91bfa384ba5e7613",
+      "olean_sha256": "e13d32aaeaa6bb28292c4b0fbe0515ecb2cbcd31bb598853b332c755f0aad22f",
+      "log_sha256": "264ecd1bf4d1a216d8f454b1bc368fbcfe32899bef90d3a1d59981c96cde2872",
+      "receipt_sha256": "516a154afd9c7e5efc09a4e29d18f04c56dcc4e56c1f00b6fd82a1243f8cfc8f",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeTameSourceDescriptorRegistry": {
+          "source": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+          "olean": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8"
+        },
+        "HodgeTameManifestSelectors": {
+          "source": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        },
+        "HodgeTameLocalDFT": {
+          "source": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44",
+          "olean": "c92ea19860e9c8e65e2ea7a6b7e43f20f372421d044f97405de9c40b9a4ae97e"
+        },
+        "HodgeTameCanonicalCRT": {
+          "source": "dfc3b9a6064f39af14b60239efa5780349c69a88bd5c8d67908918f950d1e95c",
+          "olean": "ebb2b1c734b28a543dd5eef63e301695578e993d196594bfb2eb5d1144e6222c"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/Data/List/Nodup.olean": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Mathlib/Data/Fintype/Sigma.olean": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Mathlib/Data/Fintype/BigOperators.olean": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Mathlib/Data/Fintype/Option.olean": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Mathlib/Data/Fintype/Card.olean": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643",
+        "Mathlib/Data/List/OfFn.olean": "b6f1dc477a12d00f3c4183c87b2a2b73ee10e9052cea1dac2a929ca93dfec1b4"
+      },
+      "seconds": 39.678,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 26,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.TameSourceQueryIndex.encode_decode2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.decode_encode2_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.decode_encode2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.encode2_horner": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.encode_decode3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.decode_encode3_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.decode_encode3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.encode3_horner": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.encode_decode6": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.decode_encode6_table": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.decode_encode6": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.encode6_horner": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.unzip4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.unzip3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.zip_decode4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.zip_decode3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.queryDecode2_queryIndex2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.queryDecode3_queryIndex3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.queryIndex2_queryDecode2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.queryIndex3_queryDecode3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.queryGrid2": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.queryGrid3": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.signedInput2_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.signedInput3_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.signedInput2_get": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WST.Hodge.TameSourceQueryIndex.signedInput3_get": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "'WST.Hodge.TameSourceQueryIndex.encode_decode2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.decode_encode2_table' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.decode_encode2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.encode2_horner' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.encode_decode3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.decode_encode3_table' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.decode_encode3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.encode3_horner' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.encode_decode6' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.decode_encode6_table' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.decode_encode6' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.encode6_horner' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.unzip4' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.unzip3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.zip_decode4' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.zip_decode3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.queryDecode2_queryIndex2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.queryDecode3_queryIndex3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.queryIndex2_queryDecode2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.queryIndex3_queryDecode3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.queryGrid2' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.queryGrid3' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.signedInput2_length' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.signedInput3_length' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.signedInput2_get' depends on axioms: [propext, Quot.sound]\n'WST.Hodge.TameSourceQueryIndex.signedInput3_get' depends on axioms: [propext, Quot.sound]\n"
+    }
+  }
+}
