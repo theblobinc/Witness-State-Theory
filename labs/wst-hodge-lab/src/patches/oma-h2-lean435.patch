@@ -1,0 +1,173 @@
+--- H2Compat.lean
++++ H2Compat.lean
+@@ -1566,7 +1566,8 @@
+     ringKrullDim B ≤ ringKrullDim (MvPolynomial (Fin s) ℂ) := contraction
+     _ = (s : WithBot ℕ∞) := by
+       rw [MvPolynomial.ringKrullDim_of_isNoetherianRing, ringKrullDim_eq_zero_of_field,
+-        Nat.card_fin, zero_add]
++        ENat.card_eq_coe_fintype_card, Fintype.card_fin, zero_add]
++      simp
+     _ ≤ (q : WithBot ℕ∞) := by exact_mod_cast hs
+ 
+ /-- The cone on a nonempty projective locus contains the origin, so its
+@@ -2544,7 +2545,6 @@
+     (if t = s then (1 : ℚ) else 0) =
+       weight₀ s + weight₁ s * (t : ℚ) + weight₂ s * (t : ℚ) ^ 2 := by
+   cases s <;> cases t <;> norm_num [weight₀, weight₁, weight₂]
+-  decide
+ 
+ theorem weighted_sign_indicator (s t : SignType) (z : ℚ) :
+     (if t = s then z else 0) =
+@@ -6165,20 +6165,19 @@
+ /-- Coefficients of the degree-`D` columns as polynomials in the hyperplane parameters. -/
+ noncomputable def entry {n k D : ℕ} {P : Set (Poly n)} :
+     Column P k D → DegreeIndex n D → MvPolynomial (Fin (k + 1) × Fin (n + 1)) ℂ
+-  | .equation g m _ _ _ _ _ _, r => MvPolynomial.C (MvPolynomial.coeff r.val (m * g))
++  | .equation g m _ _ _ _ _ _, r => MvPolynomial.C ((m * g).coeff r.val)
+   | .plane j m _ _ _, r => ∑ i : Fin (n + 1),
+-      MvPolynomial.X (j, i) * MvPolynomial.C (MvPolynomial.coeff r.val (m * MvPolynomial.X i))
+-
++      MvPolynomial.X (j, i) * MvPolynomial.C ((m * MvPolynomial.X i).coeff r.val)
++
++set_option maxHeartbeats 400000 in
+ theorem eval_entry {n k D : ℕ} {P : Set (Poly n)} (u : Parameters n k)
+     (a : Column P k D) (r : DegreeIndex n D) :
+-    MvPolynomial.eval u (entry a r) = MvPolynomial.coeff r.val (columnValue u a) := by
++    MvPolynomial.eval u (entry a r) = (columnValue u a).coeff r.val := by
+   cases a with
+   | equation g m hg dg dm hgd hmd hs => exact MvPolynomial.eval_C (f := u) _
+   | plane j m dm hmd hs =>
+-    change MvPolynomial.eval u (∑ i : Fin (n + 1),
+-      MvPolynomial.X (j, i) * MvPolynomial.C (MvPolynomial.coeff r.val (m * MvPolynomial.X i))) =
+-      MvPolynomial.coeff r.val (m * linearForm (fun i => u (j, i)))
+-    rw [map_sum, linearForm, Finset.mul_sum, MvPolynomial.coeff_sum]
++    simp only [entry, columnValue, W863Macaulay.linearForm]
++    rw [map_sum, Finset.mul_sum, MvPolynomial.coeff_sum]
+     apply Finset.sum_congr rfl
+     intro i _
+     rw [map_mul, MvPolynomial.eval_X, MvPolynomial.eval_C, mul_left_comm m,
+@@ -6187,9 +6186,9 @@
+ theorem specialize_coeff {n k D : ℕ} {P : Set (Poly n)} (u : Parameters n k)
+     (w : Column P k D →₀ ℂ) (r : DegreeIndex n D) :
+     specialize entry u w r =
+-      MvPolynomial.coeff r.val (Finsupp.linearCombination ℂ (columnValue u) w) := by
+-  classical
+-  simp only [specialize, Finsupp.linearCombination_apply, Finsupp.sum, Finset.sum_apply,
++      (Finsupp.linearCombination ℂ (columnValue u) w).coeff r.val := by
++  classical
++  simp only [W863SpanningDeterminant.specialize, Finsupp.linearCombination_apply, Finsupp.sum, Finset.sum_apply,
+     Pi.smul_apply, eval_entry, MvPolynomial.coeff_sum, MvPolynomial.coeff_smul]
+ 
+ /-- Surjectivity of the evaluated matrix represents each homogeneous polynomial
+@@ -6199,7 +6198,7 @@
+     (f : Poly n) (hf : f.IsHomogeneous D) :
+     ∃ w : Column P k D →₀ ℂ, Finsupp.linearCombination ℂ (columnValue u) w = f := by
+   classical
+-  obtain ⟨w, hw⟩ := hsurj (fun r : DegreeIndex n D => MvPolynomial.coeff r.val f)
++  obtain ⟨w, hw⟩ := hsurj (fun r : DegreeIndex n D => f.coeff r.val)
+   refine ⟨w, ?_⟩
+   have hcomb : (Finsupp.linearCombination ℂ (columnValue u) w).IsHomogeneous D := by
+     change (∑ a ∈ w.support, w a • columnValue u a) ∈
+@@ -6481,9 +6480,38 @@
+ abbrev SingularSimplex (n : ℕ) (E : Type u) [TopologicalSpace E] :=
+   (singularSet E).obj (Opposite.op ⦋n⦌)
+ 
++noncomputable def simplexHomeo (n : ℕ) :
++    BarySimplex n ≃ₜ Convexity.StdSimplex ℝ (Fin (n+1)) where
++  toFun t := ⟨Finsupp.equivFunOnFinite.symm t.val,
++    by intro i; simpa using t.property.1 i,
++    by rw [Finsupp.sum_fintype _ (fun _ r => r) (fun _ => rfl)]; simpa using t.property.2⟩
++  invFun t := ⟨t.weights, fun i => Convexity.StdSimplex.weights_nonneg i,
++    by simpa [Finsupp.sum_fintype _ (fun _ r => r) (fun _ => rfl)] using t.total⟩
++  left_inv t := by apply Subtype.ext; simp
++  right_inv t := by apply Convexity.StdSimplex.ext; simp
++  continuous_toFun := by
++    apply (Convexity.StdSimplex.isEmbedding_toFun_comp_weights ℝ (Fin (n+1))).continuous_iff.mpr
++    simpa [Function.comp_def] using (continuous_subtype_val : Continuous (Subtype.val : BarySimplex n → _))
++  continuous_invFun := (Convexity.StdSimplex.isEmbedding_toFun_comp_weights ℝ (Fin (n+1))).continuous.subtype_mk _
++
++theorem simplexHomeo_map {m n : ℕ} (f : Fin (m+1) → Fin (n+1)) (z : BarySimplex m) :
++    (simplexHomeo m z).map f = simplexHomeo n (_root_.stdSimplex.map f z) := by
++  apply Convexity.StdSimplex.ext
++  ext i
++  change (Finsupp.mapDomain f (Finsupp.equivFunOnFinite.symm z.val)) i =
++    (Finsupp.equivFunOnFinite.symm (_root_.stdSimplex.map f z).val) i
++  simp [Finsupp.mapDomain_apply, Finsupp.sum_fintype, Finsupp.single_apply, _root_.stdSimplex.map, FunOnFinite.linearMap_apply_apply, Finset.sum_filter]
++  apply Finset.sum_congr rfl
++  intro j _
++  by_cases h : f j = i <;> simp [h] <;> rfl
++
+ noncomputable def simplexEquiv (n : ℕ) (E : Type u) [TopologicalSpace E] :
+     SingularSimplex n E ≃ Simplex n E :=
+-  TopCat.toSSetObjEquiv (TopCat.of E) (Opposite.op ⦋n⦌)
++  (TopCat.toSSetObjEquiv (TopCat.of E) (Opposite.op ⦋n⦌)).trans {
++    toFun := fun s => s.comp ⟨simplexHomeo n, (simplexHomeo n).continuous⟩
++    invFun := fun s => s.comp ⟨(simplexHomeo n).symm, (simplexHomeo n).symm.continuous⟩
++    left_inv := by intro s; ext z; simp
++    right_inv := by intro s; ext z; simp }
+ 
+ variable {E : Type u} [TopologicalSpace E]
+ 
+@@ -6493,14 +6521,20 @@
+       (simplexEquiv n E s).comp ⟨_root_.stdSimplex.map θ, _root_.stdSimplex.continuous_map θ⟩ := by
+   apply ContinuousMap.ext
+   intro z
+-  exact TopCat.toSSetObjEquiv_naturality_apply (X := TopCat.of E) θ s z
++  change (TopCat.toSSetObjEquiv (TopCat.of E) (Opposite.op ⦋m⦌) ((singularSet E).map θ.op s)) (simplexHomeo m z) =
++    (TopCat.toSSetObjEquiv (TopCat.of E) (Opposite.op ⦋n⦌) s) (simplexHomeo n (_root_.stdSimplex.map θ z))
++  rw [TopCat.toSSetObjEquiv_naturality_apply (X := TopCat.of E) θ s (simplexHomeo m z)]
++  rw [simplexHomeo_map]
+ 
+ theorem simplexEquiv_face {n : ℕ} (s : SingularSimplex (n + 1) E) (i : Fin (n + 2)) :
+     simplexEquiv n E ((singularSet E).δ i s) =
+       simplexFace (simplexEquiv (n + 1) E s) i := by
+   apply ContinuousMap.ext
+   intro z
+-  exact TopCat.toSSetObjEquiv_δ_apply (X := TopCat.of E) s i z
++  change (TopCat.toSSetObjEquiv (TopCat.of E) (Opposite.op ⦋n⦌) ((singularSet E).δ i s)) (simplexHomeo n z) =
++    (TopCat.toSSetObjEquiv (TopCat.of E) (Opposite.op ⦋n+1⦌) s) (simplexHomeo (n+1) (_root_.stdSimplex.map i.succAbove z))
++  rw [TopCat.toSSetObjEquiv_δ_apply (X := TopCat.of E) s i (simplexHomeo n z)]
++  rw [simplexHomeo_map]
+ 
+ theorem face_simplexEquiv_symm {n : ℕ} (s : Simplex (n + 1) E) (i : Fin (n + 2)) :
+     (singularSet E).δ i ((simplexEquiv (n + 1) E).symm s) =
+@@ -6739,8 +6773,8 @@
+     (singularSet E).ιChainComplex (R := coefficients) s ≫ (sigmaConst.obj coefficients).map u =
+       (singularSet E).ιChainComplex (R := coefficients) (u s) := by
+   change Sigma.ι (fun _ : SingularSimplex p E => coefficients) s ≫
+-    Sigma.map' (f := fun _ : SingularSimplex p E => coefficients)
+-      (g := fun _ : SingularSimplex q E => coefficients) u (fun _ => 𝟙 coefficients) =
++    Sigma.map' (g := fun _ : SingularSimplex p E => coefficients)
++      (f := fun _ : SingularSimplex q E => coefficients) u (fun _ => 𝟙 coefficients) =
+     Sigma.ι (fun _ : SingularSimplex q E => coefficients) (u s)
+   rw [Sigma.ι_comp_map', Category.id_comp]
+ 
+@@ -7094,9 +7128,9 @@
+   let pv := fun u : Param q => fun i : Fin p => fullPush v u i.succ
+   let τ := fun u : Param q => fullPush (p := 1) time u 1
+   have sv (r : ℕ) : ContDiff ℝ r pv := contDiff_pi.mpr fun i =>
+-    (contDiff_apply ℝ ℝ i.succ).comp (smooth_fullPush v r)
++    by simpa only [pv, Function.comp_def] using (contDiff_apply ℝ (fun _ : Fin (p+1) => ℝ) i.succ).comp (smooth_fullPush v r)
+   have st (r : ℕ) : ContDiff ℝ r τ :=
+-    (contDiff_apply ℝ ℝ (1 : Fin 2)).comp (smooth_fullPush time r)
++    by simpa only [τ, Function.comp_def] using (contDiff_apply ℝ (fun _ : Fin 2 => ℝ) (1 : Fin 2)).comp (smooth_fullPush time r)
+   have ev (t : BarySimplex q) : pv (affine t) = affine (_root_.stdSimplex.map v t) :=
+     funext fun i => congrFun (fullPush_affine v t) i.succ
+   have et (t : BarySimplex q) : τ (affine t) = (_root_.stdSimplex.map time t).val 1 :=
+@@ -9406,10 +9440,13 @@
+     ContDiff.sum fun i _ => (W863Bernstein.smooth_coord i 1).smul contDiff_const
+   let chart (x : Fin (j+1) → ℝ) : ℝ × Ambient n := (x 0, e n (affineQuery (Fin.tail x)))
+   have smoothTail : ContDiff ℝ 1 (Fin.tail : (Fin (j+1) → ℝ) → (Fin j → ℝ)) :=
+-    contDiff_pi.mpr fun i => contDiff_apply ℝ ℝ i.succ
++    contDiff_pi.mpr fun i => by
++      change ContDiff ℝ 1 (fun x : Fin (j+1) → ℝ => x i.succ)
++      exact contDiff_apply ℝ (fun _ : Fin (j+1) => ℝ) i.succ
+   have smoothChart : ContDiff ℝ 1 chart :=
+-    (contDiff_apply ℝ ℝ (0 : Fin (j+1))).prodMk
+-      ((e n).contDiff.comp (smoothQuery.comp smoothTail))
++    by simpa only [chart, Function.comp_def] using
++      (contDiff_apply ℝ (fun _ : Fin (j+1) => ℝ) (0 : Fin (j+1))).prodMk
++        ((e n).contDiff.comp (smoothQuery.comp smoothTail))
+   let query (w : BarySimplex j × ℝ) := (w.2, e n (affineSimplex v w.1))
+   let values (w : BarySimplex j × ℝ) := (w.2, e n (s w.1))
+   have contained : range query ⊆ range chart := by

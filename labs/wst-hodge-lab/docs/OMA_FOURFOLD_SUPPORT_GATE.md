@@ -34,3 +34,9 @@ Alternatively pass `--sources` to a directory containing the three exact pinned 
 The Fermat fourfold middle-degree census is not moved by the H2 support theorem: its below-middle condition 2k < d is false for k=2,d=4. The two relevant support steps are (A) construct algebraic three-dimensional support for the actual middle class, (B) descend to a surface support or prove the class is represented by an algebraic surface directly. The latter direct certificate would discharge both local obligations for that class, provided the correspondence to the exact character and rational cohomology class is established.
 
 Do not mark the four remaining geometric seeds closed on the strength of this equivalence, an arithmetic section exclusion, Picard-rank evidence, or numerical period matching. For each seed keep the exact Fermat character, geometric divisor or multisection over a specified number field, correspondence and pushforward, and nonzero exact projection to the requested rational eigenspace as distinct verification gates. An exact cycle certificate in the existing lab's geometric model still needs a formal interface to the OMA support predicate if it is to discharge this particular Lean proposition. No such interface is asserted here.
+
+## Later compatibility replay
+
+The exact unmodified-source failure above is preserved. A separately recorded
+compatibility port of the same H2 statement now compiles with only standard
+Lean axioms; see OMA_H2_COMPATIBILITY_REPLAY.md. H1 and H3 remain open.

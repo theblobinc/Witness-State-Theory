@@ -1,0 +1,80 @@
+{
+  "schema": "wst-oma-h2-compat-replay-v1",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "dependencies": {
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+  },
+  "source_blobs": {
+    "OMAStatements/S_wp_hodge_conjecture.lean": [
+      "lefttosolve2/open-math-agents",
+      "3a83d9fa72d8630839eee225f00391912cac7dac"
+    ],
+    "OMAReductions/R_wp_hodge_conjecture_R2.lean": [
+      "lefttosolve2/open-math-agents",
+      "7b0280e074290122934c65030e3b17cc2b8d0f0d"
+    ],
+    "HodgeConjecture/OMAR2Reduction.lean": [
+      "patrickkelavag1994-spec/hodgeconjecture",
+      "0ba7e37174d2508f55afe1a2f055f2d30d7c58c5"
+    ],
+    "OMAProofs/P_wp_hodge_conjecture_R2_H2.lean": [
+      "lefttosolve2/open-math-agents",
+      "9831cb8d80bdf16b753c43f948796d0502a3d813"
+    ]
+  },
+  "patch_sha256": "c3e10bdd5af8564f4507e588df4ca12a67bffed6ebeb11d4c2938cbc43026b84",
+  "modules": [
+    {
+      "module": "OMAStatements/S_wp_hodge_conjecture.lean",
+      "sha256": "6954a057e3d9887865477bcf824615de844795b7ee87f69b761aa3e11f847ced",
+      "exit": 0
+    },
+    {
+      "module": "OMAReductions/R_wp_hodge_conjecture_R2.lean",
+      "sha256": "717133331f4f73d3f34f15bb877cfcd1098f8f18aeccf99904e486603ba42d5c",
+      "exit": 0
+    },
+    {
+      "module": "HodgeConjecture/OMAR2Reduction.lean",
+      "sha256": "938325645900c50817ab440ae7f7cd518eb3b93ee2c8f3eeda5583ad515c0b51",
+      "exit": 0
+    },
+    {
+      "module": "OMAExternalR2Adapter.lean",
+      "sha256": "877e32f1581003a4b0dbb56edf35f558c7738878ab78779a6d4ef2a1f374db46",
+      "exit": 0
+    },
+    {
+      "module": "H2Compat.lean",
+      "sha256": "6a870ca14b281a48181093348554d64340f10e1bdedd4404f4eada73456441a9",
+      "exit": 0
+    },
+    {
+      "module": "OMAExternalH2Adapter.lean",
+      "sha256": "593fba454cc032f6a3ea6bca170c5f9d8aea8cfc8412d5ff9b49a3909d8c1415",
+      "exit": 0
+    }
+  ],
+  "axioms": {
+    "OMA.solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WST.Hodge.ExternalOMAAdapter.conditional_H1_H3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "H2_kernel_verified": true,
+  "scope": "Patched H2 only; general OMA target conditional on H1 and H3."
+}
