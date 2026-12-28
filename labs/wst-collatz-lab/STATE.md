@@ -1662,3 +1662,12 @@ This append-only publication records the reported finite mathematical findings; 
 - Prefix 66 excludes 3 of the prior 16 survivors, leaving 13. Prefix 67 excludes none, leaving 13; no shrinkage is claimed at that zero-exclusion step.
 - Step 44: 95 qualifying words, zero closed-form failures, maximum non-descending A_44=69 and minimum descending A_44=70, giving the reported computational threshold A_44≥70. Step 45: 75 qualifying words, zero closed-form failures, corresponding bounds 71/72, giving A_45≥72.
 - The reported finite frontier is 13 after prefix 67, with threshold staircase through A_45≥72. These finite checks do not establish P1/P2, the general Collatz conjecture, or a Lean-qualified theorem. The analytic extremal-margin problem remains open.
+
+
+## Public research summary of runs 777–779 (2026-12-27)
+
+This append-only publication summarizes reported finite mathematical results, omitting operational records; the source ledger is unchanged.
+
+- Prefixes 68, 69 and 70 each exclude one survivor, reducing the previous finite residual 13 to 12, 11 and 10 respectively.
+- Steps 46–48: respectively 63, 54 and 49 qualifying words, zero closed-form failures at each step. Maximum non-descending/minimum descending values respectively 72/73, 74/75 and 76/77, giving reported computational thresholds A_46≥73, A_47≥75, A_48≥77.
+- The reported finite frontier is 10 after prefix 70, with staircase through A_48≥77. These finite computational results do not establish the general Collatz conjecture or completed Lean qualification. P1/P2 remain open.
