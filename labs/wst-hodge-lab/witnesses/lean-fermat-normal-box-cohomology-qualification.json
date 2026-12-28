@@ -1,0 +1,83 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "status": "kernel-qualified",
+  "module": "HodgeFermatNormalBoxCohomology",
+  "source": "lean/HodgeFermatNormalBoxCohomology.lean",
+  "source_commit": "934457154071341ce517d07d302222ec17ec64e0",
+  "source_blob": "dfce9a63a5477488d084f46fc1a42e5dc879bea7",
+  "source_sha256": "6a6f4d7ce53303c8e59a7ab00d63ff81d844f522c6edba65505dc0a76a8c3822",
+  "olean_sha256": "da9fad8bc54b7ca807203d315b28e9d896b4a9209660c0a0e3f98c550c061638",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_returncode": 0,
+  "source_readback_exact": true,
+  "qualified_declarations": 6,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 6,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatNormalBoxCohomology.pairCohomologyMap_id",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalBoxCohomology.pairCohomologyMap_comp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalBoxCohomology.pairCohomologyMap_homotopy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalBoxCohomology.scalarPair_cohomology_id",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalBoxCohomology.actualNormalSlice_cohomology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatNormalBoxCohomology.actualBox_target_normal_cohomology",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "HodgeFermatNormalBoxOverlap",
+      "source_sha256": "6183bb1732f4ceb3bb985036908edafdef8ea327baeeac7632a4bd30555e8e23",
+      "olean_sha256": "ee49c978debfb9678778e815da42e35f79e4bd5b52c8de442661bda16a4a40f1"
+    },
+    {
+      "module": "HodgeSmallRelativeIntegralCochains",
+      "source_sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da",
+      "olean_sha256": "e3ffaba770bdbff90cdfe75502e8371c2bc65c463d6921985aed768b3f771f49"
+    }
+  ],
+  "transitive_compiled_module_paths_resolved_count": 146,
+  "scope": "Actual dual integral cochain-complex cohomology contravariant pair maps, composition, identity, and genuine chain-homotopy invariance. The scalar and nonlinear actual normal-slice chart homotopies dualize to cochain homotopies; the entire actual common product normal box's literal target normal projection pulls back every ambient normal cohomology class precisely as the literal source normal projection followed by ball inclusion, in every degree. This equality is proved by actual dual chain homotopies, not assumed from homology equality or UCT. No global Thom class or canonical signed cohomology-generator evaluation claimed."
+}
