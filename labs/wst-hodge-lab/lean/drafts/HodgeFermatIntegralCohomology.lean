@@ -5,6 +5,7 @@ import Mathlib.LinearAlgebra.Quotient.Basic
 coboundaries, and evaluation on singular cycles modulo boundaries.
 The universal coefficient isomorphism and the comparison with Mathlib's
 categorical homology object are separate. -/
+noncomputable section
 namespace WST.Hodge.FermatIntegralCohomology
 open CategoryTheory AlgebraicTopology
 open WST.Hodge.FermatSingularBetti
@@ -28,16 +29,25 @@ def precompose {M N : Type*} [AddCommGroup M] [Module ℤ M]
 
 noncomputable def cycles4 : Submodule ℤ (C 4) := LinearMap.ker (d 4 3)
 
+-- Use the module structure induced by the actual chain submodule, rather
+-- than allowing the generic integer-module instance to create a diamond.
+local instance cycles4Module : Module ℤ cycles4 := cycles4.module
+
 noncomputable def boundaryIntoCycles : C 5 →ₗ[ℤ] cycles4 where
   toFun x := ⟨d 5 4 x, boundary_squared x⟩
   map_add' _ _ := Subtype.ext (map_add _ _ _)
-  map_smul' _ _ := Subtype.ext (map_smul _ _ _)
+  map_smul' a x := by
+    apply Subtype.ext
+    change d 5 4 (a • x) = a • d 5 4 x
+    exact map_smul _ _ _
 
 noncomputable def boundaries4 : Submodule ℤ cycles4 := LinearMap.range boundaryIntoCycles
 noncomputable abbrev HomologyQuot4 := cycles4 ⧸ boundaries4
 
 noncomputable def cocycles4 : Submodule ℤ (C 4 →ₗ[ℤ] ℤ) :=
   LinearMap.ker (precompose (d 5 4))
+
+local instance cocycles4Module : Module ℤ cocycles4 := cocycles4.module
 
 theorem cocycle_kills_boundary (f : cocycles4) (x : C 5) :
     f.val (d 5 4 x) = 0 := by
@@ -62,29 +72,35 @@ noncomputable def evaluateCycle (f : cocycles4) : cycles4 →ₗ[ℤ] ℤ :=
 theorem evaluateCycle_kills_boundaries (f : cocycles4) :
     boundaries4 ≤ LinearMap.ker (evaluateCycle f) := by
   rintro x ⟨y,rfl⟩
+  apply LinearMap.mem_ker.mpr
+  change f.val (d 5 4 y) = 0
   exact cocycle_kills_boundary f y
 
 noncomputable def evaluateHomology (f : cocycles4) : HomologyQuot4 →ₗ[ℤ] ℤ :=
   boundaries4.liftQ (evaluateCycle f) (evaluateCycle_kills_boundaries f)
 
 theorem evaluateHomology_mk (f : cocycles4) (x : cycles4) :
-    evaluateHomology f (boundaries4.mkQ x) = f.val x.val := rfl
+    evaluateHomology f (boundaries4.mkQ x) = f.val x.val := by
+  simp [evaluateHomology, evaluateCycle]
 
 noncomputable def evaluationCocycle : cocycles4 →ₗ[ℤ] (HomologyQuot4 →ₗ[ℤ] ℤ) where
   toFun := evaluateHomology
   map_add' f g := by
-    ext x
+    apply LinearMap.ext
+    intro x
     obtain ⟨y,rfl⟩ := boundaries4.mkQ_surjective x
     rfl
   map_smul' a f := by
-    ext x
+    apply LinearMap.ext
+    intro x
     obtain ⟨y,rfl⟩ := boundaries4.mkQ_surjective x
     rfl
 
 theorem evaluation_kills_coboundaries : coboundaries4 ≤ LinearMap.ker evaluationCocycle := by
   rintro f ⟨g,rfl⟩
   apply LinearMap.mem_ker.mpr
-  ext x
+  apply LinearMap.ext
+  intro x
   obtain ⟨y,rfl⟩ := boundaries4.mkQ_surjective x
   change g (d 4 3 y.val) = 0
   rw [LinearMap.mem_ker.mp y.property, map_zero]
@@ -94,7 +110,8 @@ noncomputable def cohomologyEvaluation :
   coboundaries4.liftQ evaluationCocycle evaluation_kills_coboundaries
 
 theorem cohomologyEvaluation_mk (f : cocycles4) (x : cycles4) :
-    cohomologyEvaluation (coboundaries4.mkQ f) (boundaries4.mkQ x) = f.val x.val := rfl
+    cohomologyEvaluation (coboundaries4.mkQ f) (boundaries4.mkQ x) = f.val x.val := by
+  simp [cohomologyEvaluation, evaluationCocycle, evaluateHomology_mk]
 
 #print axioms boundary_squared
 #print axioms cocycle_kills_boundary
