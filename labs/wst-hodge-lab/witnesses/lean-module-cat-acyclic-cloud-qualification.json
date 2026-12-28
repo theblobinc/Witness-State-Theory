@@ -1,0 +1,43 @@
+{
+  "status": "qualified-author-cloud-scratch",
+  "scope": "Direct categorical exact chain degree implies zero actual homology in positive degree; no claim of sphere rank or orientation.",
+  "source": {
+    "path": "lean/HodgeModuleCatAcyclic.lean",
+    "commit": "4afc62f9ee3558a77aa55a2f88a6fd4df3437fcf",
+    "blob": "d91413962671bc8afb0ec3b929ed982146e8f831",
+    "sha256": "d4bbfca211f8386f539294321c8332da71abd5daa525deefa9e33a9639fec8a6"
+  },
+  "toolchain": {
+    "version": "Lean 4.35.0 x86_64 release",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "official_targeted_cache_count": 1587,
+    "imports": [
+      {
+        "module": "Mathlib.Algebra.Category.ModuleCat.Abelian",
+        "olean_sha256": "1ac25e9e8d969104f70ac38194eecbb4231ed581bd963b36a1b5b8e233213f7e"
+      },
+      {
+        "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+        "olean_sha256": "16b536dbcd6c0a164243aa708d2ebf22e9c0bf040109cbef47d2ab281c2567c9"
+      }
+    ],
+    "cache_reproduce": "lake exe cache get Mathlib.Algebra.Category.ModuleCat.Abelian Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+    "provenance": "Official publicly distributed release and cache; same Lean binary hash and Mathlib source pin as previous cluster author checks; cluster import olean byte equality not established."
+  },
+  "original_terminal": {
+    "source_sha256": "019099c4b0c2760d7b81025b0011c66cd1eaa6a939db1dded941eb62b472f487",
+    "rc": 1,
+    "error": "Unknown constant CategoryTheory.Limits.IsZero.iff_id_eq_zero.mpr",
+    "repair": "Supply explicit argument: (IsZero.iff_id_eq_zero _).mpr"
+  },
+  "compile": {
+    "command": "lean -o HodgeModuleCatAcyclic.olean HodgeModuleCatAcyclic.lean",
+    "rc": 0,
+    "olean_sha256": "4b105280524f755c672f578a0dc8f860713f27cb0f573e46b5d5be8cf8b32492",
+    "audit": "'WST.Hodge.AugmentedMiddleAcyclic.isZero_of_middleExact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "sorryAx": false
+  },
+  "qualification_boundary": "Isolated author compile on alternate scratch environment, not a fleet build or promotion."
+}
