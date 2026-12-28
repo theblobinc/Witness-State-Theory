@@ -418,3 +418,6 @@ The extracted [HodgeRadialDiskCore](../lean/HodgeRadialDiskCore.lean) now qualif
 
 
 [HodgeFermatCommonSurface](../lean/drafts/HodgeFermatCommonSurface.lean) now qualifies the actual common-zero surface with its open chart restrictions homeomorphic to open subsets of ℂ², exactly two remaining free coordinates, closed zero locus and Hausdorffness (nine standard-only declarations; exact source and receipt readback). This does not assert compactness, orientation, Thom/Chern equality or cycle-class comparison. Actual normal-coordinate box pair and supported orientation remain next. No rank change.
+
+
+[Actual Fermat chart derivatives and normal transition](FERMAT_CHART_DERIVATIVES_AND_NORMAL_TRANSITION.md) gives a classical multivariable Fréchet estimate from the exact sixth-root factor identity and polynomial binomial remainder, explicit quotient transition derivative and inverse, and the ordered common-zero normal coordinates transforming by the same nonzero scalar as the dual-line frame evaluations. This establishes the classical complex orientation transition prerequisite and transverse normal-bundle model without relying on a calculus cache. No new Lean qualification, Thom/Chern identity, fundamental class or rank claim.
