@@ -1,0 +1,95 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeFermatFiniteChartAssembly",
+  "source": "lean/HodgeFermatFiniteChartAssembly.lean",
+  "source_commit": "01aaaadad2d165bd01f6bb8123de447341ab39e4",
+  "source_sha256": "494362eb054fc546ae10ea9bc9c8b0fdd568b28c624b8cca098fef6686fcc11f",
+  "olean_sha256": "8370378840f02b3c943b7e24d852031d2f58f0bcf80dc6b4e7b7f6c3274950e5",
+  "log_sha256": "67e62824b007eee8205ff45bcdb0d6609053ee24cca0cedef86ceac1163ea638",
+  "source_git_blob_sha1": "a4e5ae9582bdac67b88fe4f6d73717d0b90a9e41",
+  "direct_dependencies": {
+    "HodgeFiniteOrientationGluing": {
+      "source_sha256": "3b692a89aa3af4982ae1e7c6aae0913e886da8c44238ae2cd8a6deee2b35c899",
+      "olean_sha256": "560af834d5f0f433a4e5e216190c07763713c938841a84bb175ffa014228c0c3"
+    },
+    "HodgeFermatFiniteCompactChartCover": {
+      "source_sha256": "3a1c89932ca567323087968c3a81353296e79c9b140d494c09a59cc8f7904548",
+      "olean_sha256": "4aedf22b4f5892814230f9388702bac62d7523f1eb9c3df41e0c49395902d0aa"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 8,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 8,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.chartPiece_closed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.chartPiece_inter",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.mem_unionList_any",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.coverList_union",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.compact_piece_list",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.all_compact_good",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.compact_oriented",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFiniteChartAssembly.whole_oriented",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual compact Hausdorff Fermat chart-piece cover assembled into unique oriented relative class on every compact support and whole fourfold, given Good and oriented classes on compact chart subsets. Concrete chart transport and local quotient instantiation separate."
+}
