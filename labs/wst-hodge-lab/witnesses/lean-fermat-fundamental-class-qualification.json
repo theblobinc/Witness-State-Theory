@@ -1,0 +1,96 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeFermatFundamentalClass",
+  "source": "lean/HodgeFermatFundamentalClass.lean",
+  "source_commit": "236c10cf98f738d4affd56dd1a128658d52d3fda",
+  "source_sha256": "6fb510f44a8cfe40e3784963dc4374047805a9be25eb66502f87a11ff8fa8d47",
+  "olean_sha256": "c854d0bd0e440f00f414fa608e59b6631c7baebd186880724a1e5d9d2eed6ae9",
+  "log_sha256": "4d7ca87236fb1d4d8366a5ea19354a08273e40a7c67806a1f55a36add428e47a",
+  "source_git_blob_sha1": "5a433f2a01c6b284a1b7a9cb94a0997b4f93a08f",
+  "direct_dependencies": {
+    "HodgeFermatFundamentalUniqueness": {
+      "source_sha256": "dfa64bcc776152a50bf363c2ecbfe66071f4add57ef91d5fd6e93c9b57153036",
+      "olean_sha256": "2c2e65f62a8dc0171c162a946cb2f24021db402a3088b116fc36d8ba7e910635"
+    },
+    "HodgeFermatChartCompactGood": {
+      "source_sha256": "9a9599b9874504c1b8fb82ab6812edbf78769f1f6d7ff5020210f756be170eb2",
+      "olean_sha256": "af972416ca8788ee5a30bce8d091c80414a8a51bc6fda5223e53f12a8fabf302"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 8,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 8,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.chartPiece_good",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.fermat_compact_support_good",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.fundamentalClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.fundamentalClass_restrict",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.fundamentalClass_unit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.fundamentalClass_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.fundamentalClass_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.FermatFundamentalClass.fundamentalClass_unique_exists",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Unconditional actual global integral singular H8 fundamental class of the compact Hausdorff Fermat sextic fourfold; uniquely characterized by genuine point-relative restrictions, each normalized +1 in the chart-independent oriented local rank-one group; all compact support above-degree vanishing and degree-eight pointwise detection proven. Not an unconditional Chow/Betti, Poincare duality, residue or Hodge conjecture claim."
+}
