@@ -1,0 +1,78 @@
+{
+  "source_repository": "theblobinc/Witness-State-Theory",
+  "source_ref": "main at retrieval",
+  "entries": [
+    {
+      "source": "labs/wst-hodge-lab/docs/RESEARCH_STATUS.md",
+      "destination": "evidence/copied/wst-hodge-lab/docs/RESEARCH_STATUS.md",
+      "git_blob_sha": "a43c65c3cd0516ba18f25b383c7655b7e0b36cad",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/docs/SINGLE_CONE_COMPLETION.md",
+      "destination": "evidence/copied/wst-hodge-lab/docs/SINGLE_CONE_COMPLETION.md",
+      "git_blob_sha": "82b651530b6c7bad52a7659590893f78dab4faea",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/docs/TAME_MODULAR_LIFT_ENDPOINT.md",
+      "destination": "evidence/copied/wst-hodge-lab/docs/TAME_MODULAR_LIFT_ENDPOINT.md",
+      "git_blob_sha": "f6b00578287e9a612559c22097c64e64ea308873",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/docs/CHAIN_COMPARISON_AND_ORIENTATION.md",
+      "destination": "evidence/copied/wst-hodge-lab/docs/CHAIN_COMPARISON_AND_ORIENTATION.md",
+      "git_blob_sha": "fd4b14c485a93128ebcf9681ea6faba88689223c",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/lean/HodgeDeterminantAnnihilator.lean",
+      "destination": "evidence/copied/wst-hodge-lab/lean/HodgeDeterminantAnnihilator.lean",
+      "git_blob_sha": "63b27c8d7a1258f8e7642971002d5ce4fcdd4e72",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/lean/HodgePrimeAnnihilatorClosure.lean",
+      "destination": "evidence/copied/wst-hodge-lab/lean/HodgePrimeAnnihilatorClosure.lean",
+      "git_blob_sha": "f68e768bda4f43f34602b28797fc427cfcbfa946",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/lean/HodgePrimeAnnihilatorArithmetic.lean",
+      "destination": "evidence/copied/wst-hodge-lab/lean/HodgePrimeAnnihilatorArithmetic.lean",
+      "git_blob_sha": "ccc1b9731fc676d32504f08e2f851c5f800acaf9",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/lean/drafts/HodgeOrientedTopChain.lean",
+      "destination": "evidence/copied/wst-hodge-lab/lean/drafts/HodgeOrientedTopChain.lean",
+      "git_blob_sha": "aa8c4a1a775091b0f2ade200e17c86ead82e5648",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/lean/drafts/HodgeProjectiveChainContraction.lean",
+      "destination": "evidence/copied/wst-hodge-lab/lean/drafts/HodgeProjectiveChainContraction.lean",
+      "git_blob_sha": "b2074c26f431ff99fe5da51227fe4f4e53cf3247",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/witnesses/oriented-top-chain-author-receipt.json",
+      "destination": "evidence/copied/wst-hodge-lab/witnesses/oriented-top-chain-author-receipt.json",
+      "git_blob_sha": "0e77068c30607cbd48cb66d4eb561dac4b25ad7e",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/witnesses/projective-chain-contraction-author-receipt.json",
+      "destination": "evidence/copied/wst-hodge-lab/witnesses/projective-chain-contraction-author-receipt.json",
+      "git_blob_sha": "bbaaa1ddf681a08de02a5e53d56f07fbadabba38",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    },
+    {
+      "source": "labs/wst-hodge-lab/witnesses/cone-completion.json",
+      "destination": "evidence/copied/wst-hodge-lab/witnesses/cone-completion.json",
+      "git_blob_sha": "8188801a8db40171eb8c1aa766a6cf58730f22c8",
+      "scope": "historical source copy; not a Left to Solve proof, no new qualification"
+    }
+  ]
+}
