@@ -1,0 +1,88 @@
+{
+  "schema": "wst-hodge-reference-plane-arithmetic-qualification/v1",
+  "scope": "One qualified shared module and 14 audited declarations (12 axiom-free,2 propext-only). The kernel checks finite numerical witness arithmetic: 47 exact ordered leading-monomial pattern moments N(1)=N'(1)=0 and N''(1)/2 equal reported projective length; 1,244 nonlinear seed proper/excess reference-plane integer values and exact row/family coverage against typed source registry; 45 signed cone orbit reference-plane sums, including all 1,710 summands, target coefficient/degree checks and hyperplane correction. Independent extraction reparses all literal patterns and 2954 record values against pinned public witness, zero discrepancy. This is conditional on the reported actual Groebner leading ideals, the classical Hilbert/Segre intersection formulas, and interpretation as geometric cycles. It does not prove these geometry/comparison premises, nor the 1,003 linear rows, signed primitive values, projected source input/rank, or general Hodge theorem. Own source/actual olean/log, two previous qualified Hodge dependency source/oleans and six cached Mathlib artifacts independently rehashed.",
+  "input_git_blobs": {
+    "witnesses/nonlinear-plane-intersections.json": "38d37cfe580eed92df0524b48863298a69bfc7bb",
+    "src/nonlinear_plane_intersections.py": "9457570faeffbb050c2eab164f4a4e7ce6a3b55c",
+    "witnesses/divisor-equation-target.json": "5da53d82616194939f93622666fd3528814414a7",
+    "src/surface_curves.py": "29d9bbff88a77f936830d4dbb417e412b677cb19",
+    "src/divisor_explicit_norm.py": "3014354bacfeaf50776943a4e7da2af8d7906bc5",
+    "src/cycle_certificates.py": "f19d2eec6288d8c1364510845f060598f26250b1",
+    "src/contact_conic_cycles.py": "4d1f6174edb2cc244dc14f099377fccb32de7cde",
+    "lean/HodgeTameSourceDescriptorRegistry.lean": "77dbeebeb09f474170757832663aea030cb5d5a1",
+    "lean/HodgeTameManifestSelectors.lean": "2ebdc7db2f915595675ae3bfb1dc4854724e2420"
+  },
+  "independent_arithmetic_replay": {
+    "patterns": 47,
+    "nonlinear_seed_rows": 1244,
+    "seed_excess": 52,
+    "cone_rows": 45,
+    "cone_summands": 1710,
+    "cone_excess_summands": 47,
+    "target_signed_terms": 37,
+    "total_recorded_ideal_occurrences": 2954,
+    "discrepancies": 0
+  },
+  "modules": {
+    "HodgeReferencePlaneArithmetic.lean": {
+      "source": "HodgeReferencePlaneArithmetic.lean",
+      "git_blob_sha1": "0bc2be822eefc31eef9c98e016cff29340fb9691",
+      "source_sha256": "d206c32937f1da3a231eb02558171c57000a847de273d887c724cbb434f5a49a",
+      "olean_sha256": "8df40c4aebe9bb8ffe186abbba060a7bc1c819f685f4f309a6b004c6f28619f6",
+      "log_sha256": "4c061b653eea4005ea795facc15c649f8368026aa894f171a9194dec943125bb",
+      "receipt_sha256": "fa9cd923d955715cbbb814cd6e29d9d996c70812d52641fb4f6384b4dc976a1c",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeTameSourceDescriptorRegistry": {
+          "source": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16",
+          "olean": "7f3c4e01b8a8746f40a240ec722c7fe9fc0dce7a568aa1dba0a7519531141da8"
+        },
+        "HodgeTameManifestSelectors": {
+          "source": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6",
+          "olean": "98b396466ac70fd077a07863b0590218b5360115ceb861a32ca571a9e4a53a6e"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Mathlib/Data/List/Nodup.olean": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Mathlib/Data/Fintype/Sigma.olean": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Mathlib/Data/Fintype/BigOperators.olean": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Mathlib/Data/Fintype/Option.olean": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Mathlib/Data/Fintype/Card.olean": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 37.981,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 14,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.ReferencePlaneArithmetic.pattern_count": [],
+          "WST.Hodge.ReferencePlaneArithmetic.patterns_checked": [],
+          "WST.Hodge.ReferencePlaneArithmetic.target_signed_terms_checked": [],
+          "WST.Hodge.ReferencePlaneArithmetic.target_degree_zero": [],
+          "WST.Hodge.ReferencePlaneArithmetic.cone_term_count": [],
+          "WST.Hodge.ReferencePlaneArithmetic.seed_count": [],
+          "WST.Hodge.ReferencePlaneArithmetic.seed_addresses": [],
+          "WST.Hodge.ReferencePlaneArithmetic.seed_checked": [
+            "propext"
+          ],
+          "WST.Hodge.ReferencePlaneArithmetic.seed_excess_count": [],
+          "WST.Hodge.ReferencePlaneArithmetic.cone_count": [],
+          "WST.Hodge.ReferencePlaneArithmetic.cone_addresses": [],
+          "WST.Hodge.ReferencePlaneArithmetic.cone_checked": [
+            "propext"
+          ],
+          "WST.Hodge.ReferencePlaneArithmetic.cone_summand_count": [],
+          "WST.Hodge.ReferencePlaneArithmetic.cone_excess_count": []
+        }
+      },
+      "output": "'WST.Hodge.ReferencePlaneArithmetic.pattern_count' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.patterns_checked' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.target_signed_terms_checked' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.target_degree_zero' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.cone_term_count' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.seed_count' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.seed_addresses' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.seed_checked' depends on axioms: [propext]\n'WST.Hodge.ReferencePlaneArithmetic.seed_excess_count' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.cone_count' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.cone_addresses' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.cone_checked' depends on axioms: [propext]\n'WST.Hodge.ReferencePlaneArithmetic.cone_summand_count' does not depend on any axioms\n'WST.Hodge.ReferencePlaneArithmetic.cone_excess_count' does not depend on any axioms\n"
+    }
+  }
+}
