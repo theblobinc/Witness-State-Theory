@@ -1,0 +1,98 @@
+{
+  "schema": "wst-hodge-lean-nonlinear-block-jacobian-arithmetic-qualification/v1",
+  "scope": "Independent sparse polynomial differentiation and signed 3×3 determinant expansion of the four published nonlinear block equation factor sets. Full factor identity qg+s²=a⁶+b⁶+c⁶ and full actualJacobian coefficient equality to closedBlock before quotient truncation, including zero complement. Admissible coefficient equality to literalBlock. Exact arithmetic in stated coefficient basis, not geometric residue/Betti theorem, full six-dimensional determinant or projected field/rank.",
+  "input_git_blobs": {
+    "src/nonlinear_block_period_independent.mjs": "fc99045ce181a382742e130c469c680a06af5ed5"
+  },
+  "finite_checks": {
+    "block_kinds": 4,
+    "factor_identities": 4,
+    "closed_jacobian_identities": 4,
+    "determinant_permutations": 6,
+    "all_exponents_via_support_union": true,
+    "zero_complement_proved": true,
+    "before_monomial_truncation": true
+  },
+  "modules": {
+    "HodgeNonlinearBlockJacobianArithmetic.lean": {
+      "source": "lean/HodgeNonlinearBlockJacobianArithmetic.lean",
+      "git_blob_sha1": "49070e44a6217e058422279829fc3e47ddbb0d32",
+      "source_sha256": "9f0ef912b85ff153d98e4d4ee4c3d7f14f8920599ddb758350ac584663383d54",
+      "olean_sha256": "4074e6a1222d77bc367c32c9286f8d2fc3885701746fbe67c549cc2d09b277c7",
+      "log_sha256": "fd4dfa4494db72e86288da384b3617247a0747bcfb0eae34ba6baaa24003d616",
+      "receipt_sha256": "e06a5e45f859a69f0818754ad721ad19e41591b00e34947df15bf3a3012aaa72",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "hodge_dependency_artifacts": {
+        "HodgeNonlinearIntegralBlockProfiles": {
+          "source_sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f",
+          "olean_sha256": "4955658b2beb78d2d68553b23b85302eb66a253102111fb3961440c2665ce450"
+        }
+      },
+      "mathlib_dependency_oleans": {
+        "Data/List/Nodup": "811d35f4236b60ea9118025131d0443d20fcfb7f0f67b661c8cc02d7f72ea057",
+        "Data/Fintype/Sigma": "a86ce592bf8927f47baecc2e97d55a4f070dc94378f17c0dd462b14ca2097e38",
+        "Data/Fintype/BigOperators": "2d3ad6bf2e4f6a3ccacc0d978949aeb931351865e48f7898bdb0f45171a38833",
+        "Data/Fintype/Option": "6e186338a9d6186309be84d95da1b21cd82757a529a070f55a731a144c64e2a3",
+        "Data/Fintype/Card": "f930fafc4590d59d409f08d998082bd73ae865c59d66cb0755e46273f278691d",
+        "Algebra/BigOperators/Group/Finset/Basic": "ec16eb22dc15aa1976c29b245281c94cbf74881b14029b9805261677ee393643"
+      },
+      "seconds": 6.135,
+      "returncode": 0,
+      "qualified": true,
+      "artifact_rehash_passed": true,
+      "axiom_audit": {
+        "passed": true,
+        "expected_count": 14,
+        "missing": [],
+        "unexpected_axioms": [],
+        "axioms": {
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.coefficient_zero_outside": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.samePoly_sound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.factor_a": [],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.factor_d": [],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.factor_l": [],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.factor_w": [],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.actual_factor_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.jacobian_a": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.jacobian_d": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.jacobian_l": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.jacobian_w": [
+            "propext"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.actual_jacobian_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.closed_certificate": [],
+          "WST.Hodge.NonlinearBlockJacobianArithmetic.actual_jacobian_literal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "output": "14 audited declarations; 5 axiom-free, 9 standard-only; no sorryAx, native-decision or nonstandard axioms."
+    }
+  }
+}
