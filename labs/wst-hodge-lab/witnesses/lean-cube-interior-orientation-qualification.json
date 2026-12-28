@@ -1,0 +1,125 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeCubeInteriorOrientation",
+  "source": "lean/HodgeCubeInteriorOrientation.lean",
+  "source_commit": "448bbbc46b2bca9e20d103ccd2e0fb0b21cfcb9f",
+  "source_sha256": "2f3723758f11f7534d409c37dfd3594bd27ad643f90a84c60d09556e50716e9a",
+  "olean_sha256": "1664b408c6df1384f3ce4edd78b8fc54c8cc7dadb1bfd9e22b3edf89d272713f",
+  "log_sha256": "78a96445d13ad0f50c4f81e1c7f489068ca12b0b6ecae2dc5001c3fe73b1d8b0",
+  "source_git_blob_sha1": "7b034552d1b00a8f8368cb27175bf861a18e252a",
+  "direct_dependencies": {
+    "HodgeCubeMoveHomotopy": {
+      "source_sha256": "2369fa13f029efa6e63775bfc613f3410dad043496cd164cff2c0f947d115992",
+      "olean_sha256": "46234b3913b8b9130c62d7a3b12df6b5386cdb0c16c1225f9b76caf31945151a"
+    },
+    "HodgeCubeLocalRankOne": {
+      "source_sha256": "325ffac7e3fea3fb61b940e7bd986a06a16720d4b580223953d841112bae97a8",
+      "olean_sha256": "976b19eecd2d3aabaef71a79b07ad5acce47e85fae9ef05cb8d0204b1f6ef66d"
+    },
+    "HodgeRelativeHomotopyNaturality": {
+      "source_sha256": "17c2ca4369b284706cc42244bc2fdca2e5d46cb2d5965fa7eefcc6044e3def75",
+      "olean_sha256": "2516c1a605ba21a05d6ad86230633dcddf35e150b79bbb6228e876d0fd6fbf90"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compiled_artifact_present": true,
+  "compile_log_errors": 0,
+  "qualified_declarations": 11,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 11,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.interiorPoint_not_boundary",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.moveTopIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.moveTop_maps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.moveTop_inv_maps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.movePointIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.moveBoundary_homology_id",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.centerIncl_chain",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.interior_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.interiorOrientedIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.interiorOrderedClass_unit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.CubeInteriorOrientation.commonBoundaryClass_restrict",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual positive-dimensional cube: one boundary-relative class restricts to the transport of the canonical ordered center class at every interior point; each evaluates +1 under the genuine moved local orientation isomorphism. No global manifold fundamental class asserted."
+}
