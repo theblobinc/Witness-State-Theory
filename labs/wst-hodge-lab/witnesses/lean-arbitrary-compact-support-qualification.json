@@ -1,0 +1,84 @@
+{
+  "schema": "wst-hodge-lean-qualification-v1",
+  "module": "HodgeArbitraryCompactSupport",
+  "source": "lean/HodgeArbitraryCompactSupport.lean",
+  "source_commit": "cc214cdacf767b0eb38cb9726907ce4d78c9197d",
+  "source_sha256": "1e1fe055487bc1df1e8a2804c60b7050abed49dc650e7cfe15baabef83ecd8e0",
+  "olean_sha256": "aa788c9bedbed67665d529a52c46a3aa6d7caa97ab6cdd3c6a9e5133bc99fb77",
+  "log_sha256": "deec896720a33443f1c19470ba628a4d4aa8933772a92fe25722a5fd18ec43e0",
+  "source_git_blob_sha1": "a098a32d6513f39a9dd06a25f205729b5ae7eb85",
+  "direct_dependencies": {
+    "HodgeCompactRelativeWitness": {
+      "source_sha256": "69d90889330473a16f70b9367d5f7623104235eb2aad5e84637711b086395571",
+      "olean_sha256": "24734fb19d86ff072b8d420103f30ed6786065bf4b60ae0790018e5d06337b53"
+    },
+    "HodgeCompactConvexRefinement": {
+      "source_sha256": "c9a3e50956134e7e34394fc3242697d8b4793f27465914c744f154ca5319d5f7",
+      "olean_sha256": "b78149e55eabe8470dcef7f64ba6884b0499d282cde271c1c811377f68a18757"
+    },
+    "HodgeFiniteSupportGluing": {
+      "source_sha256": "6a889544754c483ad8116edbd80e7c7b6b08efbaaccb24034c8d6df173378ae8",
+      "olean_sha256": "1a26a2f13c17f5cf7a113a9aee18f6ef2483bd39ac293de4060880959150a136"
+    }
+  },
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "runner": "vm1",
+  "compile_returncode": 0,
+  "qualified_declarations": 6,
+  "axiom_free_declarations": 0,
+  "standard_only_declarations": 6,
+  "unexpected_axiom_declarations": 0,
+  "axiom_audit": [
+    {
+      "name": "WST.Hodge.ArbitraryCompactSupport.mem_unionList",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ArbitraryCompactSupport.ballList_union",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ArbitraryCompactSupport.ballUnion_good",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ArbitraryCompactSupport.compact_above_vanish",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ArbitraryCompactSupport.compact_point_detection",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "WST.Hodge.ArbitraryCompactSupport.compact_good",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Actual relative integral homology above-degree vanishing and degree-D joint point detection for every compact subset of a proper real normed vector space given the same Good property for compact convex subsets. Finite chain support neighborhoods and finite closed-ball refinement, actual finite gluing. Concrete ambient point concentration instantiation is a separate step."
+}
