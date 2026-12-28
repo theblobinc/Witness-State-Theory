@@ -1,0 +1,3 @@
+import subprocess,sys
+r=subprocess.run([sys.executable,'-c',"import os,hashlib,json;lab='/datastore2/xavi-wg/math/wst-duo-projection-lab';out={};out['receipt_exists']=os.path.exists(lab+'/results/step154_receipt.json');st=open(lab+'/STATE.md').read();out['rev151_in_state']='## Rev 151' in st;out['state_tail']=st[-300:];[out.__setitem__(f, hashlib.sha256(open('/datastore2/xavi-wg/math/'+f,'rb').read()).hexdigest() if os.path.exists('/datastore2/xavi-wg/math/'+f) else None) for f in ('duo_run154.py','duo_step154.b64')];print(json.dumps(out))"],capture_output=True,text=True)
+print(r.stdout[-1500:]);print(r.stderr[-300:])

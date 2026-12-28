@@ -1,0 +1,53 @@
+record_id: radio-table-terman-radio-engineers-handbook-1943-p20-t1
+record_kind: table-image
+volume_id: terman-radio-engineers-handbook-1943
+book_title: Radio Engineers' Handbook (Terman, McGraw-Hill, 1943)
+page: 20
+printed_page: 
+figure_label: 
+caption_text: 
+caption_source: none
+caption_confidence: 
+text_source: ocr
+chassis_or_model: 
+circuit_family: other
+image_file: books/radio-service-data-handbooks/.mm-work/terman-radio-engineers-handbook-1943/images/38cd4a69e79930d258dcf0b34b362a9c63dbe758a561e37be273ebcf02aed2a5.png
+image_sha256: 38cd4a69e79930d258dcf0b34b362a9c63dbe758a561e37be273ebcf02aed2a5
+image_kind: page-render
+principle_tags: 
+machine_read_fields: surrounding_text
+human_verifiable_fields: 
+provenance: {"supplied_by": "Hugh (training copies, Dec 2026)", "source_pdf_sha256": "2b1840a4702032ed4a035de837dac7296944f4557452e836ee099aca4f351308", "extraction": {"tools": "structured extraction failed checks; image fallback", "node": "prod3", "date": "2026-12-28"}, "github": "excluded (directory rule, verified Dec 28, 2026)"}
+
+## Caption
+(no caption read)
+
+## Surrounding text (source: ocr)
+6 RADIO ENGINEERS’ HANDBOOK [Sec. 2
+4. Common Logarithms of Numbers*
+N 0 1 2 3 4 5 6 7 8 9
+10 | 0000 0043 0086 } 0128 | 0170 0212 | 0253 0294 0334 | 0374
+11] 0414 0453 0492 0531 0569 | 0607 0645 | 0682 0719 0755
+12 | 0792 | 0828 0364 0899 0934 0969 1004 1038 1072 1106
+13 | 1139 1173 1206 1239 1271 1303 1335 1367 1399 1430
+14] 1461 1492 1523 1553 1584 | 1614 1644 1673 1703 1732
+15 1761 1790 1818 1847 1875 1903 1931 1959 1987 2014
+16} 2041 2068 2095 2122 2148 | 2175 2201 2227 2253 2279
+17 | 2304 2330 2355 2380 2405 | 2430 2455 2480 2504 2529
+18 | 2553 2577 2601 2625 2648 | 2672 2695 2718 2742 2765
+19 | 2788 2810 2833 2856 2878 | 2900 | 2923 2945 2967 2989
+20 | 3010 3032 3054 3075 3096 | 3118 3139 3160 | 3181 $201
+21 | 3222 3243 3263 3284 3304 3324 3345 | 3365 3385 3404
+22 | 3424 3444 3464 3483 3502 | 3522 3541 3560 3579 3598
+23 | 3617 3636 3655 3674 3692 | 3711 3729 3747 3766 3784
+24 | 3802 3820 3838 | 3856 | 3874 | 3892 | 3909 3927 3945 | 3962
+25 | 3979 3997 4014 4031 4048 | 4065 | 4082 | 4099 4116 | 4133
+26 | 4150 4166 4183 4200 4216 | 4232 4249 4265 4281 4298
+27 | 4314 4330 4346 4362 4378 | 4393 4409 4425 4440 | 4456
+28 | 4472 4487 4502 4518 4533 | 4548 4564 4579 4594 4609
+29 | 4624 4639 4654 4669 4683 | 4698 | 4713 4728 4742 4757
+30 | 4771 4786 | 4800 4814 | 4829 | 4843 4857 4871 4886 | 4900
+31; 4914 | 4928 4942 4955 4969 4983 4997 5011 5024 5038
+32 | 5051 5065 5079 5092 5105 5119 5132 5145 5159 5172
+33 | 5185 5198 5211 5224 5237 5250 5263 5276 5289 5302
+24 | 5315 5328 5340

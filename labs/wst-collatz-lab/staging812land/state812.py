@@ -1,0 +1,22 @@
+import hashlib, os, shutil, subprocess
+LAB="/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-collatz-lab"
+SHARE="/srv/xavi-recurrence-vm1-prepare/collatz811"
+os.makedirs(LAB+"/staging811", exist_ok=True)
+shas={}
+for f in ("result_step79.json","result_probe811.json"):
+    shutil.copyfile(os.path.join(SHARE,f), LAB+"/staging811/"+f)
+    shas[f]=hashlib.sha256(open(LAB+"/staging811/"+f,"rb").read()).hexdigest()
+du=subprocess.run(["du","-sm","/datastore2/xavi-wg/math"],capture_output=True,text=True).stdout.split()[0]
+entry=f"""
+## Run 812 - 2026-12-27 11:28 PM America/Whitehorse
+- Watchdog tick (tech-tree fan-out): coordination.sync healthy. Collected run-811 receipts both lanes; relaunched both lanes in parallel. Fleet receipt glob on prod4: 6592 files (unchanged) - no fresh fleet receipt for this lab; carrier pattern continues, held fleet ids NOT resubmitted. Lean smoke node remains QUEUED (local client allowlist rejects wst_fleet_dispatch before sending; flagged for main-chat execution in run 811, stated once there - not repeated as a new block). No prod4 compute.
+- P2 lane (vm1, carrier811, pid 2346679): DONE {{step79:0, probe811:0}}, node vm1.theblobinc.com. probe811 (payload sha256 ed736fda0027ab07a9c6ab888280b51fc928096cc8891ae38db972dbb067e7a3; result staging811/result_probe811.json sha256 {shas['result_probe811.json']}): classes 36020 (from n0<=1,000,001); Q<=5 classes 6; violations of 'Q<=5 forces last>=3' = 0; minQ among last=2 classes still exactly 6 (Rg 43, A 5, k 3, word [1,2,2]) - the SHARP Q<=5 form now verified at the full 36,020-class range. Node P2-Q5-WIDE: Realized at range (computational). Run 812 probe812 censuses minQ by last value over the same wide classes.
+- step79 SCRIPT DEFECT (disclosed): step79.py reused the step78 index ns[77] instead of ns[78], so its reported closed_form_failures=3 are an artifact of the script, NOT a closed-form failure; its max A79 nondesc 123 classification used the same wrong index. Corrected rerun validated locally (failures 0, max A79 nondesc 123 unchanged) and re-run as step79c on vm1 in run 812 alongside step80 (both with corrected last-index). A_79/A_80 thresholds remain UNDETERMINED pending the corrected receipts; thresholds stand A_4>=7 ... A_48>=77, steps 49-78 undetermined.
+- P1 lane (prod3, carrier811p1, pid 769926): DONE {{p1wide86:0, p1next2:0}}, node tbi-production-3. p1wide86 (payload sha256 579c7c6518c48c6e279b5162f6e06be682b78659be705f6074e366226842d879): widening to 3,000,001 ATTAINED k=93 (2162111, A=148), 97 (1003263, A=154), 98 (2548479, A=156), 101 (1585403, A=161), 103 (1409247, A=164). Still UNATTAINED: k=86 (amin 139 at 434223 vs t=137, gap 2) and k=89 (amin 143 at 1643759 vs t=142, gap 1) - obstructions-with-range at 3M, the standing P1 gaps. p1next2 (payload sha256 8610ec2a910814c5d0282f6c786c55feb426f0890fdb681c9ed47917c03049fc): k=104..118 at 1,000,001 - ATTAINED only 109 (704623, A=173) and 111 (626331, A=176); amin entries exist only for 104 (166 vs 165), 105 (169 vs 167), 110 (176 vs 175); the other unattained k had NO first crossing at all in range. Run 812 widens all 15 unattained k to 3,000,001 and extends attainment to k=119..133. P1 OPEN; computational evidence at range, not a proof.
+- Tech tree updates: P2-Q5-WIDE Realized-at-range; P2-STEP79 node corrected-rerun in flight (step79c) + STEP80 in flight; P1-GAP-86 and P1-GAP-89 nodes Unresolved at 3M (widening beyond 3M is the next probe only if run-812 results argue for it); P1-ATTAIN-104-118 partial (2/15), widening in flight; LEAN-SMOKE still QUEUED.
+- Relaunched in parallel this run: vm1 run 812 (step79c corrected + step80 + probe812 wide minQ-by-last census; carrier812 sha_match True all, launch pid 2371537 on vm1) and prod3 P1 run 812 (p1wide812: 15 unattained k widened to 3,000,001; p1next3: attainment k=119..133 at 1,000,001; carrier812p1 sha_match True all, launch pid 859755 on tbi-production-3). Receipts collect next tick under recorded identities - never re-launched blind.
+- Disk /datastore2/xavi-wg/math = {du} MB (under 100 GB cap).
+- Verdicts: P2 CONDITIONAL - sharp Q<=5 verified at the full wide range (criterion (d) at range only; no general discharge, hypothesis stack level). P1 CONDITIONAL - five more word lengths attained by widening, but k=86/k=89 persist at 3M and k=104..118 is mostly unattained at 1M; universal crossing existence remains open.
+"""
+open(LAB+"/STATE.md","a").write(entry)
+print("STATE812 appended", len(entry), shas, "diskMB", du)

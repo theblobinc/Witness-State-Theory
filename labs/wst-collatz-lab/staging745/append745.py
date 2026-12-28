@@ -1,0 +1,19 @@
+import hashlib
+LAB = "/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-collatz-lab"
+p = LAB + "/STATE.md"
+st = open(p, "rb").read()
+if b"Run 745" in st:
+    print("ALREADY_PRESENT", len(st)); raise SystemExit(0)
+entry = """
+
+## Run 745 - 2026-12-27 ~12:08 PM America/Whitehorse (run-743 fleet jobs BLOCKED-RECONCILIATION; two-regime dual-bound split)
+
+- CIRCUIT BREAKER TRIPPED - run 743 fleet jobs now BLOCKED-RECONCILIATION: same-id recovery re-query attempt 3 of 3 (driver745, original invocation ids ONLY, no fresh ids, no resubmission): inv 761291fb82a0b55f75e552a73d20605d (prefix41, job wst-python-761291fb82a0b55f75e5) CLI rc 2 again; inv adde436dc529e15557ffad31e45581de (step19, job wst-python-adde436dc529e15557ff) CLI rc 2 again. Per the Dec 13 invocation discipline, three consecutive unconfirmable attempts = stop submitting, mark blocked-reconciliation, escalate once, move on. These two operations are NOT to be resubmitted (same or fresh ids) until the fleet pod-query fault is confirmed cleared by a peer/fleet receipt; prefix residual stands at 139 and thresholds stand at A_18>=29. The underlying fault is fleet-wide (pod query), not lab-specific (WCAS reported a submitted-only fleet id the same morning).
+- TWO-REGIME DUAL-BOUND SPLIT (the run-744 redirect off separator statistics; staging745/tworegime745.py, rc 0, exact rational arithmetic, closed form asserted per class, ratio round-trip vs extract741b: 0 mismatches over all 62 classes). Pre-registered regimes on each bucket-best class: LG large-gap (g=(D-P)/P >= 1), SGM small-gap/modulus-scale (g<1 and R_g >= D/2), SGR small-gap/residual (g<1 and R_g < D/2). FINDINGS: (1) the split is exact at class level - in every one of the 31 rows exactly one bucket class is LG and the other is SGR; SGM is EMPTY (0/62 classes; classified UNEXERCISED, not successful - no extremal class in the population sits at modulus scale with small gap). (2) LG classes are uniformly far from the boundary: min R_g/U_Q over all 31 LG classes = 20.286 (at k*=34, Amin+1 bucket); LG winners (4 rows) have min ratio 74.54. (3) The 4 LG winners are EXACTLY k* in {12,18,24,25} - the run-739 minimal-A exception set, cross-validating that structure from an independent direction. (4) All remaining 27 winners are SGR, min ratio 1.74724 at k*=34 (the (63,34) class), min margin R_g - U_Q = 18.27. RESULT: the P2 dual-bound difficulty is now measurably concentrated - large-gap classes never come close, and the whole open core lives in the small-gap sub-modulus regime SGR. The originally hypothesized second regime (realizer at modulus scale) does not occur in this population; the correct two-regime statement is LG (closed by margin, computationally) vs SGR (open).
+- VERDICT: CONDITIONAL (first verdict on the two-regime line). Progress is real (regime concentration, LG/SGR exact split, exception-set cross-validation) but no hypothesis was discharged and P2's SGR core is untouched analytically. Next run: SGR-focused attack - joint (gap, R_g/D) scaling over the 27 SGR winners plus the full-population hdual data, seeking a forced lower bound on R_g in terms of D and gap; LG needs no further work unless the population extends. Separator-statistic line stays closed (runs 741-744).
+- QUEUED: Lean step thresholds 4-18 (global form through A_18>=29) and step-19 - no Lean fleet family yet; prefix-41/step-19 fleet jobs BLOCKED-RECONCILIATION (above); prefix-42/step-20 held while the fleet pod-query fault persists.
+- Disk: /datastore2/xavi-wg/math = 52,390 MB (under the 100 GB cap). STATE head unchanged in substance: P1/P2 OPEN, residual 139, thresholds A_4>=7 ... A_18>=29.
+"""
+open(p, "ab").write(entry.encode())
+st2 = open(p, "rb").read()
+print("APPENDED", len(st2), hashlib.sha256(st2).hexdigest(), "run745_count", st2.count(b"Run 745"))

@@ -25,6 +25,7 @@
 - No new proof of either open conjecture, upstream lease, or public submission. The official checker environment still needs real qualification. Muse coordination handoff recorded. General queue retry/staging refinement published at `b2cfd794`; deployment/replay tracked separately.
 
 - General catalogue queue live test passed for Utz addition-chain length counts: eight lab matches and successful local WG-FAISS retrieval. Refined code deployed and 11/11 tests re-passed. Staggered 15-minute answer-retrieval cron entry installed and read-back verified; this is retrieval only, not proof synthesis or submission.
+
 - Live brief inspection identifies actual Collatz target `type_of% @CollatzConjecture.collatz_conjecture` and Hodge proposed target `type_of% @OMA.S_wp_hodge_conjecture.main` despite the Hodge unformalized-source catalogue label. Main Hodge candidate staging now requires explicit confirmation of the reviewed brief hash; this does not validate the mathematical statement or proof. Local tests 12/12 passed for this refinement, published at `7fdac05d`.
 - Corpus command rc0 returned textual results for both tracks and Utz. Its output did not parse as a single JSON document in the readback; the dossiers preserve the returned text and do not infer structured hit counts or proof status. Neural transport remains disabled. No automatic public submission.
 
@@ -40,7 +41,201 @@
 
 - Final adapter sync `4c9f3a9df5133a51ed7d389cbd1a625498e00db4` succeeded on Production-4; both live `contract` commands returned rc0. Collatz required import `FormalConjectures.Wikipedia.CollatzConjecture`, target `CollatzConjecture.collatz_conjecture`, exact-target SHA-256 `28fbe28dadf0960f1a920e868c12f5cce4488eaad2c5255ccfb7d361a0532e90`. Hodge required import `OMAStatements.S_wp_hodge_conjecture`, target `OMA.S_wp_hodge_conjecture.main`, exact-target SHA-256 `9f470f9ffcf20d56ba49e87b59fb57e21ac2ae6f634ea360dcf4d3a4af14c4bd`. Public metadata pins published under each track's `contract-pin.json`; full exact agent.txt bytes remain in private runtime. No target proof claimed.
 
-- Final readback: production-3 and VM1 user+network namespace probes both failed `write failed /proc/self/uid_map: Operation not permitted`; no eligible official sandbox on tested fleet. Lean install no longer shows its original process, but only `leanprover/lean4:v4.33.tmp` is listed, not v4.33.1: install incomplete, do not treat as qualified. Final fleet regression transport timed out; receipt not yet present on readback. 21 local tests and 2 live extracted contracts are verified, not a real official Lean checker acceptance. Dedicated sandbox-capable worker and completed toolchain/dependencies are next; no security controls altered.
+## Coordination note - Muse audit + sort-out (2026-12-27, directed by Hugh in the main chat)
+
+Independent audit of the deployment-progress report against tree receipts (full verified-vs-claimed table in the Muse run record):
+
+- Deps build d4bdc796 is TERMINAL rc 124 (wrapper timeout): the Mathlib cache download completed 8,690/8,690 inside the build step, but decompression was at 1,378 when the build was killed; the downloaded cache died with the uncommitted build layer. No wst-lts-deps or wst-lts-checker image exists on prod4 (podman images checked). Nothing is building or decompressing now on prod4, prod3, or vm1 - the report's "decompression in progress" was stale when written.
+- Checker build retry 4444faef is TERMINAL rc 128: prepare.sh took its fallback branch (no staged clones in that context) and its git fetch hit HTTP 429 from GitHub.
+- Source materialize 9378cd7e is TERMINAL rc 1 ("tracked blob not materialized"): the codeload archive fetch (public-archive receipt rc 63) was capped at 1,500,000,000 B; only client.tar.gz.part (1.4 GB) exists, so late-stream blobs never arrived. formal-conjectures staging succeeded (it is in the deps context); client staging did not.
+- Pins VERIFIED on disk: client checkout HEAD 9356e4118f8ba744ef59f28a282f25b087a11be7; formal-conjectures HEAD 9097e2f90e66d2f6244209cb1c07f7120d17ec53; lean-toolchain leanprover/lean4:v4.33.1 in both the lab and the FC checkout. AgohGiuga.lean sha256 3f1b0a8eb82b191431f0ea9059f8e39d5a49c18a9782dcb9a11782a2e341837e, FC tree blob 7b8e1328a273b279cac8a35004fb4bb88206c8fd - an artifact-identity check only; no upstream checker has ever run here, so no checker acceptance exists.
+- Adapter regression count in this tree STATE is 21/21; the report's 35/35 is not recorded here.
+- bwrap preflight failed on prod4 (RTM_NEWADDR not permitted) and no elan process is alive on any node at audit time. All builds so far ran ON PROD4; the front-door rule puts heavy compute on prod3/vm1.
+
+Muse lane now driving the critical path (one stable invocation id per operation, recorded here before starting; receipts land in lab runtime/ and on the recurrence share):
+
+- Deps rebuild on VM1 (detached, no wrapper timeout): invocation c7fa4fd300fc9306380c4863a635aacd, image tag localhost/wst-lts-deps:lean4.33.1-c7fa4fd3.
+- Client tarball completion fetched directly on VM1 (codeload HTTPS, no intermediary size cap): invocation a77f92515296a3044cdba6ff8888d288.
+- Checker image build on VM1 from the qualified deps image (Containerfile.from-deps, no network): invocation 8d3729682e0ee7469ec8b8d0a073c125.
+
+Submission gate stays SHUT: no PR to lefttosolve2/open-math-agents, no platform contact, nothing under Hugh's handle without his explicit word in the main chat.
+
+## Tech tree
+
+Seeded 2026-12-27 by the Muse lane (sort-out directed by Hugh in the main chat),
+per campaign/WITNESS_TECH_TREE.md. States are from Muse's independent audit
+(run record: witness-state-theory-manuscript-review goal,
+hidden_files/left-to-solve-sortout-20261227.md), not from the deployment report.
+
+### LTS-DEPLOY — deployment pipeline root
+statement: A qualified Left to Solve checker worker exists: pinned image, qualified
+  Bubblewrap sandbox, genuine upstream checker verdict, distributable to the fleet.
+state: Unresolved
+
+### LTS-PROOF — proof pipeline root
+statement: WST results adapted to exact upstream targets, checked by the official
+  checker, held behind the submission gate.
+state: Unresolved
+
+### LTS-ADAPTER
+statement: Local adapter (discovery, brief intake, exact-target contracts, renderer,
+  submission-handoff preparation) regression-tested in this tree.
+state: Realized (scope: local adapter tests only; test doubles are not checker acceptance)
+prereq: —
+probe: rerun pytest after any src change
+compute: prod4 (light)
+receipt: Muse rerun 2026-12-27: `python3 -m pytest tests/ -q` → 21 passed, rc 0.
+  (The deployment report's 35/35 is not in this tree; tree STATE's latest count is 21/21.)
+
+### LTS-PINS
+statement: Upstream pins verified on disk: client 9356e4118f8ba744ef59f28a282f25b087a11be7,
+  formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53, toolchain
+  leanprover/lean4:v4.33.1.
+state: Realized
+prereq: —
+probe: git rev-parse in runtime/checkouts/official-review and its .oma/formal-conjectures
+compute: prod4 (light)
+receipt: Muse audit 2026-12-27: both HEADs and both toolchain files match the pins.
+
+### LTS-AGOH-IDENTITY
+statement: The Agoh–Giuga diagnostic fixture is byte-identical to the pinned tree object.
+state: Realized (scope: artifact identity ONLY — no checker verdict exists)
+prereq: LTS-PINS
+probe: sha256 + git hash-object comparison
+compute: prod4 (light)
+receipt: sha256 3f1b0a8eb82b191431f0ea9059f8e39d5a49c18a9782dcb9a11782a2e341837e;
+  git hash-object = tree blob 7b8e1328a273b279cac8a35004fb4bb88206c8fd (Muse audit 2026-12-27).
+
+### LTS-DEPS-IMAGE
+statement: Deps image (Lean 4.33.1 + complete decompressed Mathlib cache) built and
+  recorded by immutable ID/digest.
+state: Dispatched → PENDING-RECEIPT
+prereq: LTS-PINS
+probe: collect receipt; on rc 0 record image ID + digest here
+compute: vm1 (systemd unit lts-deps-c7fa4fd3)
+receipt: invocation c7fa4fd300fc9306380c4863a635aacd; tag
+  localhost/wst-lts-deps:lean4.33.1-c7fa4fd3; receipt at
+  /srv/xavi-recurrence-vm1-prepare/lts-build-c7fa4fd3/receipt.json.
+  (Prior attempt on prod4 died rc 124 — wrapper timeout during decompression; the
+  8,690/8,690 download was discarded with the build layer. This rebuild has no wrapper
+  timeout and runs on vm1, not the front door.)
+
+### LTS-CLIENT-SRC
+statement: Complete upstream client source materialized at the pin (full object graph),
+  staged as public-source/client.
+state: Dispatched → PENDING-RECEIPT (fetch Realized; materialize Dispatched)
+prereq: LTS-PINS
+probe: collect materialize receipt; verify staged client HEAD + clean status
+compute: vm1 (units lts-fetch-a77f9251, lts-materialize-4131dc31)
+receipt: fetch invocation a77f92515296a3044cdba6ff8888d288 COMPLETE rc 0:
+  client.tar.gz 2,900,020,670 B, sha256
+  11e3287fd07fa9b2967efa8e979f5ed083463945ec44457c3be29c3cc502032e (the earlier proxied
+  fetch was capped at 1.5 GB, rc 63). Materialize invocation
+  4131dc3125062415ada793a443d698de (stage_public_sources.py against the completed
+  archive); receipt at lts-check-8d372968/materialize-receipt.json on the share.
+  (Prior materialize failed rc 1: tracked blob not materialized — the partial archive
+  never contained the late-stream blobs.)
+
+### LTS-CHECKER-IMAGE
+statement: Checker image built FROM the exact deps image with the staged client —
+  no network access during the build.
+state: Unresolved
+prereq: LTS-DEPS-IMAGE, LTS-CLIENT-SRC
+probe: launch the recorded build once both prereqs are Realized
+compute: vm1
+receipt: invocation 8d3729682e0ee7469ec8b8d0a073c125 (recorded 2026-12-27, not yet
+  launched). Context staged at /srv/xavi-recurrence-vm1-prepare/lts-check-8d372968/ctx.
+  (Prior checker build failed rc 128: context had no staged clones, prepare.sh took
+  its git-fetch fallback and hit HTTP 429. This build uses Containerfile.from-deps and
+  needs no network.)
+
+### LTS-BWRAP-QUAL
+statement: Bubblewrap sandbox qualified on vm1: the checker image's own probe returns
+  ready=true and sandbox_rc=0 under --network none --cap-drop ALL
+  --security-opt no-new-privileges.
+state: Unresolved
+prereq: LTS-CHECKER-IMAGE
+probe: podman run the image's probe entrypoint on vm1; record output verbatim
+compute: vm1
+receipt: — (bwrap preflight FAILED on prod4: loopback RTM_NEWADDR not permitted.
+  A failed probe is a failure, never a reason to weaken the sandbox.)
+
+### LTS-CHECKER-ACCEPT
+statement: A genuine accepted verdict from the UNMODIFIED upstream checker on the
+  Agoh–Giuga diagnostic fixture, inside the qualified image/sandbox.
+state: Unresolved
+prereq: LTS-BWRAP-QUAL, LTS-AGOH-IDENTITY
+probe: src/image_qualification.py --image-id sha256:<id> --receipt <path>
+  --allow-reviewed-client on vm1
+compute: vm1
+receipt: — (the fixture is a diagnostic only; it is never submitted as our work)
+
+### LTS-FLEET-DIST
+statement: Qualified image distributed: fleet_artifact export (OCI archive + manifest),
+  loaded on a second worker, that worker re-qualified, k3s smoke passed.
+state: Unresolved
+prereq: LTS-CHECKER-ACCEPT
+probe: fleet_artifact.py export on vm1; load + re-qualify on prod3
+compute: vm1 → prod3 (share transfer; k3s containerd import is a separate approved
+  operation in this lab's design and may need Hugh's confirmation)
+receipt: —
+
+### LTS-SUBMIT-GATE
+statement: External submission (PR to lefttosolve2/open-math-agents under theblobinc,
+  upstream lease, submit_review.py --confirm-external-publication).
+state: Unresolved — GATE SHUT
+prereq: **Hugh's explicit authorization in the main chat** (not given), LTS-CHECKER-ACCEPT,
+  a Realized proof candidate, upstream lease + identity review per docs-adapter-qualification.md
+probe: none — do not probe, do not schedule
+compute: —
+receipt: —
+
+### LTS-BRIEFS
+statement: Exact-target briefs and contracts pinned for the two primary tracks
+  (CollatzConjecture.collatz_conjecture; wp-hodge-conjecture). The Fermat sextic is
+  NOT equivalent to the Hodge target.
+state: Realized (scope: intake/contracts only — no proof content)
+prereq: LTS-ADAPTER
+probe: lean_adapt.py contract commands (both rc 0 per tree STATE)
+compute: prod4 (light)
+receipt: tree STATE 2026-12-27: contract-pin.json published under each track;
+  Collatz brief sha 2eff5d32fde85a9760cc3d4ce758f…; Hodge brief sha
+  d70a9a77f3bf82f1d995cd7b610af053770b656d0579484cb0189cc0a358767d.
+
+### LTS-PROOF-CANDIDATES
+statement: An actual WST proof adapted to an exact upstream target, ready for the
+  official checker.
+state: Unresolved
+prereq: LTS-BRIEFS; cross-lab edges: Collatz lab TT-P2 (open), Hodge lab chain
+  steps 1–6 (open) — satisfied only by those labs' receipts, never by narrative
+probe: match a Realized sibling-lab result to a brief's exact target via the adapter
+compute: sibling labs
+receipt: —
+
+### LTS-CRON-INTAKE
+statement: Read-only intake scheduling: two prod4 USER-crontab entries (discovery
+  every 15 min; answer retrieval at :02/:17/:32/:47). Not a Muse managed cron;
+  recorded here, not rewritten by the framework fold-in.
+state: Realized (scope: scheduling present and logging)
+prereq: LTS-ADAPTER
+probe: crontab -l on prod4; runtime/discovery.latest.log freshness
+compute: prod4 (light, read-only)
+receipt: Muse audit 2026-12-27: both entries present with tags
+  WST_LEFTTOSOLVE_DISCOVERY_V1 / WST_LEFTTOSOLVE_ANSWER_RETRIEVAL_V1; logs live.
+
+### State-change log
+- 2026-12-27 (Muse audit): LTS-ADAPTER claimed 35/35 → Realized at 21/21 (tree scope),
+  evidence: pytest rerun rc 0.
+- 2026-12-27: LTS-DEPS-IMAGE Unresolved → Dispatched (inv c7fa4fd3…, vm1 rebuild,
+  no wrapper timeout), evidence: systemd unit lts-deps-c7fa4fd3 active.
+- 2026-12-27: LTS-CLIENT-SRC Unresolved → fetch Realized (inv a77f9251…, rc 0,
+  sha 11e3287f…), materialize Dispatched (inv 4131dc31…).
+- 2026-12-27: LTS-SUBMIT-GATE recorded with its prerequisite named; gate shut.
+
+
+## Historical upstream checkpoint notes retained during repository consolidation (2026-12-28)
+
+These entries are copied from the preceding GitHub main checkpoint for continuity. They are historical notes, not new validations or replacements for later local runs.
 
 ## 2026-12-27 — Xavi-WG container checker lane
 
@@ -69,7 +264,6 @@
 - Production-4 WST source ref 9378cd7e fetched and private context staged; **33/33 deployed tests passed** (`117823298ff04327b84b4d09c4683469`). Actual source materialization failed rc1 ('tracked blob not materialized', receipt `f3ca020ecbd049049871012d6d8c9a08`). Read-only inventory: pinned OMA partial checkout missing **245,906 objects / 245,931 paths**, predominantly proofs/reductions/statements; data/catalog.json absent. Pinned formal-conjectures missing **zero objects** (`29768485391f46a3ad47f58fa6f19571`). Full local-only source reconstruction impossible from these objects alone; no fabricated objects or weakened pin gate.
 - Started a single bounded official codeload archive request for exact OMA pin 9356e411..., private `runtime/public-archive-9356e411/client.tar.gz.part`, 1.5 GB limit, no automatic retries. MCP request timed out but independent readback showed **817,545,216 bytes with age 0 seconds** (`108ed3973b884fff996cd82cf91363c3`), no final receipt yet; don't duplicate. New archive verifier streams tracked missing file bytes without path extraction and checks Git-object hash against pinned tree; full graph and exact checkout required. Synthetic modified-archive test added, 34/34 local tests pass.
 - Added `Containerfile.deps`, `prepare_deps.sh`, `Containerfile.from-deps`, `--formal-only` staging. Separates complete FC/Lean 4.33.1/Mathlib dependency image from large OMA graph, then permits final image assembly offline from exact dependency image ID. Published through d4bdc796f4cbe4efc8529a10b0592041b0e9a933; README 7d8c718b04e34d9f00d41c38c9f31fcda31ab82e. Remote dependency source staging requested under `runtime/container-deps-d4bdc796`, transport timeout; reconcile before retry. No new complete image, official checker verdict or production distribution. Existing source-bound submission gate unchanged; no proof submitted. Coordination bootstrap succeeded but returned no relevant newer stage/checker receipt.
-
 
 ## 2026-12-27 — pinned dependency build and scoped upstream diagnostic
 

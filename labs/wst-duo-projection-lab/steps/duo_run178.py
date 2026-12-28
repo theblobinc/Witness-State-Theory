@@ -1,0 +1,10 @@
+import gzip, base64, subprocess, sys, pathlib, hashlib
+T = pathlib.Path("/datastore2/xavi-wg/math/wst-duo-projection-lab")
+print("PAYLOAD_SHA", hashlib.sha256((T/"duo_step178.b64").read_bytes()).hexdigest())
+raw = (T/"duo_step178.b64").read_bytes()
+(T/"duo_step178.py").write_bytes(gzip.decompress(base64.b64decode(raw)))
+print("SEGMENT_SHA", hashlib.sha256((T/"step178_segment.b64").read_bytes()).hexdigest())
+seg = (T/"step178_segment.b64").read_bytes()
+(T/"results/step178_segment.lean").write_bytes(gzip.decompress(base64.b64decode(seg)))
+r = subprocess.run([sys.executable, str(T/"duo_step178.py")], capture_output=True, text=True)
+print(r.stdout[-2500:]); print(r.stderr[-800:]); sys.exit(r.returncode)
