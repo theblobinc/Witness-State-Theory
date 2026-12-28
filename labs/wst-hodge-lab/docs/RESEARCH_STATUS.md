@@ -6,15 +6,18 @@
 
 | Metric | Count |
 |---|---:|
-| Recent qualified Lean modules | 45 |
-| Recent audited declarations | 269 |
-| Axiom-free declarations | 32 |
-| Standard-axiom-only declarations | 237 |
+| Recent qualified Lean modules in the reconciled inventory | 55 |
+| Recent audited declarations in the reconciled inventory | 366 |
+| Axiom-free declarations | 43 |
+| Standard-axiom-only declarations | 323 |
 | Unexpected axioms / sorryAx / native_decide in this recent inventory | 0 |
 | Distinct isolated rank chunks | 39 / 220 |
 | Combined namespace rank chunks | 32 / 220 |
 | Signed exact-input chunks | 25 / 220 |
 | Kernel-verified signed entries | 700,800 |
+| Projected tame rank blocks (separate namespace) | 4 / 154 |
+| Direct projected field-input proofs (not rank blocks) | 17 |
+| Additional separately qualified modules awaiting inventory reconciliation | 5 modules / 15 standard-only declarations |
 
 See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired shard receipt](../witnesses/p2-namespaced-paired-8-11.json), [Lean qualification](LEAN_QUALIFICATION.md) and [input binding](EXACT_MINOR_INPUT_BINDING.md). The distinct and combined rank metrics overlap; they must **not** be added. Historical RankData native_decide is separately disclosed and excluded from the recent audit inventory.
 
@@ -23,7 +26,7 @@ See [qualification inventory](../witnesses/lean-axiom-inventory.json), [paired s
 | Obligation | Standing |
 |---|---|
 | Fermat sextic classical integral spanning | Conditional proof candidates; no general Hodge claim |
-| Exact computational lattice and cycle certificates | Linear-plane signed comparison complete classically; nine nonlinear seed primitive replays agree, four nonlinear seed plane columns independently verified; remaining geometric instantiation and kernel assembly incomplete |
+| Exact computational lattice and cycle certificates | Full classical signed-source replay (17,830,368 primitive evaluations); all 2,293 reference-plane rows and 149,562 projected ground-field entries compared. Genuine geometric instantiation and full kernel certificate assembly incomplete |
 | Determinant-annihilator and subgroup closure | Kernel-qualified at explicit premises, including checked rows to integer remainder |
 | Integral Betti / residue comparison | Saturated coordinate model and conditional injectivity qualified; actual cohomology and split-differential drafts; genuine geometric identification outstanding |
 | Projective scheme gluing, Chow cycle-class map | Classical bundle plan; free cycle group and quotient assembly qualified conditionally |
@@ -147,3 +150,18 @@ Production-4 user systemd timer `xavi-wst-hodge-research-15m.timer` installed; i
 ### Research worker first real job and next queued revision
 
 `010-five-action-v1` returned terminal `failed` at 00:19:36Z: the three previously qualified dependencies rebuilt rc0 with identical olean hashes; `HodgeTameFiveAction.lean` rc1 (two five-axis translation goals remain unsolved). The character-product and character-orthogonality statements reported standard-only axiom audits, but the full module failed and no declarations are counted. The worker correctly stayed operational and retained the terminal failure. A new immutable job `020-five-character-v2` isolates the character-product/orthogonality subproofs from the failed translation goals (19 expected audits). Manifest hash independently read back `99d563b38ee833772d947daf8b26a308ee9dddfb5dd924b53eb1117f6c714a58`. This is queued, not yet qualified. The timer remains enabled and active. Other MCP sessions can replenish the queue with disjoint approved candidates; no automatic AI proof synthesis is asserted.
+
+
+## Separately qualified modular-to-geometric endpoint adapters
+
+The reconciled inventory above remains 55 modules / 366 declarations. The following five additional source-bound terminal receipts have been independently verified and published; all 15 new declarations use only standard Lean axioms. They are separate from the reconciled inventory until its next audited regeneration, and add no projected-rank blocks or geometric comparison claims.
+
+| Module | Audited declarations | Result |
+|---|---:|---|
+| [PrimitiveIntegerRelation](https://github.com/theblobinc/Witness-State-Theory/commit/ff9934c85ea9da3f9be699e32a2d663b18477054) | 1 | p-divisibility descent for integral relations; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/faba2ec9dd219441ed49f267203eb09dbc7a27f7) |
+| [TameLiftEndpoint](https://github.com/theblobinc/Witness-State-Theory/commit/7d8349ca4cc11c1e651b68030899354cb44798f2) | 6 | Coordinatewise modular lifts plus the Fourier annihilator give conditional Chow surjectivity; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/ae914ba567899989d689c2fbc6815abd6dbdc6d0) |
+| [ActualEvaluationCovariance](https://github.com/theblobinc/Witness-State-Theory/commit/ac8f0be64a86664a0ae57a421c382b50932aee0b) | 3 | Actual singular-homology functor and evaluation-dual covariance with supplied action; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/e2715e4cc50501d94c0512930c1119b3febc12ff) |
+| [TameRankCover](https://github.com/theblobinc/Witness-State-Theory/commit/0c009056e9ec4034ebb3562dd64b0f00b6232d60) | 4 | Modular independence and rational dimension cap imply modular lattice lifts; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/df15b9b34dd4ae910bed431fb4a6174225586c73) |
+| [TameRankToChowEndpoint](https://github.com/theblobinc/Witness-State-Theory/commit/096743eb411df11627c52ecf4c377f1990ff92f4) | 1 | Combines rank coverage and tame lift, eliminating explicit modular-lifting assumptions; [receipt](https://github.com/theblobinc/Witness-State-Theory/commit/296620d4db70ce2860c85ebf9261245432443dd5) |
+
+Actual geometric rows and cycle-class map, integral Pham and singular cohomology identification, actual character action and the concrete rank certificates remain required. The conditional modular-to-Chow composition does not settle the unconditional sextic theorem or general Hodge conjecture.
