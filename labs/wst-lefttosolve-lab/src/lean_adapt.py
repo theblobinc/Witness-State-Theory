@@ -11,7 +11,7 @@ from problem_discovery import problem_id
 from lease_manager import locked, write_json
 
 TEMPLATE = re.compile(r"^theorem OMA\.solution\s*:\s*type_of%\s+@([A-Za-z0-9_.']+)\s*:=\s*by\s*$")
-IMPORT = re.compile(r"^import [A-Za-z0-9_.']+(?: [A-Za-z0-9_.']+)*$")
+IMPORT = re.compile(r"^import (?:[A-Za-z0-9_.']|«[A-Za-z0-9_.-]+»)+(?: (?:[A-Za-z0-9_.']|«[A-Za-z0-9_.-]+»)+)*$")
 DECL = re.compile(r"^[A-Za-z_][A-Za-z0-9_.']*$")
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|native_decide|unsafe|axiom)\b|^\s*(?:#eval|run_cmd|elab|macro|import|set_option)\b", re.M)
 MAX = 200_000
