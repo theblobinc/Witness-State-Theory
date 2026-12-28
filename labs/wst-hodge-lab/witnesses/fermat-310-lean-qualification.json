@@ -1,0 +1,17 @@
+{
+  "scope": "conditional arithmetic and abstract linear algebra only; not kernel-verified geometry",
+  "results": {
+    "FermatUniformRealization.lean": {
+      "returncode": 0,
+      "stdout": "'WST.FermatUniformRealization.trace_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.FermatUniformRealization.transfer_detects' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.FermatUniformRealization.observer_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.FermatUniformRealization.invariant_odd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.FermatUniformRealization.zero_test_implies_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sha256": "bea8269243cbdf5f6207e4a7e3cec4ae3523a2bb2995018d9201a81a4ab9b5ef"
+    },
+    "FermatFrontier310.lean": {
+      "returncode": 0,
+      "stdout": "'WST.FermatFrontier310.rescue_210_0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.FermatFrontier310.rescue_210_1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WST.FermatFrontier310.rescue_220_5' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sha256": "55c75a721e511e3b72057a79fd22a80b18cc5f959933530afe867e4239c27f17"
+    }
+  }
+}
