@@ -1,0 +1,122 @@
+{
+  "status": "AUTHOR_QUALIFIED_ISOLATED",
+  "module": "HodgeComplexElementaryWord",
+  "source_path": "lean/drafts/HodgeComplexElementaryWord.lean",
+  "source_commit": "12ee5419fbfc8035b55c322002956246469aa9b1",
+  "source_git_blob": "4b131cb7154213feac71c6ecc6126038fb043e55",
+  "source_sha256": "1d9a4afff583002df2e9813b842102fb0c226b36f82909be20644facd07118e5",
+  "olean_sha256": "c3afb93abbd094b0ab281cd87e5c4978b85ff5c9e0a8294e9e08418b021ac3cc",
+  "lean_version": "4.35.0",
+  "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "rc": 0,
+  "error_count": 0,
+  "sorryAx_count": 0,
+  "audits": [
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.opPath_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.opPath_start",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.opPath_finish",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.opPath_center",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.opPath_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.opMatrix_action",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.wordMatrix_action",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.wordPath_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.wordPath_start",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.wordPath_center",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.wordPath_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.wordPath_matrix_finish",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "WST.Hodge.ComplexElementaryWord.actualCoefficient_word_path",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Typed elementary operation word with constructor-enforced pivot nonzero and distinct row indices, exact matrix product/action, continuous puncture-preserving path from identity to word matrix. For actual chart coefficient, exact wordMatrix equality supplies actual coefficient path. Conditional on supplied checked factorization, no proof every GL matrix has word, local degree, local generator transport or fundamental class."
+}
