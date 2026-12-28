@@ -1,0 +1,98 @@
+{
+  "schema": "wst-hodge-projective-homology-dual-qualification/v1",
+  "scope": "Any bounded-below chain complex of integral modules with projective terms and actual projective homology splits up to genuine Mathlib chain homotopy as the actual homology objects with zero differential. Dualizing the explicit homotopy yields actual dual-complex integral cohomology isomorphic to the dual of actual homology in every degree. Isomorphism supplied through a chosen homology section and exact categorical homotopies. No separate canonical evaluation beta theorem, arbitrary-rank PID subgroup freeness, geometric global cohomology, Thom or geometric Hodge conjecture claim.",
+  "module_count": 1,
+  "declaration_count": 12,
+  "modules": {
+    "HodgeProjectiveHomologyDual.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeProjectiveHomologyDual.lean",
+      "source_commit": "613a41a7540ee6be8b783c9d8ff3b412b80a6e28",
+      "git_blob_sha1": "6ea9668c608dc3310408a6f4e8f70836262aea87",
+      "source_sha256": "089983347b25e3813d98b8ec743c4ac8bff51a079b835c4ff28885684d414ffa",
+      "olean_sha256": "d19f3e0f7879b32d782bd0e7c4c3babf86d2b9c0f41470c0f021c1b801270cdc",
+      "log_sha256": "73b374422bab36aa0beb2fa119a70ab7bd5d5ae081f20a047d4614cd10ae881e",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 6.735354900360107,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeProjectiveHomologySplitting.lean": {
+          "source_sha256": "dc54b9a9313255f2aab4cfeb5f1e01c8db70b2d38e94862684614f68384d1f4f",
+          "olean_sha256": "638a9738e952bb2fff8cc7a6caa1c442f9e2b9736821d182b8a3d2d8140109d7"
+        },
+        "HodgeSmallRelativeIntegralCochains.lean": {
+          "source_sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da",
+          "olean_sha256": "e3ffaba770bdbff90cdfe75502e8371c2bc65c463d6921985aed768b3f771f49"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.ProjectiveHomologyDual.homologySection_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.boundaryProjector_val": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.projectHomology": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.includeHomology": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.include_project": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.hAt_boundary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.boundary_hAt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.cycle_ret_projection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.splitHomotopy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.homologySplitEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.dualZeroHomologyIso": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.ProjectiveHomologyDual.actualCohomologyDualIso": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 12,
+      "unexpected_count": 0
+    }
+  }
+}
