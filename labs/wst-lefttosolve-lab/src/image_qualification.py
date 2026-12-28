@@ -50,6 +50,7 @@ def runtime_args(image):
 def validate_probe(probe):
     return (probe.get("ready") is True and probe.get("sandbox_rc")==0
             and probe.get("uid")==10001 and probe.get("client_commit")==CLIENT
+            and probe.get("source_scope","full")=="full"
             and isinstance(probe.get("lean"),str) and "version 4.33.1" in probe["lean"])
 
 def validate_replay(fixture, receipt):
