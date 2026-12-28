@@ -1,0 +1,44 @@
+{
+  "status": "qualified",
+  "source": "labs/wst-hodge-lab/lean/drafts/HodgeFermatCompactChartCube.lean",
+  "source_commit": "89e6212064175c31b65fbe8a8df104b4fef72a9e",
+  "source_git_blob_sha1": "6dfd1a72ee86de43deb481d4e4597cb9ec3bec81",
+  "source_sha256": "82540c93d5cb67a6ba4c2ec28161800b6599e9101ecc3c21996e3fb6e6b6fea6",
+  "olean_sha256": "4063f8371c90abb6004b51b4a0e6cab825487da04e3b0e90182944fbc5e53451",
+  "compile_log_sha256": "1a0a9881703e306eac8040e7763254d953a2288d6df21e7cc4c88d1bcfa790d3",
+  "lean_version": "4.35.0",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_head": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compile_rc": 0,
+  "dependencies": [
+    {
+      "module": "HodgeFermatAmbientLocalRankOne",
+      "source_sha256": "2014cd7be390856f4bec59c4d8acd9e9ee25ac85b01f611a82027d01f1ae211d",
+      "olean_sha256": "da68cc16161c552e226591138d7a93b0e7ec431e1b9bc8cbbc0c839c24d11b12"
+    },
+    {
+      "module": "HodgeFermatPointOrientationTransport",
+      "olean_sha256": "75a55b27d64033443f3f2b1b2c04d0cc015e8e0d29c43731613c5cdcc93e9b48"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "exists_cube_in_chart",
+    "chartCube_injective",
+    "chartCube_center",
+    "supportK_compact",
+    "supportInterior_open",
+    "chartCube_interior_iff",
+    "supportInterior_subset",
+    "center_mem_supportInterior",
+    "boundary_maps_outside",
+    "supportPair",
+    "restrictToPoint",
+    "support_restrict_factor"
+  ],
+  "scope": "Any given actual Fermat complex chart parameter admits a positive radius whose scaled closed real eight-cube lies entirely in the chart. Its lifted image is compact, with continuous injective map, literal open coordinate interior containing the center and included in the compact set. Cubical boundary maps into the complement; actual relative pair maps and point restriction maps compose canonically in every degree. No equality of transported local orientation classes or global fundamental class asserted."
+}
