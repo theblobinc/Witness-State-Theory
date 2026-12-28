@@ -1,0 +1,7 @@
+{
+  "file": "lean/drafts/Fermat168RescueArithmetic.lean",
+  "returncode": 0,
+  "stdout": "'WST.Fermat168Rescue.rescue' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "conditional arithmetic only"
+}
