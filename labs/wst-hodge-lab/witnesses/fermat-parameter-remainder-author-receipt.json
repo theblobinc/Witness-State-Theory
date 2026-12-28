@@ -1,0 +1,108 @@
+{
+  "module": "HodgeFermatParameterRemainder",
+  "source_path": "lean/drafts/HodgeFermatParameterRemainder.lean",
+  "source_commit": "8c1a2e065566bc9fdd38ebf55040eea199e305a3",
+  "source_sha256": "ee3063636b45951402f556f9abedd0bf0854ad6991257cc97744d2563324801b",
+  "olean_sha256": "92e474e985772ef74150b190bf7cb74c82c924809c78f738374f23b16be69c02",
+  "rc": 0,
+  "source_hash_verified_against_main": true,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependencies": [
+    {
+      "module": "HodgeFermatFourCharts",
+      "source_sha256": "6061d0739bb7569a2402144e39323643d310787cc2161859c407c789304ec1eb",
+      "olean_sha256": "d4caafc12acaeb9b6a2aae14577b15796f80bd9330f208041be494b3d0e3c849",
+      "rc": 0
+    },
+    {
+      "module": "HodgeFermatRootSlope",
+      "source_sha256": "f5b941ac95ab9c005f7b44cd79ca235fb4106012ec503c58f9ea8cff049f74d7",
+      "olean_sha256": "1b1252937f78bc44c80519c0cf6b86675f3ce72e1ed71402538758e10360dba0",
+      "rc": 0
+    }
+  ],
+  "audits": [
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.scalar_remainder_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.extendFour_coord_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.linearTerm_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.linearTerm_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.gRemainder_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.gRemainder_norm_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.gRemainder_ratio_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.rootFour_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.factorFour_inv_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WST.Hodge.FermatParameterRemainder.rootRemainder_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Isolated author build pending fleet inventory reconciliation. Actual FourCharts g polynomial linearity, binomial finite-coordinate uniform quadratic norm bound and normalized polynomial residual limit, actual root factor reciprocal limit and exact residual decomposition. The full normalized root residual limit, chart transitions/inverse derivative, Mathlib calculus, smoothness, orientation and fundamental class are not asserted."
+}
