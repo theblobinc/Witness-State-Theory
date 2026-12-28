@@ -1,0 +1,128 @@
+{
+  "schema": "wst-hodge-cube-local-concentration-qualification/v1",
+  "scope": "Actual point-relative integral homology of every positive-dimensional closed cube vanishes away from the dimension, including degree 0: IsZero ((relativeComplex (X n) (puncturedSet n)).homology k) for all k ≠ n+1. Uses actual relative augmented connecting for any positive degree and exact relative boundary-to-puncture homology comparison to transfer full actual sphere concentration; degree zero is discharged by nonempty actual puncture and shifted augmentation exactness. Does not claim local cohomology, supported gluing, Thom isomorphism, global fundamental class or a geometric sextic theorem.",
+  "module_count": 1,
+  "declaration_count": 6,
+  "modules": {
+    "HodgeCubeLocalConcentration.lean": {
+      "source": "labs/wst-hodge-lab/lean/HodgeCubeLocalConcentration.lean",
+      "source_commit": "948fb4a2612bd86d3b600c429959119128ba5318",
+      "git_blob_sha1": "0187b950f31462d713690cda3b600390d26d9b15",
+      "source_sha256": "18698b401fb1d9311a1e9739459bc009b3641dfc7e541d3672394528b30e97ae",
+      "olean_sha256": "b2c260d250d6137019552992eef739bb0c6fa1df4186d21ac29d40d586307874",
+      "log_sha256": "c0001d399c9992f6085b5c836e39eb1cf21a2849ea2fe36f668265a2ca6c74a0",
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lean_version": "4.35.0",
+      "mathlib_git_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "runner_host": "vm1",
+      "compile_returncode": 0,
+      "compile_elapsed_seconds": 5.4747583866119385,
+      "artifact_hashes_independently_rechecked": true,
+      "dependency_artifacts": {
+        "HodgeCubeLocalSphereReduction.lean": {
+          "source_sha256": "cccca9a1fc98b8c94bda10a52423314fe1184d99e992389ac4d7b7c66f7c3a73",
+          "olean_sha256": "89ad064b4ed3e4f42acc537e2deeaa0539ed6aa27ab0b33ad7b82a997296dbda"
+        },
+        "HodgeCubeBoundaryAugmented.lean": {
+          "source_sha256": "7207d377e00a4dc02e5d79746c31d562ff93d202ba77328f8c7643871ce9f36f",
+          "olean_sha256": "ddd3e0c4f69082c8b11c2e950a8377ab9e14b4ca5556efbb7f7befe3aacb1da3"
+        },
+        "HodgeAugmentedRelativePair.lean": {
+          "source_sha256": "86c0f92fa9fcce0c585ec7c4d92874bd038119424772c224511defd4056fb2ee",
+          "olean_sha256": "5ee868fb714e0b37d00de12d78f7992cb0a395150c98726464894e730dac7838"
+        },
+        "HodgeCubePunctureRelative.lean": {
+          "source_sha256": "6045a880572e21d51b0c2ead35a55aad86f73c9655ce9e806ca9339ad1466b91",
+          "olean_sha256": "779f4e8fcc1c3541c0a9763c9e689888b83560f82db37ad71640e6b31483f347"
+        },
+        "HodgeCubeAugmentedAcyclicity.lean": {
+          "source_sha256": "fff21d6482e18a69760eb0f7307b9db610f01946953b757599f6c59eab845fdb",
+          "olean_sha256": "587ff4142ed679062cb2250ba0f9eaed7aa8a2f36d242967b4b4e667c019906d"
+        },
+        "HodgeCubeAmbientContraction.lean": {
+          "source_sha256": "c10f371702662b3f922c8cdd6b40362d6c72aa7c84ccfcffb8719a6fb77d9c99",
+          "olean_sha256": "b1714a57d02163dd903da8179be607450ff7ac297cf87902cf452d8a905c0515"
+        },
+        "HodgeCubePuncturePairSupport.lean": {
+          "source_sha256": "8a69ba9e8a47c5d6f070d201f2eab76eb89aa2d1070b83a2c75a97f8a30ade22",
+          "olean_sha256": "cfcfdb2be1ef76378d8f5d172b55b6f96447e2be6cc7d248afa8ade1d714bf1d"
+        },
+        "HodgeGeneralPrismRelative.lean": {
+          "source_sha256": "128723ee1e735c4e68697c986fa5a71fcf4d5b18344f2ddc7cf40698e3bfb0b7",
+          "olean_sha256": "6a8835325f834f1f7f9647e150e385d9432b0bf1337d8720c4fbab15aae515ca"
+        },
+        "HodgeNestedRelativeComparison.lean": {
+          "source_sha256": "9767980f68968d185d1553a8a17d0753050d10d79807557a3492531441b02171",
+          "olean_sha256": "2379d4d4c1bd596b5bd607610d15477f671b5e699f6cdff97eca3e81c4e28521"
+        },
+        "HodgeSmallRelativeIntegralCochains.lean": {
+          "source_sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da",
+          "olean_sha256": "e3ffaba770bdbff90cdfe75502e8371c2bc65c463d6921985aed768b3f771f49"
+        },
+        "HodgeOpenFamilySection.lean": {
+          "source_sha256": "e5bbd251872a1c7ed2bdc637948911d92ac42b481b715d7d2ac63a9f730c6086",
+          "olean_sha256": "1d7dfe2a69a0de2b187c00153c9f73938b9f4e29cfa960375d73384806436af3"
+        },
+        "HodgeOpenFamilyKernel.lean": {
+          "source_sha256": "c5bf3b2b1bf9291f9e273dc9c9c8f595e745aebf1b023738f8a12f19e1dcacc1",
+          "olean_sha256": "6374bf7ba1d04394ddfd401b7e8ece31b97cef7ac2e9eba8f7a851d6296a0b87"
+        },
+        "HodgeOpenFamilySubdivision.lean": {
+          "source_sha256": "74394bf03b84781e27c77752e11a78d82bb577bd3a1722a6b5de8fc992559eb6",
+          "olean_sha256": "b094b80da4d04a9233a81ec252477bf41f3446ac75c11bc953b7e193a82f39fd"
+        },
+        "HodgeOpenFamilyQuotient.lean": {
+          "source_sha256": "7adb4597f302c81700fdbb2a79a9df9fc7dcbb335ef699d2b5b2e7e6ecd4ccc3",
+          "olean_sha256": "e134db0185f60ed3d059f560b77afb33760db90604f4fc3bacb16d4a22ba3d2d"
+        },
+        "HodgeContractibleKernelComparison.lean": {
+          "source_sha256": "26d0a263f64fe19fbcae6ec7664511ed7c8e681b2a0437c064fe974b9ac6c48d",
+          "olean_sha256": "e4d41f422a060eb01f31145074c70a7108ab4ad7c1c92a97b5c9cfa639ddac7e"
+        },
+        "HodgeGeneralPrismSupport.lean": {
+          "source_sha256": "425c829f547f0704c6115ed60b9a21e096aba38e5803058a916faa6f0d0c5af7",
+          "olean_sha256": "6b3ec37f5a348888a9147761660a8986f98973a3254141915eb31b9d422758c2"
+        },
+        "HodgeSphereLowerVanishing.lean": {
+          "source_sha256": "d915ec6b609aa82542a83572ece95c4151be348d80b8ec16e46b164b1f266e1a",
+          "olean_sha256": "e860a8ce310382c3815869a33f62b84bbd7ef536f9840b188181b191242461a3"
+        }
+      },
+      "axiom_audit": {
+        "WST.Hodge.CubeLocalConcentration.cubeLocal_bottom_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalConcentration.cubeLocal_off_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalConcentration.cubeBoundarySphereEquivAny": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalConcentration.cubeLocalSphereEquivAny": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalConcentration.cubeLocal_positive_off_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WST.Hodge.CubeLocalConcentration.cubeLocal_upper_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "axiom_free_count": 0,
+      "standard_only_count": 6,
+      "unexpected_count": 0
+    }
+  }
+}
