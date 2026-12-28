@@ -11,3 +11,4 @@
 !infra/Containerfile.deps
 !infra/Containerfile.from-deps
 !infra/prepare_deps.sh
+!infra/Containerfile.smoke
