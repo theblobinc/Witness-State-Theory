@@ -1,0 +1,501 @@
+{
+  "rows": [
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 13,
+          "filter_survivors": 1,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 2380,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 169,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            3,
+            1
+          ],
+          "projective_pairs": 4855540,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 13,
+      "primes": [
+        2,
+        3
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 11,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 1464,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 121,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            0,
+            1
+          ],
+          "projective_pairs": 1786324,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 11,
+      "primes": [
+        2,
+        5
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 17,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 5220,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 289,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            1,
+            1
+          ],
+          "projective_pairs": 24221380,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 17,
+      "primes": [
+        2,
+        7
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 17,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 5220,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 289,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            1,
+            1
+          ],
+          "projective_pairs": 24221380,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 17,
+      "primes": [
+        2,
+        11
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 11,
+          "filter_survivors": 2,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 1464,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 121,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            0,
+            1
+          ],
+          "projective_pairs": 1786324,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 11,
+      "primes": [
+        2,
+        19
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 11,
+          "filter_survivors": 2,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 1464,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 121,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            0,
+            1
+          ],
+          "projective_pairs": 1786324,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 11,
+      "primes": [
+        3,
+        7
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 11,
+          "filter_survivors": 3,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 1464,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 121,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            0,
+            1
+          ],
+          "projective_pairs": 1786324,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 11,
+      "primes": [
+        3,
+        19
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 11,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 1464,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 121,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            0,
+            1
+          ],
+          "projective_pairs": 1786324,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 11,
+      "primes": [
+        5,
+        7
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checks": [
+        {
+          "extension_degree": 1,
+          "field_order": 11,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            0,
+            1
+          ],
+          "projective_pairs": 1464,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        },
+        {
+          "extension_degree": 2,
+          "field_order": 121,
+          "filter_survivors": 0,
+          "identically_zero": 0,
+          "modulus_low_to_high": [
+            1,
+            0,
+            1
+          ],
+          "projective_pairs": 1786324,
+          "square_or_zero_survivors": 0,
+          "vectors": []
+        }
+      ],
+      "excluded": true,
+      "good_prime": 11,
+      "primes": [
+        5,
+        11
+      ],
+      "smooth_charts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "schema": "wst-kalmar-quadratic-degree-one-graph-sieve/v1",
+  "scope": "Exclude degree-one splitting graphs over number fields of degree <= 2.\n\nProjective reduction of coefficient pairs includes degenerate maps. If a\ncleared binary octic is a square up to scalar over the algebraic closure\nin characteristic zero, its reduction is zero or square up to scalar:\nthe projective square locus is closed (image of projective binary quartics)\nand the pullback form coefficients are integral homogeneous polynomials.\nA degree <=2 number field has residue degree <=2 at every prime above p.\nNo statement about all number fields or higher-degree maps is made.\n\nRun from lab root with the existing source directory on the Python path.\n"
+}
