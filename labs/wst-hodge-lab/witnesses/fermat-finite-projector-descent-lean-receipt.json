@@ -1,0 +1,15 @@
+{
+  "schema": "wst-lean-check-receipt/v1",
+  "source": "FermatFiniteProjectorDescent.lean",
+  "source_sha256": "cf85cd0440b87df0b6aff5599b0419f8676f7f2d8e33d950b24af4ec9a9cca5b",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "host": "tbi-production-4",
+  "mcp_execution_id": "e87344c426cf4784bb1462e3da4231d3",
+  "verification_mode": "Exact source passed to lake env lean --stdin via gzip/base64; no server file writes. Wrapper exit code 0, asserts Lean exit 0, empty stderr, 10 axiom reports, every axiom in allowed standard set and no warning or sorryAx.",
+  "observed_wrapper_exit_code": 0,
+  "axiom_reports_checked": 10,
+  "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "warnings": false,
+  "sorryAx": false,
+  "scope": "Finite rational linear-algebra projector with compatible cycle/class maps, trace descent and nonzero invariant observation. Does not establish geometric correspondence, support lift, trace scalar or target invariant observer for Fermat eigenspaces."
+}

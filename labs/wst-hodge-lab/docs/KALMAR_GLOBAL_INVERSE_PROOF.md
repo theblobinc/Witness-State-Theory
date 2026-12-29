@@ -1,9 +1,9 @@
 # Global twisted Kalmár inverse at z = −1
 
 **Status:** mathematical proof for every positive integer; integer regression
-independently checked to 50,000. The uploaded Lean recurrence and uniqueness
-lemma compile; the bridge from the recurrence to the product is not yet
-kernel-certified. This arithmetic theorem does not furnish a Hodge cycle.
+independently checked to 50,000. The Lean recurrence, uniqueness lemma, Dirichlet inverse, and global
+prime-factor product theorem are now kernel-certified. See
+KALMAR_GLOBAL_INVERSE_LEAN_STATUS.md for the exact build receipt. This arithmetic theorem does not furnish a Hodge cycle.
 
 Let `1_d(n)` be the Dirichlet-convolution identity (one at n=1 and zero
 otherwise), let `u(n)=1`, `I(n)=n`, and let μ be the Möbius function.
