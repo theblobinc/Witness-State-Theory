@@ -153,7 +153,7 @@ theorem primitive_detector_of_pool_membership {n l : ℕ} {X : Set (HSpace n)}
   have hker : primitiveChargeSpace X C ≤ LinearMap.ker B := by
     apply Submodule.span_le.mpr
     intro x hx
-    rw [LinearMap.mem_ker]
+    apply LinearMap.mem_ker.mpr
     rcases hx with (hx | hx) | hx
     · obtain ⟨Y, hYX, hsmall, hy, hc⟩ := hx
       by_contra hne'

@@ -1,0 +1,12 @@
+# Run 2026-12-29 12:58 AM America/Whitehorse — Step 882 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync SUCCEEDED at run start (healthy; no lab handoff acted on).
+- Receipt globs (20-hex prefixes, original ids only, NOTHING resubmitted for prior steps): count 7,111 at final glob this run (step 882 receipts present and terminal).
+- STEP 882 RESOLVED CROSS-NODE (PROJ-LIE-OBJAD extension 41): under its ORIGINAL ids persisted before dispatch (prod3 8101c7ca126b0ee0992fd27771799513 + vm1 d502c2addac6aaff2723650175448ca7), both receipts 'passed' exit 0 — prod3 on tbi-production-3, vm1 on vm1.theblobinc.com — BOTH log sha 831c9a26315fa156c9eda19c792897786547be5a51725067297d22dadb0d343e. Fibres [1, 8796093022209]; costs A=44, B=1, C=1, D=44 — the predicted 44-bit threshold crossing (fibre 4398046511105 -> 8796093022209) confirmed. Method: counting analytic (cnt=RANGE+1) with FULL generic 27-triple engine re-checks at 2,054 checkpoint a-values spanning the range (endpoints, a=2, 0, ±2, ±4); closed forms proved in steps 862–881 carry the enumeration. Local pre-dispatch sanity run of the same code also passed (OBJAD882 OK, 2054 rechecks).
+- STEP 868 STILL 'submitted' on both nodes (prod3 8ab3eb6844f850eb3d5cc78f1a15ace8 + vm1 6bbc56a271fdd15fe174e2e81e9540a6), no exit_code/log sha — Unresolved, NEVER resubmit.
+- STEP 869 STILL 'submitted' on both nodes (prod3 4769d6ac2faf39a3ea48363d64adf603 + vm1 f1c6d3a8aa534ac8be618b897fa0b578), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Still missing under original ids (unchanged, per prior ledgers): steps 862/863 OBJAD both nodes, 858/859/860/861-prod3 OBJAD, 854 vm1, 852 both, objad849 prod3, r3(82) vm1. Step 861 vm1 FAILED exit 137 (superseded). Step 672 ids + r3(150) stub still 'submitted' — steps 673+ QUEUED behind 672.
+- Classification: step 882 computationally verified cross-node (receipt-backed, this run); steps 868/869 unresolved (submitted).
+- Disk: host_command du this run: /datastore2/xavi-wg/math = 86,294 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,290 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 41 confirms the ceil(log2 fibre) cost law at the 44-bit threshold with the analytic-count + generic-checkpoint method; no core hypothesis discharged.

@@ -1,0 +1,12 @@
+# Run 2026-12-29 5:28 AM America/Whitehorse — Step 931 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,401 at step 931 final check (exact 20-char prefixes, original ids only; up 4 from 7,397 at step 930).
+- STEP 931 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 90): ids persisted before dispatch in step931_objad_fleet_ids.json (prod3 a156fd578f6a8306d879269a34b098e7 + vm1 616496c63ef7d70f02d4effeea0b15d4); both dispatch host_commands returned observed exit 0; receipts at exact 20-char prefixes: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha f6b4e9d24dc45ec31be2eb9ae553acccaf7e131d3fa5611757cc1f7422c5efb5. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD931 OK, 4102 generic rechecks): fibres [1, 4951760157141521099596496897], costs A=93, B=1, C=1, D=93, RANGE=4951760157141521099596496896=2^92, checkpoint stride 2^80.
+- STEP 930 re-checked in the same glob: BOTH legs still 'submitted' (prod3 1f056a63f5e5344e184e931fabc97965 / vm1 6a832f69d6c91a36876e062c2e2af6fa), no node, no exit_code, no log sha — Unresolved, NEVER resubmit under a fresh id.
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 931 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0); step 930 unresolved (submitted); step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 86,339 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,335 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 90 passed cross-node at the 93-bit threshold; no core hypothesis discharged this run.

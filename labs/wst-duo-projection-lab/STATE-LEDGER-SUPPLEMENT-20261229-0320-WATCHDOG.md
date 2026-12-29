@@ -1,0 +1,13 @@
+# Run 2026-12-29 3:20 AM America/Whitehorse — Step 905 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt globs (20-hex prefixes, original ids only): count 7,299 at direct glob this run.
+- STEP 905 DISPATCHED (PROJ-LIE-OBJAD extension 64): NEW ids persisted before dispatch in step905_objad_fleet_ids.json (prod3 b930f08d27d2d45788dde9da0ba7919d + vm1 70288cc43a43a2b62bba93a3c95326ba); both dispatch host_commands returned exit 0. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD905 OK, 4102 generic rechecks): fibres [1, 73786976294838206465], costs A=67, B=1, C=1, D=67, RANGE=73786976294838206464=2^66, checkpoint stride 2^54. Receipts for both 905 legs were MISSING at the direct glob in this run — step 905 is Unresolved pending receipts, NEVER resubmit under a fresh id; next run collects by these original prefixes first.
+- STEP 904 confirmed passed cross-node this run under its original ids (prod3 09b69062a398e6e1c061 on tbi-production-3 + vm1 68928356575c7b3616d8 on vm1.theblobinc.com, both exit 0, log sha 73ad19833453f0580f3f263fafe1519b388a1ecd72743229367dbb49ef5f109c) — as recorded last run.
+- STEP 902 prod3 leg STILL MISSING under original id cbd7462c74144708c670b307fd099a0f (vm1 leg passed earlier) — Unresolved, NEVER resubmit.
+- STEP 886 prod3 leg STILL MISSING under original id 3d8d93242d3e72d128e70f7eacc94173 (vm1 leg passed earlier) — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 905 computationally verified locally (pre-dispatch sanity, stated bounds) but fleet-cross-node status unresolved pending receipts; steps 902/886 prod3 legs unresolved; steps 868/869 unresolved (submitted).
+- Disk: host_command du this run: /datastore2/xavi-wg/math = 86,312 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,308 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 64 dispatched for the 67-bit threshold; no core hypothesis discharged this run.

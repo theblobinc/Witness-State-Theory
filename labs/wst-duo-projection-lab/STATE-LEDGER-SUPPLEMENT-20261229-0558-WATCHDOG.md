@@ -1,0 +1,14 @@
+# Run 2026-12-29 5:58 AM America/Whitehorse — Step 935 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,421 at step 935 probe (host_command probe2; up 4 from 7,417 at step 934 — 2 are step 935's legs, 2 from peer activity).
+- STEP 935 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 94): ids persisted before dispatch in step935_objad_fleet_ids.json (prod3 2eaa6c903a73add2e281ec7258b25af1 + vm1 df2eb24207bf9d175a43c751ebd4ad63); both dispatch host_commands returned wrapper exit 0; receipts: prod3 tbi-production-3 passed exit 0, vm1 vm1.theblobinc.com passed exit 0, shared log sha 9abc5a03d081b00847ad71615a9a44cb1bbc2bf7cbb035f02ce74e1bc7bf4aa8. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD935 OK, 4102 generic rechecks): fibres [1, 79228162514264337593543950337], costs A=97, B=1, C=1, D=97, RANGE=79228162514264337593543950336=2^96, checkpoint stride 2^84.
+- Note: the collect935final file-write read-back returned None for step935_final.txt this run (disk file read back fine); receipts were instead verified directly by two host_command probes of the receipt JSONs (probe1/probe2 raw records saved locally) — verification by effect, not by the failed read path.
+- STEP 930 legs STILL 'submitted' on both nodes (1f056a63f5e5344e184e / 6a832f69d6c91a36876e), no exit_code/log sha — Unresolved, NEVER resubmit. Same signature as steps 868/869.
+- CE r3 ladder unchanged: PROJ-CE-R3-81 Realized (cross-node verified); r3(82) prod3-only passed, vm1 ABSENT; r3(83)/(84) prod3 passed, vm1 'submitted' — all Unresolved. PROJ-CE-R3-85P prerequisites NOT met — stays Unresolved; no dispatch.
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 935 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0, identical log sha); step 930, steps 868/869, step 902-prod3, r3(82/83/84) vm1 legs unresolved.
+- Disk: /datastore2/xavi-wg/math = 86,344 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,340 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed (deploy-split still owed; not this run's headline). No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD ladder) — extension 94 passed cross-node at the 97-bit cost threshold; no core hypothesis discharged this run.

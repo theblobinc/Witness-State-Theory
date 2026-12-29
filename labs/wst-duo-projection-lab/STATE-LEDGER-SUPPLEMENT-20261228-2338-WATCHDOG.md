@@ -1,0 +1,12 @@
+# Run 2026-12-28 11:38 PM America/Whitehorse — Step 867 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync SUCCEEDED at run start (collect867.py SYNC segment; no lab handoff in visible preview).
+- Receipt globs (original ids only, NOTHING resubmitted): count 7,039 at first glob, 7,043 at final glob (+4).
+- STEP 865 STILL MISSING under ORIGINAL ids (prod3 6f4563c3c974fb964f59139c5929cf2a + vm1 c30bbbad4a0a04802f2c0963b95eb4a5) at BOTH globs — Unresolved, NEVER resubmit. Steps 862/863 OBJAD both nodes, 858/859/860/861-prod3 OBJAD, 854 vm1, 852 both, objad849 prod3, r3(82) vm1 also still missing under original ids. Step 861 vm1 remains FAILED exit 137 log sha e3b0c44298fc1c14 (dict engine OOM, superseded by streaming rewrite). Step 672 ids + r3(150) stub still 'submitted' — steps 673+ QUEUED behind 672.
+- Step 867 PROJ-LIE-OBJAD extension 26: 268,435,457 a-tables ([H,E]=aE, a even in [-268435456,268435456]) + abelian. Fibres [1, 268435457]; J(H,E,F)=(2-a)H exactly; only a=2 satisfies Jacobi. Costs A=29, B=1, C=1, D=29 — the predicted A/D threshold crossing (fibre 134217729->268435457: A/D 28->29 bits, B/C saturated at 1 bit).
+- Step 867 fleet dispatched in parallel, ids persisted in step867_objad_fleet_ids.json BEFORE dispatch: prod3 ccb7f82c53f523b0ba22769ce04462ea + vm1 e8eab03444283327a1ab512cf388c5fe. Both wrappers observed exit 0 (prod3 ~69s, vm1 ~127s).
+- STEP 867 CROSS-NODE VERIFIED at final glob: prod3 passed on tbi-production-3 exit 0, vm1 passed on vm1.theblobinc.com exit 0, BOTH log sha 7016c461055b1930b23c91e87f49dac2fb2d3bb018001d68ca531a671ebd1b11 — fibres [1, 268435457], costs A=29 B=1 C=1 D=29, exactly as predicted.
+- Classification: step 867 computationally verified cross-node (formally receipt-backed); step 865 computationally verified locally, cross-node pending fleet receipts (unresolved).
+- Disk: math 86,290 MB; WCAS corpus excluded 30,004 MB; quota 56,286 MB < 100 GB.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — step 867's receipt-verified threshold crossing confirms the ceil(log2 fibre) prediction at fibre 268435457; no core hypothesis discharged. Ladder re-justification: each extension tests the prediction at its exact threshold crossing, the falsifiable point of M(P,X,C) for objectives A/D vs the saturated B/C objectives.

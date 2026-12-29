@@ -1,0 +1,13 @@
+# Run 2026-12-29 2:23 AM America/Whitehorse — Step 898 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start (prior runs' pattern); no lab-specific peer handoff acted on.
+- Receipt globs (20-hex prefixes, original ids only, NOTHING resubmitted for prior steps): count 7,243 at final glob.
+- STEP 898 RESOLVED CROSS-NODE (PROJ-LIE-OBJAD extension 57): dispatched under NEW ids persisted before dispatch (prod3 d4f098a9e27609893d7a70b984f64c0c + vm1 0e8642ef3ed57b51782bc37178f3f556), both receipts 'passed' exit 0 — prod3 on tbi-production-3, vm1 on vm1.theblobinc.com — BOTH log sha 9115b9dce0b05a4b8a32f10c6970413801f91b5550f9383afd53cb8d0b270a5c. Fibres [1, 576460752303423489]; costs A=60, B=1, C=1, D=60 — the predicted 60-bit threshold crossing confirmed cross-node. Method: counting analytic (cnt=RANGE+1, RANGE=576460752303423488=2^59) with FULL generic 27-triple engine re-checks at 4,102 checkpoint a-values spanning the range (stride 140737488355328=2^47; endpoints, a=2, 0, ±2, ±4 included); closed forms proved in steps 862–897 carry the enumeration. The exact-integer bits() fix from step 888 ((n-1).bit_length()) is carried forward. Local pre-dispatch sanity run of the same code also passed (OBJAD898 OK, 4102 rechecks).
+- STEP 897 re-verified at this run's glob under its original ids (both passed, log sha 6bb83e14884d6c8aa3d231d1fa8db1e112c82a3e9e248aefa96483aa3dcab1a3).
+- STEP 886 prod3 leg STILL MISSING at this run's globs under original id 3d8d93242d3e72d128e70f7eacc94173 (vm1 leg passed earlier) — prod3 leg Unresolved, probe "receipt glob", NEVER resubmit.
+- STEP 868 STILL 'submitted' on both nodes (prod3 8ab3eb6844f850eb3d5cc78f1a15ace8 + vm1 6bbc56a271fdd15fe174e2e81e9540a6), no exit_code/log sha — Unresolved, NEVER resubmit.
+- STEP 869 STILL 'submitted' on both nodes (prod3 4769d6ac2faf39a3ea48363d64adf603 + vm1 f1c6d3a8aa534ac8be618b897fa0b578), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 898 computationally verified cross-node (receipt-backed, this run); step 886 prod3 leg unresolved (receipt missing); steps 868/869 unresolved (submitted).
+- Disk: host_command du this run: /datastore2/xavi-wg/math = 88,545 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 58,541 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 57 confirms the ceil(log2 fibre) cost law at the 60-bit threshold cross-node with the exact-integer bits function; no core hypothesis discharged.

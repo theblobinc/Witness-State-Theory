@@ -1,0 +1,15 @@
+# Run 2026-12-29 3:33 AM America/Whitehorse — Step 910 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt globs (20-hex prefixes, original ids only): count 7,319 at step 910 final glob (results/step910_final.txt on prod4).
+- STEP 910 DISPATCHED (PROJ-LIE-OBJAD extension 69): NEW ids persisted before dispatch in step910_objad_fleet_ids.json (prod3 8e66caa8b8c5d87bca3ffca394a3cb03 + vm1 d73c895aac546e7aefac83444086c34d); both dispatch host_commands returned exit 0. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD910 OK, 4102 generic rechecks): fibres [1, 2361183241434822606849], costs A=72, B=1, C=1, D=72, RANGE=2361183241434822606848=2^71, checkpoint stride 2^59. Final targeted glob (three checks this run): BOTH 910 legs MISSING under their original ids — step 910 is Unresolved pending receipts, NEVER resubmit under a fresh id; next run collects by these original prefixes first.
+- STEP 909 confirmed passed cross-node earlier/under its original ids (prod3 eefdf88a785852ca586876ff308b937a + vm1 9b6126ae6b69f0a61d32922b0a437d16, both exit 0, log sha b45ea4a18caf4c060016696c1dd136ea3f2bac5a5e24a05e247c036c8bbcf394).
+- STEP 906 vm1 leg STILL MISSING under original id b26623dd784df3398a3f33255242bb02 (prod3 leg passed earlier) — Unresolved, NEVER resubmit.
+- STEP 905 STILL MISSING both legs under original ids (prod3 b930f08d27d2d45788dde9da0ba7919d + vm1 70288cc43a43a2b62bba93a3c95326ba) — Unresolved, NEVER resubmit.
+- STEP 902 prod3 leg STILL MISSING under original id cbd7462c74144708c670b307fd099a0f (vm1 leg passed earlier) — Unresolved, NEVER resubmit.
+- STEP 886 prod3 leg STILL MISSING under original id 3d8d93242d3e72d128e70f7eacc94173 (vm1 leg passed earlier) — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 910 computationally verified locally within stated bounds (pre-dispatch sanity, identical fleet code); fleet-cross-node status unresolved (receipts missing at final glob); steps 905/906-vm1/902-prod3/886-prod3 legs unresolved; steps 868/869 unresolved (submitted).
+- Disk: host_command du this run: /datastore2/xavi-wg/math = 86,315 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,311 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 69 dispatched for the 72-bit threshold and locally verified; no core hypothesis discharged this run.

@@ -1,0 +1,12 @@
+# Run 2026-12-29 5:10 AM America/Whitehorse — Step 927 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,387 at step 927 check (exact 20-char prefixes, original ids only; up 4 from 7,383 at step 926 — includes re-count legs).
+- STEP 927 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 86): ids persisted before dispatch in step927_objad_fleet_ids.json (prod3 bccb59f38182859c4f823ad6c3c7bd44 + vm1 d2446166c83e4c9dd9c5f1e585ed7c81); both dispatch host_commands returned exit 0; receipts at exact 20-char prefixes: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha 4ed11f60236154040d44518dece31bb3f7c0d19bfe4075f92236b64216e0f002. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD927 OK, 4102 generic rechecks): fibres [1, 309485009821345068724781057], costs A=89, B=1, C=1, D=89, RANGE=309485009821345068724781056=2^88, checkpoint stride 2^76.
+- STEP 926 re-verified in the same glob: both legs passed (prod3 4617db388bd720280a1a / vm1 7fa95c231be56ae777b6, shared log sha 2e824a3f1d0f6ec188720b40b10efe78f1877056d539db01e581096d6318b588).
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 927 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0); step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 86,337 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,333 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 86 passed cross-node at the 89-bit threshold; no core hypothesis discharged this run.

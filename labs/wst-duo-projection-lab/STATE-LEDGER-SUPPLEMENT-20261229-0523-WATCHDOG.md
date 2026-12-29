@@ -1,0 +1,13 @@
+# Run 2026-12-29 5:23 AM America/Whitehorse — Step 930 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,397 at step 930 check (exact 20-char prefixes, original ids only; up 2 from 7,395 at step 929).
+- STEP 930 DISPATCHED, UNRESOLVED-SUBMITTED (PROJ-LIE-OBJAD extension 89): ids persisted before dispatch in step930_objad_fleet_ids.json (prod3 1f056a63f5e5344e184e931fabc97965 + vm1 6a832f69d6c91a36876e062c2e2af6fa); both dispatch host_commands returned observed exit 2 at the wrapper; fleet receipts at exact 20-char prefixes show BOTH legs status 'submitted' with no node, no exit_code, no log sha — same signature as steps 868/869. NEVER resubmit under a fresh id.
+- Local pre-dispatch sanity run of the identical fleet code passed (OBJAD930 OK, 4102 generic rechecks): fibres [1, 2475880078570760549798248449], costs A=92, B=1, C=1, D=92, RANGE=2475880078570760549798248448=2^91, checkpoint stride 2^79. This is a local sanity result only — NOT cross-node verified.
+- STEP 929 re-verified in the same glob: both legs passed (prod3 9ba300aaa1b40f9046e6 / vm1 f10b6dfc9a3b3a3e2cf3, shared log sha 1871df1ff42eceae96e9d2c3372130b292be1c93d78cdacac066d0d08cfc4ad1).
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 930 unresolved (submitted, both legs); local sanity computationally verified within stated bounds only; step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 86,339 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,335 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 89 dispatched and locally sanity-verified at the 92-bit threshold, but cross-node verification is pending on submitted receipts; no core hypothesis discharged this run.

@@ -1,0 +1,12 @@
+# Run 2026-12-28 11:43 PM America/Whitehorse — Step 868 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync SUCCEEDED at run start (collect868.py SYNC segment; no lab handoff in visible preview).
+- Receipt globs (original ids only, NOTHING resubmitted): count 7,043 at first glob, 7,045 at final glob (+2 = the two step 868 submissions).
+- STEP 865 STILL MISSING under ORIGINAL ids (prod3 6f4563c3c974fb964f59139c5929cf2a + vm1 c30bbbad4a0a04802f2c0963b95eb4a5) — Unresolved, NEVER resubmit. Steps 862/863 OBJAD both nodes, 858/859/860/861-prod3 OBJAD, 854 vm1, 852 both, objad849 prod3, r3(82) vm1 also still missing under original ids. Step 861 vm1 remains FAILED exit 137 log sha e3b0c44298fc1c14 (dict engine OOM, superseded by streaming rewrite). Step 672 ids + r3(150) stub still 'submitted' — steps 673+ QUEUED behind 672.
+- Step 868 PROJ-LIE-OBJAD extension 27: 536,870,913 a-tables ([H,E]=aE, a even in [-268435456,268435456]) + abelian. Fibres [1, 536870913]; J(H,E,F)=(2-a)H exactly; only a=2 satisfies Jacobi. Predicted costs A=30, B=1, C=1, D=30 — the next A/D threshold crossing (fibre 268435457->536870913: A/D 29->30 bits, B/C saturated at 1 bit).
+- Step 868 fleet dispatched in parallel, ids persisted in step868_objad_fleet_ids.json BEFORE dispatch: prod3 8ab3eb6844f850eb3d5cc78f1a15ace8 + vm1 6bbc56a271fdd15fe174e2e81e9540a6. Both host_command wrappers returned observed_exit_code 2 after ~148s (truncated envelopes; no terminal dispatcher detail recoverable from them) — outcome judged by receipts, not wrappers.
+- STEP 868 STATUS at final glob: BOTH receipts present with status 'submitted' (prod3 + vm1), no exit_code / log sha yet — jobs still running on the cluster at glob time. Step 868 is therefore UNRESOLVED this run under its original ids; NEVER resubmit. Next run collects these receipts first.
+- Classification: step 868 unresolved (submitted, running); step 867 computationally verified cross-node (receipt-backed, prior run).
+- Disk: math 86,290 MB; WCAS corpus excluded 30,004 MB; quota 56,286 MB < 100 GB (unchanged this run).
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — step 868 tests the ceil(log2 fibre) prediction at its exact 30-bit threshold crossing (fibre 536870913), the falsifiable point for objectives A/D vs the saturated B/C objectives; verification pending its fleet receipts.

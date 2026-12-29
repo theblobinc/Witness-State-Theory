@@ -1,0 +1,11 @@
+# Run 2026-12-29 4:28 AM America/Whitehorse — Step 921 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,363 at step 921 check (exact 20-char prefixes, original ids only; up 4 from 7,359 at step 920).
+- STEP 921 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 80): ids persisted before dispatch in step921_objad_fleet_ids.json (prod3 f6853722b96c778fde3f9e0024c14f51 + vm1 fea86455d529955b1d3e9292b90a481e); both dispatch host_commands returned exit 0; receipts at exact 20-char prefixes: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha 8c4e2cc0738e67f3713bab02249b91c4e44293332a27e38585d23bee5a5dbce5. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD921 OK, 4102 generic rechecks): fibres [1, 4835703278458516698824705], costs A=83, B=1, C=1, D=83, RANGE=4835703278458516698824704=2^82, checkpoint stride 2^70.
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 921 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0); step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 88,577 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 58,573 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 80 passed cross-node at the 83-bit threshold; no core hypothesis discharged this run.

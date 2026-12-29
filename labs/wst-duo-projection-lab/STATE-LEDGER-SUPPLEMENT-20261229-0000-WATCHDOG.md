@@ -1,0 +1,12 @@
+# Run 2026-12-29 12:00 AM America/Whitehorse — Step 871 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync SUCCEEDED at run start (step871_sync_raw.json; no lab handoff acted on).
+- Receipt globs (20-hex prefixes, original ids only, NOTHING resubmitted): count 7,051 at first glob, 7,055 at final glob (+4 = step 871's two submissions + their updates; step 871 receipts present and terminal).
+- STEP 871 RESOLVED CROSS-NODE (PROJ-LIE-OBJAD extension 30): under its ORIGINAL ids persisted before dispatch (prod3 585a6733002749269877faf86095f7db + vm1 04a0a54cf60f718bae585809e21e4043), both receipts 'passed' exit 0 — prod3 on tbi-production-3, vm1 on vm1.theblobinc.com — BOTH log sha 484eb45fb0d8119eef744d9cc86cfe7d6ddda3857916c8631c09bad63c4ac970. Fibres [1, 4294967297]; costs A=33, B=1, C=1, D=33 — the predicted 33-bit threshold crossing (fibre 2147483649 -> 4294967297) confirmed. Method: counting analytic (cnt=RANGE+1) with FULL generic 27-triple engine re-checks at 2,054 checkpoint a-values spanning the range (endpoints, a=2, 0, ±2, ±4); closed forms proved in steps 862–870 carry the enumeration.
+- STEP 868 STILL 'submitted' on both nodes (prod3 8ab3eb6844f850eb3d5cc78f1a15ace8 + vm1 6bbc56a271fdd15fe174e2e81e9540a6), no exit_code/log sha — Unresolved, NEVER resubmit.
+- STEP 869 STILL 'submitted' on both nodes (prod3 4769d6ac2faf39a3ea48363d64adf603 + vm1 f1c6d3a8aa534ac8be618b897fa0b578), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Still missing under original ids (unchanged): steps 862/863 OBJAD both nodes, 858/859/860/861-prod3 OBJAD, 854 vm1, 852 both, objad849 prod3, r3(82) vm1. Step 861 vm1 FAILED exit 137 (superseded). Step 672 ids + r3(150) stub still 'submitted' — steps 673+ QUEUED behind 672.
+- Classification: step 871 computationally verified cross-node (receipt-backed, this run); steps 868/869 unresolved (submitted).
+- Disk: devrpc read of step871_disk.txt returned no content this run; last verified figure (2026-12-28 run) math 86,290 MB total, WCAS corpus 30,004 MB excluded, quota 56,286 MB < 100 GB — flagged as not re-verified this run.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 30 confirms the ceil(log2 fibre) cost law at the 33-bit threshold with the analytic-count + generic-checkpoint method; no core hypothesis discharged.

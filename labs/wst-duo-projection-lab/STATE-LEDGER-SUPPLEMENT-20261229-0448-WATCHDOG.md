@@ -1,0 +1,12 @@
+# Run 2026-12-29 4:48 AM America/Whitehorse — Step 924 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,375 at step 924 check (exact 20-char prefixes, original ids only; up 4 from 7,371 at step 923).
+- STEP 924 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 83): ids persisted before dispatch in step924_objad_fleet_ids.json (prod3 0f4872a210f72d3dd94f0a3f8fd19d7c + vm1 ba8b13229f9d16a7222c0a45ecd2b833); both dispatch host_commands returned exit 0; receipts at exact 20-char prefixes: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha 58420d52d920f8071ccc4a9f85c3f5a74122fba07c76b7108b4fab4eca0ae271. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD924 OK, 4102 generic rechecks): fibres [1, 38685626227668133590597633], costs A=86, B=1, C=1, D=86, RANGE=38685626227668133590597632=2^85, checkpoint stride 2^73.
+- STEP 923 re-verified in the same glob: both legs passed (prod3 7378c0f6feb3506d2dfd / vm1 4183cbd9ae9ccb416d85, shared log sha 7d5dd8d82bf1d8bcd62cb66afc3e9149e88ae904cd5264da49a1c9387015e8f1).
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 924 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0); step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 86,334 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,330 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 83 passed cross-node at the 86-bit threshold; no core hypothesis discharged this run.

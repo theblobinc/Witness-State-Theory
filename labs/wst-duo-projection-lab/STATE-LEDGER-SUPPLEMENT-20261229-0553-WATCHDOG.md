@@ -1,0 +1,13 @@
+# Run 2026-12-29 5:53 AM America/Whitehorse — Step 934 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,417 at step 934 final collect (host_command recollect; up 4 from 7,413 at step 933).
+- STEP 934 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 93): ids persisted before dispatch in step934_objad_fleet_ids.json (prod3 0a615458f2f640e4f17f1dd136238500 + vm1 bb7090d4be4fb037d3a23a78867f82a4); both dispatch host_commands returned wrapper exit 0; receipts: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha f0205e3d7e8ca99b3d8a43b4b6262a4858fa876d8415c41db8e0ad0a9bbb0ae6. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD934 OK, 4102 generic rechecks): fibres [1, 39614081257132168796771975169], costs A=96, B=1, C=1, D=96, RANGE=39614081257132168796771975168=2^95, checkpoint stride 2^83.
+- STEP 930 legs STILL 'submitted' on both nodes (1f056a63f5e5344e184e / 6a832f69d6c91a36876e), no exit_code/log sha — Unresolved, NEVER resubmit. Same signature as steps 868/869.
+- CE r3 ladder unchanged: PROJ-CE-R3-81 Realized (cross-node verified); r3(82) prod3-only passed, vm1 ABSENT; r3(83)/(84) prod3 passed, vm1 'submitted' — all Unresolved. PROJ-CE-R3-85P prerequisites NOT met — stays Unresolved; no dispatch.
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 934 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0, identical log sha); step 930, steps 868/869, step 902-prod3, r3(82/83/84) vm1 legs unresolved.
+- Disk: /datastore2/xavi-wg/math = 86,344 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,340 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed (deploy-split still owed; not this run's headline). No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD ladder) — extension 93 passed cross-node at the 96-bit threshold; no core hypothesis discharged this run.

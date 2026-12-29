@@ -1,0 +1,16 @@
+# Run 2026-12-29 3:58 AM America/Whitehorse — Step 915 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,339 at step 915 final glob (20-hex prefixes, original ids only).
+- STEP 915 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 74): ids persisted before dispatch in step915_objad_fleet_ids.json (prod3 3782a1e75069453dd0f4d94350db38d2 + vm1 cb237478f6996e3018524c69879a6313); both dispatch host_commands returned exit 0; receipts: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha 09504fef6d40bf5fcb3d2b1779f46248042d81ea7077914a3bfe3f0b050b86d1. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD915 OK, 4102 generic rechecks): fibres [1, 75557863725914323419137], costs A=77, B=1, C=1, D=77, RANGE=75557863725914323419136=2^76, checkpoint stride 2^64.
+- RECEIPT CORRECTION (prefix defect, same family as the step-914 note): several long-standing 'MISSING' legs were artefacts of 21-char prefixes in earlier collect scripts. Re-globbed this run with exact 20-char prefixes:
+  - STEP 905 BOTH legs PASSED (prod3 b930f08d27d2d45788dde9da0ba7919d + vm1 70288cc43a43a2b62bba93a3c95326ba, both exit 0, log sha 228f0a0676627e9b8991866b2b00b3d2fdf0b5f973c359a414fe6d948999b806) — previously reported missing both legs; CORRECTED to Realized.
+  - STEP 906 vm1 leg PASSED (b26623dd784df3398a3f33255242bb02, vm1 exit 0, log sha 1cbca5349a1dde6a80a937a031668e781a24f0997622d4ce78548bdeb7729227) — previously reported missing; CORRECTED to Realized (906 now cross-node complete).
+  - STEP 886 prod3 leg PASSED (3d8d93242d3e72d128e70f7eacc94173, prod3 exit 0, log sha c64266444966e086aa1a593c09e6865eb4102466f42c924ef5ea857ac3ad7cca) — previously reported missing; CORRECTED to Realized (886 now cross-node complete).
+  - STEP 914 reconfirmed passed cross-node at 20-char prefixes (log sha 808e67dd475b9afd5128f0aba4496b0a9095499abd74b54e4e8215db42fe5b5b).
+- STEP 902 prod3 leg STILL MISSING at the correct 20-char prefix under original id cbd7462c74144708c670b307fd099a0f (vm1 leg passed earlier) — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 915 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0); steps 905/906/886 corrected to cross-node Realized from receipts; step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 86,320 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,316 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 74 passed cross-node at the 77-bit threshold; three earlier extensions corrected to Realized from receipts; no core hypothesis discharged this run.

@@ -1,0 +1,12 @@
+# Run 2026-12-29 4:13 AM America/Whitehorse — Step 918 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,351 at step 918 check (exact 20-char prefixes, original ids only).
+- STEP 918 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 77): ids persisted before dispatch in step918_objad_fleet_ids.json (prod3 e29ed031a703298d1ad8fa81182e7036 + vm1 5302f23a2eea8f69980ef25996e37511); both dispatch host_commands returned exit 0; receipts at exact 20-char prefixes: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha 5e3f99316dd99ebedbb081d33db10f7990a671acf5df6f2a24583b546ad45407. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD918 OK, 4102 generic rechecks): fibres [1, 604462909807314587353089], costs A=80, B=1, C=1, D=80, RANGE=604462909807314587353088=2^79, checkpoint stride 2^67.
+- STEP 917 reconfirmed passed cross-node in the same check (log sha 77ef63fa66109cf0448e93429ab10f97bad5b11c71f92fac7a32b7fc84d8828c).
+- STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) still MISSING at exact 20-char prefix — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 918 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0); step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 86,323 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,319 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 77 passed cross-node at the 80-bit threshold; no core hypothesis discharged this run.

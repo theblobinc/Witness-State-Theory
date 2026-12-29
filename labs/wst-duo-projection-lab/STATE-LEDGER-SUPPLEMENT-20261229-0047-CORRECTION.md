@@ -1,0 +1,1 @@
+CORRECTION to STATE-LEDGER-SUPPLEMENT-20261229-0047-WATCHDOG.md: step 869 vm1 invocation id is f1c6d3a8aa534ac8be618b897fa0b578 (full), not the truncated prefix shown in that supplement. All other content unchanged.

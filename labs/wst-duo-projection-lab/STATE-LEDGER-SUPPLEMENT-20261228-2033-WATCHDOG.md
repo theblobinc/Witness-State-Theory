@@ -1,0 +1,9 @@
+# Run 2026-12-28 8:33 PM America/Whitehorse — Step 836 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT, temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync SUCCEEDED at run start (healthy preview).
+- Receipts VERIFIED via collect836.py (rc 0) + dev_rpc read of results/step836_receipt_summary.txt: all five tracked ids still 'submitted', node None, exit None — step 672 ids 26767af673889a70ae2c, 46270ff4de091e2cd4e3, f3965d8061a914686c98, ca41ad0acf4c7463f711; r3(150) stub 21bec2cf4978d759b5b8. Receipt count 6,930 (was 6,928; +2 elsewhere on the cluster). NOT resubmitted, no fresh ids for 672. Steps 673–836 QUEUED behind 672.
+- Disk: math total 86,285 MB; WCAS corpus (quota-excluded) 30,004 MB; quota number 56,281 MB — under 100 GB cap.
+- Step 836 seeded LOCAL rc 0 both: r3(499) d1 SNF (1,1,1,498,498), d2 (1,1,500); r3(500) d1 (1,1,1,499,499), d2 (1,1,501); SNF pattern holds (d1 diag λ−1 twice, d2 λ+1). Notable: λ=499 (prime), so rank_ad never drops in the tested set; λ−1=498=2·3·83, so rank_d1 drops to 3 at p=2,3; λ+1=500=2²·5³, so rank_d2 drops to 2 at p=2,5. λ=500=2²·5³, so rank_ad drops to 2 at p=2,5 (h0=1); λ−1=499 (prime), so rank_d1 never drops; λ+1=501=3·167, so rank_d2 drops to 2 at p=3. Cross-validation (collapsed algebra mod p) passed in-code. Fleet verification owed (chain behind 672).
+- Fleet ids persisted BEFORE dispatch in step836_fleet_ids.json: 499-prod3 6b7cd8743ec6f8fb5c24fe, 499-vm1 165e5232ca0c3ca8aebc39, 500-prod3 9c9d83c386c3b8d77d7c62, 500-vm1 326cb3f7d185f322a15a8 (20-hex prefixes; full 64-hex in json, sha256 of "duo836|r3-<λ>|<node>"). dispatch836.py staged, py_compile OK. Not dispatched — prerequisite chain behind 672.
+- PROJ-DEPLOY-608 and PROJ-STATE-MERGE: Extendible per STATE-CURRENT, not executed this run. No heavy compute on prod4.
+- Verdict: EXTENDING (B.8 SNF certificates / M(P,X,C)) — no node Realized this step, no hypothesis discharged.

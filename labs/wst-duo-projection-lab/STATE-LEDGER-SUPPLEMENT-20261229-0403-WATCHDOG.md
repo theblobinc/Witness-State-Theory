@@ -1,0 +1,12 @@
+# Run 2026-12-29 4:03 AM America/Whitehorse — Step 916 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL.
+- coordination.sync healthy at run start; no lab-specific peer handoff acted on.
+- Receipt count 7,343 at step 916 final collect (file-based read-back).
+- STEP 916 PASSED CROSS-NODE (PROJ-LIE-OBJAD extension 75): ids persisted before dispatch in step916_objad_fleet_ids.json (prod3 8649d8b315edccca196b7f6b47868f68 + vm1 ee277d9dbd1845bd4d7ae6bff79285ed); both dispatch host_commands returned exit 0; receipts at exact 20-char prefixes: prod3 tbi-production-3 exit 0, vm1 vm1.theblobinc.com exit 0, shared log sha 47dcd95c00fcaedaac0b42edfc5676cfd6a0302c621b740ee79b0c6373022e78. Local pre-dispatch sanity run of the identical fleet code passed (OBJAD916 OK, 4102 generic rechecks): fibres [1, 151115727451828646838273], costs A=78, B=1, C=1, D=78, RANGE=151115727451828646838272=2^77, checkpoint stride 2^65.
+- STEP 915 reconfirmed passed cross-node in the same collect (log sha 09504fef6d40bf5fcb3d2b1779f46248042d81ea7077914a3bfe3f0b050b86d1).
+- PREFIX-LENGTH NOTE: the inherited collect prefix list carries 21–22-char prefixes for several older legs (905 both, 906 vm1, 886 prod3, 914 both); those show artefactual MISSING in collect output. The step-915 ledger's exact-20-char glob corrections stand (905/906/886/914 Realized) — not downgraded. At an exact 20-char prefix, STEP 902 prod3 leg (cbd7462c74144708c670b307fd099a0f) is genuinely MISSING — Unresolved, NEVER resubmit.
+- STEPS 868/869 STILL 'submitted' on both nodes (868: 8ab3eb6844f850eb3d5c / 6bbc56a271fdd15fe174; 869: 4769d6ac2faf39a3ea48 / f1c6d3a8aa534ac8be61), no exit_code/log sha — Unresolved, NEVER resubmit.
+- Classification: step 916 computationally verified within stated bounds AND fleet-cross-node verified (both legs passed, exit 0); step 902-prod3 leg unresolved; steps 868/869 unresolved (submitted).
+- Disk: /datastore2/xavi-wg/math = 86,320 MB total; WCAS corpus folder = 30,004 MB (quota-separate per Hugh Dec 28), so math tree excluding corpus = 56,316 MB — well under the 100 GB cap.
+- PROJ-DEPLOY-608 / PROJ-STATE-MERGE Extendible, not executed. No heavy compute on prod4.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD) — extension 75 passed cross-node at the 78-bit threshold; no core hypothesis discharged this run.

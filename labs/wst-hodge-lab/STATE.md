@@ -5023,3 +5023,1754 @@ Infrastructure: existing K3s Lean dispatcher probe `15a7c81db8da4a41b4bfd422c834
 - Disk: math 87,623,885,068 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,177,373,671 B — over 50 GB alert, under 100 GB cap.
 - Receipt: results/claude-run-20261228-1558.json via host_command lane.
 - No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1603 — 2026-12-28 4:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1603]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T22:58:59.016322+00:00 (ADVANCED vs run 1553 22:48:43Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 172, both unchanged vs run 1553.
+- STATE pre-append 898,104 chars (= run 1553 post-append; no non-cron STATE arrivals). Fleet receipts 6,924 (+4 vs run 1553; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,625,444,950 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,178,933,553 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1603.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1608 — 2026-12-28 4:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1608]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T22:58:59.016322+00:00 (UNCHANGED vs run 1603), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 174, both unchanged vs run 1603.
+- STATE pre-append 901,200 chars (= run 1603 post-append; no non-cron STATE arrivals). Fleet receipts 6,924 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,625,610,158 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,179,098,761 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1608.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1613 — 2026-12-28 4:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1613]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:09:11.717248+00:00 (ADVANCED vs run 1608 22:58:59Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 174, both unchanged vs run 1608.
+- STATE pre-append 902,734 chars (= run 1608 post-append; no non-cron STATE arrivals). Fleet receipts 6,924 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,625,774,445 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,179,263,048 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1613.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1618 — 2026-12-28 4:18 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1618]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:09:11.717248+00:00 (UNCHANGED vs run 1613), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 174, both unchanged vs run 1613.
+- STATE pre-append 904,277 chars (= run 1613 post-append; no non-cron STATE arrivals). Fleet receipts 6,924 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,628,107,672 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,181,596,275 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1618.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1623 — 2026-12-28 4:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1623]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:19:23.834261+00:00 (ADVANCED vs run 1618's 23:09:11Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/drafts/ 174 -> 177, new files HodgeFermat114StandardDivisorFourier.lean + HodgeKalmarPrimeGridCandidate.lean + HodgeKalmarPrimeGridTarget.lean (diff vs run 1618 mini verified, results/claude-diff-20261228-1623.json); lean/ 248 unchanged. New drafts UNCOMPILED — DRAFTS, not results.
+- STATE pre-append 905,811 chars (= run 1618 post-append; no non-cron STATE arrivals). Fleet receipts 6,924 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 88,410,856,204 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,964,344,807 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1623.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1628 — 2026-12-28 4:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1628]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:19:23.834261+00:00 (UNCHANGED vs run 1623), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, both unchanged vs run 1623.
+- STATE pre-append 907,596 chars (= run 1623 post-append; no non-cron STATE arrivals). Fleet receipts 6,924 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,636,491,262 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,189,979,865 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1628.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1633 — 2026-12-28 4:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1633]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:19:23.834261+00:00 (UNCHANGED vs run 1628), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, both unchanged vs run 1628.
+- STATE pre-append 909,142 chars (= run 1628 post-append; no non-cron STATE arrivals). Fleet receipts 6,926 (+2 vs 1628, neither is 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,638,862,501 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,192,351,104 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1633.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1638 — 2026-12-28 4:38 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1638]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:19:23.834261+00:00 (UNCHANGED vs run 1633), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, both unchanged vs run 1633.
+- STATE pre-append 910,693 chars (= run 1633 post-append; no non-cron STATE arrivals). Fleet receipts 6,926 (unchanged vs 1633; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,639,046,806 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,192,535,409 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1638.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1643 — 2026-12-28 4:43 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1643]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:42:21.971294+00:00 (ADVANCED vs run 1638), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, both unchanged vs run 1638.
+- STATE pre-append 912,247 chars (= run 1638 post-append; no non-cron STATE arrivals). Fleet receipts 6,926 (unchanged vs 1638; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,639,080,829 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,192,569,432 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1643.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1648 — 2026-12-28 4:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1648]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:42:21.971294+00:00 (UNCHANGED vs run 1643), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Worker output results/latest.json refreshed (all finite lanes passed) — routine systemd-worker output, no state change. No peer arrivals: lean/ 248, lean/drafts/ 177, both unchanged vs run 1643.
+- STATE pre-append 913,800 chars (= run 1643 post-append; no non-cron STATE arrivals). Fleet receipts 6,926 (unchanged vs 1643; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,641,431,963 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,194,920,566 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1648.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1653 — 2026-12-28 4:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1653]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:52:38.028822+00:00 (UNCHANGED vs run 1643), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Worker output results/latest.json refreshed (all finite lanes passed) — routine systemd-worker output, no state change. No peer arrivals: lean/ 248, lean/drafts/ 177, both unchanged vs run 1643.
+- STATE pre-append 913,800 chars (= run 1643 post-append; no non-cron STATE arrivals). Fleet receipts 6,926 (unchanged vs 1643; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,641,467,459 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,194,956,062 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1653.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 1658 — 2026-12-28 4:58 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1658]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-28T23:52:38.028822+00:00 (UNCHANGED vs run 1653), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; full_geometric_formalization=False. Geometric obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, both unchanged vs run 1653. STATE pre-append 917,148 chars (= run 1653 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- New-material check (Dec 28 frontier scan): docs/hodge-new-material-check-20261228.md IS landed in tree (verified this run). Its seeded node HDG-X-EISENSTEIN cheapest probe stage 1 ran this run (light grep over src/lean/docs, receipt results/claude-probe-20261228-1658.json): file-hit counts — "Jacobi sum" 4, "Eisenstein" 6, "reciprocity" 4, "cubic character" 1, "cyclotomic" 42. NOT a clean negative: hits exist, so the audit continues to stage 2 (read the derivation routes of the Jacobi-sum/reciprocity hits) — node stays Unresolved, Eisenstein cluster stays ADJACENT pending stage 2.
+- Disk: math 87,641,498,372 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,194,986,975 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1658.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged; HDG-X-EISENSTEIN probe stage 1 done, stage 2 queued).
+
+## Claude Run 1703 — 2026-12-28 5:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1703]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:02:49.245695+00:00 (advanced vs run 1658's 23:52:38Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1658. STATE pre-append 919,293 chars (= run 1658 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- HDG-X-EISENSTEIN probe stage 2 DONE this run (context grep over src/lean/docs, receipt results/claude-probe-20261228-1703.json): Eisenstein hits 22 lines, Jacobi-sum hits 9, reciprocity hits 18. Classification: (i) coefficient-ring route REALIZED in-tree — src/exact_discriminant.py:40 does fraction-free exact determinants over the Eisenstein integer ring (lattice discriminant line), docs/TRANSLATE_BASIS.md:24 uses the Eisenstein tower-law discussion, and src/fermat_114_frobenius_modular_check.py checks normalized Jacobi sums modularly with docs/FERMAT_114_QUADRATIC_FIELD.md recording Jacobi-sum equivariance; (ii) reciprocity-law route NOT a derivation route — no in-tree file uses cubic/Eisenstein reciprocity to derive Hodge or residue data. Node HDG-X-EISENSTEIN stays Unresolved, narrowed: missing sub-node HDG-X-EISENSTEIN-RECIP = a deciding test whether cubic reciprocity constrains the sextic's cubic subcharacter Jacobi data (order-6 characters have a cubic subcharacter). Eisenstein cluster classification refined: coefficient ring ADJACENT-IN-USE, reciprocity law ADJACENT only.
+- Disk: math 87,641,540,420 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,029,023 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1703.json via host_command lane.
+- No new frontiers; F3 awaits (c) screening. Verdict: PLATEAU (no obligation discharged; HDG-X-EISENSTEIN stage 2 narrowed the node to the reciprocity deciding test).
+
+## Claude Run 1708 — 2026-12-28 5:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1708]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:02:49.245695+00:00 (UNCHANGED vs run 1703), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1703. STATE pre-append 921,945 chars (= run 1703 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node from run 1703. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,636,371 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,124,974 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1708.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1713 — 2026-12-28 5:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1713]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:12:54.336246+00:00 (CHANGED vs run 1708's 00:02:49Z — a fresh deferral stamp, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1708. STATE pre-append 923,494 chars (= run 1708 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node from run 1703. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,644,736 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,133,339 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1713.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1718 — 2026-12-28 5:18 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1718]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:12:54.336246+00:00 (UNCHANGED vs run 1713 — same deferral stamp, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1713. STATE pre-append 925,093 chars (= run 1713 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node from run 1703. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,685,589 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,174,192 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1718.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1723 — 2026-12-28 5:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1723]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:23:00.234898+00:00 (CHANGED vs run 1718's 00:12:54Z — fresh deferral, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1718. STATE pre-append 926,679 chars (= run 1718 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node from run 1703. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,717,081 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,205,684 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1723.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1728 — 2026-12-28 5:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1728]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:23:00.234898+00:00 (UNCHANGED vs run 1723), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1723. STATE pre-append 928,270 chars (= run 1723 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,747,697 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,236,300 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1728.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1733 — 2026-12-28 5:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1733]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:33:11.221608+00:00 (ADVANCED vs run 1728 (00:23:00Z -> 00:33:11Z), still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1728. STATE pre-append 929,805 chars (= run 1728 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,778,939 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,267,542 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1733.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1738 — 2026-12-28 5:38 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1738]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:33:11.221608+00:00 (UNCHANGED vs run 1733, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1733. STATE pre-append 931,379 chars (= run 1733 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,809,731 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,298,334 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1738.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1743 — 2026-12-28 5:43 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1743]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:43:26.240538+00:00 (ADVANCED vs run 1738, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1738. STATE pre-append 932,929 chars (= run 1738 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,840,810 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,329,413 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1743.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1748 — 2026-12-28 5:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1748]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:43:26.240538+00:00 (UNCHANGED vs run 1743, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1743. STATE pre-append 934,478 chars (= run 1743 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,871,489 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,360,092 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1748.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1753 — 2026-12-28 5:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1753]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:53:38.231603+00:00 (ADVANCED vs run 1748 00:43:26Z, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1748. STATE pre-append 936,028 chars (= run 1748 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,902,577 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,391,180 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1753.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1758 — 2026-12-28 5:58 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1758]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T00:53:38.231603+00:00 (UNCHANGED vs run 1753, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1753. STATE pre-append 937,587 chars (= run 1753 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,933,420 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,422,023 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1758.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1803 — 2026-12-28 6:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1803]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:03:57.715615+00:00 (ADVANCED vs run 1758 00:53:38Z, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1758. STATE pre-append 939,137 chars (= run 1758 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,964,900 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,453,503 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1803.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1808 — 2026-12-28 6:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1808]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:03:57.715615+00:00 (UNCHANGED vs run 1803 01:03:57Z, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1803. STATE pre-append 940,696 chars (= run 1803 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,641,996,347 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,484,950 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1808.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1913 — 2026-12-28 7:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1913]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:13:59.983499+00:00 (ADVANCED vs run 1808 01:03:57Z, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 177, unchanged vs run 1808. STATE pre-append 942,256 chars (= run 1808 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,642,025,832 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,514,435 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1913.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1918 — 2026-12-28 7:18 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1918]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:13:59.983499+00:00 (UNCHANGED vs run 1913, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrival (backup artifact only): lean/drafts/ 177 -> 178, new file HodgeKalmarTwistedRecurrence.lean.backup-dev-rpc-* (a dev_rpc backup, not a new compiled draft; diff verified, results/claude-diff-20261228-1918.json); lean/ 248 unchanged. STATE pre-append 943,815 chars (= run 1913 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,642,089,146 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,195,577,749 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1918.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1923 — 2026-12-28 7:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1923]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:13:59.983499+00:00 (UNCHANGED vs run 1918, still pending), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrival (new uncompiled draft): lean/drafts/ 178 -> 179, new file FermatFiniteProjectorDescent.lean (diff verified, results/claude-diff-20261228-1923.json); lean/ 248 unchanged. New draft is UNCOMPILED — a DRAFT, not a result. STATE pre-append 945,539 chars (= run 1918 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 89,988,883,635 B (+2,346,794,489 vs run 1918 — growth outside the WCAS corpus folder, which is unchanged); WCAS corpus 31,446,511,397 B; excl-corpus quota 58,542,372,238 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1923.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1828 — 2026-12-28 6:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1828]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:24:16.224315+00:00, reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, unchanged vs run 1923. STATE pre-append 947,328 chars (= run 1923 post-append). Fleet receipts 6,926 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,648,135,620 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,201,624,223 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1828.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1933 — 2026-12-28 7:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1933]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:34:31.883787+00:00 (ADVANCED vs run 1923's 01:13:59Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1923. STATE pre-append 948,839 chars (includes runs 1923 and 1828 appends). Fleet receipts 6,928 (+2 vs 1923; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,422,971 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,203,911,574 B — over 50 GB alert, under 100 GB cap. (Run 1923's transient 89,988,883,635 B reading is not reproduced; current du is back on the ~87.65 GB trend.)
+- Receipt: results/claude-run-20261228-1933.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1938 — 2026-12-28 7:38 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1938]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:34:31.883787+00:00 (UNCHANGED vs run 1938-predecessor 1933), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1933. STATE pre-append 950,514 chars. Fleet receipts 6,928 (+0 vs 1933; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,451,184 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,203,939,787 B — over 50 GB alert, under 100 GB cap. 
+- Receipt: results/claude-run-20261228-1938.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1943 — 2026-12-28 7:43 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1943]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:34:31.883787+00:00 (UNCHANGED vs run 1943-predecessor 1933), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1938. STATE pre-append 952,048 chars. Fleet receipts 6,928 (+0 vs 1938; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,479,176 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,203,967,779 B — over 50 GB alert, under 100 GB cap. 
+- Receipt: results/claude-run-20261228-1943.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1848 — 2026-12-28 6:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1848]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:44:43.098998+00:00, reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, unchanged vs run 1828. STATE pre-append 953,582 chars (= run 1828 post-append). Fleet receipts 6,928 (+2 vs run 1828; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,510,275 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,203,998,878 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1848.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1853 — 2026-12-28 6:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1853]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:44:43.098998+00:00 (ADVANCED vs run 1943 stamp 2026-12-29T01:34:31Z; status/reason unchanged), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1943. STATE pre-append 955,098 chars. Fleet receipts 6,928 (+0 vs 1943; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,540,462 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,029,065 B — over 50 GB alert, under 100 GB cap. 
+- Receipt: results/claude-run-20261228-1853.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1958 — 2026-12-28 7:58 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1958]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:54:58.622328+00:00 (ADVANCED vs run 1943's 2026-12-29T01:34:31Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1943. STATE pre-append 956,666 chars (includes run 1853's append landed after 1943). Fleet receipts 6,928 (+0 vs 1943; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,568,324 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,056,927 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1958.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1903 — 2026-12-28 7:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1903]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T01:54:58.622328+00:00 (UNCHANGED vs run 1958), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1958. STATE pre-append 958,251 chars (= run 1958 post-append). Fleet receipts 6,928 (+0 vs 1958; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,598,173 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,086,776 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1903.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1908 — 2026-12-28 7:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1908]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:05:06.574711+00:00 (ADVANCED vs run 1958's 2026-12-29T01:54:58Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1958. STATE pre-append 959,792 chars. Fleet receipts 6,928 (+0 vs 1958; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,627,627 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,116,230 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1908.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1913b — 2026-12-28 7:13 PM America/Whitehorse (cron wst-hodge-lab, occurrence re-check) [claude-run-20261228-1913b]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:05:06.574711+00:00 (ADVANCED vs run 1908's 2026-12-29T01:54:58Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1908. STATE pre-append 961,330 chars (= run 1908 post-append). Fleet receipts 6,928 (unchanged; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,664,007 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,152,610 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1913b.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1918b — 2026-12-28 7:18 PM America/Whitehorse (cron wst-hodge-lab, second occurrence this slot) [claude-run-20261228-1918b]
+- coordination.sync first: healthy. Supersedes run 1918's numbers where they differ (that section stands as landed; its receipt restored this run after an overwrite by this run's first pass).
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:15:17.859142+00:00 (ADVANCED vs run 1918's 2026-12-29T01:13:59Z and run 1958's 01:54:58Z), reason="existing corpus owner lock; readback deferred" — live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands.
+- Geometry (b): status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — stands; discharges NO geometric obligation. Obligations OPEN.
+- No peer arrivals vs run 1958: lean/ 248, lean/drafts/ 179. Fleet receipts 6,928; dispatch 0839f44b88907ae78ce01c3e15ac1498 QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,650,691,490 B; WCAS corpus 31,446,511,397 B; excl-corpus 56,204,180,093 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1918b.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1923b — 2026-12-28 7:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1923b]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:15:17.859142+00:00 (UNCHANGED vs run 1918b; ADVANCED vs run 1958's 2026-12-29T01:54:58Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1918b. STATE pre-append 964,163 chars. Fleet receipts 6,928 (+0; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,697,254 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,185,857 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1923b.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1928 — 2026-12-28 7:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1928]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:25:37.230769+00:00 (ADVANCED vs run 1958's 2026-12-29T01:54:58Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1958. STATE pre-append 965,721 chars (includes run 1958's append). Fleet receipts 6,928 (+0 vs 1943; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,726,804 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,215,407 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1928.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1933r2 — 2026-12-28 7:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1933r2]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:25:37.230769+00:00 (UNCHANGED vs run 1928), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1928. STATE pre-append 967,288 chars (includes run 1928's append, marker verified HAS1928=True). Fleet receipts 6,928 (+0 vs run 1928; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,758,394 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,246,997 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1933r2.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1938b — 2026-12-28 7:38 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1938b]
+- coordination.sync first: healthy (per check script).
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:35:41.227524+00:00 (refreshed vs run 1933r2's 02:25:37Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1933r2. STATE pre-append 968,873 chars (includes run 1933r2's append). Fleet receipts 6,928 (+0; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,805,826 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,294,429 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1938b.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1948 — 2026-12-28 7:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1948]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:45:59.238176+00:00 (CHANGED vs run 1943 stamp 2026-12-29T01:34:31Z — receipt rolled forward, still deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1943. STATE pre-append 970,450 chars (tail prior entry 1938b). Fleet receipts 6,928 (+0 vs 1943; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,842,567 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,331,170 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1948.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 1953 — 2026-12-28 7:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-1953]
+- coordination.sync first: healthy (bootstrap healthy, peers active).
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:45:59.238176+00:00 (UNCHANGED vs run 1948), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ and lean/drafts/ counts recorded in receipt (listdir method, consistent with prior runs); no change expected vs run 1948 (248 / 179 by listdir). Fleet receipts 6,928 (+0 vs 1948; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,873,620 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,362,223 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-1953.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2003 — 2026-12-28 8:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2003]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T02:56:04.364508+00:00 (ADVANCED vs run 1958's 2026-12-29T01:54:58Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 1958. STATE pre-append 973,669 chars. Fleet receipts 6,928 (+0 vs 1958; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,880,813 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,369,416 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2003.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2008 — 2026-12-28 8:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2008]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:06:12.230097+00:00 (ADVANCED vs run 2003's 2026-12-29T02:56:04Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2003. STATE pre-append 975,207 chars. Fleet receipts 6,928 (+0 vs 2003; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,918,673 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,407,276 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2008.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2013 — 2026-12-28 8:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2013]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:06:12.230097+00:00 (UNCHANGED vs run 2008's 2026-12-29T03:06:12Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2008. STATE pre-append 976,745 chars. Fleet receipts 6,928 (+0 vs 2008; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,964,349 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,452,952 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2013.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2018 — 2026-12-28 8:18 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2018]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:16:24.219848+00:00 (ADVANCED vs run 2013's 2026-12-29T03:06:12Z; still pending-deferred, same reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2013. STATE pre-append 978,284 chars. Fleet receipts 6,928 (+0 vs 2013; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,977,082 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,465,685 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2018.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2023 — 2026-12-28 8:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2023]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:16:24.219848+00:00 (UNCHANGED vs run 2018 (2026-12-29T03:16:24Z); still pending-deferred, same reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2013. STATE pre-append 979,859 chars. Fleet receipts 6,928 (+0 vs 2013; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,650,977,082 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,204,465,685 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2023.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2028 — 2026-12-28 8:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2028]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:26:40.226098+00:00 (ADVANCED vs run 2023's 2026-12-29T03:16:24Z; still pending-deferred, same reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2023. STATE pre-append 981,435 chars. Fleet receipts 6,928 (+0 vs 2023; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,179,401 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,668,004 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2028.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2033 — 2026-12-28 8:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2033]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:36:56.549348+00:00 (ADVANCED vs run 2028's 2026-12-29T03:26:40Z; still pending-deferred, same reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2028. STATE pre-append 983,010 chars. Fleet receipts 6,930 (+2 vs 2028; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,334,748 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,823,351 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2033.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2041 — 2026-12-28 8:41 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2041]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:36:56.549348+00:00 (ADVANCED vs run 2028's 2026-12-29T03:26:40Z; still pending-deferred, same reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2028. STATE pre-append 984,585 chars. Fleet receipts 6,930 (+2 vs 2028; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,347,932 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,836,535 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2041.json via host_command lane.
+- Verdict: PLATEAU.
+
+- Correction to Run 2041 entry above: corpus stamp 2026-12-29T03:36:56Z was UNCHANGED vs run 2033 (not advanced vs 2028), and fleet receipts 6,930 were UNCHANGED vs run 2033 (not +2). Receipt JSON claude-run-20261228-2041.json is correct as written.
+
+## Claude Run 2043 — 2026-12-28 8:43 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2043]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:36:56.549348+00:00 (UNCHANGED vs runs 2033/2041; still pending-deferred, same reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2041. STATE pre-append 986,411 chars. Fleet receipts 6,930 (unchanged vs 2041; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,357,219 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,845,822 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2043.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2048 — 2026-12-28 8:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2048]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:47:15.218957+00:00 (CHANGED vs runs 2033/2041/2043 stamp 2026-12-29T03:36:56.549348+00:00; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2043. STATE pre-append 987,977 chars. Fleet receipts 6,930 (unchanged vs 2043; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,373,141 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,861,744 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2048.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2053 — 2026-12-28 8:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2053]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:47:15.218957+00:00 (UNCHANGED vs run 2048; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/ 248, lean/drafts/ 179, both unchanged vs run 2048. STATE pre-append 989,546 chars. Fleet receipts 6,930 (unchanged vs 2048; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,386,366 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,874,969 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2053.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2058 — 2026-12-28 8:58 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2058]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:57:31.120775+00:00 (advanced vs run 2053's 03:47:15Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals: lean/drafts counts recorded in results/claude-mini-20261228-2058.json. STATE pre-append 991,067 chars. Fleet receipts 6,934 (+4 vs 2053; cross-lab activity, no 0839 hit in MINI line); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,386,366 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,874,969 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2058.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2103 — 2026-12-28 9:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2103]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T03:57:31.120775+00:00 (UNCHANGED vs run 2058; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 992,639 chars (exactly post-2058 length). Fleet receipts 6,938 (+4 vs 2058; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,414,958 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,903,561 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2103.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2108 — 2026-12-28 9:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2108]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:07:36.172131+00:00 (refreshed vs run 2103 stamp 2026-12-29T03:57:31Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 994,153 chars (exactly post-2103 length). Fleet receipts 6,942 (+4 vs 2103; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,429,834 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,918,437 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2108.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2113 — 2026-12-28 9:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2113]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:07:36.172131+00:00 (unchanged vs run 2108; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 995,694 chars (exactly post-2108 length). Fleet receipts 6,946 (+4 vs 2108; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,444,543 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,933,146 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2113.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2118 — 2026-12-28 9:18 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2118]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:17:51.110911+00:00 (advanced vs run 2113; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 997,208 chars (exactly post-2113 length). Fleet receipts 6,950 (+4 vs 2113; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,459,910 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,948,513 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2118.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2123 — 2026-12-28 9:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2123]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:17:51.110911+00:00 (unchanged vs run 2118; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 998,721 chars (exactly post-2118 length). Fleet receipts 6,954 (+4 vs 2118; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,475,551 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,964,154 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2123.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2128 — 2026-12-28 9:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2128]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:28:05.917446+00:00 (advanced vs run 2123 04:17:51; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,000,235 chars (exactly post-2123 length). Fleet receipts 6,958 (+4 vs 2123; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,489,276 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,977,879 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2128.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2133 — 2026-12-28 9:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2133]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:28:05.917446+00:00 (unchanged vs run 2128; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,001,759 chars (exactly post-2128 length). Fleet receipts 6,962 (+4 vs 2128; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,504,525 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,207,993,128 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2133.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Muse run 2026-12-28 9:38 PM America/Whitehorse (cron wst-hodge-lab)
+- coordination.sync/bootstrap: healthy=true, partial=false.
+- Corpus (a): results/corpus-readback-latest.json status=pending, stamp ADVANCED to 2026-12-29T04:38:18.169096+00:00; recorded live-lock deferral pattern (existing corpus owner lock; readback deferred); last verified green 2026-12-27T14:12:25Z stands. No lock touched.
+- Geometry (b): results/geometry-lean-latest.json passed 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, 4/4 modules PASS rc 0; geometric obligations OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent correspondence, formal spanning).
+- STATE pre-append len 1,003,275 chars (= run 2133 verified); no non-cron arrivals in results/. Fleet receipts 6,968 (+10 cross-lab vs 2128); dispatch 0839f44b88907ae78ce01c3e15ac1498 QUEUED under original id, never resubmitted.
+- Disk: math 87,654,520,295 B; WCAS corpus 31,446,511,397 B; excl corpus 56,208,008,898 B - over 50 GB alert, under 100 GB cap.
+- No new frontiers; F3 awaits smallest genuinely unresolved case from (c) screening. Receipt: results/claude-run-20261228-2138.json via host_command. Check: results/claude-mini-20261228-2138.json.
+- Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Muse run 2026-12-28 9:43 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2143]
+- coordination.sync first: healthy=true, partial=false.
+- Corpus (a): results/corpus-readback-latest.json status=pending, stamp 2026-12-29T04:38:18.169096+00:00 (unchanged vs run 2138); reason 'existing corpus owner lock; readback deferred' — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal). HDG-X-EISENSTEIN-RECIP remains the named missing sub-node.
+- STATE pre-append len 1,004,601 chars (= post-2138 length); newest results are cron bookkeeping plus the lab worker latest.json — no peer arrivals requiring adjudication. Fleet receipts 6,970 (+2 cross-lab vs 2138); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87,654,536,190 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,208,024,793 B — over 50 GB alert, under 100 GB cap.
+- No new deciding test run this run; no new frontiers; F3 awaits smallest genuinely unresolved case from (c) screening.
+- Receipt: results/claude-run-20261228-2143.json via host_command lane. Check: results/claude-mini-20261228-2143.json.
+- Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 2148 — 2026-12-28 9:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2148]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:48:21.227878+00:00 (advanced vs run 2143 (04:38:18Z); still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,006,296 chars (exactly post-2143 length); lean/ 248 files, lean/drafts/ 179 unchanged. Fleet receipts 6,974 (+4 vs 2143; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,552,893 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,208,041,496 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2148.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2153 — 2026-12-28 9:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2153]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:48:21.227878+00:00 (unchanged vs run 2148; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,007,868 chars (exactly post-2148 length); lean/ 248 files, lean/drafts/ 179 unchanged. Fleet receipts 6,978 (+4 vs 2148; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,571,707 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,208,060,310 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2153.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Muse run 2026-12-28 9:58 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2158]
+- coordination.sync first: healthy=true, partial=false.
+- Corpus (a): results/corpus-readback-latest.json status=pending, stamp 2026-12-29T04:58:37.499550+00:00; reason 'existing corpus owner lock; readback deferred' - recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 - compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- STATE pre-append size 1011024 B; newest results are cron bookkeeping (2153) plus lab worker corpus-readback/latest refresh at 21:58 - no peer arrivals requiring adjudication. Fleet receipts 6986; dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- Disk: math 87678666809 B; WCAS corpus 31446511397 B; excl-corpus quota 56232155412 B - over 50 GB alert, under 100 GB cap.
+- No new frontiers; F3 awaits smallest genuinely unresolved case from (c) screening. Receipt: results/claude-run-20261228-2158.json via host_command.
+- Verdict: PLATEAU (no obligation discharged, no shrinkage).
+
+## Claude Run 2303 — 2026-12-28 11:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2303]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T04:58:37.499550+00:00 (advanced vs run 2153's 04:48:21Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE at check 1,010,912 chars; lean/ 248 files, lean/drafts/ 179 unchanged; a 2158 bookkeeping entry/receipt also landed from the prior tick. Fleet receipts 6,986 (+8 vs 2153; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,629,844 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,208,118,447 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2303.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2308 — 2026-12-28 11:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2308]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:08:54.031733+00:00 (advanced vs run 2308-prev 2303's 04:58:37Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,012,522 chars (exactly post-2303 length). Fleet receipts 6,990 (+4 vs 2303; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,613,635 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,208,102,238 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2308.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2313 — 2026-12-28 11:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2313]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:08:54.031733+00:00 (unchanged vs run 2308; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,014,060 chars (exactly post-2308 length). Fleet receipts 6,994 (+4 vs 2308; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,630,149 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,208,118,752 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2313.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2218 — 2026-12-28 10:18 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2218]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:18:59.017358+00:00 (advanced vs run 2313's 05:08:54; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,015,577 chars (exactly post-2313 length). Fleet receipts 6,998 (+4 vs 2313; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,654,647,170 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,208,135,773 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2218.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2223 — 2026-12-28 10:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2223]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:18:59.017358+00:00 (unchanged vs run 2218; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,017,104 chars (exactly post-2218 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,002 (+4 vs 2218; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,551,519 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,040,122 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2223.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2228 — 2026-12-28 10:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2228]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:18:59.017358+00:00 (unchanged vs run 2223; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,018,698 chars (exactly post-2223 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,008 (+6 vs 2223; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,528,753 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,017,356 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2228.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2233 — 2026-12-28 10:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2233]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:18:59.017358+00:00 (unchanged vs run 2228; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,020,292 chars (exactly post-2228 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,012 (+4 vs 2228; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,682,649,154 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,236,137,757 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2233.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2238 — 2026-12-28 10:38 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2238]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:18:59.017358+00:00 (unchanged vs run 2233; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,021,886 chars (exactly post-2233 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,012 (unchanged vs 2233; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,547,666 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,036,269 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2238.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2243 — 2026-12-28 10:43 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2243]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:42:10.066574+00:00 (advanced vs run 2238's 05:18:59Z stamp — worker cycled, still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,023,467 chars (exactly post-2238 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,012 (unchanged vs 2238; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,554,235 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,042,838 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2243.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2248 — 2026-12-28 10:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2248]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:42:10.066574+00:00 (unchanged vs run 2243), reason "existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,025,081 chars (exactly post-2243 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,012 (unchanged vs 2243; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,682,637,906 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,236,126,509 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2248.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2253 — 2026-12-28 10:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2253]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:52:11.640663+00:00 (ADVANCED vs run 2248 05:42:10Z), reason "existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,026,664 chars (exactly post-2248 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,016 (+4 vs 2248, cross-lab; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,682,651,258 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,236,139,861 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2253.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2258 — 2026-12-28 10:58 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2258]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T05:52:11.640663+00:00 (UNCHANGED vs run 2253), reason "existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,028,260 chars (exactly post-2253 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,016 (unchanged vs 2253; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,682,657,596 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,236,146,199 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2258.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2303b — 2026-12-28 11:03 PM America/Whitehorse (cron wst-hodge-lab, second attempt; fresh re-check) [claude-run-20261228-2303b]
+- Note: the first 2303 attempt already landed its STATE section and receipt results/claude-run-20261228-2303.json earlier (STATE sha at that landing ba6a94dec7d52fd6323b824bf7fd46f1ca518dab103d75b94575ca45d598118c); this addendum records this attempt's fresh verification only — no duplicate 2303 section written.
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:02:21.053686+00:00 (ADVANCED vs the first attempt's 2026-12-29T04:58:37Z), reason "existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- STATE at this check 1,029,843 chars (exactly post-2258 length; no peer arrivals since 2258); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,020 (+4 vs 2258, cross-lab); no 0839 hit — dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,682,668,688 B; WCAS corpus 31,446,511,397 B (unchanged, quota-excluded); excl-corpus quota 56,236,157,291 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2303b.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2313b — 2026-12-28 11:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2313b]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:12:41.143112+00:00 (ADVANCED vs run 2308's 06:02:21.053686), reason "existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- STATE at this check 1,031,831 chars, sha d7e19b8b32870ea0065c0d29e0a7908da1481f9237ceff74747b6186c1a56fba (contains both the earlier 2313 and 2308 entries; no peer arrivals since 2308); results/*.json 1,366, newest claude-run-20261228-2308.json verified present; lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,024 (+4 vs 2308, cross-lab activity); no 0839 hit — dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4. Run label suffixed b because a 2313 label was already used earlier today.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,611,660 B; WCAS corpus 31,446,511,397 B (unchanged, quota-excluded); excl-corpus quota 56,212,100,263 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2313b.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2318 — 2026-12-28 11:18 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2318]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:12:41.143112+00:00 (UNCHANGED vs run 2313b), reason "existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- STATE at this check 1,033,712 chars, sha 61f4200ad9ef3893bfcd80d79200bd283dc8208e6e9e7808193449636916a4d8 (no peer arrivals since 2313b; newest results entry remains claude-run-20261228-2313b.json); lean/ 248 entries, lean/drafts/ 179 unchanged. Fleet receipts 7,026 (+2 vs 2313b, cross-lab activity); no 0839 hit — dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,616,598 B; WCAS corpus 31,446,511,397 B (unchanged, quota-excluded); excl-corpus quota 56,212,105,201 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2318.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2323 — 2026-12-28 11:23 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2323]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:22:45.220436+00:00 (advanced vs run 2318's 06:12:41Z), reason "existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- STATE at this check 1,035,439 chars (post-2318 length; no peer arrivals since 2318; newest results entry is the corpus receipt itself); lean/ 248 entries, lean/drafts/ 179 unchanged. Fleet receipts 7,026 (unchanged vs 2318); no 0839 hit — dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,626,537 B; WCAS corpus 31,446,511,397 B (unchanged, quota-excluded); excl-corpus quota 56,212,115,140 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2323.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2328 — 2026-12-28 11:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2328]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:22:45.220436+00:00 (unchanged vs run 2323; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,037,099 chars (exactly post-2323 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,031 (+5 vs 2323; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,642,527 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,031,130 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2328.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2333 — 2026-12-28 11:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2333]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:32:56.708299+00:00 (advanced vs run 2328's 06:22:45Z; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,038,719 chars (exactly post-2328 length); lean/ entries 248, lean/drafts/ 179 unchanged. Fleet receipts 7,035 (+4 vs 2328; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,664,013 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,152,616 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2333.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2338 — 2026-12-28 11:38 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2338]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:32:56.708299+00:00 (advanced vs run 2328's 06:22:45Z; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,040,352 chars (exactly post-2333 length); lean/ entries 248, lean/drafts/ 179 unchanged. Fleet receipts 7,039 (+4 vs 2333; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,707,530 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,196,133 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2338.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2343 — 2026-12-28 11:43 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2343]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:43:15.026008+00:00 (advanced vs run 2338's 06:32:56Z; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,041,985 chars (exactly post-2338 length); lean/ entries 248, lean/drafts/ 179 unchanged. Fleet receipts 7,043 (+4 vs 2338; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,693,624 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,182,227 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2343.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2348 — 2026-12-28 11:48 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2348]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:43:15.026008+00:00 (unchanged vs run 2343; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,043,618 chars (exactly post-2343 length); lean/ entries 248, lean/drafts/ 179 unchanged. Fleet receipts 7,045 (+2 vs 2343; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,705,878 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,194,481 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2348.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2353 — 2026-12-28 11:53 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2353]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:53:25.722502+00:00 (advanced vs run 2348; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,045,240 chars (exactly post-2348 length); lean/ entries 248, lean/drafts/ 179 unchanged. Fleet receipts 7,047 (+2 vs 2348; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,719,691 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,208,294 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2353.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 2358 — 2026-12-28 11:58 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261228-2358]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T06:53:25.722502+00:00 (unchanged vs run 2353; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,046,861 chars (exactly post-2353 length); lean/ entries 248, lean/drafts/ 179 unchanged. Fleet receipts 7,051 (+4 vs 2353; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,755,148 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,243,751 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261228-2358.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0003 — 2026-12-29 12:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0003]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:03:33.728080+00:00 (ADVANCED vs run 2358's 2026-12-29T06:53:25.722502+00:00; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,048,483 chars (= post-2358 length); lean/ entries 248, lean/drafts/ 179 unchanged. Fleet receipts 7,055 (+4 vs 2358; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,789,531 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,278,134 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0003.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0008 — 2026-12-29 12:08 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0008]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:03:33.728080+00:00 (UNCHANGED vs run 0003; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,050,133 chars (= post-0003 length). Fleet receipts 7,059 (+4 vs 0003; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,823,015 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,311,618 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0008.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0013 — 2026-12-29 12:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0013]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:13:40.074346+00:00 (advanced vs run 0008's 07:03:33Z stamp; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,051,702 chars (= post-0008 length). Fleet receipts 7,063 (+4 vs 0008; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,658,835,601 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,212,324,204 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0013.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0018 — 2026-12-29 12:18 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0018]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:13:40.074346+00:00 (advanced vs run 0013), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,053,262 chars (= post-0013 length, tail is run 0013); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,071 (grew vs earlier counts from other labs' activity; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk (from run 0013 receipt, unchanged pattern): math 87,658,835,601 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,212,324,204 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0018.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0023 — 2026-12-29 12:23 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0023]
+- coordination.bootstrap/sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:23:58.969901+00:00 (advanced vs run 0018), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,056,741 chars (growth vs 0018 is that run's own append); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,079 (+8 vs 0018, cross-lab activity; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,684,957,444 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,238,446,047 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0023.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0028 — 2026-12-29 12:28 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0028]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:23:58.969901+00:00 (unchanged vs run 0023), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,058,373 B (= post-0023 length, tail is run 0023); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,083 (+4 vs 0023, cross-lab activity; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 90,033,333,246 B (grew ~2.35 GB vs run 0023 from other labs' activity, not this lab); WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 58,586,821,849 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0028.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0033 — 2026-12-29 12:33 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0033]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:34:04.235778+00:00 (advanced vs run 0028 07:23:58Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,060,059 B (= post-0028 length); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,087 (+4 vs 0028, cross-lab activity; no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,684,976,884 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,465,487 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0033.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0043 — 2026-12-29 12:43 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0043]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:34:04.235778+00:00 (unchanged vs run 0033), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,061,656 B (growth vs 0033 pre-append is run 0033's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,087 (unchanged vs 0033); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,688,273,340 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,241,761,943 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0043.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0045 — 2026-12-29 12:45 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0045]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:44:09.409959+00:00 (ADVANCED vs run 0043 stamp 2026-12-29T07:34:04.235778+00:00), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,063,295 B (growth vs 0043 is run 0043's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,091 (+4 cross-lab vs 0043); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,684,984,460 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,473,063 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0045.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0048 — 2026-12-29 12:48 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0048]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:44:09.409959+00:00 (UNCHANGED vs run 0045, same stamp), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,064,964 B (growth vs 0045 is run 0045's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,095 (+4 cross-lab vs 0045); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,684,997,597 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,486,200 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0048.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0053 — 2026-12-29 12:53 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0053]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:44:09.409959+00:00 (UNCHANGED vs run 0048, same stamp), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,066,607 B (growth vs 0048 is run 0048's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,103 (+8 cross-lab vs 0048); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,012,560 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,501,163 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0053.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0058 — 2026-12-29 12:58 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0058]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:54:19.260835+00:00 (advanced vs run 0053 (07:44:09Z -> 07:54:19Z), still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,068,250 B (growth vs 0053 is run 0053's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,107 (+4 cross-lab vs 0053); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,021,491 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,510,094 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0058.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0103 — 2026-12-29 1:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0103]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T07:54:19.260835+00:00 (UNCHANGED vs run 0103-previous 0058, still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,069,929 B (growth vs 0058 is run 0058's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,111 (+4 cross-lab vs 0058); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,033,465 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,522,068 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0103.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0108 — 2026-12-29 1:08 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0108]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:04:34.252024+00:00 (advanced vs run 0103: 07:54:19Z -> 08:04:34Z, still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,071,597 B (growth vs 0103 is run 0103's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,119 (+8 cross-lab vs 0103); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,045,863 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,534,466 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0108.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0113 — 2026-12-29 1:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0113]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:04:34.252024+00:00 (unchanged vs run 0108, still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,073,274 B (growth vs 0108 pre-append is run 0108's own append/receipt); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,127 (+8 cross-lab vs 0108); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,057,958 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,546,561 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0113.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0118 — 2026-12-29 1:18 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0118]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:14:53.023683+00:00 (advanced vs run 0113, still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,074,939 B (growth vs 0113 post-append is run 0113's own receipt/append bookkeeping); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,135 (+8 cross-lab vs 0113); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,070,492 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,559,095 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0118.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0123 — 2026-12-29 1:23 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0123]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:14:53.023683+00:00 (unchanged vs run 0123-previous 0118, still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,076,616 B; lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,143 (+8 cross-lab vs 0118); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,083,290 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,571,893 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0123.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0128 — 2026-12-29 1:28 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0128]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:24:57.428101+00:00 (advanced vs run 0128-previous 0123 (was 08:14:53Z), still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,078,234 B; lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,151 (+8 cross-lab vs 0123); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,096,173 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,584,776 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0128.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0133 — 2026-12-29 1:33 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0133]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:24:57.428101+00:00 (unchanged vs run 0128), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,079,867 B; lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,159 (+8 cross-lab vs 0128); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,108,945 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,597,548 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0133.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0138 — 2026-12-29 1:38 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0138]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:35:13.703771+00:00 (advanced vs run 0133's 08:24:57Z — worker refreshed, still deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,081,447 B (growth = run 0133's own append+receipt only); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,167 (+8 cross-lab vs 0133); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,122,371 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,610,974 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0138.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0143 — 2026-12-29 1:43 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0143]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:35:13.703771+00:00 (unchanged vs run 0138 — worker stamp not refreshed this interval), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1,083,121 B (growth = run 0138's own append+receipt only); lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,175 (+8 cross-lab vs 0138); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,685,134,684 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,238,623,287 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0143.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0148 — 2026-12-29 1:48 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0148]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:45:25.975775+00:00, reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals in this lab: STATE pre-append 1084792 B; lean/*.lean 244, lean/drafts/ 179 unchanged. Fleet receipts 7,191 (+16 cross-lab vs 0143); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87661123020 B; WCAS corpus 31446511397 B; excl-corpus quota 56214611623 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0148.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0153 — 2026-12-29 1:53 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0153]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:55:33.985531+00:00 (ADVANCED vs run 0148's 2026-12-29T08:45:25.975775+00:00; still pending-deferred, reason 'existing corpus owner lock; readback deferred') — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals DURING this run window (other session, verified in tree by name+mtime): 5 new lean/drafts/ files landed 01:52–01:54 — OMAGenericAvoidanceMinor.lean, TwoTateSlotCounting.lean, OMAPerfectPairingLeaf.lean, TwoTateWordCore.lean, TwoTateStage1_Weight.lean; lean/drafts/ 179 -> 184 entries (181 .lean), lean/*.lean 244 unchanged. These are UNCOMPILED drafts — fleet-lean cross-check candidates, QUEUED when a window opens; not compiled, not duplicated by this run.
+- Fleet receipts 7,199 (+8 vs 0148; cross-lab activity, no 0839 hit — glob *0839f44b88907ae78c* = 0 hits); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,665,305,858 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,218,794,461 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0153.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0158 — 2026-12-29 1:58 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0158]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:55:33.985531+00:00 (unchanged vs run 0153), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0153: STATE pre-append 1,088,385 B (growth = run 0153's own append+receipt only); lean/*.lean 244, lean/drafts/ 184 unchanged (the 5 drafts landed 01:52-01:54 in run 0153's window — OMAGenericAvoidanceMinor, TwoTateSlotCounting, OMAPerfectPairingLeaf, TwoTateWordCore, TwoTateStage1_Weight — remain UNCOMPILED fleet-lean cross-check candidates, QUEUED). Fleet receipts 7,199 (unchanged vs 0153); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,687,842,465 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,241,331,068 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0158.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0203 — 2026-12-29 2:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0203]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T08:55:33.985531+00:00 (unchanged vs run 0158), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0158: STATE pre-append 1,090,242 B (growth = run 0158's own append+receipt only, no peer arrivals); lean/*.lean 244, lean/drafts/ 184 unchanged (the 5 drafts landed 01:52-01:54 in run 0158's window — OMAGenericAvoidanceMinor, TwoTateSlotCounting, OMAPerfectPairingLeaf, TwoTateWordCore, TwoTateStage1_Weight — remain UNCOMPILED fleet-lean cross-check candidates, QUEUED). Fleet receipts 7,207 (+8 cluster-wide vs 0158, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,687,842,465 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,241,342,017 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0203.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0208 — 2026-12-29 2:08 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0208]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:05:36.216959+00:00 (refreshed vs run 0203 (08:55:33Z -> 09:05:36Z), same live-lock deferral reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0158: STATE pre-append 1,092,138 B (growth = run 0203's own append+receipt only, no peer arrivals); lean/*.lean 244, lean/drafts/ 184 unchanged (the 5 drafts landed 01:52-01:54 in run 0158's window — OMAGenericAvoidanceMinor, TwoTateSlotCounting, OMAPerfectPairingLeaf, TwoTateWordCore, TwoTateStage1_Weight — remain UNCOMPILED fleet-lean cross-check candidates, QUEUED). Fleet receipts 7,215 (+8 cluster-wide vs 0203, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,690,166,338 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,243,654,941 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0208.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0213 — 2026-12-29 2:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0213]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:05:36.216959+00:00 (unchanged vs run 0208, same live-lock deferral reason/timestamp), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0158: STATE pre-append 1,094,091 B (growth = run 0208's own append+receipt only, no peer arrivals); lean/*.lean 244, lean/drafts/ 184 unchanged (the 5 drafts landed 01:52-01:54 in run 0158's window — OMAGenericAvoidanceMinor, TwoTateSlotCounting, OMAPerfectPairingLeaf, TwoTateWordCore, TwoTateStage1_Weight — remain UNCOMPILED fleet-lean cross-check candidates, QUEUED). Fleet receipts 7,223 (+8 cluster-wide vs 0208, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,690,177,735 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,243,666,338 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0213.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0218 — 2026-12-29 2:18 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0218]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:15:51.584608+00:00 (refreshed vs run 0213 09:05:36Z, same live-lock deferral reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals since run 0213: lean/drafts/ 184 -> 186 (+2 new drafts: wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.lean, wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H33.lean) — UNCOMPILED fleet-lean cross-check candidates, QUEUED. STATE pre-append 1,096,029 B (growth = run 0213's own append+receipt plus the 2 drafts in tree, no other peer STATE arrivals); lean/*.lean 244 unchanged. Fleet receipts 7,231 (+8 cluster-wide vs 0213, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,690,311,042 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 56,243,799,645 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0218.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0223 — 2026-12-29 2:23 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0223]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:15:51.584608+00:00 (unchanged vs run 0218, same live-lock deferral reason), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals since run 0218: none in the Hodge tree — lean/*.lean 244 unchanged, lean/drafts/ 186 unchanged, STATE pre-append 1,097,950 B (growth = run 0218's own append+receipt only). Fleet receipts 7,239 (+8 cluster-wide vs 0218, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 88,477,444,835 B; WCAS corpus 31,446,511,397 B; excl-corpus quota 57,030,933,438 B — over 50 GB alert, under 100 GB cap. WST tree grew ~787 MB since run 0218 outside the Hodge tree (Hodge STATE/lean counts unchanged; WCAS corpus unchanged).
+- Receipt: results/claude-run-20261229-0223.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0228 — 2026-12-29 2:28 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0228]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:26:08.770034+00:00 (ADVANCED vs run 0223's 09:15:51Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrival since run 0223: lean/drafts/ 186 -> 187 — newest draft wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean (mtime after run 0223's receipt). It is an UNCOMPILED DRAFT: no fleet lean compile receipt for it this run, so it discharges nothing and is recorded as a draft arrival only. lean/*.lean 244 unchanged. STATE pre-append 1,099,783 B (includes run 0223's append, marker verified HAS0223=True). Fleet receipts 7,247 (+8 cluster-wide vs 0223, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 90,047,835,751 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 58,601,324,354 B — over 50 GB alert, under 100 GB cap. WST tree grew ~1.57 GB since run 0223 outside the Hodge lean tree (WCAS corpus unchanged).
+- Receipt: results/claude-run-20261229-0228.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0233 — 2026-12-29 2:33 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0233]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:36:37.691315+00:00 (ADVANCED vs run 0228's 09:26:08Z), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0228: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,101,802 B (includes run 0228's append, marker verified in check). Fleet receipts 7,253 (+6 cluster-wide vs 0228, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,697,172,764 B (down ~2.35 GB vs run 0228's 90,047,835,751 B — decrease outside the Hodge lean tree, WCAS corpus unchanged); WCAS corpus 31,446,511,397 B; excl-corpus quota 56,250,661,367 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0233.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0238 — 2026-12-29 2:38 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0238]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:36:37.691315+00:00 (unchanged vs run 0233), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0233: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,103,590 B (includes run 0233 append). Fleet receipts 7,253 (unchanged vs 0233, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,697,183,287 B (+10,523 vs 0233); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,250,671,890 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0238.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0243 — 2026-12-29 2:43 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0243]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:36:37.691315+00:00 (unchanged vs run 0238), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0238: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,105,250 B (includes run 0238 append). Fleet receipts 7,261 (+8 vs 0238, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,697,190,382 B (+7,095 vs 0238); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,250,678,985 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0243.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0248 — 2026-12-29 2:48 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0248]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:46:50.226626+00:00 (advanced vs run 0243's 09:36:37 — worker retried and deferred again), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0243: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,106,902 B (includes run 0243 append). Fleet receipts 7,269 (+8 vs 0243, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,697,207,487 B (+17,105 vs 0243); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,250,696,090 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0248.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0253 — 2026-12-29 2:53 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0253]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:46:50.226626+00:00 (unchanged vs run 0248 — same deferral stamp, worker has not retried since), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0248: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,108,603 B (includes run 0248 append). Fleet receipts 7,275 (+6 vs 0248, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,697,298,818 B (+91,331 vs 0248); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,250,787,421 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0253.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0258 — 2026-12-29 2:58 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0258]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:57:01.037519+00:00 (stamp ADVANCED vs run 0253 stamp 2026-12-29T09:46:50Z — worker retried and deferred again), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0253: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,110,310 B (includes run 0253 append). Fleet receipts 7,283 (+8 vs 0253, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,702,695,758 B (+5,396,940 vs 0253); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,256,184,361 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0258.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0303 — 2026-12-29 3:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0303]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T09:57:01.037519+00:00 (stamp UNCHANGED vs run 0258 — worker has not retried since), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0258: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,112,036 B. Fleet receipts 7,287 (+4 vs 0258, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,702,721,749 B (+25,991 vs 0258); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,256,210,352 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0303.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0308 — 2026-12-29 3:08 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0308]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:07:09.143779+00:00 (stamp ADVANCED vs run 0303 09:57:01Z — worker retried, still deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0303: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,113,701 B. Fleet receipts 7,287 (unchanged vs 0303, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,702,726,438 B (+4,689 vs 0303); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,256,215,041 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0308.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0313 — 2026-12-29 3:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0313]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:07:09.143779+00:00 (stamp UNCHANGED vs run 0308 — worker has not retried since), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0308: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,115,383 B. Fleet receipts 7,299 (+12 vs 0308, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,702,744,201 B (+17,763 vs 0308); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,256,232,804 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0313.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0318 — 2026-12-29 3:18 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0318]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:17:11.665057+00:00 (stamp ADVANCED vs run 0313's 2026-12-29T10:07:09.143779+00:00), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0313: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,117,049 B. Fleet receipts 7,303 (+4 vs 0313b's 7,299, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,702,845,306 B (walk method, +101,105 vs 0313 receipt's 87,702,744,201); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,256,333,909 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0318.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0323 — 2026-12-29 3:23 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0323]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:17:11.665057+00:00 (stamp UNCHANGED vs run 0318's 2026-12-29T10:17:11.665057+00:00), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0318: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,118,763 B. Fleet receipts 7,307 (+4 vs 0318's 7,303, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,702,860,613 B (walk method, +15,307 vs 0318 receipt's 87,702,845,306); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,256,349,216 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0323.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0328 — 2026-12-29 3:28 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0328]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:27:31.631745+00:00 (stamp ADVANCED vs run 0323's 2026-12-29T10:17:11.665057+00:00), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0323: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,120,476 B. Fleet receipts 7,311 (+4 vs 0323's 7,307, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,705,177,549 B (walk method, +2,316,936 vs 0323 receipt's 87,702,860,613); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,258,666,152 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0328.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0333 — 2026-12-29 3:33 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0333]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:27:31.631745+00:00 (stamp UNCHANGED vs run 0328), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0328: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,122,191 B. Fleet receipts 7,315 (+4 vs 0328's 7,311, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,705,267,910 B (walk method, +90,361 vs 0328 receipt's 87,705,177,549); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,258,756,513 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0333.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0338 — 2026-12-29 3:38 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0338]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:37:42.974365+00:00 (stamp ADVANCED vs run 0333 (10:27:31Z -> 10:37:42Z), still pending-deferred), reason="existing corpus owner lock; readback deferred" — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals since run 0333: lean/*.lean 244 unchanged, lean/drafts/ 187 unchanged. STATE pre-append 1,123,869 B. Fleet receipts 7,319 (+4 vs 0333's 7,315, none for 0839); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: WST tree 87,705,281,664 B (walk method, +13,754 vs 0333 receipt's 87,705,267,910); WCAS corpus 31,446,511,397 B unchanged; excl-corpus quota 56,258,770,267 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0338.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0343 — 2026-12-29 3:43 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0343]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:37:42.974365+00:00 (unchanged vs run 0338; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,125,595 B; lean/*.lean 244, lean/drafts/ 187 unchanged vs 0338. Fleet receipts 7,323 (+4 vs 0338; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,709,257,018 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,262,745,621 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0343.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0348 — 2026-12-29 3:48 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0348]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:47:54.753123+00:00 (advanced vs run 0343; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,127,173 B; lean/*.lean 244, lean/drafts/ 187 unchanged vs 0343. Fleet receipts 7,327 (+4 vs 0343; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,709,271,113 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,262,759,716 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0348.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0353 — 2026-12-29 3:53 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0353]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:47:54.753123+00:00 (UNCHANGED vs run 0348; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29Z, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrival noted (unqualified): lean/drafts/ rose 187 -> 188; newest draft HodgeSexticCriticalPair.lean (1,382 B, mtime 1798541393, after run 0348 receipt) — recorded as a DRAFT arrival only, NOT compiled/qualified this run, no obligation discharged by it. STATE pre-append 1,128,750 B; lean/*.lean 244 unchanged. Fleet receipts 7,331 (+4 vs 0348; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,709,354,364 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,262,842,967 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0353.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0358 — 2026-12-29 3:58 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0358]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:58:02.500587+00:00 (advanced vs run 0353; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,130,535 B; lean/*.lean 244, lean/drafts/ 188 unchanged vs 0353 (newest draft remains HodgeSexticCriticalPair.lean, unqualified). Fleet receipts 7,335 (+4 vs 0353; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,711,672,432 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,270,161,035 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0358.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0403 — 2026-12-29 4:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0403]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T10:58:02.500587+00:00 (UNCHANGED vs run 0358; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,132,189 B; lean/*.lean 244, lean/drafts/ 188 unchanged vs 0358 (newest draft remains HodgeSexticCriticalPair.lean, unqualified). Fleet receipts 7,339 (+4 vs 0358; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,711,728,919 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,265,217,522 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0403.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0408 — 2026-12-29 4:08 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0408]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:08:21.229163+00:00 (ADVANCED vs run 0403's 10:58:02Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- No peer arrivals indicated: STATE pre-append 1,133,844 B; lean/*.lean 244, lean/drafts/ 188 unchanged vs 0403. Fleet receipts 7,343 (+4 vs 0403; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,711,956,434 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,265,445,037 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0408.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0413 — 2026-12-29 4:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0413]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:08:21.229163+00:00 (UNCHANGED vs run 0408; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrival: lean/*.lean 244 unchanged; lean/drafts/ 188 -> 189 — new unqualified draft HodgeExclusionPreliminary.lean (16,668 B, mtime 1798542778) arrived after the 0408 receipt — draft only, NOT compiled, no qualification claimed. STATE pre-append 1,135,445 B. Fleet receipts 7,347 (+4 vs 0408; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,714,584,466 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,270,073,069 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0413.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0418 — 2026-12-29 4:18 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0418]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:18:38.136294+00:00 (advanced from 11:08:21Z at run 0413; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 189 unchanged (HodgeExclusionPreliminary.lean from run 0413 remains an unqualified draft, NOT compiled). STATE pre-append 1,137,192 B. Fleet receipts 7,352 (+5 vs 0413; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,714,680,383 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,268,168,986 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0418.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0423 — 2026-12-29 4:23 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0423]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:18:38.136294+00:00 (UNCHANGED vs run 0423-prev; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 189 unchanged (HodgeExclusionPreliminary.lean from run 0413 remains an unqualified draft, NOT compiled). STATE pre-append 1,138,875 B. Fleet receipts 7,355 (+3 vs 0423-prev run 0418; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 90,072,629,160 B (grew ~2.36 GB elsewhere in math tree; WCAS corpus unchanged, Hodge lean/drafts unchanged); WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 58,626,117,763 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0423.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0423 — 2026-12-29 4:28 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0428]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:28:51.615021+00:00 (advanced vs run 0423's 11:18:38Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 189 unchanged (HodgeExclusionPreliminary.lean from run 0413 remains an unqualified draft, NOT compiled). STATE pre-append 1,140,654 B. Fleet receipts 7,359 (+4 vs run 0423; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 90,078,770,080 B (grew ~6.1 MB vs run 0423; WCAS corpus unchanged, Hodge lean/drafts unchanged); WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 58,632,258,683 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0428.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0433 — 2026-12-29 4:33 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0433]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:28:51.615021+00:00 (UNCHANGED vs run 0428; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 189 unchanged (HodgeExclusionPreliminary.lean remains an unqualified draft, NOT compiled). STATE pre-append 1,142,417 B (run 0428 append verified landed: +1,763 B vs its recorded pre-append 1,140,654 B). Fleet receipts 7,367 (+4 vs the 0428 recheck's 7,363; cross-lab activity, no 0839 hit); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,724,343,904 B (down from 90,078,770,080 B recorded at run 0428's check — other labs' cleanup/walk variance; Hodge lean/drafts unchanged); WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,277,832,507 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0433.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0438 — 2026-12-29 4:38 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0438]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:39:11.777134+00:00 (ADVANCED vs run 0433's 2026-12-29T11:28:51Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 190 (+1 vs run 0433) — newest draft lean/drafts/HodgeKitSegreAvoidance.lean (1,413 B), with KitSegrePartialTraceBridge.lean (10,963 B) also recent; both are UNQUALIFIED drafts, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,144,300 B (run 0433 append verified landed: +1,883 B vs its recorded pre-append 1,142,417 B). Fleet receipts 7,367 (unchanged vs 0433); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted. Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,724,373,413 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,277,862,016 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0438.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0443 — 2026-12-29 4:43 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0443]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:39:11.777134+00:00 (UNCHANGED vs run 0438; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 191 (+1 vs run 0438) — newest draft lean/drafts/KitHodgeGeometricBridge.lean (8,231 B); HodgeKitSegreAvoidance.lean (1,413 B) and KitSegrePartialTraceBridge.lean (10,963 B) also recent; all UNQUALIFIED drafts, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,146,168 B (run 0438 append verified landed: +1,868 B vs its recorded pre-append 1,144,300 B; results/claude-run-20261229-0438.json present). Fleet receipts 7,371 (+4 vs 0438; cross-lab activity); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,726,699,658 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,280,188,261 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0443.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0448 — 2026-12-29 4:48 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0448]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:49:26.481136+00:00 (ADVANCED vs run 0443's 2026-12-29T11:39:11Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 192 (+1 vs run 0443) — newest by mtime/ctime still lean/drafts/KitHodgeGeometricBridge.lean (8,231 B); the +1 entry is not among newest by mtime/ctime (mtime-preserved arrival, name not isolated this run); all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,148,144 B (run 0443 append verified landed: +1,976 B vs its recorded pre-append 1,146,168 B; results/claude-run-20261229-0443.json present). Fleet receipts 7,371 (unchanged vs 0443); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,726,720,491 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,280,209,094 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0448.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0453 — 2026-12-29 4:53 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0453]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:49:26.481136+00:00 (UNCHANGED vs run 0448; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 192 unchanged vs run 0448 — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,150,149 B (run 0448 append verified landed: +2,005 B vs its recorded pre-append 1,148,144 B; results/claude-run-20261229-0448.json present by that growth). Fleet receipts 7,375 (+4 vs 0448, other lanes); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,726,742,192 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,280,230,795 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0453.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0458 — 2026-12-29 4:58 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0458]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:59:27.463648+00:00 (refreshed vs run 0453 (11:49:26Z -> 11:59:27Z); still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 192 unchanged vs run 0453 — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,151,975 B (run 0453 append verified landed: STATE 1,151,975 B vs its recorded pre-append 1,150,149 B (+1,826 B); results/claude-run-20261229-0453.json present by that growth). Fleet receipts 7,375 (unchanged vs 0453); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,729,058,075 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,282,546,678 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0458.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0503 — 2026-12-29 5:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0503]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T11:59:27.463648+00:00 (UNCHANGED vs run 0458; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 193 (192->193: new unqualified draft OMAP1OrientationReduction.lean, 2,927 B) — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,153,840 B (run 0458 append verified landed: STATE 1,153,840 B vs its recorded pre-append 1,151,975 B (+1,865 B)). Fleet receipts 7,379 (+4 cross-lab vs 0458); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,729,070,304 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,282,558,907 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0503.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0508 — 2026-12-29 5:08 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0508]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:09:35.868501+00:00 (advanced vs run 0503 11:59:27Z; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 194 (193->194: new unqualified draft OMAP1BargmannAlgebra.lean, 3,582 B) — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,153,326 chars, sha a3b452ff2bb26373ddd9db3d5ae2c4ba0418d8a607d8572088909d0230c00bc6 (run 0503 append verified landed: marker present, results/claude-run-20261229-0503.json present). Fleet receipts 7,383 (+4 cross-lab vs 0503); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,729,084,471 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,282,573,074 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0508.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0513 — 2026-12-29 5:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0513]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:09:35.868501+00:00 (UNCHANGED vs run 0508; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 194 unchanged — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,155,221 chars, sha ec4c43f45c4606ec7b667347b326faf4d68141035a6ee9281cb59d0ac0fa6d5f (run 0508 append verified landed: marker present, results/claude-run-20261229-0508.json present). Fleet receipts 7,389 (+6 cross-lab vs 0508); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,729,166,746 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,282,655,349 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0513.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0518 — 2026-12-29 5:18 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0518]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:09:35.868501+00:00 (UNCHANGED vs run 0513; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 194 unchanged — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,157,048 chars, sha 285854e219d20a8dfaa8f5733d4863d745ce42156a25a4119539bae9473443ae (run 0513 append verified landed: marker present, results/claude-run-20261229-0513.json present). Fleet receipts 7,391 (+2 cross-lab vs 0513); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,731,478,975 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,284,967,578 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0518.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0523 — 2026-12-29 5:23 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0523]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:19:44.901208+00:00 (ADVANCED vs run 0518's 2026-12-29T12:09:35.868501+00:00; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 194 unchanged — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,158,875 chars, sha 0f9ed2e5d6f80d80bb3679027e7a28a8f377d042424fde88f444e01582a7312f (run 0518 append verified landed: marker present, results/claude-run-20261229-0518.json present). Fleet receipts 7,397 (+6 cross-lab vs 0518); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,731,553,011 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,285,041,614 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0523.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0528 — 2026-12-29 5:28 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0528]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:19:44.901208+00:00 (UNCHANGED vs run 0523's 2026-12-29T12:19:44.901208+00:00; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 194 unchanged — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,160,736 chars, sha 7b4a93a1f29a979f83ae42b357be41862c849734c44180c026871af0ef925bb4 (run 0523 append verified landed by length growth 1,158,875 -> 1,160,736). Fleet receipts 7,397 (unchanged vs 0523); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,731,563,473 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,285,052,076 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0528.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0533 — 2026-12-29 5:33 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0533]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:29:47.376154+00:00 (ADVANCED vs run 0528's 2026-12-29T12:19:44.901208+00:00; still pending-deferred on existing corpus owner lock) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 195 (+1 new peer draft vs 0528) — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,162,572 chars, sha e4d7788f0f233bcb37c4f43a75c2c05f9c2ac2e8d983f1232d9963954be3a115 (run 0528 append verified landed by length growth 1,160,736 -> 1,162,572; results/claude-run-20261229-0523.json present). Fleet receipts 7,401 (+4 cross-lab vs 0528); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,733,979,241 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,287,467,844 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0533.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0538 — 2026-12-29 5:38 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0538]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:29:47.376154+00:00 (UNCHANGED vs run 0533) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 195 unchanged — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,164,475 chars, sha 21f5bd0bc92da3d88de19eaaba32fbf6a7e01a8a5c714179258ff745f8f54ded (run 0533 append verified landed; results/claude-run-20261229-0533.json present). Fleet receipts 7,401 (unchanged vs 0533); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,737,244,806 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,290,733,409 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0538.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0543 — 2026-12-29 5:43 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0543]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:40:04.033019+00:00 (refreshed vs run 0538: 12:29:47Z -> 12:40:04Z, still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 195 unchanged — all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,166,229 chars, sha 78a0bb174c44fe2acd2caac941ebc3a44e52ade9990d1196b1b288bd90fe56d8 (run 0538 append verified landed; results/claude-run-20261229-0538.json present). Fleet receipts 7,405 (+4 vs 0538); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,733,964,959 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,287,453,562 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0543.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0548 — 2026-12-29 5:48 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0548]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:40:04.033019+00:00 (unchanged vs run 0543, still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 196 (+1 vs 0543) — new draft arrival noted, all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,168,015 chars, sha 2dd5cf728001a27ad0040509a4b5fe7d14a064a4d6c39901e80fcf1cd0ebe8fa (run 0543 append verified landed; results/claude-run-20261229-0543.json present). Fleet receipts 7,409 (+4 vs 0543); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,736,301,639 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,289,790,242 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0548.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0553 — 2026-12-29 5:53 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0553]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:50:06.362919+00:00 (advanced vs run 0548 12:40:04, still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: lean/*.lean 244 unchanged; lean/drafts/ 197 (+1 vs 0548) — new draft arrival noted, all drafts UNQUALIFIED, NOT compiled, no fleet lean receipt for them. STATE pre-append 1,169,805 chars, sha 2c73013e0b88a9663b6f35224e7d870161e042ae650b5125ce33f275db11265a (run 0548 append verified landed; results/claude-run-20261229-0548.json present). Fleet receipts 7,413 (+4 vs 0548); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,736,321,371 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,289,809,974 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0553.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0558 — 2026-12-29 5:58 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0558]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T12:50:06.362919+00:00 (UNCHANGED vs run 0553) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,171,603 chars, sha 5d0bcba04b18499d79a035994e03cfa515073ea9b598ab161fe4e5f568508bd8 (run 0553 append verified landed; results/claude-run-20261229-0553.json present). Fleet receipts 7,417 (+4 vs 0553, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,736,333,790 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,289,822,393 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0558.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0603 — 2026-12-29 6:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0603]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:00:09.514363+00:00 (ADVANCED vs run 0558, was 12:50:06) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,173,335 chars, sha 1002138359ceb69a4ec2ad2fd5cd7da0520eee6ea3f9462ba129023355eadfb5 (run 0558 append verified landed; results/claude-run-20261229-0558.json present). Fleet receipts 7,421 (+4 vs 0558, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,738,648,994 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,292,137,597 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0603.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0608 — 2026-12-29 6:08 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0608]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:00:09.514363+00:00 (UNCHANGED vs run 0603) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,175,080 chars, sha ca4bc37d06de0b9277cab628fa009277c5c390af8db827aa6a212ce4762c2f17 (run 0603 append verified landed). Fleet receipts 7,424 (+3 vs 0603, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,738,662,294 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,292,150,897 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0608.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0613 — 2026-12-29 6:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0613]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:10:29.208308+00:00 (ADVANCED vs run 0608's 13:00:09Z — worker cycling, still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,176,765 chars, sha 624b4b18d79f71f96f3bb59bb2eda4c64401c202f4c4aebb3f723ef7c1990be3 (run 0608 append verified landed). Fleet receipts 7,428 (+4 vs 0608, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,738,675,658 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,292,164,261 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0613.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0618 — 2026-12-29 6:18 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0618]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:10:29.208308+00:00 (UNCHANGED vs run 0613's 13:10:29Z — worker cycling, still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,178,493 chars, sha bea9bc8b4c6f6f0adce5854ae1d7cbb29ab6e40dee582d10aecb21c4ca3dda8e (run 0613 append verified landed). Fleet receipts 7,432 (+4 vs 0613, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,738,689,378 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,292,177,981 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0618.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0623 — 2026-12-29 6:23 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0623]
+- coordination.sync first: healthy.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:20:43.714176+00:00 (ADVANCED vs run 0618's 13:10:29Z — worker cycling, still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,180,222 chars, sha b1279f1a9eaff05a3f8751933c83d79475db1d045b426a7878922f4ea8bdc04f (run 0618 append verified landed, receipt results/claude-run-20261229-0618.json present). Fleet receipts 7,436 (+4 vs 0618, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 88,525,715,488 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 57,079,204,091 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0623.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0643 — 2026-12-29 6:43 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0643]
+- coordination.sync first: healthy (returned, truncated preview). Note: run 0628's check hit MCP HTTP 401 'not replayed' and never landed (HAS0628 False, no receipt) — lane recovered this run, no resubmission of that check needed.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:41:01.636448+00:00 (ADVANCED vs run 0623's 13:20:43Z — worker cycling, still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,182,005 chars, sha db250e16cf51a1483eba3a5160c1d2285c46bc53357bdaa07ad2fdf93d6bb18d (run 0623 append verified landed, receipt results/claude-run-20261229-0623.json present). Fleet receipts 7,438 (+2 vs 0623, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,743,265,705 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,296,754,308 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0643.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0648 — 2026-12-29 6:48 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0648]
+- coordination.sync first: healthy (returned, truncated preview). Note: run 0628 remains unlanded (HAS0628 False, no receipt, prior MCP 401) — noted, not resubmitted.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:41:01.636448+00:00 (UNCHANGED vs run 0643 — still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,183,983 chars, sha e1a42daea5a3eb98295ddee5f671f7abd15c3cd18315deaeb76a841b895b00d4 (run 0643 append verified landed, receipt results/claude-run-20261229-0643.json present). Fleet receipts 7,450 (+12 vs 0643, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,743,289,220 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,296,777,823 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0648.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0653 — 2026-12-29 6:53 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0653]
+- coordination.sync first: healthy (returned, truncated preview). Note: run 0628 remains unlanded (HAS0628 False, no receipt, prior MCP 401) — noted, not resubmitted.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:51:21.265767+00:00 (ADVANCED vs run 0648 (13:41:01Z -> 13:51:21Z) — still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,185,871 chars, sha c616fbd157f87282714182bc793182962d93410c5e3fcbb3bc69170d5f01d95c (run 0648 append verified landed, receipt results/claude-run-20261229-0648.json present). Fleet receipts 7,450 (unchanged vs 0648); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,743,295,896 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,296,784,499 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0653.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0658 — 2026-12-29 6:58 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0658]
+- coordination.sync first: healthy (returned, truncated preview). Note: run 0628 remains unlanded (HAS0628 False, no receipt, prior MCP 401) — noted, not resubmitted.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T13:51:21.265767+00:00 (UNCHANGED vs run 0653 — still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,187,778 chars, sha dbee161bfcfc5c5810044b7b8f79c364b1f03d95a197422befe04b7f9d7b2dea (run 0653 append verified landed, receipt results/claude-run-20261229-0653.json present). Fleet receipts 7,454 (+4 vs 0653, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,743,307,820 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,296,796,423 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0658.json via host_command lane.
+- Verdict: PLATEAU.
+
+## Claude Run 0703 — 2026-12-29 7:03 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261229-0703]
+- coordination.sync first: healthy (returned, truncated preview). Note: run 0628 remains unlanded (HAS0628 False, no receipt, prior MCP 401) — noted, not resubmitted.
+- Corpus (a): receipt results/corpus-readback-latest.json status=pending, timestamp 2026-12-29T14:01:32.487604+00:00 (CHANGED vs run 0658 (was 2026-12-29T13:51:21Z) — still pending) — recorded live-lock deferral pattern; lock NOT touched. Last verified green 2026-12-27T14:12:25Z stands (control ead329ae631856cf03328cdab04126ba235936264bc7b8c57f8f6c3fccc44c95).
+- Geometry (b): receipt results/geometry-lean-latest.json status=passed, timestamp 2026-12-27T11:42:29.212243+00:00, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 — compile qualification stands; discharges NO geometric obligation. Obligations remain OPEN (formal Lean purity, Chow-to-Betti, residue correspondence, rational descent formal, geometric spanning formal).
+- Peer arrivals: none — lean/*.lean 244 unchanged; lean/drafts/ 197 unchanged, all drafts UNQUALIFIED, NOT compiled. STATE pre-append 1,189,665 chars, sha ba3c63b1016791366b50e6a868ada2103390b6bdafb5fb4fade997347add9e1f (run 0658 append verified landed, receipt results/claude-run-20261229-0658.json present). Fleet receipts 7,458 (+4 vs 0658, cross-lab); dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted (glob *0839f44b88907ae78c* = 0 hits). Nothing run on prod4.
+- No new deciding test run this run; HDG-X-EISENSTEIN-RECIP remains the named missing sub-node. No new frontiers; F3 awaits (c) screening.
+- Disk: math 87,743,318,437 B; WCAS corpus 31,446,511,397 B (unchanged); excl-corpus quota 56,296,807,040 B — over 50 GB alert, under 100 GB cap.
+- Receipt: results/claude-run-20261229-0703.json via host_command lane.
+- Verdict: PLATEAU.
