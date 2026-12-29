@@ -11,11 +11,11 @@ which needs `git add -f`). Intake snapshot manifest remains
 ## Lean extension (Lean 4.35.0, `campaign/wst435/proj435`)
 
 Current staged file sha256:
-`5e69920cfd874a23b1fddac4f467aee855e463a04cf445b58cb4cacbb1cdf3ed`.
-Full-file compile: exit 0, 55.00s, no warnings, no `sorry`,
-`native_decide`, new axioms, or heartbeat overrides. 26 `#print
-axioms` reports: the original 17, the four extension theorems below,
-and five saturation words — each `[propext, Classical.choice,
+`026c6ca746034520aa11107e11d154da7c2c0ba7121caee718c186a33d09e8d0`.
+Full-file compile: exit 0, 56.32s, no warnings, no `sorry`,
+`native_decide`, new axioms, or heartbeat overrides. 28 `#print
+axioms` reports: the original 17, the extension theorems below,
+five saturation words, and the two Gate-3 Aoki theorems — each `[propext, Classical.choice,
 Quot.sound]` or fewer.
 
 New theorems (all at the combinatorial Fermat-character layer; none
@@ -83,3 +83,23 @@ formalization). ChatGPT modified no files. Aoki (1987) covers
 prime-square Fermat geometry; degree 25 is a positive control.
 Gate 3 (geometric realization: Aoki standard-cycle recovery, then
 the degree-35 length-8 lane) remains open.
+
+## Gate 3: Aoki degree-25 positive control (added same day)
+
+Lean: `newton_p5_of_p1_p2`, `aoki25_surface_subset_fermat`
+(surface `sum_{i<5} x_i^5 = sum_{i<5} x_i^10 = 0`,
+`x5^5 = c * prod_{i<5} x_i`, `c^5 = -5` lies in `X_25`, by the exact
+Newton cofactor identity), and `aoki_alpha25_isHodgeChar`
+(`alpha = W_{5,5,1}`). Python: `src/aoki_degree25_certificate.py`
+(sha256 `cf85f558e80d64c247...`, 5 tests, 26 combined) verifies
+20/20 unit residues = 75, integral coefficients `[1,0]`, number
+field `t^5+5` irreducible, support degrees `[5,10,5]`, ideal
+membership with explicit cofactors, a smooth point of Jacobian
+rank 3, and records the dimension argument (finite power map +
+finite `x5`) with degree 250 via cited complete-intersection
+Bezout. Aoki's pairing `5^3 * 25^5 = 1,220,703,125` is
+arithmetic-checked only: **not independently recovered**, because
+the Proposition 3-1 formula/normalization is not accessible from
+this host (Project Euclid bot wall; secondary sources give no
+pairing computation). Known mathematics used as a positive
+control; no new Hodge case claimed.

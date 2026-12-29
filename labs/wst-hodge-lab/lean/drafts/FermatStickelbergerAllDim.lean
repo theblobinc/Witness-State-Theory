@@ -1077,6 +1077,50 @@ theorem gamma39_isHodgeChar : IsHodgeChar 39 [1, 4, 16, 19, 27, 28, 30, 31] := b
   refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
   interval_cases t <;> simp_all [weightSum]
 
+/-! ### Gate 3 positive control: Aoki's degree-25 surface (lab extension)
+
+Newton-identity inclusion of the surface
+`sum_{i<5} x_i^5 = sum_{i<5} x_i^10 = 0`, `x5^5 = c * prod_{i<5} x_i`
+(`c^5 = -5`) in the Fermat fourfold `X_25`, and the Hodge character
+`alpha = (1,6,11,16,21,20) = W_{5,5,1}`.  Known mathematics
+(Aoki 1987) used as an end-to-end geometric positive control; the
+eigenspace pairing value itself is verified in the Python Gate-3
+certificate engine, not formalized here.
+-/
+
+lemma newton_p5_of_p1_p2 {y0 y1 y2 y3 y4 : ℚ}
+    (h1 : (y0 + y1 + y2 + y3 + y4) = 0) (h2 : (y0^2 + y1^2 + y2^2 + y3^2 + y4^2) = 0) :
+    (y0^5 + y1^5 + y2^5 + y3^5 + y4^5) = 5 * (y0*y1*y2*y3*y4) := by
+  have key : (y0^5 + y1^5 + y2^5 + y3^5 + y4^5) - 5 * (y0*y1*y2*y3*y4) =
+      ((y0^4 + y1^4 + y2^4 + y3^4 + y4^4) - (1/2) * (y0 + y1 + y2 + y3 + y4) * (y0^3 + y1^3 + y2^3 + y3^3 + y4^3) - (y0*y1*y2*y3 + y0*y1*y2*y4 + y0*y1*y3*y4 + y0*y2*y3*y4 + y1*y2*y3*y4)) * (y0 + y1 + y2 + y3 + y4) +
+      ((y0*y1*y2 + y0*y1*y3 + y0*y1*y4 + y0*y2*y3 + y0*y2*y4 + y0*y3*y4 + y1*y2*y3 + y1*y2*y4 + y1*y3*y4 + y2*y3*y4) + (1/2) * (y0^3 + y1^3 + y2^3 + y3^3 + y4^3)) * (y0^2 + y1^2 + y2^2 + y3^2 + y4^2) := by ring
+  rw [h1, h2] at key
+  linarith [key]
+
+theorem aoki25_surface_subset_fermat {x0 x1 x2 x3 x4 x5 c : ℚ} (hc : c ^ 5 = -5)
+    (h1 : x0^5 + x1^5 + x2^5 + x3^5 + x4^5 = 0)
+    (h2 : x0^10 + x1^10 + x2^10 + x3^10 + x4^10 = 0)
+    (h3 : x5 ^ 5 = c * (x0 * x1 * x2 * x3 * x4)) :
+    x0^25 + x1^25 + x2^25 + x3^25 + x4^25 + x5^25 = 0 := by
+  have h2' : (x0^5)^2 + (x1^5)^2 + (x2^5)^2 + (x3^5)^2 + (x4^5)^2 = 0 := by
+    linear_combination h2
+  have hN := newton_p5_of_p1_p2 h1 h2'
+  have hx5 : x5 ^ 25 = -5 * ((x0^5) * (x1^5) * (x2^5) * (x3^5) * (x4^5)) := by
+    calc x5 ^ 25 = (x5 ^ 5) ^ 5 := by ring
+      _ = (c * (x0 * x1 * x2 * x3 * x4)) ^ 5 := by rw [h3]
+      _ = -5 * ((x0^5) * (x1^5) * (x2^5) * (x3^5) * (x4^5)) := by
+          rw [mul_pow, hc]; ring
+  linear_combination hN + hx5
+
+theorem aoki_alpha25_isHodgeChar :
+    IsHodgeChar 25 [1, 6, 11, 16, 21, 20] := by
+  have h := distributionWord_isHodgeChar (p := 5) (q := 5) (a := 1)
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  have hlist : ((List.range 5).map (fun j => 1 + j * 5)) ++ [20] =
+      [1, 6, 11, 16, 21, 20] := by decide
+  rw [show (5 * 5 : ℕ) - 5 * 1 = 20 from rfl, hlist] at h
+  exact h
+
 /-! ## Certificates -/
 
 /-- Finite Stickelberger certificate for `m = 3`. -/
@@ -1262,3 +1306,5 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.gamma33_isHodgeChar
 #print axioms FermatStickelbergerAllDim.gamma35_isHodgeChar
 #print axioms FermatStickelbergerAllDim.gamma39_isHodgeChar
+#print axioms FermatStickelbergerAllDim.aoki25_surface_subset_fermat
+#print axioms FermatStickelbergerAllDim.aoki_alpha25_isHodgeChar
