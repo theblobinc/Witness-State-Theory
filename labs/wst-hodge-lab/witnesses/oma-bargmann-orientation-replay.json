@@ -1,0 +1,211 @@
+{
+  "scope": "exact finite ordered affine identities and algebra, not a Lean proof of H1",
+  "subdivision": {
+    "1": {
+      "subdivision_terms": 2,
+      "ordered_chain_map": true,
+      "homotopy_terms": 1,
+      "ordered_chain_homotopy": true
+    },
+    "2": {
+      "subdivision_terms": 6,
+      "ordered_chain_map": true,
+      "homotopy_terms": 4,
+      "ordered_chain_homotopy": true
+    },
+    "3": {
+      "subdivision_terms": 24,
+      "ordered_chain_map": true
+    }
+  },
+  "octant_cycle_boundary_zero": true,
+  "four_point_directed_edges": 12,
+  "bloch_trace_symbolic_identity": true,
+  "octants": [
+    {
+      "vertices": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "weight": -1,
+      "trace_real": "1/4",
+      "trace_imag": "1/4",
+      "phase_units_pi_over_4": 1
+    },
+    {
+      "vertices": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "weight": 1,
+      "trace_real": "1/4",
+      "trace_imag": "-1/4",
+      "phase_units_pi_over_4": -1
+    },
+    {
+      "vertices": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "weight": 1,
+      "trace_real": "1/4",
+      "trace_imag": "-1/4",
+      "phase_units_pi_over_4": -1
+    },
+    {
+      "vertices": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "weight": -1,
+      "trace_real": "1/4",
+      "trace_imag": "1/4",
+      "phase_units_pi_over_4": 1
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "weight": 1,
+      "trace_real": "1/4",
+      "trace_imag": "-1/4",
+      "phase_units_pi_over_4": -1
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "weight": -1,
+      "trace_real": "1/4",
+      "trace_imag": "1/4",
+      "phase_units_pi_over_4": 1
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "weight": -1,
+      "trace_real": "1/4",
+      "trace_imag": "1/4",
+      "phase_units_pi_over_4": 1
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "weight": 1,
+      "trace_real": "1/4",
+      "trace_imag": "-1/4",
+      "phase_units_pi_over_4": -1
+    }
+  ],
+  "total_phase_units_pi_over_4": -8
+}
