@@ -1,0 +1,41 @@
+{
+  "host": "tbi-production-4",
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "results": [
+    {
+      "file": "lean/drafts/OMAGenericAvoidanceMinor.lean",
+      "sha256": "6a74c6ff4286897062c24a6d2a492ed0243a678a1c8ce0f2368974aeceabf553",
+      "exit_code": 0,
+      "axiom_audit_pass": true,
+      "output": "'WST.Hodge.OMA.generic_minor_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "lean/drafts/TwoTateSlotCounting.lean",
+      "sha256": "a84e4a4bf1faec92afbc22583a38dd89425ffa93657f763abafc25abc4b481b1",
+      "exit_code": 0,
+      "axiom_audit_pass": true,
+      "output": "/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/TwoTateSlotCounting.lean:101:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [CentralFinset]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/TwoTateSlotCounting.lean:129:4: warning: This simp argument is unused:\n  Fintype.card_fun\n\nHint: Omit it from the simp argument list.\n  [apply] simp [FullSlotIndex, Fintype.card_sigma, Fintype.card_prod, Nat.mul_assoc]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'CycleHesse.TwoTateSlotCounting.wordWeight_central_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateSlotCounting.centralBoolWord_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateSlotCounting.fullSlotIndex_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateSlotCounting.centralSlotIndex_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateSlotCounting.totalDimension_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateSlotCounting.centralDimension_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "lean/drafts/TwoTateStage1_Weight.lean",
+      "sha256": "265d05ab1a69e254f574f93f9a73577b5dd7a26982b590eb8b6ae56f82508091",
+      "exit_code": 0,
+      "axiom_audit_pass": true,
+      "output": "'CycleHesse.TwoTateStage1Weight.weightMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "lean/drafts/TwoTateWordCore.lean",
+      "sha256": "da7e084ad419359df42d082ff5dac83da1769ee2e02dcff393e17e10d8c9d7dd",
+      "exit_code": 0,
+      "axiom_audit_pass": true,
+      "output": "'CycleHesse.TwoTateWordOperators.downAt_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateWordOperators.downMap_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateWordOperators.total_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleHesse.TwoTateWordOperators.raising_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "lean/drafts/OMAPerfectPairingLeaf.lean",
+      "sha256": "34aa7b46ca9698b787bf8b1ce8c2108bb292aee71113d3a1e66c3aaddd4074fc",
+      "exit_code": 0,
+      "axiom_audit_pass": true,
+      "output": "'OMA.PerfectPairingLeaf.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OMA.PerfectPairingLeaf.rank_le_twice_codim' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OMA.PerfectPairingLeaf.pairing_iff_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "host": "tbi-production-4",
+  "project": "/datastore2/xavi-wg/math/Witness-State-Theory/campaign/wst435/proj435",
+  "toolchain": "Lean 4.35.0",
+  "date": "2026-12-29",
+  "diagnostic": {
+    "command": "lake env lean /tmp/OMACombinedAudit-20261229.lean",
+    "sha256": "41ff9614410585145f1a71bd2a743e0d3c8d17c415c89079ba01090dc2b9d944",
+    "exit_code": 1,
+    "root_axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "conditional_reductions": {
+      "R_wp_hodge_conjecture_R3.main": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "R_wp_hodge_conjecture_R3_H2_R1.main": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "R_wp_hodge_conjecture_R3_H2_R1_H3_R2.main": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.main": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "supplied_leaf": "failed elaboration; reported sorryAx, not a valid proof"
+  },
+  "repaired_standalone": {
+    "command": "lake env lean /tmp/OMAPerfectPairingLeaf-20261229.lean",
+    "sha256": "34aa7b46ca9698b787bf8b1ce8c2108bb292aee71113d3a1e66c3aaddd4074fc",
+    "exit_code": 0,
+    "axioms": {
+      "OMA.PerfectPairingLeaf.solution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "OMA.PerfectPairingLeaf.rank_le_twice_codim": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "OMA.PerfectPairingLeaf.pairing_iff_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "stdout": [
+      "'OMA.PerfectPairingLeaf.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.PerfectPairingLeaf.rank_le_twice_codim' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.PerfectPairingLeaf.pairing_iff_rank' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  }
+}

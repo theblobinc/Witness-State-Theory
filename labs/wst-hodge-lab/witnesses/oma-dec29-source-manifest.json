@@ -1,0 +1,35 @@
+{
+  "source": "User supplied Dec 29, 2026 Lean proof-tree inputs",
+  "ordered_files": [
+    {
+      "file": "S_wp_hodge_conjecture.lean",
+      "sha256": "6954a057e3d9887865477bcf824615de844795b7ee87f69b761aa3e11f847ced",
+      "bytes": 8428
+    },
+    {
+      "file": "R_wp_hodge_conjecture_R3.lean",
+      "sha256": "eb6b93f63d3d926e77fd0a581c97a4ab6832e110b7cc7a73ebc18ecd12a8e61c",
+      "bytes": 8629
+    },
+    {
+      "file": "R_wp_hodge_conjecture_R3_H2_R1.lean",
+      "sha256": "b4d825fd9c4b846ce2b553cbd4b1bd86bfa85a171b58a7d35d9bb0e49a48551a",
+      "bytes": 7894
+    },
+    {
+      "file": "R_wp_hodge_conjecture_R3_H2_R1_H3_R2.lean",
+      "sha256": "cc1d6634dc06c2afc3583c3e36e81ff4b06080b581a4f8c2e1da2f5fa8e0e943",
+      "bytes": 31405
+    },
+    {
+      "file": "R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.lean",
+      "sha256": "9789b14d8ca37f4ebf2cae90563ae502373cd929b5b186d5871e0bb398fb886e",
+      "bytes": 6684
+    },
+    {
+      "file": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H3.lean",
+      "sha256": "246595cdb1a7ce9f08380fcca249079206561a6f9202d28630d1a37b3b4dfb55",
+      "bytes": 7567
+    }
+  ]
+}
