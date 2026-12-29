@@ -1,0 +1,27 @@
+{
+  "scope": "exact finite affine identities in collaborator center-first convention; no Lean compilation or uniform-continuity claim",
+  "dimensions": {
+    "1": {
+      "ordered_terms": 2,
+      "chain_map": true,
+      "nested_descending": true,
+      "reference_sup_mesh": "1/2",
+      "homotopy_terms": 1,
+      "chain_homotopy": true
+    },
+    "2": {
+      "ordered_terms": 6,
+      "chain_map": true,
+      "nested_descending": true,
+      "reference_sup_mesh": "2/3",
+      "homotopy_terms": 4,
+      "chain_homotopy": true
+    },
+    "3": {
+      "ordered_terms": 24,
+      "chain_map": true,
+      "nested_descending": true,
+      "reference_sup_mesh": "3/4"
+    }
+  }
+}
