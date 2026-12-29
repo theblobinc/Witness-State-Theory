@@ -1,0 +1,137 @@
+{
+  "exhaustive_matching_cases": 11432,
+  "frontier": [
+    {
+      "defect": 6,
+      "degree": 70,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 69,
+      "word": [
+        1,
+        20,
+        24,
+        42,
+        61,
+        62
+      ]
+    },
+    {
+      "defect": 6,
+      "degree": 110,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 109,
+      "word": [
+        1,
+        24,
+        62,
+        71,
+        81,
+        91
+      ]
+    },
+    {
+      "defect": 6,
+      "degree": 110,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 109,
+      "word": [
+        1,
+        31,
+        55,
+        71,
+        81,
+        91
+      ]
+    },
+    {
+      "defect": 6,
+      "degree": 114,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 113,
+      "word": [
+        1,
+        7,
+        78,
+        79,
+        86,
+        91
+      ]
+    },
+    {
+      "defect": 6,
+      "degree": 114,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 113,
+      "word": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ]
+    },
+    {
+      "defect": 6,
+      "degree": 114,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 113,
+      "word": [
+        1,
+        13,
+        43,
+        80,
+        102,
+        103
+      ]
+    },
+    {
+      "defect": 6,
+      "degree": 140,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 139,
+      "word": [
+        2,
+        40,
+        48,
+        84,
+        122,
+        124
+      ]
+    },
+    {
+      "defect": 6,
+      "degree": 168,
+      "distance_lower_bound_to_paired_terminal": 2,
+      "hodge": true,
+      "maximum_matching": 0,
+      "one_pair_stabilizations": 167,
+      "word": [
+        1,
+        25,
+        79,
+        121,
+        127,
+        151
+      ]
+    }
+  ],
+  "frontier_source_sha256": "bf7ff6106638bd21f0349e9c8be1420e4b3012c871fddf82c7cf3aea8feec15f",
+  "input_file_sha256": "7bc0a5095f5154d431af0dfa5294cdf72ba672f107fddd24e2268895ae4c506c",
+  "schema": "wst-fermat-clique-defect/v1",
+  "scope": "Exact complementary matching and arithmetic lower bound only; no new geometric realization."
+}
