@@ -1,0 +1,21 @@
+{
+  "complex_conjugation_translation_commutator_surjective": true,
+  "cyclotomic_group_order": 36,
+  "dihedral_commutator": [
+    2,
+    3,
+    0,
+    1
+  ],
+  "individual_full_field_degree": 4104,
+  "joint_full_field_degree": 77976,
+  "odd_action_kernel": [
+    1
+  ],
+  "schema": "wst-fermat-114-galois-field-obstruction/v1",
+  "scope": "Finite group arithmetic conditional on prior explicit Jacobi fields; field-of-definition obstruction, not a nonalgebraicity proof.",
+  "sign_flip_lifts_mod114": [
+    5,
+    13
+  ]
+}
