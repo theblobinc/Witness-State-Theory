@@ -1,0 +1,230 @@
+{
+  "all_rows_sha256": "9b700c32db6cd2ca7f24836c99d470ecc00eb06c59f24a6ef5271bbf63eb7807",
+  "degree114_negative_controls": [
+    {
+      "alpha": [
+        1,
+        7,
+        78,
+        79,
+        86,
+        91
+      ],
+      "nonzero": 0,
+      "pairings_checked": 15
+    },
+    {
+      "alpha": [
+        1,
+        13,
+        43,
+        72,
+        103,
+        110
+      ],
+      "nonzero": 0,
+      "pairings_checked": 15
+    },
+    {
+      "alpha": [
+        1,
+        13,
+        43,
+        80,
+        102,
+        103
+      ],
+      "nonzero": 0,
+      "pairings_checked": 15
+    }
+  ],
+  "orders": [
+    2,
+    300
+  ],
+  "paired_geometric_controls": [
+    {
+      "alpha": [
+        1,
+        5,
+        1,
+        5,
+        1,
+        5
+      ],
+      "degree": 6,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "1/3"
+    },
+    {
+      "alpha": [
+        1,
+        24,
+        1,
+        24,
+        1,
+        24
+      ],
+      "degree": 25,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "4/5"
+    },
+    {
+      "alpha": [
+        1,
+        48,
+        1,
+        48,
+        1,
+        48
+      ],
+      "degree": 49,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "6/7"
+    },
+    {
+      "alpha": [
+        1,
+        69,
+        1,
+        69,
+        1,
+        69
+      ],
+      "degree": 70,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "12/35"
+    },
+    {
+      "alpha": [
+        1,
+        109,
+        1,
+        109,
+        1,
+        109
+      ],
+      "degree": 110,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "4/11"
+    },
+    {
+      "alpha": [
+        1,
+        113,
+        1,
+        113,
+        1,
+        113
+      ],
+      "degree": 114,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "6/19"
+    },
+    {
+      "alpha": [
+        1,
+        139,
+        1,
+        139,
+        1,
+        139
+      ],
+      "degree": 140,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "12/35"
+    },
+    {
+      "alpha": [
+        1,
+        167,
+        1,
+        167,
+        1,
+        167
+      ],
+      "degree": 168,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "2/7"
+    },
+    {
+      "alpha": [
+        1,
+        299,
+        1,
+        299,
+        1,
+        299
+      ],
+      "degree": 300,
+      "matching_count": 15,
+      "nonzero": 6,
+      "nonzero_pairing": "4/15"
+    }
+  ],
+  "projector_checks": 299,
+  "rational_heat_equation_orders": [
+    6,
+    25,
+    49,
+    114,
+    300
+  ],
+  "schema": "wst-hodge-prime-angle-filter/v1",
+  "scope": "Exact finite group algebra and classical linear-plane intersection formula; no novel nonpaired cycle.",
+  "selected_projectors": [
+    {
+      "order": 6,
+      "primes": [
+        2,
+        3
+      ],
+      "projector_trace": 2,
+      "support": 6
+    },
+    {
+      "order": 25,
+      "primes": [
+        5
+      ],
+      "projector_trace": 20,
+      "support": 5
+    },
+    {
+      "order": 49,
+      "primes": [
+        7
+      ],
+      "projector_trace": 42,
+      "support": 7
+    },
+    {
+      "order": 114,
+      "primes": [
+        2,
+        3,
+        19
+      ],
+      "projector_trace": 36,
+      "support": 114
+    },
+    {
+      "order": 300,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "projector_trace": 80,
+      "support": 30
+    }
+  ]
+}
