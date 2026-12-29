@@ -1,0 +1,391 @@
+{
+  "schema": "wst-hodge-universal-gradient-bridge/v1",
+  "controls": {
+    "positive": {
+      "G": "23455108493238*x**4*y**4 + 2257400891278*x**4*y**3 + 191731162950*x**4*y**2 + 13346733150*x**4*y + 624348675*x**4 + 3984535014398*x**3*y**4 + 403988843614*x**3*y**3 + 36400306942*x**3*y**2 + 2717434590*x**3*y + 139488705*x**3 + 605475068606*x**2*y**4 + 65158478838*x**2*y**3 + 6284075054*x**2*y**2 + 508854118*x**2*y + 29180235*x**2 + 77134180950*x*y**4 + 8917915766*x*y**3 + 934114358*x*y**2 + 83593878*x*y + 5521177*x + 6980970346*y**4 + 893510114*y**3 + 105678586*y**2 + 11042354*y + 937081",
+      "H": "w**2 - 23455108493238*x**4*y**4 - 2257400891278*x**4*y**3 - 191731162950*x**4*y**2 - 13346733150*x**4*y - 624348675*x**4 - 3984535014398*x**3*y**4 - 403988843614*x**3*y**3 - 36400306942*x**3*y**2 - 2717434590*x**3*y - 139488705*x**3 - 605475068606*x**2*y**4 - 65158478838*x**2*y**3 - 6284075054*x**2*y**2 - 508854118*x**2*y - 29180235*x**2 - 77134180950*x*y**4 - 8917915766*x*y**3 - 934114358*x*y**2 - 83593878*x*y - 5521177*x - 6980970346*y**4 - 893510114*y**3 - 105678586*y**2 - 11042354*y - 937081",
+      "poisson_tensor": [
+        [
+          "0",
+          "2*w",
+          "93820433972952*x**4*y**3 + 6772202673834*x**4*y**2 + 383462325900*x**4*y + 13346733150*x**4 + 15938140057592*x**3*y**3 + 1211966530842*x**3*y**2 + 72800613884*x**3*y + 2717434590*x**3 + 2421900274424*x**2*y**3 + 195475436514*x**2*y**2 + 12568150108*x**2*y + 508854118*x**2 + 308536723800*x*y**3 + 26753747298*x*y**2 + 1868228716*x*y + 83593878*x + 27923881384*y**3 + 2680530342*y**2 + 211357172*y + 11042354"
+        ],
+        [
+          "-2*w",
+          "0",
+          "-93820433972952*x**3*y**4 - 9029603565112*x**3*y**3 - 766924651800*x**3*y**2 - 53386932600*x**3*y - 2497394700*x**3 - 11953605043194*x**2*y**4 - 1211966530842*x**2*y**3 - 109200920826*x**2*y**2 - 8152303770*x**2*y - 418466115*x**2 - 1210950137212*x*y**4 - 130316957676*x*y**3 - 12568150108*x*y**2 - 1017708236*x*y - 58360470*x - 77134180950*y**4 - 8917915766*y**3 - 934114358*y**2 - 83593878*y - 5521177"
+        ],
+        [
+          "-93820433972952*x**4*y**3 - 6772202673834*x**4*y**2 - 383462325900*x**4*y - 13346733150*x**4 - 15938140057592*x**3*y**3 - 1211966530842*x**3*y**2 - 72800613884*x**3*y - 2717434590*x**3 - 2421900274424*x**2*y**3 - 195475436514*x**2*y**2 - 12568150108*x**2*y - 508854118*x**2 - 308536723800*x*y**3 - 26753747298*x*y**2 - 1868228716*x*y - 83593878*x - 27923881384*y**3 - 2680530342*y**2 - 211357172*y - 11042354",
+          "93820433972952*x**3*y**4 + 9029603565112*x**3*y**3 + 766924651800*x**3*y**2 + 53386932600*x**3*y + 2497394700*x**3 + 11953605043194*x**2*y**4 + 1211966530842*x**2*y**3 + 109200920826*x**2*y**2 + 8152303770*x**2*y + 418466115*x**2 + 1210950137212*x*y**4 + 130316957676*x*y**3 + 12568150108*x*y**2 + 1017708236*x*y + 58360470*x + 77134180950*y**4 + 8917915766*y**3 + 934114358*y**2 + 83593878*y + 5521177",
+          "0"
+        ]
+      ],
+      "casimir": "H",
+      "rank_two_patch": "w != 0",
+      "minor": "4*w**2",
+      "hamiltonian_fields": [
+        [
+          "0",
+          "-2*w",
+          "-93820433972952*x**4*y**3 - 6772202673834*x**4*y**2 - 383462325900*x**4*y - 13346733150*x**4 - 15938140057592*x**3*y**3 - 1211966530842*x**3*y**2 - 72800613884*x**3*y - 2717434590*x**3 - 2421900274424*x**2*y**3 - 195475436514*x**2*y**2 - 12568150108*x**2*y - 508854118*x**2 - 308536723800*x*y**3 - 26753747298*x*y**2 - 1868228716*x*y - 83593878*x - 27923881384*y**3 - 2680530342*y**2 - 211357172*y - 11042354"
+        ],
+        [
+          "2*w",
+          "0",
+          "93820433972952*x**3*y**4 + 9029603565112*x**3*y**3 + 766924651800*x**3*y**2 + 53386932600*x**3*y + 2497394700*x**3 + 11953605043194*x**2*y**4 + 1211966530842*x**2*y**3 + 109200920826*x**2*y**2 + 8152303770*x**2*y + 418466115*x**2 + 1210950137212*x*y**4 + 130316957676*x*y**3 + 12568150108*x*y**2 + 1017708236*x*y + 58360470*x + 77134180950*y**4 + 8917915766*y**3 + 934114358*y**2 + 83593878*y + 5521177"
+        ]
+      ],
+      "algebraic_fiber": "H=0; global K3 model from earlier smooth branch certificate"
+    },
+    "negative": {
+      "tensor": [
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "Y"
+        ],
+        [
+          "-1",
+          "-Y",
+          "0"
+        ]
+      ],
+      "rank": 2,
+      "jacobi": true,
+      "hamiltonian_fields": [
+        [
+          "1",
+          "Y",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "leaf": "Y=exp(X), Z free",
+      "zariski_closure_dimension": 3,
+      "scope": "Poisson tensor times polynomial gradients need not give algebraic leaves"
+    }
+  },
+  "universal_dependencies": {
+    "nodes": [
+      {
+        "id": "fiber_component",
+        "statement": "Independent rational first integrals at a smooth point give an algebraic fiber component of expected dimension.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "local_cycle_equations",
+        "statement": "Every irreducible algebraic subvariety in smooth X admits such local rational equations generically.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "rational_separation",
+        "statement": "Detection of every rational functional nonzero on target is equivalent to membership in a rational span.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "product_pairing",
+        "statement": "Given a detected algebraic k-cycle, its product with P1 gives the degree 2k+2 pairing.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "projective_support",
+        "statement": "Finite unions and Segre product give closed support of dimension <=k+1.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "resolution_lifting",
+        "statement": "Classical Deligne weight-image lifting and Lefschetz (1,1) final support step.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "ordinary_slicing",
+        "statement": "Classical support-lowering slicing and topology; Lean comparison not certified.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "middle_reduction",
+        "statement": "Middle-dimensional HC on all even-dimensional smooth projective varieties implies rational HC.",
+        "status": "CLASSICAL_LEMMA"
+      },
+      {
+        "id": "target_detector",
+        "statement": "OPEN: for every target rational Hodge class and detecting functional, find rational first-integral fiber component with nonzero pairing.",
+        "status": "OPEN"
+      },
+      {
+        "id": "gradient_cycle_realization",
+        "statement": "Every rational Hodge class is in the span of gradient fiber components.",
+        "status": "OPEN"
+      },
+      {
+        "id": "oma_H1_classical",
+        "statement": "Classical universal OMA product witness.",
+        "status": "OPEN"
+      },
+      {
+        "id": "fixed_middle_HC",
+        "statement": "Middle-dimensional rational HC on all smooth projective varieties.",
+        "status": "OPEN"
+      },
+      {
+        "id": "millennium_HC",
+        "statement": "Full rational Millennium Hodge conjecture.",
+        "status": "OPEN"
+      },
+      {
+        "id": "oma_kernel_comparison",
+        "statement": "OPEN: kernel-checked chain and geometric comparison to exact upstream definitions.",
+        "status": "OPEN"
+      },
+      {
+        "id": "oma_H1_kernel",
+        "statement": "Kernel proof of actual OMA H1.",
+        "status": "OPEN"
+      }
+    ],
+    "hyperedges": [
+      {
+        "premises": [],
+        "conclusion": "fiber_component",
+        "cost": 1,
+        "id": "9a4cae930ca2f4d4e623e401b31f7664248f34890aa889efba8b86456728ea43"
+      },
+      {
+        "premises": [],
+        "conclusion": "local_cycle_equations",
+        "cost": 1,
+        "id": "ef4f5b32220101f75864fe8fafaa85e77810def93f85e6f17b1c933ea82e8819"
+      },
+      {
+        "premises": [],
+        "conclusion": "rational_separation",
+        "cost": 1,
+        "id": "1b18d843678b11a43d6f77132109e2b83104c5e2854e5a97679917d26788cc85"
+      },
+      {
+        "premises": [],
+        "conclusion": "product_pairing",
+        "cost": 1,
+        "id": "a3fada415e0c095c35f0790ce0c27fbfcca19099dec6ebc85d657d2cbacbdf7f"
+      },
+      {
+        "premises": [],
+        "conclusion": "projective_support",
+        "cost": 1,
+        "id": "c42f19938c2c00cf3956c33db4e241288f2b777dfae1be1d5adb6a27bf6b7e53"
+      },
+      {
+        "premises": [],
+        "conclusion": "resolution_lifting",
+        "cost": 1,
+        "id": "0399844915af8ded0b37536994a10adb0bf27f82f72394a91812ee91d5e98a26"
+      },
+      {
+        "premises": [],
+        "conclusion": "ordinary_slicing",
+        "cost": 1,
+        "id": "216d3a548cea29cd4f1bcd81b52c34f38064740798494bf7cd91a2083c801454"
+      },
+      {
+        "premises": [],
+        "conclusion": "middle_reduction",
+        "cost": 1,
+        "id": "f937a12af9a2f4bd3a1cd10a4daa72b56e6bb50e7d31dba45fe0ae04d0af7aee"
+      },
+      {
+        "premises": [
+          "target_detector",
+          "fiber_component",
+          "rational_separation"
+        ],
+        "conclusion": "gradient_cycle_realization",
+        "cost": 1,
+        "id": "87dc163567f5be0120836df99e51f5cd91beda0784a896c3ab6438b01998a700"
+      },
+      {
+        "premises": [
+          "target_detector",
+          "fiber_component",
+          "product_pairing",
+          "projective_support"
+        ],
+        "conclusion": "oma_H1_classical",
+        "cost": 1,
+        "id": "1536c3477f3eac878d1db95c52c4c249a251a0be4901fcffc878cf25bd2b080d"
+      },
+      {
+        "premises": [
+          "oma_H1_classical",
+          "ordinary_slicing",
+          "resolution_lifting",
+          "rational_separation"
+        ],
+        "conclusion": "fixed_middle_HC",
+        "cost": 1,
+        "id": "b888a9c2cb08a7e875a1f4b893017053613979c942effa50e2d4344718664931"
+      },
+      {
+        "premises": [
+          "gradient_cycle_realization"
+        ],
+        "conclusion": "fixed_middle_HC",
+        "cost": 1,
+        "id": "8a5c1f7b5c9684a9df15a774b055e9ff42b66d7b65d64cc3b4a8fcf3f5392f69"
+      },
+      {
+        "premises": [
+          "fixed_middle_HC",
+          "middle_reduction"
+        ],
+        "conclusion": "millennium_HC",
+        "cost": 1,
+        "id": "1e04fe566b00b3105b5d84bd1da6a478a5409d6d0fe020a7ed4a9672fdce5d5c"
+      },
+      {
+        "premises": [
+          "oma_H1_classical",
+          "oma_kernel_comparison"
+        ],
+        "conclusion": "oma_H1_kernel",
+        "cost": 1,
+        "id": "c7aad26ce4c3ec12093b9ae2b3661b266ca47c7637b24ca7f5b7f168df6efaae"
+      }
+    ],
+    "actual_paths": {
+      "fiber_component": {
+        "cost": 1,
+        "edge": "9a4cae930ca2f4d4e623e401b31f7664248f34890aa889efba8b86456728ea43",
+        "premises": []
+      },
+      "local_cycle_equations": {
+        "cost": 1,
+        "edge": "ef4f5b32220101f75864fe8fafaa85e77810def93f85e6f17b1c933ea82e8819",
+        "premises": []
+      },
+      "middle_reduction": {
+        "cost": 1,
+        "edge": "f937a12af9a2f4bd3a1cd10a4daa72b56e6bb50e7d31dba45fe0ae04d0af7aee",
+        "premises": []
+      },
+      "ordinary_slicing": {
+        "cost": 1,
+        "edge": "216d3a548cea29cd4f1bcd81b52c34f38064740798494bf7cd91a2083c801454",
+        "premises": []
+      },
+      "product_pairing": {
+        "cost": 1,
+        "edge": "a3fada415e0c095c35f0790ce0c27fbfcca19099dec6ebc85d657d2cbacbdf7f",
+        "premises": []
+      },
+      "projective_support": {
+        "cost": 1,
+        "edge": "c42f19938c2c00cf3956c33db4e241288f2b777dfae1be1d5adb6a27bf6b7e53",
+        "premises": []
+      },
+      "rational_separation": {
+        "cost": 1,
+        "edge": "1b18d843678b11a43d6f77132109e2b83104c5e2854e5a97679917d26788cc85",
+        "premises": []
+      },
+      "resolution_lifting": {
+        "cost": 1,
+        "edge": "0399844915af8ded0b37536994a10adb0bf27f82f72394a91812ee91d5e98a26",
+        "premises": []
+      }
+    },
+    "hypothetical_paths_if_detector_proved": {
+      "fiber_component": {
+        "cost": 1,
+        "edge": "9a4cae930ca2f4d4e623e401b31f7664248f34890aa889efba8b86456728ea43",
+        "premises": []
+      },
+      "fixed_middle_HC": {
+        "cost": 5,
+        "edge": "8a5c1f7b5c9684a9df15a774b055e9ff42b66d7b65d64cc3b4a8fcf3f5392f69",
+        "premises": [
+          "gradient_cycle_realization"
+        ]
+      },
+      "gradient_cycle_realization": {
+        "cost": 4,
+        "edge": "87dc163567f5be0120836df99e51f5cd91beda0784a896c3ab6438b01998a700",
+        "premises": [
+          "target_detector",
+          "fiber_component",
+          "rational_separation"
+        ]
+      },
+      "local_cycle_equations": {
+        "cost": 1,
+        "edge": "ef4f5b32220101f75864fe8fafaa85e77810def93f85e6f17b1c933ea82e8819",
+        "premises": []
+      },
+      "middle_reduction": {
+        "cost": 1,
+        "edge": "f937a12af9a2f4bd3a1cd10a4daa72b56e6bb50e7d31dba45fe0ae04d0af7aee",
+        "premises": []
+      },
+      "millennium_HC": {
+        "cost": 7,
+        "edge": "1e04fe566b00b3105b5d84bd1da6a478a5409d6d0fe020a7ed4a9672fdce5d5c",
+        "premises": [
+          "fixed_middle_HC",
+          "middle_reduction"
+        ]
+      },
+      "oma_H1_classical": {
+        "cost": 5,
+        "edge": "1536c3477f3eac878d1db95c52c4c249a251a0be4901fcffc878cf25bd2b080d",
+        "premises": [
+          "target_detector",
+          "fiber_component",
+          "product_pairing",
+          "projective_support"
+        ]
+      },
+      "ordinary_slicing": {
+        "cost": 1,
+        "edge": "216d3a548cea29cd4f1bcd81b52c34f38064740798494bf7cd91a2083c801454",
+        "premises": []
+      },
+      "product_pairing": {
+        "cost": 1,
+        "edge": "a3fada415e0c095c35f0790ce0c27fbfcca19099dec6ebc85d657d2cbacbdf7f",
+        "premises": []
+      },
+      "projective_support": {
+        "cost": 1,
+        "edge": "c42f19938c2c00cf3956c33db4e241288f2b777dfae1be1d5adb6a27bf6b7e53",
+        "premises": []
+      },
+      "rational_separation": {
+        "cost": 1,
+        "edge": "1b18d843678b11a43d6f77132109e2b83104c5e2854e5a97679917d26788cc85",
+        "premises": []
+      },
+      "resolution_lifting": {
+        "cost": 1,
+        "edge": "0399844915af8ded0b37536994a10adb0bf27f82f72394a91812ee91d5e98a26",
+        "premises": []
+      },
+      "target_detector": {
+        "cost": 1,
+        "edge": "HYPOTHETICAL_NOT_EVIDENCE",
+        "premises": []
+      }
+    },
+    "universal_detector_open": true,
+    "kernel_comparison_open": true,
+    "scope": "classical implication map, not a kernel proof; hypothetical seed never imported as evidence"
+  }
+}
