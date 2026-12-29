@@ -3,7 +3,8 @@
 import json,sqlite3,hashlib,subprocess,sys,time,fcntl
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent;STATE=ROOT/'recursive-state'
-INDEX=ROOT.parent/'corpus-index';STORE=INDEX/'store'
+# Canonical index: <repo>/corpus/corpus-index (as in motif_refresh.py / structural_v1.py).
+INDEX=ROOT.parent.parent/'corpus'/'corpus-index';STORE=INDEX/'store'
 TOPICS={
  'collatz-compose':('guarded affine recurrence composition integer valuations',('lab','books')),
  'duo-refinement':('witness blindness exact matrix rank center derived algebra invariant',('lab','langlands-handbook')),
@@ -18,6 +19,7 @@ def main():
     try:fcntl.flock(guard,fcntl.LOCK_EX|fcntl.LOCK_NB)
     except BlockingIOError:return
     if (STORE/'.cycle.lock').exists():print('context deferred: index writer');return
+    if not (INDEX/'query_index.py').is_file() or not (STORE/'chunks_meta.jsonl').is_file():print('context deferred: index missing');return
     db=sqlite3.connect(STATE/'jobs.sqlite3',timeout=15)
     db.execute("""create table if not exists cross_context(job text,scope text,query text,result text,observed real,primary key(job,scope))""");db.commit()
     sources=db.execute("select job,domain from cross_tasks where state='done' and published=1 order by case_id,domain").fetchall()

@@ -106,7 +106,9 @@ def main():
         a.receipt.write_text(json.dumps(receipt, indent=2) + "\n")
         if not ok: return 1
     for entry in manifest["staged_drafts"]:
-        name = entry["draft"]
+        name = entry.get("draft")
+        if not name:
+            continue  # duplicate_not_staged manifest record
         if a.only_leaves is not None and not any(s in name for s in a.only_leaves):
             continue
         src = LAB / "lean/drafts" / name

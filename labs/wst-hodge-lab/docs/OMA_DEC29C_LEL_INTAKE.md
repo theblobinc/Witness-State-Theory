@@ -100,6 +100,34 @@ Closure counting above treats alternative reductions for the same target
 (`R2.H3` via R1/R2/R3; `R2.H3.R3.H1` via R1/R2) as separate node sets, so
 54 is an upper-bound frontier, not a minimal one.
 
+## Upstream submission status (checked 2026-12-29)
+
+The associate's upstream pipeline (report archived as
+[`witnesses/oma-dec29c-upstream-wave-report.txt`](../witnesses/oma-dec29c-upstream-wave-report.txt))
+reports 25/25 modules verified on Lean v4.33.1 with the OMA lint suite.
+That is upstream-side verification under the upstream toolchain; this
+lab's independent replay above covers the 21 reductions + 13 leaves
+delivered here, under Lean 4.35.0.
+
+The first public batch is [open-math-agents PR #405404](https://github.com/lefttosolve2/open-math-agents/pull/405404)
+(`patrickkelava1994-bot:batch-wp-hodge-wave1`, head `f201f138`, opened
+2026-12-29T18:22:15Z, still open at check time): 4 files, +3,380 lines —
+proofs `R2.H3.R3.H1.R1.H1` and `R3.H2.R1.H3.R2.H2.R1.H3` (byte-identical
+to the originals staged here, modulo our appended `#print` line), plus
+reductions `R2.H3.R3.H1.R2` and `R3.H2.R1.H3.R2.H4.R1`. This is a
+preliminary arithmetic/infrastructure batch, not a Hodge proof submission;
+three further files are already in upstream PR #402823 per the report.
+
+Not yet delivered to this lab: the two master scaffold files named in the
+report (`HodgeJackpotMasterScaffold.lean`,
+`HodgeDeRhamLefschetzAndCycleConstructor.lean`, claiming a conditional
+route to `R2.H3.R3.H1.R2.H2` from a Prime-Fourier correspondence pool).
+They will need the same hash-pinned intake and a circularity audit of the
+pool hypothesis before any lab reliance. Upstream's named next targets on
+resume are `…H4.R1.H3.R1.H2` (Whitney/Stokes smoothing), `…H4.R1.H2` and
+`…H1.R1.H2` (finite homology generation), and `R2.H3.R3.H3.R1.H2`
+(neighborhood deformation).
+
 ## Relation to the Fermat sextic lab programme
 
 These OMA leaves are general topological/algebraic infrastructure for the

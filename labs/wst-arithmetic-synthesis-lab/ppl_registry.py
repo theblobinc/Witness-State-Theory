@@ -1,10 +1,14 @@
 # SPDX-License-Identifier: MIT
 """Bounded prize-catalogue triage on WCAS's existing ledger. Retrieval is not proof."""
-import argparse, fcntl, hashlib, json, os, re, sqlite3, subprocess, sys, time, uuid
+import argparse, datetime, fcntl, hashlib, json, os, re, sqlite3, subprocess, sys, time, uuid
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 STATE=ROOT/'recursive-state'; DB=STATE/'jobs.sqlite3'
-INDEX=ROOT.parent/'corpus-index'; STORE=INDEX/'store'
+# Canonical index: <repo>/corpus/corpus-index (as in motif_refresh.py / structural_v1.py).
+# The former labs/corpus-index path never existed; see tests/test_ppl_registry_index.py.
+INDEX=ROOT.parent.parent/'corpus'/'corpus-index'; STORE=INDEX/'store'
+def index_available():
+    return (INDEX/'query_index.py').is_file() and (STORE/'chunks_meta.jsonl').is_file()
 CAT=ROOT/'PRIZE_PROBLEMS.md'
 def enc(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False)
 def sha(x):return hashlib.sha256(x).hexdigest()
@@ -62,6 +66,11 @@ def seed(db,rows):
             job=sha(enc([r['id'],r['record_sha256'],scope,query]).encode())
             db.execute("insert or ignore into ppl_obligations(job,ppl_id,record_sha,scope,query,state,updated,priority) values(?,?,?,?,?,'ready',?,?)",(job,r['id'],r['record_sha256'],scope,query,time.time(),pr))
     db.execute("update ppl_obligations set state=case when attempts>=3 then 'failed' else 'ready' end,lease=null where state='leased' and expires<?",(time.time(),))
+    # Self-repair: obligations that 'failed' only because the corpus index was
+    # unreachable (missing chunks_meta.jsonl) were never attempted against the
+    # index, so return them to ready with a clean attempt count. Genuine query
+    # failures stay failed. The original error stays in result as provenance.
+    db.execute("update ppl_obligations set state='ready',attempts=0,lease=null,updated=? where state='failed' and result like '%chunks_meta.jsonl%' and result like '%No such file or directory%'",(time.time(),))
     db.commit()
 def meta_stamp():
     p=STORE/'chunks_meta.jsonl'; s=p.stat()
@@ -86,6 +95,9 @@ def retrieve(scope,query):
     return dict(references=result,index_metadata_stamp=list(start),scope=scope,query=query,authority='none',production_eligible=False,mathematical_claim='none',exact_content_identity_checked=True)
 def tick(db):
     if (STORE/'.cycle.lock').exists():return 'deferred-index-writer'
+    # Infrastructure preflight: a missing index is a deferral, not an attempt;
+    # leasing first would burn attempts and eventually fail the obligation.
+    if not index_available():return 'deferred-index-missing'
     db.execute('begin immediate')
     row=db.execute("select job,ppl_id,record_sha,scope,query from ppl_obligations where state='ready' order by priority,attempts,ppl_id,scope limit 1").fetchone()
     if not row:db.commit();return 'all initial retrievals exhausted'
@@ -112,7 +124,8 @@ def tick(db):
         db.execute("update ppl_obligations set state=case when attempts>=3 then 'failed' else 'ready' end,result=?,lease=null,updated=? where job=? and lease=?",(enc({'error':str(e)[:350]}),time.time(),job,token))
         db.commit();return 'retry/defer: '+str(e)[:250]
 def status(db,message):
-    v={'schema':'wcas-ppl-registry/v1','catalogue_sha256':sha(CAT.read_bytes()),'registered':db.execute('select count(*) from ppl_registry where current=1').fetchone()[0],'obligations':dict(db.execute('select state,count(*) from ppl_obligations group by state').fetchall()),'followups':dict(db.execute('select state,count(*) from ppl_followups group by state').fetchall()),'last_tick':message,'authority':'none','external_submission':False,'observed':time.time()}
+    now=time.time()
+    v={'schema':'wcas-ppl-registry/v1','catalogue_sha256':sha(CAT.read_bytes()),'registered':db.execute('select count(*) from ppl_registry where current=1').fetchone()[0],'obligations':dict(db.execute('select state,count(*) from ppl_obligations group by state').fetchall()),'followups':dict(db.execute('select state,count(*) from ppl_followups group by state').fetchall()),'last_tick':message,'authority':'none','external_submission':False,'index':str(INDEX),'index_available':index_available(),'observed':now,'observed_utc':datetime.datetime.fromtimestamp(now,datetime.timezone.utc).isoformat()}
     atomic(STATE/'ppl-registry-status.json',v);print(enc(v),flush=True);return v
 def main(seed_only=False):
     with (STATE/'ppl-registry.lock').open('a') as lock:
