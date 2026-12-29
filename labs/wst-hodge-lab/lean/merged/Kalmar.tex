@@ -1,0 +1,409 @@
+\section{Weighted Kalm\'ar arithmetic, K3 geometry and period certificates}
+\subsection{Exact arithmetic and the nine conductor models}
+For Euler's totient $\varphi$, a twist $z\in\mathbb Z$, and $n>1$, put
+\begin{align}
+K_z(0)&=0,\qquad K_z(1)=1,\\
+K_z(n)&=z\sum_{\substack{d\mid n\\ d>1}}\varphi(d)K_z(n/d).
+\end{align}
+The recurrence and its uniqueness are kernel-verified. At $z=-1$, let
+$*$ be Dirichlet convolution, $\mathbf{1}(n)=1$, $\epsilon(n)=[n=1]$,
+$I(n)=n$ and $\mu$ the M\"obius function. Then
+\begin{align}
+\varphi*K_{-1}&=\epsilon,\quad
+\varphi*\mathbf{1}=I,\quad I*(I\mu)=\epsilon,\\
+K_{-1}(n)&=(\mathbf{1}*(I\mu))(n)
+=\sum_{d\mid n}d\mu(d)=\prod_{p\mid n}(1-p),\qquad n\geq1.
+\end{align}
+The final all-$n$ identity is kernel-verified with only the three
+standard axioms; it is an arithmetic identity, not a cycle class.
+\source{docs/KALMAR_GLOBAL_INVERSE_LEAN_STATUS.md}
+
+For distinct primes $p,q$ let $c_{ij}(z)=K_z(p^iq^j)$. The formal
+exponent generating functions are
+\begin{align}
+G_p(x)&=\sum_{i\geq0}\varphi(p^i)x^i=\frac{1-x}{1-px},\\
+C_z(x,y)&=\frac{1}{1-z(G_p(x)G_q(y)-1)},\\
+C_1(x,y)&=\frac{(1-px)(1-qy)}{1+(1-2p)x+(1-2q)y+(2pq-1)xy},\\
+C_{-1}(x,y)&=\frac{(1-px)(1-qy)}{(1-x)(1-y)}.
+\end{align}
+These are exact formal identities, unlike a Dirichlet series outside its
+absolute convergence domain. The unsigned Dirichlet series is
+\[
+\sum_{n\geq1}\frac{K_1(n)}{n^s}=\frac{\zeta(s)}{2\zeta(s)-\zeta(s-1)},
+\quad \Re(s)>\alpha,\quad \zeta(\alpha-1)=2\zeta(\alpha),\quad \alpha>2.
+\]
+For each of the nine pairs
+\[
+(2,3),(2,5),(2,7),(2,11),(2,19),(3,7),(3,19),(5,7),(5,11),
+\]
+set $T_{ij}=c_{ij}(1)$ and $F(x,y)=\sum_{0\leq i,j\leq4}T_{ij}x^iy^j$.
+Bihomogenize to a section of $\mathcal O(4,4)$ on
+$B=\mathbb P^1\times\mathbb P^1$. The nine smooth double covers $S:w^2=F$
+are K3 surfaces (36 exact chart tests and the classical double-cover
+formula, not a formal geometric proof):
+\[
+K_S=\pi^*(K_B+\mathcal O(2,2))=0,\quad h^1(\mathcal O_S)=0,\quad
+(f_x,f_y)\text{ has Gram matrix }\begin{pmatrix}0&2\\2&0\end{pmatrix}.
+\]
+Common prime factors with a Fermat conductor only select candidates.
+\source{docs/KALMAR_CONDUCTOR_RATIONAL_FAMILY.md}
+\source{docs/KALMAR_GEOMETRIC_PICARD_BOUNDS.md}
+
+\subsection{Local toric period and compact Picard--Fuchs equation}
+Put $P=F/(x^2y^2)$ and $M=F(1,1)$ ($205921$ for $(2,3)$).
+Writing $t=Mz$ distinguishes the normalized parameter from the
+unnormalized deformation parameter $z$. The normalized period at the
+chosen toric germ is
+\begin{align}
+Q&=1-zP,\\
+\mathcal I(t)&=\operatorname{CT}(1-tP/M)^{-1/2}
+=\sum_{n\geq0}\frac{\binom{2n}{n}\operatorname{CT}(P^n)}{4^nM^n}t^n,\\
+\left|\mathcal I(t)-\sum_{n=0}^N\frac{\binom{2n}{n}\operatorname{CT}(P^n)}{4^nM^n}t^n\right|
+&\leq\frac{|t|^{N+1}}{1-|t|}\quad(|t|<1).
+\end{align}
+In the Laurent coefficient variables $\mathbf a=(a_{ij})$ write
+$Q=\sum_{-2\leq i,j\leq2}a_{ij}x^iy^j$ and
+$\mathcal I(\mathbf a)=\operatorname{CT}(Q^{-1/2})$.
+Equal pairwise exponent sums give equal second partial derivatives:
+\begin{align}
+\partial_{a_{ij}}\partial_{a_{kl}}\mathcal I
+ &=\partial_{a_{rs}}\partial_{a_{uv}}\mathcal I
+ \quad ((i+k,j+l)=(r+u,s+v)),\\
+\sum_{ij}a_{ij}\partial_{a_{ij}}\mathcal I&=-\tfrac12\mathcal I,\\
+\sum_{ij}i a_{ij}\partial_{a_{ij}}\mathcal I&=0,\qquad
+\sum_{ij}j a_{ij}\partial_{a_{ij}}\mathcal I=0.
+\end{align}
+The latter two follow from the vanishing constant term of a logarithmic
+Euler derivative. These exact local identities do not identify a Fermat
+period.
+\source{docs/FERMAT_SURFACE_LATTICE_AND_KALMAR_K3.md}
+
+For $D_x=x\partial_x$, $D_y=y\partial_y$, the exact de Rham divergence
+numerators are
+\[
+G_{r,x,A}=2Q D_xA-(2r-1)A D_xQ,\quad
+\operatorname{CT}\frac{G_{r,x,A}}{Q^{r+1/2}}=0
+\]
+and analogously for $y$. They are twice a torus derivative of
+$A/Q^{r-1/2}$. The enlarged rectangular supports, with exact curl
+syzygies
+\begin{align}
+ A&=2QD_y H-(2r-3)H D_yQ,\\
+ B&=-2QD_x H+(2r-3)H D_xQ,\\
+ G_{r,x,A}+G_{r,y,B}&=0,
+\end{align}
+yield compact quotient dimensions $81-61=169-149=20$ at pole levels
+$r=2,3$. Exact nonzero modular minors certify the requisite ranks in
+all nine cases. The earlier restricted supports give dimension 32.
+For a basis of periods $V$ of either quotient, the reduction matrices
+$L,H$ (lower and upper) give
+\begin{align}
+\mathcal I &= b V,\quad V'=CV,\quad
+ C=\bigl(\text{first rows of }H^{-1}R\bigr)^{\!T},\\
+\ell_0&=b,\quad \ell_{k+1}=\ell'_k+\ell_kC,\quad
+ W=\begin{pmatrix}\ell_0\\\vdots\\\ell_{d-1}\end{pmatrix},\\
+\mathcal L_d&=\partial_z^d-\sum_{j=0}^{d-1}(\ell_d W^{-1})_j\partial_z^j,
+\quad \mathcal L_d\mathcal I=0\quad(d=20,32).
+\end{align}
+Here $R$ is the numerator matrix of the basis derivatives; $b$ is the
+lower reduction of $Q^2$ in the normalized period basis. Both $W$ and the
+reduction matrices are invertible by nonzero specialization, so the
+formulas specify exact rational coefficients rather than series fits.
+The comparison matrix $T$ satisfies
+\[
+V_{32}=TV_{20},\quad T'+TC_{20}=C_{32}T,\quad b_{32}T=b_{20},\quad
+\mathcal L_{32}=\mathcal A_{12}\mathcal L_{20}.
+\]
+The right divisibility is a paper-level differential-algebra deduction
+with exact matrix witnesses. The order 12 left quotient is not expanded;
+individual period minimality and irreducibility are not asserted.
+\source{docs/KALMAR_EXACT_PICARD_FUCHS_DETERMINANT.md}
+\source{docs/KALMAR_COMPACT_PICARD_FUCHS_ORDER20.md}
+
+\subsection{Critical fibers, vanishing cycles and signed boundary}
+The finite deformation singularities are described exactly by
+\begin{align}
+A&=xF_x-2F=0,\qquad B=yF_y-2F=0,\qquad z=1/P,\\
+y&=-V_0(x)/U_0(x),\quad R_0(x)=0,\quad\deg R_0=32,\\
+ D_0&=x^2V_0^2U_0^2\pmod{R_0},\quad N_0=U_0^4F(x,-V_0/U_0)\pmod{R_0},\\
+\mathcal D(z)&=\operatorname{Res}_x(R_0,zN_0-D_0).
+\end{align}
+The squarefree eliminants and distinct critical values, and nonzero
+Hessian determinants, certify 32 ordinary nodes per model, not 288
+independent surfaces. On $H^2(S,\mathbb Q)^-$, the anti-invariant rank
+20 space, local Picard--Lefschetz reflection is
+\[
+T_\delta(v)=v+(v,\delta)\delta,\qquad \delta^2=-2,
+\quad \operatorname{spec}T_\delta=(1^{19},-1),\quad T_\infty=-1.
+\]
+After the quadratic base change at zero a Type III Kulikov model has
+six rational components, 12 double curves, eight triple points and
+an octahedral sphere as dual complex. Its logarithm of unipotent
+monodromy has $N^3=0$, $\operatorname{rk}N=2$, $\operatorname{rk}N^2=1$;
+the anti-invariant weight ranks are $(1,18,1)$. The original zero monodromy
+is determined after equivariant descent:
+\[
+T_0\sim J_3(1)\oplus I_{13}\oplus(-I_4),\quad
+M_{\mathrm{finite}}\sim-T_0^{-1},\quad \operatorname{tr}M_{\mathrm{finite}}=-12.
+\]
+For the untwisted
+family $(w')^2=t_0S_0^2-F$, $S_0=X_0X_1Y_0Y_1$, $t_0=1/z$,
+the open where $S_0\neq0$ has $t_0=(w'/S_0)^2+F/S_0^2$.
+Classical localization proves $H^2(\mathcal Y,\mathbb Q)^-=0$, and
+invariant cycles then imply that the 32 finite vanishing classes span
+$H^2(S,\mathbb Q)^-$ rationally. In particular the $32\times32$ vanishing
+Gram matrix has rank 20, signature indices $(2,18)$ and nullity 12.
+These are paper-level geometric
+arguments, not explicit integral monodromy matrices or a Fermat bridge.
+\source{docs/KALMAR_EXACT_CRITICAL_FIBERS.md}
+\source{docs/KALMAR_ZERO_SEMISTABLE_MODEL.md}
+\source{docs/KALMAR_VANISHING_SPAN_RANK20.md}
+
+The signed $z=-1$ arithmetic twist is a different parameter from the
+K3 deformation. Its truncated branch factors as
+\[
+F_{-1}(x,y)=A_p(x)A_q(y),\qquad
+A_p(x)=1+(1-p)(x+x^2+x^3+x^4).
+\]
+The resolved double cover is the Kummer K3 of the genus-one quartics
+$u^2=A_p(x)$, $v^2=A_q(y)$ with quotient $w=uv$. There are 16 transverse
+$A_1$ points. Exact good-prime ordinary/supersingular witnesses show that
+the two elliptic curves are geometrically non-isogenous for each pair;
+classically $\rho=2+16=18$ on each resolved signed boundary.
+The derivative of the formal twist at $-1$ is
+\[
+\partial_z C_z|_{z=-1}=C_{-1}-C_{-1}^2.
+\]
+Modulo $(A_p,A_q)$ its truncated class is $-B_p(x)B_q(y)$,
+where $B_p$ truncates $A_p^2$ at degree four; its multiplication determinant
+is nonzero on the 16 crossings. Every crossing smooths to first order.
+An exceptional class $E$ would have $E^2=-2$, $(f_x+f_y)E=0$.
+It cannot individually lift algebraically to an ample-polarized smooth
+unsigned surface with preserved pairing: K3 Riemann--Roch forces one
+of $\pm E$ effective but of degree zero. The eight strict ramification
+line transforms have ruling pairings $(0,1)$ or $(1,0)$, which cannot
+hold for vertical effective classes when the unsigned fibers are
+irreducible. Thus no individual transport of those 24 classes is proved;
+combinations remain a separate problem.
+\source{docs/KALMAR_SIGNED_KUMMER_BOUNDARY.md}
+
+\subsection{Genus-one fibers: exact quartic/Jacobian comparison}
+The fixed surface's fiber $w^2=F(y)=\sum_{i=0}^4a_i(x)y^i$ has a
+separate order-two period equation over $x$, not the order-20
+whole-surface deformation over $z$. With $h=2a_4y^2+a_3y$ use
+$\omega=dy/w$ and $\eta=h\,dy/w$. The $x$ derivatives have numerators
+$P=-F_x/2$ and $P=h_xF-hF_x/2$ over $w^3$. Set
+\[
+H=(-2P/F_y)\bmod F,\qquad
+(P-H_yF+HF_y/2)/F=A+B h.
+\]
+This gives their exact $2\times2$ connection and scalar equation
+$A_2\omega''+A_1\omega'+A_0\omega=0$ for periods, with coefficient
+degrees $42,41,40$ after a \emph{common} normalization, never three
+independent scales. The binary quartic invariants are
+\begin{align}
+I&=12a_4a_0-3a_3a_1+a_2^2,\\
+J&=72a_4a_2a_0+9a_3a_2a_1-27a_4a_1^2-27a_3^2a_0-2a_2^3,\\
+\Delta&=4I^3-J^2,\qquad \operatorname{Res}_y(F,F_y)=a_4\Delta/27.
+\end{align}
+All 18 discriminants have squarefree degree 24 and smooth infinity,
+so both rulings have only 24 irreducible nodal fibers each (classical
+interpretation of the exact discriminants).
+Choose a simple finite root $r$ and set $b_i=F^{(i)}(r)/i!$.
+The explicit birational map, after the separable root extension, is
+\begin{align}
+Z&=1/(y-r),\quad W=w/(y-r)^2,\quad W^2=b_1Z^3+b_2Z^2+b_3Z+b_4,\\
+U&=9b_1Z+3b_2,\quad V=27b_1W,\quad V^2=U^3-27IU-27J,\\
+ dU/V&=-\tfrac13\,dy/w,\quad
+ U\,dU/V=(-a_2-3h)\,dy/w+6d_y(w/(y-r)).
+\end{align}
+Thus the relative de Rham gauge $G$ and connection comparison are
+\[
+G=\begin{pmatrix}-1/3&0\\-a_2&-3\end{pmatrix},\quad \det G=1,
+\qquad G'+GM_{\mathrm{quartic}}=M_{\mathrm{Jacobian}}G.
+\]
+The holomorphic gauge is constant, not a putative root-dependent
+factor. Exact direct quartic and independent Jacobian reduction agree.
+The certified dyadic contour/Taylor transport for $(2,3)$ from $x=0$ to
+$x=1/50$ independently encloses two periods and derivatives. For a
+fixed contour, the integrands of the derivatives are
+\[
+w^{-1},\quad -F_x/(2w^3),\quad 3F_x^2/(4w^5)-F_{xx}/(2w^3).
+\]
+All four relative residual upper bounds are below $7\cdot10^{-95}$.
+A contour-preserving Taylor recurrence with interval arithmetic bounds
+remainders by Cauchy's estimate; the two terminal periods match with
+positive transport signs. This certifies analytic transport, not a
+rational section or a cycle on a Fermat variety.
+\source{docs/KALMAR_ELLIPTIC_FIBER_DIRECT_AUDIT.md}
+\source{docs/KALMAR_JACOBIAN_CONSTANT_GAUGE.md}
+\source{docs/KALMAR_CERTIFIED_ELLIPTIC_PERIOD_TRANSPORT.md}
+
+There is a base-field degree-four morphism from the smooth generic
+quartic to its Jacobian. Write subscripts for $y$ derivatives and put
+\begin{align}
+N_F&=9F_y^2-12F F_{yy},\\
+M_F&=27F_y^3-54F F_yF_{yy}+36F^2F_{yyy},\\
+U_0&=N_F/(4F),\quad V_0=M_F/(8w^3),\\
+M_F^2-N_F^3+432IN_FF^2+1728JF^3&=0,\\
+3((N_F)_yF-N_FF_y)+M_F&=0,\qquad dU_0/V_0=-\tfrac23\,dy/w.
+\end{align}
+These universal polynomial identities are checked for all 18 pencils.
+Unlike a root-dependent isomorphism this morphism is defined over
+$\mathbb Q(x)$. Over the extension $s^2=a_4$ where the quartic has an
+infinity-point origin it is $[2]\phi_s-T$ with $T$ the image of the other
+infinity point; the conjugate map equals $\phi_s-T$.
+Sixteen arithmetic torsors have period and index two by exact local
+fiber obstructions and an opposite ruling of degree two. For these
+16, the degree-four map is minimal by the geometric endomorphism ring
+$\mathbb Z$ (nonconstant $j$) and the order-two torsor class. The other
+two minima are unknown. A graph closure is an actual correspondence to
+the Jacobian K3, not to a Fermat fourfold. Classically its induced
+transcendental map gives $\rho(S)=\rho(J_S)$ and, because all fibers
+are irreducible, the Shioda--Tate rank formula
+\[
+\operatorname{rk}E(\overline{\mathbb Q}(x))=\rho(S)-2.
+\]
+A non-torsion Jacobian section $P$ would give two pullback multisections
+$D_P,D_{-P}$ with difference anti-invariant, restricting to $[4]P$ in
+$\operatorname{Pic}^0$ of the generic fiber. That is a constructive route,
+not an exhibited section. \source{docs/KALMAR_BASE_FIELD_DESCENT_CORRESPONDENCE.md}
+
+\subsection{Divisor and Picard-rank gates}
+At a smooth prime with residue field $\mathbb F_q$, quadratic-character
+counting gives the anti-invariant Frobenius trace:
+\[
+\#S(\mathbb F_q)=(q+1)^2+\sum_{(x,y)\in\mathbb P^1(\mathbb F_q)^2}\chi(F(x,y)).
+\]
+If a rational double point resolution has $e$ geometric exceptional
+curves, the dimension of the residual complement is $20-e$.
+Every geometric divisor gives a scaled cyclotomic eigenvalue; if $k$
+is an upper bound on the residual cyclotomic degree obtained by exact
+Newton identities, trace moments and reciprocity, then
+$2\leq\rho(S)\leq2+e+k$. No Tate conjecture is needed for this upper
+bound. The best documented bounds for the nine pairs in the order
+above are $8,14,14,12,12,14,10,14,14$, including simultaneous resolution
+and smooth proper specialization at RDP reductions. These are upper
+bounds, not ranks. \source{docs/KALMAR_RDP_AND_TRANSLATED_GRAPH_FRONTIER.md}
+
+For a rational graph $y=A(x)/B(x)$ of degree $d$ the homogeneous branch
+restriction must be zero or square up to scalar:
+\[
+\sum_{i,j=0}^4 T_{ij}X_1^iX_0^{4-i}A^jB^{4-j}=cC^2.
+\]
+Exact sieves cover all $\mathbb F_p$ projective coefficient points
+($ (p^{2d+2}-1)/(p-1)$) including degenerate reductions, and exclude
+rational graphs with $d\leq3$ for all models/directions. Degree-one
+M\"obius graphs over fields of degree at most two are also excluded
+via $\mathbb F_{p^2}$; no inference to arbitrary number fields or
+higher-degree multisections. Translated power graphs
+$y=(x^d+b)/a$, $a\neq0$, $d=1,\dots,4$, in four inversion charts are
+excluded by exact square-root coefficient equations and gcd of
+resultants over $\overline{\mathbb Q}$.
+For a smooth split base curve of bidegree $(a,b)$ with $a,b>0$,
+$D'=\iota D$ and $\delta=D-D'$, the intersection gate is
+\begin{align}
+D+D'&=af_x+bf_y,\qquad D^2=2(a-1)(b-1)-2,\\
+\delta^2&=4D^2-(D+D')^2=4ab-8a-8b,\\
+(f_x+f_y)\delta&=0,\quad \delta^2\leq0,\quad (a-2)(b-2)\leq4.
+\end{align}
+Equality cannot give a nonzero anti-invariant class in $\mathrm{NS}_{\mathbb Q}$.
+For a rational graph of degree $d$, $D^2=-2$,
+$D\cdot D'=2d+2$, $\delta^2=-4(d+2)$. For singular split curves the
+general formula uses $p_a(D)$, namely $\delta^2=8p_a(D)-8-4ab$.
+\source{docs/KALMAR_ARITHMETIC_SECTION_AND_SPLITTING_OBSTRUCTIONS.md}
+\source{docs/KALMAR_QUADRATIC_NUMBER_FIELD_GRAPH_OBSTRUCTION.md}
+
+Shioda height of a nonzero section $P$ on a Jacobian with only
+irreducible fibers and fiber $f$ is
+\[
+h(P)=-\big(P-O-(2+P\cdot O)f\big)^2=4+2P\cdot O.
+\]
+Representing the poles by a homogeneous divisor $D$ of degree $j=P\cdot O$,
+coordinates $U=A/D^2$, $V=B/D^3$ of homogeneous degrees
+$4+2j$, $6+3j$ in the numerators obey
+\[
+B^2=A^3-27IAD^4-27JD^6,\qquad (A,D)=1\text{ projectively}.
+\]
+Exact finite-field sieves for $j=0,1,2$, including irreducible quadratic
+pole divisors, exclude heights $4,6,8$ over $\mathbb Q$ in all 18
+pencils. Thus a nonzero rational section has height $\geq10$; the same
+holds over a number field with a residue-degree-one place at the listed
+exclusion prime. These are arithmetic obstructions, not geometric rank
+or sectionlessness. \source{docs/KALMAR_HEIGHT_EIGHT_SECTION_EXCLUSION.md}
+
+If $W$ is a purely $(2,2)$ rational Fermat character orbit and $e_W$ its
+genuine rational projector, the needed algebraic correspondence is a
+codimension-three $\Gamma\subset S\times X$ with
+\[
+e_W\Gamma_*:H^2(S,\mathbb Q)(-1)\longrightarrow W,
+\qquad e_W\Gamma_*[D]\ne0
+\]
+for an actual divisor $D$. Such a projected Hodge morphism kills
+$T(S)_\mathbb Q$ by polarized duality and Lefschetz $(1,1)$; if
+anti-invariant on the source it kills both ruling classes as well.
+Hence the anti-invariant route needs $\mathrm{NS}(S)^-_\mathbb Q\ne0$,
+whose dimension is $\rho(S)-2$. A faithful $\mathbb Q(\zeta_m)$ action
+on the compact rank-20 module would force $\varphi(m)\mid20$; the four
+seed conductors $70,110,114,168$ have totients $24,40,36,48$, so the
+naive whole-field identification fails. Neither test excludes every
+algebraic correspondence. \source{docs/KALMAR_DIVISOR_BRIDGE_GATE.md}
+
+\section{Other analytic equations and scope of residuals}
+\subsection{Hurwitz/polygamma identities and period-anchor enclosures}
+For $s>1$ and $a>0$, the absolutely convergent series obeys
+\begin{align}
+S_s(a)&=\sum_{j\geq0}(a+j)^{-s},\qquad
+\psi^{(r)}(a)=(-1)^{r+1}r! S_{r+1}(a),\quad r\geq1,\\
+S_s(a)+S_s(a+1/2)&=2^s S_s(2a),\\
+S_s(1/6)-S_s(5/6)&=(2^s+1)(S_s(1/3)-S_s(2/3)).
+\end{align}
+The sharpened trigamma tail bound follows from
+$1+x^2/3-x^4/45\leq x\coth x\leq1+x^2/3$ for $x\geq0$:
+\[
+\frac1y+\frac1{2y^2}+\frac1{6y^3}-\frac1{30y^5}
+\leq S_2(y)\leq \frac1y+\frac1{2y^2}+\frac1{6y^3}.
+\]
+The all-order rational telescoping construction for $m\geq1$ sets
+\begin{align}
+U_m(y)&=\frac1{my^m}+\frac1{2y^{m+1}}+\frac{m+1}{12y^{m+2}},\\
+L_m(y)&=U_m(y)-\frac{(m+1)(m+2)(m+3)}{720y^{m+4}},\\
+L_m(y)-L_m(y+1)&\leq y^{-m-1}\leq U_m(y)-U_m(y+1),\\
+\max(0,L_m(y))&\leq S_{m+1}(y)\leq U_m(y).
+\end{align}
+The rational coefficient proof and exact regressions are documented;
+full Lean identities, limits and polygamma identification remain open.
+\source{docs/HURWITZ_TELESCOPING.md}
+\source{docs/POLYGAMMA_TAIL_AUDIT.md}
+
+For degree six let $A=S_2(1/3)$ and $B=S_2(2/3)$:
+\begin{align}
+S_2(x)+S_2(1-x)&=\pi^2\csc^2(\pi x),\quad \pi^2=6\zeta(2),\\
+A+B&=8\zeta(2),\quad S_2(1/6)=4A-B,\quad S_2(5/6)=4B-A,\\
+S_2(1/2)&=3\zeta(2).
+\end{align}
+The degree-six work list is $\{\zeta(2),A-B\}$; degree 27 uses
+$\zeta(2)$ together with $S_2(p/27)-S_2(1-p/27)$ for
+$1\leq p\leq13$, $(p,27)=1$. All reconstructed grid cells are bounded
+by absolute width $2^{-300}$, with independent direct intervals;
+no algebraic independence assertion is inferred. The previous
+$6.72\cdot10^{-70}$ degree-27 floating residual lacks the full Belyi
+period coefficient/normalization chain and is not a certified residual.
+\source{docs/FERMAT_PERIOD_ANCHOR_CERTIFICATION.md}
+
+\subsection{Sigmoid fold: a separate analytic benchmark}
+Put $w=e^{-x}$, $D=1+w+\gamma w^2$ and $f=1+4/D$. At a positive-$\gamma$
+fold, $x-f=0$ and $1-f_x=0$. With $x=1+t$ their elimination gives
+\begin{align}
+N(t)&=-2t^2+8t-4,\quad w=N(t)/t^2,\quad \gamma=t^2(t-2)^2/N(t)^2,\\
+H(t)&=t^2e^{-t-1}+2t^2-8t+4=0,\\
+H''(t)&=4+e^{-t-1}((t-2)^2-2)>2\quad(t>0),\\
+\partial_t^3(\partial_t+1)^3H&=0.
+\end{align}
+Sign changes at $0,2,4$ with strict convexity give exactly two folds in
+$(0,4)$; exact rational enclosures certify both. Hermite--Lindemann and
+the displayed equations imply $x,w,\gamma$ are all transcendental at
+the folds (paper-level). The order-six constant-coefficient differential
+operator is exact, but sharing differential-algebra machinery does not
+identify this residual with a Kalm\'ar convolution identity, toric de Rham
+divergence or a Fermat cycle. \source{docs/SIGMOID_FOLD_RESIDUAL_AND_GEOMETRY_GAP.md}

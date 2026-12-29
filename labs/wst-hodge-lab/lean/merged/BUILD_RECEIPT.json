@@ -1,0 +1,32 @@
+{
+  "snapshot": "b56ae486d6f00cdf1233f91a7e31d58e75e5a7c5",
+  "source_copies_verified": 432,
+  "indexed_documents": 178,
+  "indexed_expressions": 2678,
+  "compiler": "pdfTeX TeX Live 2023/Debian, production-4",
+  "pdfs": [
+    {
+      "file": "Hodge_Equations.pdf",
+      "pages": 25,
+      "words": 12743,
+      "sha256": "9ff199ba276b4e702c77057cbf320e5051f795e9102f5527ceef9f4615e70016",
+      "out_of_page_word_boxes": 0,
+      "overfull_boxes": 0
+    },
+    {
+      "file": "Equation_Source_Catalogue.pdf",
+      "pages": 143,
+      "words": 14624,
+      "sha256": "00f4f37c5c6e41778d057129114039658269bddf8ded6697c2b18ded1d15d87d",
+      "out_of_page_word_boxes": 0,
+      "overfull_boxes": 0
+    }
+  ],
+  "latex_hashes": {
+    "OMA.tex": "a87b856c8267624b2efe36eb76ca76c84b9fa2f15795f02a5a1c67adb1c662de",
+    "Fermat.tex": "3df0354ca06302a8dc5600eb84412574df8fbe005526856d68f2e33373bc6f63",
+    "Hodge_Equations.tex": "f4209e219f214ca7ac7ccdef31006105847b2b18d24e930c4ad1d959676d1146",
+    "Kalmar.tex": "f9bc6fc8e5be6b8282e1921356b10c0ed988845ec2e1715868c4c451ad64e570",
+    "Equation_Source_Catalogue.tex": "8f93ea02c1fc372b37e5f97b59129324eccaec8d0f2ee995b3d721192a00345b"
+  }
+}

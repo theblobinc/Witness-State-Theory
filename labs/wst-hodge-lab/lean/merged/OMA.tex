@@ -1,0 +1,476 @@
+\section{General Hodge problem and geometric realization}
+
+\subsection{The target, not a solved theorem}
+For a connected smooth complex projective variety $X$ of complex dimension $d$,
+\[
+H^{2p}(X,\mathbb C)=\bigoplus_{a+b=2p}H^{a,b}(X),
+\qquad
+\operatorname{Hdg}^{p}(X)=H^{2p}(X,\mathbb Q)\cap H^{p,p}(X).
+\]
+The rational Hodge conjecture asks for surjectivity of the actual cycle-class map
+\[
+\operatorname{cl}:\operatorname{CH}^{p}(X)\otimes_{\mathbb Z}\mathbb Q
+\longrightarrow\operatorname{Hdg}^{p}(X).
+\]
+It is essential to distinguish this from a map between arbitrary vector spaces, a
+finite character certificate, or an equality of numerical periods. In the
+homological convention write
+\[
+V_k=H_{2k}(X,\mathbb Q)\cap\operatorname{PD}^{-1}H^{d-k,d-k}(X),
+\quad A_k=\operatorname{span}_{\mathbb Q}\{[Z]:\dim Z=k\},
+\quad \delta_k=\dim V_k-\dim A_k .
+\]
+Here $\operatorname{PD}$ denotes actual Poincare duality, and $\delta_k=0$ is the
+corresponding algebraicity assertion.
+
+\paragraph{Classical primitive-middle reduction.}
+For an ample class $h$, Hard Lefschetz decomposes Hodge classes into terms
+$h^j\beta$ with primitive rational $(r,r)$ classes $\beta$, $2r\le d$.
+Put $k=d-2r$, $Y=X\times\mathbb P^k$, and $u=c_1(\mathcal O_{\mathbb P^k}(1))$
+(pullbacks implicit). The explicit primitive lift is
+\[
+T(\beta)=\sum_{j=0}^{k}(-1)^j h^j\beta u^{k-j},
+\qquad
+(h+u)T(\beta)=\beta u^{k+1}+(-1)^k h^{k+1}\beta=0,
+\qquad \pi_*T(\beta)=\beta .
+\]
+Thus algebraicity of all primitive middle Hodge classes on all smooth
+even-dimensional projective varieties suffices, using algebraic ample powers
+and proper pushforward, not an assumed algebraic inverse of Lefschetz.
+This is not a reduction of arbitrary varieties to Fermat varieties.
+\source{docs/GENERAL_HODGE_TRANSFER_PROGRAMME.md}
+
+\paragraph{Boundary-safe Delsarte transfer (classical conditional).}
+Let $A$ be an invertible integer exponent matrix of row sum $q$ for a normalized
+smooth integral Delsarte hypersurface, $m$ the least integer clearing the
+denominators of $A^{-1}$, and $B=mA^{-1}$. On projective tori
+\[
+AB=mI,\qquad x_i=\prod_j y_j^{B_{ij}},\qquad
+Q_{ij}=B_{ij}-B_{\mathrm{last},j},\qquad N=|\det Q|.
+\]
+The torus pullback of the defining polynomial is $\sum y_j^m$; the finite
+etale map there has degree $N$. Let $\Gamma$ be the graph closure from the
+Fermat fourfold to the Delsarte fourfold, and let $U$ be the latter's dense
+torus part. If $\alpha$ is rational Hodge and the covering Fermat class
+$\Gamma^*\alpha$ is algebraic, set $\gamma=\Gamma_*\Gamma^*\alpha$. Then
+\[
+\gamma|_U=N\alpha|_U,\qquad
+N\alpha-\gamma\in\ker(H^4(X,\mathbb Q)\to H^4(U,\mathbb Q)).
+\]
+For fourfolds the support lemma supplies a Hodge lift of the latter
+through $H^2(\widetilde D,\mathbb Q)(-1)$ for resolved boundary divisors;
+Lefschetz $(1,1)$ gives its algebraicity. The graph and support comparison
+are substantive hypotheses, not consequences of the matrix equation.
+An explicit family is
+$x_0^{q-1}x_1+x_1^q+\cdots+x_5^q=0$, $q\ge3$, with
+$m=q(q-1)$ and $N=q(q-1)^4$. For general dimensions the boundary Hodge
+lift requires its own lower-codimension algebraicity premise.
+\source{docs/GENERAL_HODGE_TRANSFER_PROGRAMME.md}
+
+\subsection{Actual topology, integral class and cycle-class gates}
+For the sextic $X\subset\mathbb P^5$, the analytic point space uses the
+scalar quotient
+\[
+\{z\in\mathbb C^6\setminus\{0\}:\textstyle\sum_i z_i^6=0\}/\mathbb C^* .
+\]
+Actual singular homology is defined. The middle evaluation target
+$\operatorname{Hom}(H_4(X,\mathbb Z),\mathbb Z)$ is not identified with $H^4$
+until the actual integral comparison is supplied. The universal coefficient
+sequence is
+\[
+0\to\operatorname{Ext}^1_{\mathbb Z}(H_3(X,\mathbb Z),\mathbb Z)
+\to H^4(X,\mathbb Z)\to\operatorname{Hom}(H_4(X,\mathbb Z),\mathbb Z)
+\to0 .
+\]
+One split-chain implementation assumes a splitting $s$ with $dsd=d$;
+$x\mapsto x-s(dx)$ projects to cycles. A functional vanishing on cycles
+factors as $(f\circ s)\circ d$. Weak Lefschetz gives $H_3=0$ classically.
+The integral Pham presentation must identify $2605$ primitive generators
+and the retained plane generator with a genuine basis, not a type
+containing that many indices.
+
+The actual geometric Pham simplex and chain have the formulas
+\[
+\sigma(t)=[\eta t_0^{1/6}:\cdots:\eta t_4^{1/6}:1],
+\quad \eta^6=-1,\quad t_i\ge0,\quad \sum_i t_i=1,
+\qquad c=\prod_{i=0}^4(1-T_i)\sigma ,
+\]
+where $T_i$ multiplies coordinate $i$ by a primitive sixth root of unity.
+Since $T_i$ fixes the $i$th face and the $T_i$ commute, $\partial c=0$
+classically. A finite sign/word certificate is not by itself the singular
+chain orientation, residue comparison, or basis theorem.
+
+At a point $x$, let $o_x$ denote the positive local class in
+$H_8(X,X\setminus\{x\};\mathbb Z)$. The actual fundamental class $F$ is
+characterized by $r_x(F)=o_x$ at all $x$. The relative-pair naturality
+identity for an injective continuous map $f$ is
+\[
+ r_{f(x)}f_*=(f_x)_*r_x.
+\]
+If $f$ is bijective and preserves the local orientations, then $f_*F=F$.
+For diagonal sixth-root actions, local complex coordinate changes have
+positive underlying real determinant
+\[\det_{\mathbb R}(Df)=\prod_{i\notin\{j,k\}}|\lambda_i/\lambda_j|^2>0.\]
+This is the classical discharge of the local sign premise, and actual
+orientation transport is a separate formal obligation. Cap naturality
+would yield $f_*(f^*a\cap F)=a\cap F$.
+\source{docs/GEOMETRIC_FINISH_LINE.md}
+\source{docs/INTEGRAL_EVALUATION_AND_PLANE_COMPARISON.md}
+\source{docs/PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md}
+\source{docs/FUNDAMENTAL_CLASS_AUTOMORPHISM_NATURALITY.md}
+
+For a Cartier divisor $D=\sum_i m_iD_i$ on a compact smooth complex
+$n$-fold $M$, $L=\mathcal O_M(D)$, section $s$, support $K=|D|$, and integral
+Thom class $u_L$, the supported and ordinary classes obey
+\[
+\theta_D=s^*u_L\in H^2(M,M\setminus K;\mathbb Z),\qquad
+\rho(\theta_D)=c_1(L).
+\]
+The supported duality and cap naturality needed for comparison are
+\[
+\mathcal D_K:H^a(M,M\setminus K;\mathbb Z)\simeq H_{2n-a}(K,\mathbb Z),
+\qquad i_*\mathcal D_K(\theta)=\rho(\theta)\cap[M].
+\]
+With $r_i:\widetilde D_i\to D_i$ a resolution, the classical integral
+Cartier comparison is
+\[
+c_1(L)\cap[M]=\sum_i m_i(i_i\circ r_i)_*[\widetilde D_i].
+\]
+The local generic lengths $m_i$ matter. A principal divisor has trivial
+line bundle and hence vanishes under this class map. To conclude a map on
+Chow groups one must construct the actual integral cycle classes and
+show this compatibility for actual rational equivalences. Actual
+supported duality, Thom gluing and scheme/purity identifications remain
+distinct from the already checked finite chain algebra.
+\source{docs/INTEGRAL_DIVISOR_THOM_COMPARISON.md}
+\source{docs/INTEGRAL_CARTIER_CAP_AND_HYPERPLANE.md}
+
+A separate Hodge-type gate uses the middle bilinear pairing $Q$:
+\[
+H^4(X,\mathbb C)=H^{2,2}\oplus W_{\mathrm{off}},\quad
+W_{\mathrm{off}}=H^{4,0}\oplus H^{3,1}\oplus H^{1,3}\oplus H^{0,4},
+\quad H^{2,2}=W_{\mathrm{off}}^\perp .
+\]
+For an actual surface class from a smooth resolution $f:\widetilde Z\to X$,
+$Q(c_Z,\beta)=\langle f^*\beta,[\widetilde Z]\rangle$ vanishes on every
+off-type $(a,b)$ summand since $a+b=4$ and one exceeds $2$.
+The integral Hodge lattice is the saturated kernel of the corresponding
+off-type evaluations on $H^4(X,\mathbb Z)/\mathrm{torsion}$. This is
+classical, conditional in the formal chain model.
+\source{docs/HODGE_TYPE_VIA_OFF_TYPE_ANNIHILATION.md}
+
+An independent classical upper-bound calculation uses the normal sequence,
+Euler sequence and adjunction:
+\[
+c(T_X)=\frac{(1+h)^6}{1+6h}=1+15h^2-70h^3+435h^4,
+\quad \chi(X)=2610,\quad b_4=2606,
+\]
+\[
+h^{4,0}=1,\quad h^0(\mathcal O_X(6))=\binom{11}{5}-1=461,
+\quad h^0(T_{\mathbb P^5}|_X)=35,\quad
+h^{3,1}\ge426,\quad h^{2,2}\le1752.
+\]
+Equality holds for the Fermat sextic by the infinitesimal coordinate
+coefficient comparison. For rational spanning, $1752$ independent
+actual algebraic classes and this complex dimension upper bound suffice.
+Integral saturation and actual evaluation binding are separate. The
+qualified coordinate endpoint consumes explicit checked minor data,
+actual cycle/divisor relations, signed entries, a plane correction and
+the integral Fourier profile; it does not construct these geometric
+inputs.
+\source{docs/HODGE_DIMENSION_VIA_NORMAL_SEQUENCE.md}
+\source{docs/GEOMETRIC_FINISH_LINE.md}
+
+\section{OMA chain model, geometric reduction and two-Tate operators}
+
+\subsection{Chain-level target and support descent}
+The OMA encoding uses projective Hermitian projectors
+\[
+P(z)_{ij}=\frac{z_i\overline z_j}{\sum_l |z_l|^2},\quad z\ne0.
+\]
+A homogeneous equation family defines the projective algebraic set;
+the $\operatorname{SmallSupport}(Y,k)$ test requires $k+1$ linear
+forms $L_j(z)=\sum_i L_{ji}z_i$ with no common zero representing a point
+of $Y$. A smooth chart uses a holomorphic lift $g$ to homogeneous
+coordinates and $f=P\circ g$ with injective real differential
+$Df$ and a continuous local inverse. An off-diagonal test is a smooth
+ambient $2k$-form with closed tangent restriction, homogeneous under
+complex rotations:
+\[
+d\omega(f(u))(Df(v_0),\ldots,Df(v_{2k}))=0,\quad
+\omega(f(u))(Df(\zeta v_i))_{i=1}^{2k}
+ =\zeta^a\bar\zeta^b\omega(f(u))(Df(v_i))_{i=1}^{2k},
+\]
+where $|\zeta|=1$, $a+b=2k$, $a\ne b$. The tuple notation denotes the
+alternating evaluation on the displayed tangent vectors. For rational
+chains $c=\sum_s q_s s$ and affine simplex coordinates
+$\Delta^j=\{t_i\ge0:\sum t_i\le1\}$, the exact model uses
+\[
+\partial s=\sum_i(-1)^i s\circ\iota_i,\quad
+\operatorname{per}_{\omega}(s)=
+\int_{\Delta^j}\omega(g(t))(Dg_t e_1,\dots,Dg_t e_j)\,dt,
+\quad \operatorname{per}_{\omega}(c)=\sum_s q_s\operatorname{per}_{\omega}(s).
+\]
+Here $g$ in the integral is a smooth ambient extension of the simplex.
+The root asks, for each smooth rational cycle with all such off-diagonal
+periods zero, for
+\[
+Y\subseteq X,\quad \operatorname{SmallSupport}(Y,k),\quad
+a\in Z_{2k}(Y;\mathbb Q),\quad b\in C_{2k+1}(X;\mathbb Q),
+\qquad \partial b=c-a .
+\]
+The claim needs comparison with ordinary smooth singular homology,
+de Rham periods, Hodge theory, and the top homology of projective
+supports. The supplied root theorem ends in an admitted proof; the
+reduction theorems are audited separately. No general solution is
+claimed.
+
+Write $S_j(c)$ for representability on support of complex dimension at
+most $j$, without changing chain degree $2k$. The qualified fourfold
+middle-degree split for $d=4,k=2$ is
+\[
+(\forall c\ S_2(c))\Longleftrightarrow
+\bigl[(\forall c\ S_3(c))\ \text{and} (\forall c\ [S_3(c)\Rightarrow S_2(c)])\bigr]
+\]
+for the model's smooth rational diagonal-type cycles. The reverse
+implication uses support monotonicity (prepend the zero linear form).
+Global R2.H3 supplies the first step and R2.H1 the second, conditionally.
+R2.H2 concerns the below-middle range $2k<d$ and is not needed at
+$k=2,d=4$; an exact compatibility port of that distinct H2 theorem
+passes the standard-only axiom check. Actual support construction and
+Fermat-character realization remain open.
+\source{docs/PATRICK_OMA_LEAN_REPLAY_AND_ADAPTER.md}
+\source{docs/OMA_FOURFOLD_SUPPORT_GATE.md}
+\source{docs/OMA_H2_COMPATIBILITY_REPLAY.md}
+
+\paragraph{Generic avoidance (classical and finite kernel criterion).}
+Fix suitable $L_0$ and a homogeneous definition of $Y$. The affine common
+zero locus of the ideal $I=(F,L_0)$ is contained in $\{0\}$. For each
+variable $X_i$, Nullstellensatz supplies a positive exponent $r_i$ such
+that $X_i^{r_i}\in I$. Each membership identity uses finitely many
+homogeneous generators. Set
+\[
+D=1+\sum_{i=0}^{n}(r_i-1).
+\]
+Every degree-$D$ monomial contains some $X_i^{r_i}$. Its degree-$D$
+membership can therefore be expressed in columns $X^bF_l$ or
+$X^bL_{0,j}$ of total degree $D$. Replace the entries of $L_0$ by
+indeterminates $T_{ji}$ and make the Macaulay coefficient matrix
+$M(T)$ with these columns. A maximal square minor chosen at $T=L_0$
+defines
+\[
+p(T)=\det M_{\mathrm{minor}}(T),\quad p(L_0)\ne0,quad
+p(L)\ne0\ \Longrightarrow\ Y\cap\{\textstyle\sum_i L_{ji}z_i=0\ (0\le j\le k)\}=\varnothing ,
+\]
+This last implication follows since all
+degree-$D$ monomials, including $X_i^D$, would vanish at any common point.
+The nonzero square-matrix minor criterion is Lean-verified; the
+construction of the universal Macaulay matrix from Nullstellensatz
+is classical and not yet fully kernel checked.
+\source{docs/OMA_R3_H1_GENERIC_AVOIDANCE.md}
+
+\subsection{Period kernel comparison and diagonal tests}
+In the relevant ambient chain space let $Z$ be the span of smooth
+cycles, $B$ the span of boundaries, $S$ the span of supported cycles,
+and $W\subseteq Z$ the span of smooth cycles satisfying the off-type
+period test. Write $q_B$ and $q_{B+S}$ for the quotient maps. The
+geometric identifications required are
+\[
+q_B(W)\simeq V_k,\qquad q_{B+S}(W)\simeq V_k/A_k.
+\]
+These are image identifications, not a claim that every boundary is smooth.
+For an independent period-rank reduction put $Q=q_{B+S}|_Z$ and
+$P=(\operatorname{per}_{\omega_j})_{j=1}^r|_Z$. The abstract finite-rank
+argument is
+\[
+\ker Q\subseteq\ker P,\quad
+\dim\operatorname{im}Q<\infty,\quad
+\operatorname{rank}_{\mathbb Q}Q\le\operatorname{rank}_{\mathbb Q}P
+\quad\Longrightarrow\quad \ker Q=\ker P .
+\]
+Any rational functional annihilating $\ker P$ then factors as
+$\ell(x)=\sum_j f_j(P_j x)$, $f_j:\mathbb C\to\mathbb Q$
+rational-linear (not necessarily complex-linear). Finite dimensionality,
+Stokes and vanishing on supported cycles, and sufficiently many actual
+periods are explicit geometric premises. A finite family of linear
+tests on a finite-dimensional subspace of dimension $h$ can be selected
+to have the same common kernel with at most $h$ indices.
+
+If $\delta_k>0$, choose $e\in A_k$ and $t\in V_k\setminus A_k$
+and rational functionals $u,f$ normalized by
+\[
+u(e)=1,\quad f(A_k)=0,\quad f(t)=1,\quad u(t)=0 .
+\]
+The last equation follows by replacing $t$ by $t-u(t)e$. Using closed
+diagonal forms representing these functionals in the precise chain model
+is a further comparison. For $d\le2k$, the forward ample operation on
+homology $L^{2k-d}:V_k\to V_{d-k}$ is an isomorphism by Hard
+Lefschetz and injects $A_k$ into $A_{d-k}$. Consequently
+$\delta_{d-k}\le\delta_k$, without assuming the inverse is algebraic.
+The three-premise H1.R1 reduction (Segre smoothness, normalized two-Tate
+directions, complementary detector bound) passes with its premises intact.
+\source{docs/OMA_LEAF_AUDIT.md}
+\source{docs/OMA_TWO_TATE_LEAF_AUDIT.md}
+\source{docs/OMA_THREE_FOLLOWUP_REPAIR.md}
+
+\subsection{Two-Tate word operators and exact linear-algebra leaves}
+Decompose the rational Hodge structure into the two Tate directions
+$\mathbb Qe,\mathbb Qt$ in degree $2k$ plus a residual space (all other
+degrees retained there). In the $m$th product, the Segre projector
+entries are actual tensor products $P_{IJ}=\prod_{s=1}^m (P_s)_{i_sj_s}$.
+Let $h(m)$ count the middle-degree Hodge basis at degree $2mk$,
+and $u(j)$ count the residual $j$-fold contribution, $h(0)=u(0)=1$.
+The binomial expansion and central count are
+\[
+h(m)=\sum_{i=0}^m\binom mi2^i u(m-i),\qquad
+C(m)=\sum_{i=0}^m\binom mi\binom{i}{\lfloor i/2\rfloor}u(m-i).
+\]
+The finite coordinate counts and automorphism of the index set are
+formalized. The H2.R1 residual count definition uses binomial inversion
+on $h$ with the initial value set to one:
+\[
+u(m)=\max\left(0,\sum_{j=0}^m\binom mj(-2)^{m-j}h(j)\right).
+\]
+This is the natural-number truncation of an integer sum, not a proof
+that every dimension sequence satisfies the expansion. The required
+Kunneth dimension identity is a hypothesis.
+
+Set $N(t)=e$, $N(e)=0$, $M(e)=t$, $M(t)=0$, both zero on the
+residual part. Summing over each of the $m$ slots yields
+$D=\sum_s N_s$, $U=\sum_s M_s$. In a block with $i$ binary slots a word
+with $j$ entries $t$ has weight $w=2j-i$. On the word basis,
+\[
+\langle Dx,y\rangle=\langle x,Uy\rangle,
+\qquad UD-DU=\operatorname{diag}(w),
+\qquad U:W_w\to W_{w+2}.
+\]
+Raising therefore sends weight $\le-2$ to weight $\le0$. Weight $0$
+or $-1$ has precisely $\binom{i}{\lfloor i/2\rfloor}$ words. The
+energy identity is
+\[
+\|Dx\|^2=\|Ux\|^2+\sum_a w_a x_a^2 .
+\]
+The elementary block-rank formula follows: in grading $j$, $D$ is
+injective for $2j>i$; for $2j\le i$ its transpose $U$ on grading $j-1$
+is injective (the $j=0$ target is zero).
+\[
+\operatorname{rank}(D|_{W_{2j-i}})
+=\min\left\{\binom ij,\binom i{j-1}\right\},\quad
+\operatorname{rank}D_i
+=2^i-\binom{i}{\lfloor i/2\rfloor},\quad
+\operatorname{rank}D=h(m)-C(m).
+\]
+The last exact-rank computation is a mathematical strengthening,
+not claimed as a kernel-checked theorem in the audited slot-count file.
+The audited finite core and repaired H2.R1 establish the operator
+identities and cardinalities used by the conditional reduction.
+
+For the geometric lowering map on the actual quotient, the required
+rank allowance follows classically from the projection formula.
+If $A=A_{mk}(X^m)$ and $A'=A_{m(d-k)}(X^m)$, then
+\[
+\langle N_s x,y\rangle=0\ (x\in A,\ y\in A'),\qquad
+D(A)\subseteq\operatorname{Ann}(A'),\qquad
+\dim D(A)\le\delta_{m(d-k)}(X^m).
+\]
+Indeed contract the complementary algebraic class against $e$ in slot
+$s$, multiply its pullback by $x$, and push forward the remaining
+factors. The result on $X$ is algebraic and is killed by $f$. An
+$r$-dimensional complementary detector bounds $\dim D(A)$ by $r$,
+giving $\operatorname{rank}D\le\delta_{mk}(X^m)+r$.
+In the precise H2.R1 rank argument let $K=\ker(q)$ for the quotient
+forgetting algebraic classes and $D_g$ be a proposed geometric operator.
+The finite-dimensional linear-algebra identities used are
+\[
+\operatorname{rank}D\le\operatorname{rank}D_g
+\le\dim(V/K)+\dim D_g(K),\qquad
+\dim D_g(K)\le r,
+\]
+where the last inequality uses an injective linear detector
+$D_g(K)\hookrightarrow\mathbb Q^r$. The replacement rank-detector proof
+passes Lean, but the existence of that geometric realization and the
+detector is not established by a word calculation.
+
+The independent perfect-pairing leaf is an exact abstract equivalence:
+for finite-dimensional rational $V$,
+\[
+\operatorname{rank}D\le2b\ \Longleftrightarrow\
+\begin{array}{l}
+\exists\ L:V\overset{\sim}{\longrightarrow}V^*,\ A\subseteq V,\quad
+\operatorname{codim} A\le b,\\
+L(Dx)(y)=0\quad(x,y\in A).
+\end{array}
+\]
+Set $r=\operatorname{rank}D$, $s=r-\min(r,b)$,
+$S\subseteq\operatorname{im}D$ of dimension $s$, and $A=D^{-1}(S)$.
+Then $\dim A=\dim\ker D+s$, $\dim\operatorname{Ann}(A)=r-s\ge s$.
+Choose $S\simeq P\subseteq\operatorname{Ann}(A)$ and extend by
+complements to $L$. Conversely $L\circ D|_A$ has image contained
+in $\operatorname{Ann}(A)$, so $\operatorname{rank}D\le
+2\operatorname{codim}A\le2b$. This is qualified finite linear algebra;
+$L$ is not asserted to be an actual polarization, geometric
+correspondence, or integral symmetric pairing. Combining the central
+cost and pairing rank yields the checked conditional half-density bound
+\[
+h(m)\le 2\delta_{mk}(X^m)+C(m).
+\]
+\source{docs/H2_OPERATOR_AUDIT.md}
+\source{docs/OMA_TWO_TATE_LEAF_AUDIT.md}
+\source{docs/OMA_LEAF_AUDIT.md}
+\source{docs/OMA_THREE_FOLLOWUP_REPAIR.md}
+
+\subsection{The remaining universal relative-power gate}
+For the distinct ancestor relative-power problem, write
+$E=\{z_0^3+z_1^3+z_2^3=0\}\subset\mathbb P^2$,
+$A=E^{4t+1}$, and test smooth $Y\subset A$ of dimension $2t$.
+In middle homological degree on the $m$th powers write
+$B_{Y^m},B_{A^m}$ for boundary spans, $S_m^+=B_{Y^m}+S_m$ for the supported
+cycles plus boundaries, and $W_m$ for the diagonal Hodge chain span.
+The relative defect is the exact quotient-image dimension
+\[
+\delta_{\mathrm{rel}}(m)=
+\dim q_{S_m^+}(W_m\cap B_{A^m}),\qquad
+h(m)=\dim q_{B_{Y^m}}(W_m).
+\]
+The open relative estimate asks for a positive $m$ such that for
+every nonnegative residual recurrence $u$ of the stated form,
+\[
+2\delta_{\mathrm{rel}}(m)+
+\sum_{i=0}^m\binom mi\binom{i}{\lfloor i/2\rfloor}u(m-i)
+<h(m).
+\]
+A separate all-powers ambient hypothesis asserts
+$W_m\subseteq B_{A^m}+(W_m\cap S_m^+)$. This yields the purely
+algebraic identity
+\[
+q_{S_m^+}(W_m\cap B_{A^m})=q_{S_m^+}(W_m).
+\]
+Under the transfer, comparison and finiteness hypotheses, the strict
+estimate would contradict the half-density bound if a class were
+missing. The transfer requires a smooth embedded $Y$ together with
+actual chain maps $I,P$ preserving the declared supports and
+satisfying
+\[
+I(W_X)\subseteq W_Y\cap B_A,\qquad PI(x)-x\in B_X,\qquad
+P(S_Y^+)\subseteq S_X^+ .
+\]
+No such universal theorem follows from the finite word operators.
+Already at $m=1$, $C(1)=u(1)+1=h(1)-1$, and the strict estimate is
+equivalent to $\delta_{\mathrm{rel}}(1)=0$ there. Thus the open
+relative estimate must not be mistaken for a solved asymptotic counting
+problem.
+
+\paragraph{Audit status.}
+On the pinned Lean 4.35.0 environment the three Dec. 29 follow-up
+modules H1.R1, H2.R1, and H33, with the five exact imported predecessors,
+passed compilation and the three named conclusions were audited with
+only the standard axioms \texttt{propext}, \texttt{Classical.choice},
+and \texttt{Quot.sound}. The root itself remains admitted, the smooth
+projective/Segre, Stokes and top-support comparisons, geometric
+lowering/slant realization, actual Chow--Betti map, and ambient
+transfer/relative estimate remain separate geometric obligations.
+A compile success checks a theorem from its stated hypotheses;
+it does not establish them.
+\source{docs/OMA_LEAF_AUDIT.md}
+\source{docs/OMA_THREE_FOLLOWUP_REPAIR.md}
+\source{witnesses/oma-dec29b-canonical-replay.json}

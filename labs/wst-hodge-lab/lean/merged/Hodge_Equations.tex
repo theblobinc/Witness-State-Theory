@@ -1,0 +1,42 @@
+\documentclass[11pt]{article}
+\usepackage[OT1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{longtable,booktabs}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\allowdisplaybreaks[2]
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\source}[1]{\par\smallskip{\footnotesize\emph{Source: }\nolinkurl{#1}}\par\smallskip}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\Gal}{Gal}
+\title{Witness State Theory\\Hodge Lab: Equation Compendium}
+\author{The Blob Inc. --- collaborative research reference}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This document consolidates the principal mathematical equations of the WST Hodge lab into one navigable reference. It is a summary of the repository's separate research lanes, not a new claim of proof. The accompanying source mirror preserves original Lean files without merging namespaces, changing mathematical statements, or promoting drafts. An independently generated equation-source catalogue records mathematical expressions from the documentation, with source and line references. The general rational Hodge conjecture and outstanding geometric realization obligations remain open.
+\end{abstract}
+\tableofcontents
+\section{How to use the compendium}
+The source snapshot, file hashes and generated inventories are recorded in the adjacent README and source manifest. All source references are relative to the Hodge lab root. Use the original source and its associated qualification receipt when checking a theorem; the summary is not itself a kernel certificate. In this document, \emph{kernel-verified} refers to a specific source-bound Lean theorem, \emph{exact arithmetic} to a discrete or symbolic computation, \emph{classical} to an argument in ordinary mathematical geometry, and \emph{conditional/open} to a conclusion requiring additional hypotheses. An algebraic-cycle claim requires a geometric cycle-class comparison, not merely a character, rank, period, or finite certificate identity. An independently verified sub-lemma does not close its parent geometric theorem.
+\source{README.md}
+\source{docs/LEAN_QUALIFICATION.md}
+\source{docs/RESEARCH_STATUS.md}
+\input{OMA.tex}
+\input{Fermat.tex}
+\input{Kalmar.tex}
+\section{Reading the source mirror and equation catalogue}
+The Lean sources are copied byte-for-byte into \texttt{sources/lean}, preserving their original relative paths. They are deliberately not concatenated into a single Lean module: imported declarations can have overlapping namespaces, and their kernel receipts depend on exact source and toolchain identities. The separate \texttt{Equation\_Source\_Catalogue.tex} provides a source-referenced inventory of explicitly marked mathematical expressions and selected math-like code snippets from tracked documentation. Its extraction is heuristic for code snippets, does not infer proof status, and does not replace reading the complete source. The JSON form retains exact UTF-8 expressions. The generated Lean index lists every mirrored file and its leading documentation or declarations. The original lab remains the canonical working tree.
+\end{document}

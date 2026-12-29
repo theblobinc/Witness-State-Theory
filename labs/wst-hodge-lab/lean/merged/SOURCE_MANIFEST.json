@@ -1,0 +1,3492 @@
+{
+  "snapshot": "b56ae486d6f00cdf1233f91a7e31d58e75e5a7c5",
+  "source_count": 432,
+  "files": [
+    {
+      "original": "lean/HodgeActualEvaluationCovariance.lean",
+      "copy": "sources/lean/HodgeActualEvaluationCovariance.lean",
+      "bytes": 2660,
+      "sha256": "bf663ef944467e2f9a8f811d08b579ec282064351588bd9271b30a242c103974"
+    },
+    {
+      "original": "lean/HodgeActualLocallyNilpotentQuotient.lean",
+      "copy": "sources/lean/HodgeActualLocallyNilpotentQuotient.lean",
+      "bytes": 5227,
+      "sha256": "67c70b2238f912fd283fd1ed58caf75554da685d239beadc515377f9cbe3578a"
+    },
+    {
+      "original": "lean/HodgeActualSmallQuotientContraction.lean",
+      "copy": "sources/lean/HodgeActualSmallQuotientContraction.lean",
+      "bytes": 7907,
+      "sha256": "4cf0836834caa36683bce630709ed75123d86bfdafc9916058e06e6bc022ecef"
+    },
+    {
+      "original": "lean/HodgeAdjacentChainContraction.lean",
+      "copy": "sources/lean/HodgeAdjacentChainContraction.lean",
+      "bytes": 4436,
+      "sha256": "c5e570feeb9062e056718416646c23f3ce255c52d39fea268f9cbecebee638bb"
+    },
+    {
+      "original": "lean/HodgeAffineOverlapOpens.lean",
+      "copy": "sources/lean/HodgeAffineOverlapOpens.lean",
+      "bytes": 978,
+      "sha256": "282f9220a9f1abb69f86da05d93f55b758c256c3420402702b87702070f0750a"
+    },
+    {
+      "original": "lean/HodgeAllSourceNorms.lean",
+      "copy": "sources/lean/HodgeAllSourceNorms.lean",
+      "bytes": 6818,
+      "sha256": "2a51082e26bde6fbac0ac32f33f2f911d3ee29830956a2afc758b795035bd92b"
+    },
+    {
+      "original": "lean/HodgeAnalyticWitnessAlgebra.lean",
+      "copy": "sources/lean/HodgeAnalyticWitnessAlgebra.lean",
+      "bytes": 1398,
+      "sha256": "75a6b5a3d5404cc5c7975336629e625df683627e22c78952bf85d0dcef5968de"
+    },
+    {
+      "original": "lean/HodgeArbitraryCompactSupport.lean",
+      "copy": "sources/lean/HodgeArbitraryCompactSupport.lean",
+      "bytes": 6083,
+      "sha256": "1e1fe055487bc1df1e8a2804c60b7050abed49dc650e7cfe15baabef83ecd8e0"
+    },
+    {
+      "original": "lean/HodgeAugmentedContractibleSpace.lean",
+      "copy": "sources/lean/HodgeAugmentedContractibleSpace.lean",
+      "bytes": 3379,
+      "sha256": "c307d2ef4882b53b51f7ca6c44220fbfdde1fe1cea88cb84a10aeb19c3aa9e94"
+    },
+    {
+      "original": "lean/HodgeAugmentedCoverMiddle.lean",
+      "copy": "sources/lean/HodgeAugmentedCoverMiddle.lean",
+      "bytes": 3374,
+      "sha256": "7d5facb0a3b77115207fe1d7372987045625c4787665bfc06c0574597a1f9fe0"
+    },
+    {
+      "original": "lean/HodgeAugmentedMiddleAcyclic.lean",
+      "copy": "sources/lean/HodgeAugmentedMiddleAcyclic.lean",
+      "bytes": 1566,
+      "sha256": "ba55706a5b1cfbb06314176838b79d1d495194fafb6c113c682ae0f5bf05514e"
+    },
+    {
+      "original": "lean/HodgeAugmentedPointBasis.lean",
+      "copy": "sources/lean/HodgeAugmentedPointBasis.lean",
+      "bytes": 5564,
+      "sha256": "fbeb0768226d6506a463fb0b483742044b6a8f3ba33eecfff72c589f931f523d"
+    },
+    {
+      "original": "lean/HodgeAugmentedPointContraction.lean",
+      "copy": "sources/lean/HodgeAugmentedPointContraction.lean",
+      "bytes": 4330,
+      "sha256": "ca38009f8219509dd35fdb4138e50e61476aa2ae87d8c4d4bce8e031f5723803"
+    },
+    {
+      "original": "lean/HodgeAugmentedSingularComplex.lean",
+      "copy": "sources/lean/HodgeAugmentedSingularComplex.lean",
+      "bytes": 4890,
+      "sha256": "3d96d8d750acb46d2e7a15e4bc47a0bbee51936d32b5d919e7f4318e14f92eb9"
+    },
+    {
+      "original": "lean/HodgeAugmentedSingularHomotopy.lean",
+      "copy": "sources/lean/HodgeAugmentedSingularHomotopy.lean",
+      "bytes": 3103,
+      "sha256": "793191f13d4912019ed39e77a572009e686582571e9ba95337c55c8aa581948f"
+    },
+    {
+      "original": "lean/HodgeAugmentedSmallCover.lean",
+      "copy": "sources/lean/HodgeAugmentedSmallCover.lean",
+      "bytes": 12175,
+      "sha256": "8067ad5409926a8026e9e379b102e1e2c939acb1d99ddb4eeee34d3cbf0581d2"
+    },
+    {
+      "original": "lean/HodgeAugmentedSmallCoverComparison.lean",
+      "copy": "sources/lean/HodgeAugmentedSmallCoverComparison.lean",
+      "bytes": 9940,
+      "sha256": "96f264898abb96cc02b56f79a51c9cdba69dd36e8c8139269569b5f184d90324"
+    },
+    {
+      "original": "lean/HodgeBlowupPairing.lean",
+      "copy": "sources/lean/HodgeBlowupPairing.lean",
+      "bytes": 1225,
+      "sha256": "6bb2fa17c5a78735fabcffbad551b5bd617003dd220424b3d121df0bb81aec12"
+    },
+    {
+      "original": "lean/HodgeCompactBoxSupport.lean",
+      "copy": "sources/lean/HodgeCompactBoxSupport.lean",
+      "bytes": 3625,
+      "sha256": "73c82e639f9af4a53833319fd5c99be5d5f4d9ec43f0a5b865da6e1941188093"
+    },
+    {
+      "original": "lean/HodgeCompactChainWitness.lean",
+      "copy": "sources/lean/HodgeCompactChainWitness.lean",
+      "bytes": 5437,
+      "sha256": "dd102f30da859c57e7e44481d3638256ef8f0970730efbb406bd4d2e12191985"
+    },
+    {
+      "original": "lean/HodgeCompactConvexRefinement.lean",
+      "copy": "sources/lean/HodgeCompactConvexRefinement.lean",
+      "bytes": 2282,
+      "sha256": "c9a3e50956134e7e34394fc3242697d8b4793f27465914c744f154ca5319d5f7"
+    },
+    {
+      "original": "lean/HodgeCompactConvexSupport.lean",
+      "copy": "sources/lean/HodgeCompactConvexSupport.lean",
+      "bytes": 8598,
+      "sha256": "19cc46d6761c0ce85de0df1d9e6f4defc832d15bb24396927d921971386d3a1b"
+    },
+    {
+      "original": "lean/HodgeCompactRelativeWitness.lean",
+      "copy": "sources/lean/HodgeCompactRelativeWitness.lean",
+      "bytes": 6039,
+      "sha256": "69d90889330473a16f70b9367d5f7623104235eb2aad5e84637711b086395571"
+    },
+    {
+      "original": "lean/HodgeConeAffineScheme.lean",
+      "copy": "sources/lean/HodgeConeAffineScheme.lean",
+      "bytes": 837,
+      "sha256": "45b2274ddf0a60a71fa21647c4354dc45e732d344f1d74a8aecc2eddcb1b3c20"
+    },
+    {
+      "original": "lean/HodgeConeCoordinateRing.lean",
+      "copy": "sources/lean/HodgeConeCoordinateRing.lean",
+      "bytes": 3137,
+      "sha256": "1da5137a7a8e5891ddfa6ef4954424dcbde0a8e2e60869d8d7c8895f639e50fd"
+    },
+    {
+      "original": "lean/HodgeConeFirstDifferenceLift.lean",
+      "copy": "sources/lean/HodgeConeFirstDifferenceLift.lean",
+      "bytes": 4975,
+      "sha256": "cb635cdcd2965631393b7bea0161e6a09dc68e513905947116ce5d43d681916a"
+    },
+    {
+      "original": "lean/HodgeConeGeometry.lean",
+      "copy": "sources/lean/HodgeConeGeometry.lean",
+      "bytes": 2387,
+      "sha256": "9f74a41a2e3b8b44fc907757c6c327ae224e462c78e637ef76a2f37921f5845a"
+    },
+    {
+      "original": "lean/HodgeConePairing.lean",
+      "copy": "sources/lean/HodgeConePairing.lean",
+      "bytes": 1054,
+      "sha256": "17ebce2ee0ee9c4b3c7c2e758cd07b73ed122510f53373600e9533736bbe8c9b"
+    },
+    {
+      "original": "lean/HodgeConePeriodTransfer.lean",
+      "copy": "sources/lean/HodgeConePeriodTransfer.lean",
+      "bytes": 1876,
+      "sha256": "db30c43c88cafa6871cf2ab42cfe13ed4208e65dd6b28c311bca77ec524bc307"
+    },
+    {
+      "original": "lean/HodgeConeSixCoordinateNorms.lean",
+      "copy": "sources/lean/HodgeConeSixCoordinateNorms.lean",
+      "bytes": 5611,
+      "sha256": "c1119775b3f80b6e695dde838cbc395aa7717ea01dd61c48a66a8c381b8757c5"
+    },
+    {
+      "original": "lean/HodgeConeWordNorms.lean",
+      "copy": "sources/lean/HodgeConeWordNorms.lean",
+      "bytes": 4243,
+      "sha256": "c03e1f318b21ab7cd28a0639be65a4afef36527bf29e91962839ceafe1df233b"
+    },
+    {
+      "original": "lean/HodgeContractibleKernelComparison.lean",
+      "copy": "sources/lean/HodgeContractibleKernelComparison.lean",
+      "bytes": 10800,
+      "sha256": "26d0a263f64fe19fbcae6ec7664511ed7c8e681b2a0437c064fe974b9ac6c48d"
+    },
+    {
+      "original": "lean/HodgeCoordinateCertificateEndpoint.lean",
+      "copy": "sources/lean/HodgeCoordinateCertificateEndpoint.lean",
+      "bytes": 5075,
+      "sha256": "87b85fe5e03cd3807c01286c67722f94d0799a321972ad3fa141ef8effe41a5e"
+    },
+    {
+      "original": "lean/HodgeCoordinateChowAssembly.lean",
+      "copy": "sources/lean/HodgeCoordinateChowAssembly.lean",
+      "bytes": 5286,
+      "sha256": "de9d9841fc5a02e7678c8b5328d0e614df7d560fcbb35fb525490109b3bdf7e2"
+    },
+    {
+      "original": "lean/HodgeCoordinateLattice.lean",
+      "copy": "sources/lean/HodgeCoordinateLattice.lean",
+      "bytes": 5932,
+      "sha256": "20a7c737d2eee8543601cfdae664be8915d974dcf64a9dc56970f12a88e4a7a3"
+    },
+    {
+      "original": "lean/HodgeCubeAmbientContraction.lean",
+      "copy": "sources/lean/HodgeCubeAmbientContraction.lean",
+      "bytes": 2417,
+      "sha256": "c10f371702662b3f922c8cdd6b40362d6c72aa7c84ccfcffb8719a6fb77d9c99"
+    },
+    {
+      "original": "lean/HodgeCubeAugmentedAcyclicity.lean",
+      "copy": "sources/lean/HodgeCubeAugmentedAcyclicity.lean",
+      "bytes": 2516,
+      "sha256": "fff21d6482e18a69760eb0f7307b9db610f01946953b757599f6c59eab845fdb"
+    },
+    {
+      "original": "lean/HodgeCubeBoundaryAugmented.lean",
+      "copy": "sources/lean/HodgeCubeBoundaryAugmented.lean",
+      "bytes": 2307,
+      "sha256": "7207d377e00a4dc02e5d79746c31d562ff93d202ba77328f8c7643871ce9f36f"
+    },
+    {
+      "original": "lean/HodgeCubeCollarComparison.lean",
+      "copy": "sources/lean/HodgeCubeCollarComparison.lean",
+      "bytes": 8686,
+      "sha256": "b66c99c5739349a28981de4066d5385c79a093eb605f9eae0f133d9fb12d0456"
+    },
+    {
+      "original": "lean/HodgeCubeCollarComparisonTransport.lean",
+      "copy": "sources/lean/HodgeCubeCollarComparisonTransport.lean",
+      "bytes": 6410,
+      "sha256": "f3d1c39ba8b0a33e1e81595f1268f18cef882f87fcccd978a6ceb98b809a37b3"
+    },
+    {
+      "original": "lean/HodgeCubeCollarCupFunctional.lean",
+      "copy": "sources/lean/HodgeCubeCollarCupFunctional.lean",
+      "bytes": 5728,
+      "sha256": "08e10d4e903d5f60f7f11969b2bb632c6f13c95cd10bf88585188ab744603f7c"
+    },
+    {
+      "original": "lean/HodgeCubeCollarCycle.lean",
+      "copy": "sources/lean/HodgeCubeCollarCycle.lean",
+      "bytes": 8366,
+      "sha256": "8a01502a85c227d3a448491d33cc36b4ed15688ac6b1290b35e5e704620a49cc"
+    },
+    {
+      "original": "lean/HodgeCubeCollarEvaluationTransfer.lean",
+      "copy": "sources/lean/HodgeCubeCollarEvaluationTransfer.lean",
+      "bytes": 4090,
+      "sha256": "1e94de5d259243d6974e43daf70c3ddf771d1bcf8f6bbbbb9d41fe05c1c9cabd"
+    },
+    {
+      "original": "lean/HodgeCubeCollarFamilyKernel.lean",
+      "copy": "sources/lean/HodgeCubeCollarFamilyKernel.lean",
+      "bytes": 8303,
+      "sha256": "d65bf8e982a2d29eae51e35a41b47d0a612979bf1916f5ecd3cd07819cc648af"
+    },
+    {
+      "original": "lean/HodgeCubeCupChainEvaluation.lean",
+      "copy": "sources/lean/HodgeCubeCupChainEvaluation.lean",
+      "bytes": 2867,
+      "sha256": "5f8e43bca0ba29f07172beaacb2f923139160b9c1d1f470aee4a7c226bf38843"
+    },
+    {
+      "original": "lean/HodgeCubeCupSimplexEvaluation.lean",
+      "copy": "sources/lean/HodgeCubeCupSimplexEvaluation.lean",
+      "bytes": 3951,
+      "sha256": "0b87d6254136b3a3340dfbd241fb14eb931c6d06713125fcb6aa2269f26d06c3"
+    },
+    {
+      "original": "lean/HodgeCubeEuclideanSphere.lean",
+      "copy": "sources/lean/HodgeCubeEuclideanSphere.lean",
+      "bytes": 7667,
+      "sha256": "be53d71a265332c3d3a5701a44dc44b62ca78a850b40f5b511c7c5e630c80917"
+    },
+    {
+      "original": "lean/HodgeCubeInteriorOrientation.lean",
+      "copy": "sources/lean/HodgeCubeInteriorOrientation.lean",
+      "bytes": 8181,
+      "sha256": "2f3723758f11f7534d409c37dfd3594bd27ad643f90a84c60d09556e50716e9a"
+    },
+    {
+      "original": "lean/HodgeCubeLocalCohomologyConcentration.lean",
+      "copy": "sources/lean/HodgeCubeLocalCohomologyConcentration.lean",
+      "bytes": 4056,
+      "sha256": "ae1bc09291420423e2dda231edd6855aa61bc8f7e9281a9958e083793440cbae"
+    },
+    {
+      "original": "lean/HodgeCubeLocalConcentration.lean",
+      "copy": "sources/lean/HodgeCubeLocalConcentration.lean",
+      "bytes": 3680,
+      "sha256": "18698b401fb1d9311a1e9739459bc009b3641dfc7e541d3672394528b30e97ae"
+    },
+    {
+      "original": "lean/HodgeCubeLocalOrderedCohomology.lean",
+      "copy": "sources/lean/HodgeCubeLocalOrderedCohomology.lean",
+      "bytes": 6712,
+      "sha256": "7dbd52cf19014cebec1a79d8958a76a375e9a0671cb7a55a14b3a180bda6c8fd"
+    },
+    {
+      "original": "lean/HodgeCubeLocalRankOne.lean",
+      "copy": "sources/lean/HodgeCubeLocalRankOne.lean",
+      "bytes": 1604,
+      "sha256": "325ffac7e3fea3fb61b940e7bd986a06a16720d4b580223953d841112bae97a8"
+    },
+    {
+      "original": "lean/HodgeCubeLocalSphereReduction.lean",
+      "copy": "sources/lean/HodgeCubeLocalSphereReduction.lean",
+      "bytes": 2119,
+      "sha256": "cccca9a1fc98b8c94bda10a52423314fe1184d99e992389ac4d7b7c66f7c3a73"
+    },
+    {
+      "original": "lean/HodgeCubeMoveCenter.lean",
+      "copy": "sources/lean/HodgeCubeMoveCenter.lean",
+      "bytes": 5183,
+      "sha256": "e0354ff99baafd82205834478dd8aead29b54f76b218e5a2102c8162bb902c16"
+    },
+    {
+      "original": "lean/HodgeCubeMoveHomotopy.lean",
+      "copy": "sources/lean/HodgeCubeMoveHomotopy.lean",
+      "bytes": 5677,
+      "sha256": "2369fa13f029efa6e63775bfc613f3410dad043496cd164cff2c0f947d115992"
+    },
+    {
+      "original": "lean/HodgeCubePairPrimitive.lean",
+      "copy": "sources/lean/HodgeCubePairPrimitive.lean",
+      "bytes": 6391,
+      "sha256": "6535dd584e161fe4aa91b756f804e6e9b415765ad7d00c7e45ca5853ece1f59f"
+    },
+    {
+      "original": "lean/HodgeCubePunctureChainOrientation.lean",
+      "copy": "sources/lean/HodgeCubePunctureChainOrientation.lean",
+      "bytes": 3993,
+      "sha256": "817c60207a8aabc3bb42e7efba1d2226dcdbe76f3f716abf98c615dff5763eb5"
+    },
+    {
+      "original": "lean/HodgeCubePunctureOrientedRankOne.lean",
+      "copy": "sources/lean/HodgeCubePunctureOrientedRankOne.lean",
+      "bytes": 4013,
+      "sha256": "16b49d6668ddd24baf8719921d7aa25eee60c06123b02ab4617abb0856211167"
+    },
+    {
+      "original": "lean/HodgeCubePuncturePairSupport.lean",
+      "copy": "sources/lean/HodgeCubePuncturePairSupport.lean",
+      "bytes": 5628,
+      "sha256": "8a69ba9e8a47c5d6f070d201f2eab76eb89aa2d1070b83a2c75a97f8a30ade22"
+    },
+    {
+      "original": "lean/HodgeCubePuncturePrimitive.lean",
+      "copy": "sources/lean/HodgeCubePuncturePrimitive.lean",
+      "bytes": 4213,
+      "sha256": "8c06a5fab504e0f3d664bbcd0489ab3b98369a34ca34d15e11f39101afb37e58"
+    },
+    {
+      "original": "lean/HodgeCubePunctureRelative.lean",
+      "copy": "sources/lean/HodgeCubePunctureRelative.lean",
+      "bytes": 5630,
+      "sha256": "6045a880572e21d51b0c2ead35a55aad86f73c9655ce9e806ca9339ad1466b91"
+    },
+    {
+      "original": "lean/HodgeCubeRadialHomotopy.lean",
+      "copy": "sources/lean/HodgeCubeRadialHomotopy.lean",
+      "bytes": 12556,
+      "sha256": "127b8304de6511d7c3dc2f2bee67851695f0e683a948ad1b0a7338ae3a40e75e"
+    },
+    {
+      "original": "lean/HodgeCubeRadialPair.lean",
+      "copy": "sources/lean/HodgeCubeRadialPair.lean",
+      "bytes": 11217,
+      "sha256": "8a872ebe4af3ecf78b6fb1340e83889906b2329f5f180107c3a0e3b634aad41b"
+    },
+    {
+      "original": "lean/HodgeCubeRealCoordinates.lean",
+      "copy": "sources/lean/HodgeCubeRealCoordinates.lean",
+      "bytes": 7016,
+      "sha256": "17223a6d8ece113db3d7ae8e525f34628b1c2e37a04f40502b532f91d283d871"
+    },
+    {
+      "original": "lean/HodgeCubeSignedFaces.lean",
+      "copy": "sources/lean/HodgeCubeSignedFaces.lean",
+      "bytes": 7053,
+      "sha256": "cf99759c758d805d04d3611e6d685a3a48eb21cab8c27d2c9c6a3811851d165e"
+    },
+    {
+      "original": "lean/HodgeCubeSimplexGeometry.lean",
+      "copy": "sources/lean/HodgeCubeSimplexGeometry.lean",
+      "bytes": 7838,
+      "sha256": "fed97ab005fa4866af1b2542bd775929fff5bee56756e8f5d07a2d26834aa925"
+    },
+    {
+      "original": "lean/HodgeDeterminantAnnihilator.lean",
+      "copy": "sources/lean/HodgeDeterminantAnnihilator.lean",
+      "bytes": 7384,
+      "sha256": "3789ab7bf1cc15fd366ddc98e3d3470da68b0a37777e0a045e5e7b54220119c4"
+    },
+    {
+      "original": "lean/HodgeDivisorData.lean",
+      "copy": "sources/lean/HodgeDivisorData.lean",
+      "bytes": 24096,
+      "sha256": "7bcca46c34d1fd4cbafd7a45fcea90a359f98091e969ace100b55bd8df886558"
+    },
+    {
+      "original": "lean/HodgeEmptyRelativeHomology.lean",
+      "copy": "sources/lean/HodgeEmptyRelativeHomology.lean",
+      "bytes": 3783,
+      "sha256": "a428599643cafcb8b9230b833a9ea3c8f4ab30a8ba6fe96d77636bcb08a53a96"
+    },
+    {
+      "original": "lean/HodgeExplicitDivisorData.lean",
+      "copy": "sources/lean/HodgeExplicitDivisorData.lean",
+      "bytes": 20173,
+      "sha256": "59594e5dc3932851e5ad85e9ebe62dd4b5388809ade4b3a4edf41a0a8e91fa76"
+    },
+    {
+      "original": "lean/HodgeFermatAffineCubeOrientation.lean",
+      "copy": "sources/lean/HodgeFermatAffineCubeOrientation.lean",
+      "bytes": 7241,
+      "sha256": "c0760f8ef07ab35a015c91da6ef28791e6ac0ae902b116f0bb9c5678449b66e0"
+    },
+    {
+      "original": "lean/HodgeFermatAmbientCubeOrientation.lean",
+      "copy": "sources/lean/HodgeFermatAmbientCubeOrientation.lean",
+      "bytes": 5937,
+      "sha256": "f56a2173303c54d27e45d9cd2be7e4cc0fd0c363960dd0803074ee29c4635bcc"
+    },
+    {
+      "original": "lean/HodgeFermatArbitraryCompactSupport.lean",
+      "copy": "sources/lean/HodgeFermatArbitraryCompactSupport.lean",
+      "bytes": 1354,
+      "sha256": "8c3a429616dc1ee79db5b9fb7a0f5565ef375d7b0836bca51c2f3ebd89f4da88"
+    },
+    {
+      "original": "lean/HodgeFermatBettiBasis.lean",
+      "copy": "sources/lean/HodgeFermatBettiBasis.lean",
+      "bytes": 1373,
+      "sha256": "913b2753269a7de26ca1fafa8528f89b5278a86f68ee0e59b24b507978c148ac"
+    },
+    {
+      "original": "lean/HodgeFermatCenteredChartNaturality.lean",
+      "copy": "sources/lean/HodgeFermatCenteredChartNaturality.lean",
+      "bytes": 6265,
+      "sha256": "f631ec7f0015f5dce6738a77b42435f205be232b40e06647e0c76443687bd4d5"
+    },
+    {
+      "original": "lean/HodgeFermatChartCompactGood.lean",
+      "copy": "sources/lean/HodgeFermatChartCompactGood.lean",
+      "bytes": 3735,
+      "sha256": "9a9599b9874504c1b8fb82ab6812edbf78769f1f6d7ff5020210f756be170eb2"
+    },
+    {
+      "original": "lean/HodgeFermatChartLinearizationHomology.lean",
+      "copy": "sources/lean/HodgeFermatChartLinearizationHomology.lean",
+      "bytes": 4858,
+      "sha256": "2f5ad9e7565cbb583f67e21f1eed1e72b3ee2a84735cce3314f21d841ca7819f"
+    },
+    {
+      "original": "lean/HodgeFermatChartLocalHomology.lean",
+      "copy": "sources/lean/HodgeFermatChartLocalHomology.lean",
+      "bytes": 4240,
+      "sha256": "ff497d50149330617755b5b486ee450dedc9e82a6d60e743a867feffe96559de"
+    },
+    {
+      "original": "lean/HodgeFermatChartOverlapHomology.lean",
+      "copy": "sources/lean/HodgeFermatChartOverlapHomology.lean",
+      "bytes": 10515,
+      "sha256": "f4d0a851e86ab2520054e27c52af8934f3a6cea62599b3fa0c01030bf01c4c95"
+    },
+    {
+      "original": "lean/HodgeFermatCoefficientHomology.lean",
+      "copy": "sources/lean/HodgeFermatCoefficientHomology.lean",
+      "bytes": 3672,
+      "sha256": "2daa685a57e9ce89e353ce55bea4db5fd69684ca950ec3d33b106bfa1727e815"
+    },
+    {
+      "original": "lean/HodgeFermatFiniteChartAssembly.lean",
+      "copy": "sources/lean/HodgeFermatFiniteChartAssembly.lean",
+      "bytes": 4055,
+      "sha256": "494362eb054fc546ae10ea9bc9c8b0fdd568b28c624b8cca098fef6686fcc11f"
+    },
+    {
+      "original": "lean/HodgeFermatFiniteCompactConvexSupport.lean",
+      "copy": "sources/lean/HodgeFermatFiniteCompactConvexSupport.lean",
+      "bytes": 1924,
+      "sha256": "e2a903741b28ba9edc4f56f9513eb8ae38020e7d710ff7054d01fb02c7707cf5"
+    },
+    {
+      "original": "lean/HodgeFermatFundamentalAssembly.lean",
+      "copy": "sources/lean/HodgeFermatFundamentalAssembly.lean",
+      "bytes": 5082,
+      "sha256": "57c911e67f2a51f48bbed6f1e6fc80bd7eca627ed694323bc642c6a6d685a03b"
+    },
+    {
+      "original": "lean/HodgeFermatFundamentalClass.lean",
+      "copy": "sources/lean/HodgeFermatFundamentalClass.lean",
+      "bytes": 3745,
+      "sha256": "6fb510f44a8cfe40e3784963dc4374047805a9be25eb66502f87a11ff8fa8d47"
+    },
+    {
+      "original": "lean/HodgeFermatFundamentalUniqueness.lean",
+      "copy": "sources/lean/HodgeFermatFundamentalUniqueness.lean",
+      "bytes": 4587,
+      "sha256": "dfa64bcc776152a50bf363c2ecbfe66071f4add57ef91d5fd6e93c9b57153036"
+    },
+    {
+      "original": "lean/HodgeFermatLocalThomClass.lean",
+      "copy": "sources/lean/HodgeFermatLocalThomClass.lean",
+      "bytes": 8124,
+      "sha256": "7d152012c9ea9bd5613a82be73e3012cfe0ce7570bdc4ddb6623edd345db877b"
+    },
+    {
+      "original": "lean/HodgeFermatNormalBoxCohomology.lean",
+      "copy": "sources/lean/HodgeFermatNormalBoxCohomology.lean",
+      "bytes": 5962,
+      "sha256": "6a6f4d7ce53303c8e59a7ab00d63ff81d844f522c6edba65505dc0a76a8c3822"
+    },
+    {
+      "original": "lean/HodgeFermatNormalBoxOverlap.lean",
+      "copy": "sources/lean/HodgeFermatNormalBoxOverlap.lean",
+      "bytes": 10679,
+      "sha256": "6183bb1732f4ceb3bb985036908edafdef8ea327baeeac7632a4bd30555e8e23"
+    },
+    {
+      "original": "lean/HodgeFermatNormalCohomology.lean",
+      "copy": "sources/lean/HodgeFermatNormalCohomology.lean",
+      "bytes": 7861,
+      "sha256": "c0236953907301d97419224cc924757ef74fce371695b677e8f1af737be97e94"
+    },
+    {
+      "original": "lean/HodgeFermatNormalHomology.lean",
+      "copy": "sources/lean/HodgeFermatNormalHomology.lean",
+      "bytes": 4625,
+      "sha256": "7d2687d974db63a0b39c4abaa5f51bb21b228c5c4f5aeb2b27c52044d0b0be78"
+    },
+    {
+      "original": "lean/HodgeFermatNormalOverlapClass.lean",
+      "copy": "sources/lean/HodgeFermatNormalOverlapClass.lean",
+      "bytes": 4017,
+      "sha256": "843987e8c1bddc505cd9f1ae2bbd722091379c32de390630467c2c0b692b8c2b"
+    },
+    {
+      "original": "lean/HodgeFermatNormalSliceHomology.lean",
+      "copy": "sources/lean/HodgeFermatNormalSliceHomology.lean",
+      "bytes": 8880,
+      "sha256": "bd94264cb595ce7ab6303ca1bc75834eace7e600093cdab3c54b07173de26dca"
+    },
+    {
+      "original": "lean/HodgeFermatPointChartHomology.lean",
+      "copy": "sources/lean/HodgeFermatPointChartHomology.lean",
+      "bytes": 4483,
+      "sha256": "920b6eb68ac96515ffb705dc67225cee3459e97548743ea83067aefd363d617f"
+    },
+    {
+      "original": "lean/HodgeFermatPointOrientationTransport.lean",
+      "copy": "sources/lean/HodgeFermatPointOrientationTransport.lean",
+      "bytes": 3758,
+      "sha256": "a48128baa4e65e21f9c0e6218fd89305fd00f550eb22b3fbf8380d49aac62de9"
+    },
+    {
+      "original": "lean/HodgeFermatSingularBetti.lean",
+      "copy": "sources/lean/HodgeFermatSingularBetti.lean",
+      "bytes": 2364,
+      "sha256": "c4debc424fc9cf557539f6a0f7071a615da680727cab0808a97b2e4d9eaad46d"
+    },
+    {
+      "original": "lean/HodgeFinite.lean",
+      "copy": "sources/lean/HodgeFinite.lean",
+      "bytes": 1021,
+      "sha256": "a4387fe0446ffce5fc293b6ee761309af5655c623eb292b1e547b05e5b4841f3"
+    },
+    {
+      "original": "lean/HodgeFiniteCompactConvexSupport.lean",
+      "copy": "sources/lean/HodgeFiniteCompactConvexSupport.lean",
+      "bytes": 3518,
+      "sha256": "7b4d227b30196cde4c0dde87f8078f15e150f03e5ad4e082c67738c4d56ba171"
+    },
+    {
+      "original": "lean/HodgeFiniteOrientationGluing.lean",
+      "copy": "sources/lean/HodgeFiniteOrientationGluing.lean",
+      "bytes": 5535,
+      "sha256": "3b692a89aa3af4982ae1e7c6aae0913e886da8c44238ae2cd8a6deee2b35c899"
+    },
+    {
+      "original": "lean/HodgeFiniteSupportGluing.lean",
+      "copy": "sources/lean/HodgeFiniteSupportGluing.lean",
+      "bytes": 7695,
+      "sha256": "6a889544754c483ad8116edbd80e7c7b6b08efbaaccb24034c8d6df173378ae8"
+    },
+    {
+      "original": "lean/HodgeFourierGeometricLift.lean",
+      "copy": "sources/lean/HodgeFourierGeometricLift.lean",
+      "bytes": 3911,
+      "sha256": "7ba7e8a8a99283b1097e2b2a1e9b0ce3fed77a4f0d7764320557198535f8728c"
+    },
+    {
+      "original": "lean/HodgeFourierPairCoordinates.lean",
+      "copy": "sources/lean/HodgeFourierPairCoordinates.lean",
+      "bytes": 1959,
+      "sha256": "afa534091ec8987fc0436e10a09a83be5ebd14ae72649d49ea44d1f968863234"
+    },
+    {
+      "original": "lean/HodgeFrontierMultiplicity.lean",
+      "copy": "sources/lean/HodgeFrontierMultiplicity.lean",
+      "bytes": 2889,
+      "sha256": "4f638d7eb1e4d5d825061bd44cb72dc02918c5573dbc4bb0040e8b121a409bcf"
+    },
+    {
+      "original": "lean/HodgeGeometry.lean",
+      "copy": "sources/lean/HodgeGeometry.lean",
+      "bytes": 4855,
+      "sha256": "bb7f72f9198cceb651c18857c53c6eea0857fd5f51ed7f7866c1092fd67059f7"
+    },
+    {
+      "original": "lean/HodgeHurwitzDuplication.lean",
+      "copy": "sources/lean/HodgeHurwitzDuplication.lean",
+      "bytes": 3423,
+      "sha256": "8407a61b05fa3a6423afa5b3be3a6b9e19a307bf93a50932423263472d968114"
+    },
+    {
+      "original": "lean/HodgeIntegerProfileTransport.lean",
+      "copy": "sources/lean/HodgeIntegerProfileTransport.lean",
+      "bytes": 5716,
+      "sha256": "035f9e58e877cf15398e06bed33c1c7cd99941024d0dd90e97de71400a6c5e66"
+    },
+    {
+      "original": "lean/HodgeIntervalBoundary.lean",
+      "copy": "sources/lean/HodgeIntervalBoundary.lean",
+      "bytes": 13356,
+      "sha256": "8b8bd5e2ee231871e45af2c616f240cc932885ba9fd6b0217cbaae0c54b749da"
+    },
+    {
+      "original": "lean/HodgeIntervalPrism.lean",
+      "copy": "sources/lean/HodgeIntervalPrism.lean",
+      "bytes": 11218,
+      "sha256": "148d52711cfaafb766c420fe5822a17967f105e061f9dc8862ea9a49162e2aca"
+    },
+    {
+      "original": "lean/HodgeLineComponentData.lean",
+      "copy": "sources/lean/HodgeLineComponentData.lean",
+      "bytes": 35118,
+      "sha256": "0b6fefbf8b1fd50a22bc62b9f7edaca0d3344205c0bbd68816cff4bc0f687036"
+    },
+    {
+      "original": "lean/HodgeLinearPlaneNormRelations.lean",
+      "copy": "sources/lean/HodgeLinearPlaneNormRelations.lean",
+      "bytes": 11343,
+      "sha256": "0550da8300d1aa0f4a3249559bb4a56eef6a40299c690e6eca227f078c7620fb"
+    },
+    {
+      "original": "lean/HodgeLinearReferencePlaneArithmetic.lean",
+      "copy": "sources/lean/HodgeLinearReferencePlaneArithmetic.lean",
+      "bytes": 18511,
+      "sha256": "a4530daed987183c28d51798270ef82b61be4acca5cb90e66b4d79b88e14cb5c"
+    },
+    {
+      "original": "lean/HodgeLinearSignedWordArithmetic.lean",
+      "copy": "sources/lean/HodgeLinearSignedWordArithmetic.lean",
+      "bytes": 5658,
+      "sha256": "c6440ad5442be35940c378e606295cf1d69fa39d75fb7f5d3b54115fbb0fef1a"
+    },
+    {
+      "original": "lean/HodgeLocallyNilpotentContraction.lean",
+      "copy": "sources/lean/HodgeLocallyNilpotentContraction.lean",
+      "bytes": 6475,
+      "sha256": "f9a80e3f24bcb22277348d833c5633c72b65d003957e934423a0bdaa00d4dcaf"
+    },
+    {
+      "original": "lean/HodgeModularRank.lean",
+      "copy": "sources/lean/HodgeModularRank.lean",
+      "bytes": 1506,
+      "sha256": "0522043fe602a3f533b6d73081c7cfd7e44296cd2ddaec1353bf4c9e9356b967"
+    },
+    {
+      "original": "lean/HodgeModuleCatAcyclic.lean",
+      "copy": "sources/lean/HodgeModuleCatAcyclic.lean",
+      "bytes": 1532,
+      "sha256": "d4bbfca211f8386f539294321c8332da71abd5daa525deefa9e33a9639fec8a6"
+    },
+    {
+      "original": "lean/HodgeMonicTower.lean",
+      "copy": "sources/lean/HodgeMonicTower.lean",
+      "bytes": 1656,
+      "sha256": "cc1e2d30208f344169f0e03c34a05d8efbeb75c6af37c85d253ed4f2b31d3cf3"
+    },
+    {
+      "original": "lean/HodgeNestedRelativeComparison.lean",
+      "copy": "sources/lean/HodgeNestedRelativeComparison.lean",
+      "bytes": 5079,
+      "sha256": "9767980f68968d185d1553a8a17d0753050d10d79807557a3492531441b02171"
+    },
+    {
+      "original": "lean/HodgeNonlinearBlockJacobianArithmetic.lean",
+      "copy": "sources/lean/HodgeNonlinearBlockJacobianArithmetic.lean",
+      "bytes": 6302,
+      "sha256": "9f0ef912b85ff153d98e4d4ee4c3d7f14f8920599ddb758350ac584663383d54"
+    },
+    {
+      "original": "lean/HodgeNonlinearDescriptorNorms.lean",
+      "copy": "sources/lean/HodgeNonlinearDescriptorNorms.lean",
+      "bytes": 3830,
+      "sha256": "539a41c4287aa5c9bdb8e428fcb56c5eb11bb28d9756806dbca5f1e41c058c27"
+    },
+    {
+      "original": "lean/HodgeNonlinearFamilyNorms.lean",
+      "copy": "sources/lean/HodgeNonlinearFamilyNorms.lean",
+      "bytes": 7385,
+      "sha256": "11561d013fb5137709dc70807392521fea6d2c6f8813cb80d3b542120bd61f22"
+    },
+    {
+      "original": "lean/HodgeNonlinearFamilyProfiles.lean",
+      "copy": "sources/lean/HodgeNonlinearFamilyProfiles.lean",
+      "bytes": 4735,
+      "sha256": "30a2d041f6e4a06ef38d300b78146af7a10438ce355d473e3ca03eea8fbf81a2"
+    },
+    {
+      "original": "lean/HodgeNonlinearIntegralBlockProfiles.lean",
+      "copy": "sources/lean/HodgeNonlinearIntegralBlockProfiles.lean",
+      "bytes": 10640,
+      "sha256": "295d820b6d68a5bb2fedd5985bd1c7cbdd448cd99bee089ba000d166c4d99e0f"
+    },
+    {
+      "original": "lean/HodgeNonlinearJacobianEvaluatorBridge.lean",
+      "copy": "sources/lean/HodgeNonlinearJacobianEvaluatorBridge.lean",
+      "bytes": 7821,
+      "sha256": "d0b32d9ea7005831cbcf8771396094a85cf270e2072d988f39457bddd78733f5"
+    },
+    {
+      "original": "lean/HodgeNonlinearSeedRegistryBinding.lean",
+      "copy": "sources/lean/HodgeNonlinearSeedRegistryBinding.lean",
+      "bytes": 7757,
+      "sha256": "d2a287e10bd53acad02953691ee49331c63e8d3ac65e2d4e278209c1953cf4b5"
+    },
+    {
+      "original": "lean/HodgeNonlinearSixJacobianMatrix.lean",
+      "copy": "sources/lean/HodgeNonlinearSixJacobianMatrix.lean",
+      "bytes": 5444,
+      "sha256": "5b1d8ab5293c45ad4d6c506353f7c2e87420e96b0eb2177f36c0565fc8f9ed56"
+    },
+    {
+      "original": "lean/HodgeNonlinearSixJacobianTerms.lean",
+      "copy": "sources/lean/HodgeNonlinearSixJacobianTerms.lean",
+      "bytes": 6783,
+      "sha256": "8ef71790daf3977e648533c0f5d6de0c838dff9139a817298b341f01dbd8c91e"
+    },
+    {
+      "original": "lean/HodgeNonlinearWeightedNorms.lean",
+      "copy": "sources/lean/HodgeNonlinearWeightedNorms.lean",
+      "bytes": 10444,
+      "sha256": "f76224098503ac22efc048e895bec7f1b66a2feabc1dce1e5077e660ffaf8755"
+    },
+    {
+      "original": "lean/HodgeOpenCoverSmallRelative.lean",
+      "copy": "sources/lean/HodgeOpenCoverSmallRelative.lean",
+      "bytes": 2489,
+      "sha256": "e4f6268d9e397f7083dce3c4cb83c038106f6f3199288f6c727b35f73f0dbc67"
+    },
+    {
+      "original": "lean/HodgeOpenFamilyContraction.lean",
+      "copy": "sources/lean/HodgeOpenFamilyContraction.lean",
+      "bytes": 6519,
+      "sha256": "bb04a59bfa0acab719d79391367ef6a67e42dce138b6b1a12ae15a8330844045"
+    },
+    {
+      "original": "lean/HodgeOpenFamilyKernel.lean",
+      "copy": "sources/lean/HodgeOpenFamilyKernel.lean",
+      "bytes": 7857,
+      "sha256": "c5bf3b2b1bf9291f9e273dc9c9c8f595e745aebf1b023738f8a12f19e1dcacc1"
+    },
+    {
+      "original": "lean/HodgeOpenFamilyQuotient.lean",
+      "copy": "sources/lean/HodgeOpenFamilyQuotient.lean",
+      "bytes": 6233,
+      "sha256": "7adb4597f302c81700fdbb2a79a9df9fc7dcbb335ef699d2b5b2e7e6ecd4ccc3"
+    },
+    {
+      "original": "lean/HodgeOpenFamilyRelativeComparison.lean",
+      "copy": "sources/lean/HodgeOpenFamilyRelativeComparison.lean",
+      "bytes": 3104,
+      "sha256": "94e6354adcb5e4119b62ed4a07dbcf5e2d153010368d0a175d03717d7c7e3977"
+    },
+    {
+      "original": "lean/HodgeOpenFamilySection.lean",
+      "copy": "sources/lean/HodgeOpenFamilySection.lean",
+      "bytes": 3734,
+      "sha256": "e5bbd251872a1c7ed2bdc637948911d92ac42b481b715d7d2ac63a9f730c6086"
+    },
+    {
+      "original": "lean/HodgeOpenFamilySubdivision.lean",
+      "copy": "sources/lean/HodgeOpenFamilySubdivision.lean",
+      "bytes": 9923,
+      "sha256": "74394bf03b84781e27c77752e11a78d82bb577bd3a1722a6b5de8fc992559eb6"
+    },
+    {
+      "original": "lean/HodgeOpenNeighborhoodExcision.lean",
+      "copy": "sources/lean/HodgeOpenNeighborhoodExcision.lean",
+      "bytes": 7710,
+      "sha256": "3d939ed18d90fd154cca64b0beafee4fff4ca552d16ab0303fbd881671607428"
+    },
+    {
+      "original": "lean/HodgeOrderedPointCupTelescope.lean",
+      "copy": "sources/lean/HodgeOrderedPointCupTelescope.lean",
+      "bytes": 3036,
+      "sha256": "a46c55ecf62567a1cfeaaa264c03fc0a90237caabee56aa788299cde593cf900"
+    },
+    {
+      "original": "lean/HodgeOrderedSingularCup.lean",
+      "copy": "sources/lean/HodgeOrderedSingularCup.lean",
+      "bytes": 2984,
+      "sha256": "8baa536d220a159471e6c2c070536e35e77a19170db9b3db92877c6addd67b37"
+    },
+    {
+      "original": "lean/HodgePackedAtom.lean",
+      "copy": "sources/lean/HodgePackedAtom.lean",
+      "bytes": 1143,
+      "sha256": "237f6f2095e900c54cb45d0c7bb9694e603800320260f6769ac4b97527dcd311"
+    },
+    {
+      "original": "lean/HodgePackedBitLaws.lean",
+      "copy": "sources/lean/HodgePackedBitLaws.lean",
+      "bytes": 2341,
+      "sha256": "73624a27cbf0ad69c966fa0db9e5df71c1b14f20f51f19c9d8fe81b73099e96a"
+    },
+    {
+      "original": "lean/HodgePackedBoundRowsEndpoint.lean",
+      "copy": "sources/lean/HodgePackedBoundRowsEndpoint.lean",
+      "bytes": 3294,
+      "sha256": "db8f6f47cb80f49cd257dae6b76f6c79d9a83dd02c1d725eeb5bd2de6aed7f31"
+    },
+    {
+      "original": "lean/HodgePackedExactRows.lean",
+      "copy": "sources/lean/HodgePackedExactRows.lean",
+      "bytes": 2551,
+      "sha256": "912713c29a93ccc0515a183d41a7382696c257d4a3a09b63cfa18a7723c24f50"
+    },
+    {
+      "original": "lean/HodgePackedInputBinding.lean",
+      "copy": "sources/lean/HodgePackedInputBinding.lean",
+      "bytes": 2020,
+      "sha256": "3602fdeb0613f56821838b7d990e228d8fc0640b97fbf3dc7f0bceab736df663"
+    },
+    {
+      "original": "lean/HodgePackedIntegerEndpoint.lean",
+      "copy": "sources/lean/HodgePackedIntegerEndpoint.lean",
+      "bytes": 4982,
+      "sha256": "fa1a89d3900ac33eafa42e329935ce8585a26fbb60a537137103771901f006ac"
+    },
+    {
+      "original": "lean/HodgePackedListAssembly.lean",
+      "copy": "sources/lean/HodgePackedListAssembly.lean",
+      "bytes": 1265,
+      "sha256": "ba58fea89d99b692f1942576277abc8fcd7ee580d0edc55a2df8f0a3d5f0e54b"
+    },
+    {
+      "original": "lean/HodgePackedListKernel.lean",
+      "copy": "sources/lean/HodgePackedListKernel.lean",
+      "bytes": 846,
+      "sha256": "a98ab4d76622f2f72f917b875607e8d60acec678db2a8dec4406652be433e4f8"
+    },
+    {
+      "original": "lean/HodgePackedModularDot.lean",
+      "copy": "sources/lean/HodgePackedModularDot.lean",
+      "bytes": 2742,
+      "sha256": "14c7000e4e2db18dcb3b26d86a75c582bac320dc39c3f233485c091e97bc22a1"
+    },
+    {
+      "original": "lean/HodgePackedRowPilot2.lean",
+      "copy": "sources/lean/HodgePackedRowPilot2.lean",
+      "bytes": 9118,
+      "sha256": "50a02b2eaa929d2e2fe59a108a86f2e979c49251396ba341e0419762b37d2111"
+    },
+    {
+      "original": "lean/HodgePackedRowPilot3.lean",
+      "copy": "sources/lean/HodgePackedRowPilot3.lean",
+      "bytes": 16454,
+      "sha256": "b6bfa59fc022486a642bfbf1afb5714203189181f0d6b6fe745fdf20cc09f2fb"
+    },
+    {
+      "original": "lean/HodgePackedRowTrace.lean",
+      "copy": "sources/lean/HodgePackedRowTrace.lean",
+      "bytes": 2011,
+      "sha256": "684272bb8421b37358248747456ca4fb154a1bd377f09ce7f10301e49e010d7b"
+    },
+    {
+      "original": "lean/HodgePackedTraceModularSound.lean",
+      "copy": "sources/lean/HodgePackedTraceModularSound.lean",
+      "bytes": 5854,
+      "sha256": "e830470c33c2f9a1958140f8813d5f545de43734af0563bf6ed74e06b86561f1"
+    },
+    {
+      "original": "lean/HodgePackedTraceStructure.lean",
+      "copy": "sources/lean/HodgePackedTraceStructure.lean",
+      "bytes": 2190,
+      "sha256": "d2cfc82809d8887907b421ee3ee583f7edc2828208c9db0302ace0ed25efc4c9"
+    },
+    {
+      "original": "lean/HodgePackedZModBridge.lean",
+      "copy": "sources/lean/HodgePackedZModBridge.lean",
+      "bytes": 4075,
+      "sha256": "e319b34859361803f67313622db7273dd4265eade6857eb07c74d907de2aee8e"
+    },
+    {
+      "original": "lean/HodgePhamOrientationWords.lean",
+      "copy": "sources/lean/HodgePhamOrientationWords.lean",
+      "bytes": 1487,
+      "sha256": "9dc88939276d2162179efc6ee52db77c3efba0f12ef01b69f857a6e5af9120b6"
+    },
+    {
+      "original": "lean/HodgePhamSignedWords.lean",
+      "copy": "sources/lean/HodgePhamSignedWords.lean",
+      "bytes": 1231,
+      "sha256": "ed3b0b46d30318f0ae1ad3250cf48807bc6591c5d0c44653065c128401faf11a"
+    },
+    {
+      "original": "lean/HodgePlaneFiberCorrection.lean",
+      "copy": "sources/lean/HodgePlaneFiberCorrection.lean",
+      "bytes": 2181,
+      "sha256": "7c6b86335565cb8cd2d2c8c8dd1cf63215d993fb709b197c16f5b0c906269eb8"
+    },
+    {
+      "original": "lean/HodgePrimeAnnihilatorArithmetic.lean",
+      "copy": "sources/lean/HodgePrimeAnnihilatorArithmetic.lean",
+      "bytes": 2372,
+      "sha256": "bc2b8937aff03df98d097ef2caef9a2c425a4890659c5f148650a5ce4df250ac"
+    },
+    {
+      "original": "lean/HodgePrimeAnnihilatorClosure.lean",
+      "copy": "sources/lean/HodgePrimeAnnihilatorClosure.lean",
+      "bytes": 1338,
+      "sha256": "dfb56c05f4b24faa8af24507d06c54a4bfa9714c0fa8dd8da513af7c76c8f1bb"
+    },
+    {
+      "original": "lean/HodgePrimitiveIntegerRelation.lean",
+      "copy": "sources/lean/HodgePrimitiveIntegerRelation.lean",
+      "bytes": 2474,
+      "sha256": "29d1b4bdaf5ee464fca43753c727a7819be4fceb21b8d1403b3d2eb9526b11d6"
+    },
+    {
+      "original": "lean/HodgeProjectiveCohomologyEvaluation.lean",
+      "copy": "sources/lean/HodgeProjectiveCohomologyEvaluation.lean",
+      "bytes": 4375,
+      "sha256": "11c5a15f555aa7b6749ed0c15dcee2d8e831abf5a5297b6a77010d9301a8ea64"
+    },
+    {
+      "original": "lean/HodgeProjectiveConeCharts.lean",
+      "copy": "sources/lean/HodgeProjectiveConeCharts.lean",
+      "bytes": 3037,
+      "sha256": "e3ce458be5bc910ecbc5b73837900a318b1ca0034334b50a1b6bd29c5bfbd818"
+    },
+    {
+      "original": "lean/HodgeProjectiveCycleSection.lean",
+      "copy": "sources/lean/HodgeProjectiveCycleSection.lean",
+      "bytes": 4899,
+      "sha256": "a2a0b9b9c36fb6bb9cb339768a5ed58fb9a57fadde57d7527140aa85ef50cb19"
+    },
+    {
+      "original": "lean/HodgeProjectiveExactContraction.lean",
+      "copy": "sources/lean/HodgeProjectiveExactContraction.lean",
+      "bytes": 5788,
+      "sha256": "5117eb38eabc166d801ea49767d3963b4266240bc5918549fc899efe1b3ebbb4"
+    },
+    {
+      "original": "lean/HodgeProjectiveHomologyDual.lean",
+      "copy": "sources/lean/HodgeProjectiveHomologyDual.lean",
+      "bytes": 8504,
+      "sha256": "089983347b25e3813d98b8ec743c4ac8bff51a079b835c4ff28885684d414ffa"
+    },
+    {
+      "original": "lean/HodgeProjectiveHomologySplitting.lean",
+      "copy": "sources/lean/HodgeProjectiveHomologySplitting.lean",
+      "bytes": 7871,
+      "sha256": "dc54b9a9313255f2aab4cfeb5f1e01c8db70b2d38e94862684614f68384d1f4f"
+    },
+    {
+      "original": "lean/HodgeProjectors.lean",
+      "copy": "sources/lean/HodgeProjectors.lean",
+      "bytes": 2582,
+      "sha256": "86267f6e2a723c6c9d69ee0e3fde5e3f5e3373fabc323a826e7c4b13ad70988a"
+    },
+    {
+      "original": "lean/HodgeRadialDiskCore.lean",
+      "copy": "sources/lean/HodgeRadialDiskCore.lean",
+      "bytes": 6135,
+      "sha256": "4030cfd5f7529c440d74aa912cf6552b4effc3c98e487bb9e4f503482392ff3d"
+    },
+    {
+      "original": "lean/HodgeRankData.lean",
+      "copy": "sources/lean/HodgeRankData.lean",
+      "bytes": 24532,
+      "sha256": "3e4158a017a3a684e4289d9bdd4246d645476bcce4cd13c59c001e2c0d8d7c27"
+    },
+    {
+      "original": "lean/HodgeRationalFourier.lean",
+      "copy": "sources/lean/HodgeRationalFourier.lean",
+      "bytes": 1204,
+      "sha256": "b79e6a250776068ed994b128bb4398df26cb05f02f2b8357ab766f595889efc8"
+    },
+    {
+      "original": "lean/HodgeReferencePlaneArithmetic.lean",
+      "copy": "sources/lean/HodgeReferencePlaneArithmetic.lean",
+      "bytes": 61239,
+      "sha256": "d206c32937f1da3a231eb02558171c57000a847de273d887c724cbb434f5a49a"
+    },
+    {
+      "original": "lean/HodgeRegularSequenceBridge.lean",
+      "copy": "sources/lean/HodgeRegularSequenceBridge.lean",
+      "bytes": 1296,
+      "sha256": "faa7e7c730772367f6a91ecf42a47458475d598a4923335029a52eb3389bd630"
+    },
+    {
+      "original": "lean/HodgeRelativeHomotopyNaturality.lean",
+      "copy": "sources/lean/HodgeRelativeHomotopyNaturality.lean",
+      "bytes": 2714,
+      "sha256": "17c2ca4369b284706cc42244bc2fdca2e5d46cb2d5965fa7eefcc6044e3def75"
+    },
+    {
+      "original": "lean/HodgeRelativeIntervalConnecting.lean",
+      "copy": "sources/lean/HodgeRelativeIntervalConnecting.lean",
+      "bytes": 12325,
+      "sha256": "8741c861a908bef1b87d7f861d8614ba875fbaecaee6a11ee4cf91f8d9fba98b"
+    },
+    {
+      "original": "lean/HodgeRelativeIntervalOrientation.lean",
+      "copy": "sources/lean/HodgeRelativeIntervalOrientation.lean",
+      "bytes": 5400,
+      "sha256": "1624e77952048506aa202d53a57b9f5c0640675c640cbbea3022d65a8cfab060"
+    },
+    {
+      "original": "lean/HodgeRelativeOpenCoverProjectors.lean",
+      "copy": "sources/lean/HodgeRelativeOpenCoverProjectors.lean",
+      "bytes": 5208,
+      "sha256": "4cc9e94e8abe039e96c330b806191abf03ffa9aba350e9a062052577dccacc5b"
+    },
+    {
+      "original": "lean/HodgeRelativePairDegreewiseExact.lean",
+      "copy": "sources/lean/HodgeRelativePairDegreewiseExact.lean",
+      "bytes": 9345,
+      "sha256": "7165410a6d8480b73c8c15dbae51047a960a5ed18fda74e462b7f6fc82af4f77"
+    },
+    {
+      "original": "lean/HodgeRelativePairMap.lean",
+      "copy": "sources/lean/HodgeRelativePairMap.lean",
+      "bytes": 10874,
+      "sha256": "a9e3fef10ea753e80ba9e781c3f0165cd4329dc052b1d9208b79be3c3c7abfba"
+    },
+    {
+      "original": "lean/HodgeRelativeSimplexCycle.lean",
+      "copy": "sources/lean/HodgeRelativeSimplexCycle.lean",
+      "bytes": 8618,
+      "sha256": "111c6f235a0fcf176d2947663050db2cf0c20988104e0ffbf47a8df057ab1c21"
+    },
+    {
+      "original": "lean/HodgeRelativeSingularCohomology.lean",
+      "copy": "sources/lean/HodgeRelativeSingularCohomology.lean",
+      "bytes": 8854,
+      "sha256": "06599e2b0ae0d58085eee8e2f5c63f33f63e455c6a16bfcf40fda22fa258ad98"
+    },
+    {
+      "original": "lean/HodgeRelativeSmallKernelMap.lean",
+      "copy": "sources/lean/HodgeRelativeSmallKernelMap.lean",
+      "bytes": 2178,
+      "sha256": "37c487318ac122353922da3dace64b7fd55146211c4cab8388acfcaf9fe60e6e"
+    },
+    {
+      "original": "lean/HodgeSaturationClosure.lean",
+      "copy": "sources/lean/HodgeSaturationClosure.lean",
+      "bytes": 1489,
+      "sha256": "f8d80a934b8ed11017dcf1fa558714ccdf7686e415b5a420db096d95300cf13d"
+    },
+    {
+      "original": "lean/HodgeSchemeBridge.lean",
+      "copy": "sources/lean/HodgeSchemeBridge.lean",
+      "bytes": 5691,
+      "sha256": "e188ceec010c24ce60efdfb5f62afc555408aebbc7447cf0d85d473a147db678"
+    },
+    {
+      "original": "lean/HodgeSignedConeProfileBinding.lean",
+      "copy": "sources/lean/HodgeSignedConeProfileBinding.lean",
+      "bytes": 2098,
+      "sha256": "4d51cc844610671fe875cfd91ad73cacf9ad2ee97579567122d274cd02439978"
+    },
+    {
+      "original": "lean/HodgeSignedConeRegistryBinding.lean",
+      "copy": "sources/lean/HodgeSignedConeRegistryBinding.lean",
+      "bytes": 4175,
+      "sha256": "cc4fcd60d1da97905d6c92fc588dc534e9b773653bcf4eda5c2a222fe9f7d405"
+    },
+    {
+      "original": "lean/HodgeSignedConeSurfaceArithmetic.lean",
+      "copy": "sources/lean/HodgeSignedConeSurfaceArithmetic.lean",
+      "bytes": 19418,
+      "sha256": "89c9007c4019bc3cad365c730abb360da5b1e4171e8516a6521f03a5b9796d9f"
+    },
+    {
+      "original": "lean/HodgeSignedConeSurfaceNorms.lean",
+      "copy": "sources/lean/HodgeSignedConeSurfaceNorms.lean",
+      "bytes": 10516,
+      "sha256": "beda673694e259c9f847e5fe28461c7b98c1ae78b48f157b1fdc68f3d75803d6"
+    },
+    {
+      "original": "lean/HodgeSignedConeWordNormalization.lean",
+      "copy": "sources/lean/HodgeSignedConeWordNormalization.lean",
+      "bytes": 7349,
+      "sha256": "316aaddf5b8e291b7db4651d6150661891f168ea96646a46d130b074b106b487"
+    },
+    {
+      "original": "lean/HodgeSingularAlexanderWhitney.lean",
+      "copy": "sources/lean/HodgeSingularAlexanderWhitney.lean",
+      "bytes": 8504,
+      "sha256": "f600d4bffca9339d62cc2e2ab2e21022436f1573078ae1bde286fa5dba5be5d9"
+    },
+    {
+      "original": "lean/HodgeSingularCapCochainLinearity.lean",
+      "copy": "sources/lean/HodgeSingularCapCochainLinearity.lean",
+      "bytes": 2186,
+      "sha256": "2eaebeaad27d1fe408689221b012d24d1f2e2a3243e18b53513b8fb3b313ff97"
+    },
+    {
+      "original": "lean/HodgeSingularCapDifferential.lean",
+      "copy": "sources/lean/HodgeSingularCapDifferential.lean",
+      "bytes": 7746,
+      "sha256": "12695ff03fc7e0935949bd47c5d3546d22e60a2cce1bbbe7381bacc5ff6b1024"
+    },
+    {
+      "original": "lean/HodgeSingularCapDifferentialEven.lean",
+      "copy": "sources/lean/HodgeSingularCapDifferentialEven.lean",
+      "bytes": 19675,
+      "sha256": "714116d7ff113cbe9eb5624a52dfdf8839158054331f55b5b8a6629b22fdf67f"
+    },
+    {
+      "original": "lean/HodgeSingularCapNeighbor.lean",
+      "copy": "sources/lean/HodgeSingularCapNeighbor.lean",
+      "bytes": 14055,
+      "sha256": "7d367816f6b31e8f2d7f8e5d010ee3aa65b5f97eb7d5ab326039759818506168"
+    },
+    {
+      "original": "lean/HodgeSingularCapQuotient.lean",
+      "copy": "sources/lean/HodgeSingularCapQuotient.lean",
+      "bytes": 6895,
+      "sha256": "99b0c17ac293558ad5ebdde043d162f7ba96a49029172a52481eada1844a905d"
+    },
+    {
+      "original": "lean/HodgeSingularCochainModuleQuotient.lean",
+      "copy": "sources/lean/HodgeSingularCochainModuleQuotient.lean",
+      "bytes": 3444,
+      "sha256": "1c8b9c0f4241679f77993fe5b8d500a658a29466afb861f943d9c2edf0e1968f"
+    },
+    {
+      "original": "lean/HodgeSingularPointCup.lean",
+      "copy": "sources/lean/HodgeSingularPointCup.lean",
+      "bytes": 4136,
+      "sha256": "1e8f299f7dcec6ebde0838dfa27f7d898f773201035daae4447e58d36109d034"
+    },
+    {
+      "original": "lean/HodgeSingularPointCupCocycle.lean",
+      "copy": "sources/lean/HodgeSingularPointCupCocycle.lean",
+      "bytes": 3795,
+      "sha256": "4fc3958c9eab3da8ab723828a2f72a1a2051a34383951d264dec08d69a3d6bfc"
+    },
+    {
+      "original": "lean/HodgeSmallCoverIntersection.lean",
+      "copy": "sources/lean/HodgeSmallCoverIntersection.lean",
+      "bytes": 5434,
+      "sha256": "2f16137edf1593aef0980cb68e604a135e900a571390ac5df2d91c0590231ac2"
+    },
+    {
+      "original": "lean/HodgeSmallQuotientBottom.lean",
+      "copy": "sources/lean/HodgeSmallQuotientBottom.lean",
+      "bytes": 4375,
+      "sha256": "4176e9d556ddafe381baf1ed423d3930c26a9b124c3bc1ec257b934df42e16a9"
+    },
+    {
+      "original": "lean/HodgeSmallQuotientFreeCore.lean",
+      "copy": "sources/lean/HodgeSmallQuotientFreeCore.lean",
+      "bytes": 15189,
+      "sha256": "25ccdc93bf4f0215ee8f52bca5bd41030334eca128c1ae191d46cc824e20eee8"
+    },
+    {
+      "original": "lean/HodgeSmallQuotientNilpotence.lean",
+      "copy": "sources/lean/HodgeSmallQuotientNilpotence.lean",
+      "bytes": 7040,
+      "sha256": "d1d58f4d998737fc230b841f4a6629504f7a45c54f13276ae650d59c56606127"
+    },
+    {
+      "original": "lean/HodgeSmallQuotientSubdivision.lean",
+      "copy": "sources/lean/HodgeSmallQuotientSubdivision.lean",
+      "bytes": 7384,
+      "sha256": "c67ca769ca2d74112c9e007ba2ac1f13a559fcf39591aa67e55afd5baf0be36a"
+    },
+    {
+      "original": "lean/HodgeSmallRelativeDeformationRetract.lean",
+      "copy": "sources/lean/HodgeSmallRelativeDeformationRetract.lean",
+      "bytes": 12891,
+      "sha256": "c67882a79c198cc462fdbda521160109b7a33d733fd65f19174c477a8a7a0149"
+    },
+    {
+      "original": "lean/HodgeSmallRelativeIntegralCochains.lean",
+      "copy": "sources/lean/HodgeSmallRelativeIntegralCochains.lean",
+      "bytes": 6808,
+      "sha256": "fba55dd3dc1072c972373aaa93c374334d4a6d1394618483a711b5a07065c1da"
+    },
+    {
+      "original": "lean/HodgeSphereCoverAugmentedHomology.lean",
+      "copy": "sources/lean/HodgeSphereCoverAugmentedHomology.lean",
+      "bytes": 4550,
+      "sha256": "fab069b671a97395c67f81a29b5c60c2fb542dcac66775f37b050a472557292f"
+    },
+    {
+      "original": "lean/HodgeSphereCoverDeformation.lean",
+      "copy": "sources/lean/HodgeSphereCoverDeformation.lean",
+      "bytes": 9411,
+      "sha256": "41cd43d23f8c4c056ebda7a503a539664855f10fbf6d595bc1cf14484cb531ec"
+    },
+    {
+      "original": "lean/HodgeSphereCoverHomology.lean",
+      "copy": "sources/lean/HodgeSphereCoverHomology.lean",
+      "bytes": 5052,
+      "sha256": "551497bcee0491b6d6fb3440defea68db803086a6b8998a801ed00f27c4532bf"
+    },
+    {
+      "original": "lean/HodgeSphereLowerVanishing.lean",
+      "copy": "sources/lean/HodgeSphereLowerVanishing.lean",
+      "bytes": 5510,
+      "sha256": "d915ec6b609aa82542a83572ece95c4151be348d80b8ec16e46b164b1f266e1a"
+    },
+    {
+      "original": "lean/HodgeSphereOpenCover.lean",
+      "copy": "sources/lean/HodgeSphereOpenCover.lean",
+      "bytes": 12196,
+      "sha256": "f98041a00ab16043b9d6966c07f94e22f79ec1054c5b4b8cf5d67cdaf198fcf2"
+    },
+    {
+      "original": "lean/HodgeSphereRankOne.lean",
+      "copy": "sources/lean/HodgeSphereRankOne.lean",
+      "bytes": 2961,
+      "sha256": "e15ecaef91c42fd483c203661bec7aeb311a2b6fbf832870a486973711d336f8"
+    },
+    {
+      "original": "lean/HodgeSphereUpperVanishing.lean",
+      "copy": "sources/lean/HodgeSphereUpperVanishing.lean",
+      "bytes": 7274,
+      "sha256": "6300ab6855377a61b380b41657a2d7feb345e4dfbe46917beaa987bedc4a7df6"
+    },
+    {
+      "original": "lean/HodgeSphereZeroModel.lean",
+      "copy": "sources/lean/HodgeSphereZeroModel.lean",
+      "bytes": 3525,
+      "sha256": "65af7f311be84a9a3a4d23e73960f1004a635943aa4a44a7fe1bfeca0cf49043"
+    },
+    {
+      "original": "lean/HodgeSphereZeroReduced.lean",
+      "copy": "sources/lean/HodgeSphereZeroReduced.lean",
+      "bytes": 8396,
+      "sha256": "7a026c6f722f52bf952a76167237975464f247fb5823647028c1cdab3a274ad9"
+    },
+    {
+      "original": "lean/HodgeSupportCochainGluing.lean",
+      "copy": "sources/lean/HodgeSupportCochainGluing.lean",
+      "bytes": 4840,
+      "sha256": "d7f424d53288ef41dd2e0a15a50ae26f006c1a838240ea1cc6bb854dfcd76ea1"
+    },
+    {
+      "original": "lean/HodgeSupportCohomologyCategorical.lean",
+      "copy": "sources/lean/HodgeSupportCohomologyCategorical.lean",
+      "bytes": 7436,
+      "sha256": "23dfe00c89a12e7ad5eab7084bba94cc4b5341d98bde2b12594ff9e675c2385e"
+    },
+    {
+      "original": "lean/HodgeSupportConnecting.lean",
+      "copy": "sources/lean/HodgeSupportConnecting.lean",
+      "bytes": 7269,
+      "sha256": "34b8b4c996b4942a5e35a5178caa30bb249353745533635959d7c4c6b8cc4e44"
+    },
+    {
+      "original": "lean/HodgeSupportConnectingQuotient.lean",
+      "copy": "sources/lean/HodgeSupportConnectingQuotient.lean",
+      "bytes": 5462,
+      "sha256": "beb60520c400ddc4b9b91f742785b9ee31a08973f50383477980cfc770a09f37"
+    },
+    {
+      "original": "lean/HodgeSupportGoodHomeomorph.lean",
+      "copy": "sources/lean/HodgeSupportGoodHomeomorph.lean",
+      "bytes": 4400,
+      "sha256": "33bc5352a7f92d576fcb5b584c75ba6ffa6d82b16ed9501ab1ec84059e48efea"
+    },
+    {
+      "original": "lean/HodgeSupportGoodOpenNeighborhood.lean",
+      "copy": "sources/lean/HodgeSupportGoodOpenNeighborhood.lean",
+      "bytes": 6524,
+      "sha256": "493fc94bb4f9b6cdc05a19d806ef18321dcecbe0a225a2025c149d26b1c32688"
+    },
+    {
+      "original": "lean/HodgeSupportHomologyCategorical.lean",
+      "copy": "sources/lean/HodgeSupportHomologyCategorical.lean",
+      "bytes": 5610,
+      "sha256": "76f181b24ba1b0e40870ddd0b196c929ea1273429b7ba19c3f6925196a7884de"
+    },
+    {
+      "original": "lean/HodgeSupportHomologyComparison.lean",
+      "copy": "sources/lean/HodgeSupportHomologyComparison.lean",
+      "bytes": 4230,
+      "sha256": "d089379360afb90b4939758be7e3efeae3f0d06e4f1e17fd4dfadf53ae3eeba2"
+    },
+    {
+      "original": "lean/HodgeSupportHomologyGluing.lean",
+      "copy": "sources/lean/HodgeSupportHomologyGluing.lean",
+      "bytes": 7093,
+      "sha256": "2b391ba86644514ed904806886ec62f02a5d02bf2385a565907d955686315d93"
+    },
+    {
+      "original": "lean/HodgeSupportHomologyLocalPair.lean",
+      "copy": "sources/lean/HodgeSupportHomologyLocalPair.lean",
+      "bytes": 6128,
+      "sha256": "8ded0d46e5f24de369466704c2d6470f632d7c502c2987b66de1e2c77d633217"
+    },
+    {
+      "original": "lean/HodgeSupportLongExact.lean",
+      "copy": "sources/lean/HodgeSupportLongExact.lean",
+      "bytes": 5156,
+      "sha256": "a668c427ece75bd94624bd5fc4a7b923b90c792a7c284d190c825f7e4bb25e86"
+    },
+    {
+      "original": "lean/HodgeSupportLongExactComparison.lean",
+      "copy": "sources/lean/HodgeSupportLongExactComparison.lean",
+      "bytes": 4772,
+      "sha256": "d3d66d3be63db9e9d237d7c2c9d0f6d4eef1f39c18687a1b555581eb2bdf59a1"
+    },
+    {
+      "original": "lean/HodgeSupportMayerVietoris.lean",
+      "copy": "sources/lean/HodgeSupportMayerVietoris.lean",
+      "bytes": 9365,
+      "sha256": "e7ac962cf1e54a33530b8d03513ad93ffcd3f52de9cf77c39c44f23c332caa7e"
+    },
+    {
+      "original": "lean/HodgeSupportedCapCohomology.lean",
+      "copy": "sources/lean/HodgeSupportedCapCohomology.lean",
+      "bytes": 4005,
+      "sha256": "1de5291670ae2107343bfb8de6c73d36bf4947ba9bc3eaae4fd8255eefcc6ac0"
+    },
+    {
+      "original": "lean/HodgeSupportedCapRelativeHomology.lean",
+      "copy": "sources/lean/HodgeSupportedCapRelativeHomology.lean",
+      "bytes": 7962,
+      "sha256": "8ca76b02a5b783663e49a3ddaea647d9754ab17eb762523ce5cef261266595bf"
+    },
+    {
+      "original": "lean/HodgeSupportedSingularCap.lean",
+      "copy": "sources/lean/HodgeSupportedSingularCap.lean",
+      "bytes": 4952,
+      "sha256": "713c123758c28730edda804cdd0d489128ac81b17e10bc7396828723eeae17fa"
+    },
+    {
+      "original": "lean/HodgeTameCanonicalCRT.lean",
+      "copy": "sources/lean/HodgeTameCanonicalCRT.lean",
+      "bytes": 3250,
+      "sha256": "dfc3b9a6064f39af14b60239efa5780349c69a88bd5c8d67908918f950d1e95c"
+    },
+    {
+      "original": "lean/HodgeTameCharacterCensus.lean",
+      "copy": "sources/lean/HodgeTameCharacterCensus.lean",
+      "bytes": 13266,
+      "sha256": "d5f110e36f3c87e6cdb53f65fe799e6f32b98df91cc975e14e0b6d36f0f73296"
+    },
+    {
+      "original": "lean/HodgeTameDirectSum.lean",
+      "copy": "sources/lean/HodgeTameDirectSum.lean",
+      "bytes": 6182,
+      "sha256": "7c50f5808c623ec4a206f56d03cf1c86c890ccdcbe81c40994df7d5184ce6588"
+    },
+    {
+      "original": "lean/HodgeTameLiftEndpoint.lean",
+      "copy": "sources/lean/HodgeTameLiftEndpoint.lean",
+      "bytes": 5275,
+      "sha256": "ae2fdf095240f2a850c11615e59c2f8bca5cfcb1fb93e91db6c2f4f2c204f4e3"
+    },
+    {
+      "original": "lean/HodgeTameLocalDFT.lean",
+      "copy": "sources/lean/HodgeTameLocalDFT.lean",
+      "bytes": 5019,
+      "sha256": "a055e99e47c8b8c4613008d3c1a78b2cc9dd9ca35e6d36e8434d742c876f1c44"
+    },
+    {
+      "original": "lean/HodgeTameManifestSelectors.lean",
+      "copy": "sources/lean/HodgeTameManifestSelectors.lean",
+      "bytes": 39832,
+      "sha256": "426695495c59a1fecdd5bad3643ad4ae263c015e6ed92aa19f7dacb0b44f27f6"
+    },
+    {
+      "original": "lean/HodgeTamePackedAssembly.lean",
+      "copy": "sources/lean/HodgeTamePackedAssembly.lean",
+      "bytes": 4630,
+      "sha256": "a9c576b26fff24eb68ea359fa925972a25195d797020e13dff8231b230df003c"
+    },
+    {
+      "original": "lean/HodgeTameProjectionPilot.lean",
+      "copy": "sources/lean/HodgeTameProjectionPilot.lean",
+      "bytes": 5993,
+      "sha256": "21ac6b8c783b9dbf38693e0ade40577d1f1f8ff70b0ccdc36b2c1fa9012128d5"
+    },
+    {
+      "original": "lean/HodgeTameRankCover.lean",
+      "copy": "sources/lean/HodgeTameRankCover.lean",
+      "bytes": 5363,
+      "sha256": "788169c2862f57ca7bdd66982253c53f0dee300d3561062dff0da23c5534f443"
+    },
+    {
+      "original": "lean/HodgeTameRankToChowEndpoint.lean",
+      "copy": "sources/lean/HodgeTameRankToChowEndpoint.lean",
+      "bytes": 2425,
+      "sha256": "bdbf893b82698b77140adbded8b5ea393914783f4286772c77f443687388c4ba"
+    },
+    {
+      "original": "lean/HodgeTameSourceDescriptorRegistry.lean",
+      "copy": "sources/lean/HodgeTameSourceDescriptorRegistry.lean",
+      "bytes": 40202,
+      "sha256": "52faaddf6a5d926f00c8fe31ffe7fab11b2e3c5ca1a422701e7abb2062c62c16"
+    },
+    {
+      "original": "lean/HodgeTameSourceQueryIndex.lean",
+      "copy": "sources/lean/HodgeTameSourceQueryIndex.lean",
+      "bytes": 11075,
+      "sha256": "1c6b731cada504eee05665c20f02096b2fd760026dc8ba7f91bfa384ba5e7613"
+    },
+    {
+      "original": "lean/HodgeTameTensorDFT.lean",
+      "copy": "sources/lean/HodgeTameTensorDFT.lean",
+      "bytes": 6164,
+      "sha256": "089f54c2e3ec6939b1b63f162516b633da3b08943c821fd4a19a0c0a34ea855a"
+    },
+    {
+      "original": "lean/HodgeTameTraceDual.lean",
+      "copy": "sources/lean/HodgeTameTraceDual.lean",
+      "bytes": 3305,
+      "sha256": "a8918e64a26b41e6542c0db2e1a6ef473763203cc2a87aa07c35a1b007a70d26"
+    },
+    {
+      "original": "lean/HodgeTameWeightedProjection.lean",
+      "copy": "sources/lean/HodgeTameWeightedProjection.lean",
+      "bytes": 3108,
+      "sha256": "4888d4eba74a1a1bbe9ef12821857605ea9efad8a4cb04c48a46064d0b491a18"
+    },
+    {
+      "original": "lean/HodgeThomFiniteCoverCore.lean",
+      "copy": "sources/lean/HodgeThomFiniteCoverCore.lean",
+      "bytes": 8879,
+      "sha256": "21f26c7ac4f4ded509d4afdd4d89e5ec1157c183b9df6ec46a54fe0b4a571379"
+    },
+    {
+      "original": "lean/HodgeTypedSourceEvaluation.lean",
+      "copy": "sources/lean/HodgeTypedSourceEvaluation.lean",
+      "bytes": 7911,
+      "sha256": "4a9e3975fcf8e39888948d4b9f55799b1a2557a9eadbd926a32fc1b4b3d2e564"
+    },
+    {
+      "original": "lean/HodgeTypedSourceQueryBinding.lean",
+      "copy": "sources/lean/HodgeTypedSourceQueryBinding.lean",
+      "bytes": 4377,
+      "sha256": "434016ef1395d96863e1b9defc66e057de7240e215d3afdb019a2e12a9d80307"
+    },
+    {
+      "original": "lean/drafts/Fermat114CMDiagonal.lean",
+      "copy": "sources/lean/drafts/Fermat114CMDiagonal.lean",
+      "bytes": 1486,
+      "sha256": "16ea67dd8f5898ef6a57b110c956d8c524dc1a2f3544b4f37b76c455ee048d02"
+    },
+    {
+      "original": "lean/drafts/Fermat114FineInteriorArithmetic.lean",
+      "copy": "sources/lean/drafts/Fermat114FineInteriorArithmetic.lean",
+      "bytes": 7323,
+      "sha256": "aaa455cc008fc72afe845d4be22ba04941dfd506b331a3570b01c472ca4e0585"
+    },
+    {
+      "original": "lean/drafts/Fermat114FourCurveBridge.lean",
+      "copy": "sources/lean/drafts/Fermat114FourCurveBridge.lean",
+      "bytes": 2188,
+      "sha256": "b8cd7e8e3f5126fbaf3283361063994fe01f640d8cf2ac7fae967e84b8cbdeb1"
+    },
+    {
+      "original": "lean/drafts/Fermat114GeometricRealization.lean",
+      "copy": "sources/lean/drafts/Fermat114GeometricRealization.lean",
+      "bytes": 7064,
+      "sha256": "7c19a02be51bb19857eca3ffd80c1f96a7d7f9c004cebead046733c58470fcce"
+    },
+    {
+      "original": "lean/drafts/Fermat114ProjectedCycle.lean",
+      "copy": "sources/lean/drafts/Fermat114ProjectedCycle.lean",
+      "bytes": 5191,
+      "sha256": "0ae5cb5829af2994663f468a343c881fb52e9dfcc41f7b983c5048fe35b34b16"
+    },
+    {
+      "original": "lean/drafts/Fermat114SeedBridges.lean",
+      "copy": "sources/lean/drafts/Fermat114SeedBridges.lean",
+      "bytes": 4845,
+      "sha256": "c30fa32ed5ebf8e023fe473ab4bf08d7993740e372d79cbbf54c4034a610cc5a"
+    },
+    {
+      "original": "lean/drafts/Fermat168RescueArithmetic.lean",
+      "copy": "sources/lean/drafts/Fermat168RescueArithmetic.lean",
+      "bytes": 5012,
+      "sha256": "8d6b6bf00b1940705496289cff2fa2de669885f27e3417314860106bd4c304a4"
+    },
+    {
+      "original": "lean/drafts/FermatFiniteProjectorDescent.lean",
+      "copy": "sources/lean/drafts/FermatFiniteProjectorDescent.lean",
+      "bytes": 6173,
+      "sha256": "cf85cd0440b87df0b6aff5599b0419f8676f7f2d8e33d950b24af4ec9a9cca5b"
+    },
+    {
+      "original": "lean/drafts/FermatFrontier310.lean",
+      "copy": "sources/lean/drafts/FermatFrontier310.lean",
+      "bytes": 16628,
+      "sha256": "55c75a721e511e3b72057a79fd22a80b18cc5f959933530afe867e4239c27f17"
+    },
+    {
+      "original": "lean/drafts/FermatGeometricCancellation.lean",
+      "copy": "sources/lean/drafts/FermatGeometricCancellation.lean",
+      "bytes": 7735,
+      "sha256": "bae177802d0edb6150e3c3c2695114d47d1b6f5dcf038a1715b10dcdf688db8b"
+    },
+    {
+      "original": "lean/drafts/FermatGeometryRealizationInterface.lean",
+      "copy": "sources/lean/drafts/FermatGeometryRealizationInterface.lean",
+      "bytes": 2593,
+      "sha256": "b5bb9f9c2e75896cebd29648a0de70d142f6b4ce9902e94194fa1909eecf40f9"
+    },
+    {
+      "original": "lean/drafts/FermatUniformRealization.lean",
+      "copy": "sources/lean/drafts/FermatUniformRealization.lean",
+      "bytes": 3072,
+      "sha256": "bea8269243cbdf5f6207e4a7e3cec4ae3523a2bb2995018d9201a81a4ab9b5ef"
+    },
+    {
+      "original": "lean/drafts/HodgeActualEvaluationCovariance.lean",
+      "copy": "sources/lean/drafts/HodgeActualEvaluationCovariance.lean",
+      "bytes": 2660,
+      "sha256": "bf663ef944467e2f9a8f811d08b579ec282064351588bd9271b30a242c103974"
+    },
+    {
+      "original": "lean/drafts/HodgeActualLocallyNilpotentQuotient.lean",
+      "copy": "sources/lean/drafts/HodgeActualLocallyNilpotentQuotient.lean",
+      "bytes": 5297,
+      "sha256": "468be3956a5e7d653225514587d40ac7863c49093110dd7d74bc450010638c64"
+    },
+    {
+      "original": "lean/drafts/HodgeAdditiveConnecting.lean",
+      "copy": "sources/lean/drafts/HodgeAdditiveConnecting.lean",
+      "bytes": 7973,
+      "sha256": "9e725f2c732bfaabef4d726555c280ca762f9ec7dbb84199330ab1ff7c313b03"
+    },
+    {
+      "original": "lean/drafts/HodgeAffineOverlapOpens.lean",
+      "copy": "sources/lean/drafts/HodgeAffineOverlapOpens.lean",
+      "bytes": 984,
+      "sha256": "4715d6e21ba6f8459d8de33a4f830db0371f98c45874e7bb0d40e09cfee0f049"
+    },
+    {
+      "original": "lean/drafts/HodgeAffineSimplex.lean",
+      "copy": "sources/lean/drafts/HodgeAffineSimplex.lean",
+      "bytes": 6477,
+      "sha256": "c321a763f7493a88718479b9758c3e0315b70aa501e27c2e0da684bd755c27f6"
+    },
+    {
+      "original": "lean/drafts/HodgeAffineSingularBoundary.lean",
+      "copy": "sources/lean/drafts/HodgeAffineSingularBoundary.lean",
+      "bytes": 4310,
+      "sha256": "e43e116cd26fba5fcd5577e324389bb3e775036d560758f3250ef169caa9b85e"
+    },
+    {
+      "original": "lean/drafts/HodgeAffineSubdivision.lean",
+      "copy": "sources/lean/drafts/HodgeAffineSubdivision.lean",
+      "bytes": 7146,
+      "sha256": "c1f25080f7d696eaf764b2af0c9368d80b88af33a1df98c3e4ed49485f408d99"
+    },
+    {
+      "original": "lean/drafts/HodgeAffineSubdivisionChainMap.lean",
+      "copy": "sources/lean/drafts/HodgeAffineSubdivisionChainMap.lean",
+      "bytes": 8604,
+      "sha256": "512a0500df7dc5b21c6927973bf35def321e15df4932b1851a04dbc63133d3d3"
+    },
+    {
+      "original": "lean/drafts/HodgeAffineSubdivisionHomotopy.lean",
+      "copy": "sources/lean/drafts/HodgeAffineSubdivisionHomotopy.lean",
+      "bytes": 9696,
+      "sha256": "4d21fdc8718418a912d459aa5bd7ff6b26e4da6fb7df841483c8ac2a68f251cc"
+    },
+    {
+      "original": "lean/drafts/HodgeAffineSubdivisionMesh.lean",
+      "copy": "sources/lean/drafts/HodgeAffineSubdivisionMesh.lean",
+      "bytes": 9935,
+      "sha256": "24b3feb3b91b390fd9be41368c95c593933c6f8fe718ac364e726679d3d8a2bd"
+    },
+    {
+      "original": "lean/drafts/HodgeAugmentedMiddleAcyclic.lean",
+      "copy": "sources/lean/drafts/HodgeAugmentedMiddleAcyclic.lean",
+      "bytes": 2915,
+      "sha256": "b5e69f6f01a1ebf9def26f43405581cc81e0bc93cf3a598955c7f94ec4936b01"
+    },
+    {
+      "original": "lean/drafts/HodgeAugmentedRelativePair.lean",
+      "copy": "sources/lean/drafts/HodgeAugmentedRelativePair.lean",
+      "bytes": 5503,
+      "sha256": "86c0f92fa9fcce0c585ec7c4d92874bd038119424772c224511defd4056fb2ee"
+    },
+    {
+      "original": "lean/drafts/HodgeAugmentedSmallCoverComparison.lean",
+      "copy": "sources/lean/drafts/HodgeAugmentedSmallCoverComparison.lean",
+      "bytes": 9556,
+      "sha256": "a4a365104e32c885dc746366a0a3725722388d354f78ff4895ee4ae4c87ee2b2"
+    },
+    {
+      "original": "lean/drafts/HodgeCertificateInterpreter.lean",
+      "copy": "sources/lean/drafts/HodgeCertificateInterpreter.lean",
+      "bytes": 8078,
+      "sha256": "9444ca506f873eb30e32448449621c2933e82fad6caa3d5643a560397ae009bd"
+    },
+    {
+      "original": "lean/drafts/HodgeCertificateSmoke.lean",
+      "copy": "sources/lean/drafts/HodgeCertificateSmoke.lean",
+      "bytes": 1795,
+      "sha256": "c63c42a14ed1ad1f6555bde7f8976e6e1290f326fbd9b8d54d9173b127f76826"
+    },
+    {
+      "original": "lean/drafts/HodgeComplexElementaryPath.lean",
+      "copy": "sources/lean/drafts/HodgeComplexElementaryPath.lean",
+      "bytes": 9553,
+      "sha256": "4d3cfda62d5cf28b763c8f4824707270f2914c63cafd15a25eab4ecee29db921"
+    },
+    {
+      "original": "lean/drafts/HodgeComplexElementaryWord.lean",
+      "copy": "sources/lean/drafts/HodgeComplexElementaryWord.lean",
+      "bytes": 7295,
+      "sha256": "1d9a4afff583002df2e9813b842102fb0c226b36f82909be20644facd07118e5"
+    },
+    {
+      "original": "lean/drafts/HodgeComplexGLFactorization.lean",
+      "copy": "sources/lean/drafts/HodgeComplexGLFactorization.lean",
+      "bytes": 4338,
+      "sha256": "35bdedf0f30cf8fc1c5e3615460dda7476f09bc32cf75db2c3f05498437b7884"
+    },
+    {
+      "original": "lean/drafts/HodgeComplexRealification.lean",
+      "copy": "sources/lean/drafts/HodgeComplexRealification.lean",
+      "bytes": 4302,
+      "sha256": "7e53227560585bd39e72baa13f47e391ba85388158688786ef8b93ea0f94f509"
+    },
+    {
+      "original": "lean/drafts/HodgeCubeCollarComparison.lean",
+      "copy": "sources/lean/drafts/HodgeCubeCollarComparison.lean",
+      "bytes": 8752,
+      "sha256": "6222c008d848254ade40631475001cf4435151c86c295f1009018be37af56a48"
+    },
+    {
+      "original": "lean/drafts/HodgeCubeMoveCenter.lean",
+      "copy": "sources/lean/drafts/HodgeCubeMoveCenter.lean",
+      "bytes": 5086,
+      "sha256": "76f4eb69c32c0ae3d8f37470f2443e60df74605a539492966e2b061d3736115b"
+    },
+    {
+      "original": "lean/drafts/HodgeCubePairPrimitive.lean",
+      "copy": "sources/lean/drafts/HodgeCubePairPrimitive.lean",
+      "bytes": 3888,
+      "sha256": "5fa317b6cf88e158b5aaec94a065cce63a848e1c867f68da457424dacb1f8626"
+    },
+    {
+      "original": "lean/drafts/HodgeCubePunctureOrientedRankOne.lean",
+      "copy": "sources/lean/drafts/HodgeCubePunctureOrientedRankOne.lean",
+      "bytes": 4082,
+      "sha256": "26d08d7d7581e8c9c7d0f3d74254def39ecbe03d74fba45af616cba9a94e8d22"
+    },
+    {
+      "original": "lean/drafts/HodgeCubePuncturePrimitive.lean",
+      "copy": "sources/lean/drafts/HodgeCubePuncturePrimitive.lean",
+      "bytes": 7033,
+      "sha256": "17f28034e53d604145a07bba0b5b5150bd0ee819c06614cf89b4aa4dd24abcaf"
+    },
+    {
+      "original": "lean/drafts/HodgeCubeSignedFaces.lean",
+      "copy": "sources/lean/drafts/HodgeCubeSignedFaces.lean",
+      "bytes": 6578,
+      "sha256": "b7e65708a69c43e87ef61e3b5e1de40c8549f50b59c287bca8e63b5d518d3839"
+    },
+    {
+      "original": "lean/drafts/HodgeCubeSimplexGeometry.lean",
+      "copy": "sources/lean/drafts/HodgeCubeSimplexGeometry.lean",
+      "bytes": 7285,
+      "sha256": "02e3b3ac0b90cf111f694c851bdb08451d7d83b528a693f86ad80b52b67dec0e"
+    },
+    {
+      "original": "lean/drafts/HodgeCycleClassBridge.lean",
+      "copy": "sources/lean/drafts/HodgeCycleClassBridge.lean",
+      "bytes": 3908,
+      "sha256": "37e49668048c12b8c7fcbf6e261e843e1feac9d753b23ed998375ede630de6aa"
+    },
+    {
+      "original": "lean/drafts/HodgeCycleEntryBridge.lean",
+      "copy": "sources/lean/drafts/HodgeCycleEntryBridge.lean",
+      "bytes": 3456,
+      "sha256": "a1cd7c1d1a26e13eacc916216b1b7434bbb2a79744774bdca26d4e8c1dcbfe2a"
+    },
+    {
+      "original": "lean/drafts/HodgeDivisorRRBridge.lean",
+      "copy": "sources/lean/drafts/HodgeDivisorRRBridge.lean",
+      "bytes": 1323,
+      "sha256": "6a7f864a49c9b0471db13bcdb97059223544f2a012ccd68d912e9cee865102b0"
+    },
+    {
+      "original": "lean/drafts/HodgeEvaluationRankBridge.lean",
+      "copy": "sources/lean/drafts/HodgeEvaluationRankBridge.lean",
+      "bytes": 1846,
+      "sha256": "75737c70ce9562efe77d18b8ea099336a2702c345ff2841e524bb5d4731bd55a"
+    },
+    {
+      "original": "lean/drafts/HodgeExactResidueKernel.lean",
+      "copy": "sources/lean/drafts/HodgeExactResidueKernel.lean",
+      "bytes": 2351,
+      "sha256": "117ae0d336aff9cc756b2b989a3df47eac377d09cbe5385958ba007a76fda9da"
+    },
+    {
+      "original": "lean/drafts/HodgeFermat114StandardDivisorFourier.lean",
+      "copy": "sources/lean/drafts/HodgeFermat114StandardDivisorFourier.lean",
+      "bytes": 6197,
+      "sha256": "67fffa41dd8a5d977bb437c29357ddf72d9146ac364095d677206817a4211f51"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatAmbientLocalRankOne.lean",
+      "copy": "sources/lean/drafts/HodgeFermatAmbientLocalRankOne.lean",
+      "bytes": 10192,
+      "sha256": "2014cd7be390856f4bec59c4d8acd9e9ee25ac85b01f611a82027d01f1ae211d"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatAmbientPointOrientation.lean",
+      "copy": "sources/lean/drafts/HodgeFermatAmbientPointOrientation.lean",
+      "bytes": 4437,
+      "sha256": "fa2d367176708ca856edbba4eae808a82c92934baa81d8cd8bb6dd53cd45d12f"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatChartLocalFundamental.lean",
+      "copy": "sources/lean/drafts/HodgeFermatChartLocalFundamental.lean",
+      "bytes": 8394,
+      "sha256": "72d487345ab78492d906740f7f696550360192701312e8ffe93b732cc7c0e5e0"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatChartTransition.lean",
+      "copy": "sources/lean/drafts/HodgeFermatChartTransition.lean",
+      "bytes": 5408,
+      "sha256": "ddcffbd7182ba0a91586520ce478dc0667b6c36ea7fa1cfdeac98454dd32ce14"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatCommonSurface.lean",
+      "copy": "sources/lean/drafts/HodgeFermatCommonSurface.lean",
+      "bytes": 9514,
+      "sha256": "4880f5abd0903d8d35a8073ba07a465f73d34dac8a4cb235034d4a9003dd016a"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatCommonSurfaceCompact.lean",
+      "copy": "sources/lean/drafts/HodgeFermatCommonSurfaceCompact.lean",
+      "bytes": 780,
+      "sha256": "5b4b17f4437909eaac117cad71c633e761790b9774cba2eafde8669625d365ff"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatCompact.lean",
+      "copy": "sources/lean/drafts/HodgeFermatCompact.lean",
+      "bytes": 2766,
+      "sha256": "b3e6d883074eab7d477e833121ed9f72d0b81e7b593528b73c3f62a13abe12f2"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatCompactChartCube.lean",
+      "copy": "sources/lean/drafts/HodgeFermatCompactChartCube.lean",
+      "bytes": 10671,
+      "sha256": "82540c93d5cb67a6ba4c2ec28161800b6599e9101ecc3c21996e3fb6e6b6fea6"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatCompactHausdorff.lean",
+      "copy": "sources/lean/drafts/HodgeFermatCompactHausdorff.lean",
+      "bytes": 6109,
+      "sha256": "6d3658d2729e7b493ccca74c701b6b0285b38633c8cdf215884631a2e7a80698"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatCoordinateChart.lean",
+      "copy": "sources/lean/drafts/HodgeFermatCoordinateChart.lean",
+      "bytes": 6252,
+      "sha256": "87d5c93acd371abb34449f831d8cdc403980a10f4acfff35921dc530251e29d8"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatDiagonalAction.lean",
+      "copy": "sources/lean/drafts/HodgeFermatDiagonalAction.lean",
+      "bytes": 3581,
+      "sha256": "18f72bdca11da047895b986a2699e98b082c6bbe42445c3cb0942097546f635b"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatDualLine.lean",
+      "copy": "sources/lean/drafts/HodgeFermatDualLine.lean",
+      "bytes": 7744,
+      "sha256": "ab2efdfebf900a02c4f841e68c960615ec875ac780df7b62093b0b30bb236df1"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatFiniteCompactChartCover.lean",
+      "copy": "sources/lean/drafts/HodgeFermatFiniteCompactChartCover.lean",
+      "bytes": 5655,
+      "sha256": "3a1c89932ca567323087968c3a81353296e79c9b140d494c09a59cc8f7904548"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatFiniteCompactConvexSupport.lean",
+      "copy": "sources/lean/drafts/HodgeFermatFiniteCompactConvexSupport.lean",
+      "bytes": 1924,
+      "sha256": "e2a903741b28ba9edc4f56f9513eb8ae38020e7d710ff7054d01fb02c7707cf5"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatFourCharts.lean",
+      "copy": "sources/lean/drafts/HodgeFermatFourCharts.lean",
+      "bytes": 8365,
+      "sha256": "6061d0739bb7569a2402144e39323643d310787cc2161859c407c789304ec1eb"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatFundamentalNaturality.lean",
+      "copy": "sources/lean/drafts/HodgeFermatFundamentalNaturality.lean",
+      "bytes": 3236,
+      "sha256": "463ed5033d0c3f26718087977d4632aee6ecb17272a2b004dd1a750654f53dc6"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatHausdorff.lean",
+      "copy": "sources/lean/drafts/HodgeFermatHausdorff.lean",
+      "bytes": 4940,
+      "sha256": "894d20599582d64369977c9e64a19b24e49f1f91b14cb06e3019a14e4a630773"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatHomologyQuotientBridge.lean",
+      "copy": "sources/lean/drafts/HodgeFermatHomologyQuotientBridge.lean",
+      "bytes": 3835,
+      "sha256": "0c6f1e750eef9f38148914229bc716c9dc14a14b564571d677d9b91987e3a040"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatHyperplaneSquare.lean",
+      "copy": "sources/lean/drafts/HodgeFermatHyperplaneSquare.lean",
+      "bytes": 4886,
+      "sha256": "7cc2f5057cc42c73142c8073a6a299c88bae57f3ca0e7c4f85ab45ff02fc344e"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatIntegralCohomology.lean",
+      "copy": "sources/lean/drafts/HodgeFermatIntegralCohomology.lean",
+      "bytes": 4816,
+      "sha256": "80a1bb710e6a24b350cbb2dcaa7caff76f8e93a836c70a0742f50a5d02d1b8cc"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatLocalGraph.lean",
+      "copy": "sources/lean/drafts/HodgeFermatLocalGraph.lean",
+      "bytes": 6429,
+      "sha256": "a55d8844ff03dc4bac824455e797130c6b087e26433359dccfc771b28efc34af"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatLocalRoot.lean",
+      "copy": "sources/lean/drafts/HodgeFermatLocalRoot.lean",
+      "bytes": 12855,
+      "sha256": "f1826cafb5e551115953f79294358526e1d73bf2caee35023549d1b0c04ba4b3"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatLocalRootCore.lean",
+      "copy": "sources/lean/drafts/HodgeFermatLocalRootCore.lean",
+      "bytes": 8541,
+      "sha256": "5e99df2c2f24970855614eff31f92787fa7bfb066843d390923aa57858742b27"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatLocalSupportedOrientation.lean",
+      "copy": "sources/lean/drafts/HodgeFermatLocalSupportedOrientation.lean",
+      "bytes": 5744,
+      "sha256": "5104e05f58dc9e41c2f8ad9456c1ea2d2cfa93ef9a76ecb4790bc50e54b38b68"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalBox.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalBox.lean",
+      "bytes": 8436,
+      "sha256": "bf876f50dc28d7b158ea1b1e292166adbac32559eeeb17f7f3ada0d2ce090e35"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalDeformation.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalDeformation.lean",
+      "bytes": 10086,
+      "sha256": "7bac5dffff42105a24b2332b9bed2a256379a18fe6737997d901439b784c9196"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalLocalRankOne.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalLocalRankOne.lean",
+      "bytes": 4061,
+      "sha256": "3c87f0c7d0e193d19134e9505e8d2a77628adfbc075c83f867c8a70253c5a831"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalMetric.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalMetric.lean",
+      "bytes": 5131,
+      "sha256": "5a225dd711795b15b7b8ab755b7677c59316766e42f09dc30b81b689c8735789"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalPairPointwise.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalPairPointwise.lean",
+      "bytes": 5553,
+      "sha256": "e635441f839a926081a45bbfd601c53964abbaf59377217f6476443544d0b231"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalRadius.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalRadius.lean",
+      "bytes": 5774,
+      "sha256": "ffe6ce426605cb6447a1d5274ea27300529b6d3dc7365989c73f300d4d505176"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalRelativeData.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalRelativeData.lean",
+      "bytes": 5371,
+      "sha256": "1df829ec9f6adb5e6711945865d9705f3beb137d5432c643c5a08214f90eb1ea"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalRelativeIso.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalRelativeIso.lean",
+      "bytes": 2333,
+      "sha256": "4dde667ed4b97d228664e63035557d706a687197367a7e94e34fe1f4cd6dccf7"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatNormalTransition.lean",
+      "copy": "sources/lean/drafts/HodgeFermatNormalTransition.lean",
+      "bytes": 8008,
+      "sha256": "6477e8899d59be8225fd0086ab38a5183fa6aa930bd4b6522d09e063f7f99280"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatParameterRemainder.lean",
+      "copy": "sources/lean/drafts/HodgeFermatParameterRemainder.lean",
+      "bytes": 11246,
+      "sha256": "ee3063636b45951402f556f9abedd0bf0854ad6991257cc97744d2563324801b"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatPermutationAction.lean",
+      "copy": "sources/lean/drafts/HodgeFermatPermutationAction.lean",
+      "bytes": 6545,
+      "sha256": "92f69a238b769f8ce9478af6ce8ff081dbe66c03adceb7178ba77b84cd917d8a"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatPlaneMap.lean",
+      "copy": "sources/lean/drafts/HodgeFermatPlaneMap.lean",
+      "bytes": 5194,
+      "sha256": "b7f6fe1f36214a6e2cd078ddd8712a4581890929ad5f5cdcabf2f62a0a970298"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatProjectiveScheme.lean",
+      "copy": "sources/lean/drafts/HodgeFermatProjectiveScheme.lean",
+      "bytes": 1712,
+      "sha256": "13916729dafe910fb3f0a04feb083e84e0ac640f1fe84816682c91a609799f38"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatProjectorAction.lean",
+      "copy": "sources/lean/drafts/HodgeFermatProjectorAction.lean",
+      "bytes": 4519,
+      "sha256": "7a24c9c1fdf2201bb7d193b2873f0ef9eaad359ae2f9abb2b3e24038184d43db"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatRatioRemainder.lean",
+      "copy": "sources/lean/drafts/HodgeFermatRatioRemainder.lean",
+      "bytes": 14507,
+      "sha256": "226bbd87b8a1262fa66831f87129c0f47fca28959f168d73cefb47acca924de3"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatRootRemainder.lean",
+      "copy": "sources/lean/drafts/HodgeFermatRootRemainder.lean",
+      "bytes": 7141,
+      "sha256": "3d41c925a7410bda8cfd98f9b9f46b92cc084a97d2160478062fc0048b7eb5e2"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatRootSlope.lean",
+      "copy": "sources/lean/drafts/HodgeFermatRootSlope.lean",
+      "bytes": 4861,
+      "sha256": "f5b941ac95ab9c005f7b44cd79ca235fb4106012ec503c58f9ea8cff049f74d7"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatTangentNormalization.lean",
+      "copy": "sources/lean/drafts/HodgeFermatTangentNormalization.lean",
+      "bytes": 5300,
+      "sha256": "a71a20ea83e0d190256955ea3f9ea49c921ee5a3a663c7d637af3428639ef65c"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatTautologicalTrivialization.lean",
+      "copy": "sources/lean/drafts/HodgeFermatTautologicalTrivialization.lean",
+      "bytes": 5268,
+      "sha256": "6d5a2fefda0c59291f1db29f42fca93bd6b554a061c1696fb14155b40a79c50e"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatTransitionInverse.lean",
+      "copy": "sources/lean/drafts/HodgeFermatTransitionInverse.lean",
+      "bytes": 5707,
+      "sha256": "10f1359f0d93b99dccf2dafabb4930c341ebad0ca066cb6688261502a9c94246"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatTransitionNorm.lean",
+      "copy": "sources/lean/drafts/HodgeFermatTransitionNorm.lean",
+      "bytes": 4951,
+      "sha256": "dab6574932e5fd311b07e53bd8a3d60bf98467a010e8fcc6cd4aa3e0011b927c"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatTransitionOrientation.lean",
+      "copy": "sources/lean/drafts/HodgeFermatTransitionOrientation.lean",
+      "bytes": 4159,
+      "sha256": "4d6d7e07bf2d887c7db2963fc20338f49253ff39d7805374e9281c70f0e8cd31"
+    },
+    {
+      "original": "lean/drafts/HodgeFermatTransitionPair.lean",
+      "copy": "sources/lean/drafts/HodgeFermatTransitionPair.lean",
+      "bytes": 8069,
+      "sha256": "1b0869e3abf923da9bff10cd75ae3a492713d710d07ca22c0557f128166a72c3"
+    },
+    {
+      "original": "lean/drafts/HodgeFiniteIncidence.lean",
+      "copy": "sources/lean/drafts/HodgeFiniteIncidence.lean",
+      "bytes": 2244,
+      "sha256": "2499dcbe0f2781ea4ab0102dc1015276fd817ea76a6fdda7b79009459064e0bb"
+    },
+    {
+      "original": "lean/drafts/HodgeFinitePIDSplit.lean",
+      "copy": "sources/lean/drafts/HodgeFinitePIDSplit.lean",
+      "bytes": 3314,
+      "sha256": "2b1c42952f5803545d4a81e90c74f33516cc614fc0a861b38c0cc8bff99ff9d5"
+    },
+    {
+      "original": "lean/drafts/HodgeFiniteTriangulatedOrientation.lean",
+      "copy": "sources/lean/drafts/HodgeFiniteTriangulatedOrientation.lean",
+      "bytes": 8749,
+      "sha256": "e5bc8ccd33af6aa7d718211c0b6a6f5a7dfbbbc9e30ac6420b9d68643d1d3244"
+    },
+    {
+      "original": "lean/drafts/HodgeFourierAnnihilator.lean",
+      "copy": "sources/lean/drafts/HodgeFourierAnnihilator.lean",
+      "bytes": 4117,
+      "sha256": "f11c78dcfafd14ca013e94eddd5681aa219a97a3d2b6b36895c1f1b564d31e30"
+    },
+    {
+      "original": "lean/drafts/HodgeFourierNormData.lean",
+      "copy": "sources/lean/drafts/HodgeFourierNormData.lean",
+      "bytes": 9566,
+      "sha256": "6ac94684396ab9bb38b61e3787c75d375a93118ecc78cd329c29ea820659ddb5"
+    },
+    {
+      "original": "lean/drafts/HodgeFourierReindex.lean",
+      "copy": "sources/lean/drafts/HodgeFourierReindex.lean",
+      "bytes": 2556,
+      "sha256": "3c6c859fff07f81c7257365baad3188623a803dd98360d1a4dcd36d06f005d5d"
+    },
+    {
+      "original": "lean/drafts/HodgeGeneralPrismAffine.lean",
+      "copy": "sources/lean/drafts/HodgeGeneralPrismAffine.lean",
+      "bytes": 11645,
+      "sha256": "c9c0fdf028ea4fffa892f715fdc7bc7b40663c895112be558e919b2608478067"
+    },
+    {
+      "original": "lean/drafts/HodgeGeneralPrismFaces.lean",
+      "copy": "sources/lean/drafts/HodgeGeneralPrismFaces.lean",
+      "bytes": 6827,
+      "sha256": "8247a04b5c0e0152503d217e2d2ea53dad591aef2abe68344813cf74d41bc1c3"
+    },
+    {
+      "original": "lean/drafts/HodgeGeneralPrismGenerator.lean",
+      "copy": "sources/lean/drafts/HodgeGeneralPrismGenerator.lean",
+      "bytes": 5593,
+      "sha256": "a45019c4e3e584c9e89aa9db8a804686d6a1d33c71ec7bdb1514a7c5811f933b"
+    },
+    {
+      "original": "lean/drafts/HodgeGeneralPrismHomotopy.lean",
+      "copy": "sources/lean/drafts/HodgeGeneralPrismHomotopy.lean",
+      "bytes": 2693,
+      "sha256": "dff30736cd433fa78e6979b14ff6ef381811a45918ad8dda6c8dd3f87854e0d7"
+    },
+    {
+      "original": "lean/drafts/HodgeGeneralPrismOperator.lean",
+      "copy": "sources/lean/drafts/HodgeGeneralPrismOperator.lean",
+      "bytes": 2866,
+      "sha256": "99b2d9b8faeefab6387f9263bddee6aba2c0f940d928fbcda03be22a8ceb8d10"
+    },
+    {
+      "original": "lean/drafts/HodgeGeneralPrismRelative.lean",
+      "copy": "sources/lean/drafts/HodgeGeneralPrismRelative.lean",
+      "bytes": 4811,
+      "sha256": "128723ee1e735c4e68697c986fa5a71fcf4d5b18344f2ddc7cf40698e3bfb0b7"
+    },
+    {
+      "original": "lean/drafts/HodgeGeneralPrismSupport.lean",
+      "copy": "sources/lean/drafts/HodgeGeneralPrismSupport.lean",
+      "bytes": 3160,
+      "sha256": "425c829f547f0704c6115ed60b9a21e096aba38e5803058a916faa6f0d0c5af7"
+    },
+    {
+      "original": "lean/drafts/HodgeHigherConeSupport.lean",
+      "copy": "sources/lean/drafts/HodgeHigherConeSupport.lean",
+      "bytes": 1346,
+      "sha256": "9fff6018fcf7baedc5e7312d5a17132b1112ed0b3748936b574d60a8f4543cd8"
+    },
+    {
+      "original": "lean/drafts/HodgeHurwitzDuplication.lean",
+      "copy": "sources/lean/drafts/HodgeHurwitzDuplication.lean",
+      "bytes": 3393,
+      "sha256": "259564d83dd730ba93568226e150b49639a96070d4d6a174e64a20a277a41b37"
+    },
+    {
+      "original": "lean/drafts/HodgeHurwitzTelescopingAlgebra.lean",
+      "copy": "sources/lean/drafts/HodgeHurwitzTelescopingAlgebra.lean",
+      "bytes": 1550,
+      "sha256": "24021e5b154b19710cdfc863de604588e8d4b137857863cff2437610bf25a0d9"
+    },
+    {
+      "original": "lean/drafts/HodgeIntegralEvaluationCriterion.lean",
+      "copy": "sources/lean/drafts/HodgeIntegralEvaluationCriterion.lean",
+      "bytes": 3811,
+      "sha256": "06798f3a86558fbb7a30750caff5c7f9f39c5f044b7bce46076b9567dd30ed8e"
+    },
+    {
+      "original": "lean/drafts/HodgeIntegralSpanningBridge.lean",
+      "copy": "sources/lean/drafts/HodgeIntegralSpanningBridge.lean",
+      "bytes": 2071,
+      "sha256": "31db5e5b90923608dc044f2918efccb66e970e2988949a33bf53f87abdac5dad"
+    },
+    {
+      "original": "lean/drafts/HodgeKalmarBoundaryConvolution.lean",
+      "copy": "sources/lean/drafts/HodgeKalmarBoundaryConvolution.lean",
+      "bytes": 7373,
+      "sha256": "d0f1105fd9d594d4813c74abe4cf3d5e924db4465875730c67ccccbf9f93b39c"
+    },
+    {
+      "original": "lean/drafts/HodgeKalmarPrimeGridCandidate.lean",
+      "copy": "sources/lean/drafts/HodgeKalmarPrimeGridCandidate.lean",
+      "bytes": 2378,
+      "sha256": "b867893a91f137d866ea325a8e7ee4a9c85fc4491c0ac7a47c42cb99d556aa10"
+    },
+    {
+      "original": "lean/drafts/HodgeKalmarPrimeGridTarget.lean",
+      "copy": "sources/lean/drafts/HodgeKalmarPrimeGridTarget.lean",
+      "bytes": 895,
+      "sha256": "0c69acf4e9502fdfe015b8d47c956bd10a51042d9f821d4c6e0db35397eea5f3"
+    },
+    {
+      "original": "lean/drafts/HodgeKalmarTwistedRecurrence.lean",
+      "copy": "sources/lean/drafts/HodgeKalmarTwistedRecurrence.lean",
+      "bytes": 7033,
+      "sha256": "95cec1ad2034a9fa82ddc8b5aeb78ed32bd18e774dae28ad6949bd86ba6c980f"
+    },
+    {
+      "original": "lean/drafts/HodgeLinearPlaneSlice.lean",
+      "copy": "sources/lean/drafts/HodgeLinearPlaneSlice.lean",
+      "bytes": 4177,
+      "sha256": "2b0cb5baf384777d674953b8b808d3c5fa0d5f8120bc0451813c29628b0e53a1"
+    },
+    {
+      "original": "lean/drafts/HodgeLocalThomFiber.lean",
+      "copy": "sources/lean/drafts/HodgeLocalThomFiber.lean",
+      "bytes": 6647,
+      "sha256": "0a828d6035ae1711ed56f50ccf87b6c39c9819bedbafaed5419c5fbbbc9055d4"
+    },
+    {
+      "original": "lean/drafts/HodgeModuleCatAcyclic.lean",
+      "copy": "sources/lean/drafts/HodgeModuleCatAcyclic.lean",
+      "bytes": 1528,
+      "sha256": "019099c4b0c2760d7b81025b0011c66cd1eaa6a939db1dded941eb62b472f487"
+    },
+    {
+      "original": "lean/drafts/HodgeModuleCatConnecting.lean",
+      "copy": "sources/lean/drafts/HodgeModuleCatConnecting.lean",
+      "bytes": 8570,
+      "sha256": "22b01adc9fb69524e89fb0124f174c56ace71265274e39048e44570444fbcd01"
+    },
+    {
+      "original": "lean/drafts/HodgeNormalCubeCoordinates.lean",
+      "copy": "sources/lean/drafts/HodgeNormalCubeCoordinates.lean",
+      "bytes": 4313,
+      "sha256": "f6418140e5d2757436273135fcae99b9ca561cd3abcbf1213fac669659a6c3fb"
+    },
+    {
+      "original": "lean/drafts/HodgeNormalCubeRelativeIso.lean",
+      "copy": "sources/lean/drafts/HodgeNormalCubeRelativeIso.lean",
+      "bytes": 7260,
+      "sha256": "d556edf5f5ab97271c1d583d9ee6d8170732b4a942f69be623b587ac81afd437"
+    },
+    {
+      "original": "lean/drafts/HodgeNormalCubeRetraction.lean",
+      "copy": "sources/lean/drafts/HodgeNormalCubeRetraction.lean",
+      "bytes": 4260,
+      "sha256": "881ef13ed58366d334e9ad17c45e57ba587d5b9380e2bb5e979399930ae45ff7"
+    },
+    {
+      "original": "lean/drafts/HodgeOpenFamilySubdivision.lean",
+      "copy": "sources/lean/drafts/HodgeOpenFamilySubdivision.lean",
+      "bytes": 8229,
+      "sha256": "e8da5b1f53da2aa0726f59c729a35c02abfd313a7faf2750cd6b6210019a3ce3"
+    },
+    {
+      "original": "lean/drafts/HodgeOpenNeighborhoodExcision.lean",
+      "copy": "sources/lean/drafts/HodgeOpenNeighborhoodExcision.lean",
+      "bytes": 7710,
+      "sha256": "3d939ed18d90fd154cca64b0beafee4fff4ca552d16ab0303fbd881671607428"
+    },
+    {
+      "original": "lean/drafts/HodgeOrientedTopChain.lean",
+      "copy": "sources/lean/drafts/HodgeOrientedTopChain.lean",
+      "bytes": 3515,
+      "sha256": "2f6c957ad7e1cb8205794090229262bff6692f69e6faf02bd22747c81b9de0c5"
+    },
+    {
+      "original": "lean/drafts/HodgeOverlapCocycle.lean",
+      "copy": "sources/lean/drafts/HodgeOverlapCocycle.lean",
+      "bytes": 3113,
+      "sha256": "d92dbe10c33344c69c2fde4a8a6c5de0bb0ece59e540c974678f158f362b1018"
+    },
+    {
+      "original": "lean/drafts/HodgeOverlapCoordinateRing.lean",
+      "copy": "sources/lean/drafts/HodgeOverlapCoordinateRing.lean",
+      "bytes": 2956,
+      "sha256": "521cbd0f85133ebc194fcbd66ef0bb5da84945403022a826aca69b317fffbaad"
+    },
+    {
+      "original": "lean/drafts/HodgeOverlapSpec.lean",
+      "copy": "sources/lean/drafts/HodgeOverlapSpec.lean",
+      "bytes": 2148,
+      "sha256": "0441feba5e8a852feb6d292fc72d67758505af41743871b8906fc7b872f266f1"
+    },
+    {
+      "original": "lean/drafts/HodgePackedAtomSoundness.lean",
+      "copy": "sources/lean/drafts/HodgePackedAtomSoundness.lean",
+      "bytes": 2741,
+      "sha256": "909b27e102ebd5137746596d1012d33b350ed00f817a17401d25b0dcf27ec3cf"
+    },
+    {
+      "original": "lean/drafts/HodgePackedIntegerEndpoint.lean",
+      "copy": "sources/lean/drafts/HodgePackedIntegerEndpoint.lean",
+      "bytes": 4900,
+      "sha256": "8a10bf8b9ecfd6261d34420206fcf0f9426f5ea0b9c075760157d1b8fcbe12de"
+    },
+    {
+      "original": "lean/drafts/HodgePackedReplay.lean",
+      "copy": "sources/lean/drafts/HodgePackedReplay.lean",
+      "bytes": 2746,
+      "sha256": "d462e8a83dfbb0cd35a542049987554478757d870477692687a92b9e28f607d1"
+    },
+    {
+      "original": "lean/drafts/HodgePackedRowTraceSoundness.lean",
+      "copy": "sources/lean/drafts/HodgePackedRowTraceSoundness.lean",
+      "bytes": 7473,
+      "sha256": "447f56011f1c92258d06e799126239df5161a59e3df57df60d3bae1bcd084baa"
+    },
+    {
+      "original": "lean/drafts/HodgePackedSoundness.lean",
+      "copy": "sources/lean/drafts/HodgePackedSoundness.lean",
+      "bytes": 9210,
+      "sha256": "82a04a1d4d6881c4c2eb5d72a7bed00dc6ec0014f37d0b9fdf9186004095aefa"
+    },
+    {
+      "original": "lean/drafts/HodgePackedTernary.lean",
+      "copy": "sources/lean/drafts/HodgePackedTernary.lean",
+      "bytes": 3164,
+      "sha256": "36be2006b836f6437c13c40b907560cd1460ef9d7c0c49d95c1e666184a7864d"
+    },
+    {
+      "original": "lean/drafts/HodgePackedZModBridge.lean",
+      "copy": "sources/lean/drafts/HodgePackedZModBridge.lean",
+      "bytes": 4075,
+      "sha256": "e319b34859361803f67313622db7273dd4265eade6857eb07c74d907de2aee8e"
+    },
+    {
+      "original": "lean/drafts/HodgePhamEvaluation.lean",
+      "copy": "sources/lean/drafts/HodgePhamEvaluation.lean",
+      "bytes": 5010,
+      "sha256": "bf5450220a86ec10e5f73eaaf6e80f2cf2ca996ffe1f26aaaaafbb65c15d579d"
+    },
+    {
+      "original": "lean/drafts/HodgePhamSimplex.lean",
+      "copy": "sources/lean/drafts/HodgePhamSimplex.lean",
+      "bytes": 3327,
+      "sha256": "eb21e9ac0a0ab9d6eb25d3b0608e84a36de666d6852f9184cbbae56cfe9047f3"
+    },
+    {
+      "original": "lean/drafts/HodgePlaneFiberCorrection.lean",
+      "copy": "sources/lean/drafts/HodgePlaneFiberCorrection.lean",
+      "bytes": 2181,
+      "sha256": "7c6b86335565cb8cd2d2c8c8dd1cf63215d993fb709b197c16f5b0c906269eb8"
+    },
+    {
+      "original": "lean/drafts/HodgePrimitiveIntegerRelation.lean",
+      "copy": "sources/lean/drafts/HodgePrimitiveIntegerRelation.lean",
+      "bytes": 2376,
+      "sha256": "6997fb322a94dad56ac89081f7a15f1c8816801cd3d20031c957444981beb382"
+    },
+    {
+      "original": "lean/drafts/HodgePrismSignedSum.lean",
+      "copy": "sources/lean/drafts/HodgePrismSignedSum.lean",
+      "bytes": 4089,
+      "sha256": "7793b8d4f3a7c7f4131ed7dd1cd6e18daca5084fcd780e908529ddba761f2da1"
+    },
+    {
+      "original": "lean/drafts/HodgeProjectiveChainContraction.lean",
+      "copy": "sources/lean/drafts/HodgeProjectiveChainContraction.lean",
+      "bytes": 5946,
+      "sha256": "229c28d21d6dcbd0fa577a83b0c128376fc8112c72245941bef0e9371663f50d"
+    },
+    {
+      "original": "lean/drafts/HodgeProjectiveOverlap.lean",
+      "copy": "sources/lean/drafts/HodgeProjectiveOverlap.lean",
+      "bytes": 1405,
+      "sha256": "f1dc727f322429c73889ac8729ef8534eb6f668fb06cdaa33c8a05fec040e6f4"
+    },
+    {
+      "original": "lean/drafts/HodgeRationalProjectionDimension.lean",
+      "copy": "sources/lean/drafts/HodgeRationalProjectionDimension.lean",
+      "bytes": 1076,
+      "sha256": "825596ac3d03a9e64e91328c7905a24de0e338be51d759a466b70f1a8aa2a5a7"
+    },
+    {
+      "original": "lean/drafts/HodgeRelativeCohomologyTriple.lean",
+      "copy": "sources/lean/drafts/HodgeRelativeCohomologyTriple.lean",
+      "bytes": 10217,
+      "sha256": "a204f75bb0fdd264d30fb577518db44db857eb81200310adcd06247f3dc5f0c0"
+    },
+    {
+      "original": "lean/drafts/HodgeRelativePairExact.lean",
+      "copy": "sources/lean/drafts/HodgeRelativePairExact.lean",
+      "bytes": 8907,
+      "sha256": "c1834bd4504226eaebec6a7b52ffc11d4423bf17838f204419c64f225e15ae62"
+    },
+    {
+      "original": "lean/drafts/HodgeRelativeSingularCohomology.lean",
+      "copy": "sources/lean/drafts/HodgeRelativeSingularCohomology.lean",
+      "bytes": 8627,
+      "sha256": "01cccd9c1282bba9d711443fc5b552a06923d1d661639e530a38da3897a5d232"
+    },
+    {
+      "original": "lean/drafts/HodgeRelativeSmallExact.lean",
+      "copy": "sources/lean/drafts/HodgeRelativeSmallExact.lean",
+      "bytes": 18548,
+      "sha256": "a2cb4abeaf42f475fbb1bae6aabbe8e5949de857fc0c0986e41c4167cfb2c1e5"
+    },
+    {
+      "original": "lean/drafts/HodgeRelativeSubdivisionHomotopyDraft.lean",
+      "copy": "sources/lean/drafts/HodgeRelativeSubdivisionHomotopyDraft.lean",
+      "bytes": 6201,
+      "sha256": "820236d4ee2914934c1b96a2b286b761efe4f102916b1fe8d5cb092fd9ab0529"
+    },
+    {
+      "original": "lean/drafts/HodgeRelativeTripleExact.lean",
+      "copy": "sources/lean/drafts/HodgeRelativeTripleExact.lean",
+      "bytes": 10537,
+      "sha256": "b9cf44b3f637143460dae9994e75a78a9e21738aa7c8b6548b670185f2114d7a"
+    },
+    {
+      "original": "lean/drafts/HodgeSexticAssembly.lean",
+      "copy": "sources/lean/drafts/HodgeSexticAssembly.lean",
+      "bytes": 2696,
+      "sha256": "20cd5f1f10788dd266bced955613ce6c5b5755fa8ca40c5dffb7e22d1cde24ed"
+    },
+    {
+      "original": "lean/drafts/HodgeSexticBoundMinorEndpoint.lean",
+      "copy": "sources/lean/drafts/HodgeSexticBoundMinorEndpoint.lean",
+      "bytes": 1377,
+      "sha256": "fb9c0c2430f374bd8739d01f4f9ef891b8131ed630f27a3f0c5b6523c46e4803"
+    },
+    {
+      "original": "lean/drafts/HodgeSexticLiteralAssembly.lean",
+      "copy": "sources/lean/drafts/HodgeSexticLiteralAssembly.lean",
+      "bytes": 2175,
+      "sha256": "d2ce545750cd03713bd16d8150ea1baabca8dab2804bc521834745acea0a5cb4"
+    },
+    {
+      "original": "lean/drafts/HodgeSingularAlexanderWhitney.lean",
+      "copy": "sources/lean/drafts/HodgeSingularAlexanderWhitney.lean",
+      "bytes": 8380,
+      "sha256": "57fdde825b5c5e9a3b5bd8537f35036a1260e2f7cfff63a57b8dc42e58a963c0"
+    },
+    {
+      "original": "lean/drafts/HodgeSingularSubdivisionHomotopy.lean",
+      "copy": "sources/lean/drafts/HodgeSingularSubdivisionHomotopy.lean",
+      "bytes": 10583,
+      "sha256": "b459052bf397d18e1c5311f08b59ca771ccb289600a75c28b1b729a9d3eeb14b"
+    },
+    {
+      "original": "lean/drafts/HodgeSingularSubdivisionLebesgue.lean",
+      "copy": "sources/lean/drafts/HodgeSingularSubdivisionLebesgue.lean",
+      "bytes": 7577,
+      "sha256": "cafa511630ddf40cac185b4c74b1153d16d95e57d5c03d3445ad2750d97c0048"
+    },
+    {
+      "original": "lean/drafts/HodgeSingularSubdivisionMap.lean",
+      "copy": "sources/lean/drafts/HodgeSingularSubdivisionMap.lean",
+      "bytes": 8211,
+      "sha256": "49de17b64083f74bb3c1a354a5d49ab229b1c3c678d2eee38918f7d3b1688f4b"
+    },
+    {
+      "original": "lean/drafts/HodgeSingularSubdivisionNaturality.lean",
+      "copy": "sources/lean/drafts/HodgeSingularSubdivisionNaturality.lean",
+      "bytes": 7957,
+      "sha256": "707c2f09efbf6c1605900235cabb0e125f54c53551d6234e4ea37b1b92b062ab"
+    },
+    {
+      "original": "lean/drafts/HodgeSingularSubdivisionPowers.lean",
+      "copy": "sources/lean/drafts/HodgeSingularSubdivisionPowers.lean",
+      "bytes": 6713,
+      "sha256": "b830ca760201962af425ca8d2e33df4a1a6c8a4cbcb73e0251cd46a2b4b044a3"
+    },
+    {
+      "original": "lean/drafts/HodgeSmallQuotientFree.lean",
+      "copy": "sources/lean/drafts/HodgeSmallQuotientFree.lean",
+      "bytes": 13763,
+      "sha256": "d3a90ce06b73bd7ccf9ebc14ae4566ba4c32c7df1d229c58bbfc10b7cc7093a6"
+    },
+    {
+      "original": "lean/drafts/HodgeSmallQuotientNilpotence.lean",
+      "copy": "sources/lean/drafts/HodgeSmallQuotientNilpotence.lean",
+      "bytes": 5931,
+      "sha256": "0c8824947e8d0727ffca9dfba3bba2759dfa1362fdc5183ea02b6841060207d2"
+    },
+    {
+      "original": "lean/drafts/HodgeSmallQuotientSubdivisionHomotopyDraft.lean",
+      "copy": "sources/lean/drafts/HodgeSmallQuotientSubdivisionHomotopyDraft.lean",
+      "bytes": 2560,
+      "sha256": "b37b260b4f0f25ee8471f760f7925fb2f690a81348f985d7280d551499df388e"
+    },
+    {
+      "original": "lean/drafts/HodgeSmallRelativeDeformationRetract.lean",
+      "copy": "sources/lean/drafts/HodgeSmallRelativeDeformationRetract.lean",
+      "bytes": 11770,
+      "sha256": "1d3ee10d297414145bf49b1411d4e5db260457fa9c834921b134157352ce7303"
+    },
+    {
+      "original": "lean/drafts/HodgeSmallSingularChains.lean",
+      "copy": "sources/lean/drafts/HodgeSmallSingularChains.lean",
+      "bytes": 17951,
+      "sha256": "315bb65993f473dc78b1236aa4d1186e3aefb2fa688c83850dac4f192293cdcd"
+    },
+    {
+      "original": "lean/drafts/HodgeSphereRankOne.lean",
+      "copy": "sources/lean/drafts/HodgeSphereRankOne.lean",
+      "bytes": 4034,
+      "sha256": "a205d190aab53a97c147fae38773879e4f2d26326c8e4fe63b5b6c65f3f11ae9"
+    },
+    {
+      "original": "lean/drafts/HodgeSupportMayerVietoris.lean",
+      "copy": "sources/lean/drafts/HodgeSupportMayerVietoris.lean",
+      "bytes": 9229,
+      "sha256": "f3ac89512f37c436b84a85ecd743dec7dc0877d4017db1cae83fe3e98e975dce"
+    },
+    {
+      "original": "lean/drafts/HodgeTameCanonicalCRT.lean",
+      "copy": "sources/lean/drafts/HodgeTameCanonicalCRT.lean",
+      "bytes": 3250,
+      "sha256": "dfc3b9a6064f39af14b60239efa5780349c69a88bd5c8d67908918f950d1e95c"
+    },
+    {
+      "original": "lean/drafts/HodgeTameCharacterCensus.lean",
+      "copy": "sources/lean/drafts/HodgeTameCharacterCensus.lean",
+      "bytes": 13266,
+      "sha256": "d5f110e36f3c87e6cdb53f65fe799e6f32b98df91cc975e14e0b6d36f0f73296"
+    },
+    {
+      "original": "lean/drafts/HodgeTameFiveAction.lean",
+      "copy": "sources/lean/drafts/HodgeTameFiveAction.lean",
+      "bytes": 6811,
+      "sha256": "a719f7f808775cc6c8247f4f3b84fbf1f7411045b8e64cf89d8ffc50bfe3b7f5"
+    },
+    {
+      "original": "lean/drafts/HodgeTameFiveCharacter.lean",
+      "copy": "sources/lean/drafts/HodgeTameFiveCharacter.lean",
+      "bytes": 5986,
+      "sha256": "d84b75840b6378ab8b42bcba7a062066d4e4ab72f47b7d35644639ae7b47f504"
+    },
+    {
+      "original": "lean/drafts/HodgeTameLiftEndpoint.lean",
+      "copy": "sources/lean/drafts/HodgeTameLiftEndpoint.lean",
+      "bytes": 5275,
+      "sha256": "ae2fdf095240f2a850c11615e59c2f8bca5cfcb1fb93e91db6c2f4f2c204f4e3"
+    },
+    {
+      "original": "lean/drafts/HodgeTameRankCover.lean",
+      "copy": "sources/lean/drafts/HodgeTameRankCover.lean",
+      "bytes": 5354,
+      "sha256": "462ecfdb99c6c84bac9cb72033f0da0baf2b05ff6952cc5681110f77ce765880"
+    },
+    {
+      "original": "lean/drafts/HodgeThomFiniteCoverAssembly.lean",
+      "copy": "sources/lean/drafts/HodgeThomFiniteCoverAssembly.lean",
+      "bytes": 8010,
+      "sha256": "351c52a1bc08a105114005d68bb6f33dffdb69187ac590f2564556f71bd5f2c6"
+    },
+    {
+      "original": "lean/drafts/HodgeThomFiniteCoverCore.lean",
+      "copy": "sources/lean/drafts/HodgeThomFiniteCoverCore.lean",
+      "bytes": 8879,
+      "sha256": "21f26c7ac4f4ded509d4afdd4d89e5ec1157c183b9df6ec46a54fe0b4a571379"
+    },
+    {
+      "original": "lean/drafts/HodgeTotientFlux.lean",
+      "copy": "sources/lean/drafts/HodgeTotientFlux.lean",
+      "bytes": 5231,
+      "sha256": "120da4e4e72ca10a84a03ef0e103091cdee6233a5363b9b265257fe18d6546e0"
+    },
+    {
+      "original": "lean/drafts/HodgeUnimodularCoordinates.lean",
+      "copy": "sources/lean/drafts/HodgeUnimodularCoordinates.lean",
+      "bytes": 2450,
+      "sha256": "68c6395da8825c26086cbe0cc19fe8ad9b56847b01a18cdfbe8f30e2141b3db8"
+    },
+    {
+      "original": "lean/drafts/OMAExternalH2Adapter.lean",
+      "copy": "sources/lean/drafts/OMAExternalH2Adapter.lean",
+      "bytes": 381,
+      "sha256": "593fba454cc032f6a3ea6bca170c5f9d8aea8cfc8412d5ff9b49a3909d8c1415"
+    },
+    {
+      "original": "lean/drafts/OMAExternalR2Adapter.lean",
+      "copy": "sources/lean/drafts/OMAExternalR2Adapter.lean",
+      "bytes": 2469,
+      "sha256": "877e32f1581003a4b0dbb56edf35f558c7738878ab78779a6d4ef2a1f374db46"
+    },
+    {
+      "original": "lean/drafts/OMAFourfoldSupport.lean",
+      "copy": "sources/lean/drafts/OMAFourfoldSupport.lean",
+      "bytes": 2801,
+      "sha256": "a4c89624385b84b4ac3303f1c7f6ac5475baddf39991a42903b17f15901cad7e"
+    },
+    {
+      "original": "lean/drafts/OMAGenericAvoidanceMinor.lean",
+      "copy": "sources/lean/drafts/OMAGenericAvoidanceMinor.lean",
+      "bytes": 1503,
+      "sha256": "6a74c6ff4286897062c24a6d2a492ed0243a678a1c8ce0f2368974aeceabf553"
+    },
+    {
+      "original": "lean/drafts/OMAPerfectPairingLeaf.lean",
+      "copy": "sources/lean/drafts/OMAPerfectPairingLeaf.lean",
+      "bytes": 10301,
+      "sha256": "34aa7b46ca9698b787bf8b1ce8c2108bb292aee71113d3a1e66c3aaddd4074fc"
+    },
+    {
+      "original": "lean/drafts/TwoTateSlotCounting.lean",
+      "copy": "sources/lean/drafts/TwoTateSlotCounting.lean",
+      "bytes": 6260,
+      "sha256": "a84e4a4bf1faec92afbc22583a38dd89425ffa93657f763abafc25abc4b481b1"
+    },
+    {
+      "original": "lean/drafts/TwoTateStage1_Weight.lean",
+      "copy": "sources/lean/drafts/TwoTateStage1_Weight.lean",
+      "bytes": 1623,
+      "sha256": "265d05ab1a69e254f574f93f9a73577b5dd7a26982b590eb8b6ae56f82508091"
+    },
+    {
+      "original": "lean/drafts/TwoTateWordCore.lean",
+      "copy": "sources/lean/drafts/TwoTateWordCore.lean",
+      "bytes": 11207,
+      "sha256": "da7e084ad419359df42d082ff5dac83da1769ee2e02dcff393e17e10d8c9d7dd"
+    },
+    {
+      "original": "lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.lean",
+      "copy": "sources/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.lean",
+      "bytes": 5812,
+      "sha256": "a0a64f6d9005f6ef3f0baf9572a99e99f67489f32666d64989c3311ccf205117"
+    },
+    {
+      "original": "lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+      "copy": "sources/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+      "bytes": 34797,
+      "sha256": "47a47e4a4e68770e0c2d34751e065cd9c6423bc2060031fe2305bf4dc15de082"
+    },
+    {
+      "original": "lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H33.lean",
+      "copy": "sources/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H33.lean",
+      "bytes": 7722,
+      "sha256": "de7873e5a0ab2db53426631572a8c9206d2e2a673105cff5d9f0ed1c2f88e574"
+    },
+    {
+      "original": "lean/examples/RowTraceAssembly.lean",
+      "copy": "sources/lean/examples/RowTraceAssembly.lean",
+      "bytes": 482,
+      "sha256": "aee83172634f9793b98a1bc6e09c6c430fff5e41d0d748bc52670528a67b6489"
+    },
+    {
+      "original": "lean/examples/RowTraceNaturalKernel.lean",
+      "copy": "sources/lean/examples/RowTraceNaturalKernel.lean",
+      "bytes": 563,
+      "sha256": "a64f0699d68e5af322ea32e0c9a4eea043f5ed00f3edb74a7a27f8dae131b418"
+    },
+    {
+      "original": "lean/tame-input-pilot/TameInputP2B002S0000.lean",
+      "copy": "sources/lean/tame-input-pilot/TameInputP2B002S0000.lean",
+      "bytes": 3712,
+      "sha256": "b0b195622788528f1abc60113d3afe97f97c55fbadf102bea49fe3cb60eb01b3"
+    },
+    {
+      "original": "lean/tame-input-pilot/TameInputP2B003S0000.lean",
+      "copy": "sources/lean/tame-input-pilot/TameInputP2B003S0000.lean",
+      "bytes": 3775,
+      "sha256": "2ce0b7bf50fb061513f4f0741bc857b0781eac670491167c4dbdb2dd41aa65ac"
+    }
+  ],
+  "document_count": 178,
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "6a2da48b1775456171ad783c78451c1ad834a94d70476b6fe1b8b48df13813f6",
+      "expressions": 1
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "bc0d57ef15100a80f6ff193f90d9ca16d2c6ce5944067d1359996f3a76b46649",
+      "expressions": 1
+    },
+    {
+      "path": "docs/ACTUAL_BETTI_AND_PLANE_DRAFTS.md",
+      "sha256": "9ef24c51ee4d028b6e9389885d78f749a18c2e11851ae49d2edd4e24c7e59a78",
+      "expressions": 0
+    },
+    {
+      "path": "docs/ACTUAL_EVALUATION_COVARIANCE.md",
+      "sha256": "533adf36b5b2ee91d95d34237b6c6fb51d66a6aa494b44b8364562b7e347b463",
+      "expressions": 17
+    },
+    {
+      "path": "docs/ACTUAL_FERMAT_ORIENTATION_CHARTS.md",
+      "sha256": "ee7d74370a2f4645da2740a659b22392ac578da156c7e7a54428561b28fca322",
+      "expressions": 80
+    },
+    {
+      "path": "docs/ACTUAL_LOCAL_HOMOLOGY_RANK_ONE_INDUCTION.md",
+      "sha256": "0e9e25dfaefb62a80d41906e7bafef7c21f2daa3d8db2727813cee889c8c3149",
+      "expressions": 70
+    },
+    {
+      "path": "docs/ACTUAL_PAIR_PRISM_HOMOTOPY.md",
+      "sha256": "c134127ec95c65ce313b8af0f11f3963e53a232dcf2602741d7508c75ae0c309",
+      "expressions": 59
+    },
+    {
+      "path": "docs/ACTUAL_TAUTOLOGICAL_PROJECTOR_BUNDLE.md",
+      "sha256": "0faa97f3e0e97f73a8e7bbb64c56a1ec4de114f2ecdbc0e55648a4a967cfa11a",
+      "expressions": 63
+    },
+    {
+      "path": "docs/ANALYTIC_WITNESS_ENGINE.md",
+      "sha256": "7b9b689c2000b3bffd36df378afb59209569fb72e1d024d228e5301468f06719",
+      "expressions": 4
+    },
+    {
+      "path": "docs/BARYCENTRIC_MESH_RECURSIVE_PIECES.md",
+      "sha256": "2d1fbb413f49f889c466f896a01a5431c469c0f48a635a4671f2789097bf7df4",
+      "expressions": 35
+    },
+    {
+      "path": "docs/CERTIFICATE_INTERPRETER.md",
+      "sha256": "43eac65bd2de7edc082703a979a8f2e7300df26c6634d4ec1f1514227a1d91dc",
+      "expressions": 7
+    },
+    {
+      "path": "docs/CHAIN_COMPARISON_AND_ORIENTATION.md",
+      "sha256": "afe3f5f2773be97b18c45653cd4357a9734f06bf6d7f687e320895c94a2b3cad",
+      "expressions": 4
+    },
+    {
+      "path": "docs/CHOW_BETTI_RESOLUTION_ROUTE.md",
+      "sha256": "a4d9d40420dc3a3a06b67022ec37f702f2feb8877165d7c7ee89ba78c09a5d5d",
+      "expressions": 3
+    },
+    {
+      "path": "docs/CLASSICAL_PREMISE_MAP.md",
+      "sha256": "3f0dff38be01456b191aec39555dc926802b515fddc5ab50bf06c33ad1208e33",
+      "expressions": 0
+    },
+    {
+      "path": "docs/CLEAN_INTERSECTION_THOM_PULLBACK.md",
+      "sha256": "e4a1d93d7d8b546e4dd3e9369359a437d809d3a7442dea5480a335f468dbe141",
+      "expressions": 70
+    },
+    {
+      "path": "docs/COMPACT_SUPPORT_FUNDAMENTAL_CLASS_PLAN.md",
+      "sha256": "d12dcfd58b430eee2123762fcabe0d0dd5e4046c4b7b68233f432c9ef986d799",
+      "expressions": 0
+    },
+    {
+      "path": "docs/COMPLEX_ORIENTATION_LOCAL_HOMOTOPY.md",
+      "sha256": "06361131fd538ae0989438d7b3cd96f6d5eb6b0648f61930d3de121845bed94e",
+      "expressions": 38
+    },
+    {
+      "path": "docs/CONE_INTEGRALITY_REVIEW.md",
+      "sha256": "9d411982671c1f92737e6e639b9a152bd50f22569632303a6762ab7a1447b5a3",
+      "expressions": 1
+    },
+    {
+      "path": "docs/CONTACT_CONICS.md",
+      "sha256": "7527588e193ec958daa88a915201a6ab5c2253e2acbbc5d9dcfa300916af0396",
+      "expressions": 54
+    },
+    {
+      "path": "docs/CONTRACTIBLE_KERNEL_QUOTIENT_COMPARISON.md",
+      "sha256": "bc3fa2914549dbd4e7ec2e2bffd9b002f70e086e442da43b71425c23c4885ec9",
+      "expressions": 42
+    },
+    {
+      "path": "docs/COORDINATE_BETTI_BRIDGE.md",
+      "sha256": "4f52e1f05f916629c8c8d2f21529412a7387387cd0b1a5180227477cd5ab1b10",
+      "expressions": 3
+    },
+    {
+      "path": "docs/CUBICAL_MOVING_CENTER_SUPPORT.md",
+      "sha256": "a370ca4cf16a04078285cf4a2bb9ee94f8bf12915be16105cf1f1a6dd514e165",
+      "expressions": 19
+    },
+    {
+      "path": "docs/CYCLE_ENTRY_BRIDGE.md",
+      "sha256": "f4bfdbe72928e06d7e44329a1e547213995846ee0b77534705611e0a75112e22",
+      "expressions": 1
+    },
+    {
+      "path": "docs/CYCLE_PURITY.md",
+      "sha256": "1aeb58759ae96cb860013582ae346bb8a8f3a547c409cb17b852d1cf49e86b2e",
+      "expressions": 3
+    },
+    {
+      "path": "docs/DISCRIMINANT_FREE_SEXTIC_SPANNING.md",
+      "sha256": "b66fb16aeeaaf345c014677e0d1eabdfcfe5f1319b466c500886537e1b0cf3d1",
+      "expressions": 9
+    },
+    {
+      "path": "docs/DIVISOR_EQUATION_TARGET.md",
+      "sha256": "918088e120badea1a58b6cde241c08a56a4bb228fd06d8d00a1e22c0a493e5b9",
+      "expressions": 6
+    },
+    {
+      "path": "docs/EXACT_DISCRIMINANT.md",
+      "sha256": "99a9ddc546e4e313a705947036e9c8e044b9835bb13a1a603e7fd464f1cdcf49",
+      "expressions": 6
+    },
+    {
+      "path": "docs/EXACT_MINOR_INPUT_BINDING.md",
+      "sha256": "cb91495dabdae2c754d3482dcad85d40b3fb64a0cf633cc9d999f1f5bab0e4a3",
+      "expressions": 2
+    },
+    {
+      "path": "docs/EXPLICIT_CUBICAL_ORIENTATION_EVALUATION.md",
+      "sha256": "33a6e5fec00f28ff9a3071d7ea2fff8423271a45391175a09f08824c3443fb57",
+      "expressions": 83
+    },
+    {
+      "path": "docs/EXPLICIT_DIVISOR_CONSTRUCTION.md",
+      "sha256": "653c71fc33ca834c911eac7bdd166c1d9810fbb1b7324dd8021e5d4987bf9d72",
+      "expressions": 18
+    },
+    {
+      "path": "docs/EXPLICIT_INTEGRAL_SPANNING.md",
+      "sha256": "790d8419834bca825c045b317da5815c3a879e47999b492d55b862cf4f69887d",
+      "expressions": 10
+    },
+    {
+      "path": "docs/FERMAT_114_ADVERSARIAL_GEOMETRY_AUDIT.md",
+      "sha256": "01926418e7f715dc5ad21bdc4fdf0f8ca2942a6136cca8803bdaba4d90077a29",
+      "expressions": 5
+    },
+    {
+      "path": "docs/FERMAT_114_BITANGENT_SPLITTING_FIELD.md",
+      "sha256": "ac9931b1d024648526cd26c39831e3c510d24cc931adb6eb846ad325e53dda8c",
+      "expressions": 4
+    },
+    {
+      "path": "docs/FERMAT_114_B_COVERING_FAMILY.md",
+      "sha256": "ae18679c98a44f287b75937f05225dae81cc6cca8111e0ab68eb15c7a23885a5",
+      "expressions": 9
+    },
+    {
+      "path": "docs/FERMAT_114_B_TORIC_PROJECTION_OBSTRUCTION.md",
+      "sha256": "83c99b1eb65e2eb5c8e3018eefdb417e2025553f79ada80cc7f91a10d3267907",
+      "expressions": 11
+    },
+    {
+      "path": "docs/FERMAT_114_CARRIER_GEOMETRIC_AUDIT.md",
+      "sha256": "d6b62a285cd6f6bf7de46057aec7670e00e8cee0647c77d4781283109a365f1a",
+      "expressions": 6
+    },
+    {
+      "path": "docs/FERMAT_114_CM_SUPPORT_AND_TRANSFER.md",
+      "sha256": "212eac0c0451a0b3d9c2c124e279ce05f59badab3f9c01126a30406eded711d9",
+      "expressions": 13
+    },
+    {
+      "path": "docs/FERMAT_114_COMPONENT_INERTIA_OBSTRUCTION.md",
+      "sha256": "7ecee6f3bdb33af314ca879489e9fd518b800c8656a0ea4a340004f135db04fc",
+      "expressions": 10
+    },
+    {
+      "path": "docs/FERMAT_114_CONTRACTION_AND_CM_PROJECTOR.md",
+      "sha256": "4abeb5a0908caa7a21430ce72ac1d05d307573db213c26032c4e1b7db5d34b77",
+      "expressions": 7
+    },
+    {
+      "path": "docs/FERMAT_114_EFFECTIVE_JACOBI_FIELDS.md",
+      "sha256": "e6414d38845d6642a9226feda230c697d6d1e0038762d3e1c073cf89d7a54ff0",
+      "expressions": 9
+    },
+    {
+      "path": "docs/FERMAT_114_EXACT_CI_EQUATION_SEARCH.md",
+      "sha256": "d8c019634ce0279f13f6ee65b5a5ab7e0372489ec344876717bc27ed594828be",
+      "expressions": 11
+    },
+    {
+      "path": "docs/FERMAT_114_EXPLICIT_CM_POLARIZATION.md",
+      "sha256": "9ef9714b58a4164236d0457f865ebef3b5351d4c9528c27f7f8601ec41175332",
+      "expressions": 65
+    },
+    {
+      "path": "docs/FERMAT_114_EXPLICIT_FANO_MODELS.md",
+      "sha256": "7590a817aa65699f28a4f2f096f055c52efcdc331b10cb8fc619397793d6b296",
+      "expressions": 3
+    },
+    {
+      "path": "docs/FERMAT_114_EXPLICIT_STANDARD_DIVISORS.md",
+      "sha256": "3a874023d35404f6846a7723f586839ba97c83034d080b4a5a99172a17f8b46c",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_114_FINE_INTERIOR_BRIDGE.md",
+      "sha256": "bfff06c12978c746519b68d90795cb08eea103e9a657712c621acb480e6d5c6a",
+      "expressions": 5
+    },
+    {
+      "path": "docs/FERMAT_114_FOUR_CURVE_CARRIER_AUDIT.md",
+      "sha256": "47534155006e5036d0faf0c6e3f7ab658fb19a529b6232f84f75e80590d4ef23",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_114_FOUR_CURVE_REPLAY.md",
+      "sha256": "0af157b3560a9f7dc72874a8e3b85af681faaf34bc263462da7d521d132e64ce",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_114_GALOIS_FIELD_OBSTRUCTION.md",
+      "sha256": "4ed9cf360f3a9a1848b57b90a83d69cb209277317fe7b31cfd0c5afd47dd753f",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FERMAT_114_MINIMAL_REALIZATION_FIELDS.md",
+      "sha256": "4ba61021fe840bf0449cc5aef3f4c8e7e50d75836f8fe12fe62b588f94c10eef",
+      "expressions": 9
+    },
+    {
+      "path": "docs/FERMAT_114_MIXED_BINOMIAL_OBSTRUCTION.md",
+      "sha256": "33048252895347a5f9c8419b743f3b4004e880a3f90f6447c38e40fba9581399",
+      "expressions": 7
+    },
+    {
+      "path": "docs/FERMAT_114_QUADRATIC_FIELD.md",
+      "sha256": "ee0b76ed1bde5d04d2cefe61c7699c2a2c7be20b946db297df9d454888a6bbaa",
+      "expressions": 42
+    },
+    {
+      "path": "docs/FERMAT_114_REALIZATION_INTERFACE.md",
+      "sha256": "3eaaf47db212b4029705218ba3aed65034f900b24c3518d9959053fdaab820ee",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_114_TRANSFER_EQUATIONS.md",
+      "sha256": "2dbf6cff9bba4575a753313aeb40ff0a114c7cb48d852142487d158d470d2edd",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_210_ALL_MULTIPLICITY_DUAL.md",
+      "sha256": "432d6772a768756d25b5c275ed05e4aa2ca3516916f5ce87db764c3f9ee14c73",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_210_PARITY_CORRESPONDENCE.md",
+      "sha256": "8c4d93498ca22665a66202574a66dc62b86496b79814ac4f0224b2a5e33afe1f",
+      "expressions": 4
+    },
+    {
+      "path": "docs/FERMAT_CENSUS_201_310_AND_UNIFORM_PROFILE.md",
+      "sha256": "b42079de0994691075f8e9fd9087848b86f93c844c7fe03c512a2c1adcb3777b",
+      "expressions": 5
+    },
+    {
+      "path": "docs/FERMAT_CHAIN_COVERING_GENERALIZATION.md",
+      "sha256": "7e6af9e226b980cb0c02e94cee6bafd07b48477367ba1bb1fc98c6bdeeb9633e",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_CHART_DERIVATIVES_AND_NORMAL_TRANSITION.md",
+      "sha256": "807cf3d529cc8be46f1b1b8b7a74d7f54de44878fd60a9bec3e3c43b9ba5cf91",
+      "expressions": 64
+    },
+    {
+      "path": "docs/FERMAT_COVERING_ADDITIONAL.md",
+      "sha256": "9bd5b22bf6e2a9af954b5ca3f40c3ef3641af0dd6ddf60811b7b0bfc32bc7dcc",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FERMAT_FRONTIER_GEOMETRIC_RESCUES.md",
+      "sha256": "aa865abd0e75c0997cf4d45d43a1c0ef2a3e6205c60ab1e8c13d1b1a2e041a11",
+      "expressions": 4
+    },
+    {
+      "path": "docs/FERMAT_FRONTIER_STABILIZER_REDUCTION.md",
+      "sha256": "ff82cf978c4da206baa2fd4965ffda3a588af0c1f19921d56be62f6b1ec63fc8",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_GEOMETRIC_CANCELLATION_INTERFACE.md",
+      "sha256": "394fcb829bb6f5e38ef612db5479b10d4ed4ba50c0d6fec736f93d8e32061b1e",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FERMAT_GEOMETRY_CORRESPONDENCE_CLOSURE.md",
+      "sha256": "6b92a6690599b1a2d21f5c30b18e1cbd0abc0d9c1e45b0c53c4f904075c404b4",
+      "expressions": 7
+    },
+    {
+      "path": "docs/FERMAT_GEOMETRY_REALIZATION_BASE_CASES.md",
+      "sha256": "a14ef40e01c191543dee29624ef1221bed28e3ef591396da78a8ae0157bf6bc0",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_PACKED_CENSUS_3_200.md",
+      "sha256": "d0d6b61652d6f5ea9311e9f99d2a98fd34105084e15504dd594e40f4f9f18e0b",
+      "expressions": 1
+    },
+    {
+      "path": "docs/FERMAT_PERIOD_ANCHOR_CERTIFICATION.md",
+      "sha256": "3f9aa8214046d39de0ad4005cb712f043d04e684894e61897c1ecc4336388521",
+      "expressions": 1
+    },
+    {
+      "path": "docs/FERMAT_PRIME_ODD_PROFILE_REDUCTION.md",
+      "sha256": "fc43294e3360351b639b25aad50472f1b97c9688831c0399d737231254e978f9",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FERMAT_PRIME_POWER_CHARACTER_CLASSIFICATION.md",
+      "sha256": "773a1511187f28b9e36886f096bfce53b9e6a3e20912823629a244bfba5250af",
+      "expressions": 2
+    },
+    {
+      "path": "docs/FERMAT_PROFILE_CENSUS_3_100.md",
+      "sha256": "9caeedb5e2752d1377852b1493129d634417ae10d8f0804d1527a4a0916dbbc7",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FERMAT_RATIONAL_DESCENT_AND_DELSARTE_INVARIANTS.md",
+      "sha256": "4c2c42078be53ea38d10ba194f5c19240e2f583a1a68b9c9dcb7749ec6b0ba1a",
+      "expressions": 4
+    },
+    {
+      "path": "docs/FERMAT_SEED_K3_RANK_GATE.md",
+      "sha256": "76a16000c8abfd922e1aec64a0f706fb5ec662352e8e2087f5c0799c476646a7",
+      "expressions": 1
+    },
+    {
+      "path": "docs/FERMAT_SEPTIC_SPANNING.md",
+      "sha256": "530db702df91472ae45e6fa4c11270e64a31e93b57549e1e4c0e3438d22482bd",
+      "expressions": 1
+    },
+    {
+      "path": "docs/FERMAT_SIGNED_PROFILE_CONDUCTOR_AUDIT.md",
+      "sha256": "0f9d6d35f8ca89eef26d0b9ce065aae128d48f9bf9e8bac3aa8a7b4ddff27a7c",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FERMAT_STABLE_TRANSFER_AND_COLLABORATOR_REVIEW.md",
+      "sha256": "83c39801152c332aa90bc464cbb98f53da09a520fdb5f46fcde9eb4de6de7ae8",
+      "expressions": 7
+    },
+    {
+      "path": "docs/FERMAT_SURFACE_LATTICE_AND_KALMAR_K3.md",
+      "sha256": "c4b85ddde70b54c1c2a11637803a6c54e19fdfe90649fe870a977cc9a6fa49e8",
+      "expressions": 5
+    },
+    {
+      "path": "docs/FERMAT_TOTIENT_RESIDUE_FLUX.md",
+      "sha256": "4d39a11c53407ed4dddd94a9b5fa4ebf83ecb3ab7991f335ac3e7d11b4ddab29",
+      "expressions": 3
+    },
+    {
+      "path": "docs/FINITE_TRIANGULATED_ORIENTATION.md",
+      "sha256": "86bd9482a0a6b53af074ff79fca9c54c86ac864ee2673f8e6ed686773d8e472b",
+      "expressions": 41
+    },
+    {
+      "path": "docs/FINITE_TRIANGULATION_EVALUATION_ROUTE.md",
+      "sha256": "75a5cefed45bbe7d246887bd82b30b0d898c2cd6e31eaa18b57f3550080e74e0",
+      "expressions": 3
+    },
+    {
+      "path": "docs/FOURFOLD_COLD_REPLAY.md",
+      "sha256": "ea48efa0146b778adde34b5c5eb9d052a26fd5e88100974931b8bbcabacc6b10",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FOURIER_GEOMETRIC_LIFT.md",
+      "sha256": "cde836e6fee70ab0d5ccf8032eb9eb8de3aa8af5e7357bfdd814271f13089e23",
+      "expressions": 3
+    },
+    {
+      "path": "docs/FRONTIERS.md",
+      "sha256": "5e7dc4e8887888e57c703f295440f630062a948228dcf3da1d093bb67e7cdf4b",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FRONTIER_MULTIPLICITIES.md",
+      "sha256": "8600eb2e67d68525ce3f5c9913b87df27ef190d7fad684bd387662d12415ed62",
+      "expressions": 0
+    },
+    {
+      "path": "docs/FUNDAMENTAL_CLASS_AUTOMORPHISM_NATURALITY.md",
+      "sha256": "1ca2c8ebb8531e8f23e6cb625e307b6a055564ee594ec4723a092a0666815d1e",
+      "expressions": 0
+    },
+    {
+      "path": "docs/GENERAL_HODGE_TRANSFER_PROGRAMME.md",
+      "sha256": "0626dd28a7dff875302aa12afc115f9c7b411a663e91e85cd5578f1d020bfa08",
+      "expressions": 8
+    },
+    {
+      "path": "docs/GEOMETRIC_COMPARISON_REVIEW_20261227.md",
+      "sha256": "b24403b793b11eb50585c6386d10df5ffeb518f16747afa0fc0256fec7d54788",
+      "expressions": 52
+    },
+    {
+      "path": "docs/GEOMETRIC_FINISH_LINE.md",
+      "sha256": "d99648331c70830c91e58b485baaac22c712330808f30a21e35b783c317016ad",
+      "expressions": 1
+    },
+    {
+      "path": "docs/GEOMETRIC_TARGETS.md",
+      "sha256": "22a49eaeb6680f8492a7918723566fdf056ec885f5d3e36206f0566d777832af",
+      "expressions": 3
+    },
+    {
+      "path": "docs/GEOMETRY_FRONTIER.md",
+      "sha256": "bb85b0b37775f86dace465e68f98e8b7acfb3561084a8aa71a0cdbc29d7fd503",
+      "expressions": 1
+    },
+    {
+      "path": "docs/H2_OPERATOR_AUDIT.md",
+      "sha256": "e3b5fec06150ee6048c5fbcc2483fe79795189267c4d6c41350b5e545beedd17",
+      "expressions": 1
+    },
+    {
+      "path": "docs/HIGHER_FERMAT_CONE_AND_PRODUCT.md",
+      "sha256": "84183a6b20a24ce3f1af41ac7f468ba11d4e48f3821105969052e3a9067de01a",
+      "expressions": 21
+    },
+    {
+      "path": "docs/HODGE_DIMENSION_VIA_NORMAL_SEQUENCE.md",
+      "sha256": "1af7c01b48facecfa4f3fa4df7903d0f2421c29694aa2bbd22b84cdf6d30a959",
+      "expressions": 44
+    },
+    {
+      "path": "docs/HODGE_TYPE_VIA_OFF_TYPE_ANNIHILATION.md",
+      "sha256": "6cf56c34cc26d95d89f17885b4d1efb54f0c55ea257e0cdad5f7fedce01a287d",
+      "expressions": 45
+    },
+    {
+      "path": "docs/HURWITZ_TELESCOPING.md",
+      "sha256": "dd33734eab5f662da5a5962a3bf40a883ddc775d3646ca746091fc1dc0a931bf",
+      "expressions": 3
+    },
+    {
+      "path": "docs/HYPERPLANE_CORRECTION_WITNESS.md",
+      "sha256": "8ea72a1d7c235c13c634244f5a36d8fbaf51c22ff11af3fa174e229ebdee17c7",
+      "expressions": 20
+    },
+    {
+      "path": "docs/INDEPENDENT_PRIMITIVE_AND_TAME_BINDING.md",
+      "sha256": "3e5a9dcaa7579921ff5597d3220850d29717f7a31955949cddf55c0df64654c0",
+      "expressions": 2
+    },
+    {
+      "path": "docs/INTEGRAL_BETTI_PRESENTATION.md",
+      "sha256": "eece5112b1c5eff79cc1082c81658ef2eaa2949575434300e5cad4a0ef33bf57",
+      "expressions": 6
+    },
+    {
+      "path": "docs/INTEGRAL_CARTIER_CAP_AND_HYPERPLANE.md",
+      "sha256": "b5f6a0190177b2efc18a740c4539606360acfc5f2504592d3e87fa5337a79565",
+      "expressions": 135
+    },
+    {
+      "path": "docs/INTEGRAL_DIVISOR_THOM_COMPARISON.md",
+      "sha256": "22cfeb7a47250ccd69f89d490633048417b1facab89e4376db3ed511dd9e3af5",
+      "expressions": 2
+    },
+    {
+      "path": "docs/INTEGRAL_EVALUATION_AND_PLANE_COMPARISON.md",
+      "sha256": "92b843c23b6e771dd7feaff3cf4d32bc9a505fa8a4bbbd94405af1d912ab8ba0",
+      "expressions": 4
+    },
+    {
+      "path": "docs/KALMAR_ARITHMETIC_SECTION_AND_SPLITTING_OBSTRUCTIONS.md",
+      "sha256": "ebd7ff6c2176f73983a8854165292b944282669720dc2225523b82cb0fe76dec",
+      "expressions": 3
+    },
+    {
+      "path": "docs/KALMAR_BASE_FIELD_DESCENT_CORRESPONDENCE.md",
+      "sha256": "8c0722c324d496f49c641b17f8c66ac0498e6061348e7502b9d5805a6650bcf9",
+      "expressions": 5
+    },
+    {
+      "path": "docs/KALMAR_CERTIFIED_ELLIPTIC_PERIOD_TRANSPORT.md",
+      "sha256": "7aaa74ceeebb5e0dff443e76048f537b70bb61f5accc359183617b3de4cedca0",
+      "expressions": 3
+    },
+    {
+      "path": "docs/KALMAR_COMPACT_PICARD_FUCHS_ORDER20.md",
+      "sha256": "2ce9c2be0c25f75518f98a4d57a8bed6e1e5354487ddb88921d5fb23ea089681",
+      "expressions": 8
+    },
+    {
+      "path": "docs/KALMAR_CONDUCTOR_RATIONAL_FAMILY.md",
+      "sha256": "424e79c87555b686ffa3a032cc607e0d57b3bc22e7698a5e733d24e9bf5365a4",
+      "expressions": 3
+    },
+    {
+      "path": "docs/KALMAR_DIVISOR_BRIDGE_GATE.md",
+      "sha256": "b8af33d727806130ad2db1eba088440ea880c610b4e5e78312ac228119158031",
+      "expressions": 0
+    },
+    {
+      "path": "docs/KALMAR_ELLIPTIC_FIBER_DIRECT_AUDIT.md",
+      "sha256": "76e881808599f45bc9b2d2527abf91bd28bf486352873948ef99a787212cfed0",
+      "expressions": 4
+    },
+    {
+      "path": "docs/KALMAR_EXACT_CRITICAL_FIBERS.md",
+      "sha256": "0b6933ee0aeb91e8f8fc16a340c6e189878f1d86b03f8b1e59c6741b9e356523",
+      "expressions": 4
+    },
+    {
+      "path": "docs/KALMAR_EXACT_PICARD_FUCHS_DETERMINANT.md",
+      "sha256": "01438ca548f82d30d7020506575937a28aafcc2f2cad861da76771445c91fe77",
+      "expressions": 8
+    },
+    {
+      "path": "docs/KALMAR_GEOMETRIC_PICARD_BOUNDS.md",
+      "sha256": "3e65b4a292bff957d5cf2f08a61d8f075c07b82a9b5d5bef65a6614c6d85e68c",
+      "expressions": 4
+    },
+    {
+      "path": "docs/KALMAR_GLOBAL_INVERSE_INPUT_AUDIT.md",
+      "sha256": "0b79f6f7c0b822d7b1546cf5619b84b33420072d966a5f4d90bfb45d550ee7b3",
+      "expressions": 0
+    },
+    {
+      "path": "docs/KALMAR_GLOBAL_INVERSE_LEAN_STATUS.md",
+      "sha256": "1aa38e11b94aceb63a9e50ae1394c03e27dd75055f718acaf79a605778ae454b",
+      "expressions": 0
+    },
+    {
+      "path": "docs/KALMAR_GLOBAL_INVERSE_PROOF.md",
+      "sha256": "06b3eba40a52e854e2f76ae26ab6778084b89094e5a61ee727a4115db8b8c7d0",
+      "expressions": 7
+    },
+    {
+      "path": "docs/KALMAR_HEIGHT_EIGHT_SECTION_EXCLUSION.md",
+      "sha256": "01ebb88b38266d310ffd20af8a1e20c62b6df4644ad34f9d946ca2dcb90ea1c7",
+      "expressions": 2
+    },
+    {
+      "path": "docs/KALMAR_HEIGHT_FOUR_SECTION_EXCLUSION.md",
+      "sha256": "2b2278a265d3a7057aa8376fb4635be143a0fc3e81bb14a7b6d516b1a10f07b5",
+      "expressions": 1
+    },
+    {
+      "path": "docs/KALMAR_HEIGHT_SIX_SECTION_EXCLUSION.md",
+      "sha256": "7f648def536d89b7893552e9d42e2ed1260cc90c74b3fc4e9c29564c104e4dc0",
+      "expressions": 2
+    },
+    {
+      "path": "docs/KALMAR_JACOBIAN_CONSTANT_GAUGE.md",
+      "sha256": "70c4a4bee780168c7666180ea7445dcd84ea2bc6970de46b5d165bd7ee49c620",
+      "expressions": 6
+    },
+    {
+      "path": "docs/KALMAR_PF_COLLABORATOR_REPAIR_REVIEW.md",
+      "sha256": "3cba911e9cfcef9fe47969c6faf4a8d2f493b24eaef1d66fd34649cabccc44d4",
+      "expressions": 0
+    },
+    {
+      "path": "docs/KALMAR_QUADRATIC_FIELD_GRAPH_EXCLUSION.md",
+      "sha256": "9d67beac4958f0b45910c97ae85d2288e15c26ca77c7482ed34cb7b743fcb5af",
+      "expressions": 1
+    },
+    {
+      "path": "docs/KALMAR_QUADRATIC_NUMBER_FIELD_GRAPH_OBSTRUCTION.md",
+      "sha256": "e530d74e3353839a7b41a34d1be21531833399767274efed3d9fcc938acf085f",
+      "expressions": 1
+    },
+    {
+      "path": "docs/KALMAR_RDP_AND_TRANSLATED_GRAPH_FRONTIER.md",
+      "sha256": "ae4d413a82d17dcf2777649f8e32d23d68745d9ac5ffc20637661d547551b0ff",
+      "expressions": 1
+    },
+    {
+      "path": "docs/KALMAR_SIGNED_KUMMER_BOUNDARY.md",
+      "sha256": "42416681ad8e3fe08588e1e0c6a14fb7a7e37b00269ef96ecb2c52933083bf10",
+      "expressions": 7
+    },
+    {
+      "path": "docs/KALMAR_VANISHING_SPAN_RANK20.md",
+      "sha256": "af200605240f5b7f1502392d34e7b9ab85e8a042e107f142b963e519f51297ef",
+      "expressions": 3
+    },
+    {
+      "path": "docs/KALMAR_ZERO_SEMISTABLE_MODEL.md",
+      "sha256": "fcfe26f74a68639b5da10743634c8cf028c34ef093d17952026bb50c75f2fd45",
+      "expressions": 6
+    },
+    {
+      "path": "docs/LEAN_QUALIFICATION.md",
+      "sha256": "361f908820d33d108681f98c3a5749e93c40aac4196f64f6b6c11405c8027029",
+      "expressions": 1
+    },
+    {
+      "path": "docs/LINEAR_PLANE_VERTICAL_SLICE.md",
+      "sha256": "4343d45bb1cb703a72ef5d7a0dea30b399e924a0d308769ac3b3e0012d28410f",
+      "expressions": 1
+    },
+    {
+      "path": "docs/LOCALIZED_CAP_SMALL_COVER.md",
+      "sha256": "8902a427c4497fe9785f0b594bb01e5963dc91f4eb8d608de29d1476971112a5",
+      "expressions": 66
+    },
+    {
+      "path": "docs/LOCALIZED_THOM_FINITE_COVER.md",
+      "sha256": "3a6c4cc8c84e54c887f18fc331c3226d50bf337a25ba54e9da6b521c9763785b",
+      "expressions": 70
+    },
+    {
+      "path": "docs/LOCALLY_NILPOTENT_SUBDIVISION_CONTRACTION.md",
+      "sha256": "0adfeb38659f7c288c443f9b213c42e5701eff4904e6ff0fd35bdb016efbab8f",
+      "expressions": 40
+    },
+    {
+      "path": "docs/LOCAL_SATURATION.md",
+      "sha256": "b3a2cacc52ea367ee3e6e6288fb05bb42027a8453e3ac785e6d3806f29e53225",
+      "expressions": 9
+    },
+    {
+      "path": "docs/LOCAL_SIMPLEX_ORIENTATION_MODEL.md",
+      "sha256": "82ee1ea58f8caaa73479439e56c24a5c0aafb746e00c2a4d351921efd87b343e",
+      "expressions": 56
+    },
+    {
+      "path": "docs/LOCAL_THOM_FIBER.md",
+      "sha256": "0a80eff3d74b6188e06699313cf537509fb9ac695553fe95d649cc591521489e",
+      "expressions": 2
+    },
+    {
+      "path": "docs/NONLINEAR_GEOMETRY_AND_BLOCK_PERIODS.md",
+      "sha256": "f26819c46604c9ec5f640bce9dd8ef969db723922d0a4c783bf0ead0d7f291f6",
+      "expressions": 57
+    },
+    {
+      "path": "docs/NONLINEAR_PLANE_INTERSECTION_CHECK.md",
+      "sha256": "6a4201886cb36d53c5685eca4829547341958934ad35bc1bb1bcbba481280928",
+      "expressions": 33
+    },
+    {
+      "path": "docs/NONLINEAR_REFERENCE_PLANE_BINDING.md",
+      "sha256": "95fc79c2e4576cff56580714b014de6e8e432bcbce8485f01d89561b04904402",
+      "expressions": 4
+    },
+    {
+      "path": "docs/OMA_FOURFOLD_SUPPORT_GATE.md",
+      "sha256": "324e1085ab75afe899a032c7ee53d5e3b40a6cdc0395abd938d8681179502e5b",
+      "expressions": 0
+    },
+    {
+      "path": "docs/OMA_H2_COMPATIBILITY_REPLAY.md",
+      "sha256": "5d8cd5026db991386fbfea8b689f3f55ec626e9e724d6b9486cae14bae110466",
+      "expressions": 0
+    },
+    {
+      "path": "docs/OMA_LEAF_AUDIT.md",
+      "sha256": "750a3c07b7ba352eb3488d129d3e1e3f2b14b6453a2ab0e78c7a1fac026e3ae0",
+      "expressions": 0
+    },
+    {
+      "path": "docs/OMA_R3_H1_GENERIC_AVOIDANCE.md",
+      "sha256": "74e8e1b0c9c2c6913a05c416530279b83019680d0b4698443b9b4bfd554804f6",
+      "expressions": 0
+    },
+    {
+      "path": "docs/OMA_THREE_FOLLOWUP_REPAIR.md",
+      "sha256": "2ade91cfaeb869318315f8199b6211651e43b25e268bec5ffdb233d8ff6e1b83",
+      "expressions": 0
+    },
+    {
+      "path": "docs/OMA_TWO_TATE_LEAF_AUDIT.md",
+      "sha256": "cb65074f680004aa8ad67b1bb0a2e5cab5f2579ae45df885db5a55a4e9e074ee",
+      "expressions": 23
+    },
+    {
+      "path": "docs/ORDERED_POINT_CUP_COCYCLE_TELESCOPE.md",
+      "sha256": "54bc46d3548a2e1f8808e1537123798e26b89b9d21c9ecaf3f70ba0f4be6ab3b",
+      "expressions": 36
+    },
+    {
+      "path": "docs/PACKED_BOUND_ROWS_ENDPOINT.md",
+      "sha256": "a9ba40f4e1e6110024802b62553e5b04898026ef1232a41e94fc8d8e180f403f",
+      "expressions": 0
+    },
+    {
+      "path": "docs/PACKED_CORE_SOUNDNESS.md",
+      "sha256": "fff86f425daf824761bb9fbf70e911656240094311f44db7b062c3b9330979f1",
+      "expressions": 0
+    },
+    {
+      "path": "docs/PACKED_ZMOD_BRIDGE.md",
+      "sha256": "8e93d6de18b00a759b0546b7e3ccee519e746b1592dc99eee6f3cd5a37ccb8fe",
+      "expressions": 37
+    },
+    {
+      "path": "docs/PATRICK_OMA_LEAN_REPLAY_AND_ADAPTER.md",
+      "sha256": "2a207d067f0f9706e5ecd60bb47ff1f9f1504ca1d4bd04f75c752311efe63389",
+      "expressions": 0
+    },
+    {
+      "path": "docs/PHAM_CHAIN_AND_PROJECTIVE_SCHEME.md",
+      "sha256": "8b391ecfcab40e60034ccddf3446b9ace63f74cf4ae7490227bbce0eab90295d",
+      "expressions": 2
+    },
+    {
+      "path": "docs/PHAM_PERMUTATION_NATURALITY.md",
+      "sha256": "b3ddd982a2ee9e1e3e8666b9ba7c8909a884dee39dc5e636ed71ab97e9f2abf6",
+      "expressions": 56
+    },
+    {
+      "path": "docs/POLYGAMMA_TAIL_AUDIT.md",
+      "sha256": "d0d11af758190b45a5db9449f0bec487369ef7f5bc74738e740b5c85d7dd9fb3",
+      "expressions": 0
+    },
+    {
+      "path": "docs/PRECONE_DISCRIMINANT_CROSSCHECK.md",
+      "sha256": "62ccb8aa44e7bb7387ba0bc6f8fb7cd1d5c1907319feeb115d4daff3a6a9c7de",
+      "expressions": 9
+    },
+    {
+      "path": "docs/PRINCIPAL_IDEAL_AND_KERNEL_REPLAY.md",
+      "sha256": "fb4f612e449a3aa7ca785db4b2eb4e7f3eaf366d51afbd0a3c55cdfc39d0b006",
+      "expressions": 0
+    },
+    {
+      "path": "docs/PROJECTIVE_BUNDLE_GLUE_PLAN.md",
+      "sha256": "36a098fa80d9ebeecf6180f0f884d1517d9c70ca53065bb126b00efbf8033608",
+      "expressions": 2
+    },
+    {
+      "path": "docs/PROJECTIVE_CONE_RESOLUTION.md",
+      "sha256": "ba573fec6b906aa1946ecde4d9bbc4fda3d5d947368f2b197c4cd6576d0c405a",
+      "expressions": 6
+    },
+    {
+      "path": "docs/RATIONAL_DESCENT.md",
+      "sha256": "4a8b7f2ddb72438c83b6e8ceafdd12c62f98c6106285c36f062267c5e6951cd5",
+      "expressions": 6
+    },
+    {
+      "path": "docs/RELATIVE_SINGULAR_FIRST_COMPILE.md",
+      "sha256": "32bd9817f51afe3d4a875571baafc9a7ba9d2ab844ecb6c6bcc384cb85327f04",
+      "expressions": 0
+    },
+    {
+      "path": "docs/RESEARCH_STATUS.md",
+      "sha256": "50e2c4d4f6b3ae8764c6790949834abea16e8631d0248783290a50326a1b3ea3",
+      "expressions": 2
+    },
+    {
+      "path": "docs/RESEARCH_WORKER_15M.md",
+      "sha256": "22e8e0ba05439d1f0321e24aa18d39fd4fb76854437a453e9e23bd8aa4a78970",
+      "expressions": 3
+    },
+    {
+      "path": "docs/ROW_TRACE_AND_DETERMINANT_ANNIHILATOR.md",
+      "sha256": "af67a2409967f6126b13b89bff92ee5aad0eef72933074c9a52ee171c6243648",
+      "expressions": 0
+    },
+    {
+      "path": "docs/SIGMOID_FOLD_RESIDUAL_AND_GEOMETRY_GAP.md",
+      "sha256": "418df41fa976fbdbf429a533000c3d34fcb6d960e33ca9ea223ac57f6aeb8380",
+      "expressions": 7
+    },
+    {
+      "path": "docs/SIGNED_PLANE_PHAM_BINDING.md",
+      "sha256": "bd31dd7fce7630f44645b712b0610dbaa3fd6d289324e3614a313bcb84b58a64",
+      "expressions": 2
+    },
+    {
+      "path": "docs/SIMPLEX_ORIENTATION_GENERATOR_INDUCTION.md",
+      "sha256": "f933fb348ef05e0a6d163f5cf094733305b3399f4c8f901664330877bb353468",
+      "expressions": 109
+    },
+    {
+      "path": "docs/SINGLE_CONE_COMPLETION.md",
+      "sha256": "10abe3b80ac4db2978565da7ca0a06c7ec07adb2755ce309ec07510d39836d2d",
+      "expressions": 5
+    },
+    {
+      "path": "docs/SINGULAR_ALEXANDER_WHITNEY_CAP.md",
+      "sha256": "5794c56a6d957a8826d10aaebead34c3dfcdc9db0cb6d1ba3549e0bdd2e0947a",
+      "expressions": 50
+    },
+    {
+      "path": "docs/SMALL_CHAIN_SUBDIVISION_EXCISION.md",
+      "sha256": "789ebf5ff354f156605d5b058a5d21c998f80ea63312ebddf6d41c0000dba6f7",
+      "expressions": 96
+    },
+    {
+      "path": "docs/SMALL_RELATIVE_DEFORMATION_RETRACTION.md",
+      "sha256": "b442b53c574ba8cbdae480d626176e0c9e49053bea088f5251e40cb61e570ed1",
+      "expressions": 49
+    },
+    {
+      "path": "docs/SUPPORTED_CUP_CAP_INTERSECTION.md",
+      "sha256": "12bdc02ec2809e80840e40c48a39f553858e936f8fa615224909b65680f02b62",
+      "expressions": 74
+    },
+    {
+      "path": "docs/SUPPORTED_DUAL_CELL_COMPARISON.md",
+      "sha256": "9821ed02ff25bf33a906dc9fc309a0761fa206deaf8bb711db154432ba18de8c",
+      "expressions": 93
+    },
+    {
+      "path": "docs/TAME_BLOCK_SPANNING.md",
+      "sha256": "b76645c6d0b633a5e2b3bbd7e246869e2b31ac00bd3757cbbfa2fb108d79bef8",
+      "expressions": 3
+    },
+    {
+      "path": "docs/TAME_CANONICAL_CRT_BRIDGE.md",
+      "sha256": "e484d6eb0760031680a7983d72b0ecf21e11165c2f5af7ed3db71cf6f9c913f3",
+      "expressions": 19
+    },
+    {
+      "path": "docs/TAME_FACTORIZED_SOURCE_BINDING.md",
+      "sha256": "764d9ae0010503922be75f863f94fe97ea90202948419fb15e42b1605bb07b89",
+      "expressions": 29
+    },
+    {
+      "path": "docs/TAME_GROUND_DIRECT_SUM.md",
+      "sha256": "9c3349e52ebccf18d872f3038d520d2b881f2777f64b298aec04f645cba6412d",
+      "expressions": 31
+    },
+    {
+      "path": "docs/TAME_MODULAR_LIFT_ENDPOINT.md",
+      "sha256": "b50c767109269e2aaa5d698b828cae3297094c921a63e019b0841d35a79fa16a",
+      "expressions": 53
+    },
+    {
+      "path": "docs/TAME_WEIGHTED_PROJECTION.md",
+      "sha256": "db809f84c4577019aa9d5d47bdcf6f3a43c22852d638d3a84550a3d22609da05",
+      "expressions": 2
+    },
+    {
+      "path": "docs/TARGET_POLYNOMIALS.md",
+      "sha256": "6a92afa2413835ee62b9eb50bd1c44b0511c13ad54b588ee2010435028369936",
+      "expressions": 2
+    },
+    {
+      "path": "docs/THOM_INTERVAL_SUSPENSION_AND_FINITE_COVER.md",
+      "sha256": "b93e48c2e6b73d79ee90b6117432942a72c4e36768721e8bb24600cf731edad6",
+      "expressions": 1
+    },
+    {
+      "path": "docs/TOTIENT_SEASHELL_COLLABORATOR_REPLAY.md",
+      "sha256": "b3cb9ba643b89def73d6dcaecef8b2cf16ae505367498b06740bc23e0581d6d9",
+      "expressions": 0
+    },
+    {
+      "path": "docs/TRANSLATE_BASIS.md",
+      "sha256": "69e88f4c9ab65493c5a9989d451a5c3e69fe5c22609160e611fafe9f513cc788",
+      "expressions": 5
+    },
+    {
+      "path": "docs/proof-obligations.md",
+      "sha256": "529bf09ff3a511d8f1ba0f25c9e0efd1cdb6e6815c71957893b54a396e71ff0a",
+      "expressions": 1
+    },
+    {
+      "path": "docs/replication-v2.md",
+      "sha256": "5a97321a6786241b328a70a5668ae08a14db8a86107389a3f5459f0bcec00241",
+      "expressions": 0
+    }
+  ],
+  "expression_count": 2678
+}
