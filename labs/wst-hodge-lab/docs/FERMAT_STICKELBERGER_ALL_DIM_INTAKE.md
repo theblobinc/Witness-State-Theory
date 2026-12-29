@@ -6,6 +6,10 @@ gradient/hypergraph and Kalmár-remainder proposal. No proof of the
 general Hodge conjecture is claimed.
 
 Manifest: `witnesses/fermat-stickelberger-alldim-dec29-manifest.json`.
+Lab extension after that intake snapshot (composite obstruction and
+distribution identity formalized in the same staged Lean file, new
+staged sha256 `eede2372897474003...`):
+`witnesses/fermat-composite-obstruction-dec29-manifest.json`.
 
 ## What is proved
 
@@ -211,12 +215,23 @@ pair method must fail at composite degrees. In signed coordinates, the
 matrix has `phi(m)/2` unit rows and `floor((m-1)/2)` profile columns.
 For every composite `m >= 6`, there are fewer rows than columns, so a
 nonzero rational odd kernel is forced by dimension alone. Clearing
-denominators gives a non-pair Hodge character after the usual parity
-adjustment. This limits the *pair certificate method*; it is not a
-counterexample to Hodge. The Python audit now records both counts and
-`row_count_forces_nonzero_odd_kernel` for every degree. A Lean proof of
-this exclusion theorem is a clean next formalization, but has not yet
-been added to the staged file.
+denominators gives a non-pair Hodge character. This limits the *pair
+certificate method*; it is not a counterexample to Hodge. The Python
+audit records both counts and `row_count_forces_nonzero_odd_kernel`
+for every degree.
+
+**This exclusion theorem is now formalized in Lean** in the staged
+file (extension section after `no_cert_m6`):
+`exists_nonpair_hodge_of_composite` and `no_cert_of_composite`, for
+every composite `m >= 6`. The proof avoids counting `phi(m)/2`
+directly: representative units `1 <= t <= (m-1)/2` form a *strict*
+subset of the profile columns because `minFac m` lies in that range
+and is not a unit; rank-nullity then gives a nonzero rational kernel
+vector, denominators are cleared, the signed profile is doubled to
+force even word length (no parity append needed), and the resulting
+count asymmetry contradicts `pairJoin_count_symm`. Whole file
+recompiles on Lean 4.35.0 in 58.79s: 21/21 axiom reports standard,
+no warnings.
 
 The follow-up innovation/backward-generator proposal is assessed in
 `docs/INNOVATION_GATE_BACKWARD_GENERATOR_ASSESSMENT.md`. Its rigorous
@@ -228,6 +243,50 @@ correspondence, but the exact profile identity and geometric
 realization remain the certificate. Priority should go to turning
 conductor-stratified kernel directions into actual correspondences,
 rather than generating further prime pair certificates.
+
+## Distribution generators and the three gate levels
+
+ChatGPT's third review supplied an explicit symmetry-breaking
+construction, independently verified here and now formalized. For
+`m = pq`, every unit `t`, and `1 <= a < q`, the distribution identity
+`sum_{j=0}^{p-1} g_m(t, a+jq) = g_m(t, pa)` holds exactly (5,064 probe
+checks, exhaustive small-case test in the suite, and Lean theorem
+`distribution_identity`). For odd `p` the word
+`W_{p,q,a} = [a, a+q, ..., a+(p-1)q, m-pa]` is therefore a Hodge
+character (Lean: `distributionWord_isHodgeChar`). This replaces
+enumeration search at the key degrees:
+
+- Degree 25: `W` for `a=1,2` gives `[1,6,11,16,20,21]` and
+  `[2,7,12,15,17,22]`; they span the 2-dimensional odd kernel with
+  lattice index 1 (saturated). Aoki (1987) already gives the geometry
+  at prime-square degrees, so 25 is a positive control for recovering
+  standard cycles, not a new case.
+- Degree 35: five distribution generators span the 5-dimensional
+  kernel, but their integral lattice has **index 2**. The missing
+  saturation class is `gamma = [1,2,16,17,21,22,30,31]`, whose profile
+  is exactly half the sum of the five basis profiles. Replacing one
+  basis profile by `gamma` gives index 1.
+- Pattern to 43: distribution words span the odd kernel exactly at
+  odd composites; index 1 at `9, 25, 27`, index 2 at
+  `15, 21, 33, 35, 39`. Even composites get only partial rank.
+
+Consequently the innovation gate now has three distinct levels, and
+the audit reports them separately: Gate 1, rational innovation
+(profile in the Q-span); Gate 2, integral innovation (integral
+coefficients / lattice index in saturation, computed by gcd of maximal
+minors in `lattice_index_in_saturation`); Gate 3, geometric
+realization (still open, separate certificate). Degree 35's gamma is
+the regression test where Gate 1 is zero and Gate 2 is not.
+
+Warning adopted from the same review: uniform divisor-degree lifts,
+Galois multiplication, permutations, and joins of paired words all
+preserve complementary-pair symmetry, so searching harder over those
+operations cannot produce a nonzero odd profile. The distribution
+words (and, geometrically, Aoki's standard cycles) are the genuinely
+symmetry-breaking constructors to pursue. Scaling a signed profile is
+multiplicity scaling of a character, not scalar multiplication of a
+fixed cohomology class; transfer to the original dimension still
+needs its own geometric theorem.
 
 ## Reproduce
 

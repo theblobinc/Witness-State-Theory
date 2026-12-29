@@ -20,6 +20,13 @@ Certificates are given for `m = 4` and every prime `m ≤ 43`.  They exist exact
 the Stickelberger matrix `(2 ((t b) mod m) - m)` has trivial rational kernel; for prime `m` this is
 equivalent to `B_{1,χ} ≠ 0` for all odd characters `χ` (classical, not formalized here).
 `m = 6` shows the boundary: `[1, 3, 4, 4]` is a Hodge character that is *not* a join of pairs.
+Lab extension (2026-12-29): this boundary is now proved for **every composite `m ≥ 6`**
+(`exists_nonpair_hodge_of_composite`, `no_cert_of_composite`) by the row-count dimension
+argument: the signed Stickelberger system has fewer representative-unit rows than profile
+columns, so a nonzero rational kernel direction always exists.  The distribution identity
+(`distribution_identity`, `distributionWord_isHodgeChar`) additionally certifies explicit
+Hodge words `W_{p,q,a}` for odd `p` with `m = p q`.  Neither result is a counterexample to
+the Hodge conjecture: extra directions may still be algebraic for other reasons.
 
 Scope: this file is purely combinatorial.  The geometric step "join of vanishing pairs ⇒ algebraic
 cycle" (Shioda–Katsura) is a cited classical theorem, not formalized here.
@@ -420,6 +427,624 @@ theorem no_cert_m6 (ts : List ℕ) (D : ℤ) (lam : List (List ℤ)) :
   have h' : checkCert 6 ts D lam = true := by simpa using h
   exact m6_witness_not_pairJoin (pairJoin_of_cert (by norm_num) h' m6_witness_isHodgeChar)
 
+/-! ## Composite obstruction (lab extension, 2026-12-29) -/
+
+lemma gform_comp_b {m t b : ℕ} (ht : Nat.gcd t m = 1) (hb0 : 0 < b) (hbm : b < m) :
+    gform m t (m - b) = - gform m t b := by
+  have hw := pair_weight ht hb0 hbm
+  have hwz : (((t * b) % m : ℕ) : ℤ) + (((t * (m - b)) % m : ℕ) : ℤ) = (m : ℤ) := by exact_mod_cast hw
+  simp only [gform]
+  linarith
+
+lemma residue_sum_neg {m t b : ℕ} (ht0 : 0 < t) (htm : t < m) (ht : Nat.gcd t m = 1)
+    (hb0 : 0 < b) (hbm : b < m) :
+    ((m - t) * b) % m + (t * b) % m = m := by
+  have hm : 0 < m := by omega
+  have hsum : (m - t) * b + t * b = m * b := by
+    rw [Nat.sub_mul, Nat.sub_add_cancel]
+    exact Nat.mul_le_mul_right b htm.le
+  have h1 : (((m - t) * b) % m + (t * b) % m) % m = 0 := by
+    rw [← Nat.add_mod, hsum, Nat.mul_comm m b, Nat.mul_mod_left]
+  have h2 : (t * b) % m ≠ 0 := by
+    intro h0
+    have hdvd : m ∣ t * b := Nat.dvd_of_mod_eq_zero h0
+    have hcop : Nat.Coprime m t := by rw [Nat.coprime_comm]; exact ht
+    have : m ∣ b := hcop.dvd_of_dvd_mul_left hdvd
+    exact absurd (Nat.le_of_dvd hb0 this) (by omega)
+  have hlt1 := Nat.mod_lt ((m - t) * b) hm
+  have hlt2 := Nat.mod_lt (t * b) hm
+  obtain ⟨j, hj⟩ := Nat.dvd_of_mod_eq_zero h1
+  rcases j with _ | _ | j
+  · omega
+  · omega
+  · nlinarith
+
+lemma gform_neg_t {m t b : ℕ} (ht0 : 0 < t) (htm : t < m) (ht : Nat.gcd t m = 1)
+    (hb0 : 0 < b) (hbm : b < m) :
+    gform m (m - t) b = - gform m t b := by
+  have hw := residue_sum_neg ht0 htm ht hb0 hbm
+  have hwz : ((((m - t) * b) % m : ℕ) : ℤ) + (((t * b) % m : ℕ) : ℤ) = (m : ℤ) := by exact_mod_cast hw
+  simp only [gform]
+  linarith
+
+lemma gcd_sub_of_gcd {m t : ℕ} (htm : t ≤ m) (ht : Nat.gcd t m = 1) :
+    Nat.gcd (m - t) m = 1 := by
+  have hdiv : Nat.gcd (m - t) m ∣ Nat.gcd t m := by
+    refine Nat.dvd_gcd ?_ (Nat.gcd_dvd_right _ _)
+    have h1 := Nat.gcd_dvd_left (m - t) m
+    have h2 := Nat.gcd_dvd_right (m - t) m
+    have h3 : Nat.gcd (m - t) m ∣ m - (m - t) := Nat.dvd_sub h2 h1
+    rwa [Nat.sub_sub_self htm] at h3
+  rw [ht] at hdiv
+  exact Nat.dvd_one.mp hdiv
+
+lemma toNat_sub_toNat_neg (z : ℤ) : (z.toNat : ℤ) - ((-z).toNat : ℤ) = z := by
+  by_cases h : 0 ≤ z
+  · rw [Int.toNat_of_nonneg h, Int.toNat_eq_zero.mpr (by omega)]; simp
+  · rw [Int.toNat_eq_zero.mpr (by omega), Int.toNat_of_nonneg (by omega : (0:ℤ) ≤ -z)]; simp
+
+/-- Word built from a signed profile `z` on residues `1, …, k`. -/
+def profWord (m : ℕ) (z : ℕ → ℤ) : ℕ → List ℕ
+  | 0 => []
+  | k + 1 => profWord m z k ++ List.replicate (z (k + 1)).toNat (k + 1) ++
+      List.replicate (-z (k + 1)).toNat (m - (k + 1))
+
+lemma profWord_succ (m : ℕ) (z : ℕ → ℤ) (k : ℕ) :
+    profWord m z (k + 1) = profWord m z k ++ List.replicate (z (k + 1)).toNat (k + 1) ++
+      List.replicate (-z (k + 1)).toNat (m - (k + 1)) := rfl
+
+lemma profWord_mem_range {m : ℕ} (z : ℕ → ℤ) :
+    ∀ (k : ℕ), ∀ x ∈ profWord m z k, x ≤ k ∨ m - k ≤ x
+  | 0, x, hx => by simp [profWord] at hx
+  | k + 1, x, hx => by
+    have ih := profWord_mem_range (m := m) z k
+    rw [profWord_succ] at hx
+    simp only [List.mem_append] at hx
+    rcases hx with (hx | hx) | hx
+    · rcases ih x hx with h | h
+      · exact Or.inl (by omega)
+      · exact Or.inr (by omega)
+    · rw [(List.mem_replicate.mp hx).2]; exact Or.inl le_rfl
+    · rw [(List.mem_replicate.mp hx).2]; exact Or.inr (by omega)
+
+lemma profWord_mem {m : ℕ} (hm : 3 ≤ m) (z : ℕ → ℤ) :
+    ∀ {k : ℕ}, k ≤ (m - 1) / 2 → ∀ x ∈ profWord m z k, 0 < x ∧ x < m
+  | 0, _, x, hx => by simp [profWord] at hx
+  | k + 1, hk, x, hx => by
+    have ih := profWord_mem hm z (k := k) (by omega)
+    have hk1 : k + 1 < m := by omega
+    rw [profWord_succ] at hx
+    simp only [List.mem_append] at hx
+    rcases hx with (hx | hx) | hx
+    · exact ih x hx
+    · rw [(List.mem_replicate.mp hx).2]; exact ⟨by omega, hk1⟩
+    · rw [(List.mem_replicate.mp hx).2]; constructor <;> omega
+
+lemma profWord_sum_gform {m : ℕ} (hm : 3 ≤ m) (z : ℕ → ℤ) {t : ℕ}
+    (ht : Nat.gcd t m = 1) :
+    ∀ {k : ℕ}, k ≤ (m - 1) / 2 →
+      ((profWord m z k).map (gform m t)).sum =
+        ∑ a ∈ Finset.range k, z (a + 1) * gform m t (a + 1)
+  | 0, _ => by simp [profWord]
+  | k + 1, hk => by
+    have ih := profWord_sum_gform hm z ht (k := k) (by omega)
+    have hk1 : k + 1 < m := by omega
+    have hcomp := gform_comp_b ht (show 0 < k + 1 by omega) hk1
+    rw [Finset.sum_range_succ]
+    simp only [profWord, List.map_append, List.sum_append, List.map_replicate,
+      List.sum_replicate, ih]
+    rw [hcomp]
+    have key : (z (k + 1)).toNat • gform m t (k + 1) +
+        (-z (k + 1)).toNat • (- gform m t (k + 1)) =
+        z (k + 1) * gform m t (k + 1) := by
+      rw [nsmul_eq_mul, nsmul_eq_mul]
+      have h := toNat_sub_toNat_neg (z (k + 1))
+      have key2 : ((z (k + 1)).toNat - ((-z (k + 1)).toNat : ℤ)) * gform m t (k + 1) =
+          z (k + 1) * gform m t (k + 1) := by
+        rw [h]
+      rw [← key2]; ring
+    rw [add_assoc, key]
+
+lemma profWord_count {m : ℕ} (hm : 3 ≤ m) (z : ℕ → ℤ) :
+    ∀ {k : ℕ}, k ≤ (m - 1) / 2 → ∀ {a : ℕ}, 1 ≤ a → a ≤ k →
+      (profWord m z k).count a = (z a).toNat ∧
+        (profWord m z k).count (m - a) = (-z a).toNat
+  | 0, _, _a, ha1, hak => absurd (by omega : ¬ (1 ≤ _a ∧ _a ≤ 0)) (by omega)
+  | k + 1, hk, a, ha1, hak => by
+    have h2k : 2 * (k + 1) < m := by omega
+    by_cases hak' : a ≤ k
+    · have ih := profWord_count hm z (k := k) (by omega) ha1 hak'
+      have e1 : k + 1 ≠ a := by omega
+      have e2 : m - (k + 1) ≠ a := by omega
+      have e3 : k + 1 ≠ m - a := by omega
+      have e4 : m - (k + 1) ≠ m - a := by omega
+      rw [profWord_succ]
+      simp only [List.count_append, List.count_replicate, beq_iff_eq, e1, e2, e3, e4,
+        ite_false, ih.1, ih.2, add_zero]
+      exact ⟨trivial, trivial⟩
+    · have haa : a = k + 1 := by omega
+      subst haa
+      have hold1 : (profWord m z k).count (k + 1) = 0 := by
+        rw [List.count_eq_zero]
+        intro hy
+        rcases profWord_mem_range (m := m) z k (k + 1) hy with h1 | h1 <;> omega
+      have hold2 : (profWord m z k).count (m - (k + 1)) = 0 := by
+        rw [List.count_eq_zero]
+        intro hy
+        rcases profWord_mem_range (m := m) z k (m - (k + 1)) hy with h1 | h1 <;> omega
+      have ene : k + 1 ≠ m - (k + 1) := by omega
+      have ene2 : m - (k + 1) ≠ k + 1 := Ne.symm ene
+      rw [profWord_succ]
+      simp only [List.count_append, List.count_replicate, beq_iff_eq, ene, ene2, ite_false,
+        ite_true, hold1, hold2, zero_add, add_zero]
+      exact ⟨trivial, trivial⟩
+
+
+lemma isHodge_of_gform_sum {m : ℕ} {γ : List ℕ}
+    (hmem : ∀ a ∈ γ, 0 < a ∧ a < m) (hlen : γ.length % 2 = 0)
+    (hsum : ∀ t : ℕ, 0 < t → t < m → Nat.gcd t m = 1 → (γ.map (gform m t)).sum = 0) :
+    IsHodgeChar m γ := by
+  refine ⟨hmem, hlen, fun t h0 ht hg => ?_⟩
+  have h1 := sum_gform m t γ
+  rw [hsum t h0 ht hg] at h1
+  have h2 : (2 * (weightSum m t γ : ℤ)) = (γ.length : ℤ) * (m : ℤ) := by linarith
+  have h3 : ((2 * weightSum m t γ : ℕ) : ℤ) = ((γ.length * m : ℕ) : ℤ) := by
+    push_cast
+    linarith
+  exact_mod_cast h3
+
+lemma kernel_sum_all_units {m : ℕ} (hm : 3 ≤ m) (z : ℕ → ℤ)
+    (hz : ∀ t : ℕ, 1 ≤ t → t ≤ (m - 1) / 2 → Nat.gcd t m = 1 →
+      ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) = 0)
+    {t : ℕ} (ht0 : 0 < t) (htm : t < m) (hg : Nat.gcd t m = 1) :
+    ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) = 0 := by
+  by_cases hle : t ≤ (m - 1) / 2
+  · exact hz t ht0 hle hg
+  · have h2t : m < 2 * t := by
+      rcases lt_trichotomy (2 * t) m with h | h | h
+      · omega
+      · exfalso
+        have hdvd : t ∣ Nat.gcd t m := Nat.dvd_gcd (dvd_refl t) ⟨2, by omega⟩
+        rw [hg] at hdvd
+        have : t = 1 := Nat.dvd_one.mp hdvd
+        omega
+      · exact h
+    have hg2 : Nat.gcd (m - t) m = 1 := gcd_sub_of_gcd htm.le hg
+    have hle2 : m - t ≤ (m - 1) / 2 := by omega
+    have hneg : ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) =
+        - ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m (m - t) (a + 1) := by
+      rw [← Finset.sum_neg_distrib]
+      refine Finset.sum_congr rfl fun a ha => ?_
+      have ha' : a < (m - 1) / 2 := Finset.mem_range.mp ha
+      have hb : a + 1 < m := by omega
+      have hgg := gform_neg_t ht0 htm hg (show 0 < a + 1 by omega) hb
+      rw [hgg]; ring
+    rw [hneg, hz (m - t) (by omega) hle2 hg2, neg_zero]
+
+lemma toNat_add_toNat_neg (z : ℤ) : z.toNat + (-z).toNat = z.natAbs :=
+  Int.toNat_add_toNat_neg_eq_natAbs z
+
+lemma profWord_length (m : ℕ) (z : ℕ → ℤ) :
+    ∀ k : ℕ, (profWord m z k).length = ∑ a ∈ Finset.range k, (z (a + 1)).natAbs
+  | 0 => by simp [profWord]
+  | k + 1 => by
+    rw [profWord_succ, List.length_append, List.length_append, List.length_replicate,
+      List.length_replicate, profWord_length m z k, Finset.sum_range_succ,
+      add_assoc, toNat_add_toNat_neg]
+
+theorem exists_nonpair_hodge_of_kernel {m : ℕ} (hm : 3 ≤ m) (z : ℕ → ℤ)
+    (hz : ∀ t : ℕ, 1 ≤ t → t ≤ (m - 1) / 2 → Nat.gcd t m = 1 →
+      ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) = 0)
+    {a : ℕ} (ha1 : 1 ≤ a) (hak : a ≤ (m - 1) / 2) (hza : z a ≠ 0) :
+    ∃ γ : List ℕ, IsHodgeChar m γ ∧ γ.count a ≠ γ.count (m - a) := by
+  set k := (m - 1) / 2 with hkdef
+  set w : ℕ → ℤ := fun b => 2 * z b with hwdef
+  set γ0 := profWord m w k with hγ0def
+  have hzw : ∀ t : ℕ, 1 ≤ t → t ≤ (m - 1) / 2 → Nat.gcd t m = 1 →
+      ∑ a ∈ Finset.range ((m - 1) / 2), w (a + 1) * gform m t (a + 1) = 0 := by
+    intro t h1 h2 h3
+    have h := hz t h1 h2 h3
+    have : ∑ a ∈ Finset.range ((m - 1) / 2), w (a + 1) * gform m t (a + 1) =
+        2 * ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) := by
+      rw [Finset.mul_sum]
+      refine Finset.sum_congr rfl fun a _ => by simp [hwdef]; ring
+    rw [this, h, mul_zero]
+  have hsum0 : ∀ t : ℕ, 0 < t → t < m → Nat.gcd t m = 1 →
+      (γ0.map (gform m t)).sum = 0 := by
+    intro t h0 ht hg
+    rw [hγ0def, profWord_sum_gform hm w hg (le_refl k)]
+    exact kernel_sum_all_units hm w hzw h0 ht hg
+  have hlen : γ0.length % 2 = 0 := by
+    have h1 : γ0.length = 2 * ∑ a ∈ Finset.range k, (z (a + 1)).natAbs := by
+      rw [hγ0def, profWord_length, Finset.mul_sum]
+      refine Finset.sum_congr rfl fun a _ => ?_
+      simp [hwdef, Int.natAbs_mul]
+    rw [h1, Nat.mul_mod_right]
+  have hc := profWord_count hm w (k := k) (le_refl k) ha1 hak
+  have hcnt0 : γ0.count a ≠ γ0.count (m - a) := by
+    rw [hγ0def, hc.1, hc.2]
+    intro heq
+    have heqz : ((w a).toNat : ℤ) = ((-w a).toNat : ℤ) := by exact_mod_cast heq
+    have hdiff := toNat_sub_toNat_neg (w a)
+    have hw0 : w a = 0 := by linarith
+    simp [hwdef] at hw0
+    exact hza hw0
+  exact ⟨γ0, isHodge_of_gform_sum (profWord_mem hm w (le_refl k)) hlen hsum0, hcnt0⟩
+
+theorem not_pairJoin_of_count_ne {m : ℕ} {γ : List ℕ} {a : ℕ} (ha0 : 0 < a) (ham : a < m)
+    (hcnt : γ.count a ≠ γ.count (m - a)) :
+    ¬ ∃ ps : List ℕ, (∀ x ∈ ps, 0 < x ∧ 2 * x ≤ m) ∧ γ.Perm (pairJoin m ps) := by
+  rintro ⟨ps, hps, hp⟩
+  have hps' : ∀ x ∈ ps, 0 < x ∧ x < m := fun x hx => by have := hps x hx; omega
+  have h := pairJoin_count_symm hps' ha0 ham
+  rw [← hp.count_eq, ← hp.count_eq] at h
+  exact hcnt h
+
+/-- Representative units `1 ≤ t ≤ (m-1)/2` (one from each pair `{t, m-t}`). -/
+def halfUnits (m : ℕ) : Finset ℕ :=
+  (Finset.Icc 1 ((m - 1) / 2)).filter (fun t => Nat.gcd t m = 1)
+
+lemma halfUnits_card_lt {m : ℕ} (hm : 6 ≤ m) (hcomp : ¬ Nat.Prime m) :
+    (halfUnits m).card < (m - 1) / 2 := by
+  set p := Nat.minFac m with hpdef
+  have hm1 : m ≠ 1 := by omega
+  have hprime : Nat.Prime p := Nat.minFac_prime hm1
+  have hpdvd : p ∣ m := Nat.minFac_dvd m
+  have hp2 : 2 ≤ p := hprime.two_le
+  have hple : p ≤ (m - 1) / 2 := by
+    by_cases heven : 2 ∣ m
+    · have hle2 : p ≤ 2 := Nat.minFac_le_of_dvd (by norm_num) heven
+      omega
+    · obtain ⟨k, hk⟩ := hpdvd
+      have hk2 : 2 ≤ k := by
+        rcases Nat.lt_or_ge k 2 with h | h
+        · interval_cases k
+          · omega
+          · rw [hk] at hcomp; simp at hcomp; exact absurd hprime (by simpa using hcomp)
+        · exact h
+      have h2p : 2 * p ≤ m := by
+        have := Nat.mul_le_mul_left p hk2
+        rw [← hk] at this
+        omega
+      have hne : 2 * p ≠ m := by
+        intro h
+        exact heven ⟨p, by omega⟩
+      omega
+  have hpmem : p ∈ Finset.Icc 1 ((m - 1) / 2) := by
+    exact Finset.mem_Icc.mpr ⟨by omega, hple⟩
+  have hpnot : ¬ Nat.gcd p m = 1 := by
+    intro hg
+    have hd : p ∣ Nat.gcd p m := Nat.dvd_gcd (dvd_refl p) hpdvd
+    rw [hg] at hd
+    have := Nat.dvd_one.mp hd
+    omega
+  have hss : halfUnits m ⊂ Finset.Icc 1 ((m - 1) / 2) := by
+    rw [halfUnits, Finset.filter_ssubset]
+    exact ⟨p, hpmem, hpnot⟩
+  have hcard := Finset.card_lt_card hss
+  rw [Nat.card_Icc] at hcard
+  omega
+
+lemma exists_rat_kernel {m : ℕ} (hcard : (halfUnits m).card < (m - 1) / 2) :
+    ∃ x : Fin ((m - 1) / 2) → ℚ, x ≠ 0 ∧
+      ∀ t : ℕ, t ∈ halfUnits m →
+        ∑ i : Fin ((m - 1) / 2), (gform m t (i.1 + 1) : ℚ) * x i = 0 := by
+  set h := (m - 1) / 2 with hh
+  set A : Matrix (halfUnits m) (Fin h) ℚ :=
+    Matrix.of (fun t i => (gform m t.1 (i.1 + 1) : ℚ)) with hA
+  set f : (Fin h → ℚ) →ₗ[ℚ] (halfUnits m → ℚ) := A.mulVecLin with hf
+  have hker : LinearMap.ker f ≠ ⊥ := by
+    by_contra hbot
+    have hfin := LinearMap.finrank_range_add_finrank_ker f
+    rw [hbot] at hfin
+    have hrange : Module.finrank ℚ (LinearMap.range f) ≤
+        Module.finrank ℚ (halfUnits m → ℚ) := Submodule.finrank_le _
+    simp only [Module.finrank_fintype_fun_eq_card, Fintype.card_fin, Fintype.card_coe] at hfin hrange
+    have hbotfin : Module.finrank ℚ (⊥ : Submodule ℚ (Fin h → ℚ)) = 0 := finrank_bot ℚ (Fin h → ℚ)
+    omega
+  obtain ⟨x, hxker, hx0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot hker
+  have hfx : f x = 0 := LinearMap.mem_ker.mp hxker
+  refine ⟨x, hx0, fun t ht => ?_⟩
+  have := congrFun hfx ⟨t, ht⟩
+  simpa [hf, hA, Matrix.mulVecLin, Matrix.mulVec, dotProduct, Matrix.of_apply] using this
+
+lemma exists_int_kernel {m : ℕ}
+    {x : Fin ((m - 1) / 2) → ℚ} (hx0 : x ≠ 0)
+    (hxk : ∀ t : ℕ, 1 ≤ t → t ≤ (m - 1) / 2 → Nat.gcd t m = 1 →
+      ∑ i : Fin ((m - 1) / 2), (gform m t (i.1 + 1) : ℚ) * x i = 0) :
+    ∃ z : ℕ → ℤ, (∃ a : ℕ, 1 ≤ a ∧ a ≤ (m - 1) / 2 ∧ z a ≠ 0) ∧
+      ∀ t : ℕ, 1 ≤ t → t ≤ (m - 1) / 2 → Nat.gcd t m = 1 →
+        ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) = 0 := by
+  set N : ℕ := ∏ i : Fin ((m - 1) / 2), (x i).den with hN
+  have hNpos : 0 < N := by
+    rw [hN]
+    exact Finset.prod_pos fun i _ => Nat.pos_of_ne_zero (Rat.den_nz _)
+  set zF : Fin ((m - 1) / 2) → ℤ := fun i => (x i).num * (N / (x i).den : ℕ) with hzF
+  have hzcast : ∀ i : Fin ((m - 1) / 2), (zF i : ℚ) = (N : ℚ) * x i := by
+    intro i
+    obtain ⟨c, hc⟩ : (x i).den ∣ N := by
+      rw [hN]
+      exact Finset.dvd_prod_of_mem _ (Finset.mem_univ i)
+    have hdenpos : 0 < (x i).den := Nat.pos_of_ne_zero (Rat.den_nz _)
+    have hdiv : N / (x i).den = c := by
+      rw [hc, Nat.mul_div_cancel_left _ hdenpos]
+    have key : (N : ℚ) * x i = ((x i).num : ℚ) * (c : ℚ) := by
+      have h := congrArg (fun q : ℚ => (N : ℚ) * q) (Rat.num_div_den (x i))
+      rw [← h]
+      have hdenq : ((x i).den : ℚ) ≠ 0 := by exact_mod_cast hdenpos.ne'
+      have hc' : (N : ℚ) = (x i).den * c := by exact_mod_cast hc
+      rw [hc']
+      field_simp
+    rw [hzF]
+    simp only [hdiv]
+    push_cast
+    rw [key]
+  set z : ℕ → ℤ := fun b => if hb : b - 1 < (m - 1) / 2 then zF ⟨b - 1, hb⟩ else 0 with hz
+  set xN : ℕ → ℚ := fun b => if hb : b < (m - 1) / 2 then x ⟨b, hb⟩ else 0 with hxN
+  have hzsucc : ∀ (a : ℕ) (ha : a < (m - 1) / 2), z (a + 1) = zF ⟨a, ha⟩ := by
+    intro a ha
+    simp [hz, ha]
+  have hxNfin : ∀ i : Fin ((m - 1) / 2), xN i.1 = x i := by
+    intro i
+    simp [hxN, i.2]
+  have hne : ∃ a : ℕ, 1 ≤ a ∧ a ≤ (m - 1) / 2 ∧ z a ≠ 0 := by
+    by_contra hcon
+    push Not at hcon
+    apply hx0
+    funext i
+    have hi := hcon (i.1 + 1) (by omega) (by have := i.2; omega)
+    rw [hzsucc i.1 i.2] at hi
+    have hcast := hzcast ⟨i.1, i.2⟩
+    rw [hi] at hcast
+    simp only [Int.cast_zero] at hcast
+    have hNq : (N : ℚ) ≠ 0 := by exact_mod_cast hNpos.ne'
+    have hxi : x ⟨i.1, i.2⟩ = 0 := by
+      rcases mul_eq_zero.mp hcast.symm with h | h
+      · exact absurd h hNq
+      · exact h
+    have heta : (⟨i.1, i.2⟩ : Fin ((m - 1) / 2)) = i := Fin.eta i i.2
+    rw [heta] at hxi
+    exact hxi
+  refine ⟨z, hne, fun t ht1 hth hg => ?_⟩
+  have hq : ((∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) : ℤ) : ℚ) = 0 := by
+    calc ((∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) : ℤ) : ℚ)
+        = ∑ a ∈ Finset.range ((m - 1) / 2), ((z (a + 1) * gform m t (a + 1) : ℤ) : ℚ) :=
+          Int.cast_sum _ _
+      _ = (N : ℚ) * ∑ a ∈ Finset.range ((m - 1) / 2), (gform m t (a + 1) : ℚ) * xN a := by
+          rw [Finset.mul_sum]
+          refine Finset.sum_congr rfl fun a ha => ?_
+          have ha' : a < (m - 1) / 2 := Finset.mem_range.mp ha
+          rw [hzsucc a ha']
+          push_cast
+          rw [hzcast ⟨a, ha'⟩, ← hxNfin ⟨a, ha'⟩]
+          ring
+      _ = (N : ℚ) * ∑ i : Fin ((m - 1) / 2), (gform m t (i.1 + 1) : ℚ) * x i := by
+          congr 1
+          rw [← Fin.sum_univ_eq_sum_range (fun a => (gform m t (a + 1) : ℚ) * xN a)]
+          refine Finset.sum_congr rfl fun i _ => ?_
+          rw [hxNfin i]
+      _ = 0 := by rw [hxk t ht1 hth hg, mul_zero]
+  exact Int.cast_eq_zero.mp hq
+
+theorem exists_nonpair_hodge_of_composite {m : ℕ} (hm : 6 ≤ m) (hcomp : ¬ Nat.Prime m) :
+    ∃ γ : List ℕ, IsHodgeChar m γ ∧
+      ¬ ∃ ps : List ℕ, (∀ x ∈ ps, 0 < x ∧ 2 * x ≤ m) ∧ γ.Perm (pairJoin m ps) := by
+  obtain ⟨x, hx0, hxk⟩ := exists_rat_kernel (halfUnits_card_lt hm hcomp)
+  have hxk' : ∀ t : ℕ, 1 ≤ t → t ≤ (m - 1) / 2 → Nat.gcd t m = 1 →
+      ∑ i : Fin ((m - 1) / 2), (gform m t (i.1 + 1) : ℚ) * x i = 0 := by
+    intro t h1 h2 h3
+    refine hxk t ?_
+    simp [halfUnits, Finset.mem_Icc, h1, h2, h3]
+  obtain ⟨z, ⟨a, ha1, hak, hza⟩, hzk⟩ := exists_int_kernel hx0 hxk'
+  obtain ⟨γ, hγ, hcnt⟩ := exists_nonpair_hodge_of_kernel (by omega) z hzk ha1 hak hza
+  have ha0 : 0 < a := ha1
+  have ham : a < m := by omega
+  exact ⟨γ, hγ, not_pairJoin_of_count_ne ha0 ham hcnt⟩
+
+/-- **No complementary-pair certificate exists for any composite degree `m ≥ 6`.** -/
+theorem no_cert_of_composite {m : ℕ} (hm : 6 ≤ m) (hcomp : ¬ Nat.Prime m)
+    (ts : List ℕ) (D : ℤ) (lam : List (List ℤ)) :
+    checkCert m ts D lam = false := by
+  by_contra h
+  have h' : checkCert m ts D lam = true := by simpa using h
+  obtain ⟨γ, hγ, hnot⟩ := exists_nonpair_hodge_of_composite hm hcomp
+  exact hnot (pairJoin_of_cert (by omega) h' hγ)
+
+/-! ## Distribution identity (lab extension) -/
+
+lemma sum_mod_perm {p u α : ℕ} (hp : 0 < p) (hu : Nat.gcd u p = 1) :
+    2 * (∑ j ∈ Finset.range p, (α + j * u) % p) = p * (p - 1) := by
+  have : NeZero p := ⟨hp.ne'⟩
+  have hsum : ∑ j ∈ Finset.range p, (α + j * u) % p = ∑ y ∈ Finset.range p, y := by
+    refine Finset.sum_bij (fun j _ => (α + j * u) % p) ?_ ?_ ?_ ?_
+    · intro j _
+      exact Finset.mem_range.mpr (Nat.mod_lt _ hp)
+    · intro j hj j' hj' heq
+      have hjp : j < p := Finset.mem_range.mp hj
+      have hjp' : j' < p := Finset.mem_range.mp hj'
+      by_cases hp1 : p = 1
+      · omega
+      have hmodeq : α + j * u ≡ α + j' * u [MOD p] := heq
+      have hz : ((α + j * u : ℕ) : ZMod p) = ((α + j' * u : ℕ) : ZMod p) :=
+        (ZMod.natCast_eq_natCast_iff _ _ _).mpr hmodeq
+      push_cast at hz
+      have hju : (j : ZMod p) * u = (j' : ZMod p) * u := by
+        linear_combination hz
+      set U : (ZMod p)ˣ := ZMod.unitOfCoprime u hu with hUdef
+      have huU : (u : ZMod p) = U.val := (ZMod.coe_unitOfCoprime u hu).symm
+      rw [huU] at hju
+      have hjeq : (j : ZMod p) = (j' : ZMod p) := by
+        have h2 := congrArg (· * (U⁻¹).val) hju
+        simpa [mul_assoc, ← Units.val_mul, mul_inv_cancel] using h2
+      have hmod : j % p = j' % p := (ZMod.natCast_eq_natCast_iff _ _ _).mp hjeq
+      rw [Nat.mod_eq_of_lt hjp, Nat.mod_eq_of_lt hjp'] at hmod
+      exact hmod
+    · intro y hy
+      have hyp : y < p := Finset.mem_range.mp hy
+      by_cases hp1 : p = 1
+      · subst hp1; exact ⟨0, by norm_num, by rw [Nat.mod_one]; omega⟩
+      set U : (ZMod p)ˣ := ZMod.unitOfCoprime u hu with hUdef
+      set w : ZMod p := ((y : ZMod p) - α) * (U⁻¹).val with hwdef
+      refine ⟨w.val, Finset.mem_range.mpr (ZMod.val_lt w), ?_⟩
+      have hzw : ((α + w.val * u : ℕ) : ZMod p) = (y : ZMod p) := by
+        push_cast
+        have h1 : (w.val : ZMod p) = w := by simp
+        have h2 : (u : ZMod p) = U.val := (ZMod.coe_unitOfCoprime u hu).symm
+        rw [h1, h2, hwdef]
+        have h3 : (U⁻¹).val * U.val = 1 := by
+          rw [← Units.val_mul, inv_mul_cancel, Units.val_one]
+        calc (α : ZMod p) + ((y - α) * (U⁻¹).val) * U.val
+            = α + (y - α) * ((U⁻¹).val * U.val) := by ring
+          _ = α + (y - α) := by rw [h3, mul_one]
+          _ = y := by ring
+      have hmod : (α + w.val * u) % p = y % p :=
+        (ZMod.natCast_eq_natCast_iff _ _ _).mp hzw
+      rwa [Nat.mod_eq_of_lt hyp] at hmod
+    · intro j _
+      rfl
+  rw [hsum, mul_comm]
+  exact Finset.sum_range_id_mul_two p
+
+
+lemma list_sum_range_map (f : ℕ → ℤ) : ∀ n : ℕ,
+    ((List.range n).map f).sum = ∑ j ∈ Finset.range n, f j
+  | 0 => by simp
+  | n + 1 => by
+    rw [List.range_succ, List.map_append, List.sum_append, list_sum_range_map f n,
+      Finset.sum_range_succ]
+    simp
+
+lemma residue_distribution_step {p q t a j : ℕ} (hp : 0 < p) (hq : 0 < q) :
+    (t * (a + j * q)) % (p * q) =
+      (t * a) % q + q * ((t * a / q + j * (t % p)) % p) := by
+  set α := t * a / q with hα
+  set ρ := (t * a) % q with hρ
+  set u := t % p with hu
+  set s := α + j * u with hs
+  have hta : t * a = α * q + ρ := by
+    have h := Nat.div_add_mod (t * a) q
+    rw [← hα, ← hρ, mul_comm q α] at h
+    exact h.symm
+  have ht : t = p * (t / p) + u := by
+    have h := Nat.div_add_mod t p
+    rw [← hu] at h
+    omega
+  have htq : t * q = (t / p) * (p * q) + u * q := by
+    have h := congrArg (· * q) ht
+    convert h using 1
+    ring
+  have htotal : t * (a + j * q) = (ρ + q * s) + (j * (t / p)) * (p * q) := by
+    calc t * (a + j * q) = t * a + j * (t * q) := by ring
+      _ = (α * q + ρ) + j * ((t / p) * (p * q) + u * q) := by rw [hta, htq]
+      _ = (ρ + q * s) + (j * (t / p)) * (p * q) := by rw [hs]; ring
+  have hsdecomp : q * s = (s / p) * (p * q) + q * (s % p) := by
+    have h := congrArg (q * ·) (Nat.div_add_mod s p).symm
+    convert h using 1
+    ring
+  have hbound : ρ + q * (s % p) < p * q := by
+    have hρlt : ρ < q := Nat.mod_lt _ hq
+    have hslt : s % p < p := Nat.mod_lt _ hp
+    have h1 : q * (s % p) ≤ q * (p - 1) := Nat.mul_le_mul_left q (by omega)
+    nlinarith [h1, hρlt, hp, hq]
+  rw [htotal, Nat.add_mul_mod_self_right]
+  have hmid : ρ + q * s = (ρ + q * (s % p)) + (s / p) * (p * q) := by
+    rw [hsdecomp]; ring
+  rw [hmid, Nat.add_mul_mod_self_right, Nat.mod_eq_of_lt hbound]
+
+lemma residue_distribution_pa {p q t a : ℕ} (hp : 0 < p) (hq : 0 < q) :
+    (t * (p * a)) % (p * q) = p * ((t * a) % q) := by
+  have hta : t * a = (t * a / q) * q + (t * a) % q := by
+    have h := Nat.div_add_mod (t * a) q
+    rw [mul_comm q (t * a / q)] at h
+    exact h.symm
+  have htotal : t * (p * a) = p * ((t * a) % q) + (t * a / q) * (p * q) := by
+    calc t * (p * a) = p * (t * a) := by ring
+      _ = p * ((t * a / q) * q + (t * a) % q) := congrArg (p * ·) hta
+      _ = p * ((t * a) % q) + (t * a / q) * (p * q) := by ring
+  have hbound : p * ((t * a) % q) < p * q := by
+    have hlt := Nat.mod_lt (t * a) hq
+    nlinarith [hlt, hp]
+  rw [htotal, Nat.add_mul_mod_self_right, Nat.mod_eq_of_lt hbound]
+
+lemma gcd_mod_prime_of_gcd_mul {p q t : ℕ} (h : Nat.gcd t (p * q) = 1) :
+    Nat.gcd (t % p) p = 1 := by
+  have hdvd : Nat.gcd (t % p) p ∣ Nat.gcd t (p * q) := by
+    refine Nat.dvd_gcd ?_ (dvd_trans (Nat.gcd_dvd_right _ _) (dvd_mul_right p q))
+    have h1 := Nat.gcd_dvd_left (t % p) p
+    have h2 := Nat.gcd_dvd_right (t % p) p
+    have hdecomp : t = p * (t / p) + t % p := (Nat.div_add_mod t p).symm
+    have hthis : Nat.gcd (t % p) p ∣ p * (t / p) + t % p :=
+      dvd_add (dvd_mul_of_dvd_left h2 _) h1
+    exact Eq.subst (motive := fun y => Nat.gcd (t % p) p ∣ y) hdecomp.symm hthis
+  rw [h] at hdvd
+  exact Nat.dvd_one.mp hdvd
+
+theorem distribution_identity {p q t a : ℕ} (hp : 0 < p) (hq : 0 < q)
+    (ht : Nat.gcd t (p * q) = 1) :
+    ∑ j ∈ Finset.range p, gform (p * q) t (a + j * q) = gform (p * q) t (p * a) := by
+  have hperm := sum_mod_perm (u := t % p) (α := t * a / q) hp
+    (gcd_mod_prime_of_gcd_mul ht)
+  have hres2 : 2 * (∑ j ∈ Finset.range p, (t * (a + j * q)) % (p * q)) =
+      2 * p * ((t * a) % q) + q * (p * (p - 1)) := by
+    have hstep : (∑ j ∈ Finset.range p, (t * (a + j * q)) % (p * q)) =
+        ∑ j ∈ Finset.range p, ((t * a) % q + q * ((t * a / q + j * (t % p)) % p)) :=
+      Finset.sum_congr rfl fun j _ => residue_distribution_step hp hq
+    rw [hstep, Finset.sum_add_distrib, Finset.sum_const, Finset.card_range,
+      ← Finset.mul_sum]
+    have key : 2 * (p • ((t * a) % q) + q *
+        (∑ j ∈ Finset.range p, (t * a / q + j * (t % p)) % p)) =
+        2 * p * ((t * a) % q) + q *
+          (2 * ∑ j ∈ Finset.range p, (t * a / q + j * (t % p)) % p) := by
+      ring
+    rw [key, hperm]
+  have hsumg : ∑ j ∈ Finset.range p, gform (p * q) t (a + j * q) =
+      2 * ((∑ j ∈ Finset.range p, (t * (a + j * q)) % (p * q) : ℕ) : ℤ) -
+        p * ((p * q : ℕ) : ℤ) := by
+    simp only [gform, Finset.sum_sub_distrib, ← Finset.mul_sum, Finset.sum_const,
+      Finset.card_range, nsmul_eq_mul]
+    rw [Nat.cast_sum]
+  rw [hsumg]
+  simp only [gform]
+  rw [residue_distribution_pa hp hq]
+  have hres2z := congrArg (fun n : ℕ => (n : ℤ)) hres2
+  push_cast at hres2z
+  have hp1 : ((p - 1 : ℕ) : ℤ) = (p : ℤ) - 1 := by
+    rw [Int.natCast_sub (by omega : 1 ≤ p)]; simp
+  rw [hp1] at hres2z
+  push_cast
+  linear_combination hres2z
+
+theorem distributionWord_isHodgeChar {p q a : ℕ} (hp : 0 < p) (hpodd : p % 2 = 1)
+    (hq : 0 < q) (ha0 : 0 < a) (ha : a < q) :
+    IsHodgeChar (p * q) (((List.range p).map (fun j => a + j * q)) ++ [p * q - p * a]) := by
+  have hpa : p * a < p * q := (Nat.mul_lt_mul_left hp).mpr ha
+  apply isHodge_of_gform_sum
+  · intro x hx
+    simp only [List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at hx
+    rcases hx with hx | rfl
+    · obtain ⟨j, hj, rfl⟩ := List.mem_map.mp hx
+      have hjp : j < p := List.mem_range.mp hj
+      have hle : a + j * q ≤ (q - 1) + (p - 1) * q := by
+        apply Nat.add_le_add
+        · omega
+        · exact Nat.mul_le_mul_right q (by omega)
+      have htop : (q - 1) + (p - 1) * q < p * q := by
+        obtain ⟨p', rfl⟩ := Nat.exists_eq_succ_of_ne_zero hp.ne'
+        simp only [Nat.succ_sub_one]
+        rw [Nat.succ_mul]
+        omega
+      exact ⟨by omega, lt_of_le_of_lt hle htop⟩
+    · exact ⟨Nat.sub_pos_of_lt hpa, Nat.sub_lt (by positivity) (by positivity)⟩
+  · rw [List.length_append, List.length_map, List.length_range]
+    simp
+    omega
+  · intro t h0 ht hg
+    rw [List.map_append, List.sum_append, List.map_map, list_sum_range_map]
+    simp only [Function.comp_apply]
+    rw [distribution_identity hp hq hg]
+    have hcomp := gform_comp_b hg (show 0 < p * a by positivity) hpa
+    simp [hcomp]
+
 /-! ## Certificates -/
 
 /-- Finite Stickelberger certificate for `m = 3`. -/
@@ -596,3 +1221,7 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.fermat_37_allDim
 #print axioms FermatStickelbergerAllDim.fermat_41_allDim
 #print axioms FermatStickelbergerAllDim.fermat_43_allDim
+#print axioms FermatStickelbergerAllDim.exists_nonpair_hodge_of_composite
+#print axioms FermatStickelbergerAllDim.no_cert_of_composite
+#print axioms FermatStickelbergerAllDim.distribution_identity
+#print axioms FermatStickelbergerAllDim.distributionWord_isHodgeChar

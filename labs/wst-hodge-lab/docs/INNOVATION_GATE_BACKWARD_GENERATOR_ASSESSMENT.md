@@ -129,33 +129,49 @@ ChatGPT's recommendation is the right ordering: spend the next effort
 turning kernel directions into geometric correspondences, not on more
 prime certificates. Concrete order:
 
-1. **Formalize the row-count obstruction.** This gives a clean,
-   permanent boundary for the pair method for every composite
-   `m >= 6`.
-2. **Work conductor-first.** Degrees 25 and 35 are the smallest cases
-   where surface profiles contribute nothing to the odd kernel. Their
-   remainders localize to conductors 5 and 5,7 respectively, so
-   divisor-degree Fermat data, finite power maps, diagonal-group orbit
-   sums, joins, and Segre/product correspondences should be searched
-   there before a generic neural generator is trained.
+1. **Formalize the row-count obstruction.** DONE (same day): Lean
+   `exists_nonpair_hodge_of_composite` / `no_cert_of_composite` in the
+   staged Fermat file, 21/21 standard-axiom reports.
+2. **Work conductor-first, with symmetry-breaking constructors.**
+   Degrees 25 and 35 localize to conductors 5 and 5,7. But uniform
+   divisor-degree lifts, Galois multiplication, permutations, and
+   joins of paired words all preserve complementary-pair symmetry and
+   therefore cannot produce a nonzero odd profile from paired inputs
+   (ChatGPT third review). The symmetry-breaking arithmetic
+   constructors now available are the distribution words
+   `W_{p,q,a}` (Lean `distribution_identity` /
+   `distributionWord_isHodgeChar`): they span the odd kernel exactly
+   at odd composites to 43, saturated at 9, 25, 27 and index 2 at
+   15, 21, 33, 35, 39. Geometrically the analogue is Aoki's standard
+   cycles, not a larger orbit/join search.
 3. **Generate backwards from the quotient, not from a picture.**
    Choose one nonzero innovation class in
    `ker(B) / span(generated profiles)`. Ask the generator for one
    explicit correspondence word whose signed profile hits that class.
    Certify the word exactly; if it fails, add the failed profile or
    support obstruction as a counterexample constraint and repeat.
-4. **Separate three certificates.** A complete new generator needs
-   (a) the profile identity, (b) an integral/termination argument, and
-   (c) geometric realization in the target dimension. A neural or
-   gradient proposal can help find (a); it cannot substitute for
-   (b) or (c).
+4. **Separate three gate levels (implemented for 1-2).** Gate 1,
+   rational innovation: profile in the Q-span. Gate 2, integral
+   innovation: profile in the generated Z-lattice (integral
+   coefficients; lattice index in saturation by maximal-minor gcd).
+   Gate 3, geometric realization: an actual cycle/correspondence with
+   its cycle-class interpretation in the target dimension. A neural or
+   gradient proposal can help find candidates for Gate 1; it cannot
+   substitute for Gate 2 or Gate 3. Degree 35 supplies the decisive
+   regression test: gamma `[1,2,16,17,21,22,30,31]` passes Gate 1
+   over the five distribution generators with all-half coefficients
+   but fails Gate 2 (index 2), and saturates the lattice when it
+   replaces one generator.
 
-A practical first experiment is degree 25: take the two conductor-5
-odd-kernel directions, enumerate orbit/sum and join constructions from
-degree-5 Fermat data, and test which ones produce the two missing
-signed profiles before any length-6 abstract word is declared
-geometric. Degree 35 then tests whether the same construction
-separates conductor 5 from conductor 7.
+A practical first geometric experiment is degree 25 as a positive
+control: its two distribution words are already integrally saturated
+and Aoki (1987) gives standard cycles at prime-square degree, so the
+task is to recover that construction's nonzero projections, then
+audit whether the same constructor type separates conductors 5 and 7
+at degree 35 (length-8 lane; the fourfold case there is already in
+the literature). Scaling a signed profile is multiplicity scaling of
+characters, not rational scaling of a fixed class, so transfer back
+to the original dimension always needs its own geometric theorem.
 
 ## Admission rule for future AI-generated candidates
 

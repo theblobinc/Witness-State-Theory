@@ -4,11 +4,17 @@ from fermat_stickelberger_certificates import (
     audit_degree,
     construct_certificate,
     decompose_signed_profile,
+    distribution_words,
     emit_lean_certificate,
+    integral_coefficients,
     is_hodge_word,
+    lattice_index_in_saturation,
+    select_distribution_basis,
     select_profile_basis,
     signed_profile,
+    units,
     verify_certificate,
+    word_of_signed_profile,
 )
 
 
@@ -112,6 +118,57 @@ class TestCompositeRemainder(unittest.TestCase):
                           for t in out["innovation_tiers"]],
                          [False, False, True])
         self.assertEqual(out["innovation_gate_first_zero_tier"], 8)
+
+
+class TestDistributionGenerators(unittest.TestCase):
+    def test_distribution_identity_exhaustive_small(self):
+        def g(m, t, b):
+            return 2 * ((t * b) % m) - m
+        for p in (2, 3, 5, 7, 9):
+            for q in (2, 3, 5, 7):
+                m = p * q
+                for t in units(m):
+                    for a in range(1, q):
+                        self.assertEqual(
+                            sum(g(m, t, a + j * q) for j in range(p)),
+                            g(m, t, p * a), (p, q, t, a))
+
+    def test_degree25_distribution_basis_saturated(self):
+        basis = select_distribution_basis(25)
+        words = [sorted(b["word"]) for b in basis]
+        self.assertIn([1, 6, 11, 16, 20, 21], words)
+        self.assertIn([2, 7, 12, 15, 17, 22], words)
+        self.assertEqual(len(basis), 2)
+        self.assertEqual(
+            lattice_index_in_saturation([b["profile"] for b in basis]), 1)
+
+    def test_degree35_distribution_index_two_and_gamma(self):
+        basis = select_distribution_basis(35)
+        self.assertEqual(len(basis), 5)
+        profiles = [b["profile"] for b in basis]
+        self.assertEqual(lattice_index_in_saturation(profiles), 2)
+        gamma = [1, 2, 16, 17, 21, 22, 30, 31]
+        self.assertTrue(is_hodge_word(35, gamma))
+        gp = signed_profile(35, gamma)
+        total = [sum(p[i] for p in profiles) for i in range(len(gp))]
+        self.assertEqual(total, [2 * v for v in gp])
+        coeffs, integral = integral_coefficients(profiles, gp)
+        self.assertIsNotNone(coeffs)
+        self.assertFalse(integral)  # Gate 1 zero, Gate 2 nonzero
+        replaced = [list(gp)] + profiles[1:]
+        self.assertEqual(lattice_index_in_saturation(replaced), 1)
+        self.assertEqual(word_of_signed_profile(35, gp), gamma)
+
+    def test_lattice_index_redundant_generators(self):
+        # (2,0),(0,2),(1,1) generate an index-2 sublattice of Z^2
+        self.assertEqual(
+            lattice_index_in_saturation([[2, 0], [0, 2], [1, 1]]), 2)
+        self.assertEqual(lattice_index_in_saturation([[1, 0], [0, 1]]), 1)
+
+    def test_distribution_words_are_hodge(self):
+        for m in (9, 15, 21, 25, 27, 33, 35, 39):
+            for item in distribution_words(m):
+                self.assertTrue(is_hodge_word(m, item["word"]), item)
 
 
 if __name__ == "__main__":
