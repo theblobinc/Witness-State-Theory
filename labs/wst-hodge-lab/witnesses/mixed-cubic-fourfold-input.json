@@ -1,0 +1,121 @@
+{
+  "variables": 6,
+  "terms": [
+    {
+      "exponents": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "coefficient": 1
+    },
+    {
+      "exponents": [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "coefficient": 1
+    },
+    {
+      "exponents": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "coefficient": 1
+    },
+    {
+      "exponents": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "coefficient": 1
+    },
+    {
+      "exponents": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "coefficient": 1
+    },
+    {
+      "exponents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "coefficient": 1
+    },
+    {
+      "exponents": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "coefficient": 1
+    }
+  ],
+  "plane_indices": [
+    0,
+    1,
+    2
+  ],
+  "directions": [
+    {
+      "name": "mixed fixed plane",
+      "terms": [
+        {
+          "exponents": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "name": "transverse candidate",
+      "terms": [
+        {
+          "exponents": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ]
+    }
+  ]
+}
