@@ -72,6 +72,36 @@ class TestExceptionalDegreesProbe(unittest.TestCase):
             total = [x + coeff * y for x, y in zip(total, by_label[label])]
         self.assertEqual(total, target)
 
+    def test_tampered_witness_rejected(self):
+        from exceptional_degrees_44_51_52_probe import (
+            verify_decomposition_witness)
+        from fermat_stickelberger_certificates import signed_profile
+        gens = corrected_standard_generators(102)
+        target = list(signed_profile(
+            102, [7, 19, 25, 60, 68, 87, 91] * 2))
+        w = decomposition_witness(gens, target)
+        self.assertTrue(w["exists"])
+        coeffs = dict(w["coefficients_by_label"])
+        self.assertTrue(
+            verify_decomposition_witness(gens, target, coeffs))
+        # one altered coefficient must be rejected
+        label = next(iter(coeffs))
+        tampered = dict(coeffs)
+        tampered[label] += 1
+        self.assertFalse(
+            verify_decomposition_witness(gens, target, tampered))
+        # one altered label must be rejected
+        tampered_label = dict(coeffs)
+        tampered_label["no-such-generator"] = tampered_label.pop(label)
+        self.assertFalse(
+            verify_decomposition_witness(gens, target, tampered_label))
+        # non-integer coefficient must be rejected
+        tampered_fraction = dict(coeffs)
+        tampered_fraction[label] = tampered_fraction[label] / 2
+        self.assertFalse(
+            verify_decomposition_witness(gens, target,
+                                         tampered_fraction))
+
 
 if __name__ == "__main__":
     unittest.main()

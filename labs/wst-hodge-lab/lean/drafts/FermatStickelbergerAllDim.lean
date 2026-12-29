@@ -1450,6 +1450,49 @@ theorem contractFirst_factor_mem (φ : V →ₗ[ℚ] ℚ) {u : V} {v : U}
 is the reconstruction factor `-1/70` of `RJ = -70 • id`. -/
 theorem blowup_scalar_70 : (-(70 : ℚ))⁻¹ = -1 / 70 := by norm_num
 
+/-- Abstract Lemma 7 eigenspace decomposition (paper 18, Sec. 8.3):
+for commuting involutions `σ, ι` on a rational vector space, every
+`σ`-odd vector is the sum of an `ι`-invariant vector and a
+`σ ∘ ι`-invariant vector.  This is the representation-theoretic
+content only; curve generation of the two invariant subspaces is
+geometric and not formalized here. -/
+theorem sigmaOdd_decompose {σ ι : V →ₗ[ℚ] V}
+    (hσ : ∀ x : V, σ (σ x) = x) (hι : ∀ x : V, ι (ι x) = x)
+    (hcomm : ∀ x : V, σ (ι x) = ι (σ x))
+    {x : V} (hx : σ x = -x) :
+    ∃ y z : V, ι y = y ∧ (σ.comp ι) z = z ∧ x = y + z := by
+  refine ⟨(2 : ℚ)⁻¹ • (x + ι x), (2 : ℚ)⁻¹ • (x - ι x), ?_, ?_, ?_⟩
+  · simp [map_add, map_smul, hι x]
+    rw [add_comm]
+  · have hσz : σ ((2 : ℚ)⁻¹ • (x - ι x))
+        = -((2 : ℚ)⁻¹ • (x - ι x)) := by
+      rw [map_smul, map_sub, hx, hcomm x, hx]
+      simp [map_neg, sub_neg_eq_add]
+      rw [← neg_sub]
+    have hιz : ι ((2 : ℚ)⁻¹ • (x - ι x))
+        = -((2 : ℚ)⁻¹ • (x - ι x)) := by
+      rw [map_smul, map_sub, hι x, ← neg_sub, map_neg]
+    rw [LinearMap.comp_apply, hιz, map_neg, hσz, neg_neg]
+  · simp only [← add_smul]
+    rw [show x + ι x + (x - ι x) = (2 : ℚ) • x by module]
+    rw [smul_smul, inv_mul_cancel₀ (by norm_num : (2 : ℚ) ≠ 0),
+      one_smul]
+
+/-- Abstract Proposition B transfer for the odd sector: if both the
+`ι`-invariant and `σ ∘ ι`-invariant subspaces lie in a submodule
+`CG` (the geometric curve-generation input), then every `σ`-odd
+vector lies in `CG`. -/
+theorem sigmaOdd_mem_of_invariants_mem {σ ι : V →ₗ[ℚ] V}
+    (hσ : ∀ x : V, σ (σ x) = x) (hι : ∀ x : V, ι (ι x) = x)
+    (hcomm : ∀ x : V, σ (ι x) = ι (σ x))
+    {CG : Submodule ℚ V}
+    (hιCG : ∀ y : V, ι y = y → y ∈ CG)
+    (hσιCG : ∀ z : V, (σ.comp ι) z = z → z ∈ CG)
+    {x : V} (hx : σ x = -x) : x ∈ CG := by
+  obtain ⟨y, z, hy, hz, rfl⟩ :=
+    sigmaOdd_decompose hσ hι hcomm hx
+  exact CG.add_mem (hιCG y hy) (hσιCG z hz)
+
 end ReversibleCorrespondence
 
 
@@ -1502,3 +1545,5 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.contractFirst_tmul
 #print axioms FermatStickelbergerAllDim.contractFirst_factor_mem
 #print axioms FermatStickelbergerAllDim.blowup_scalar_70
+#print axioms FermatStickelbergerAllDim.sigmaOdd_decompose
+#print axioms FermatStickelbergerAllDim.sigmaOdd_mem_of_invariants_mem

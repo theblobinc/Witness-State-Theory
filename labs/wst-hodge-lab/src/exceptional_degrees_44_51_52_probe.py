@@ -257,6 +257,30 @@ def decomposition_witness(generators, target):
             "verified_by_direct_reconstruction": True}
 
 
+def verify_decomposition_witness(generators, target,
+                                 coefficients_by_label):
+    """Independent replay check for a decomposition witness.
+
+    Returns False (never raises) on unknown or duplicate labels,
+    non-integer coefficients, or a reconstructed profile different
+    from `target`.  Tampered witnesses must be rejected here."""
+    labels = [g["label"] for g in generators]
+    if len(set(labels)) != len(labels):
+        return False
+    by_label = {g["label"]: g["profile"] for g in generators}
+    total = [0] * len(target)
+    for label, coeff in coefficients_by_label.items():
+        if label not in by_label:
+            return False
+        if not isinstance(coeff, int) or isinstance(coeff, bool):
+            return False
+        profile = by_label[label]
+        if len(profile) != len(target):
+            return False
+        total = [x + coeff * y for x, y in zip(total, profile)]
+    return total == list(map(int, target))
+
+
 CASES = [
     {"q": 44, "lifted_degree": 132,
      "xi_at_q": [8, 11, 15, 19, 27, 31, 43],
