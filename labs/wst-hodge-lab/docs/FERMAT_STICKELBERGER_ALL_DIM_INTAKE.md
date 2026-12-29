@@ -8,8 +8,9 @@ general Hodge conjecture is claimed.
 Manifest: `witnesses/fermat-stickelberger-alldim-dec29-manifest.json`.
 Lab extension after that intake snapshot (composite obstruction and
 distribution identity formalized in the same staged Lean file, new
-staged sha256 `eede2372897474003...`):
-`witnesses/fermat-composite-obstruction-dec29-manifest.json`.
+staged sha256 `5e69920cfd874a23b...`):
+`witnesses/fermat-composite-obstruction-dec29-manifest.json`;
+tracked evidence copy: `docs/FERMAT_COMPOSITE_OBSTRUCTION_QUALIFICATION.md`.
 
 ## What is proved
 
@@ -230,8 +231,8 @@ and is not a unit; rank-nullity then gives a nonzero rational kernel
 vector, denominators are cleared, the signed profile is doubled to
 force even word length (no parity append needed), and the resulting
 count asymmetry contradicts `pairJoin_count_symm`. Whole file
-recompiles on Lean 4.35.0 in 58.79s: 21/21 axiom reports standard,
-no warnings.
+recompiles on Lean 4.35.0 in 55.00s: 26 axiom reports standard
+(including the five saturation words below), no warnings.
 
 The follow-up innovation/backward-generator proposal is assessed in
 `docs/INNOVATION_GATE_BACKWARD_GENERATOR_ASSESSMENT.md`. Its rigorous
@@ -276,7 +277,17 @@ the audit reports them separately: Gate 1, rational innovation
 coefficients / lattice index in saturation, computed by gcd of maximal
 minors in `lattice_index_in_saturation`); Gate 3, geometric
 realization (still open, separate certificate). Degree 35's gamma is
-the regression test where Gate 1 is zero and Gate 2 is not.
+the regression test where Gate 1 is zero and Gate 2 is not. Gate-2
+membership uses a Hermite basis of the whole generating set
+(`hermite_basis`/`in_generated_lattice`), and both selectors keep
+rationally dependent candidates that enlarge the Z-lattice — the
+correction from ChatGPT's third review, with `(2,0),(0,2),(1,1)` as
+regression. The five gamma words are Lean-certified Hodge characters
+(`gamma{15,21,33,35,39}_isHodgeChar`); the general coprime-`pq`
+index-2 theorem is verified per degree by
+`distribution_saturation_certificate` and recorded with its CRT
+proof sketch in `docs/FERMAT_COMPOSITE_OBSTRUCTION_QUALIFICATION.md`,
+not yet a general Lean theorem.
 
 Warning adopted from the same review: uniform divisor-degree lifts,
 Galois multiplication, permutations, and joins of paired words all

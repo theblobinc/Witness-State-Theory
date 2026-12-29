@@ -1045,6 +1045,38 @@ theorem distributionWord_isHodgeChar {p q a : ℕ} (hp : 0 < p) (hpodd : p % 2 =
     have hcomp := gform_comp_b hg (show 0 < p * a by positivity) hpa
     simp [hcomp]
 
+/-! ### Saturation classes at the index-2 degrees (lab extension)
+
+For odd composites the distribution lattice can have index 2 in its
+saturation; the words below are the missing half-sum classes at the
+index-2 degrees <= 43, computed exactly by
+`distribution_saturation_certificate` in the Python gate engine
+(index verified there by maximal-minor gcd; adjoining the class
+saturates).  Lean certifies here that each word is a Hodge character.
+The general coprime-pq index-2 theorem is not yet formalized.
+-/
+
+theorem gamma35_isHodgeChar : IsHodgeChar 35 [1, 2, 16, 17, 21, 22, 30, 31] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+
+theorem gamma15_isHodgeChar : IsHodgeChar 15 [1, 7, 10, 12] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem gamma21_isHodgeChar : IsHodgeChar 21 [1, 10, 15, 16] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem gamma33_isHodgeChar : IsHodgeChar 33 [1, 4, 13, 16, 22, 24, 25, 27] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem gamma39_isHodgeChar : IsHodgeChar 39 [1, 4, 16, 19, 27, 28, 30, 31] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
 /-! ## Certificates -/
 
 /-- Finite Stickelberger certificate for `m = 3`. -/
@@ -1225,3 +1257,8 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.no_cert_of_composite
 #print axioms FermatStickelbergerAllDim.distribution_identity
 #print axioms FermatStickelbergerAllDim.distributionWord_isHodgeChar
+#print axioms FermatStickelbergerAllDim.gamma15_isHodgeChar
+#print axioms FermatStickelbergerAllDim.gamma21_isHodgeChar
+#print axioms FermatStickelbergerAllDim.gamma33_isHodgeChar
+#print axioms FermatStickelbergerAllDim.gamma35_isHodgeChar
+#print axioms FermatStickelbergerAllDim.gamma39_isHodgeChar

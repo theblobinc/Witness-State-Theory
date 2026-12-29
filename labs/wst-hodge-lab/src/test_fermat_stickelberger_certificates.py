@@ -4,8 +4,11 @@ from fermat_stickelberger_certificates import (
     audit_degree,
     construct_certificate,
     decompose_signed_profile,
+    distribution_saturation_certificate,
     distribution_words,
     emit_lean_certificate,
+    hermite_basis,
+    in_generated_lattice,
     integral_coefficients,
     is_hodge_word,
     lattice_index_in_saturation,
@@ -164,6 +167,40 @@ class TestDistributionGenerators(unittest.TestCase):
         self.assertEqual(
             lattice_index_in_saturation([[2, 0], [0, 2], [1, 1]]), 2)
         self.assertEqual(lattice_index_in_saturation([[1, 0], [0, 1]]), 1)
+
+    def test_hermite_gate2_preserves_dependent_generator(self):
+        # ChatGPT Gate-2 correction example: (1,1) adds no rank over
+        # (2,0),(0,2) but enlarges the integral lattice.
+        gens = [[2, 0], [0, 2], [1, 1]]
+        self.assertEqual(hermite_basis(gens), [[1, 1], [0, 2]])
+        self.assertTrue(in_generated_lattice(gens, [1, 1]))
+        self.assertTrue(in_generated_lattice(gens, [3, 1]))
+        self.assertFalse(in_generated_lattice([[2, 0], [0, 2]], [1, 1]))
+        self.assertFalse(in_generated_lattice(gens, [1, 0]))
+
+    def test_hermite_membership_on_combinations(self):
+        gens = [[2, -1, 0], [0, 3, 1], [1, 1, -2]]
+        for coeffs in [(1, 0, 0), (2, -1, 3), (0, 0, 0), (-2, 2, 1)]:
+            v = [sum(c * g[i] for c, g in zip(coeffs, gens)) for i in range(3)]
+            self.assertTrue(in_generated_lattice(gens, v), (coeffs, v))
+        basis = hermite_basis(gens)
+        for row in basis:
+            self.assertTrue(in_generated_lattice(gens, row), row)
+
+    def test_saturation_certificates(self):
+        cert25 = distribution_saturation_certificate(25)
+        self.assertEqual(cert25["lattice_index_in_saturation"], 1)
+        self.assertTrue(cert25["saturated"])
+        self.assertIsNone(cert25["missing_saturation_word"])
+        cert35 = distribution_saturation_certificate(35)
+        self.assertEqual(cert35["lattice_index_in_saturation"], 2)
+        self.assertEqual(cert35["missing_saturation_word"],
+                         [1, 2, 16, 17, 21, 22, 30, 31])
+        self.assertEqual(cert35["index_after_adjoining_missing"], 1)
+        cert15 = distribution_saturation_certificate(15)
+        self.assertEqual(cert15["lattice_index_in_saturation"], 2)
+        self.assertEqual(cert15["index_after_adjoining_missing"], 1)
+        self.assertTrue(is_hodge_word(15, cert15["missing_saturation_word"]))
 
     def test_distribution_words_are_hodge(self):
         for m in (9, 15, 21, 25, 27, 33, 35, 39):
