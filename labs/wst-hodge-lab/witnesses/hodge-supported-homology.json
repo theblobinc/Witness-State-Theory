@@ -1,0 +1,139 @@
+{
+  "invalid_certificates_rejected": 3,
+  "nontrivial_boundary_control": {
+    "Hq_X_dim": 1,
+    "Hq_Y_dim": 1,
+    "cycle": [
+      "0",
+      "1"
+    ],
+    "image": [
+      "0",
+      "1",
+      "1"
+    ],
+    "image_homology_rank": 1,
+    "pairing": "1",
+    "status": "detected",
+    "target": {
+      "boundary_chain": [
+        "1"
+      ],
+      "cycle": [
+        "0",
+        "1"
+      ],
+      "status": "reconstructed_mod_boundary"
+    }
+  },
+  "row_factor_negative_control": {
+    "Hq_X_dim": 1,
+    "Hq_Y_dim": 1,
+    "equation": "lambda*f_middle = row_factor^T*dY_down",
+    "image_homology_rank": 1,
+    "row_factor": [
+      "2"
+    ],
+    "status": "zero_on_supplied_support_homology",
+    "target": {
+      "boundary_chain": [
+        "1"
+      ],
+      "cycle": [
+        "0",
+        "1"
+      ],
+      "status": "reconstructed_mod_boundary"
+    }
+  },
+  "schema": "wst-hodge-supported-homology/v1",
+  "scope": "Exact finite chain algebra; verifies geometry only by separately stated classical identification for the Segre cellular control.",
+  "segre_geometry": {
+    "basis_order": [
+      "P2 x point",
+      "P1 x P1",
+      "point x P2"
+    ],
+    "complex_dimension": 4,
+    "coordinate_support_equations": {
+      "A": "z_i1=z_i2=0 for all i",
+      "B": "z_1j=z_2j=0 for all j",
+      "C": "z_2j=z_i2=0 for all i,j"
+    },
+    "geometry_scope": "Classical Segre embedding and even-cell CW computation; not kernel-verified algebraic topology.",
+    "minors_verified": 9,
+    "primitive_r_coefficients": [
+      1,
+      -1,
+      1
+    ],
+    "primitive_square": 3
+  },
+  "segre_nondetecting_test": {
+    "Hq_X_dim": 3,
+    "Hq_Y_dim": 1,
+    "equation": "lambda*f_middle = row_factor^T*dY_down",
+    "image_homology_rank": 1,
+    "row_factor": [],
+    "status": "zero_on_supplied_support_homology",
+    "target": {
+      "separator": [
+        "0",
+        "1",
+        "0"
+      ],
+      "status": "outside_supplied_image",
+      "value": "-1"
+    }
+  },
+  "segre_single_surface": {
+    "Hq_X_dim": 3,
+    "Hq_Y_dim": 1,
+    "cycle": [
+      "1"
+    ],
+    "image": [
+      "1",
+      "0",
+      "0"
+    ],
+    "image_homology_rank": 1,
+    "pairing": "1",
+    "status": "detected",
+    "target": {
+      "separator": [
+        "0",
+        "1",
+        "0"
+      ],
+      "status": "outside_supplied_image",
+      "value": "-1"
+    }
+  },
+  "segre_union": {
+    "Hq_X_dim": 3,
+    "Hq_Y_dim": 3,
+    "cycle": [
+      "1",
+      "0",
+      "0"
+    ],
+    "image": [
+      "1",
+      "0",
+      "0"
+    ],
+    "image_homology_rank": 3,
+    "pairing": "1",
+    "status": "detected",
+    "target": {
+      "boundary_chain": [],
+      "cycle": [
+        "1",
+        "-1",
+        "1"
+      ],
+      "status": "reconstructed_mod_boundary"
+    }
+  }
+}
