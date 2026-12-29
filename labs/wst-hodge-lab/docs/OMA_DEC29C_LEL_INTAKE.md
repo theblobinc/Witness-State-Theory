@@ -49,3 +49,64 @@ the bundle circularly uses the admitted root statement.
 Staged drafts in `lean/drafts/` are the delivered proofs plus one appended
 `#print axioms OMA.solution` line; original and staged hashes are bound in
 the manifest, together with DUO ordinals 1–13 (tokens `1`–`d`).
+
+## Qualified leaves added
+
+| Draft | Discharges |
+|---|---|
+| `R2.H1.R1.H2.R2.H1.R1.H1` | Finite `SmallSupport` unions (incl. `r = 0`) via Nullstellensatz/Nakayama |
+| `R2.H1.R1.H2.R2.H4.R1.H1` | `SmallSupport` of finite unions of C¹ smooth projective images |
+| `R2.H3.R3.H1.R1.H1` | Rational ℙ¹ orientation (Bargmann–Pancharatnam 8-octant cycle) |
+| `R2.H3.R3.H1.R2.H1` | Normalized variant of the same ℙ¹ orientation target family |
+| `R2.H3.R3.H2` | Two-open-set small-chains subdivision, all degrees (Hatcher 2.21) |
+| `R2.H3.R3.H3.R1.H1` | Prism chain-homotopy homology transport, all degrees |
+| `R3.H1` | Zariski-open generic hyperplane cone certificate |
+| `R3.H2.R1.H1.R1.H1` | Boundary-degree (`k = 0`, `k = d`) algebraic cycle realization |
+| `R3.H2.R1.H2.R1.H1` | Boundary-degree off-diagonal period vanishing |
+| `R3.H2.R1.H3.R2.H2.R1.H3` | Perfect pairing orthogonal to a low-rank endomorphism (Kelava) |
+| `R3.H2.R1.H3.R2.H4.R1.H1` | Degree-zero Betti ≤ 1 and off-diagonal period finiteness; X path-connected |
+| `R3.H2.R1.H3.R2.H4.R1.H3.R1.H1` | Top-degree (`k = d`) off-diagonal period vanishing |
+| `R3.H2.R1.H3.R2.H4.R1.H3.R1.H3` | Smooth-chain simplex Stokes vanishing |
+
+New reduction modules in the bundle (`R3.H2.R1.H1.R1`, `R3.H2.R1.H2.R1`,
+`R3.H2.R1.H3.R2.H4.R1.H3.R1`) are canonical as `OMAReductions/` texts inside
+the archived bundle and are rebuilt by the replay script. They were not
+copied into `lean/drafts/`; the two Dec29b-qualified draft reductions
+(`…H2.R1.H1.R1`, `…H2.R1.H2.R1`) were left byte-untouched even though the
+bundle carries alternate full texts for the same modules (see manifest
+`not_staged`).
+
+## Frontier after intake — root not closed
+
+Counting every `H`-proposition across all 21 reductions: **54 nodes, 13
+proved directly, 0 further nodes closed by composition.** Every reduction
+still has at least one open hypothesis, so neither root reduction (R2 nor
+R3) discharges `S.main`. The open frontier is dominated by the `H2`
+geometric-existence nodes, for example:
+
+- `R2.H1.R1.H2.R2.H1.R1.H2` — Deligne resolution / cycle lifting into
+  `(k+1)`-folds with `SmallSupport` preservation.
+- `R2.H3.R3.H1.R1.H2`, `R2.H3.R3.H1.R2.H2` — the remaining ℙ¹-descent
+  obligations behind the two proved orientation leaves.
+- `R3.H2.R1.H3.R2.H4.R1.H2` — positive-degree finite simplex generation
+  modulo X-boundaries (the worker report's proposed next target, via
+  barycentric subdivision + prism homotopy + chart tube retraction).
+- `R3.H2.R1.H3.R2.H1`, `…H2.R1.H1.R1.H1/H2/H3`, `…H2.R1.H2.R1.H1/H2` —
+  the R3 counting/duality spine, still entirely open.
+- `R2.H2`, `R2.H1.R1.H1` — top-level R2 leaves with no proof and no
+  reduction in the bundle at all.
+
+Closure counting above treats alternative reductions for the same target
+(`R2.H3` via R1/R2/R3; `R2.H3.R3.H1` via R1/R2) as separate node sets, so
+54 is an upper-bound frontier, not a minimal one.
+
+## Relation to the Fermat sextic lab programme
+
+These OMA leaves are general topological/algebraic infrastructure for the
+upstream homological Hodge formulation. They do not discharge any of the
+lab's five geometric obligations (purity, Chow-to-Betti, residue
+correspondence, rational descent, geometric spanning), and
+`kernel_verified` / `geometric_bridge_verified` in `results/latest.json`
+remain `false`. The value of the intake is a hash-bound, axiom-audited
+stock of unconditional lemmas that future geometric work — in this lab or
+upstream — can cite without re-deriving them.
