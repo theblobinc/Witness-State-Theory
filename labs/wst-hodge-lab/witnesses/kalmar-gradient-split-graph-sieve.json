@@ -1,0 +1,28 @@
+{
+  "coefficient_bound": 2,
+  "prime": 101,
+  "results": [
+    {
+      "degree_index": 70,
+      "maps": 224,
+      "survivors": []
+    },
+    {
+      "degree_index": 110,
+      "maps": 224,
+      "survivors": []
+    },
+    {
+      "degree_index": 114,
+      "maps": 224,
+      "survivors": []
+    },
+    {
+      "degree_index": 168,
+      "maps": 224,
+      "survivors": []
+    }
+  ],
+  "schema": "wst-kalmar-gradient-split-graph-sieve/v1",
+  "scope": "primitive integer Mobius graphs modulo global sign, determinant nonzero; no exclusion of higher-degree curves or larger coefficients"
+}

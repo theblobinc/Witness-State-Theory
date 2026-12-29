@@ -1,0 +1,941 @@
+{
+  "fermat_control": {
+    "cone_jacobian_rank": 3,
+    "containment_identity": true,
+    "field": "Q(i)",
+    "primitive_hyperplane_pairing": "0",
+    "primitive_pairing": "125/6",
+    "projective_complex_dimension": 2,
+    "projective_equations": [
+      "-I*x0 + x1",
+      "-I*x2 + x3",
+      "-I*x4 + x5"
+    ],
+    "scope": "known algebraic plane; not a construction for arbitrary Hodge classes",
+    "self_intersection": "21"
+  },
+  "nonalgebraic_control": {
+    "bracket_zero": true,
+    "complex_leaf_dimension": 2,
+    "fields": [
+      "d/dx+y*d/dy",
+      "d/dz"
+    ],
+    "leaf": "y=exp(x), z arbitrary",
+    "proof": "For polynomial sum P_j(x,z)y^j, specialize z to constants. Divide identity by exp(J*x) for maximal j=J. As real x tends to +infinity lower terms tend to zero; a nonzero polynomial P_J cannot tend to zero. Hence all P_j vanish.",
+    "scope": "explicit counterexample to inferring an algebraic surface from commuting algebraic tangent fields",
+    "zariski_closure_dimension": 3
+  },
+  "rows": [
+    {
+      "degree_index": 70,
+      "grid_entries": 125,
+      "prime_axes": [
+        2,
+        5,
+        7
+      ],
+      "slices": [
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 1785084*x0**4*x1**4 - 130652*x0**4*x1**3 - 8892*x0**4*x1**2 - 540*x0**4*x1 - 27*x0**4 - 403484*x0**3*x1**4 - 31644*x0**3*x1**3 - 2332*x0**3*x1**2 - 156*x0**3*x1 - 9*x0**3 - 85644*x0**2*x1**4 - 7276*x0**2*x1**3 - 588*x0**2*x1**2 - 44*x0**2*x1 - 3*x0**2 - 16524*x0*x1**4 - 1548*x0*x1**3 - 140*x0*x1**2 - 12*x0*x1 - x0 - 2916*x1**4 - 324*x1**3 - 36*x1**2 - 4*x1 - 1",
+          "freeze": [
+            0
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              1,
+              4,
+              36,
+              324,
+              2916
+            ],
+            [
+              1,
+              12,
+              140,
+              1548,
+              16524
+            ],
+            [
+              3,
+              44,
+              588,
+              7276,
+              85644
+            ],
+            [
+              9,
+              156,
+              2332,
+              31644,
+              403484
+            ],
+            [
+              27,
+              540,
+              8892,
+              130652,
+              1785084
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        },
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 4389474610908*x0**4*x1**4 - 226189303100*x0**4*x1**3 - 10199404188*x0**4*x1**2 - 371759868*x0**4*x1 - 8832051*x0**4 - 743756476028*x0**3*x1**4 - 40510792188*x0**3*x1**3 - 1944899452*x0**3*x1**2 - 76310268*x0**3*x1 - 1993329*x0**3 - 112670772588*x0**2*x1**4 - 6540019276*x0**2*x1**3 - 337565484*x0**2*x1**2 - 14434316*x0**2*x1 - 422331*x0**2 - 14297973228*x0*x1**4 - 896169324*x0*x1**3 - 50527724*x0*x1**2 - 2403180*x0*x1 - 81289*x0 - 1286515332*x1**4 - 89955684*x1**3 - 5781828*x1**2 - 325156*x1 - 14281",
+          "freeze": [
+            1
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              14281,
+              325156,
+              5781828,
+              89955684,
+              1286515332
+            ],
+            [
+              81289,
+              2403180,
+              50527724,
+              896169324,
+              14297973228
+            ],
+            [
+              422331,
+              14434316,
+              337565484,
+              6540019276,
+              112670772588
+            ],
+            [
+              1993329,
+              76310268,
+              1944899452,
+              40510792188,
+              743756476028
+            ],
+            [
+              8832051,
+              371759868,
+              10199404188,
+              226189303100,
+              4389474610908
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        }
+      ]
+    },
+    {
+      "degree_index": 110,
+      "grid_entries": 125,
+      "prime_axes": [
+        2,
+        5,
+        11
+      ],
+      "slices": [
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 1785084*x0**4*x1**4 - 130652*x0**4*x1**3 - 8892*x0**4*x1**2 - 540*x0**4*x1 - 27*x0**4 - 403484*x0**3*x1**4 - 31644*x0**3*x1**3 - 2332*x0**3*x1**2 - 156*x0**3*x1 - 9*x0**3 - 85644*x0**2*x1**4 - 7276*x0**2*x1**3 - 588*x0**2*x1**2 - 44*x0**2*x1 - 3*x0**2 - 16524*x0*x1**4 - 1548*x0*x1**3 - 140*x0*x1**2 - 12*x0*x1 - x0 - 2916*x1**4 - 324*x1**3 - 36*x1**2 - 4*x1 - 1",
+          "freeze": [
+            0
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              1,
+              4,
+              36,
+              324,
+              2916
+            ],
+            [
+              1,
+              12,
+              140,
+              1548,
+              16524
+            ],
+            [
+              3,
+              44,
+              588,
+              7276,
+              85644
+            ],
+            [
+              9,
+              156,
+              2332,
+              31644,
+              403484
+            ],
+            [
+              27,
+              540,
+              8892,
+              130652,
+              1785084
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        },
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 32008040132124*x0**4*x1**4 - 1642813590652*x0**4*x1**3 - 73716571612*x0**4*x1**2 - 2669918780*x0**4*x1 - 62846627*x0**4 - 5405536065724*x0**3*x1**4 - 293149492284*x0**3*x1**3 - 13998574012*x0**3*x1**2 - 545413436*x0**3*x1 - 14099169*x0**3 - 815571847084*x0**2*x1**4 - 47112713356*x0**2*x1**3 - 2417260908*x0**2*x1**2 - 102553164*x0**2*x1 - 2964843*x0**2 - 102953637164*x0*x1**4 - 6417796268*x0*x1**3 - 359393580*x0*x1**2 - 16939692*x0*x1 - 564921*x0 - 9187415876*x1**4 - 638059044*x1**3 - 40658436*x1**2 - 2259684*x1 - 97241",
+          "freeze": [
+            1
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              97241,
+              2259684,
+              40658436,
+              638059044,
+              9187415876
+            ],
+            [
+              564921,
+              16939692,
+              359393580,
+              6417796268,
+              102953637164
+            ],
+            [
+              2964843,
+              102553164,
+              2417260908,
+              47112713356,
+              815571847084
+            ],
+            [
+              14099169,
+              545413436,
+              13998574012,
+              293149492284,
+              5405536065724
+            ],
+            [
+              62846627,
+              2669918780,
+              73716571612,
+              1642813590652,
+              32008040132124
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        }
+      ]
+    },
+    {
+      "degree_index": 114,
+      "grid_entries": 125,
+      "prime_axes": [
+        2,
+        3,
+        19
+      ],
+      "slices": [
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 137766*x0**4*x1**4 - 18622*x0**4*x1**3 - 2358*x0**4*x1**2 - 270*x0**4*x1 - 27*x0**4 - 31598*x0**3*x1**4 - 4558*x0**3*x1**3 - 622*x0**3*x1**2 - 78*x0**3*x1 - 9*x0**3 - 6830*x0**2*x1**4 - 1062*x0**2*x1**3 - 158*x0**2*x1**2 - 22*x0**2*x1 - 3*x0**2 - 1350*x0*x1**4 - 230*x0*x1**3 - 38*x0*x1**2 - 6*x0*x1 - x0 - 250*x1**4 - 50*x1**3 - 10*x1**2 - 2*x1 - 1",
+          "freeze": [
+            0
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              1,
+              2,
+              10,
+              50,
+              250
+            ],
+            [
+              1,
+              6,
+              38,
+              230,
+              1350
+            ],
+            [
+              3,
+              22,
+              158,
+              1062,
+              6830
+            ],
+            [
+              9,
+              78,
+              622,
+              4558,
+              31598
+            ],
+            [
+              27,
+              270,
+              2358,
+              18622,
+              137766
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        },
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 23455108493238*x0**4*x1**4 - 2257400891278*x0**4*x1**3 - 191731162950*x0**4*x1**2 - 13346733150*x0**4*x1 - 624348675*x0**4 - 3984535014398*x0**3*x1**4 - 403988843614*x0**3*x1**3 - 36400306942*x0**3*x1**2 - 2717434590*x0**3*x1 - 139488705*x0**3 - 605475068606*x0**2*x1**4 - 65158478838*x0**2*x1**3 - 6284075054*x0**2*x1**2 - 508854118*x0**2*x1 - 29180235*x0**2 - 77134180950*x0*x1**4 - 8917915766*x0*x1**3 - 934114358*x0*x1**2 - 83593878*x0*x1 - 5521177*x0 - 6980970346*x1**4 - 893510114*x1**3 - 105678586*x1**2 - 11042354*x1 - 937081",
+          "freeze": [
+            1
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              937081,
+              11042354,
+              105678586,
+              893510114,
+              6980970346
+            ],
+            [
+              5521177,
+              83593878,
+              934114358,
+              8917915766,
+              77134180950
+            ],
+            [
+              29180235,
+              508854118,
+              6284075054,
+              65158478838,
+              605475068606
+            ],
+            [
+              139488705,
+              2717434590,
+              36400306942,
+              403988843614,
+              3984535014398
+            ],
+            [
+              624348675,
+              13346733150,
+              191731162950,
+              2257400891278,
+              23455108493238
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        }
+      ]
+    },
+    {
+      "degree_index": 168,
+      "grid_entries": 125,
+      "prime_axes": [
+        2,
+        3,
+        7
+      ],
+      "slices": [
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 137766*x0**4*x1**4 - 18622*x0**4*x1**3 - 2358*x0**4*x1**2 - 270*x0**4*x1 - 27*x0**4 - 31598*x0**3*x1**4 - 4558*x0**3*x1**3 - 622*x0**3*x1**2 - 78*x0**3*x1 - 9*x0**3 - 6830*x0**2*x1**4 - 1062*x0**2*x1**3 - 158*x0**2*x1**2 - 22*x0**2*x1 - 3*x0**2 - 1350*x0*x1**4 - 230*x0*x1**3 - 38*x0*x1**2 - 6*x0*x1 - x0 - 250*x1**4 - 50*x1**3 - 10*x1**2 - 2*x1 - 1",
+          "freeze": [
+            0
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              1,
+              2,
+              10,
+              50,
+              250
+            ],
+            [
+              1,
+              6,
+              38,
+              230,
+              1350
+            ],
+            [
+              3,
+              22,
+              158,
+              1062,
+              6830
+            ],
+            [
+              9,
+              78,
+              622,
+              4558,
+              31598
+            ],
+            [
+              27,
+              270,
+              2358,
+              18622,
+              137766
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        },
+        {
+          "ambient_complex_dimension": 4,
+          "bracket_identity": "w*[U,V]=-G_y*U+G_x*V",
+          "classical_surface_type": "K3",
+          "complex_dimension": 2,
+          "equation": "w**2 - 318688280790*x0**4*x1**4 - 30869983918*x0**4*x1**3 - 2642791014*x0**4*x1**2 - 185879934*x0**4*x1 - 8832051*x0**4 - 54449991326*x0**3*x1**4 - 5559612670*x0**3*x1**3 - 505302430*x0**3*x1**2 - 38155134*x0**3*x1 - 1993329*x0**3 - 8332372574*x0**2*x1**4 - 903698070*x0**2*x1**3 - 87999950*x0**2*x1**2 - 7217158*x0**2*x1 - 422331*x0**2 - 1071279222*x0*x1**4 - 124953494*x0*x1**3 - 13232726*x0*x1**2 - 1201590*x0*x1 - 81289*x0 - 98378314*x1**4 - 12730562*x1**3 - 1526746*x1**2 - 162578*x1 - 14281",
+          "freeze": [
+            1
+          ],
+          "global_model": "double cover of P1 x P1 branched on smooth (4,4) curve",
+          "good_reduction_certificate": {
+            "charts": [
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 0,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 0,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              },
+              {
+                "gcd": "1",
+                "inverted_x": 1,
+                "inverted_y": 1,
+                "resultant_degrees": [
+                  28,
+                  24
+                ]
+              }
+            ],
+            "prime": 101
+          },
+          "gradient_rank": 2,
+          "normalized_commute": true,
+          "pivot_minor": "2*w",
+          "rank_domain": "w != 0",
+          "ruling_intersection": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "smooth_projective_branch_charts": 4,
+          "table": [
+            [
+              14281,
+              162578,
+              1526746,
+              12730562,
+              98378314
+            ],
+            [
+              81289,
+              1201590,
+              13232726,
+              124953494,
+              1071279222
+            ],
+            [
+              422331,
+              7217158,
+              87999950,
+              903698070,
+              8332372574
+            ],
+            [
+              1993329,
+              38155134,
+              505302430,
+              5559612670,
+              54449991326
+            ],
+            [
+              8832051,
+              185879934,
+              2642791014,
+              30869983918,
+              318688280790
+            ]
+          ],
+          "tangent_fields": [
+            "(2*w,0,G_x)",
+            "(0,2*w,G_y)"
+          ]
+        }
+      ]
+    }
+  ],
+  "schema": "wst-kalmar-gradient-surface/v1",
+  "scope": "exact algebraic slice and tangent identities; classical geometry interpretation; no correspondence to a new Fermat seed or arbitrary Hodge class"
+}
