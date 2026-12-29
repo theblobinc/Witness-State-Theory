@@ -126,8 +126,55 @@ algebraicity, not because of any series.
 | Composite-degree directions in every dimension | Formal generating series in dimension | Already settled finitely: kernel directions exist in SOME dimension by row-count (`exists_nonpair_hodge_of_composite`), and joins propagate instances. A generating series repackages, does not strengthen. |
 | Kalmár Dirichlet series beyond `Re(s) > alpha` | Analytic continuation via zeta functional equation | Values off poles are certifiable as continuation identities; at `s = alpha` there is a pole, so no finite certificate value exists under any summation naming. |
 | Period series of weighted models (e.g. Kalmár `I(t)`, `|t| < 1`) | Tail enclosures like the polygamma lane | Admissible and already the pattern used (`|I - partial| <= |t|^{N+1}/(1-|t|)`-type bounds); certifies period values, not algebraicity of the corresponding classes. |
-| Degrees 44/51/52 | Series/period matching against candidate carriers | Candidate generation only (Gate S0). The certified obstructions are finite and discrete (Gate-1 innovation over the standard lane, Gate-2 integral failure, length 7 fivefold threshold); no analytic identity removes a rank obstruction. |
+| Degrees 44/51/52 | Series/period matching against candidate carriers | Candidate generation only (Gate S0). The certified obstruction is finite and discrete: exact order-2 classes in the standard profile lattice saturation quotient (corrected p=2-inclusive lane); no analytic identity removes a lattice obstruction. |
 | Universal Hodge (arbitrary variety, arbitrary primitive class) | Regularized infinite correspondence sums | Inadmissible: an infinite formal sum of correspondences is not an algebraic cycle. The reversible-operator criterion `RJ = lambda id` with `lambda != 0` requires actual finite algebraic correspondences J, R (interface now Lean-formalized as `reversible_*` / `contractFirst_*`). |
+
+## Kuga–Satake fourfolds instead of K3 surfaces (associate update)
+
+Replacing the plain K3 lane with Kuga–Satake targets is the
+right *shape* of upgrade but does not remove the admission
+problem. The Kuga–Satake construction turns a polarized
+weight-2 Hodge structure of K3 type into an abelian variety
+whose cohomology contains that structure (via the Clifford
+algebra), and for special (e.g. CM / low-rank) data the
+Kuga–Satake variety can be an abelian fourfold. Its uses and
+limits here:
+
+- **Candidate generation (admissible now).** For a target whose
+  weight-2 pieces are K3-type characters, a Kuga–Satake model
+  proposes correspondences into an abelian variety, exactly
+  where the K3 rank gate previously failed to find a surface:
+  the missing realization could be searched on Jacobian/CM
+  factors of Fermat curves and Kuga–Satake abelian varieties
+  rather than on a K3 surface itself. For the order-two
+  carriers at degrees 44/51/52 this gives the analytic/Kalmár
+  lanes a precise job: propose K3-type substructures and
+  period matches for the saturated class `2B` and its missing
+  half `B`.
+- **Not a theorem substitute.** Algebraicity of the
+  Kuga–Satake correspondence itself is the Kuga–Satake Hodge
+  problem — known in important cases, not in general — and the
+  Hodge conjecture for general abelian varieties is also open.
+  Invoking "the class is algebraic on the Kuga–Satake fourfold"
+  therefore relocates Gate 3 rather than passing it: admission
+  still requires explicit equations for the correspondence,
+  a nonzero pairing/projection computation, and transfer
+  rules (the five Lean certificate slots of the eleventh
+  review: correspondence algebraicity, composition, scalar,
+  dual contraction, Galois-orbit descent).
+- **Dimension check.** The priority target
+  `B * epsilon = (7,19,25,51,60,68,87,91)` is a (3,3) character
+  on a Fermat *sixfold* (weight 6), not a weight-2 class, so
+  Kuga–Satake applies only after a join factorization isolates
+  weight-2 factors (surface characters), which are precisely
+  the parts already algebraic by Lefschetz. Any Kuga–Satake
+  route to the missing half must therefore supply the
+  cross-factor correspondence, i.e. solve the same
+  reconstruction problem as `WST-JOIN-DEL-1` in another model.
+
+Status: added as an S0 candidate-generation lane for the
+order-two carriers; no claim in this lab currently passes
+Gate 3 through Kuga–Satake.
 
 ## Bottom line for the associate's proposal
 
