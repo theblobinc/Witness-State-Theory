@@ -118,6 +118,19 @@ The orbit identity is Lean-certified
 uniruledness, and class-transfer steps above remain the audit
 obligations.
 
+Follow-up 8 audit (2026-12-29, DEGREE70_WEIGHTED_QUOTIENT_AUDIT.md):
+carrier-specific hypotheses of Theorems A/B are now
+machine-verified exactly, `F_A` is reduced and irreducible
+(Capelli data), and the cone stratification is complete: `Z` is
+not quasismooth — strata {0},{1},{4},{5},{0,5},{1,4} are singular
+throughout and {0,1,5} is singular exactly where
+`y5^2 + y0^2 y1^2 = 0`; the other 56 supports are smooth. The
+normalization/different route is therefore essential, and the
+bend-and-break step needs the resolution chosen as an isomorphism
+over the smooth locus of the normalization. Remaining external
+inputs are itemized in the audit doc; status upgraded to
+paper-proof with audited carrier inputs.
+
 ## 3. Degree 110: reproduce the known non-diagonal quotient
 
 Source: lelong_ridge, "A Fano S5-quotient of the Fermat fourfold of

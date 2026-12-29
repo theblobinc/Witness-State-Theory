@@ -189,7 +189,15 @@ def build_certificate():
                            "uniruledness and class transfer not "
                            "kernel-formalized; Galois conjugation of "
                            "characters preserves algebraicity",
-             "status": "candidate_alternative_route_external_paper_level"},
+             "status": "paper_proof_with_audited_carrier_inputs "
+                       "(follow-up 8, docs/"
+                       "DEGREE70_WEIGHTED_QUOTIENT_AUDIT.md): Theorem "
+                       "B hypotheses, deg(K_P+Z)=-1, F_A reduced/"
+                       "irreducible and Theorem A character inputs "
+                       "machine-verified; Z not quasismooth (singular "
+                       "strata classified); adjunction, Bertini "
+                       "curve step, bend-and-break and "
+                       "Deligne/Conte-Murre/Shioda remain cited"},
             {"step": "Wi algebraic (Aoki standard cycles)",
              "dependency": "Aoki 1987 Thm 2-1 (odd primes) and the p=2 "
                            "standard curve (Remark 2-2 / Aoki-Shioda)",
