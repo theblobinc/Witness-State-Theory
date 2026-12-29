@@ -1,0 +1,26 @@
+{
+  "source": "Three user-supplied OMA files, 2026-12-29",
+  "files": [
+    {
+      "file": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.lean",
+      "sha256": "a0a64f6d9005f6ef3f0baf9572a99e99f67489f32666d64989c3311ccf205117",
+      "bytes": 5812,
+      "archive": "oma-dec29b-original-H1-R1.zip",
+      "archive_sha256": "d6cfad66550c71501455905451430e9d293e77e2ac5faa4957ccdbe3e490a058"
+    },
+    {
+      "file": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+      "sha256": "48d95094af2a8d0be162dd86155880e1b27046d9987a6cb39f3e5d30e6f76e8f",
+      "bytes": 30868,
+      "archive": "oma-dec29b-original-H2-R1.zip",
+      "archive_sha256": "583aa6c0b0b40aa52abe0e730ed04d9548711292f4a327a75eef0cdb02417a93"
+    },
+    {
+      "file": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H33.lean",
+      "sha256": "0cf32e5b06ae5b6161c3c7db01e359428e6105d675517bc77ec49f95943dbb8d",
+      "bytes": 7751,
+      "archive": "oma-dec29b-original-H33.zip",
+      "archive_sha256": "057bb317a371de53351b7c4c7f282664c57075f896660d30838e366479b2f898"
+    }
+  ]
+}

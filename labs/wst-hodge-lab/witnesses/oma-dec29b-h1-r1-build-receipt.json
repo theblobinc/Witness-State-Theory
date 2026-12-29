@@ -1,0 +1,16 @@
+{
+  "host": "tbi-production-4",
+  "toolchain": "Lean 4.35.0",
+  "project": "/datastore2/xavi-wg/math/Witness-State-Theory/campaign/wst435/proj435",
+  "source": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.lean",
+  "sha256": "a0a64f6d9005f6ef3f0baf9572a99e99f67489f32666d64989c3311ccf205117",
+  "changes": "none; byte-identical to original user file",
+  "original_imports_preserved": true,
+  "dependency_root": "/tmp/wst-oma-imports-20261229b",
+  "command": "lake env bash -c 'export LEAN_PATH=/tmp/wst-oma-imports-20261229b:$LEAN_PATH; lean /tmp/wst-oma-h1-r1-dec29.lean'",
+  "exit_code": 0,
+  "stderr": "",
+  "theorem": "OMA.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1_H1_R1.main",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "scope": "Conditional reduction only: H1 (Segre smoothness), H2 (two-Tate directions), H3 (complementary test bound) remain hypotheses."
+}

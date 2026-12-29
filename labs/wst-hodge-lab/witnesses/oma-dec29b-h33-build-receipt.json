@@ -1,0 +1,37 @@
+{
+  "upload": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H33.lean",
+  "original_sha256": "0cf32e5b06ae5b6161c3c7db01e359428e6105d675517bc77ec49f95943dbb8d",
+  "fixed_sha256": "de7873e5a0ab2db53426631572a8c9206d2e2a673105cff5d9f0ed1c2f88e574",
+  "host": "tbi-production-4",
+  "project": "/datastore2/xavi-wg/math/Witness-State-Theory/campaign/wst435/proj435",
+  "lean": "4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+  "import": "OMAReductions.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1",
+  "import_path": "/tmp/wst-oma-imports-20261229b",
+  "original": {
+    "error_diagnostics": 6,
+    "error_lines": [99, 105, 113, 124, 135, 135],
+    "warning": "push_neg deprecated",
+    "remote_log": "/tmp/wst-oma-h33-20261229b/Original.log"
+  },
+  "repaired": {
+    "exit_code": 0,
+    "stderr": "",
+    "warnings": 0,
+    "theorem": "OMA.solution : OMA.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.H3",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "remote_source": "/tmp/wst-oma-h33-20261229b/Fixed.lean",
+    "remote_log": "/tmp/wst-oma-h33-20261229b/Fixed.log"
+  },
+  "changes": [
+    "Use push Not and explicitly prove the submodule ordering",
+    "Give LinearMap.ker_comp its map arguments",
+    "Correct finrank equality orientation for comapSubtypeEquivOfLe",
+    "Specify the dimension s explicitly for the annihilator subspace",
+    "Use finrank_prod and prodEquivOfIsCompl rather than incompatible complement API",
+    "Pass both complemented subspaces and explicitly typed subtype witness to projection lemma",
+    "Use the prior verified prodCongr rewrite",
+    "Open Module outside WP.HodgeStep for finrank notation",
+    "Add #print axioms OMA.solution"
+  ],
+  "scope": "This proves the abstract finite-dimensional pairing leaf only; does not establish geometric realization or root Hodge claim."
+}
