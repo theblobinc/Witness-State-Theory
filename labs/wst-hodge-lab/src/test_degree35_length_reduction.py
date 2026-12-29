@@ -4,11 +4,14 @@ from collections import Counter
 from degree35_length_reduction import (
     A_LIFT,
     B_REDUCED,
+    CANCELLATION_RULE,
     D_FLAT,
     GAMMA35,
     PAIRS,
     WORDS,
     build_certificate,
+    finite_map_descent,
+    standard_word_audit,
     verify_certificate,
 )
 
@@ -75,6 +78,29 @@ class TestDegree35LengthReduction(unittest.TestCase):
         core = verify_certificate(words=doubled)
         self.assertFalse(core["coefficients_all_plus_one"])
         self.assertEqual(core["word_coefficients_by_name"]["W1"], 2)
+
+    def test_finite_map_descent_inputs(self):
+        d = finite_map_descent()
+        self.assertEqual(d["generic_degree_enumerated"], 128)
+        self.assertTrue(d["character_doubling_A_equals_2_gamma"])
+        self.assertEqual(d["galois_orbit_gamma35_size"], 24)
+        self.assertEqual(d["galois_orbit_A70_size"], 24)
+        self.assertTrue(d["doubling_bijects_rational_orbits"])
+
+    def test_standard_word_audit_w2_rerouted(self):
+        rows = {r["name"]: r for r in standard_word_audit()}
+        for name in ("W1", "W3", "W4", "W5", "W6"):
+            self.assertTrue(
+                rows[name]["def37_conditions"]["p_not_divide_i"], name)
+            self.assertTrue(
+                rows[name]["prop37_lift_reduction"]
+                ["gcd_condition_holds"], name)
+        w2 = rows["W2"]
+        self.assertFalse(w2["def37_conditions"]["p_not_divide_i"])
+        self.assertFalse(
+            w2["prop37_lift_reduction"]["gcd_condition_holds"])
+        self.assertIn("Lefschetz", w2["algebraicity_route"])
+        self.assertEqual(CANCELLATION_RULE["rule_id"], "WST-JOIN-DEL-1")
 
     def test_galois_orbit_and_arithmetic_geometric_separation(self):
         self.assertEqual(self.core["galois_orbit_B_times_37"],

@@ -148,7 +148,11 @@ def singular_stratification():
             else:
                 singular_sublocus.append(
                     {"support": sorted(s),
-                     "transversal": {str(j): v for j, v in trans.items()}})
+                     "transversal": {str(j): v for j, v in trans.items()},
+                     "singular_equation_on_stratum": (
+                         "y5^2 + y0^2*y1^2 = 0 (from dF/dy4 = "
+                         "y1*(y5^2 + y0^2*y1^2) on this stratum; "
+                         "symbolically checked)")})
     return {"smooth_strata": smooth,
             "singular_entire_strata": singular_entire,
             "singular_sublocus_strata": singular_sublocus,
@@ -178,7 +182,63 @@ def gradient_spot_checks():
     g, fv = at([1, 1, 0, 0, 0, 1])
     checks["stratum_{0,1,5}_generic_point_dFdy4_nonzero"] = bool(
         fv == 0 and g[4] != 0)
+    on_stratum = sp.expand(grad[4].subs({y[2]: 0, y[3]: 0, y[4]: 0}))
+    checks["stratum_{0,1,5}_dFdy4_equals_y1*(y5^2+y0^2*y1^2)"] = bool(
+        sp.expand(on_stratum - (y[1] * y[5] ** 2
+                                + y[0] ** 2 * y[1] ** 3)) == 0)
     return checks
+
+
+def coarse_projective_analysis(strat):
+    """Coarse Y in P(w): cone-smooth strata with nontrivial stabilizer
+    can still be coarse-singular; bound Sing(Y) and Sing(P) cap Y.
+    Cone smoothness is never conflated with coarse smoothness."""
+    supp = [{j for j in range(6) if A[i][j]} for i in range(6)]
+    status = {}
+    for s in strat["smooth_strata"]:
+        status[tuple(s)] = "cone_smooth"
+    for s in strat["singular_entire_strata"]:
+        status[tuple(s)] = "cone_singular_entire"
+    for entry in strat["singular_sublocus_strata"]:
+        status[tuple(entry["support"])] = "cone_singular_sublocus"
+
+    def meet_dim(s):
+        live = [i for i in range(6) if supp[i] <= set(s)]
+        if not live:
+            return len(s) - 1  # stratum contained in Y
+        if len(live) == 1:
+            return -1  # single monomial, nonzero on the open stratum
+        return len(s) - 2  # hypersurface in the projective stratum
+
+    sing_bound, ambient_bound, examples = -1, -1, []
+    for size in range(1, 7):
+        for s in combinations(range(6), size):
+            g = 0
+            for j in s:
+                g = gcd(g, W[j])
+            st = status.get(s)
+            md = meet_dim(s)
+            if md < 0:
+                continue
+            if g > 1:
+                ambient_bound = max(ambient_bound, md)
+            if st == "cone_singular_entire" or g > 1:
+                sing_bound = max(sing_bound, md)
+                if md >= 1:
+                    examples.append({"support": list(s), "stabilizer": g,
+                                     "cone_status": st, "meet_dim": md})
+            elif st == "cone_singular_sublocus":
+                sing_bound = max(sing_bound, md - 1)
+    return {
+        "coarse_singular_dimension_upper_bound": sing_bound,
+        "ambient_singular_meet_Y_dimension_upper_bound": ambient_bound,
+        "no_prime_divisor_of_Y_in_singular_loci": bool(
+            max(sing_bound, ambient_bound) < 3),
+        "potentially_coarse_singular_strata_dim_ge_1": examples,
+        "note": ("Upper bounds only: a cone-smooth stratum with "
+                 "stabilizer > 1 is counted as potentially "
+                 "coarse-singular without a pseudoreflection check"),
+    }
 
 
 def build_report():
@@ -247,6 +307,73 @@ def build_report():
         "singular_stratification_of_cone": strat,
         "quasismooth": False,
         "gradient_spot_checks_sympy": gradient_spot_checks(),
+        "coarse_projective_analysis": coarse_projective_analysis(strat),
+        "normality_certificate": {
+            "affine_cone_dimension": 5,
+            "affine_singular_locus_dimension": max(
+                [len(s) for s in strat["singular_entire_strata"]]
+                + [len(e["support"]) - 1
+                   for e in strat["singular_sublocus_strata"]] + [0]),
+            "singular_codimension_lower_bound": 3,
+            "serre_R1_input": (
+                "cone singular locus dimension 2 in the 5-fold "
+                "cone, codimension 3 >= 2 (classification above; "
+                "vertex included as dimension 0)"),
+            "serre_S2_input": (
+                "irreducible hypersurface in smooth A^6 is "
+                "Cohen-Macaulay (cited standard theorem)"),
+            "serre_normality_inputs_verified": bool(
+                not strat["unresolved_strata"]
+                and strat["singular_entire_strata"]
+                == [[0], [1], [4], [5], [0, 5], [1, 4]]),
+            "Y_normal_conclusion": (
+                "cone ring normal by Serre R1+S2; Y = Proj of the "
+                "normal graded cone ring is normal (cited)"),
+            "normalization_required": False,
+            "different_vanishes_argument": (
+                "K_Y = O_Y(-1) as Q-Weil class: equality of Weil "
+                "classes on the normal Y is checked at codim-1 "
+                "points; no prime divisor of Y lies in Sing(Y) or "
+                "in Sing(P) cap Y (dimension bounds in "
+                "coarse_projective_analysis), where ordinary "
+                "adjunction in the smooth ambient chart applies. "
+                "This replaces the general effective-different "
+                "step for this carrier"),
+        },
+        "canonical_intersection_certificate": {
+            "weighted_hyperplane_top_intersection": str(
+                Q(row_degrees[0], 1) / Q(
+                    W[0] * W[1] * W[2] * W[3] * W[4] * W[5], 1)),
+            "formula_H4_on_Y": "d/(prod w) = 10/24 = 5/12",
+            "curve_class": "(6kH)^3, three general members of "
+                           "|O_Y(6k)|, k >= 1 sufficiently ample",
+            "canonical_curve_intersection_coefficient": int(
+                -Q(6 ** 3, 1) * Q(5, 12)),
+            "K_Y_dot_C": "-90 k^3",
+            "uniruledness_route": (
+                "such CI curves move in a covering family, so "
+                "their class is movable; K_Y.C < 0 passes to a "
+                "resolution iso over the smooth locus (curve "
+                "chosen disjoint from Sing Y, dimension <= 1 by "
+                "the coarse bound), hence K of the resolution "
+                "is not pseudoeffective and BDPP gives uniruled; "
+                "Miyaoka-Mori bend-and-break is the alternative "
+                "cited route"),
+        },
+        "rational_galois_orbit": {
+            "orbit_size_sorted_words": len({
+                tuple(sorted((t * a) % M for a in ALPHA))
+                for t in units_list}),
+            "B_in_alpha_orbit": tuple(sorted(
+                (53 * a) % M for a in ALPHA)) == tuple(B_CARRIER),
+            "unit_53_is_inverse_of_37_mod_70": (37 * 53) % M == 1,
+            "rational_projector_note": (
+                "individual V(alpha) projector is cyclotomic; "
+                "the rational Hodge structure is the full Galois "
+                "orbit sum, and algebraicity of one line gives "
+                "the whole orbit because Alg_Q (x) C is defined "
+                "over Q (MMRV Remark 3.2 / Cor. 3.1 form)"),
+        },
         "theoremA_character_inputs": {
             "alpha_entries_nonzero_mod_70": all(a % M for a in ALPHA),
             "alpha_sum_in_Z_mod_70": sum(ALPHA) % M,
@@ -303,9 +430,13 @@ def build_report():
             "Conditional on the ledger, V(alpha) is algebraic, "
             "hence so is the Galois-orbit carrier B. This replaces "
             "the disputed Kang step for this exact carrier only. "
-            "gamma35 algebraicity still needs the degree-35 "
-            "ledger's remaining steps and the A -> gamma35 lift "
-            "descent; no universal or new Hodge claim is made."),
+            "Eighth checkpoint: Y is normal (normalization not "
+            "required), K_Y = O_Y(-1) with K_Y.C = -90 k^3 on "
+            "movable CI curves, and the degree-35 finite-map "
+            "descent is closed at paper-proof level in "
+            "degree35_length_reduction.py; gamma35 still needs "
+            "the cited Aoki projections and join/deletion rule. "
+            "No universal or new Hodge claim is made."),
     }
 
 

@@ -101,17 +101,66 @@ computed; the source's Theorem B proof is written to allow it.
    permutations and a cyclotomic automorphism, so the conclusion
    transfers to `B`.
 
+## Eighth-checkpoint strengthening: Y is normal, no normalization needed
+
+ChatGPT's eighth review proposed deriving normality and an exact
+negative canonical intersection for this carrier. Verified here
+with the codimension-one care that step requires
+(`normality_certificate`, `coarse_projective_analysis`, and
+`canonical_intersection_certificate` in the audit script):
+
+- The affine cone has dimension 5 and singular locus of
+  dimension exactly 2 (the `{0,5}` and `{1,4}` strata and the
+  `{0,1,5}` quadric sublocus, whose equation
+  `y5^2 + y0^2 y1^2 = 0` is now symbolically verified from
+  `dF/dy4 = y1 (y5^2 + y0^2 y1^2)`), so the cone singular
+  codimension is >= 3. An irreducible hypersurface in `A^6` is
+  Cohen–Macaulay, so Serre's criterion (R1 + S2, both cited
+  theorems with machine-verified inputs) gives cone normality,
+  and `Y = Proj` of the normal graded cone ring is normal.
+  `normalization_required = False` for this carrier.
+- Cone smoothness is not conflated with coarse smoothness: with
+  stabilizers `gcd(w_j : j in S)` counted as potentially
+  coarse-singular, `dim Sing(Y) <= 1` and
+  `dim (Sing(P) cap Y) <= 1`, so no prime divisor of Y lies in
+  either singular locus. Hence the different vanishes: on the
+  normal Y, `K_Y = O_Y(10 - 11) = O_Y(-1)` as a Q-Weil class,
+  checked at codimension-one points where the ambient chart is
+  smooth. This replaces the general effective-different step
+  for this carrier (Kollár's adjunction remains the fallback).
+- Intersection numbers are exact: `H^4 = d/(prod w) = 10/24
+  = 5/12` for `H = O_Y(1)`, and for a general complete
+  intersection curve from three members of `|O_Y(6k)|`,
+  `K_Y . C = -(6k)^3 * 5/12 = -90 k^3`. Such curves move in a
+  covering family (movable class), can be chosen disjoint from
+  `Sing(Y)` (dimension <= 1), and pass to a resolution that is
+  an isomorphism over the smooth locus; the resolution's
+  canonical class is then not pseudoeffective, so BDPP (or
+  Miyaoka–Mori bend-and-break) gives uniruledness, and
+  Conte–Murre gives algebraicity of its Hodge classes.
+- Rationality of the transfer is through the full Galois orbit
+  (24 sorted words, freely permuted by `(Z/70)^x`; `B` is the
+  53-multiple of `alpha`, 53 being the inverse of 37 mod 70) —
+  never through an individual cyclotomic projector treated as
+  rational.
+
 ## Status after this audit
 
 For this exact carrier, every hypothesis that is finite and
-checkable is now machine-verified, the singular locus that the
-normalization must handle is classified, and the remaining
-dependencies are named published theorems plus two argument steps
-(Bertini curve choice, bend-and-break via the strengthened
-resolution choice) that are standard in form but not formalized.
-The source remains an unrefereed online report, so `V(B)`
-algebraic is classified here as **paper-proof with audited
-carrier inputs**, one level below machine-verified geometry.
-`gamma35` still additionally needs the degree-35 ledger's
-Aoki/Ran–Shioda and cancellation steps and the `A -> gamma35`
-lift descent. No new or universal Hodge claim follows.
+checkable is now machine-verified, Y is normal with an exact
+negative canonical intersection `-90 k^3`, and the remaining
+dependencies are named published theorems (Serre normality,
+BDPP or Miyaoka–Mori, Conte–Murre, Deligne, Shioda) plus the
+Bertini curve choice. The source for the quotient criterion
+remains an unrefereed online report, so `V(B)` algebraic is
+classified here as **paper-proof with audited carrier inputs**,
+one level below machine-verified geometry. At the eighth
+checkpoint the degree-35 side also closed its finite-map
+descent at paper-proof level and audited each standard word
+(see DEGREE35_LENGTH_REDUCTION.md); the remaining degree-35
+obligations are the cited Aoki cycle-class computations and
+the join/deletion realization rule. No new or universal Hodge
+claim follows; the Millennium-scale obligation (a detecting
+algebraic correspondence for every nonzero primitive rational
+Hodge class on an arbitrary smooth projective variety) is a
+separate theorem that none of these carrier arguments touches.

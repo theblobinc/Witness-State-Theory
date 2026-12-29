@@ -66,3 +66,57 @@ therefore classified in this lab as a literature-backed geometric
 reconstruction task, not an open case to search blindly. Next:
 parameterized positive length-reduction optimizer (the verifier
 here is its output format), then exceptional degrees 44/51/52.
+
+## Eighth checkpoint: descent closed, per-word audit, cancellation rule
+
+**Finite-map descent (Priority D, closed at paper-proof level).**
+The coordinate-squaring map `f: X_70^6 -> X_35^6`,
+`[x_i] -> [x_i^2]` on `P^7`, restricts to the Fermat sixfolds,
+is finite of generic degree `2^7 = 128` (2^8 sign choices modulo
+the diagonal sign; enumerated), and doubles characters by
+equivariance, so `f^* V(gamma35) = V(A)`. Doubling bijects the
+rational Galois orbits (both of size 24, machine-checked).
+Since `f_* f^* = 128` on rational Chow/cohomology for a finite
+surjective morphism (Fulton; MMRV Prop. 3.2(18) is the same
+statement for lifts via this covering map),
+`gamma35 = (1/128) f_* f^* gamma35` over Q: algebraicity of the
+full rational orbit of `A` implies algebraicity of `gamma35`.
+Machine inputs are in `finite_map_descent()`; the pushforward
+theorem is cited, not formalized.
+
+**Per-word standard audit (Priority B).** Against MMRV
+Def. 3.7 (p-standard `s_{p,i}`, needs `k >= 3`, `p ∤ i`, and the
+`S^n_d` case list) and Prop. 3.7's lift reduction
+(`gcd(i,d) = gcd(i,k)`), machine-checked in
+`standard_word_audit()`: W1 (p=2, i=17), W3–W5 (p=5, i=2,4,6),
+W6 (p=7, i=4) all qualify, each reducing to a unit `j mod 35`.
+**W2 does not**: its `i = 22` is divisible by 2 and also fails
+the gcd lift condition, so citing it as Aoki standard was
+wrong; its correct route is Lefschetz (1,1) on the Fermat
+surface (`B^2_70 = C^2_70`, MMRV Remark 3.9), as a length-4
+Hodge character. Nonzero character projections for the
+qualifying words are the Aoki–Shioda cycle-class computations
+(Aok87; VL22 Thm 1.1 as cited by MMRV Prop. 3.7); only the
+degree-25 instance is independently replayed in this lab.
+Fields of definition are the explicit Def. 3.8 complete
+intersections over cyclotomic/Kummer fields; per-word
+coefficient extraction beyond degree 25 remains open.
+
+**Cancellation rule (Priority C).** Recorded as reusable rule
+`WST-JOIN-DEL-1` in the certificate: if `alpha` is algebraic
+then `alpha'` is algebraic iff `alpha * alpha'` is (MMRV
+Prop. 3.5(ii), extended to all tuples by Prop. 3.8; geometric
+inputs DFVL23 Thm 1.2 join formula, Shioda Thm II inductive
+structure, MMRV Cor. 3.1; linear pairs by Prop. 3.6). Admission
+conditions: each factor certified separately, exact positive
+multiset identity, and never lattice division of a doubled
+profile. The proof chain is cited, not Lean-formalized.
+
+With the eighth-checkpoint normality strengthening of the
+degree-70 carrier, every degree-35 ledger row is now either
+machine-verified or a named cited theorem with an exact
+reference; the remaining non-formalized geometric inputs are
+the Aoki projections and the join/deletion proof. `gamma35`
+algebraicity is therefore paper-proof conditional on those
+cited inputs — still not a machine-verified geometric theorem
+and not a universal Hodge claim.
