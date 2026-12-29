@@ -1,0 +1,1160 @@
+{
+  "cells": [
+    {
+      "ambient_H2_rank": 2,
+      "cell": {
+        "dimension": 0,
+        "name": "zero",
+        "predicate": "v=0,u=0",
+        "sample": [
+          0,
+          0
+        ],
+        "vertex": 0
+      },
+      "components": [
+        {
+          "cycle_sparse": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              -1
+            ],
+            [
+              5,
+              -1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              -1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              -1
+            ]
+          ],
+          "functional": 1,
+          "kind": "horizontal",
+          "pairings": [
+            1,
+            0
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 0
+        }
+      ],
+      "image_rank": 2,
+      "independent_gate": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 2,
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected"
+      },
+      "rational_boundary_ranks": {
+        "ambient_down": 133,
+        "ambient_up": 289,
+        "support_down": 10
+      },
+      "reconstruction_sparse": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "support_H2_rank": 2,
+      "support_f_vector": [
+        9,
+        18,
+        12,
+        0,
+        0
+      ],
+      "target_pairing": -2
+    },
+    {
+      "ambient_H2_rank": 2,
+      "cell": {
+        "dimension": 0,
+        "name": "infinity",
+        "predicate": "s=0",
+        "sample": null,
+        "vertex": 1
+      },
+      "components": [
+        {
+          "cycle_sparse": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              -1
+            ],
+            [
+              5,
+              -1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              11,
+              -1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              14,
+              -1
+            ]
+          ],
+          "functional": 1,
+          "kind": "horizontal",
+          "pairings": [
+            1,
+            0
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              -1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              15,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 1
+        }
+      ],
+      "image_rank": 2,
+      "independent_gate": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected"
+      },
+      "rational_boundary_ranks": {
+        "ambient_down": 133,
+        "ambient_up": 289,
+        "support_down": 13
+      },
+      "reconstruction_sparse": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          -1
+        ],
+        [
+          13,
+          -1
+        ],
+        [
+          14,
+          1
+        ]
+      ],
+      "support_H2_rank": 3,
+      "support_f_vector": [
+        12,
+        24,
+        16,
+        0,
+        0
+      ],
+      "target_pairing": -2
+    },
+    {
+      "ambient_H2_rank": 2,
+      "cell": {
+        "dimension": 1,
+        "name": "positive_real",
+        "predicate": "v=0,u>0",
+        "sample": [
+          1,
+          0
+        ],
+        "vertex": 2
+      },
+      "components": [
+        {
+          "cycle_sparse": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              -1
+            ],
+            [
+              5,
+              -1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              -1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              -1
+            ]
+          ],
+          "functional": 1,
+          "kind": "horizontal",
+          "pairings": [
+            1,
+            0
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              -1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 2
+        }
+      ],
+      "image_rank": 2,
+      "independent_gate": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected"
+      },
+      "rational_boundary_ranks": {
+        "ambient_down": 133,
+        "ambient_up": 289,
+        "support_down": 13
+      },
+      "reconstruction_sparse": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "support_H2_rank": 3,
+      "support_f_vector": [
+        12,
+        24,
+        16,
+        0,
+        0
+      ],
+      "target_pairing": -2
+    },
+    {
+      "ambient_H2_rank": 2,
+      "cell": {
+        "dimension": 1,
+        "name": "negative_real",
+        "predicate": "v=0,u<0",
+        "sample": [
+          -1,
+          0
+        ],
+        "vertex": 3
+      },
+      "components": [
+        {
+          "cycle_sparse": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              -1
+            ],
+            [
+              5,
+              -1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              -1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              -1
+            ]
+          ],
+          "functional": 1,
+          "kind": "horizontal",
+          "pairings": [
+            1,
+            0
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              -1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 3
+        }
+      ],
+      "image_rank": 2,
+      "independent_gate": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected"
+      },
+      "rational_boundary_ranks": {
+        "ambient_down": 133,
+        "ambient_up": 289,
+        "support_down": 13
+      },
+      "reconstruction_sparse": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "support_H2_rank": 3,
+      "support_f_vector": [
+        12,
+        24,
+        16,
+        0,
+        0
+      ],
+      "target_pairing": -2
+    },
+    {
+      "ambient_H2_rank": 2,
+      "cell": {
+        "dimension": 2,
+        "name": "upper_half_plane",
+        "predicate": "v>0",
+        "sample": [
+          0,
+          1
+        ],
+        "vertex": 4
+      },
+      "components": [
+        {
+          "cycle_sparse": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              -1
+            ],
+            [
+              5,
+              -1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              -1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              -1
+            ]
+          ],
+          "functional": 1,
+          "kind": "horizontal",
+          "pairings": [
+            1,
+            0
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              -1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 4
+        }
+      ],
+      "image_rank": 2,
+      "independent_gate": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected"
+      },
+      "rational_boundary_ranks": {
+        "ambient_down": 133,
+        "ambient_up": 289,
+        "support_down": 13
+      },
+      "reconstruction_sparse": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "support_H2_rank": 3,
+      "support_f_vector": [
+        12,
+        24,
+        16,
+        0,
+        0
+      ],
+      "target_pairing": -2
+    },
+    {
+      "ambient_H2_rank": 2,
+      "cell": {
+        "dimension": 2,
+        "name": "lower_half_plane",
+        "predicate": "v<0",
+        "sample": [
+          0,
+          -1
+        ],
+        "vertex": 5
+      },
+      "components": [
+        {
+          "cycle_sparse": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              -1
+            ],
+            [
+              5,
+              -1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              -1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              -1
+            ]
+          ],
+          "functional": 1,
+          "kind": "horizontal",
+          "pairings": [
+            1,
+            0
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 0
+        },
+        {
+          "cycle_sparse": [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              -1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              -1
+            ]
+          ],
+          "functional": -1,
+          "kind": "vertical",
+          "pairings": [
+            0,
+            1
+          ],
+          "vertex": 5
+        }
+      ],
+      "image_rank": 2,
+      "independent_gate": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected"
+      },
+      "rational_boundary_ranks": {
+        "ambient_down": 133,
+        "ambient_up": 289,
+        "support_down": 13
+      },
+      "reconstruction_sparse": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "support_H2_rank": 3,
+      "support_f_vector": [
+        12,
+        24,
+        16,
+        0,
+        0
+      ],
+      "target_pairing": -2
+    }
+  ],
+  "geometry": {
+    "cell_convexity": "finite non-singleton cells are affine half planes or rays; straight-line path from representative stays in cell",
+    "cell_partition_rule": "singleton infinity; sign(v) then sign(u) if v=0",
+    "projective_parameter": "[s:t], affine t/s=u+iv",
+    "segrefamily_equations": [
+      "z00*z11-z01*z10",
+      "s*z11*z10-t*z11*z00",
+      "s*z11^2-t*z11*z01"
+    ],
+    "support": "(u1=0 or s*u1-t*u0=0) or v1=0, reduced",
+    "trivialization": "z -> (parameter/representative)*z on first CP1; identity on second CP1 and at singleton parameter cells",
+    "trivialization_identity": "f_t((t/a)*z)=(t/a)^2*f_a(z)"
+  },
+  "schema": "wst-hodge-parameter-cell-frontend/v1",
+  "scope": "Explicit CP1 x CP1 family; exact finite replay with classical radial sphere and staircase product geometry, not general CAD or Lean topological proof.",
+  "triangulation": {
+    "ambient_f_vector": [
+      24,
+      156,
+      424,
+      480,
+      192
+    ],
+    "construction": "oriented boundaries of convex octahedron and tetrahedron, radial homeomorphisms to S2 then ordered staircase product",
+    "order": "lexicographic sorted vertex pairs and simplices",
+    "sphere_vertices": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    ]
+  }
+}

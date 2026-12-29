@@ -1,0 +1,466 @@
+{
+  "cases": {
+    "segre_primitive": {
+      "counts": {
+        "detected": 6,
+        "distinct_support_scopes": 6,
+        "groups": 3,
+        "leaves": 3,
+        "proved_geometric_bridges": 0,
+        "scoped_zero": 0,
+        "target_reconstructed": 1
+      },
+      "input_sha256": "9181ae5771110a2dfe172f95328676420960ef2ed603f79f2c460270d580164d",
+      "report_sha256": "06377cc41f13f8bee969aafd24556bec5904be51adc7cb8bb3669100b62f2dc8",
+      "schema": "wst-hodge-recursive-support-compact/v1",
+      "scope": "Exact chain algebra on identified supplied chain maps only. No geometric provenance is verified here; sums are sums of the supplied homology images. No global Hodge or geometric-union completeness claim. Path costs are a deterministic proxy 1+sum(support chain dimensions)^2 per direct receipt; not runtime or minimum DAG size.",
+      "supports": {
+        "A": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 1,
+            "cycle": [
+              "1"
+            ],
+            "image": [
+              "1",
+              "0",
+              "0"
+            ],
+            "image_homology_rank": 1,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "separator": [
+                "0",
+                "1",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "-1"
+            }
+          },
+          "selected_result_rule": "verified_detector_or_row_factor",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "AB": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              2
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 2,
+            "cycle": [
+              "1",
+              "0"
+            ],
+            "image": [
+              "1",
+              "0",
+              "0"
+            ],
+            "image_homology_rank": 2,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "separator": [
+                "0",
+                "1",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "-1"
+            }
+          },
+          "selected_result_rule": "detector_inherits_to_sum",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "ABC": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              2
+            ],
+            "C": [
+              2,
+              3
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 3,
+            "cycle": [
+              "1",
+              "0",
+              "0"
+            ],
+            "image": [
+              "1",
+              "0",
+              "0"
+            ],
+            "image_homology_rank": 3,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "boundary_chain": [],
+              "cycle": [
+                "1",
+                "1",
+                "-1"
+              ],
+              "status": "reconstructed_mod_boundary"
+            }
+          },
+          "selected_result_rule": "detector_inherits_to_sum",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "AC": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ],
+            "C": [
+              1,
+              2
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 2,
+            "cycle": [
+              "1",
+              "0"
+            ],
+            "image": [
+              "1",
+              "0",
+              "0"
+            ],
+            "image_homology_rank": 2,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "separator": [
+                "0",
+                "0",
+                "1"
+              ],
+              "status": "outside_supplied_image",
+              "value": "1"
+            }
+          },
+          "selected_result_rule": "detector_inherits_to_sum",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "B": {
+          "leaf_middle_slices": {
+            "B": [
+              0,
+              1
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 1,
+            "cycle": [
+              "1"
+            ],
+            "image": [
+              "0",
+              "0",
+              "1"
+            ],
+            "image_homology_rank": 1,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "separator": [
+                "1",
+                "0",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "1"
+            }
+          },
+          "selected_result_rule": "verified_detector_or_row_factor",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "C": {
+          "leaf_middle_slices": {
+            "C": [
+              0,
+              1
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 1,
+            "cycle": [
+              "1"
+            ],
+            "image": [
+              "0",
+              "1",
+              "0"
+            ],
+            "image_homology_rank": 1,
+            "pairing": "-1",
+            "status": "detected",
+            "target": {
+              "separator": [
+                "1",
+                "0",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "1"
+            }
+          },
+          "selected_result_rule": "verified_detector_or_row_factor",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        }
+      }
+    },
+    "segre_scoped_zero": {
+      "counts": {
+        "detected": 3,
+        "distinct_support_scopes": 6,
+        "groups": 3,
+        "leaves": 3,
+        "proved_geometric_bridges": 0,
+        "scoped_zero": 3,
+        "target_reconstructed": 1
+      },
+      "input_sha256": "4c7cf61a8f03347dada73eb35a030a3434cd0c5ed5e419c1b1d777133f3e6da4",
+      "report_sha256": "33c3177427c37fea78a5169f96fc7fb60f0b4a1e884de95b9e531fe19d96235f",
+      "schema": "wst-hodge-recursive-support-compact/v1",
+      "scope": "Exact chain algebra on identified supplied chain maps only. No geometric provenance is verified here; sums are sums of the supplied homology images. No global Hodge or geometric-union completeness claim. Path costs are a deterministic proxy 1+sum(support chain dimensions)^2 per direct receipt; not runtime or minimum DAG size.",
+      "supports": {
+        "A": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 1,
+            "equation": "lambda*f_middle = row_factor^T*dY_down",
+            "image_homology_rank": 1,
+            "row_factor": [],
+            "status": "zero_on_supplied_support_homology",
+            "target": {
+              "separator": [
+                "0",
+                "1",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "-1"
+            }
+          },
+          "selected_result_rule": "verified_detector_or_row_factor",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "AB": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              2
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 2,
+            "equation": "lambda*f_middle = row_factor^T*dY_down",
+            "image_homology_rank": 2,
+            "row_factor": [],
+            "status": "zero_on_supplied_support_homology",
+            "target": {
+              "separator": [
+                "0",
+                "1",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "-1"
+            }
+          },
+          "selected_result_rule": "all_children_zero_on_sum",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "ABC": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              2
+            ],
+            "C": [
+              2,
+              3
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 3,
+            "cycle": [
+              "0",
+              "0",
+              "1"
+            ],
+            "image": [
+              "0",
+              "1",
+              "0"
+            ],
+            "image_homology_rank": 3,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "boundary_chain": [],
+              "cycle": [
+                "1",
+                "1",
+                "-1"
+              ],
+              "status": "reconstructed_mod_boundary"
+            }
+          },
+          "selected_result_rule": "detector_inherits_to_sum",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "AC": {
+          "leaf_middle_slices": {
+            "A": [
+              0,
+              1
+            ],
+            "C": [
+              1,
+              2
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 2,
+            "cycle": [
+              "0",
+              "1"
+            ],
+            "image": [
+              "0",
+              "1",
+              "0"
+            ],
+            "image_homology_rank": 2,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "separator": [
+                "0",
+                "0",
+                "1"
+              ],
+              "status": "outside_supplied_image",
+              "value": "1"
+            }
+          },
+          "selected_result_rule": "detector_inherits_to_sum",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "B": {
+          "leaf_middle_slices": {
+            "B": [
+              0,
+              1
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 1,
+            "equation": "lambda*f_middle = row_factor^T*dY_down",
+            "image_homology_rank": 1,
+            "row_factor": [],
+            "status": "zero_on_supplied_support_homology",
+            "target": {
+              "separator": [
+                "1",
+                "0",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "1"
+            }
+          },
+          "selected_result_rule": "verified_detector_or_row_factor",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        },
+        "C": {
+          "leaf_middle_slices": {
+            "C": [
+              0,
+              1
+            ]
+          },
+          "receipt": {
+            "Hq_X_dim": 3,
+            "Hq_Y_dim": 1,
+            "cycle": [
+              "1"
+            ],
+            "image": [
+              "0",
+              "1",
+              "0"
+            ],
+            "image_homology_rank": 1,
+            "pairing": "1",
+            "status": "detected",
+            "target": {
+              "separator": [
+                "1",
+                "0",
+                "0"
+              ],
+              "status": "outside_supplied_image",
+              "value": "1"
+            }
+          },
+          "selected_result_rule": "verified_detector_or_row_factor",
+          "selected_target_rule": "verified_target_reconstruction_or_separator"
+        }
+      }
+    }
+  },
+  "schema": "wst-hodge-recursive-support-controls/v1",
+  "scope": "Exact chain algebra on identified supplied chain maps only. No geometric provenance is verified here; sums are sums of the supplied homology images. No global Hodge or geometric-union completeness claim. Path costs are a deterministic proxy 1+sum(support chain dimensions)^2 per direct receipt; not runtime or minimum DAG size."
+}

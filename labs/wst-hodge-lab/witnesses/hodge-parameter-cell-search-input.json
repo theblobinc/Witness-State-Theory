@@ -1,0 +1,233 @@
+{
+  "ambient": {
+    "dims": [
+      0,
+      2,
+      0
+    ],
+    "down": [],
+    "up": [
+      [],
+      []
+    ]
+  },
+  "functional": [
+    1,
+    -1
+  ],
+  "groups": [
+    {
+      "children": [
+        "zero",
+        "infinity",
+        "positive_real",
+        "negative_real",
+        "upper_half_plane",
+        "lower_half_plane"
+      ],
+      "name": "parameter_family"
+    }
+  ],
+  "leaves": [
+    {
+      "Y": {
+        "dims": [
+          0,
+          2,
+          0
+        ],
+        "down": [],
+        "up": [
+          [],
+          []
+        ]
+      },
+      "map": {
+        "lower": [],
+        "middle": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper": []
+      },
+      "name": "zero",
+      "provenance_ref": "wst-hodge-parameter-cell-frontend/v1:zero"
+    },
+    {
+      "Y": {
+        "dims": [
+          0,
+          3,
+          0
+        ],
+        "down": [],
+        "up": [
+          [],
+          [],
+          []
+        ]
+      },
+      "map": {
+        "lower": [],
+        "middle": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "upper": []
+      },
+      "name": "infinity",
+      "provenance_ref": "wst-hodge-parameter-cell-frontend/v1:infinity"
+    },
+    {
+      "Y": {
+        "dims": [
+          0,
+          3,
+          0
+        ],
+        "down": [],
+        "up": [
+          [],
+          [],
+          []
+        ]
+      },
+      "map": {
+        "lower": [],
+        "middle": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "upper": []
+      },
+      "name": "positive_real",
+      "provenance_ref": "wst-hodge-parameter-cell-frontend/v1:positive_real"
+    },
+    {
+      "Y": {
+        "dims": [
+          0,
+          3,
+          0
+        ],
+        "down": [],
+        "up": [
+          [],
+          [],
+          []
+        ]
+      },
+      "map": {
+        "lower": [],
+        "middle": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "upper": []
+      },
+      "name": "negative_real",
+      "provenance_ref": "wst-hodge-parameter-cell-frontend/v1:negative_real"
+    },
+    {
+      "Y": {
+        "dims": [
+          0,
+          3,
+          0
+        ],
+        "down": [],
+        "up": [
+          [],
+          [],
+          []
+        ]
+      },
+      "map": {
+        "lower": [],
+        "middle": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "upper": []
+      },
+      "name": "upper_half_plane",
+      "provenance_ref": "wst-hodge-parameter-cell-frontend/v1:upper_half_plane"
+    },
+    {
+      "Y": {
+        "dims": [
+          0,
+          3,
+          0
+        ],
+        "down": [],
+        "up": [
+          [],
+          [],
+          []
+        ]
+      },
+      "map": {
+        "lower": [],
+        "middle": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "upper": []
+      },
+      "name": "lower_half_plane",
+      "provenance_ref": "wst-hodge-parameter-cell-frontend/v1:lower_half_plane"
+    }
+  ],
+  "schema": "wst-hodge-support-search/v1",
+  "target": [
+    -1,
+    1
+  ]
+}

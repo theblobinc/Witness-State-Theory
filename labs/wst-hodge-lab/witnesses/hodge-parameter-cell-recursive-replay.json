@@ -1,0 +1,308 @@
+{
+  "counts": {
+    "detected": 7,
+    "distinct_support_scopes": 7,
+    "groups": 1,
+    "leaves": 6,
+    "proved_geometric_bridges": 0,
+    "scoped_zero": 0,
+    "target_reconstructed": 7
+  },
+  "input_sha256": "c44ecefa705c17a1fad45de8a378b7289b5b381ccf43c437bd4c4e34e9fb96c3",
+  "report_sha256": "d6a444e8ab755495ebf4119e8fc350fdaab21ef98d23694dc0174cafaebf3a9f",
+  "schema": "wst-hodge-recursive-support-compact/v1",
+  "scope": "Exact chain algebra on identified supplied chain maps only. No geometric provenance is verified here; sums are sums of the supplied homology images. No global Hodge or geometric-union completeness claim. Path costs are a deterministic proxy 1+sum(support chain dimensions)^2 per direct receipt; not runtime or minimum DAG size.",
+  "supports": {
+    "infinity": {
+      "leaf_middle_slices": {
+        "infinity": [
+          0,
+          3
+        ]
+      },
+      "receipt": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "cycle": [
+          "1",
+          "0",
+          "0"
+        ],
+        "image": [
+          "1",
+          "0"
+        ],
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected",
+        "target": {
+          "boundary_chain": [],
+          "cycle": [
+            "-1",
+            "1",
+            "0"
+          ],
+          "status": "reconstructed_mod_boundary"
+        }
+      },
+      "selected_result_rule": "verified_detector_or_row_factor",
+      "selected_target_rule": "verified_target_reconstruction_or_separator"
+    },
+    "lower_half_plane": {
+      "leaf_middle_slices": {
+        "lower_half_plane": [
+          0,
+          3
+        ]
+      },
+      "receipt": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "cycle": [
+          "1",
+          "0",
+          "0"
+        ],
+        "image": [
+          "1",
+          "0"
+        ],
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected",
+        "target": {
+          "boundary_chain": [],
+          "cycle": [
+            "-1",
+            "1",
+            "0"
+          ],
+          "status": "reconstructed_mod_boundary"
+        }
+      },
+      "selected_result_rule": "verified_detector_or_row_factor",
+      "selected_target_rule": "verified_target_reconstruction_or_separator"
+    },
+    "negative_real": {
+      "leaf_middle_slices": {
+        "negative_real": [
+          0,
+          3
+        ]
+      },
+      "receipt": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "cycle": [
+          "1",
+          "0",
+          "0"
+        ],
+        "image": [
+          "1",
+          "0"
+        ],
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected",
+        "target": {
+          "boundary_chain": [],
+          "cycle": [
+            "-1",
+            "1",
+            "0"
+          ],
+          "status": "reconstructed_mod_boundary"
+        }
+      },
+      "selected_result_rule": "verified_detector_or_row_factor",
+      "selected_target_rule": "verified_target_reconstruction_or_separator"
+    },
+    "parameter_family": {
+      "leaf_middle_slices": {
+        "infinity": [
+          0,
+          3
+        ],
+        "lower_half_plane": [
+          3,
+          6
+        ],
+        "negative_real": [
+          6,
+          9
+        ],
+        "positive_real": [
+          9,
+          12
+        ],
+        "upper_half_plane": [
+          12,
+          15
+        ],
+        "zero": [
+          15,
+          17
+        ]
+      },
+      "receipt": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 17,
+        "cycle": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "image": [
+          "1",
+          "0"
+        ],
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected",
+        "target": {
+          "boundary_chain": [],
+          "cycle": [
+            "-1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "status": "reconstructed_mod_boundary"
+        }
+      },
+      "selected_result_rule": "detector_inherits_to_sum",
+      "selected_target_rule": "target_reconstruction_inherits_to_sum"
+    },
+    "positive_real": {
+      "leaf_middle_slices": {
+        "positive_real": [
+          0,
+          3
+        ]
+      },
+      "receipt": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "cycle": [
+          "1",
+          "0",
+          "0"
+        ],
+        "image": [
+          "1",
+          "0"
+        ],
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected",
+        "target": {
+          "boundary_chain": [],
+          "cycle": [
+            "-1",
+            "1",
+            "0"
+          ],
+          "status": "reconstructed_mod_boundary"
+        }
+      },
+      "selected_result_rule": "verified_detector_or_row_factor",
+      "selected_target_rule": "verified_target_reconstruction_or_separator"
+    },
+    "upper_half_plane": {
+      "leaf_middle_slices": {
+        "upper_half_plane": [
+          0,
+          3
+        ]
+      },
+      "receipt": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 3,
+        "cycle": [
+          "1",
+          "0",
+          "0"
+        ],
+        "image": [
+          "1",
+          "0"
+        ],
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected",
+        "target": {
+          "boundary_chain": [],
+          "cycle": [
+            "-1",
+            "1",
+            "0"
+          ],
+          "status": "reconstructed_mod_boundary"
+        }
+      },
+      "selected_result_rule": "verified_detector_or_row_factor",
+      "selected_target_rule": "verified_target_reconstruction_or_separator"
+    },
+    "zero": {
+      "leaf_middle_slices": {
+        "zero": [
+          0,
+          2
+        ]
+      },
+      "receipt": {
+        "Hq_X_dim": 2,
+        "Hq_Y_dim": 2,
+        "cycle": [
+          "1",
+          "0"
+        ],
+        "image": [
+          "1",
+          "0"
+        ],
+        "image_homology_rank": 2,
+        "pairing": "1",
+        "status": "detected",
+        "target": {
+          "boundary_chain": [],
+          "cycle": [
+            "-1",
+            "1"
+          ],
+          "status": "reconstructed_mod_boundary"
+        }
+      },
+      "selected_result_rule": "verified_detector_or_row_factor",
+      "selected_target_rule": "verified_target_reconstruction_or_separator"
+    }
+  }
+}

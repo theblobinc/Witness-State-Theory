@@ -1,0 +1,205 @@
+{
+  "cases": {
+    "boundary_correction": {
+      "ambient_coboundary": [
+        "2"
+      ],
+      "ambient_homology_rank": 1,
+      "charge_rank": 1,
+      "detector_status": "zero_on_supplied_support_homology",
+      "relative_cocycle": [
+        "1"
+      ],
+      "relative_homology_rank": 1,
+      "residual_descends": true,
+      "support_image_rank": 0,
+      "target_charge_zero": false,
+      "target_relative_filling": null
+    },
+    "cell_infinity_union": {
+      "charge_rank": 0,
+      "functional": "a-b",
+      "relative_H2_rank": 0,
+      "relative_chain_dimensions": [
+        132,
+        408,
+        480
+      ],
+      "residual_descends": false,
+      "support_image_rank": 2
+    },
+    "cell_infinity_vertical": {
+      "charge_rank": 1,
+      "functional": "a",
+      "relative_H2_rank": 1,
+      "relative_chain_dimensions": [
+        144,
+        416,
+        480
+      ],
+      "residual_descends": true,
+      "support_image_rank": 1
+    },
+    "cell_lower_half_plane_union": {
+      "charge_rank": 0,
+      "functional": "a-b",
+      "relative_H2_rank": 0,
+      "relative_chain_dimensions": [
+        132,
+        408,
+        480
+      ],
+      "residual_descends": false,
+      "support_image_rank": 2
+    },
+    "cell_lower_half_plane_vertical": {
+      "charge_rank": 1,
+      "functional": "a",
+      "relative_H2_rank": 1,
+      "relative_chain_dimensions": [
+        144,
+        416,
+        480
+      ],
+      "residual_descends": true,
+      "support_image_rank": 1
+    },
+    "cell_negative_real_union": {
+      "charge_rank": 0,
+      "functional": "a-b",
+      "relative_H2_rank": 0,
+      "relative_chain_dimensions": [
+        132,
+        408,
+        480
+      ],
+      "residual_descends": false,
+      "support_image_rank": 2
+    },
+    "cell_negative_real_vertical": {
+      "charge_rank": 1,
+      "functional": "a",
+      "relative_H2_rank": 1,
+      "relative_chain_dimensions": [
+        144,
+        416,
+        480
+      ],
+      "residual_descends": true,
+      "support_image_rank": 1
+    },
+    "cell_positive_real_union": {
+      "charge_rank": 0,
+      "functional": "a-b",
+      "relative_H2_rank": 0,
+      "relative_chain_dimensions": [
+        132,
+        408,
+        480
+      ],
+      "residual_descends": false,
+      "support_image_rank": 2
+    },
+    "cell_positive_real_vertical": {
+      "charge_rank": 1,
+      "functional": "a",
+      "relative_H2_rank": 1,
+      "relative_chain_dimensions": [
+        144,
+        416,
+        480
+      ],
+      "residual_descends": true,
+      "support_image_rank": 1
+    },
+    "cell_upper_half_plane_union": {
+      "charge_rank": 0,
+      "functional": "a-b",
+      "relative_H2_rank": 0,
+      "relative_chain_dimensions": [
+        132,
+        408,
+        480
+      ],
+      "residual_descends": false,
+      "support_image_rank": 2
+    },
+    "cell_upper_half_plane_vertical": {
+      "charge_rank": 1,
+      "functional": "a",
+      "relative_H2_rank": 1,
+      "relative_chain_dimensions": [
+        144,
+        416,
+        480
+      ],
+      "residual_descends": true,
+      "support_image_rank": 1
+    },
+    "cell_zero_union": {
+      "charge_rank": 0,
+      "functional": "a-b",
+      "relative_H2_rank": 0,
+      "relative_chain_dimensions": [
+        138,
+        412,
+        480
+      ],
+      "residual_descends": false,
+      "support_image_rank": 2
+    },
+    "cell_zero_vertical": {
+      "charge_rank": 1,
+      "functional": "a",
+      "relative_H2_rank": 1,
+      "relative_chain_dimensions": [
+        150,
+        420,
+        480
+      ],
+      "residual_descends": true,
+      "support_image_rank": 1
+    },
+    "full_reconstruction": {
+      "ambient_coboundary": null,
+      "ambient_homology_rank": 3,
+      "charge_rank": 0,
+      "detector_status": "detected",
+      "relative_cocycle": null,
+      "relative_homology_rank": 0,
+      "residual_descends": false,
+      "support_image_rank": 3,
+      "target_charge_zero": true,
+      "target_relative_filling": []
+    },
+    "single_detecting": {
+      "ambient_coboundary": null,
+      "ambient_homology_rank": 3,
+      "charge_rank": 2,
+      "detector_status": "detected",
+      "relative_cocycle": null,
+      "relative_homology_rank": 2,
+      "residual_descends": false,
+      "support_image_rank": 1,
+      "target_charge_zero": false,
+      "target_relative_filling": null
+    },
+    "single_quiet": {
+      "ambient_coboundary": [],
+      "ambient_homology_rank": 3,
+      "charge_rank": 2,
+      "detector_status": "zero_on_supplied_support_homology",
+      "relative_cocycle": [
+        "1",
+        "0"
+      ],
+      "relative_homology_rank": 2,
+      "residual_descends": true,
+      "support_image_rank": 1,
+      "target_charge_zero": false,
+      "target_relative_filling": null
+    }
+  },
+  "schema": "wst-hodge-relative-charge/v1",
+  "scope": "Exact quotient checks on injective finite chain models and full simplicial relative complexes of the explicit Segre family."
+}

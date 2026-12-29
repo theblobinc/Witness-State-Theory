@@ -1,0 +1,72 @@
+{
+  "controls": [
+    {
+      "ambient_degree": 216,
+      "bezout_surface_degree_cap": 216,
+      "conclusion": "no detector among supports cut out by equations of this bound",
+      "detector_degree_lower_bound": 219,
+      "equation_bound": 1,
+      "explicit_detector_degree": 1992,
+      "explicit_detector_pairing": -662,
+      "prime_isogeny_degree": 331,
+      "residual_square": 1324
+    },
+    {
+      "ambient_degree": 216,
+      "bezout_surface_degree_cap": 864,
+      "conclusion": "no detector among supports cut out by equations of this bound",
+      "detector_degree_lower_bound": 865,
+      "equation_bound": 2,
+      "explicit_detector_degree": 31140,
+      "explicit_detector_pairing": -10378,
+      "prime_isogeny_degree": 5189,
+      "residual_square": 20756
+    },
+    {
+      "ambient_degree": 216,
+      "bezout_surface_degree_cap": 1944,
+      "conclusion": "no detector among supports cut out by equations of this bound",
+      "detector_degree_lower_bound": 1945,
+      "equation_bound": 3,
+      "explicit_detector_degree": 157500,
+      "explicit_detector_pairing": -52498,
+      "prime_isogeny_degree": 26249,
+      "residual_square": 104996
+    },
+    {
+      "ambient_degree": 216,
+      "bezout_surface_degree_cap": 3456,
+      "conclusion": "no detector among supports cut out by equations of this bound",
+      "detector_degree_lower_bound": 3457,
+      "equation_bound": 4,
+      "explicit_detector_degree": 497784,
+      "explicit_detector_pairing": -165926,
+      "prime_isogeny_degree": 82963,
+      "residual_square": 331852
+    },
+    {
+      "ambient_degree": 216,
+      "bezout_surface_degree_cap": 5400,
+      "conclusion": "no detector among supports cut out by equations of this bound",
+      "detector_degree_lower_bound": 5401,
+      "equation_bound": 5,
+      "explicit_detector_degree": 1215120,
+      "explicit_detector_pairing": -405038,
+      "prime_isogeny_degree": 202519,
+      "residual_square": 810076
+    },
+    {
+      "ambient_degree": 216,
+      "bezout_surface_degree_cap": 21600,
+      "conclusion": "no detector among supports cut out by equations of this bound",
+      "detector_degree_lower_bound": 21601,
+      "equation_bound": 10,
+      "explicit_detector_degree": 19440120,
+      "explicit_detector_pairing": -6480038,
+      "prime_isogeny_degree": 3240019,
+      "residual_square": 12960076
+    }
+  ],
+  "schema": "wst-hodge-isogeny-degree-barrier/v1",
+  "scope": "Exact arithmetic implication from classical geometric hypotheses; not a Hodge counterexample."
+}
