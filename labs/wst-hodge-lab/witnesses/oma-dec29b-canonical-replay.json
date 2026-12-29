@@ -1,0 +1,62 @@
+{
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "root_is_admitted": true,
+  "dependencies": [
+    {
+      "module": "OMAStatements/S_wp_hodge_conjecture.lean",
+      "sha256": "6954a057e3d9887865477bcf824615de844795b7ee87f69b761aa3e11f847ced",
+      "exit_code": 0,
+      "output": "OMAStatements/S_wp_hodge_conjecture.lean:106:32: warning: `_root_.stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead\n\nNote: The updated constant has a different type:\n  (R : Type u) \u2192 [LE R] \u2192 [AddCommMonoid R] \u2192 [One R] \u2192 Type v \u2192 Type (max u v)\ninstead of\n  (\ud835\udd5c : Type u_2) \u2192 (\u03b9 : Type u_1) \u2192 [Semiring \ud835\udd5c] \u2192 [PartialOrder \ud835\udd5c] \u2192 [Fintype \u03b9] \u2192 Set (\u03b9 \u2192 \ud835\udd5c)\nOMAStatements/S_wp_hodge_conjecture.lean:118:10: warning: `stdSimplex.map` has been deprecated: Use `Convexity.StdSimplex.map` instead\n\nNote: The updated constant has a different type:\n  {R : Type u} \u2192\n    [inst : PartialOrder R] \u2192\n      [inst_1 : Semiring R] \u2192\n        [IsStrictOrderedRing R] \u2192\n          {X : Type v} \u2192 {Y : Type w} \u2192 (X \u2192 Y) \u2192 Convexity.StdSimplex R X \u2192 Convexity.StdSimplex R Y\ninstead of\n  {S : Type u_1} \u2192\n    [inst : Semiring S] \u2192\n      [inst_1 : PartialOrder S] \u2192\n        {X : Type u_2} \u2192\n          {Y : Type u_3} \u2192\n            [inst_2 : Fintype X] \u2192\n              [inst_3 : Fintype Y] \u2192 [IsOrderedRing S] \u2192 (X \u2192 Y) \u2192 \u2191(_root_.stdSimplex S X) \u2192 \u2191(_root_.stdSimplex S Y)\n\nNote: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.map` to `Convexity.StdSimplex.map x`).\nOMAStatements/S_wp_hodge_conjecture.lean:118:45: warning: `stdSimplex.continuous_map` has been deprecated: Use `Convexity.StdSimplex.continuous_map` instead\n\nNote: The updated constant has a different type:\n  \u2200 (R : Type u) [inst : PartialOrder R] [inst_1 : Ring R] [inst_2 : TopologicalSpace R]\n    [inst_3 : IsStrictOrderedRing R] [IsTopologicalRing R] {M : Type u_1} {N : Type v} (f : M \u2192 N),\n    Continuous (Convexity.StdSimplex.map f)\ninstead of\n  \u2200 {S : Type u_1} [inst : Semiring S] [inst_1 : PartialOrder S] {X : Type u_2} {Y : Type u_3} [inst_2 : Fintype X]\n    [inst_3 : Fintype Y] [inst_4 : IsOrderedRing S] [inst_5 : TopologicalSpace S] [IsTopologicalSemiring S] (f : X \u2192 Y),\n    Continuous (stdSimplex.map f)\n\nNote: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.continuous_map` to `Convexity.StdSimplex.continuous_map x`).\nOMAStatements/S_wp_hodge_conjecture.lean:162:8: warning: declaration uses `sorry`\n"
+    },
+    {
+      "module": "OMAReductions/R_wp_hodge_conjecture_R3.lean",
+      "sha256": "eb6b93f63d3d926e77fd0a581c97a4ab6832e110b7cc7a73ebc18ecd12a8e61c",
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "module": "OMAReductions/R_wp_hodge_conjecture_R3_H2_R1.lean",
+      "sha256": "b4d825fd9c4b846ce2b553cbd4b1bd86bfa85a171b58a7d35d9bb0e49a48551a",
+      "exit_code": 0,
+      "output": "OMAReductions/R_wp_hodge_conjecture_R3_H2_R1.lean:42:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMAReductions/R_wp_hodge_conjecture_R3_H2_R1.lean:121:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n"
+    },
+    {
+      "module": "OMAReductions/R_wp_hodge_conjecture_R3_H2_R1_H3_R2.lean",
+      "sha256": "cc1d6634dc06c2afc3583c3e36e81ff4b06080b581a4f8c2e1da2f5fa8e0e943",
+      "exit_code": 0,
+      "output": "OMAReductions/R_wp_hodge_conjecture_R3_H2_R1_H3_R2.lean:307:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\nOMAReductions/R_wp_hodge_conjecture_R3_H2_R1_H3_R2.lean:308:47: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\n"
+    },
+    {
+      "module": "OMAReductions/R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.lean",
+      "sha256": "9789b14d8ca37f4ebf2cae90563ae502373cd929b5b186d5871e0bb398fb886e",
+      "exit_code": 0,
+      "output": "OMAReductions/R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.lean:106:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\nOMAReductions/R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.lean:124:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i\u0335f\u0335_\u0335n\u0335e\u0335g\u0335i\u0332t\u0332e\u0332_\u0332e\u0332q\u0332_\u0332r\u0332i\u0332g\u0332h\u0332t\u0332\n"
+    }
+  ],
+  "leaves": [
+    {
+      "file": "lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.lean",
+      "sha256": "a0a64f6d9005f6ef3f0baf9572a99e99f67489f32666d64989c3311ccf205117",
+      "target": "OMA.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1_H1_R1.main",
+      "axiom_audit_pass": true,
+      "exit_code": 0,
+      "output": "'OMA.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1_H1_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+      "sha256": "47a47e4a4e68770e0c2d34751e065cd9c6423bc2060031fe2305bf4dc15de082",
+      "target": "OMA.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1_H2_R1.main",
+      "axiom_audit_pass": true,
+      "exit_code": 0,
+      "output": "/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean:396:70: warning: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean:402:68: warning: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean:432:2: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean:442:62: warning: This simp argument is unused:\n  Nat.mul_left_comm\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Word, Fintype.card_prod, Nat.mul_assoc, Nat.mul_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean:456:74: warning: This simp argument is unused:\n  Nat.mul_left_comm\n\nHint: Omit it from the simp argument list.\n  [apply] simp [centralWord_card, Fintype.card_prod, Nat.mul_assoc, Nat.mul_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean:696:4: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'OMA.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "lean/drafts/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H33.lean",
+      "sha256": "de7873e5a0ab2db53426631572a8c9206d2e2a673105cff5d9f0ed1c2f88e574",
+      "target": "OMA.solution",
+      "axiom_audit_pass": true,
+      "exit_code": 0,
+      "output": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ]
+}
