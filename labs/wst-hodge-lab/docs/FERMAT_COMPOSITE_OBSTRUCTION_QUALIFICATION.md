@@ -10,16 +10,20 @@ which needs `git add -f`). Intake snapshot manifest remains
 
 ## Lean extension (Lean 4.35.0, `campaign/wst435/proj435`)
 
-Current staged file sha256 (seventh checkpoint):
-`d3405b516ddbe35f06d8deba6acc8820e294c0fdc28b3d0cf808802280a65d7a`
-(previous checkpoint `648723dc4dfd...`, 57.56s, 38 reports).
-Full-file compile: exit 0, 60.62s, no warnings, no `sorry`,
-`native_decide`, new axioms, or heartbeat overrides. 40 `#print
-axioms` reports: the original 17, the extension theorems below,
-five saturation words, the three Gate-3 Aoki theorems, the
-nine degree-35 length-reduction theorems, and the two degree-70
-Galois-orbit theorems — each `[propext, Classical.choice,
-Quot.sound]` or fewer.
+Current staged file sha256 (follow-up 11):
+`bc4a81e051feb253bcc2f0fb1908680776e2d0095657d884a7346d6506e4a628`
+(previous checkpoints `d3405b516ddb...`, 60.62s, 40 reports;
+`648723dc4dfd...`, 57.56s, 38 reports).
+Full-file compile: exit 0, no `sorry`, `native_decide`, new
+axioms, or heartbeat overrides. 47 `#print axioms` reports: the
+original 17, the extension theorems below, five saturation
+words, the three Gate-3 Aoki theorems, the nine degree-35
+length-reduction theorems, the two degree-70 Galois-orbit
+theorems, and the seven reversible-correspondence interface
+theorems (`reversible_*`, `contractFirst_*`,
+`blowup_scalar_70`; abstract linear algebra only, geometric
+construction not formalized) — each `[propext,
+Classical.choice, Quot.sound]` or fewer.
 
 New theorems (all at the combinatorial Fermat-character layer; none
 is a Hodge counterexample and none formalizes geometric realization):

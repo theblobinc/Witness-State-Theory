@@ -45,12 +45,12 @@ identity only through cited theorems; none is reproved here:
 
 | Step | Dependency | Circularity audit |
 | --- | --- | --- |
-| `B` algebraic (Kang route) | Kang 2016, Cor. 3.2 via Thm 3.1 and eq. (3.3), invoking Kang 2015 Prop. 2.2(iv) | Seventh-checkpoint full-proof audit: **DISPUTED_PROOF_STEP_NOT_ACCEPTED**. The 2015 proof of Prop. 2.2(iv) (p. 522) asserts a factorwise Künneth equality for the rational level filtration that is false in general (elliptic-curve tensor counterexample; level cancels in tensor products). Kang's statements are not thereby disproved, but the chain is not accepted here as a certified geometric input at arbitrary degree. See [KANG_TENSOR_FILTRATION_AUDIT.md](KANG_TENSOR_FILTRATION_AUDIT.md). |
-| `B` algebraic (alternative) | Galois conjugate `B × 37 = (1,20,24,42,61,62)` + degree-70 weighted toric quotient, [FERMAT_FRONTIER_GEOMETRIC_RESCUES.md](FERMAT_FRONTIER_GEOMETRIC_RESCUES.md) §2 | Orbit verified in Python and Lean (`degree70_B_galois_orbit_rescue_seed`). Follow-up 8 audit ([DEGREE70_WEIGHTED_QUOTIENT_AUDIT.md](DEGREE70_WEIGHTED_QUOTIENT_AUDIT.md), `src/degree70_weighted_quotient_audit.py`): all Theorem B hypotheses, `deg(K_P+Z) = -1`, `F_A` reduced/irreducible, and Theorem A character inputs machine-verified; `Z` is NOT quasismooth (singular strata classified exactly), so the normalization/different route is essential. Remaining: Kollár adjunction, Bertini curve step, bend-and-break (with resolution chosen iso over the smooth locus), Deligne/Conte–Murre/Shioda inputs — cited, not formalized; source unrefereed. Status: paper-proof with audited carrier inputs. |
-| `Wi` algebraic | Aoki 1987 Thm 2-1 (odd primes); p=2 standard curve | Explicit cycle families; characters Lean-verified here. No dependence on `gamma35`. |
-| `D` algebraic | Ran–Shioda linear cycles | Classical, explicit. |
-| Cancellation of `D` | Inductive structure / preprint Sec. 3–4: join, deletion, permutation preserve the algebraic submodule `C` in Aoki's formal module | Published; this is the step our tensor-vs-scaling admission rule governs — cancellation is against *decomposables in R*, with the module theorems cited, not inferred from doubling. |
-| Descent `A` (deg 70) to `gamma35` | Lift = pull-back along finite power map `X_70 -> X_35`, identified in `R` (preprint Sec. 3) | Published; pullback/pushforward compatibility not formalized in this lab yet (P1). |
+| `B` algebraic (Kang route) **[superseded]** | Kang 2016, Cor. 3.2 via Thm 3.1 and eq. (3.3), invoking Kang 2015 Prop. 2.2(iv) | Seventh-checkpoint full-proof audit: **DISPUTED_PROOF_STEP_NOT_ACCEPTED**. The 2015 proof of Prop. 2.2(iv) (p. 522) asserts a factorwise Künneth equality for the rational level filtration that is false in general (elliptic-curve tensor counterexample; level cancels in tensor products). Kang's statements are not thereby disproved, but the chain is not accepted here as a certified geometric input at arbitrary degree. See [KANG_TENSOR_FILTRATION_AUDIT.md](KANG_TENSOR_FILTRATION_AUDIT.md). Superseded by the next row. |
+| `B` algebraic (current route) | Galois conjugate `B × 37 = (1,20,24,42,61,62)` + degree-70 weighted toric quotient, [FERMAT_FRONTIER_GEOMETRIC_RESCUES.md](FERMAT_FRONTIER_GEOMETRIC_RESCUES.md) §2 | Orbit verified in Python and Lean (`degree70_B_galois_orbit_rescue_seed`). Audits in [DEGREE70_WEIGHTED_QUOTIENT_AUDIT.md](DEGREE70_WEIGHTED_QUOTIENT_AUDIT.md): all finite carrier inputs machine-verified; `Z` is NOT quasismooth but **is normal** (eighth checkpoint: cone singular codimension 3, coarse `dim Sing(Y) <= 1`, different vanishes, `K_Y = O_Y(-1)`, `K_Y.C = -90 k^3` on movable CI curves), so uniruledness runs through BDPP/Miyaoka–Mori + Conte–Murre with the Bertini curve choice, all cited. Status: paper-proof with audited carrier inputs. |
+| `Wi` algebraic | W1, W2: Lefschetz (1,1) on the Fermat surface (`B^2_70 = C^2_70`). W3–W6: MMRV Def. 3.7 standard characters + Prop. 3.7 (Aoki–Shioda cycles) | Per-word machine audit (eighth checkpoint, corrected at ninth): W2 fails Def. 3.7 (`i=22`, `2 | i`) and W1 keeps conductor 70 (`ell=1`, no degree reduction); both length-4 words route through Lefschetz. W3–W6 meet Def. 3.7 and the Prop. 3.7 gcd lift condition (`ell=2`, unit `j` at degree 35). Nonzero projections: Aok87/VL22 computations cited; degree-25 instance replayed here. No dependence on `gamma35`. |
+| `D` algebraic | Ran–Shioda linear cycles (MMRV Prop. 3.6) | Classical, explicit. |
+| Cancellation of `D` | Rule `WST-JOIN-DEL-1`: join/deletion for algebraic tuples | **Ninth checkpoint: original proof flawed as printed.** MMRV Prop. 3.5 divides by `deg(Z cap Z)` for a pure-character `Z`, zero unless `alpha^2 = 1` — false for the `D` tuple and 15/16 pairs here (machine-checked). Statement not disproved. Repairs: dual denominator `Q(Z, Z^vee) != 0`, or blowup reconstruction `RJ = -70 id` (scalar computation `m - m - m` audited; five open substeps itemized). Status: `REPAIR_PROPOSED_NOT_FULLY_AUDITED`; verifier rejects zero-denominator methods. See [CANCELLATION_REPAIR_AUDIT.md](CANCELLATION_REPAIR_AUDIT.md). |
+| Descent `A` (deg 70) to `gamma35` | Finite squaring map `f: X_70^6 -> X_35^6`, `gamma = (1/128) f_* f^* gamma` | Closed at paper-proof level (eighth checkpoint): degree 128, character doubling, rational-orbit bijection machine-verified; pushforward cited (Fulton; MMRV Prop. 3.2(18)). |
 | Exceptional generation | Aoki 1983; preprint Thm 4.4 (degrees <65 except 44, 51, 52) | Preprint claim; Tables 2/4 spot-verified here for `q=35` (and representatives read for 44/51/52 targets). |
 
 ## Frontier update
@@ -120,3 +120,13 @@ the Aoki projections and the join/deletion proof. `gamma35`
 algebraicity is therefore paper-proof conditional on those
 cited inputs — still not a machine-verified geometric theorem
 and not a universal Hodge claim.
+
+**Ninth-checkpoint downgrade:** the join/deletion row above is
+no longer accepted even at that level as printed — its proof
+divides by a vanishing self-pairing on this certificate's
+factors. Until the dual-denominator or blowup `RJ = -70 id`
+repair completes its itemized substeps
+([CANCELLATION_REPAIR_AUDIT.md](CANCELLATION_REPAIR_AUDIT.md)),
+the honest degree-35 status is: arithmetic certificate exact,
+carrier and descent at paper-proof level, cancellation with a
+proposed and calculation-audited but not yet admitted repair.

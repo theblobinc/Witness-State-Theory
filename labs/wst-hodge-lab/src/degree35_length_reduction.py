@@ -276,14 +276,23 @@ def standard_word_audit():
         snd_case = bool(
             (p >= 5) or (p == 3) or (p == 2 and 70 // 2 >= 4
                                      and (70 // 2) % 3 != 0))
-        route = (
-            "MMRV Def. 3.7 s_{p,i} + Prop. 3.7 (Aoki-Shioda cycle "
-            "A_{p,d}, Def. 3.8; nonzero projection is the "
-            "[A_{p,d}]_0 computation in Aok87/VL22 Thm 1.1, cited)"
-            if (i % p != 0 and snd_case) else
-            "NOT Def. 3.7 standard (p divides i); route is "
-            "Lefschetz (1,1) on the Fermat surface, B^2_70 = "
-            "C^2_70 (MMRV Remark 3.9), length-4 Hodge character")
+        if len(w["word"]) == 4:
+            route = (
+                "Lefschetz (1,1) on the Fermat surface, "
+                "B^2_70 = C^2_70 (MMRV Remark 3.9), length-4 "
+                "Hodge character (primary route, ninth "
+                "checkpoint)"
+                + ("; additionally Def. 3.7-qualifying s_{2,17}"
+                   if w["name"] == "W1" else
+                   "; NOT Def. 3.7 standard (p divides i)"))
+        elif i % p != 0 and snd_case:
+            route = (
+                "MMRV Def. 3.7 s_{p,i} + Prop. 3.7 (Aoki-Shioda "
+                "cycle A_{p,d}, Def. 3.8; nonzero projection is "
+                "the [A_{p,d}]_0 computation in Aok87/VL22 "
+                "Thm 1.1, cited)")
+        else:
+            route = "UNROUTED: fails Def. 3.7 - do not admit"
         rows.append({
             "name": w["name"], "p": p, "k_q": q, "i": i,
             "word_length": len(w["word"]),
@@ -295,7 +304,13 @@ def standard_word_audit():
                 "ell_gcd_i_70": ell, "gcd_i_k": gcd(i, q),
                 "gcd_condition_holds": gcd(i, q) == ell,
                 "reduced_j": i // ell,
-                "reduced_j_unit_mod_35": gcd(i // ell, 35) == 1},
+                "reduced_degree_d_over_ell": 70 // ell,
+                "reduced_j_unit_at_reduced_degree": (
+                    gcd(i // ell, 70 // ell) == 1),
+                "conductor_note": (
+                    "ell=1 (W1, i=17 unit): no degree reduction, "
+                    "conductor stays 70; ell=2 words reduce to "
+                    "degree 35 with unit j")},
             "algebraicity_route": route,
             "field_of_definition": (
                 "explicit Aoki-Shioda complete intersection "
@@ -317,24 +332,37 @@ CANCELLATION_RULE = {
         "tuple D can be cancelled: D * alpha' algebraic with D "
         "algebraic implies alpha' algebraic."),
     "reference_chain": (
-        "MMRV Prop. 3.5(ii) (even tuples) and Prop. 3.8 (all "
-        "tuples); geometric input is the join-of-cycles formula "
-        "[DFVL23, Thm 1.2], Shioda's inductive structure "
-        "[Shi79, Thm II], and MMRV Cor. 3.1 (character components "
-        "of algebraic classes). Linear pairs are algebraic by "
-        "MMRV Prop. 3.6 (Ran-Shioda linear cycles)."),
+        "Statement: MMRV Prop. 3.5(ii) / Prop. 3.8. FLAW FOUND "
+        "(ninth checkpoint): the printed proof of Prop. 3.5 "
+        "divides by deg(Z cap Z) for a pure-character cycle Z, "
+        "which is zero unless alpha^2 = 1 - false for the "
+        "D-tuple and 15 of 16 pairs in this certificate. "
+        "Repairs: (i) minimal dual pairing Q(Z, Z^vee) != 0 "
+        "with Z^vee in the inverse character (Galois conjugate, "
+        "algebraic by MMRV Remark 3.2); (ii) blowup "
+        "reconstruction RJ = -m id (fibre scalar m-m-m, "
+        "calculations audited in "
+        "src/join_deletion_repair_audit.py). Other inputs: "
+        "[DFVL23, Thm 1.2] join formula, [Shi79, Thm II], "
+        "MMRV Cor. 3.1, Prop. 3.6 linear cycles."),
     "admission_conditions": [
         "each factor's membership in C is certified separately "
         "in its own ledger row (never from profile shape alone)",
         "the multiset identity being cancelled is exact "
         "(machine-verified, positive coefficients)",
+        "the cancellation method is dual_pairing or blowup_RJ; "
+        "self_intersection is admitted only for self-dual "
+        "factors (verifier rejects zero denominators)",
         "no inference from a doubled profile/word to a factor "
-        "(tensor-vs-scaling rule); deletion is the Prop. 3.5 "
-        "geometric operation, not lattice division",
+        "(tensor-vs-scaling rule); deletion is a geometric "
+        "correspondence operation, not lattice division",
     ],
-    "status": ("reusable cited realization rule; proof is in the "
-               "published/preprint chain above, not "
-               "Lean-formalized in this lab"),
+    "status": ("REPAIR_PROPOSED_NOT_FULLY_AUDITED: original "
+               "Prop. 3.5 proof not accepted as printed; dual "
+               "repair and blowup scalar calculation audited, "
+               "remaining blowup substeps itemized in "
+               "docs/CANCELLATION_REPAIR_AUDIT.md; not "
+               "Lean-formalized"),
 }
 
 

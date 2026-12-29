@@ -1368,6 +1368,90 @@ theorem fermat_43_allDim (γ : List ℕ) :
     IsHodgeChar 43 γ ↔ ∃ ps : List ℕ, (∀ a ∈ ps, 0 < a ∧ 2 * a ≤ 43) ∧ γ.Perm (pairJoin 43 ps) :=
   hodgeChar_iff_pairJoin_of_cert (by norm_num) cert_43 γ
 
+/-! ## Reversible correspondence operators (abstract interface)
+
+Ninth-checkpoint interface for the proposed join/deletion repair
+(`docs/CANCELLATION_REPAIR_AUDIT.md`): if algebraic-correspondence
+operators `J` (join) and `R` (reconstruction) between rational
+vector spaces satisfy `R ∘ J = lam • id` with `lam ≠ 0` (in the
+blowup model `lam = -m`, e.g. `-70`), then `J` is injective, `R`
+is surjective, every class reconstructs as `u = lam⁻¹ • R (J u)`,
+and membership in a subspace transfers backwards along `J`
+whenever `R` maps the target subspace into it.  The dual
+contraction on pure tensors is the first-factor contraction by
+a linear functional.  This formalizes the *operator interface*
+and its transfer logic only; the geometric construction of such
+`J, R` (blowup strict transform, DFVL compatibility, eigenspace
+identification) is not formalized here. -/
+
+section ReversibleCorrespondence
+
+variable {V W U : Type*} [AddCommGroup V] [Module ℚ V]
+  [AddCommGroup W] [Module ℚ W] [AddCommGroup U] [Module ℚ U]
+variable (J : V →ₗ[ℚ] W) (R : W →ₗ[ℚ] V) (lam : ℚ)
+
+theorem reversible_reconstruct (hlam : lam ≠ 0)
+    (hRJ : ∀ u : V, R (J u) = lam • u) (u : V) :
+    u = lam⁻¹ • R (J u) := by
+  rw [hRJ u, smul_smul, inv_mul_cancel₀ hlam, one_smul]
+
+theorem reversible_injective (hlam : lam ≠ 0)
+    (hRJ : ∀ u : V, R (J u) = lam • u) : Function.Injective J := by
+  intro x y hxy
+  have h1 : lam • x = lam • y := by rw [← hRJ x, ← hRJ y, hxy]
+  calc x = lam⁻¹ • (lam • x) := by
+        rw [smul_smul, inv_mul_cancel₀ hlam, one_smul]
+    _ = lam⁻¹ • (lam • y) := by rw [h1]
+    _ = y := by rw [smul_smul, inv_mul_cancel₀ hlam, one_smul]
+
+theorem reversible_surjective (hlam : lam ≠ 0)
+    (hRJ : ∀ u : V, R (J u) = lam • u) : Function.Surjective R := by
+  intro v
+  refine ⟨J (lam⁻¹ • v), ?_⟩
+  rw [map_smul, map_smul, hRJ v, smul_smul, inv_mul_cancel₀ hlam,
+    one_smul]
+
+/-- Backwards transfer of subspace membership ("algebraicity")
+along a reversible pair: if `R` sends `S` into `T` and `J u ∈ S`,
+then `u ∈ T`.  This is the exact logical shape of deletion. -/
+theorem reversible_subspace_transfer (hlam : lam ≠ 0)
+    (hRJ : ∀ u : V, R (J u) = lam • u)
+    {S : Submodule ℚ W} {T : Submodule ℚ V}
+    (hR : ∀ w ∈ S, R w ∈ T) {u : V} (hu : J u ∈ S) : u ∈ T := by
+  have h1 : R (J u) ∈ T := hR (J u) hu
+  have h2 : lam⁻¹ • R (J u) ∈ T := T.smul_mem lam⁻¹ h1
+  rw [reversible_reconstruct J R lam hlam hRJ u]
+  exact h2
+
+open scoped TensorProduct
+
+/-- First-factor contraction by a linear functional, the abstract
+form of `(pi_2)_* (pi_1^* u^vee cup (u (x) v))`. -/
+def contractFirst (φ : V →ₗ[ℚ] ℚ) : (V ⊗[ℚ] U) →ₗ[ℚ] U :=
+  (TensorProduct.lid ℚ U).toLinearMap.comp
+    (TensorProduct.map φ LinearMap.id)
+
+theorem contractFirst_tmul (φ : V →ₗ[ℚ] ℚ) (u : V) (v : U) :
+    contractFirst φ (u ⊗ₜ[ℚ] v) = φ u • v := by
+  simp [contractFirst]
+
+/-- Factor extraction: contracting a pure tensor against a dual
+functional with nonzero pairing recovers the second factor up to
+the nonzero scalar `φ u`; in particular the second factor lies
+in every subspace containing the contraction. -/
+theorem contractFirst_factor_mem (φ : V →ₗ[ℚ] ℚ) {u : V} {v : U}
+    (hφ : φ u ≠ 0) {T : Submodule ℚ U}
+    (h : contractFirst φ (u ⊗ₜ[ℚ] v) ∈ T) : v ∈ T := by
+  rw [contractFirst_tmul] at h
+  have h2 : (φ u)⁻¹ • (φ u • v) ∈ T := T.smul_mem _ h
+  rwa [smul_smul, inv_mul_cancel₀ hφ, one_smul] at h2
+
+/-- The degree-70 blowup scalar specialization: `(-(70 : ℚ))⁻¹`
+is the reconstruction factor `-1/70` of `RJ = -70 • id`. -/
+theorem blowup_scalar_70 : (-(70 : ℚ))⁻¹ = -1 / 70 := by norm_num
+
+end ReversibleCorrespondence
+
 
 end FermatStickelbergerAllDim
 
@@ -1411,3 +1495,10 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.degree35_reduction_multiset
 #print axioms FermatStickelbergerAllDim.degree70_B_galois_orbit_rescue_seed
 #print axioms FermatStickelbergerAllDim.degree70_rescue_seed_isHodgeChar
+#print axioms FermatStickelbergerAllDim.reversible_reconstruct
+#print axioms FermatStickelbergerAllDim.reversible_injective
+#print axioms FermatStickelbergerAllDim.reversible_surjective
+#print axioms FermatStickelbergerAllDim.reversible_subspace_transfer
+#print axioms FermatStickelbergerAllDim.contractFirst_tmul
+#print axioms FermatStickelbergerAllDim.contractFirst_factor_mem
+#print axioms FermatStickelbergerAllDim.blowup_scalar_70
