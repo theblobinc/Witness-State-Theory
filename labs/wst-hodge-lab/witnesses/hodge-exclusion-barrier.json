@@ -1,0 +1,28 @@
+{
+  "real_uniform_control": {
+    "polynomial": "x**2 + (x**2 - y + 1)**2 + 1",
+    "minimum": 1,
+    "attained_at": [
+      0,
+      1
+    ]
+  },
+  "fixed_y_5": {
+    "rational_solution": false,
+    "discriminant": "21",
+    "real_solutions_exist": true
+  },
+  "sextic_plane_vs_hyperplane_span": {
+    "residual": [
+      "-1/6",
+      "1"
+    ],
+    "functional": [
+      "0",
+      "125/6"
+    ],
+    "minimum_squared_distance": "125/6",
+    "strict_uniform_separation": true,
+    "scope": "For candidates in the supplied span, or in the kernel of the certified separating functional, in a positive definite rational pairing. Does not exclude other algebraic cycles."
+  }
+}
