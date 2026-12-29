@@ -1,0 +1,1710 @@
+{
+  "controls": [
+    {
+      "ambient_H4_basis": [
+        "pt*UV",
+        "e1e2*U",
+        "e1e2*V",
+        "e1e3*U",
+        "e1e3*V",
+        "e2e3*U",
+        "e2e3*V",
+        "e1e4*U",
+        "e1e4*V",
+        "e2e4*U",
+        "e2e4*V",
+        "e3e4*U",
+        "e3e4*V",
+        "e1e2e3e4*pt"
+      ],
+      "ambient_betti": [
+        1,
+        4,
+        8,
+        12,
+        14,
+        12,
+        8,
+        4,
+        1
+      ],
+      "coordinate_relative": {
+        "ambient_coboundary": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "ambient_homology_rank": 14,
+        "charge_rank": 8,
+        "detector_status": "zero_on_supplied_support_homology",
+        "relative_cocycle": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "-2",
+          "2",
+          "0",
+          "0"
+        ],
+        "relative_homology_rank": 8,
+        "residual_descends": true,
+        "support_image_rank": 6,
+        "target_charge_zero": false,
+        "target_relative_filling": null
+      },
+      "ell": 2,
+      "graph_pairings": [
+        "-4",
+        "4"
+      ],
+      "graph_relative": [
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        },
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        }
+      ],
+      "primitive_basis_homology_columns": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "primitive_gram": [
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "108",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "8"
+        ]
+      ],
+      "primitive_hodge_rank": 3,
+      "primitive_pairing": "8",
+      "primitive_reconstruction_receipts": [
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "-1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "square": "4"
+        },
+        {
+          "coefficients": [
+            "2",
+            "-3",
+            "-3",
+            "-3",
+            "-3",
+            "18",
+            "0",
+            "0"
+          ],
+          "square": "108"
+        },
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "2",
+            "-2",
+            "0",
+            "-1",
+            "1"
+          ],
+          "square": "8"
+        }
+      ],
+      "rational_hodge_rank": 8,
+      "support_names": [
+        "e1e2e3e4*pt",
+        "e1e2*U",
+        "e1e2*V",
+        "e3e4*U",
+        "e3e4*V",
+        "pt*UV",
+        "graph_f*U",
+        "graph_f*V"
+      ],
+      "target_PD": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "-2",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "union_charge_rank": 6,
+      "union_full_relative_rank": null,
+      "union_full_relative_rank_reason": "No H3(Y) kernel calculation attempted; charge is image of H4(X).",
+      "union_image_rank": 8,
+      "union_target_reconstruction": {
+        "boundary_chain": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "cycle": [
+          "0",
+          "1",
+          "-1",
+          "2",
+          "-2",
+          "0",
+          "-1",
+          "1"
+        ],
+        "status": "reconstructed_mod_boundary"
+      }
+    },
+    {
+      "ambient_H4_basis": [
+        "pt*UV",
+        "e1e2*U",
+        "e1e2*V",
+        "e1e3*U",
+        "e1e3*V",
+        "e2e3*U",
+        "e2e3*V",
+        "e1e4*U",
+        "e1e4*V",
+        "e2e4*U",
+        "e2e4*V",
+        "e3e4*U",
+        "e3e4*V",
+        "e1e2e3e4*pt"
+      ],
+      "ambient_betti": [
+        1,
+        4,
+        8,
+        12,
+        14,
+        12,
+        8,
+        4,
+        1
+      ],
+      "coordinate_relative": {
+        "ambient_coboundary": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "ambient_homology_rank": 14,
+        "charge_rank": 8,
+        "detector_status": "zero_on_supplied_support_homology",
+        "relative_cocycle": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "-3",
+          "3",
+          "0",
+          "0"
+        ],
+        "relative_homology_rank": 8,
+        "residual_descends": true,
+        "support_image_rank": 6,
+        "target_charge_zero": false,
+        "target_relative_filling": null
+      },
+      "ell": 3,
+      "graph_pairings": [
+        "-6",
+        "6"
+      ],
+      "graph_relative": [
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        },
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        }
+      ],
+      "primitive_basis_homology_columns": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          -3
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "primitive_gram": [
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "108",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "12"
+        ]
+      ],
+      "primitive_hodge_rank": 3,
+      "primitive_pairing": "12",
+      "primitive_reconstruction_receipts": [
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "-1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "square": "4"
+        },
+        {
+          "coefficients": [
+            "2",
+            "-3",
+            "-3",
+            "-3",
+            "-3",
+            "18",
+            "0",
+            "0"
+          ],
+          "square": "108"
+        },
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "3",
+            "-3",
+            "0",
+            "-1",
+            "1"
+          ],
+          "square": "12"
+        }
+      ],
+      "rational_hodge_rank": 8,
+      "support_names": [
+        "e1e2e3e4*pt",
+        "e1e2*U",
+        "e1e2*V",
+        "e3e4*U",
+        "e3e4*V",
+        "pt*UV",
+        "graph_f*U",
+        "graph_f*V"
+      ],
+      "target_PD": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3",
+        "-3",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "union_charge_rank": 6,
+      "union_full_relative_rank": null,
+      "union_full_relative_rank_reason": "No H3(Y) kernel calculation attempted; charge is image of H4(X).",
+      "union_image_rank": 8,
+      "union_target_reconstruction": {
+        "boundary_chain": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "cycle": [
+          "0",
+          "1",
+          "-1",
+          "3",
+          "-3",
+          "0",
+          "-1",
+          "1"
+        ],
+        "status": "reconstructed_mod_boundary"
+      }
+    },
+    {
+      "ambient_H4_basis": [
+        "pt*UV",
+        "e1e2*U",
+        "e1e2*V",
+        "e1e3*U",
+        "e1e3*V",
+        "e2e3*U",
+        "e2e3*V",
+        "e1e4*U",
+        "e1e4*V",
+        "e2e4*U",
+        "e2e4*V",
+        "e3e4*U",
+        "e3e4*V",
+        "e1e2e3e4*pt"
+      ],
+      "ambient_betti": [
+        1,
+        4,
+        8,
+        12,
+        14,
+        12,
+        8,
+        4,
+        1
+      ],
+      "coordinate_relative": {
+        "ambient_coboundary": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "ambient_homology_rank": 14,
+        "charge_rank": 8,
+        "detector_status": "zero_on_supplied_support_homology",
+        "relative_cocycle": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "-5",
+          "5",
+          "0",
+          "0"
+        ],
+        "relative_homology_rank": 8,
+        "residual_descends": true,
+        "support_image_rank": 6,
+        "target_charge_zero": false,
+        "target_relative_filling": null
+      },
+      "ell": 5,
+      "graph_pairings": [
+        "-10",
+        "10"
+      ],
+      "graph_relative": [
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        },
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        }
+      ],
+      "primitive_basis_homology_columns": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          -5
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "primitive_gram": [
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "108",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "20"
+        ]
+      ],
+      "primitive_hodge_rank": 3,
+      "primitive_pairing": "20",
+      "primitive_reconstruction_receipts": [
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "-1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "square": "4"
+        },
+        {
+          "coefficients": [
+            "2",
+            "-3",
+            "-3",
+            "-3",
+            "-3",
+            "18",
+            "0",
+            "0"
+          ],
+          "square": "108"
+        },
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "5",
+            "-5",
+            "0",
+            "-1",
+            "1"
+          ],
+          "square": "20"
+        }
+      ],
+      "rational_hodge_rank": 8,
+      "support_names": [
+        "e1e2e3e4*pt",
+        "e1e2*U",
+        "e1e2*V",
+        "e3e4*U",
+        "e3e4*V",
+        "pt*UV",
+        "graph_f*U",
+        "graph_f*V"
+      ],
+      "target_PD": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "5",
+        "-5",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "union_charge_rank": 6,
+      "union_full_relative_rank": null,
+      "union_full_relative_rank_reason": "No H3(Y) kernel calculation attempted; charge is image of H4(X).",
+      "union_image_rank": 8,
+      "union_target_reconstruction": {
+        "boundary_chain": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "cycle": [
+          "0",
+          "1",
+          "-1",
+          "5",
+          "-5",
+          "0",
+          "-1",
+          "1"
+        ],
+        "status": "reconstructed_mod_boundary"
+      }
+    },
+    {
+      "ambient_H4_basis": [
+        "pt*UV",
+        "e1e2*U",
+        "e1e2*V",
+        "e1e3*U",
+        "e1e3*V",
+        "e2e3*U",
+        "e2e3*V",
+        "e1e4*U",
+        "e1e4*V",
+        "e2e4*U",
+        "e2e4*V",
+        "e3e4*U",
+        "e3e4*V",
+        "e1e2e3e4*pt"
+      ],
+      "ambient_betti": [
+        1,
+        4,
+        8,
+        12,
+        14,
+        12,
+        8,
+        4,
+        1
+      ],
+      "coordinate_relative": {
+        "ambient_coboundary": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "ambient_homology_rank": 14,
+        "charge_rank": 8,
+        "detector_status": "zero_on_supplied_support_homology",
+        "relative_cocycle": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "-7",
+          "7",
+          "0",
+          "0"
+        ],
+        "relative_homology_rank": 8,
+        "residual_descends": true,
+        "support_image_rank": 6,
+        "target_charge_zero": false,
+        "target_relative_filling": null
+      },
+      "ell": 7,
+      "graph_pairings": [
+        "-14",
+        "14"
+      ],
+      "graph_relative": [
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        },
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        }
+      ],
+      "primitive_basis_homology_columns": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          -7
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "primitive_gram": [
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "108",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "28"
+        ]
+      ],
+      "primitive_hodge_rank": 3,
+      "primitive_pairing": "28",
+      "primitive_reconstruction_receipts": [
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "-1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "square": "4"
+        },
+        {
+          "coefficients": [
+            "2",
+            "-3",
+            "-3",
+            "-3",
+            "-3",
+            "18",
+            "0",
+            "0"
+          ],
+          "square": "108"
+        },
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "7",
+            "-7",
+            "0",
+            "-1",
+            "1"
+          ],
+          "square": "28"
+        }
+      ],
+      "rational_hodge_rank": 8,
+      "support_names": [
+        "e1e2e3e4*pt",
+        "e1e2*U",
+        "e1e2*V",
+        "e3e4*U",
+        "e3e4*V",
+        "pt*UV",
+        "graph_f*U",
+        "graph_f*V"
+      ],
+      "target_PD": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "7",
+        "-7",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "union_charge_rank": 6,
+      "union_full_relative_rank": null,
+      "union_full_relative_rank_reason": "No H3(Y) kernel calculation attempted; charge is image of H4(X).",
+      "union_image_rank": 8,
+      "union_target_reconstruction": {
+        "boundary_chain": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "cycle": [
+          "0",
+          "1",
+          "-1",
+          "7",
+          "-7",
+          "0",
+          "-1",
+          "1"
+        ],
+        "status": "reconstructed_mod_boundary"
+      }
+    },
+    {
+      "ambient_H4_basis": [
+        "pt*UV",
+        "e1e2*U",
+        "e1e2*V",
+        "e1e3*U",
+        "e1e3*V",
+        "e2e3*U",
+        "e2e3*V",
+        "e1e4*U",
+        "e1e4*V",
+        "e2e4*U",
+        "e2e4*V",
+        "e3e4*U",
+        "e3e4*V",
+        "e1e2e3e4*pt"
+      ],
+      "ambient_betti": [
+        1,
+        4,
+        8,
+        12,
+        14,
+        12,
+        8,
+        4,
+        1
+      ],
+      "coordinate_relative": {
+        "ambient_coboundary": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "ambient_homology_rank": 14,
+        "charge_rank": 8,
+        "detector_status": "zero_on_supplied_support_homology",
+        "relative_cocycle": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "-11",
+          "11",
+          "0",
+          "0"
+        ],
+        "relative_homology_rank": 8,
+        "residual_descends": true,
+        "support_image_rank": 6,
+        "target_charge_zero": false,
+        "target_relative_filling": null
+      },
+      "ell": 11,
+      "graph_pairings": [
+        "-22",
+        "22"
+      ],
+      "graph_relative": [
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        },
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        }
+      ],
+      "primitive_basis_homology_columns": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          -11
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "primitive_gram": [
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "108",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "44"
+        ]
+      ],
+      "primitive_hodge_rank": 3,
+      "primitive_pairing": "44",
+      "primitive_reconstruction_receipts": [
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "-1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "square": "4"
+        },
+        {
+          "coefficients": [
+            "2",
+            "-3",
+            "-3",
+            "-3",
+            "-3",
+            "18",
+            "0",
+            "0"
+          ],
+          "square": "108"
+        },
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "11",
+            "-11",
+            "0",
+            "-1",
+            "1"
+          ],
+          "square": "44"
+        }
+      ],
+      "rational_hodge_rank": 8,
+      "support_names": [
+        "e1e2e3e4*pt",
+        "e1e2*U",
+        "e1e2*V",
+        "e3e4*U",
+        "e3e4*V",
+        "pt*UV",
+        "graph_f*U",
+        "graph_f*V"
+      ],
+      "target_PD": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "11",
+        "-11",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "union_charge_rank": 6,
+      "union_full_relative_rank": null,
+      "union_full_relative_rank_reason": "No H3(Y) kernel calculation attempted; charge is image of H4(X).",
+      "union_image_rank": 8,
+      "union_target_reconstruction": {
+        "boundary_chain": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "cycle": [
+          "0",
+          "1",
+          "-1",
+          "11",
+          "-11",
+          "0",
+          "-1",
+          "1"
+        ],
+        "status": "reconstructed_mod_boundary"
+      }
+    },
+    {
+      "ambient_H4_basis": [
+        "pt*UV",
+        "e1e2*U",
+        "e1e2*V",
+        "e1e3*U",
+        "e1e3*V",
+        "e2e3*U",
+        "e2e3*V",
+        "e1e4*U",
+        "e1e4*V",
+        "e2e4*U",
+        "e2e4*V",
+        "e3e4*U",
+        "e3e4*V",
+        "e1e2e3e4*pt"
+      ],
+      "ambient_betti": [
+        1,
+        4,
+        8,
+        12,
+        14,
+        12,
+        8,
+        4,
+        1
+      ],
+      "coordinate_relative": {
+        "ambient_coboundary": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "ambient_homology_rank": 14,
+        "charge_rank": 8,
+        "detector_status": "zero_on_supplied_support_homology",
+        "relative_cocycle": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "-13",
+          "13",
+          "0",
+          "0"
+        ],
+        "relative_homology_rank": 8,
+        "residual_descends": true,
+        "support_image_rank": 6,
+        "target_charge_zero": false,
+        "target_relative_filling": null
+      },
+      "ell": 13,
+      "graph_pairings": [
+        "-26",
+        "26"
+      ],
+      "graph_relative": [
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        },
+        {
+          "ambient_coboundary": null,
+          "ambient_homology_rank": 14,
+          "charge_rank": 13,
+          "detector_status": "detected",
+          "relative_cocycle": null,
+          "relative_homology_rank": 13,
+          "residual_descends": false,
+          "support_image_rank": 1,
+          "target_charge_zero": false,
+          "target_relative_filling": null
+        }
+      ],
+      "primitive_basis_homology_columns": [
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          -13
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "primitive_gram": [
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "108",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "52"
+        ]
+      ],
+      "primitive_hodge_rank": 3,
+      "primitive_pairing": "52",
+      "primitive_reconstruction_receipts": [
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "-1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "square": "4"
+        },
+        {
+          "coefficients": [
+            "2",
+            "-3",
+            "-3",
+            "-3",
+            "-3",
+            "18",
+            "0",
+            "0"
+          ],
+          "square": "108"
+        },
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "-1",
+            "13",
+            "-13",
+            "0",
+            "-1",
+            "1"
+          ],
+          "square": "52"
+        }
+      ],
+      "rational_hodge_rank": 8,
+      "support_names": [
+        "e1e2e3e4*pt",
+        "e1e2*U",
+        "e1e2*V",
+        "e3e4*U",
+        "e3e4*V",
+        "pt*UV",
+        "graph_f*U",
+        "graph_f*V"
+      ],
+      "target_PD": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13",
+        "-13",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "union_charge_rank": 6,
+      "union_full_relative_rank": null,
+      "union_full_relative_rank_reason": "No H3(Y) kernel calculation attempted; charge is image of H4(X).",
+      "union_image_rank": 8,
+      "union_target_reconstruction": {
+        "boundary_chain": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "cycle": [
+          "0",
+          "1",
+          "-1",
+          "13",
+          "-13",
+          "0",
+          "-1",
+          "1"
+        ],
+        "status": "reconstructed_mod_boundary"
+      }
+    }
+  ],
+  "schema": "wst-hodge-fourfold-relative-isogeny/v1",
+  "scope": "Actual smooth projective isogenous elliptic product family; classical geometry/CW identification, exact rational replay only. No universal Hodge claim."
+}
