@@ -1121,6 +1121,15 @@ theorem aoki_alpha25_isHodgeChar :
   rw [show (5 * 5 : ℕ) - 5 * 1 = 20 from rfl, hlist] at h
   exact h
 
+/- Auxiliary-surface identity for the Y0/Y1/Y2 route (elementary
+symmetric e_i in y_j = x_j^5): with g1, g2 as below,
+sum y_j^5 = e1 g1 + e2 g2 + 5 e5, the polynomial identity behind
+the rational-equivalence chain [Y0]+[Y1] ~ 25h^2, [Y1]+[Y2] ~ 75h^2
+(geometric rational equivalences themselves are not formalized). -/
+
+theorem aoki_aux_g1_g2_identity {y0 y1 y2 y3 y4 : ℚ} :
+    (y0^5 + y1^5 + y2^5 + y3^5 + y4^5) = (y0 + y1 + y2 + y3 + y4) * ((y0 + y1 + y2 + y3 + y4)^4 - 5 * (y0 + y1 + y2 + y3 + y4)^2 * (y0*y1 + y0*y2 + y0*y3 + y0*y4 + y1*y2 + y1*y3 + y1*y4 + y2*y3 + y2*y4 + y3*y4) + 5 * (y0 + y1 + y2 + y3 + y4) * (y0*y1*y2 + y0*y1*y3 + y0*y1*y4 + y0*y2*y3 + y0*y2*y4 + y0*y3*y4 + y1*y2*y3 + y1*y2*y4 + y1*y3*y4 + y2*y3*y4) + 5 * (y0*y1 + y0*y2 + y0*y3 + y0*y4 + y1*y2 + y1*y3 + y1*y4 + y2*y3 + y2*y4 + y3*y4)^2 - 5 * (y0*y1*y2*y3 + y0*y1*y2*y4 + y0*y1*y3*y4 + y0*y2*y3*y4 + y1*y2*y3*y4)) + (y0*y1 + y0*y2 + y0*y3 + y0*y4 + y1*y2 + y1*y3 + y1*y4 + y2*y3 + y2*y4 + y3*y4) * (-5 * (y0*y1*y2 + y0*y1*y3 + y0*y1*y4 + y0*y2*y3 + y0*y2*y4 + y0*y3*y4 + y1*y2*y3 + y1*y2*y4 + y1*y3*y4 + y2*y3*y4)) + 5 * (y0*y1*y2*y3*y4) := by ring
+
 /-! ## Certificates -/
 
 /-- Finite Stickelberger certificate for `m = 3`. -/
@@ -1308,3 +1317,4 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.gamma39_isHodgeChar
 #print axioms FermatStickelbergerAllDim.aoki25_surface_subset_fermat
 #print axioms FermatStickelbergerAllDim.aoki_alpha25_isHodgeChar
+#print axioms FermatStickelbergerAllDim.aoki_aux_g1_g2_identity

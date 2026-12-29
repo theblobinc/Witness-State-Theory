@@ -186,3 +186,18 @@ Every backward-generated candidate should be delivered as finite data:
 
 Anything delivered only as weights, a loss curve, a floating residual,
 or a shrinking box is a search lead, not lab evidence.
+
+## Admission rule (tensor vs scaling)
+
+Doubling a missing signed profile can place it in the generated
+integral lattice at Gate 2. That is an arithmetic statement only.
+A doubled character word is not automatically twice the cohomology
+class it represents: under geometric transfer, concatenation can
+correspond to a tensor (juxtaposition) product rather than addition,
+so algebraicity of a tensor square does not imply algebraicity of
+the original factor. A Gate-3 certificate is admissible only with a
+genuine descent/cancellation theorem, an explicit correspondence
+from certified cycles, or a new explicit (semi)standard cycle.
+Profile doubling used inside the composite-obstruction Lean proof
+is a parity device for constructing a non-pair Hodge *character*;
+it is not a geometric realization step and must not be cited as one.

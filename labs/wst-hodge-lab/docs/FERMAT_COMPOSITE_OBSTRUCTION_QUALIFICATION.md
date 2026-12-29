@@ -11,11 +11,11 @@ which needs `git add -f`). Intake snapshot manifest remains
 ## Lean extension (Lean 4.35.0, `campaign/wst435/proj435`)
 
 Current staged file sha256:
-`026c6ca746034520aa11107e11d154da7c2c0ba7121caee718c186a33d09e8d0`.
-Full-file compile: exit 0, 56.32s, no warnings, no `sorry`,
-`native_decide`, new axioms, or heartbeat overrides. 28 `#print
+`99ad64a0c4bbbffc5d66be2cfaf84f968304d02da80d355585e500f6388b5f27`.
+Full-file compile: exit 0, 60.52s, no warnings, no `sorry`,
+`native_decide`, new axioms, or heartbeat overrides. 29 `#print
 axioms` reports: the original 17, the extension theorems below,
-five saturation words, and the two Gate-3 Aoki theorems — each `[propext, Classical.choice,
+five saturation words, and the three Gate-3 Aoki theorems — each `[propext, Classical.choice,
 Quot.sound]` or fewer.
 
 New theorems (all at the combinatorial Fermat-character layer; none
@@ -91,15 +91,39 @@ Lean: `newton_p5_of_p1_p2`, `aoki25_surface_subset_fermat`
 `x5^5 = c * prod_{i<5} x_i`, `c^5 = -5` lies in `X_25`, by the exact
 Newton cofactor identity), and `aoki_alpha25_isHodgeChar`
 (`alpha = W_{5,5,1}`). Python: `src/aoki_degree25_certificate.py`
-(sha256 `cf85f558e80d64c247...`, 5 tests, 26 combined) verifies
+(sha256 `f5ed6a38eb9f183944...`, 7 tests) verifies
 20/20 unit residues = 75, integral coefficients `[1,0]`, number
 field `t^5+5` irreducible, support degrees `[5,10,5]`, ideal
 membership with explicit cofactors, a smooth point of Jacobian
 rank 3, and records the dimension argument (finite power map +
 finite `x5`) with degree 250 via cited complete-intersection
-Bezout. Aoki's pairing `5^3 * 25^5 = 1,220,703,125` is
-arithmetic-checked only: **not independently recovered**, because
-the Proposition 3-1 formula/normalization is not accessible from
-this host (Project Euclid bot wall; secondary sources give no
-pairing computation). Known mathematics used as a positive
-control; no new Hodge case claimed.
+Bezout. The auxiliary identity
+`sum y_i^5 = e1*g1 + e2*g2 + 5*e5` is Lean-formalized
+(`aoki_aux_g1_g2_identity`).
+
+Pairing **independently replayed** from the J-STAGE full text
+(Corollary 3-5 p.392, Proposition 4-3 pp.393-394, normalization
+p.396): with `a_j = p d^{r-1} (r-j-1)! (r+j)!/r!` giving
+`s_1 = 25`, `s_2 = -50`, `deg Y = 250`, the intersection blocks are
+62,500 / -12,500 / -12,500 / 6,250; parametrized enumeration gives
+`#G_0 = 15,625`, `#G_Y = 3,125`; the Fourier sum in `Q(zeta_5)` is
+exactly 75,000, hence `eta.eta-bar = 375,000`, repeated-character
+mode 0, `omega.omega-bar = 1,220,703,125`, and with scale
+`m^p/#G_Y = 3,125` the **normalized projector pairing is 125**.
+Qualification: Corollary 3-5, Proposition 3-4 (empty
+intersections), and Lemma 3-3 (rational equivalences) are published
+geometric inputs replayed arithmetically, not yet independently
+geometrically verified or Lean-formalized. Known mathematics used
+as a positive control; no new Hodge case claimed.
+
+Admission rule (tensor vs scaling): doubling a signed profile
+places it in the generated lattice arithmetically, but a doubled
+character word is not automatically twice a cohomology class;
+concatenation can be a tensor/juxtaposition product. Proving a
+tensor square algebraic does not prove the original factor
+algebraic. Gate-3 certificates must therefore state a genuine
+descent/cancellation theorem, an explicit correspondence, or a new
+cycle -- doubling alone is not admissible geometric evidence.
+This is the open point for the degree-35 class
+`gamma_35 = [1,2,16,17,21,22,30,31]` (24 units, residue sum 140;
+CRT residues mod (5,7) independently recomputed).

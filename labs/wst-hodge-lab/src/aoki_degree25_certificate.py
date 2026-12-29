@@ -17,11 +17,13 @@ F_25 in (S1, S2, G, c^5+5) with explicit cofactors, a smooth point
 non-formal ingredients (finite power map, complete-intersection
 Bezout in a Cohen-Macaulay ring) are named explicitly.
 
-NOT verified here: Aoki's eigenspace pairing value
-5^3 * 25^5 = 1,220,703,125 (unnormalized orbit-sum convention).
-Its arithmetic is checked; independent recovery from Aoki's
-Proposition 3-1 formula is pending source access and is reported
-as not_independently_recovered rather than promoted.
+Pairing: independently replayed from Aoki Corollary 3-5 +
+Proposition 4-3 + p.396 normalization (J-STAGE full text):
+eta.eta-bar = 375,000, omega.omega-bar = 5^3 * 25^5 =
+1,220,703,125 (unnormalized), normalized projector pairing 125
+(scale m^p/#GY = 3125).  The underlying intersection theorems
+remain published inputs, not independently geometrically
+verified or Lean-formalized.
 """
 import argparse
 import json
@@ -108,6 +110,114 @@ def base_quadric_check():
             "quadric_total_degree": int(sp.Poly(q4, *y).total_degree())}
 
 
+def _cyclotomic5_reduce(coeffs):
+    """Reduce coeffs of [1,z,z^2,z^3,z^4] using Phi_5(z)=0 (z^5=1)."""
+    c = list(coeffs) + [0] * (5 - len(coeffs))
+    # z^4 = -1 - z - z^2 - z^3
+    for i in range(4):
+        c[i] -= c[4]
+    return c[:4]
+
+
+def pairing_reconstruction():
+    """Independent replay of Aoki Cor. 3-5 + Prop. 4-3 + p.396 chain.
+
+    Inputs are Aoki's published geometric formulas (Corollary 3-5
+    intersection blocks, Prop. 4-3 Fourier identities, final
+    normalization on p.396 of J. Math. Soc. Japan 39 (1987), J-STAGE
+    full text).  The arithmetic -- s_i from a_j, group orders by
+    parametrized enumeration of G0/GY in exponent gauge, and the
+    Fourier sums in Q(zeta_5) -- is recomputed here exactly.  The
+    underlying intersection theorems (Prop. 3-4 empty intersections,
+    rational equivalences of Lemma 3-3) remain published inputs, not
+    independently geometrically verified or Lean-formalized.
+    """
+    from math import factorial as F
+    p, d, r = 5, 5, 2
+    m = p * d
+    deg_y = 250
+    a = [p * d**(r - 1) * F(r - j - 1) * F(r + j) // F(r) for j in range(r)]
+    s = [sum(((-1) ** j) * a[j] for j in range(i)) for i in (1, 2)]
+    s1, s2 = s
+    blocks = {
+        "self_g_in_GY": (-1)**r * F(p) * d**(p - 1) + s2 * deg_y,
+        "other_G0_translates": s2 * deg_y,
+        "distinguished_Gij_Ker": (-1)**(r - 1) * p * F(p - 2) * d**(p - 1)
+        + s1 * deg_y,
+        "remaining_Gij": s1 * deg_y,
+    }
+    # Parametrized G0 in exponent gauge e5=0: e_i = e0 + 5 k_i.
+    g0_count = gy_count = 0
+    for e0 in range(25):
+        for k1 in range(5):
+            for k2 in range(5):
+                for k3 in range(5):
+                    for k4 in range(5):
+                        g0_count += 1
+                        if (e0 + k1 + k2 + k3 + k4) % 5 == 0:
+                            gy_count += 1
+    index = g0_count // gy_count
+    # Fourier sum over G0/GY ~= mu_5: identity coset weight 1 is the
+    # self block; the other four cosets carry zeta^-1..zeta^-4.
+    coeffs = [0] * 5
+    coeffs[0] += blocks["self_g_in_GY"]
+    for k in range(1, 5):
+        coeffs[(5 - k) % 5] += blocks["other_G0_translates"]
+    weighted = _cyclotomic5_reduce(coeffs)
+    eta_pairing = index * weighted[0] if weighted[1:] == [0, 0, 0] else None
+    repeated_mode = ((p - 1) * (-1)**(r - 1) * p * F(p - 2) * d**(p - 1)
+                     + (-1)**r * F(p) * d**(p - 1))
+    omega_pairing = eta_pairing * p**(2 * (p - 1)) // F(p)
+    scale = m**p // gy_count
+    return {
+        "a_j": a, "s_1": s1, "s_2": s2, "deg_Y": deg_y,
+        "intersection_blocks_corollary_3_5": blocks,
+        "group_orders": {"G0": g0_count, "GY": gy_count,
+                         "G0_over_GY": index, "G_order_m_to_p": m**p,
+                         "orbit_size_G_over_GY": m**p // gy_count},
+        "weighted_subgroup_sum_cyclotomic_coeffs_1_z_z2_z3": weighted,
+        "eta_pairing_prop_4_3_i": eta_pairing,
+        "eta_formula_check": eta_pairing == (-1)**r * F(p) * d**p,
+        "repeated_character_mode_prop_4_3_ii": repeated_mode,
+        "omega_pairing_unnormalized": omega_pairing,
+        "omega_formula_check":
+            omega_pairing == (-1)**r * p**(p - 2) * m**p,
+        "omega_scale_m_to_p_over_GY": scale,
+        "normalized_projector_pairing": omega_pairing // scale**2,
+        "independently_recovered_from_published_formulas": True,
+        "geometric_inputs_status": (
+            "Corollary 3-5 / Proposition 3-4 / Lemma 3-3 are published "
+            "geometric inputs replayed arithmetically here; independent "
+            "geometric verification and Lean formalization of those "
+            "intersection theorems remain open"),
+        "source": ("Aoki, J. Math. Soc. Japan 39 (1987) 385-396, "
+                   "J-STAGE full text: Cor. 3-5 (p.392), Prop. 4-3 "
+                   "(pp.393-394), final normalization (p.396)"),
+    }
+
+
+def auxiliary_identity_check():
+    """Verify sum y_i^5 = e1*g1 + e2*g2 + 5*e5 for ChatGPT's g1, g2."""
+    y = sp.symbols("y0:5")
+    e = {k: _elementary(y, k) for k in range(1, 6)}
+    g1 = e[1]**4 - 5 * e[1]**2 * e[2] + 5 * e[1] * e[3] + 5 * e[2]**2 - 5 * e[4]
+    g2 = -5 * e[3]
+    residual = sp.expand(sum(v**5 for v in y) - (e[1] * g1 + e[2] * g2 + 5 * e[5]))
+    degs = {"Y0_f0_e1_e2": 5 * 5 * 10, "Y1_f0_e1_g2": 5 * 5 * 15,
+            "Y2_f0_g1_g2": 5 * 20 * 15}
+    return {"identity_residual_zero": residual == 0,
+            "g1_y_degree": int(sp.Poly(g1, *y).total_degree()),
+            "g2_y_degree": int(sp.Poly(g2, *y).total_degree()),
+            "complete_intersection_degree_products": degs,
+            "rational_equivalence_degree_checks": {
+                "Y0+Y1_equals_25h2": degs["Y0_f0_e1_e2"] + degs["Y1_f0_e1_g2"] == 25 * 25,
+                "Y1+Y2_equals_75h2": degs["Y1_f0_e1_g2"] + degs["Y2_f0_g1_g2"] == 75 * 25},
+            "status": ("polynomial identity and degree products exact; "
+                       "rational equivalences themselves are the "
+                       "published/derived geometric route, not "
+                       "machine-formalized")}
+
+
 def build_certificate():
     residues = {t: sum((t * a) % 25 for a in ALPHA) for t in units(25)}
     dist = [w for w in distribution_words(25)
@@ -120,8 +230,7 @@ def build_certificate():
     minpoly = sp.Poly(t**5 + 5, t, domain="QQ")
     return {
         "schema": "wst-hodge-gate3-aoki25/v1",
-        "status": ("geometric_positive_control_components_verified_"
-                   "except_pairing_recovery"),
+        "status": "geometric_positive_control_verified_including_pairing_replay",
         "ambient": {"fermat_degree": 25, "variety": "X_25 fourfold in P^5",
                     "support_complex_dimension": 2,
                     "support_codimension_in_X": 2},
@@ -196,18 +305,8 @@ def build_certificate():
                              "Cohen-Macaulay/Bezout step is cited, not "
                              "machine-formalized"),
         },
-        "eigenspace_projection": {
-            "published_value_unnormalized_orbit_sum": PAIRING_PUBLISHED,
-            "published_formula": "(-1)^2 * 5^3 * 25^5",
-            "arithmetic_matches": PAIRING_PUBLISHED == 1_220_703_125,
-            "independently_recovered": False,
-            "status": ("not_independently_recovered: Aoki Prop 3-1 "
-                       "formula/normalization not accessible from this "
-                       "host (Project Euclid PDF bot-walled; secondary "
-                       "sources state existence without the pairing "
-                       "computation). Do not compare with WST projector "
-                       "values until normalization is pinned."),
-        },
+        "eigenspace_projection": pairing_reconstruction(),
+        "auxiliary_surfaces_g1_g2": auxiliary_identity_check(),
         "lean_verification": {
             "newton_inclusion": "aoki25_surface_subset_fermat (staged file)",
             "alpha_character": "aoki_alpha25_isHodgeChar (staged file)",
