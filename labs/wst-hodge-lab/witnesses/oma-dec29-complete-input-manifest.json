@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-29",
+  "scope": "All 12 exact user-supplied source files; archived for provenance, not proof attestations",
+  "files": [
+    {
+      "file": "R_wp_hodge_conjecture_R3.lean",
+      "bytes": 8629,
+      "sha256": "eb6b93f63d3d926e77fd0a581c97a4ab6832e110b7cc7a73ebc18ecd12a8e61c",
+      "archive": "oma-dec29-raw-R_wp_hodge_conjecture_R3.zip",
+      "archive_sha256": "7c1589a179f331f6c7d02563b99074526861483224b6fdcb68e1d288f73998d1"
+    },
+    {
+      "file": "R_wp_hodge_conjecture_R3_H2_R1.lean",
+      "bytes": 7894,
+      "sha256": "b4d825fd9c4b846ce2b553cbd4b1bd86bfa85a171b58a7d35d9bb0e49a48551a",
+      "archive": "oma-dec29-raw-R_wp_hodge_conjecture_R3_H2_R1.zip",
+      "archive_sha256": "46c966c045cf00b7fd0a1b9810d67c137a3351fb3c190e6cdc06468e7f14f477"
+    },
+    {
+      "file": "R_wp_hodge_conjecture_R3_H2_R1_H3_R2.lean",
+      "bytes": 31405,
+      "sha256": "cc1d6634dc06c2afc3583c3e36e81ff4b06080b581a4f8c2e1da2f5fa8e0e943",
+      "archive": "oma-dec29-raw-R_wp_hodge_conjecture_R3_H2_R1_H3_R2.zip",
+      "archive_sha256": "679a3c61df0d922993ae77b38a28364158fe664550bf2eaff07952a19606e43f"
+    },
+    {
+      "file": "R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.lean",
+      "bytes": 6684,
+      "sha256": "9789b14d8ca37f4ebf2cae90563ae502373cd929b5b186d5871e0bb398fb886e",
+      "archive": "oma-dec29-raw-R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1.zip",
+      "archive_sha256": "4e77a8eaab4c51cbbcca24ab4830868e31f7854bc6bba406ba0274bcb0b8fee5"
+    },
+    {
+      "file": "S_wp_hodge_conjecture.lean",
+      "bytes": 8428,
+      "sha256": "6954a057e3d9887865477bcf824615de844795b7ee87f69b761aa3e11f847ced",
+      "archive": "oma-dec29-raw-S_wp_hodge_conjecture.zip",
+      "archive_sha256": "bedce4be6db855a663e5cc799dde4dcf62ca146af589655ba1331f6810f308ae"
+    },
+    {
+      "file": "TwoTateStage1_Weight.lean",
+      "bytes": 1554,
+      "sha256": "b6732c70fe93bfe91665de2442a5fa2fbd7af46e2d4ffc1f0273e003f8559c50",
+      "archive": "oma-dec29-original-operators.zip",
+      "archive_sha256": "294316de1653e0e4b6c7597247d3312db64444d50b6c47229674f481467af84d"
+    },
+    {
+      "file": "TwoTateWordOperators.lean",
+      "bytes": 26284,
+      "sha256": "8822f75dab00bc5208c4c69a21569e580817a83756097618d1c44168e1bc9337",
+      "archive": "oma-dec29-original-operators.zip",
+      "archive_sha256": "294316de1653e0e4b6c7597247d3312db64444d50b6c47229674f481467af84d"
+    },
+    {
+      "file": "TwoTateWordOperators1.patch",
+      "bytes": 219,
+      "sha256": "26806571340c1f8e8e4de489e69a582e762b96e6b0b5c9cee866386df1142a69",
+      "archive": "oma-dec29-original-operators.zip",
+      "archive_sha256": "294316de1653e0e4b6c7597247d3312db64444d50b6c47229674f481467af84d"
+    },
+    {
+      "file": "hodge_h2_operators.zip",
+      "bytes": 9321,
+      "sha256": "8b8e8773ac296f430208117691ac9d9fc1c0af99f0222498906b68a0f6b6bba4",
+      "archive": "oma-dec29-original-operators.zip",
+      "archive_sha256": "294316de1653e0e4b6c7597247d3312db64444d50b6c47229674f481467af84d"
+    },
+    {
+      "file": "hodge_next_leaf.zip",
+      "bytes": 8252,
+      "sha256": "733986b81d66aa7289562c2ed054f812f565cd84a7862830f3a2c91996f13224",
+      "archive": "oma-dec29-original-next.zip",
+      "archive_sha256": "1ba320da313538a6f3ee6800f75523dbd5c9d43a2d89a32505b4502484b67f73"
+    },
+    {
+      "file": "oma_leaf_triage.py",
+      "bytes": 10221,
+      "sha256": "6a6d10ad6b1e71a042d365238bc4c1845fd44c44dee3bb8737e3f3334e277825",
+      "archive": "oma-dec29-original-next.zip",
+      "archive_sha256": "1ba320da313538a6f3ee6800f75523dbd5c9d43a2d89a32505b4502484b67f73"
+    },
+    {
+      "file": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H3.lean",
+      "bytes": 7567,
+      "sha256": "246595cdb1a7ce9f08380fcca249079206561a6f9202d28630d1a37b3b4dfb55",
+      "archive": "oma-dec29-raw-wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H3.zip",
+      "archive_sha256": "3cfaf9bf7efd8d2e7c0f830490de28bcae2d7a1257dc42eff99db4cbe898612c"
+    }
+  ]
+}
