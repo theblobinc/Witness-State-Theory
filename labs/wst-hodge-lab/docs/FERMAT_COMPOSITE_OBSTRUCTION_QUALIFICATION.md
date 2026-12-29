@@ -10,12 +10,15 @@ which needs `git add -f`). Intake snapshot manifest remains
 
 ## Lean extension (Lean 4.35.0, `campaign/wst435/proj435`)
 
-Current staged file sha256:
-`99ad64a0c4bbbffc5d66be2cfaf84f968304d02da80d355585e500f6388b5f27`.
-Full-file compile: exit 0, 60.52s, no warnings, no `sorry`,
-`native_decide`, new axioms, or heartbeat overrides. 29 `#print
+Current staged file sha256 (seventh checkpoint):
+`d3405b516ddbe35f06d8deba6acc8820e294c0fdc28b3d0cf808802280a65d7a`
+(previous checkpoint `648723dc4dfd...`, 57.56s, 38 reports).
+Full-file compile: exit 0, 60.62s, no warnings, no `sorry`,
+`native_decide`, new axioms, or heartbeat overrides. 40 `#print
 axioms` reports: the original 17, the extension theorems below,
-five saturation words, and the three Gate-3 Aoki theorems — each `[propext, Classical.choice,
+five saturation words, the three Gate-3 Aoki theorems, the
+nine degree-35 length-reduction theorems, and the two degree-70
+Galois-orbit theorems — each `[propext, Classical.choice,
 Quot.sound]` or fewer.
 
 New theorems (all at the combinatorial Fermat-character layer; none
@@ -127,3 +130,37 @@ cycle -- doubling alone is not admissible geometric evidence.
 This is the open point for the degree-35 class
 `gamma_35 = [1,2,16,17,21,22,30,31]` (24 units, residue sum 140;
 CRT residues mod (5,7) independently recomputed).
+
+Degree-35 update: the six-word length-reduction certificate
+(`B + W1..W6 = A + D`) is encoded and verified exactly in
+`src/degree35_length_reduction.py` and in Lean
+(`degree35_reduction_*`), see
+`docs/DEGREE35_LENGTH_REDUCTION.md` for the geometric dependency
+ledger (Kang fourfold step abstract-audited; full-proof audit and
+lift-descent formalization open).
+
+## Seventh checkpoint (2026-12-29): Kang audit, orbit, hardening
+
+Full-proof audit completed against the publisher PDFs (hashes in
+`docs/KANG_TENSOR_FILTRATION_AUDIT.md`): Kang 2015 p. 520 defines
+the level filtration as the largest rational sub-Hodge structure of
+level `<= i - 2p`; the proof of Prop. 2.2(iv) on p. 522 asserts a
+factorwise Künneth equality for that filtration; Kang 2016 eq.
+(3.3) consumes Prop. 2.2 for `X^1_m x X^{n-1}_m` at arbitrary `m`.
+The equality is false in general (elliptic-curve tensor
+counterexample, `src/tensor_level_filtration_counterexample.py`,
+3 tests): `F^1 H^1(E,Q) = 0` but `F^1(H^1(E) (x) H^1(E))` contains
+the `Q(-1)` diagonal line. Kang's statements are not disproved;
+the chain is reclassified `DISPUTED_PROOF_STEP_NOT_ACCEPTED` in
+the degree-35 ledger, and `gamma35` algebraicity stays
+conditional. Alternative carrier route: `B x 37 = (1,20,24,42,61,62)`,
+the degree-70 weighted-quotient rescue seed (replay re-run clean:
+det 1400, weights (1,2,2,1,2,3), weighted degree 10, sum 11);
+Lean adds `degree70_B_galois_orbit_rescue_seed` and
+`degree70_rescue_seed_isHodgeChar`. The generic verifier was
+hardened (modulus-parameterized classification, duplicate-name
+rejection, valid-nonzero complementary pairs, coefficients computed
+from multiplicities, arithmetic/geometric status separated).
+Bounded infeasibility reports for degrees 44/51/52 from the review
+are recorded as external unreproduced evidence only — no proof
+artifact, no impossibility claim.

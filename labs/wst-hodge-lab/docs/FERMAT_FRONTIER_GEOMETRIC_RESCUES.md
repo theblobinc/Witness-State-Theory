@@ -107,6 +107,17 @@ Status: explicit arithmetic checks + matched external paper-level
 geometric proof. The nontrivial toric adjunction/bend-and-break and
 mixed-Hodge transfer steps have not been kernel-formalized.
 
+Seventh-checkpoint link (2026-12-29): this seed is the Galois
+conjugate (unit 37 mod 70) of the degree-35 length-reduction carrier
+`B=(10,12,13,53,56,66)`, so this quotient is now the preferred
+carrier-specific geometric route for `B` after the Kang fourfold
+chain was reclassified as a disputed proof step (see
+KANG_TENSOR_FILTRATION_AUDIT.md and DEGREE35_LENGTH_REDUCTION.md).
+The orbit identity is Lean-certified
+(`degree70_B_galois_orbit_rescue_seed`); the adjunction,
+uniruledness, and class-transfer steps above remain the audit
+obligations.
+
 ## 3. Degree 110: reproduce the known non-diagonal quotient
 
 Source: lelong_ridge, "A Fano S5-quotient of the Fermat fourfold of

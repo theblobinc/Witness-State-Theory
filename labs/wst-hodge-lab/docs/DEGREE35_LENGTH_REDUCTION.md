@@ -1,0 +1,68 @@
+# Degree-35 length reduction — six-word certificate
+
+2026-12-29. Exact encoding and verification of the degree-35
+reduction reported in the sixth review, grounded in
+Miranda–Movasati–Rufino–Villaflor, *Lengths of Hodge characters in
+Fermat varieties* ([arXiv:2609.27301v2](https://arxiv.org/abs/2609.27301)),
+Table 2 (exceptional tuple `xi_35 = (1,2,16,17,21,22,30,31)`) and
+Table 4 (lifted representative `(10,12,13,53,56,66)` at degree 70),
+both read from the preprint and matched verbatim.
+
+## Certificate (all coefficients +1)
+
+With `A = 2*gamma35 = (2,4,32,34,42,44,60,62)`,
+`B = (10,12,13,53,56,66)`, Aoki standard words
+`W1=(17,52,36,35)`, `W2=(22,57,26,35)` (prime type 2),
+`W3=(2,16,30,44,58,60)`, `W4=(4,18,32,46,60,50)`,
+`W5=(6,20,34,48,62,40)` (distribution `W_{5,14,2/4/6}`),
+`W6=(4,14,24,34,44,54,64,42)` (distribution `W_{7,10,4}`), and
+`D` the sixteen complementary pairs `(x, 70-x)` including `(35,35)`:
+
+```text
+B + W1 + ... + W6  =  A + D        (multisets, 40 = 40)
+```
+
+Verified exactly in `src/degree35_length_reduction.py`
+(5 tests in `src/test_degree35_length_reduction.py`, including a
+tampered-certificate rejection): multiset equality, all pairs
+complementary, every `Wi` classified as a standard word with
+parameters, and the Hodge residue condition for all eight
+characters at all 24 units mod 70 (192 comparisons; residue sums
+210/280/140 by length). Lean encoding in the staged Fermat file:
+`degree35_reduction_multiset` (`List.Perm` by `decide`),
+`degree35_reduction_{A,B,W1..W6}_isHodgeChar` (W3–W6 as corollaries
+of `distributionWord_isHodgeChar`; A, B, W1, W2 by finite unit
+check). Full file: 38 axiom reports, Lean 4.35.0.
+
+This is positive concatenation with certified complementary-pair
+cancellation. It is **not** the inadmissible doubled-profile
+inference: no step claims a doubled word is twice a class.
+
+## Geometric dependency ledger (audit)
+
+The geometric conclusion `gamma35` algebraic follows from the
+identity only through cited theorems; none is reproved here:
+
+| Step | Dependency | Circularity audit |
+| --- | --- | --- |
+| `B` algebraic (Kang route) | Kang 2016, Cor. 3.2 via Thm 3.1 and eq. (3.3), invoking Kang 2015 Prop. 2.2(iv) | Seventh-checkpoint full-proof audit: **DISPUTED_PROOF_STEP_NOT_ACCEPTED**. The 2015 proof of Prop. 2.2(iv) (p. 522) asserts a factorwise Künneth equality for the rational level filtration that is false in general (elliptic-curve tensor counterexample; level cancels in tensor products). Kang's statements are not thereby disproved, but the chain is not accepted here as a certified geometric input at arbitrary degree. See [KANG_TENSOR_FILTRATION_AUDIT.md](KANG_TENSOR_FILTRATION_AUDIT.md). |
+| `B` algebraic (alternative) | Galois conjugate `B × 37 = (1,20,24,42,61,62)` + degree-70 weighted toric quotient, [FERMAT_FRONTIER_GEOMETRIC_RESCUES.md](FERMAT_FRONTIER_GEOMETRIC_RESCUES.md) §2 | Orbit verified in Python and Lean (`degree70_B_galois_orbit_rescue_seed`); rescue arithmetic replayed (det 1400, weights (1,2,2,1,2,3), weighted degree 10 < 11). Geometry at external paper level (rStation 167 Thm A/B); normalization adjunction, uniruledness, and class transfer remain to be audited/formalized for this exact carrier. |
+| `Wi` algebraic | Aoki 1987 Thm 2-1 (odd primes); p=2 standard curve | Explicit cycle families; characters Lean-verified here. No dependence on `gamma35`. |
+| `D` algebraic | Ran–Shioda linear cycles | Classical, explicit. |
+| Cancellation of `D` | Inductive structure / preprint Sec. 3–4: join, deletion, permutation preserve the algebraic submodule `C` in Aoki's formal module | Published; this is the step our tensor-vs-scaling admission rule governs — cancellation is against *decomposables in R*, with the module theorems cited, not inferred from doubling. |
+| Descent `A` (deg 70) to `gamma35` | Lift = pull-back along finite power map `X_70 -> X_35`, identified in `R` (preprint Sec. 3) | Published; pullback/pushforward compatibility not formalized in this lab yet (P1). |
+| Exceptional generation | Aoki 1983; preprint Thm 4.4 (degrees <65 except 44, 51, 52) | Preprint claim; Tables 2/4 spot-verified here for `q=35` (and representatives read for 44/51/52 targets). |
+
+## Frontier update
+
+Per the preprint (Theorem 4.4), Fermat Hodge in all dimensions is
+claimed for degrees `< 65` except **44, 51, 52**; the smallest open
+variety is the degree-44 sixfold, and sixfold Hodge in general is
+reduced there to `xi_44, xi_51, xi_52, xi_68`. Lifted targets:
+35→70 (len 6, done above), 39→78 (3), 55→110 (5), 57→114 (6)
+settled by the same method in the preprint; 44→132 (7), 51→102 (7),
+52→156 (7) remain above the fourfold threshold 6. Degree 35 is
+therefore classified in this lab as a literature-backed geometric
+reconstruction task, not an open case to search blindly. Next:
+parameterized positive length-reduction optimizer (the verifier
+here is its output format), then exceptional degrees 44/51/52.

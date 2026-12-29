@@ -1130,6 +1130,88 @@ the rational-equivalence chain [Y0]+[Y1] ~ 25h^2, [Y1]+[Y2] ~ 75h^2
 theorem aoki_aux_g1_g2_identity {y0 y1 y2 y3 y4 : ℚ} :
     (y0^5 + y1^5 + y2^5 + y3^5 + y4^5) = (y0 + y1 + y2 + y3 + y4) * ((y0 + y1 + y2 + y3 + y4)^4 - 5 * (y0 + y1 + y2 + y3 + y4)^2 * (y0*y1 + y0*y2 + y0*y3 + y0*y4 + y1*y2 + y1*y3 + y1*y4 + y2*y3 + y2*y4 + y3*y4) + 5 * (y0 + y1 + y2 + y3 + y4) * (y0*y1*y2 + y0*y1*y3 + y0*y1*y4 + y0*y2*y3 + y0*y2*y4 + y0*y3*y4 + y1*y2*y3 + y1*y2*y4 + y1*y3*y4 + y2*y3*y4) + 5 * (y0*y1 + y0*y2 + y0*y3 + y0*y4 + y1*y2 + y1*y3 + y1*y4 + y2*y3 + y2*y4 + y3*y4)^2 - 5 * (y0*y1*y2*y3 + y0*y1*y2*y4 + y0*y1*y3*y4 + y0*y2*y3*y4 + y1*y2*y3*y4)) + (y0*y1 + y0*y2 + y0*y3 + y0*y4 + y1*y2 + y1*y3 + y1*y4 + y2*y3 + y2*y4 + y3*y4) * (-5 * (y0*y1*y2 + y0*y1*y3 + y0*y1*y4 + y0*y2*y3 + y0*y2*y4 + y0*y3*y4 + y1*y2*y3 + y1*y2*y4 + y1*y3*y4 + y2*y3*y4)) + 5 * (y0*y1*y2*y3*y4) := by ring
 
+/-! ### Degree-35 length-reduction certificate (lab extension) -/
+
+theorem degree35_reduction_B_isHodgeChar :
+    IsHodgeChar 70 [10, 12, 13, 53, 56, 66] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem degree35_reduction_A_isHodgeChar :
+    IsHodgeChar 70 [2, 4, 32, 34, 42, 44, 60, 62] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem degree35_reduction_W1_isHodgeChar :
+    IsHodgeChar 70 [17, 52, 36, 35] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem degree35_reduction_W2_isHodgeChar :
+    IsHodgeChar 70 [22, 57, 26, 35] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem degree35_reduction_multiset :
+    List.Perm
+      ([10, 12, 13, 53, 56, 66] ++ [17, 52, 36, 35] ++ [22, 57, 26, 35] ++
+       [2, 16, 30, 44, 58, 60] ++ [4, 18, 32, 46, 60, 50] ++
+       [6, 20, 34, 48, 62, 40] ++ [4, 14, 24, 34, 44, 54, 64, 42])
+      ([2, 4, 32, 34, 42, 44, 60, 62] ++
+       [4, 66, 6, 64, 10, 60, 12, 58, 13, 57, 14, 56, 16, 54, 17, 53,
+        18, 52, 20, 50, 22, 48, 24, 46, 26, 44, 30, 40, 34, 36, 35, 35]) := by
+  decide
+
+
+/-- Seventh checkpoint: the reduced carrier `B` is Galois-conjugate,
+under the unit `37` mod `70`, to this lab's degree-70 weighted-quotient
+rescue seed `(1, 20, 24, 42, 61, 62)`. -/
+theorem degree70_B_galois_orbit_rescue_seed :
+    List.Perm (([10, 12, 13, 53, 56, 66] : List ℕ).map (fun a => (37 * a) % 70))
+      [1, 20, 24, 42, 61, 62] := by
+  decide
+
+theorem degree70_rescue_seed_isHodgeChar :
+    IsHodgeChar 70 [1, 20, 24, 42, 61, 62] := by
+  refine ⟨by decide, by decide, fun t h0 ht hg => ?_⟩
+  interval_cases t <;> simp_all [weightSum]
+
+theorem degree35_reduction_W3_isHodgeChar :
+    IsHodgeChar 70 [2, 16, 30, 44, 58, 60] := by
+  have h := distributionWord_isHodgeChar (p := 5) (q := 14) (a := 2)
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  have hlist : ((List.range 5).map (fun j => 2 + j * 14)) ++ [60] =
+      [2, 16, 30, 44, 58, 60] := by decide
+  rw [show (5 * 14 : ℕ) - 5 * 2 = 60 from rfl, hlist] at h
+  exact h
+
+theorem degree35_reduction_W4_isHodgeChar :
+    IsHodgeChar 70 [4, 18, 32, 46, 60, 50] := by
+  have h := distributionWord_isHodgeChar (p := 5) (q := 14) (a := 4)
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  have hlist : ((List.range 5).map (fun j => 4 + j * 14)) ++ [50] =
+      [4, 18, 32, 46, 60, 50] := by decide
+  rw [show (5 * 14 : ℕ) - 5 * 4 = 50 from rfl, hlist] at h
+  exact h
+
+theorem degree35_reduction_W5_isHodgeChar :
+    IsHodgeChar 70 [6, 20, 34, 48, 62, 40] := by
+  have h := distributionWord_isHodgeChar (p := 5) (q := 14) (a := 6)
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  have hlist : ((List.range 5).map (fun j => 6 + j * 14)) ++ [40] =
+      [6, 20, 34, 48, 62, 40] := by decide
+  rw [show (5 * 14 : ℕ) - 5 * 6 = 40 from rfl, hlist] at h
+  exact h
+
+theorem degree35_reduction_W6_isHodgeChar :
+    IsHodgeChar 70 [4, 14, 24, 34, 44, 54, 64, 42] := by
+  have h := distributionWord_isHodgeChar (p := 7) (q := 10) (a := 4)
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  have hlist : ((List.range 7).map (fun j => 4 + j * 10)) ++ [42] =
+      [4, 14, 24, 34, 44, 54, 64, 42] := by decide
+  rw [show (7 * 10 : ℕ) - 7 * 4 = 42 from rfl, hlist] at h
+  exact h
+
 /-! ## Certificates -/
 
 /-- Finite Stickelberger certificate for `m = 3`. -/
@@ -1318,3 +1400,14 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.aoki25_surface_subset_fermat
 #print axioms FermatStickelbergerAllDim.aoki_alpha25_isHodgeChar
 #print axioms FermatStickelbergerAllDim.aoki_aux_g1_g2_identity
+#print axioms FermatStickelbergerAllDim.degree35_reduction_B_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_A_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_W1_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_W2_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_W3_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_W4_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_W5_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_W6_isHodgeChar
+#print axioms FermatStickelbergerAllDim.degree35_reduction_multiset
+#print axioms FermatStickelbergerAllDim.degree70_B_galois_orbit_rescue_seed
+#print axioms FermatStickelbergerAllDim.degree70_rescue_seed_isHodgeChar
