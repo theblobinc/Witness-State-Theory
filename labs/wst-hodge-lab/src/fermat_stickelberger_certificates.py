@@ -335,6 +335,10 @@ def conductor_remainder(m):
     return exact
 
 
+def _is_composite(m):
+    return any(m % d == 0 for d in range(2, int(m ** 0.5) + 1))
+
+
 def audit_degree(m, max_word_length=8):
     if m < 3:
         raise ValueError("m must be at least 3")
@@ -347,8 +351,14 @@ def audit_degree(m, max_word_length=8):
     basis, by_length = select_profile_basis(m, max_word_length)
     first_full = next((length for length, row in by_length.items()
                        if row["cumulative_rank"] == len(kernel)), None)
+    odd_rows = len(units(m)) // 2
+    odd_columns = (m - 1) // 2
     return {
         "degree": m,
+        "composite": _is_composite(m),
+        "odd_matrix_rows_phi_over_2": odd_rows,
+        "odd_matrix_columns": odd_columns,
+        "row_count_forces_nonzero_odd_kernel": odd_rows < odd_columns,
         "pair_certificate_exists": cert is not None,
         "certificate_D": cert["D"] if cert else None,
         "full_rank": full_rank,
@@ -362,6 +372,40 @@ def audit_degree(m, max_word_length=8):
         "surface_remainder_conductors": conductor_remainder(m),
         "selected_profile_basis": basis,
     }
+
+
+def _solve_profile(items, profile):
+    if not any(profile):
+        return [Q(0)] * len(items)
+    if not items:
+        return None
+    columns = [[item["profile"][r] for item in items]
+               for r in range(len(profile))]
+    return solve(columns, profile)
+
+
+def _innovation_tiers(m, basis, by_length, profile):
+    """Exact quotient-residual gate by cumulative generator word length.
+
+    The innovation at a tier is the target profile modulo the span
+    already generated.  It is zero exactly when the displayed profile
+    is in that span; otherwise the gate opens the next length tier.
+    This is a definition used by this gate, not a claim about a neural
+    architecture supplied by the associate.
+    """
+    kernel_dim = len(nullspace(odd_matrix(m), (m - 1) // 2))
+    tiers = []
+    for length in sorted(by_length):
+        subset = [item for item in basis if item["word_length"] <= length]
+        tiers.append({
+            "max_generator_word_length": length,
+            "generated_rank": by_length[length]["cumulative_rank"],
+            "odd_kernel_quotient_dimension":
+                kernel_dim - by_length[length]["cumulative_rank"],
+            "innovation_zero_for_this_profile":
+                _solve_profile(subset, profile) is not None,
+        })
+    return tiers
 
 
 def decompose_signed_profile(m, word, max_word_length=8):
@@ -386,27 +430,34 @@ def decompose_signed_profile(m, word, max_word_length=8):
     sign_chamber = "".join("+" if x > 0 else "-" if x < 0 else "0"
                            for x in profile)
     basis, by_length = select_profile_basis(m, max_word_length)
+    tiers = _innovation_tiers(m, basis, by_length, profile)
+    gate_tier = next((t["max_generator_word_length"] for t in tiers
+                      if t["innovation_zero_for_this_profile"]), None)
     if not any(profile):
         return {"degree": m, "word": list(word), "status": "pair_only",
                 "pair_word": word_of_counts(m, pair_counts),
                 "remainder_word": word_of_counts(m, remainder),
                 "signed_profile": profile, "sign_chamber": sign_chamber,
+                "innovation_tiers": tiers,
+                "innovation_gate_first_zero_tier": gate_tier,
                 "denominator": 1, "steps": []}
     if not basis:
         return {"degree": m, "word": list(word),
                 "status": "not_spanned_by_generated_profiles",
                 "pair_word": word_of_counts(m, pair_counts),
                 "remainder_word": word_of_counts(m, remainder),
-                "signed_profile": profile, "sign_chamber": sign_chamber}
-    columns = [[item["profile"][r] for item in basis]
-               for r in range((m - 1) // 2)]
-    coeffs = solve(columns, profile)
+                "signed_profile": profile, "sign_chamber": sign_chamber,
+                "innovation_tiers": tiers,
+                "innovation_gate_first_zero_tier": gate_tier}
+    coeffs = _solve_profile(basis, profile)
     if coeffs is None:
         return {"degree": m, "word": list(word),
                 "status": "not_spanned_by_generated_profiles",
                 "pair_word": word_of_counts(m, pair_counts),
                 "remainder_word": word_of_counts(m, remainder),
                 "signed_profile": profile, "sign_chamber": sign_chamber,
+                "innovation_tiers": tiers,
+                "innovation_gate_first_zero_tier": gate_tier,
                 "generated_by_length": by_length}
     denominator = 1
     for q in coeffs:
@@ -431,6 +482,8 @@ def decompose_signed_profile(m, word, max_word_length=8):
             "pair_word": word_of_counts(m, pair_counts),
             "remainder_word": word_of_counts(m, remainder),
             "signed_profile": profile, "sign_chamber": sign_chamber,
+            "innovation_tiers": tiers,
+            "innovation_gate_first_zero_tier": gate_tier,
             "denominator": denominator, "steps": steps,
             "interpretation": (
                 "exact path in the signed-profile group after clearing "

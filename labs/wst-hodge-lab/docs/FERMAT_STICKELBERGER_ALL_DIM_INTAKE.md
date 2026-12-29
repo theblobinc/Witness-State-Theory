@@ -204,6 +204,31 @@ PSLQ/rational-cutoff output remains a probe, not an algebraicity or
 irrationality proof. No sigmoid result is used in the Fermat
 certificate above.
 
+## Row-count obstruction and innovation gate
+
+ChatGPT's second review correctly emphasizes the general reason the
+pair method must fail at composite degrees. In signed coordinates, the
+matrix has `phi(m)/2` unit rows and `floor((m-1)/2)` profile columns.
+For every composite `m >= 6`, there are fewer rows than columns, so a
+nonzero rational odd kernel is forced by dimension alone. Clearing
+denominators gives a non-pair Hodge character after the usual parity
+adjustment. This limits the *pair certificate method*; it is not a
+counterexample to Hodge. The Python audit now records both counts and
+`row_count_forces_nonzero_odd_kernel` for every degree. A Lean proof of
+this exclusion theorem is a clean next formalization, but has not yet
+been added to the staged file.
+
+The follow-up innovation/backward-generator proposal is assessed in
+`docs/INNOVATION_GATE_BACKWARD_GENERATOR_ASSESSMENT.md`. Its rigorous
+form is already implemented as `innovation_tiers` in profile
+decomposition: the innovation is the target profile modulo the span
+generated so far. Degree 25 first closes at word length 6 and degree
+35 at length 8. A backward generator may propose the next word or
+correspondence, but the exact profile identity and geometric
+realization remain the certificate. Priority should go to turning
+conductor-stratified kernel directions into actual correspondences,
+rather than generating further prime pair certificates.
+
 ## Reproduce
 
 ```

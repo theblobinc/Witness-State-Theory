@@ -6,6 +6,7 @@ from fermat_stickelberger_certificates import (
     decompose_signed_profile,
     emit_lean_certificate,
     is_hodge_word,
+    select_profile_basis,
     signed_profile,
     verify_certificate,
 )
@@ -78,6 +79,39 @@ class TestCompositeRemainder(unittest.TestCase):
     def test_non_hodge_word_rejected(self):
         with self.assertRaises(ValueError):
             decompose_signed_profile(6, [1, 1], max_word_length=4)
+
+    def test_composite_row_count_obstruction_fields(self):
+        for m in (6, 8, 9, 25, 35):
+            row = audit_degree(m, max_word_length=4)
+            self.assertTrue(row["composite"], m)
+            self.assertLess(row["odd_matrix_rows_phi_over_2"],
+                            row["odd_matrix_columns"], m)
+            self.assertTrue(row["row_count_forces_nonzero_odd_kernel"], m)
+            self.assertGreater(row["odd_kernel_dimension"], 0, m)
+        for m in (4, 5, 43):
+            row = audit_degree(m, max_word_length=4)
+            self.assertEqual(row["odd_matrix_rows_phi_over_2"],
+                             row["odd_matrix_columns"], m)
+            self.assertFalse(row["row_count_forces_nonzero_odd_kernel"], m)
+
+    def test_innovation_gate_opens_length6_at_25(self):
+        basis, _by_length = select_profile_basis(25, max_word_length=6)
+        word = next(item["word"] for item in basis
+                    if item["word_length"] == 6)
+        out = decompose_signed_profile(25, word, max_word_length=6)
+        self.assertEqual([t["innovation_zero_for_this_profile"]
+                          for t in out["innovation_tiers"]], [False, True])
+        self.assertEqual(out["innovation_gate_first_zero_tier"], 6)
+
+    def test_innovation_gate_opens_length8_at_35(self):
+        basis, _by_length = select_profile_basis(35, max_word_length=8)
+        word = next(item["word"] for item in basis
+                    if item["word_length"] == 8)
+        out = decompose_signed_profile(35, word, max_word_length=8)
+        self.assertEqual([t["innovation_zero_for_this_profile"]
+                          for t in out["innovation_tiers"]],
+                         [False, False, True])
+        self.assertEqual(out["innovation_gate_first_zero_tier"], 8)
 
 
 if __name__ == "__main__":
