@@ -94,6 +94,15 @@ Q10. **OMA leaf queue (HODGE-LEAN-UNCONDITIONAL)** — Dec30K H2/H3 + reduction
     all intake DRAFTs with blanket `import Mathlib` in several files;
     qualification = narrowed imports + clean build rc 0 + axiom audit +
     sorryAx 0 via fleet Lean. QUEUED (fleet-Lean lane).
+    STATUS Dec 30, 2026 (fleet-Lean qualification run, main-chat lane):
+    QUALIFIED — Dec30K reduction leaves + claimed H2/H3, Dec30J, Dec30L,
+    Dec30M, Dec30N (WasmNtmAllThreeMacroscopicMultihopStreamBridge) and
+    Dec30I all build rc 0 with narrowed imports, axiom audit subset of
+    {propext, Classical.choice, Quot.sound}, sorryAx 0. CAVEAT:
+    dependency OMAStatements/S_wp_hodge_conjecture compiles but its
+    theorem `main` is sorry-carried upstream (sorryAx) — FAILED; the
+    qualified leaves provably do not depend on it. Full record:
+    docs/FLEET-LEAN-QUALIFICATION-20261230.md.
 Q11. **Ramanujan bridge blocker** (Dec30H) — line-105 coefficient-normalization
     goal patched upstream, UNVERIFIED (no compile receipt); 7 downstream
     bridges gated on its qualification. QUEUED with Q10.
