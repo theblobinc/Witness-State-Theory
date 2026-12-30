@@ -6852,3 +6852,10 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 
 ## Run 1280 CORRECTION — 2026-12-30 3:58 PM America/Whitehorse
 - Correction to the Run 1280 entry above: p1gap1279 was NOT terminal at collect1280 — full receipt shows files without DONE/result and PROC_ALIVE True on prod3 (in flight, left alone). The cumulative unattained claim for targets {240,254} therefore remains through 89088000001 (from p1wide1277, run 1279), NOT 89488000001. Fleet count at collect1280 was 4252 (lean 13), not 4251. All other Run 1280 items stand: p1wide1279 in flight (pid 3095577), p2struct1279 empty (284th UNEXERCISED pair), p2struct1280 launched vm1 pid 1258631.
+
+## Run 1281 — 2026-12-30 4:03 PM America/Whitehorse
+- collect1281 rc0 all lanes: sync healthy; P1 p1wide1279 terminal rc0 range 89488000001-89888000001 found {} and P1 p1gap1279 terminal rc0 range 89088000001-89488000001 found {} — targets {240,254} unattained through 89888000001 (obstruction-with-range, cumulative); P2 p2struct1280 terminal rc0 empty both ranges (285th consecutive UNEXERCISED pair).
+- launch1281: P1 p1wide1281 prod3 pid 3218160 sha db65b8af..., range 89888000001-90288000001; P2 p2struct1281 vm1 pid 1286632 sha ee4eb40d..., k1535-1538 + OOS k1531-1534. Both prod3 P1 units terminal at collect, so prod3 was free — P1 launched this run, not queued.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1543 (Cartan A406/D407; no change to lab's wide targets).
+- Fleet 4252 (lean 13); disk quota 58801 MB (total 88819 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
