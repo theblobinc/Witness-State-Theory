@@ -1,0 +1,9 @@
+# WCAS cross-lab bounded evidence: hodge-geometry-v2
+
+Job 96b7d053c83c34cd55fec07d634a04f2; case 11; source-bound local measurement and fresh deterministic revalidation. Authority none, production eligible false. Not a sibling-lab promotion, physical claim, or theorem outside declared scope.
+
+Measurement SHA256 7de799a4cce5b1ff6e915eecca8ec3793692be9d040895037dd7c71737e1cd8e; revalidation SHA256 7de799a4cce5b1ff6e915eecca8ec3793692be9d040895037dd7c71737e1cd8e.
+
+{"apolarity_e":1,"campaign":"WCAS-HODGE-SYZYGY","case":11,"evidence":"syzygy/Hilbert invariants are coordinate-invariant; monomial Hankel search is not","fermat_degree":8,"hankel_reconstruction_in_transformed_coords":null,"input_sha256":"06fad5610834247f8696cbef0d1a923c4d969a7a366dd300a39573aac414de2c","permutation_index":11,"result_sha256":"71f23a7b1959bad07906e63598e180831c296d57dbeb4df1c7ab540f7fd90fb8","schema":"wcas_hodge_geometry_v2","scope":"source-bound finite exact replay; distinct parameters per case; no theorem promotion","seed":191838,"source_sha256":"0b10ab46a24dca55097d7f9917bfaf53edd5f2b8f99feaebc78e78b42a6034be","transformed_scroll_hilbert":{"0":1,"1":6,"2":15,"3":28},"transformed_scroll_syzygy_dim":8,"witness":null}
+
+Source hashes: {"/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-arithmetic-synthesis-lab/crosslab_adapters.py":"777b0d25c379a13aeac214136eccc02d3c78cb8956bbd0fe509cca483ea8f11f","/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/docs/APOLARITY_EXTRACTOR.md":"828d4fa589c21b69fc26d65f5ff10993c73d200408a62ac4ac6a1470601c8aed","/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/src/apolarity_extractor.py":"76cda6e6445e9bf3fbc94e477fa3abd721feb68646aca7b0d12ad60bf86d05a8","/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/src/wcas_hodge_geometry.py":"953e5bd7575ae19b86d0ac254f588a64b39cbb3d74fedb9886cf306ad4283785"}
