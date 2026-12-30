@@ -6883,3 +6883,17 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558 (Cartan A407/D408; no change to lab's wide targets).
 - Fleet 4258 (lean 13); disk quota 58803 MB (total 88821 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1285 — 2026-12-30 4:23 PM America/Whitehorse
+- collect1285/1285b rc0: sync healthy; P1 p1wide1283 terminal rc0 on prod3, range 90,688,000,001-91,088,000,001, found {}, unattained [240,254] — cumulative unattained through 91,088,000,001; P2 p2struct1284 terminal rc0 on vm1 empty both ranges (289th consecutive UNEXERCISED pair; inrange k1547-1550, OOS k1543-1546).
+- launch1285 rc0: P1 p1wide1285 prod3 pid 3472368 sha f9160fe3..., range 91,088,000,001-91,488,000,001, targets {240:381,254:403}; P2 p2struct1285 vm1 pid 1410446 sha 35d8370c..., k1551-1554 + OOS k1547-1550. Both lanes launched in parallel.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558 (Cartan A407/D408; no change to lab's wide targets).
+- Fleet 4262 (lean 13); disk quota 61586 MB (total 91604 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1286 — 2026-12-30 4:28 PM America/Whitehorse
+- collect1286 rc0: sync healthy; P1 p1wide1285 IN FLIGHT on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, not re-launched; P2 p2struct1285 terminal rc0 on vm1 empty both ranges (290th consecutive UNEXERCISED pair; inrange k1551-1554, OOS k1547-1550).
+- launch1286 rc0: P2 p2struct1286 vm1 pid 1440493 sha 921843af..., k1555-1558 + OOS k1551-1554. P1 successor QUEUED behind in-flight p1wide1285 (range 91,488,000,001-91,888,000,001 next).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558, no change to wide targets.
+- Fleet 4262 (lean 13); disk quota 59224 MB (total 89242 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.

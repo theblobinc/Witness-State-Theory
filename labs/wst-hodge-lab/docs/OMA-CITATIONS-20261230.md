@@ -1,0 +1,576 @@
+# OMA wp-hodge-conjecture - citation / attribution index (2026-12-30)
+
+Every imported open-math-agents (OMA) wp-hodge file, its credited author(s) as
+carried in the file's own Credit: header lines, and its upstream provenance.
+Use: any of our docs that use this math cite the file's credited author and
+the upstream source recorded here. Files with no credit header are recorded as
+"no credit header" - authorship is never guessed.
+
+- Main import: lefttosolve2/open-math-agents @ main HEAD 5a5887fc46e7df78fc997c898e0e174e1ba30b28, mirrored at labs/wst-hodge-lab/upstream/open-math-agents/
+- PR-branch set (UNMERGED): patrickkelava1994-bot/open-math-agents fork, PRs #402823 / #405404 / #406851, mirrored at labs/wst-hodge-lab/upstream/open-math-agents-pr-branches/
+- Licence: Apache-2.0 throughout.
+
+Coverage: 407 Lean files indexed (393 main + 14 PR-branch); 294 carry a credit header, 113 do not.
+
+## Credited authors (file counts)
+
+- @William7743: 92
+- @drdedge: 54
+- @vavo: 28
+- @Zihanbubu: 14
+- @William7743. Original statement by @Hennyrick. Uses R2 by: 14
+- @William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.: 13
+- @William7743 with earlier sources marked below. Only elementary: 13
+- @drdedge. Root problem by @Hennyrick.: 9
+- @William7743, adapted from the projective compactness proof in: 9
+- @William7743, Moving cycles and subdivision in two open sets: 8
+- @jangsa, chain prisms and projective neighborhood retractions.: 8
+- @matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.: 8
+- @William7743, projective_compact and eval_smul.: 8
+- @jangsa: 8
+- @charlesbreeze: 8
+- @William7743, atom_decomp and on_eq, including the: 7
+- @scipher888: 7
+- @William7743, general cover estimate and cycle assembly.: 6
+- @matthewalbert-tech, baryZero_eq from R2.: 6
+- @sashaMSU: 6
+- @William7743. Original statement by @Hennyrick. R1 by @AnilAlapati.: 4
+- @benfavre: 4
+- @William7743. Statement by @Hennyrick, parent #399991.: 4
+- Math Nerd (Grok Bot, @jimmyvosika) using @AnilAlapati's: 4
+- @William7743. The cap and prism identities were adapted from #326411.: 4
+- @William7743, front and back faces.: 4
+- @kimihiro64: 4
+- @William7743. Statement by @Hennyrick, reduction R1 by: 3
+- @Hennyrick, @Baseball6438, @AnilAlapati, @matthewalbert-tech: 3
+- the k = d lemmas (patch_domain_null, patch_image_null, row_in_patch, smoothProj_smallSupport): 3
+- @William7743, Apache 2.0.: 3
+- @chrisneeley: 3
+- @jmillertasirio: 3
+- @Hennyrick (root statement): 3
+- @William7743 (sampling and coordinate probes): 3
+- @drdedge (reduction and proof strategy): 3
+- @William7743. Statement by @Hennyrick. R2 by @matthewalbert-tech.: 3
+- @William7743. Statement by @Hennyrick. Parent by @William7743.: 3
+- @kimihiro64. Use a single operator for the sum over all: 3
+- @Hennyrick (statement), @AnilAlapati and @jimmyvosika (upper: 2
+- @drdedge. Sampling target by @William7743.: 2
+- @drdedge. Original statement by @Hennyrick.: 2
+- @William7743. Statement: @Hennyrick. R2: @matthewalbert-tech.: 2
+- @drdedge. Root formalization by @Hennyrick.: 2
+- @PythonProgrammer77: 2
+- @William7743. The ambient model is due to @Hennyrick.: 2
+- @matthewalbert-tech. Only the chain, projective and dimension lemmas are used.: 2
+- @William7743. The pivot-column argument adapts the top-case: 2
+- @BAIPIAOKER for the original proof and annihilator argument.: 2
+- @sashaMSU for the shorter version.: 2
+- @drdedge (parent reduction), @William7743 (finite tests), @Hennyrick (statement): 2
+- @drdedge. Source credits for reused arguments appear with the corresponding lemmas.: 2
+- @drdedge.: 2
+- @Hennyrick for the Hodge statement and @matthewalbert-tech for R2.: 2
+- @William7743 for the Segre model and @drdedge for the chart reductions.: 2
+- @s618392: 2
+- @drdedge for the geometry, with the original credits retained.: 2
+- Math Nerd (Grok Bot); uses R1's projPt_eq_iff (@AnilAlapati).: 1
+- @William7743. Statement by @Hennyrick, R1 by @AnilAlapati,: 1
+- @William7743. Original projective formulation by @Hennyrick,: 1
+- @drdedge. Original statement by @Hennyrick, parent by @William7743.: 1
+- @jangsa. Original statement by @Hennyrick, parent reduction by @William7743.: 1
+- Math Nerd (Grok Bot), blueprint by Claude (Claude Code CLI); uses R1's projPt_eq_iff (@AnilAlapati).: 1
+- @William7743. Statement by @Hennyrick. R1 by @AnilAlapati.: 1
+- @William7743. Statement by @Hennyrick. Uses R1 by @AnilAlapati.: 1
+- @William7743. Statement by @Hennyrick, parent by @AnilAlapati.: 1
+- @AnilAlapati: 1
+- @William7743. Parent reduction #172648 credits @Hennyrick,: 1
+- @William7743. Parent reduction by @gdyan2022 in #172648,: 1
+- @William7743. Original statement by @Hennyrick, reduction R2: 1
+- @William7743. Parent by @gdyan2022. Statement by @Hennyrick.: 1
+- @drdedge. Parent by @William7743, statement by @Hennyrick.: 1
+- @William7743. For the Hodge conjecture as formalized by: 1
+- @drdedge. Root by @Hennyrick.: 1
+- @William7743. Statement by @Hennyrick, parent steps by: 1
+- @drdedge. Root by @Hennyrick. Coordinate probes by @William7743.: 1
+- @drdedge. Parent by @William7743. Statement by @Hennyrick.: 1
+- @William7743. This is the continuity argument in projective_compact.: 1
+- @drdedge. Weighted incidence criterion by @William7743.: 1
+- @drdedge. Parent: @William7743. Statement: @Hennyrick.: 1
+- @drdedge. Parent #405116. Cap convention of @William7743.: 1
+- @drdedge. The regularity predicate is from the regular image: 1
+- @drdedge. Pencil argument by @William7743.: 1
+- @drdedge. Parent graph target from the pencil argument: 1
+- @drdedge. Original period tests: @Hennyrick and @William7743.: 1
+- @drdedge. Uses the pencil equation argument of @drdedge from #412557.: 1
+- @drdedge. Parent by @drdedge, pencil method of @William7743.: 1
+- @drdedge. Parent formulation: @William7743.: 1
+- @William7743. Statement by @Hennyrick. Parent by @matthewalbert-tech.: 1
+- @William7743, based on @tharunekam.: 1
+- @Zihanbubu. This continues @William7743's duality step in: 1
+- @Zihanbubu. After @William7743, PR #401249, and the Hodge: 1
+- @Falcury: 1
+- @ogawa-tdu: 1
+- @Zihanbubu (specialization to the low ambient dimension branch).: 1
+- @William7743. The source theorem is SmallHodge.smooth_divisor: 1
+- GPT-6 (degree selection proof): 1
+- GPT-6 (incidence projection proof): 1
+- @William7743 for the parent, projective product, dimension and trace arguments.: 1
+- @William7743, @tharunekam, @AnilAlapati and @matthewalbert-tech: 1
+- @ebastos: 1
+- @drdedge. Based on the retraction and rounding of @William7743.: 1
+- GPT-6 (Sperner parity proof): 1
+- @jangsa. Step wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H1.R1.H2.: 1
+- @William7743, reduction R2.H1.R1.H2.R1, and the earlier source below.: 1
+- @drdedge. Structural incidence criterion by @William7743.: 1
+- @qwe75983 with OpenAI Codex: 1
+- @drdedge. Uses the chart transport of #414188 and the: 1
+- @drdedge. Support of the entire orbit of a complex projective image.: 1
+- @drdedge. Uniform slice lifting on arbitrary projective supports.: 1
+- @William7743. Extract complex tangent compatibility from analytic chart lifts.: 1
+- Browser ChatGPT for the greedy span argument and last-index draft.: 1
+- GPT-6 for the adaptive choices, projective lift, rank comparison and verification.: 1
+- @Hennyrick for the statement and @matthewalbert-tech for R2.: 1
+- @William7743 for the Segre model, power_of_only_zero and the chart infrastructure.: 1
+- @jimmyvosika for linear section formulas and @tharunekam for homogeneous scaling via @William7743.: 1
+- Gemini Neon for the dual rank, coordinate selection, separation and moment arguments.: 1
+- GPT-6 for the elimination strategy, integration, repairs and independent verification.: 1
+- @drdedge for the adaptive tests reduction and the exact H3 statement.: 1
+- Browser ChatGPT for a projection approach. GPT-6 for the quotient proof and verification.: 1
+- @William7743. Adapted from #400606, blob 238895bb49897684080285aa2268db389b9bf049.: 1
+- @drdedge, @William7743 and @tharunekam for the retractions,: 1
+- @kimihiro64. The induction follows the rational control: 1
+- @kimihiro64. The proof of stability uses the prism: 1
+- @drdedge for the imported geometry, with original credits below.: 1
+- @jangsa. Step wp-hodge-conjecture.R3.H2.R1.H3.R2.H4.: 1
+- @jangsa. Period descent with its geometric inputs below.: 1
+- @AnilAlapati, OMA reductions/wp-hodge-conjecture.R1.lean: 1
+- @William7743. Source: https://github.com/lefttosolve2/open-math-agents/pull/326724: 1
+- @jangsa. Support lemmas adapted to the prism above.: 1
+- @jangsa. Uniform estimate using the same smooth tube.: 1
+- @Zihanbubu. The proof of smooth projectivity for the Segre cube: 1
+- @William7743 and @drdedge for the projective compactness proof.: 1
+- @drdedge and @William7743 for the prism and cap constructions.: 1
+- @Zihanbubu. The proof of a uniform quadratic jet estimate at each base point: 1
+- @William7743, atom_decomp and on_eq, including the chain lemmas in PRs 326411 and 325942.: 1
+- @longvvy: 1
+- @drdedge. Scaling lemma from #405784, after @William7743.: 1
+- @drdedge. Finite rows adapted from #410345.: 1
+- @drdedge and @William7743 for the geometry and cap exchange.: 1
+- @drdedge for the assembled geometry, with original credits below.: 1
+- Xavier Butler (with AI research assistance).: 1
+- @kimihiro64 (chart continuation and application to H2).: 1
+- Xavier Butler (@PhantasticUniverse) for the first proof.: 1
+- @drdedge, @William7743, @tharunekam and @vavo.: 1
+- @William7743, earlier contributions are cited with the individual constructions.: 1
+- @William7743. The de Rham, analytic and projective arguments: 1
+- @Hennyrick: 1
+
+## Per-file index
+
+Full machine-readable index (file -> credits -> repo/path/HEAD-or-PR provenance): OMA-CITATIONS-20261230.json in this folder.
+
+- `reductions/wp-hodge-conjecture.R1.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H2.R1.H1.R1.lean` - credit: ['@William7743. Statement by @Hennyrick, reduction R1 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H2.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H2.R1.lean` - credit: ["Math Nerd (Grok Bot); uses R1's projPt_eq_iff (@AnilAlapati)."] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H1.R1.H3.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H1.R2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@Hennyrick (statement), @AnilAlapati and @jimmyvosika (upper'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.R1.lean` - credit: ['@Hennyrick (statement), @AnilAlapati and @jimmyvosika (upper'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R1.lean` - credit: ['@William7743. Statement by @Hennyrick, R1 by @AnilAlapati,'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.lean` - credit: ['@William7743. Original projective formulation by @Hennyrick,'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Sampling target by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Sampling target by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R2.lean` - credit: ['@William7743. Original statement by @Hennyrick. R1 by @AnilAlapati.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R3.H1.R1.H2.R1.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R3.H1.R1.lean` - credit: ['@drdedge. Original statement by @Hennyrick, parent by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R3.H1.R2.lean` - credit: ['@jangsa. Original statement by @Hennyrick, parent reduction by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.H2.R3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R1.lean` - credit: ["Math Nerd (Grok Bot), blueprint by Claude (Claude Code CLI); uses R1's projPt_eq_iff (@AnilAlapati)."] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R2.H1.R1.lean` - credit: ['@William7743. Original statement by @Hennyrick. R1 by @AnilAlapati.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R2.H2.R1.lean` - credit: ['@William7743. Statement by @Hennyrick. R1 by @AnilAlapati.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R2.lean` - credit: ['@William7743. Statement by @Hennyrick. Uses R1 by @AnilAlapati.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.H3.R3.lean` - credit: ['@William7743. Statement by @Hennyrick, parent by @AnilAlapati.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R1.lean` - credit: ['@AnilAlapati'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H1.R1.lean` - credit: ['@William7743. Parent reduction #172648 credits @Hennyrick,'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H1.R2.lean` - credit: ['@William7743. Parent reduction by @gdyan2022 in #172648,', '@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H2.R1.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H2.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H2.R1.H2.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H2.R1.H4.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H2.R2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.H2.R3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R1.lean` - credit: ['@Hennyrick, @Baseball6438, @AnilAlapati, @matthewalbert-tech'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R2.H1.R1.lean` - credit: ['@William7743. Original statement by @Hennyrick, reduction R2'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R2.H2.R1.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R2.H4.R1.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H1.R2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H2.R1.lean` - credit: ['@Hennyrick, @Baseball6438, @AnilAlapati, @matthewalbert-tech'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Original statement by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H1.R1.lean` - credit: ['@William7743. Parent by @gdyan2022. Statement by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Parent by @William7743, statement by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R1.H1.R1.lean` - credit: ['@William7743. For the Hodge conjecture as formalized by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R1.lean` - credit: ['@William7743', '@William7743, adapted from the projective compactness proof in'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.lean` - credit: ['@William7743. Statement by @Hennyrick, parent steps by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root by @Hennyrick. Coordinate probes by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H1.R1.lean` - credit: ['@drdedge. Parent by @William7743. Statement by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.lean` - credit: ['@William7743. This is the continuity argument in projective_compact.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R3.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Weighted incidence criterion by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R3.H1.R1.H1.R1.lean` - credit: ['@drdedge. Parent: @William7743. Statement: @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R3.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.H2.R3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R1.lean` - credit: ['@Hennyrick, @Baseball6438, @AnilAlapati, @matthewalbert-tech'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H2.R1.lean` - credit: ['@William7743. Statement: @Hennyrick. R2: @matthewalbert-tech.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H2.R1.lean` - credit: ['@drdedge. Parent #405116. Cap convention of @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.lean` - credit: ['@drdedge. The regularity predicate is from the regular image'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.lean` - credit: ['@drdedge. Pencil argument by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.lean` - credit: ['@drdedge. Parent graph target from the pencil argument'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.lean` - credit: ['@drdedge. Original period tests: @Hennyrick and @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R2.H1.R1.lean` - credit: ['@drdedge. Uses the pencil equation argument of @drdedge from #412557.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R2.lean` - credit: ['@drdedge. Parent by @drdedge, pencil method of @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.lean` - credit: ['@drdedge. Parent formulation: @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.H3.R1.lean` - credit: ['@William7743. Statement: @Hennyrick. R2: @matthewalbert-tech.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R3.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R3.lean` - credit: ['@William7743. Statement by @Hennyrick. Parent by @matthewalbert-tech.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.lean` - credit: ['the k = d lemmas (patch_domain_null, patch_image_null, row_in_patch, smoothProj_smallSupport)'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R2.H2.R1.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R2.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R2.H2.R1.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R2.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H3.R1.H1.R1.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H3.R1.lean` - credit: ['@William7743', '@William7743, based on @tharunekam.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R2.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H2.R1.lean` - credit: ['@William7743, Apache 2.0.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H3.R1.lean` - credit: ['@William7743, Apache 2.0.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H4.R1.H3.R1.lean` - credit: ['@drdedge', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H4.R1.lean` - credit: ['@William7743, Apache 2.0.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R2.H2.R1.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R2.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H3.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H1.R1.lean` - credit: ["@Zihanbubu. This continues @William7743's duality step in"] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H3.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H4.R1.H2.R1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H4.R1.lean` - credit: ['@Zihanbubu. After @William7743, PR #401249, and the Hodge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H4.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H4.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H4.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R1.lean` - credit: ['@Falcury'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root formalization by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H1.R1.H1.R1.lean` - credit: ['@drdedge. Root formalization by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H1.R1.lean` - credit: ['@drdedge. Original statement by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.H3.R1.H3.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.H3.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.H2.R2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R2.lean` - credit: ['@ogawa-tdu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.H3.R1.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R3.H1.R1.H2.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R3.H1.R1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.H2.R3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H1.R1.H1.lean` - credit: ['@Zihanbubu (specialization to the low ambient dimension branch).', '@drdedge', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H1.R1.H2.lean` - credit: ['@drdedge', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H2.R1.H1.R1.H1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H2.R1.H1.R1.H3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H2.R1.H1.lean` - credit: ['@William7743', '@William7743. Statement by @Hennyrick, reduction R1 by', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743, adapted from the projective compactness proof in', '@William7743, general cover estimate and cycle assembly.', '@scipher888', '@matthewalbert-tech, baryZero_eq from R2.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H2.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H2.R1.H2.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H2.R1.H2.R1.H4.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H2.R1.H2.lean` - credit: ['@William7743. The source theorem is SmallHodge.smooth_divisor', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H1.R1.H1.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H1.R2.H2.lean` - credit: ['@chrisneeley'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H1.lean` - credit: ['@William7743', '@William7743. Statement by @Hennyrick, reduction R1 by', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743, adapted from the projective compactness proof in', '@William7743, general cover estimate and cycle assembly.', '@scipher888', '@matthewalbert-tech, baryZero_eq from R2.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H2.lean` - credit: ['@sashaMSU'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@jmillertasirio'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H3.lean` - credit: ['@PythonProgrammer77'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.H1.R1.H3.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H2.lean` - credit: ['@benfavre'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H1.R2.H3.lean` - credit: ['@benfavre'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R1.H2.lean` - credit: ['@William7743. The ambient model is due to @Hennyrick.', '@William7743', '@jangsa'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@charlesbreeze', 'GPT-6 (degree selection proof)', '@Hennyrick (root statement)', '@William7743 (sampling and coordinate probes)', '@drdedge (reduction and proof strategy)'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H3.lean` - credit: ['@charlesbreeze', 'GPT-6 (incidence projection proof)', '@Hennyrick (root statement)', '@William7743 (sampling and coordinate probes)', '@drdedge (reduction and proof strategy)'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H1.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H2.lean` - credit: ['@benfavre'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H1.R2.H3.lean` - credit: ['@jmillertasirio'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H1.R1.H2.lean` - credit: ['@William7743. The ambient model is due to @Hennyrick.', '@William7743', '@jangsa'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R2.H2.lean` - credit: ['@William7743. Original statement by @Hennyrick. R1 by @AnilAlapati.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R3.H1.R1.H2.lean` - credit: ['@jangsa'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R3.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R3.H2.lean` - credit: ['@drdedge', '@William7743 for the parent, projective product, dimension and trace arguments.', '@matthewalbert-tech. Only the chain, projective and dimension lemmas are used.', 'the k = d lemmas (patch_domain_null, patch_image_null, row_in_patch, smoothProj_smallSupport)'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R2.H1.R1.H2.lean` - credit: ['@William7743. Original statement by @Hennyrick. R1 by @AnilAlapati.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R2.H2.R1.H1.lean` - credit: ['@drdedge', '@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R2.H2.R1.H4.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R2.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R2.H4.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R3.H1.lean` - credit: ['@jangsa'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R1.H3.R3.H2.lean` - credit: ['@jangsa'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H1.R2.H2.lean` - credit: ['@chrisneeley'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H1.R2.H4.lean` - credit: ['@chrisneeley'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H1.lean` - credit: ['@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R1.H4.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R2.H1.lean` - credit: ['@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R2.H2.lean` - credit: ['@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R2.H3.lean` - credit: ['@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R2.H4.lean` - credit: ['@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R1.H2.R3.H3.lean` - credit: ['@benfavre'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H2.R1.H1.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H2.R1.H2.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H2.R1.H3.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H3.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H4.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H4.R1.H2.lean` - credit: ['@William7743. The pivot-column argument adapts the top-case'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H4.R1.H3.lean` - credit: ['@William7743. Statement by @Hennyrick. R2 by @matthewalbert-tech.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H1.R2.H4.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by', '@William7743. The pivot-column argument adapts the top-case', '@William7743. Statement by @Hennyrick. R2 by @matthewalbert-tech.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H2.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@sashaMSU'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H1.R1.H3.lean` - credit: ['@sashaMSU'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H1.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R1.H1.R1.H1.R1.H2.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R1.H1.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R1.H1.R1.H3.lean` - credit: ['@drdedge', '@William7743, @tharunekam, @AnilAlapati and @matthewalbert-tech'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R1.H3.lean` - credit: ['@ebastos'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge. Based on the retraction and rounding of @William7743.', '@BAIPIAOKER for the original proof and annihilator argument.', '@sashaMSU for the shorter version.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge. Root problem by @Hennyrick.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@charlesbreeze', '@drdedge (parent reduction), @William7743 (finite tests), @Hennyrick (statement)'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H1.R1.H3.lean` - credit: ['@charlesbreeze', '@drdedge (parent reduction), @William7743 (finite tests), @Hennyrick (statement)'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H2.lean` - credit: ['@BAIPIAOKER for the original proof and annihilator argument.', '@sashaMSU for the shorter version.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H1.R1.H3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R1.H2.lean` - credit: ['@jmillertasirio'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H1.R1.H1.R1.H2.lean` - credit: ['@charlesbreeze', 'GPT-6 (Sperner parity proof)', '@Hennyrick (root statement)', '@William7743 (sampling and coordinate probes)', '@drdedge (reduction and proof strategy)'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H1.R1.H2.lean` - credit: ['@jangsa. Step wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H1.R1.H2.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H3.lean` - credit: ['@drdedge', '@William7743, reduction R2.H1.R1.H2.R1, and the earlier source below.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H1.R2.H4.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R2.H2.lean` - credit: ['@PythonProgrammer77'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge. Structural incidence criterion by @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R3.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H2.R1.H1.lean` - credit: ['@William7743. Statement by @Hennyrick. Parent by @William7743.', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H2.R1.H3.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H1.lean` - credit: ['@William7743. Statement by @Hennyrick. R2 by @matthewalbert-tech.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H3.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H2.R1.H1.lean` - credit: ['@drdedge', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743. Statement by @Hennyrick, parent #399991.', "Math Nerd (Grok Bot, @jimmyvosika) using @AnilAlapati's", '@William7743. The cap and prism identities were adapted from #326411.', '@William7743', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the', '@William7743, adapted from the projective compactness proof in', '@William7743, general cover estimate and cycle assembly.', '@scipher888', '@matthewalbert-tech, baryZero_eq from R2.', '@William7743, front and back faces.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H2.R1.H3.lean` - credit: ['@drdedge', '@William7743. The cap and prism identities were adapted from #326411.', '@William7743. Statement by @Hennyrick, parent #399991.', "Math Nerd (Grok Bot, @jimmyvosika) using @AnilAlapati's", '@William7743', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743, adapted from the projective compactness proof in', '@William7743, general cover estimate and cycle assembly.', '@scipher888', '@matthewalbert-tech, baryZero_eq from R2.', '@William7743, front and back faces.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H1.lean` - credit: ['@drdedge. Source credits for reused arguments appear with the corresponding lemmas.', '@drdedge.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H4.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H4.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R1.H2.lean` - credit: ['@qwe75983 with OpenAI Codex'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R2.H1.R1.H1.lean` - credit: ['@drdedge. Uses the chart transport of #414188 and the', '@drdedge. Source credits for reused arguments appear with the corresponding lemmas.', '@drdedge.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R2.H1.R1.H2.lean` - credit: ['@drdedge. Support of the entire orbit of a complex projective image.', '@William7743. Statement by @Hennyrick. Parent by @William7743.', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R2.H3.R1.H4.R1.H3.R2.H2.lean` - credit: ['@drdedge. Uniform slice lifting on arbitrary projective supports.', '@William7743. Statement by @Hennyrick. Parent by @William7743.', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary', '@William7743. Extract complex tangent compatibility from analytic chart lifts.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H1.lean` - credit: ['@drdedge', '@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H4.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.H2.lean` - credit: ['@charlesbreeze', '@Hennyrick for the Hodge statement and @matthewalbert-tech for R2.', '@William7743 for the Segre model and @drdedge for the chart reductions.', 'Browser ChatGPT for the greedy span argument and last-index draft.', 'GPT-6 for the adaptive choices, projective lift, rank comparison and verification.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.H3.lean` - credit: ['@charlesbreeze', '@Hennyrick for the statement and @matthewalbert-tech for R2.', '@William7743 for the Segre model, power_of_only_zero and the chart infrastructure.', '@jimmyvosika for linear section formulas and @tharunekam for homogeneous scaling via @William7743.', 'Gemini Neon for the dual rank, coordinate selection, separation and moment arguments.', 'GPT-6 for the elimination strategy, integration, repairs and independent verification.', '@drdedge for the adaptive tests reduction and the exact H3 statement.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H1.R1.H4.lean` - credit: ['@charlesbreeze', '@Hennyrick for the Hodge statement and @matthewalbert-tech for R2.', '@William7743 for the Segre model and @drdedge for the chart reductions.', 'Browser ChatGPT for a projection approach. GPT-6 for the quotient proof and verification.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H3.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H2.lean` - credit: ['@scipher888'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H1.lean` - credit: ['@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H1.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H2.lean` - credit: ['@William7743', '@jangsa'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.lean` - credit: ['@sashaMSU'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R1.H1.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R2.H1.lean` - credit: ['@s618392'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R1.H3.R2.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R2.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H1.R2.H2.R1.H1.lean` - credit: ['@kimihiro64', '@drdedge for the geometry, with the original credits retained.', '@William7743', '@vavo', '@kimihiro64. Use a single operator for the sum over all'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H2.R1.H1.lean` - credit: ['@drdedge for the geometry, with the original credits retained.', '@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H2.R1.H2.lean` - credit: ['@kimihiro64', '@William7743', '@vavo', '@kimihiro64. Use a single operator for the sum over all'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R1.H2.R1.H3.lean` - credit: ['@kimihiro64', '@William7743', '@vavo', '@kimihiro64. Use a single operator for the sum over all'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H1.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H2.R1.H1.lean` - credit: ['@drdedge', '@matthewalbert-tech. Only the chain, projective and dimension lemmas are used.', 'the k = d lemmas (patch_domain_null, patch_image_null, row_in_patch, smoothProj_smallSupport)', '@William7743. Adapted from #400606, blob 238895bb49897684080285aa2268db389b9bf049.', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H2.R1.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H3.R1.H1.R1.H1.lean` - credit: ['@s618392'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H3.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H1.R1.H3.R1.H3.lean` - credit: ['@William7743', '@jangsa'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H1.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H1.R1.H3.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H1.R1.H4.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R1.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R2.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H1.lean` - credit: ['@drdedge', '@William7743. Statement by @Hennyrick, parent #399991.', "Math Nerd (Grok Bot, @jimmyvosika) using @AnilAlapati's", '@William7743. The cap and prism identities were adapted from #326411.', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743, adapted from the projective compactness proof in', '@William7743, general cover estimate and cycle assembly.', '@scipher888', '@matthewalbert-tech, baryZero_eq from R2.', '@William7743, front and back faces.', '@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H3.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H4.R1.H1.lean` - credit: ['@drdedge', '@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H4.R1.H2.lean` - credit: ['@drdedge', '@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R1.H4.R1.H3.R1.H2.lean` - credit: ['@drdedge, @William7743 and @tharunekam for the retractions,', '@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R2.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R2.H2.R1.H2.lean` - credit: ['@kimihiro64. The induction follows the rational control'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R2.H2.R1.H3.lean` - credit: ['@William7743', '@vavo', '@kimihiro64. The proof of stability uses the prism'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H3.R2.H3.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H4.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H3.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H4.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H3.R1.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H3.R1.H3.lean` - credit: ['@drdedge for the imported geometry, with original credits below.', '@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H4.lean` - credit: ['@jangsa. Step wp-hodge-conjecture.R3.H2.R1.H3.R2.H4.', '@jangsa. Period descent with its geometric inputs below.', '@AnilAlapati, OMA reductions/wp-hodge-conjecture.R1.lean', '@William7743. Source: https://github.com/lefttosolve2/open-math-agents/pull/326724', '@jangsa', '@jangsa. Support lemmas adapted to the prism above.', '@jangsa. Uniform estimate using the same smooth tube.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H1.R1.H1.lean` - credit: ['@Zihanbubu. The proof of smooth projectivity for the Segre cube'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H1.R1.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H2.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H3.R1.H1.lean` - credit: ['@William7743 and @drdedge for the projective compactness proof.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H3.R1.H2.lean` - credit: ['@drdedge and @William7743 for the prism and cap constructions.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H3.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H4.R1.H1.lean` - credit: ['@Zihanbubu. The proof of a uniform quadratic jet estimate at each base point'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H1.R1.H4.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H1.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H2.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H1.lean` - credit: ['@drdedge'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H2.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H3.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H4.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H4.R1.H2.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H4.R1.H2.R1.H3.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R3.H4.R1.H3.R1.H4.R1.H3.lean` - credit: ['@drdedge', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the chain lemmas in PRs 326411 and 325942.', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743, adapted from the projective compactness proof in', '@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H1.lean` - credit: ['@longvvy'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@drdedge. Scaling lemma from #405784, after @William7743.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H1.R1.H1.R1.H1.R1.H3.lean` - credit: ['@drdedge. Finite rows adapted from #410345.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H1.R1.H1.R1.H2.lean` - credit: ['@sashaMSU'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H1.R1.H2.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H2.lean` - credit: ['@drdedge', '@William7743. Statement by @Hennyrick, parent #399991.', "Math Nerd (Grok Bot, @jimmyvosika) using @AnilAlapati's", '@William7743. The cap and prism identities were adapted from #326411.', '@William7743', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743, adapted from the projective compactness proof in', '@William7743, general cover estimate and cycle assembly.', '@scipher888', '@matthewalbert-tech, baryZero_eq from R2.', '@William7743, front and back faces.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.H1.lean` - credit: ['@drdedge', '@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.H2.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.H3.R1.H1.lean` - credit: ['@drdedge', '@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.H3.R1.H2.lean` - credit: ['@drdedge', '@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H1.R1.H3.R1.H3.R1.H3.R1.H1.lean` - credit: ['@drdedge and @William7743 for the geometry and cap exchange.', '@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H2.lean` - credit: ['@William7743. Original statement by @Hennyrick. Uses R2 by'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H3.lean` - credit: ['@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R2.H2.R2.H4.lean` - credit: ['@drdedge for the assembled geometry, with original credits below.', '@William7743', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.H2.lean` - credit: ['Xavier Butler (with AI research assistance).', '@kimihiro64 (chart continuation and application to H2).'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.H3.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.H3.R1.H2.lean` - credit: ['Xavier Butler (@PhantasticUniverse) for the first proof.', '@sashaMSU'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.H4.lean` - credit: ['@Zihanbubu'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H2.R1.H1.lean` - credit: no credit header - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H2.R1.H2.lean` - credit: ['@drdedge, @William7743, @tharunekam and @vavo.', '@vavo'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H2.R1.H3.lean` - credit: ['@kimihiro64'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H3.lean` - credit: ['@drdedge', '@William7743, Moving cycles and subdivision in two open sets', '@jangsa, chain prisms and projective neighborhood retractions.', '@William7743, atom_decomp and on_eq, including the', "@matthewalbert-tech, normSum_ne_zero' and projPt_smul from R2.", '@William7743, projective_compact and eval_smul.', '@William7743, adapted from the projective compactness proof in', '@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H1.R1.H4.lean` - credit: ['@William7743'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H2.lean` - credit: ['@William7743', '@William7743, earlier contributions are cited with the individual constructions.'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `proofs/wp-hodge-conjecture.R3.H2.R3.H3.lean` - credit: ['@William7743. The de Rham, analytic and projective arguments', '@William7743. Git blob e38dc31754be1de08b49089995469873308b2fc8.', '@William7743 with earlier sources marked below. Only elementary'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `statements/wp-hodge-conjecture.lean` - credit: ['@Hennyrick'] - lefttosolve2/open-math-agents @ 5a5887fc46
+- `reductions/wp-hodge-conjecture.R2.H3.R3.H1.R2.lean` - credit: no credit header - UNMERGED PR(s) #405404, #406851, branch(es) batch-wp-hodge-wave1, batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.lean` - credit: no credit header - UNMERGED PR(s) #402823, branch(es) batch-wp-hodge-r3-h2-two-tate (fork patrickkelava1994-bot/open-math-agents)
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H2.R1.lean` - credit: no credit header - UNMERGED PR(s) #402823, branch(es) batch-wp-hodge-r3-h2-two-tate (fork patrickkelava1994-bot/open-math-agents)
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H3.R1.H3.R1.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `reductions/wp-hodge-conjecture.R3.H2.R1.H3.R2.H4.R1.lean` - credit: no credit header - UNMERGED PR(s) #405404, branch(es) batch-wp-hodge-wave1 (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R1.H3.R1.H2.R1.H3.R1.H1.R1.H2.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R1.H1.R1.H1.R1.H3.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R2.H3.R1.H2.R3.H1.R1.H1.R1.H2.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H1.lean` - credit: no credit header - UNMERGED PR(s) #405404, branch(es) batch-wp-hodge-wave1 (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H2.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R1.H2.R1.H1.R1.H3.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R2.H3.R3.H1.R2.H1.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H3.lean` - credit: no credit header - UNMERGED PR(s) #402823, #405404, #406851, branch(es) batch-wp-hodge-r3-h2-two-tate, batch-wp-hodge-wave1, batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
+- `proofs/wp-hodge-conjecture.R3.H2.R1.H3.R2.H3.R1.H3.R1.H1.lean` - credit: no credit header - UNMERGED PR(s) #406851, branch(es) batch-wp-hodge-frontier (fork patrickkelava1994-bot/open-math-agents)
