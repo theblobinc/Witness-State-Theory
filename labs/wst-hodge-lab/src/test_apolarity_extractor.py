@@ -125,6 +125,30 @@ def test_adversarial_thickened_plane_pair():
         assert all(verify_syzygy_vector(quads, v) for v in vecs)
 
 
+def test_presentation_complex_and_graded_betti():
+    from apolarity_extractor import (graded_second_betti, presentation_complex,
+                                     thickened_plane_quadrics)
+    for quads in (scroll_quadrics(), thickened_plane_quadrics()):
+        pc = presentation_complex(quads)
+        assert pc == {"phi_columns": 8, "psi_columns": 3,
+                      "phi_F_zero": True, "psi_phi_zero": True}
+        gb = graded_second_betti(quads)
+        assert gb[0]["betti"] == 0
+        assert gb[1]["betti"] == 8
+        assert gb[2] == {"syzygy_dim": 45, "generated_rank": 45, "betti": 0}
+
+
+def test_rational_orbit_sum_apolarity():
+    from apolarity_extractor import poly_add
+    r = ring()
+    s1 = {(2, 0, 2, 0, 2, 0): Fraction(1)}
+    s2 = {(0, 2, 0, 2, 0, 2): Fraction(1)}
+    ssum = poly_add(s1, s2)
+    assert apolarity_kernel(r, ssum, 1)["kernel_dim"] == 0
+    # monomials meeting both supports: 21 - 6 - 6 = 9
+    assert apolarity_kernel(r, ssum, 2)["kernel_dim"] == 9
+
+
 def test_linear_syzygy_filter_separates_scroll():
     scroll = linear_syzygy_dimension(scroll_quadrics())
     assert scroll["linear_syzygy_dim"] == 8
