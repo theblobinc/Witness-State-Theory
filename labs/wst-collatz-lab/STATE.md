@@ -6821,3 +6821,17 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1533 (Cartan A404/D405, Collatz to 72,400,001, no change to lab's wide targets).
 - Fleet 4247 (lean 13); disk quota 58797 MB (total 88815 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1277 — 2026-12-30 3:43 PM America/Whitehorse
+- collect1277: sync healthy; P1 p1wide1275 terminal rc0 range 88288000001-88688000001 found {} — targets {240,254} unattained through 88688000001 (obstruction-with-range, cumulative); p1wide1276 dir MISSING on prod3 (never launched in run 1276 — no lost work); P2 p2struct1276 terminal rc0 empty both ranges (281st consecutive UNEXERCISED pair).
+- launch1277: P1 p1wide1277 prod3 pid 2981132 sha 728c93e6..., range 88688000001-89088000001, targets {240:381,254:403}; P2 p2struct1277 vm1 pid 1191653 sha 89979b34..., k1519-1522 + OOS k1515-1518. Both launched in parallel.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1538 (Cartan A405/D406, Collatz to 72,600,001, no change to lab's wide targets).
+- Fleet 4249 (lean 13); disk quota 58798 MB (total 88816 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1278 — 2026-12-30 3:48 PM America/Whitehorse
+- collect1278: sync healthy; P1 p1wide1277 STILL IN FLIGHT on prod3 (no DONE/result, process alive — left alone per watchdog rule, not relaunched; range 88688000001-89088000001 outcome pending next run); P2 p2struct1277 terminal rc0 empty both ranges (282nd consecutive UNEXERCISED pair).
+- launch1278: P2 p2struct1278 vm1 pid 1203678 sha 230a22a2..., k1523-1526 + OOS k1519-1522. P1 next wide unit QUEUED behind in-flight p1wide1277 (same stable unit, never re-minted).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1538 (Cartan A405/D406, Collatz to 72,600,001, no change to lab's wide targets).
+- Fleet 4251 (lean 13); disk quota 58799 MB (total 88817 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
