@@ -56,16 +56,70 @@ Q3. **scroll_quartic_certificate.audit() P0** — still returns calibration
 Q4. **Chow-to-Betti cycle-class map (formal)** — obligations gate 5:
     conditional algebra qualified; geometric instantiation OPEN.
     Cheapest test: none small; Lean formalization programme.
+    Finite layer (Dec 30, 2026, main-chat lane): lean/HodgeCycleClass.lean
+    landed as a DRAFT and is NOT qualified — fleet compile rc 1.
+    Failures: (i) line 36: the =ᶠ[t] step (List.map_congr /
+    List.EventuallyEq) names constants that do not exist in the pinned
+    Mathlib 56a00585 (verified by a #check probe under a full Mathlib
+    import; probe log sha256 7f0b6a2f…); (ii) line 103:
+    List.sum_map_sub_nat likewise does not exist in the pinned Mathlib;
+    (iii) canonRep_sum is FALSE as stated: for t = [4,1,1,1,1,1] (digits
+    in [1,5], length 6), lexLe t (negTuple t) = false, canonRep t =
+    [2,5,5,5,5,5], (canonRep t).sum = 27 ≠ 9 = t.sum — verified by #eval
+    in the fleet image (probe log sha256 50605e14…); the proof's residual
+    goal 6 * 6 - t.sum = t.sum needs a t.sum = 18 hypothesis the statement
+    does not carry. Repair requires changing the statement; not done.
+    The geometric Chow-to-Betti obligation (gate 5) remains OPEN.
 Q5. **Residue-cohomology correspondence (formal)** — gate 1: Pham basis
     certified computationally (2,605 + 1, rank 2,606); actual singular
     cohomology still a draft; integral Pham map / UCT / residue
     normalization unformalized. OPEN.
+    Finite layer (Dec 30, 2026, main-chat lane): lean/HodgeResidue.lean
+    QUALIFIED at the finite layer — compile rc 0 on the fleet Lean image
+    (Lean 4.35.0, Mathlib 56a00585; podman carrier on prod3, image
+    sha256:8495e38c…; compile log sha256 edd0ad4f…), tree sha256
+    4149f9b4… (landed as-is, no fix cycle). Axiom audit (#print axioms
+    in the module): partnerDigit_involutive, partnerFixedMiddle,
+    partnerCensusSplit depend on no axioms; partnerSum depends on
+    [propext, Quot.sound]; sorryAx 0. What it proves is finite only:
+    the partner digit 4−a is an involution with unique fixed tuple
+    (2,2,2,2,2,2), the census split, and the digit sum maps s → 24−s.
+    The geometric residue-cohomology obligation (gate 1) remains OPEN.
 Q6. **Geometric spanning (formal)** — two computational certificates exist;
     formal proof OPEN. Tame-block route: 4/154 blocks kernel-qualified.
+    Finite layer (Dec 30, 2026, main-chat lane): lean/HodgeSpanning.lean
+    QUALIFIED at the finite layer — compile rc 0 on the fleet Lean image
+    (podman carrier on prod3, image sha256:8495e38c…; compile log
+    sha256 5d1aa2ed…), final tree sha256 7a0aacb3… after two
+    statement-preserving fix cycles against the landed draft
+    (sha256 2d4df106…): (1) comment text "+/-1" → "±1" at two sites —
+    the /- inside "+/-1" opened a nested block comment and the file
+    failed with 'unterminated comment'; (2) three narrow imports added
+    (Mathlib.Algebra.GroupWithZero.Basic, Mathlib.Tactic.NormNum,
+    Mathlib.Tactic.Ring) for mul_ne_zero / pow_ne_zero / norm_num / ring,
+    which Std.Tactic alone does not provide. No statement was changed.
+    Axiom audit: traceDigit_pm_one, blockDet1_ne_zero, spanningRankTotal
+    depend on no axioms; blockDet2 and blockDet2_at_pm_one on [propext,
+    Quot.sound]; blockDet2_ne_zero on [propext, Classical.choice,
+    Quot.sound]; sorryAx 0. What it proves is finite only: the 2x2 block
+    determinants are 3q² ≠ 0 for q ≠ 0 (1x1 block: q ≠ 0), and the rank
+    total 875 * 2 + 1 = 1,751. The geometric spanning obligation
+    remains OPEN.
 Q7. **Formal Lean purity** — classical proof VERIFIED in tree (Part 27);
     formal Lean proof OUTSTANDING.
 Q8. **Formal rational descent** — construction established; formal
     correspondence OPEN (under Q4).
+    Finite layer (Dec 30, 2026, main-chat lane): lean/HodgeDescent.lean
+    QUALIFIED at the finite layer — compile rc 0 on the fleet Lean image
+    (podman carrier on prod3, image sha256:8495e38c…; compile log
+    sha256 d451c134…), tree sha256 05a6fa27… (landed as-is, no fix
+    cycle). Axiom audit: negDigit_involutive, fixedCount,
+    lexSmallerCount, lexGreaterCount, galoisOrbitCount, censusSplit
+    depend on no axioms; negSum_preserves depends on [propext,
+    Quot.sound]; sorryAx 0. What it proves is finite only: the Galois
+    orbit counts for the Fermat sextic census (1 fixed orbit, 875 + 875
+    paired orbits, 876 orbits, census total 1,751), by decide/omega.
+    The formal rational-descent correspondence remains OPEN (under Q4).
 Q9. **Signed-cancellation degree law** (associate Item 1) — HYPOTHESIS.
     Dec30g verdict: descent proved only for an abstract step function;
     liaison peeling monotonicity = NEEDS_GEOMETRIC_STEP. Cheapest probe:
