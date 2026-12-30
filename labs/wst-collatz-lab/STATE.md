@@ -6366,3 +6366,19 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - WCAS: latest crosslab note still 20261230-1028 (recorded run 1217); no new note this run.
 - Fleet 4131, lean 11. Disk quota 58662 MB / 100 GB (total 88680, corpus 30018 excluded).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1219 — 2026-12-30 10:48 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1217 IN FLIGHT on prod3 (verified directly: no DONE, no result file, process alive), window 76,688,000,001..77,088,000,001, targets {240,254} — left alone per watchdog rule, no successor launched, no re-mint.
+- P2: p2struct1218 TERMINAL rc 0, {} / {} — UNEXERCISED, 223rd consecutive empty pair. Successor p2struct1219 launched vm1 pid 3479031, sha 582c503e…, k1287-1290 + OOS k1283-1286, in flight.
+- WCAS: latest crosslab note still 20261230-1028; no new note this run.
+- Fleet 4133, lean 11. Disk quota 58663 MB / 100 GB (total 88681, corpus 30018 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1220 — 2026-12-30 10:53 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1217 TERMINAL rc 0, found {}, unattained {240,254} over 76,688,000,001..77,088,000,001 — targets {240,254} now unattained through 77.088B (obstruction-with-range). Successor p1wide1220 launched prod3 pid 3267613, sha 26346a59…, window 77,088,000,001..77,488,000,001, in flight.
+- P2: p2struct1219 TERMINAL rc 0, {} / {} — UNEXERCISED, 224th consecutive empty pair. Successor p2struct1220 launched vm1 pid 3508126, sha d3c95eca…, k1291-1294 + OOS k1287-1290, in flight.
+- WCAS: new note wcas-crosslab-20261230-corpuswide-programme.md is a corpus-wide programme DESIGN (no Collatz result, no ingest) — noted, no action for this lab.
+- Fleet 4133, lean 11. Disk quota 58663 MB / 100 GB (total 88681, corpus 30018 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
