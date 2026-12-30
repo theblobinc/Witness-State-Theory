@@ -12,7 +12,8 @@
   "oma-dec29c (witnesses/oma-dec29c-manifest.json)",
   "oma-dec30 (witnesses/oma-dec30-manifest.json)",
   "oma-dec30b (witnesses/oma-dec30b-manifest.json)",
-  "oma-dec30c (witnesses/oma-dec30c-manifest.json)"
+  "oma-dec30c (witnesses/oma-dec30c-manifest.json)",
+  "oma-dec30d (witnesses/oma-dec30d-manifest.json)"
  ],
- "observed_main_head_2026_12_30": "eb45d8ea638faac5550e08ccd9962f0b2d01cb46"
+ "observed_main_head_2026_12_30": "d1552813a87d79483f5de8a33294cbf6c2b89cf8"
 }

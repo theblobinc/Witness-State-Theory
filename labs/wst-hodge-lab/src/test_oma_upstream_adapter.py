@@ -82,7 +82,7 @@ class TestExtractTarget(unittest.TestCase):
 
 class TestManifestBinding(unittest.TestCase):
     def test_latest_manifest_and_draft_hashes(self):
-        _p, manifest = ad.latest_manifest()
+        _p, manifest = ad.frontier_manifest()
         drafts = [d for d in manifest["staged_drafts"] if d.get("draft")]
         self.assertGreaterEqual(len(drafts), 13)
         for d in drafts:

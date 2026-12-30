@@ -19,9 +19,10 @@ behalf; stage lab updates for their review.
 
 ## Baseline at 2026-12-30 (last check, Muse)
 
-- `rationalhodge` main head: `eb45d8ea638faac5550e08ccd9962f0b2d01cb46`
-  (2026-12-30T06:37:05Z, Ramanujan monad bridge; Dec30c intake staged,
-  see STATE follow-up 29; previous heads `a465cd62`, `5a620c87`,
+- `rationalhodge` main head: `d1552813a87d79483f5de8a33294cbf6c2b89cf8`
+  (2026-12-30T08:28:31Z, argon10 package; Dec30d intake staged,
+  Lean blocked on 3 missing dependency modules, see STATE follow-up 31;
+  previous heads `eb45d8ea`, `a465cd62`, `5a620c87`,
   `693a4d19a9ce1f06ca9a98397edcfbdfb51e175e`); MIT license observed.
   Dec30 intake staged: see `docs/OMA_DEC30_RATIONALHODGE_INTAKE.md`
   (4 new mains pass, 1 leaf qualified DUO 14/`e`, 5 big leaves fail

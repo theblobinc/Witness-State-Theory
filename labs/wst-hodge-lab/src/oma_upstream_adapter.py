@@ -62,6 +62,24 @@ def latest_manifest():
     p = cands[-1]
     return p, json.loads(p.read_text())
 
+def frontier_manifest():
+    """The frontier computation needs the manifest whose bundle carries
+    the OMAReductions modules plus staged_drafts (Dec29c format); later
+    bridge/repair manifests do not supersede it for this purpose."""
+    best = None
+    for p in sorted((LAB / "witnesses").glob("oma-*-manifest.json")):
+        m = json.loads(p.read_text())
+        if m.get("staged_drafts") and str(m.get("bundle", "")).endswith("lel-bundle.zip"):
+            best = (p, m)
+    if best is None: raise SystemExit("no frontier-capable oma manifest in witnesses/")
+    return best
+
+def all_known_hashes():
+    known = {}
+    for p in sorted((LAB / "witnesses").glob("oma-*-manifest.json")):
+        known.update(known_hashes(json.loads(p.read_text())))
+    return known
+
 def known_hashes(manifest):
     known = {}
     for f in manifest.get("bundle_files", []):
@@ -103,8 +121,7 @@ def cmd_check(_args):
     return 0 if out["ok"] else 2
 
 def cmd_intake(args):
-    _mp, manifest = latest_manifest()
-    known = known_hashes(manifest)
+    known = all_known_hashes()
     pr = gh(f"/repos/{OMA_REPO}/pulls/{args.pr}")
     files = gh(f"/repos/{OMA_REPO}/pulls/{args.pr}/files?per_page=100")
     stage = Path(args.staging).resolve(); stage.mkdir(parents=True, exist_ok=True)
@@ -184,17 +201,28 @@ def frontier(mods, proved):
     return closed, [n for n in allnodes if n not in closed]
 
 def cmd_frontier(_args):
-    _mp, manifest = latest_manifest()
+    _mp, manifest = frontier_manifest()
     bundle = LAB / "witnesses" / manifest["bundle"]
     mods = {}
+    def add_mod(stem, t):
+        m = re.search(r"theorem main : (.+?) :=", t, re.S)
+        tgt = " ".join(m.group(1).split()).split("→")[-1].strip() if m else None
+        mods[stem] = {"H": re.findall(r"^def (H\d+) : Prop", t, re.M), "target": tgt}
     with zipfile.ZipFile(bundle) as z:
         for n in z.namelist():
             if n.startswith("OMAReductions/") and n.endswith(".lean"):
-                t = z.read(n).decode(errors="ignore")
-                m = re.search(r"theorem main : (.+?) :=", t, re.S)
-                tgt = " ".join(m.group(1).split()).split("→")[-1].strip() if m else None
-                mods[Path(n).stem] = {"H": re.findall(r"^def (H\d+) : Prop", t, re.M), "target": tgt}
-    proved = {d["target"] for d in manifest.get("staged_drafts", []) if d.get("draft")}
+                add_mod(Path(n).stem, z.read(n).decode(errors="ignore"))
+    dec30_bundle = LAB / "witnesses/oma-dec30-rationalhodge-bundle.zip"
+    if dec30_bundle.exists():
+        with zipfile.ZipFile(dec30_bundle) as z:
+            for n in z.namelist():
+                if n.startswith("R_wp_hodge_conjecture_") and n.endswith(".lean"):
+                    add_mod(Path(n).stem, z.read(n).decode(errors="ignore"))
+    proved = set()
+    for p in sorted((LAB / "witnesses").glob("oma-*-manifest.json")):
+        for d in json.loads(p.read_text()).get("staged_drafts", []):
+            if d.get("draft") and d.get("target"):
+                proved.add(d["target"])
     closed, open_nodes = frontier(mods, proved)
     print(json.dumps({"h_nodes_total": sum(len(v["H"]) for v in mods.values()),
                       "proved_directly": len(proved),
