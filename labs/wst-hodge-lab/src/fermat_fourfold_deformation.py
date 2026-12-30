@@ -671,6 +671,38 @@ def obstruction3_on_radical() -> dict:
     }
 
 
+def radical_restriction_audit() -> dict:
+    """Structural description of the Q2 radical.
+
+    Every radical basis vector restricts to zero on L0.  Hence the
+    whole radical lies in ker(restriction to L0), and for such G
+    the undeformed plane L0 lies in F_t = F0 + tG for all t
+    (F_t|_L0 = t * G|_L0 = 0), so every radical direction is
+    unobstructed at ALL orders with zero correction forms.  The
+    full kernel of restriction is larger (46-dim): its elements
+    need not be in the radical, because Q2 polar terms against
+    outside directions involve dG/dx_odd on L0."""
+    vectors = _radical_G_vectors()
+    all_zero = all(_restrict_fc(G) == {} for G in vectors)
+    # Rank of the restriction map on cubic monomials over Q(zeta).
+    rows = {e: i for i, e in enumerate(MONOMIALS)}
+    mat = sp.zeros(10, 56)
+    for j, e in enumerate(_cubic_monomial_exponents()):
+        r = _restrict(_monomial_dict(e))
+        for exp, (a, b) in r.items():
+            mat[rows[exp], j] = a + b * ZETA
+    rank = int(mat.rank())
+    return {
+        "radical_dim": len(vectors),
+        "radical_basis_restricts_to_zero_on_L0": bool(all_zero),
+        "restriction_rank": rank,
+        "ker_restriction_dim": 56 - rank,
+        "conclusion": "radical subset ker(restriction); elements "
+                      "of ker(restriction) keep L0 undeformed "
+                      "for all t, hence unobstructed at all orders",
+    }
+
+
 def build_report() -> dict:
     return {
         "schema": "wst-hodge-fermat-fourfold-deformation/v1",

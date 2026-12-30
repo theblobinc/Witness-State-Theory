@@ -79,7 +79,24 @@ form. Hence every radical direction deforms through order 3.
 This does not identify the radical with coordinate-change
 directions: e.g. the tangent monomial `x0^2 x5` is not in the
 radical, because second-order obstruction along a *linear*
-path is path-dependent. Order 4 on the radical and the cubic
-form's behavior on the wider `Q2=0` cone remain open.
+path is path-dependent.
+
+Loop iterations 6–7 resolved the radical's meaning. The
+order-4 obstruction formula (cross-validated against the sympy
+recursion: 24 of 1128 plain-monomial pairs are first obstructed
+at order 4, e.g. `x0^2 x2 + x2 x4^2` with value `-2/27` in both
+computations) vanishes on every radical basis direction, and
+the structural reason is now verified: **every radical basis
+vector restricts to zero on `L0`**, i.e.
+`radical ⊆ ker(restriction to L0)` (37 inside the 46-dim
+kernel; restriction rank 10). For any such direction the
+undeformed plane itself satisfies `F_t|_{L0} = t·G|_{L0} = 0`
+for all `t`, so radical directions are unobstructed at *every*
+order with zero correction forms — the order-3 and order-4
+vanishing are corollaries, not accidents. The remaining
+deformation questions are the quartic form's polarization on
+the wider `Q2=0` cone and a conceptual characterization of
+`radical ⊊ ker(restriction)` (the 9 missing dimensions are
+detected by `dG/dx_odd` polar terms).
 
 SPDX-License-Identifier: MIT OR Apache-2.0

@@ -11,7 +11,8 @@ from fermat_fourfold_deformation import (
     build_report, deform_plane, first_order_obstruction_map,
     obstruction2_quadratic_form, obstruction3_on_radical,
     obstruction_order2, obstruction_order3,
-    operator_image_characterization, x0, x2, x4)
+    operator_image_characterization, radical_restriction_audit,
+    x0, x2, x4)
 
 
 class FourfoldDeformationTests(unittest.TestCase):
@@ -61,6 +62,12 @@ class FourfoldDeformationTests(unittest.TestCase):
         r = obstruction3_on_radical()
         self.assertEqual(r["radical_dim"], 37)
         self.assertTrue(r["cubic_identically_zero_on_radical"])
+
+    def test_radical_restriction(self):
+        r = radical_restriction_audit()
+        self.assertTrue(r["radical_basis_restricts_to_zero_on_L0"])
+        self.assertEqual(r["restriction_rank"], 10)
+        self.assertEqual(r["ker_restriction_dim"], 46)
 
     def test_unobstructed_and_higher_obstruction(self):
         rep = build_report()
