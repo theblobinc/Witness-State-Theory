@@ -6859,3 +6859,11 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1543 (Cartan A406/D407; no change to lab's wide targets).
 - Fleet 4252 (lean 13); disk quota 58801 MB (total 88819 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1282 — 2026-12-30 4:08 PM America/Whitehorse
+- collect1282 rc0: sync healthy; P1 p1wide1281 still in flight on prod3 (PROC_ALIVE True, no DONE/result at collect — left alone, not relaunched); P2 p2struct1281 terminal rc0 empty both ranges (286th consecutive UNEXERCISED pair).
+- Cumulative P1: targets {240,254} unattained through 89,888,000,001 (p1wide1279 receipt, run 1281); p1wide1281 range 89,888,000,001-90,288,000,001 receipt pending.
+- launch1282: P2 p2struct1282 vm1 pid 1316540 sha b99e61b5..., k1539-1542 + OOS k1535-1538. P1 next unit queued behind in-flight p1wide1281.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558 (Cartan A407/D408; no change to lab's wide targets).
+- Fleet 4254 (lean 13); disk quota 58801 MB (total 88819 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
