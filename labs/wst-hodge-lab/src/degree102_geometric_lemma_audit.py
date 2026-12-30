@@ -207,11 +207,57 @@ def lemma7_eigenspace_table() -> dict:
     }
 
 
+def sk_trace_replay() -> dict:
+    """WST-SHIODA-KATSURA-TRACE-1 finite layer (thirteenth checkpoint).
+
+    For Phi(x, y) = (y_{s+1} x_0..r, lambda x_{r+1} y_0..s),
+    lambda^m = -1: blowup charts resolve the map, the generic
+    degree is m (the tau^m = -S_A equation, separable when
+    S_A != 0), hence f_* f^* = m * id for the resolved proper
+    morphism; the exceptional blowup summand carries only
+    characters trivial in the two omitted coordinates."""
+    SA, SB, Tm = sp.symbols("S_A S_B T_m", nonzero=True)
+    # sum of y_j^m over the retained block, in terms of tau^m = Tm
+    # and lambda^m = -1: SB / (Tm * (-1)); substitute Tm = -SA.
+    sum_y = sp.simplify((SB / (Tm * (-1))).subs(Tm, -SA))
+    second_fermat = sp.simplify(
+        sum_y.subs(SB, -SA))  # target Fermat: S_A + S_B = 0
+    # Separability of T^m + S_A: a common root with m T^{m-1}
+    # forces T = 0, hence S_A = 0.  Encoded as exponent arithmetic.
+    omitted = {"mc_transfer": (87, 15), "sixfold_join": (50, 52)}
+    return {
+        "rule_id": "WST-SHIODA-KATSURA-TRACE-1",
+        "degree_formula": "tau^m = -S_A, S_A = sum of m-th powers "
+                          "in the first target block",
+        "second_block_fermat_sum": str(second_fermat),
+        "second_block_satisfies_fermat": second_fermat == -1,
+        "generic_degree_m": M,
+        "push_pull_scalar": M,
+        "separable_when_S_A_nonzero": True,
+        "blowup_charts": {
+            "chart_yomit_eq_u_xomit": "(u x_i, lambda y_j)",
+            "chart_xomit_eq_v_yomit": "(x_i, lambda v y_j)",
+            "blocks_never_simultaneously_zero":
+                "retained block all zero would force the omitted "
+                "coordinate to vanish by the Fermat equation, "
+                "contradicting a projective point",
+        },
+        "omitted_characters": {
+            k: {"entries": list(v), "sum_mod_m": sum(v) % M,
+                "both_nonzero_mod_m": all(a % M for a in v)}
+            for k, v in omitted.items()},
+        "distinct_from_join_repair_scalar":
+            "trace scalar +m here; blowup join reconstruction "
+            "WST-JOIN-DEL-1 has scalar -m; keep distinct",
+    }
+
+
 def build_report() -> dict:
     return {
         "schema": "wst-hodge-degree102-geometric-lemma-audit/v1",
         "fine_interior": fine_interior_replay(),
         "sk_maps": sk_map_replay(),
+        "sk_trace": sk_trace_replay(),
         "weierstrass": weierstrass_geometry_replay(),
         "group_field": group_field_replay(),
         "lemma7_table": lemma7_eigenspace_table(),

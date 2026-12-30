@@ -1464,16 +1464,20 @@ theorem sigmaOdd_decompose {σ ι : V →ₗ[ℚ] V}
   refine ⟨(2 : ℚ)⁻¹ • (x + ι x), (2 : ℚ)⁻¹ • (x - ι x), ?_, ?_, ?_⟩
   · simp [map_add, map_smul, hι x]
     rw [add_comm]
-  · have hσz : σ ((2 : ℚ)⁻¹ • (x - ι x))
+  · have hσz0 : σ (x - ι x) = -(x - ι x) := by
+      rw [map_sub, hx, hcomm x, hx, map_neg]
+      module
+    have hσz : σ ((2 : ℚ)⁻¹ • (x - ι x))
         = -((2 : ℚ)⁻¹ • (x - ι x)) := by
-      rw [map_smul, map_sub, hx, hcomm x, hx]
-      simp [map_neg, sub_neg_eq_add]
-      rw [← neg_sub]
+      rw [map_smul, hσz0, smul_neg]
+    have hιz0 : ι (x - ι x) = -(x - ι x) := by
+      rw [map_sub, hι x]
+      module
     have hιz : ι ((2 : ℚ)⁻¹ • (x - ι x))
         = -((2 : ℚ)⁻¹ • (x - ι x)) := by
-      rw [map_smul, map_sub, hι x, ← neg_sub, map_neg]
+      rw [map_smul, hιz0, smul_neg]
     rw [LinearMap.comp_apply, hιz, map_neg, hσz, neg_neg]
-  · simp only [← add_smul]
+  · rw [← smul_add]
     rw [show x + ι x + (x - ι x) = (2 : ℚ) • x by module]
     rw [smul_smul, inv_mul_cancel₀ (by norm_num : (2 : ℚ) ≠ 0),
       one_smul]
@@ -1492,6 +1496,33 @@ theorem sigmaOdd_mem_of_invariants_mem {σ ι : V →ₗ[ℚ] V}
   obtain ⟨y, z, hy, hz, rfl⟩ :=
     sigmaOdd_decompose hσ hι hcomm hx
   exact CG.add_mem (hιCG y hy) (hσιCG z hz)
+
+/-- The complementary projector identity of Lemma 7, pointwise:
+`((1-σ)(1+ι) + (1-σ)(1-ι)) / 4 = (1-σ) / 2` as operators, for
+commuting linear involutions (only linearity is used). -/
+theorem complementary_projector_identity {σ ι : V →ₗ[ℚ] V}
+    (x : V) :
+    (4 : ℚ)⁻¹ • (((x + ι x) - σ (x + ι x))
+      + ((x - ι x) - σ (x - ι x)))
+      = (2 : ℚ)⁻¹ • (x - σ x) := by
+  simp only [map_add, map_sub]
+  module
+
+/-- Supported-error reconstruction interface (Lemma 5 trace shape):
+if the scaled difference `n • ξ - y` (the supported error) and the
+transferred term `y` both lie in a submodule `CG`, and `n ≠ 0`,
+then `ξ ∈ CG`.  The geometry supplies that the error is supported
+(coniveau `N¹`); this is only the transfer logic. -/
+theorem mem_of_supported_error {CG : Submodule ℚ V}
+    {n : ℚ} (hn : n ≠ 0) {ξ e y : V}
+    (heq : n • ξ - y = e) (he : e ∈ CG) (hy : y ∈ CG) :
+    ξ ∈ CG := by
+  have h1 : n • ξ ∈ CG := by
+    have h2 : n • ξ = e + y := by
+      rw [← heq]; module
+    rw [h2]; exact CG.add_mem he hy
+  have h3 : n⁻¹ • (n • ξ) ∈ CG := CG.smul_mem _ h1
+  rwa [smul_smul, inv_mul_cancel₀ hn, one_smul] at h3
 
 end ReversibleCorrespondence
 
@@ -1547,3 +1578,5 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.blowup_scalar_70
 #print axioms FermatStickelbergerAllDim.sigmaOdd_decompose
 #print axioms FermatStickelbergerAllDim.sigmaOdd_mem_of_invariants_mem
+#print axioms FermatStickelbergerAllDim.complementary_projector_identity
+#print axioms FermatStickelbergerAllDim.mem_of_supported_error

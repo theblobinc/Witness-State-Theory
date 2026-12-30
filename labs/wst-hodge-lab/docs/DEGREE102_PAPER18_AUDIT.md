@@ -68,4 +68,15 @@ degree-51/102 carrier and supersedes blind cycle search for it.
 It is known-case territory if completed (cf. Aoki gap theorem route),
 not a proof of the universal Hodge conjecture.
 
+Follow-up 14 update: the paper-level items were audited in
+`docs/DEGREE102_GEOMETRIC_LEMMA_AUDIT.md`.  Lemma 5 (with the
+Arapura coniveau formula checked verbatim), Lemma 7, Section 9.2
+normality/adjunction, and the MMP uniruledness step are accepted at
+paper-proof level with hypotheses checked; both Shioda–Katsura
+transfers now have the direct trace proof
+`WST-SHIODA-KATSURA-TRACE-1` (scalar `+102`, exceptional-component
+exclusion by nonzero omitted characters).  Lemma 7 and the
+supported-error transfer are formalized abstractly in the staged
+Lean file.  Machine-verified geometry remains open.
+
 SPDX-License-Identifier: MIT OR Apache-2.0
