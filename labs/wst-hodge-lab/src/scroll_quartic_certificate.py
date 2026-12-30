@@ -144,7 +144,8 @@ def restricted_dual_functional(F=None) -> dict:
     Rank 90 and nullity 1 certify dim_QQ (S/(Jac(F)+I_S))_6 = 1
     directly over QQ (no CRT), and by socle duality the scroll
     quadrics' common annihilator line in R_F(6) is one-dimensional.
-    The returned functional w is verified exactly (w * rows == 0)."""
+    w spans the right kernel of the 168x91 matrix (rows dotted
+    with w vanish); verified exactly."""
     from sympy import Rational
     from sympy.polys.domains import QQ
     from sympy.polys.matrices import DomainMatrix
@@ -162,7 +163,7 @@ def restricted_dual_functional(F=None) -> dict:
     return {
         "matrix_shape": [len(rows), 91],
         "qq_rank": int(rank),
-        "left_nullity": int(ns.shape[0]),
+        "right_kernel_dim": int(ns.shape[0]),
         "functional_w": [f"{x.numerator}/{x.denominator}" for x in w],
         "functional_keys": [list(k) for k in RESTRICTED_KEYS_6],
         "w_annihilates_all_rows_exactly": verified,
@@ -205,7 +206,7 @@ def audit(degrees=tuple(range(14))) -> dict:
         "restricted_dual_qq": {
             "matrix_shape": [168, 91],
             "qq_rank": 90,
-            "left_nullity": 1,
+            "right_kernel_dim": 1,
             "status": "computed by restricted_dual_functional(); exact QQ",
             "conversion_validation": ("w -> Sigma socle Gram solve over "
                                       "GF(10007) reproduces lambda'^2=2379"),

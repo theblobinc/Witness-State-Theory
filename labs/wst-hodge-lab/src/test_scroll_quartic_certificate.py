@@ -19,7 +19,7 @@ def test_restricted_dual_functional_exact_qq():
     out = restricted_dual_functional()
     assert out["matrix_shape"] == [168, 91]
     assert out["qq_rank"] == 90
-    assert out["left_nullity"] == 1
+    assert out["right_kernel_dim"] == 1
     assert out["w_annihilates_all_rows_exactly"] is True
     assert len(out["functional_w"]) == 91
 

@@ -343,11 +343,69 @@ def fermat_monomial_rational_hodge(exp, hyp_deg: int) -> bool:
                for t in range(1, hyp_deg) if gcd(t, hyp_deg) == 1)
 
 
-def poly_is_rational_hodge_target(poly, hyp_deg: int) -> bool:
-    """True iff every monomial of the (reduced) Jacobian polynomial
-    passes the rational Hodge orbit gate."""
+def poly_passes_hodge_orbit_support_gate(poly, hyp_deg: int) -> bool:
+    """True iff every monomial lies in an entirely Hodge-type Galois
+    orbit.  This is a SUPPORT condition only: it does NOT imply the
+    polynomial represents a rational Betti class (a single monomial
+    in a nontrivial orbit passes here but is not rational)."""
     return bool(poly) and all(
         fermat_monomial_rational_hodge(e, hyp_deg) for e in poly)
+
+
+# Backwards-compatible alias; prefer the explicit name above.
+poly_is_rational_hodge_target = poly_passes_hodge_orbit_support_gate
+
+
+def fermat_character_orbit(exp, hyp_deg: int) -> list:
+    """Galois orbit of the monomial's character alpha=exp+1 under
+    multiplication by units mod hyp_deg (as exponent tuples)."""
+    from math import gcd
+    alpha = tuple(e + 1 for e in exp)
+    orbit = []
+    for t in range(1, hyp_deg):
+        if gcd(t, hyp_deg) == 1:
+            orb = tuple((t * a) % hyp_deg - 1 for a in alpha)
+            if orb not in orbit:
+                orbit.append(orb)
+    return orbit
+
+
+def single_monomial_is_rational(exp, hyp_deg: int) -> bool:
+    """A single Fermat monomial eigenspace is defined over QQ iff its
+    Galois orbit is a singleton and it is Hodge type."""
+    return (fermat_monomial_rational_hodge(exp, hyp_deg)
+            and len(fermat_character_orbit(exp, hyp_deg)) == 1)
+
+
+def rational_betti_gate_level(poly, hyp_deg: int) -> str:
+    """Classify a Fermat Jacobian polynomial's rationality evidence:
+    - FAILS_ORBIT_SUPPORT: some monomial is outside Hodge-type orbits
+      (not a complex Hodge target in this basis at all);
+    - SINGLE_MONOMIAL_RATIONAL: one monomial, singleton orbit;
+    - ORBIT_CONSTANT_CANDIDATE: support is a union of full orbits with
+      constant coefficients on each orbit.  NOTE: in Griffiths-residue
+      normalization, true Betti descent also requires Gauss-sum
+      coefficient compatibility between orbit members; that descent is
+      NOT certified here, so this level is a candidate, not a proof of
+      rational Betti membership;
+    - PARTIAL_ORBIT: orbit support holds but coefficients/support are
+      not orbit-constant (not rational in any understood basis)."""
+    if not poly or not poly_passes_hodge_orbit_support_gate(poly, hyp_deg):
+        return "FAILS_ORBIT_SUPPORT"
+    if len(poly) == 1:
+        exp = next(iter(poly))
+        return ("SINGLE_MONOMIAL_RATIONAL"
+                if single_monomial_is_rational(exp, hyp_deg)
+                else "PARTIAL_ORBIT")
+    seen = set()
+    for exp, coeff in poly.items():
+        if exp in seen:
+            continue
+        orbit = fermat_character_orbit(exp, hyp_deg)
+        if any(o not in poly or poly[o] != coeff for o in orbit):
+            return "PARTIAL_ORBIT"
+        seen.update(orbit)
+    return "ORBIT_CONSTANT_CANDIDATE"
 
 
 def strong_lefschetz_sigma(hyp_deg: int) -> Poly:

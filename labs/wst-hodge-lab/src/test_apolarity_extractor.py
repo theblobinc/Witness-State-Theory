@@ -177,6 +177,21 @@ def test_rationality_gate_quintic_negative_sextic_positive():
     poly5 = {basis5[i]: v for i, v in red5.items()}
     assert (0, 1, 1, 1, 3, 3) in poly5
     assert not poly_is_rational_hodge_target(poly5, 5)
+    from apolarity_extractor import (fermat_character_orbit,
+                                     rational_betti_gate_level,
+                                     single_monomial_is_rational)
+    assert rational_betti_gate_level(poly5, 5) == "FAILS_ORBIT_SUPPORT"
+    # Review false-positive regression: quartic monomial x0^2 x2^2 x4^2
+    # passes orbit support but its orbit has size 2, so it is NOT a
+    # rational single monomial.
+    mono = {(2, 0, 2, 0, 2, 0): __import__("fractions").Fraction(1)}
+    assert poly_is_rational_hodge_target(mono, 4)
+    assert len(fermat_character_orbit((2, 0, 2, 0, 2, 0), 4)) == 2
+    assert not single_monomial_is_rational((2, 0, 2, 0, 2, 0), 4)
+    assert rational_betti_gate_level(mono, 4) == "PARTIAL_ORBIT"
+    orbit_sum = {(2, 0, 2, 0, 2, 0): mono[(2, 0, 2, 0, 2, 0)],
+                 (0, 2, 0, 2, 0, 2): mono[(2, 0, 2, 0, 2, 0)]}
+    assert rational_betti_gate_level(orbit_sum, 4) == "ORBIT_CONSTANT_CANDIDATE"
     # Sextic: units are {1,5} and every middle monomial passes.
     r6 = JacobianRing(fermat_hypersurface(6), 6, gdeg=6)
     red6 = r6.reduce(strong_lefschetz_sigma(6), 12)

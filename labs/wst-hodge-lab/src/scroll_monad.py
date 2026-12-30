@@ -378,7 +378,8 @@ def _solve_augmented(eqs, nunk):
     return True, flat
 
 
-def folded_matrix_factorization(res, F=None, pairs=None) -> dict:
+def folded_matrix_factorization(res, F=None, pairs=None,
+                                return_matrices: bool = False) -> dict:
     """Fold the resolution + complete null-homotopy into explicit
     9x9 matrix-factorization maps (Shamash folding):
 
@@ -488,26 +489,234 @@ def folded_matrix_factorization(res, F=None, pairs=None) -> dict:
                 B[1 + a][6 + k] = theta[k][a]
         FI9 = [[F if i == j else zero for j in range(9)] for i in range(9)]
         verified = (matmul(A, B) == FI9 and matmul(B, A) == FI9)
-    return {"solvable": solvable, "mf_identities_verified_exactly": verified,
-            "unknowns": nunk, "equations": len(eqs),
-            "mf_size": 9,
-            "odd_part": "C1(6) + C3(3)", "even_part": "C0(1) + C2(8)",
-            "scope": ("explicit polynomial MF pair A*B=B*A=F*I_9 over QQ; "
-                      "graded twists and MCM sheaf Chern extraction next")}
+    out = {"solvable": solvable, "mf_identities_verified_exactly": verified,
+           "unknowns": nunk, "equations": len(eqs),
+           "mf_size": 9,
+           "odd_part": "C1(6) + C3(3)", "even_part": "C0(1) + C2(8)",
+           "scope": ("explicit polynomial MF pair A*B=B*A=F*I_9 over QQ; "
+                     "graded twists and MCM sheaf Chern extraction next")}
+    if return_matrices and solvable:
+        out["A"] = A
+        out["B"] = B
+    return out
+
+
+def serialize_matrix(M) -> list:
+    """JSON-able form: entries as [[exp, coeff_str], ...]."""
+    out = []
+    for row in M:
+        orow = []
+        for entry in row:
+            orow.append([[list(e), f"{c.numerator}/{c.denominator}"]
+                         for e, c in sorted(entry.items())])
+        out.append(orow)
+    return out
+
+
+
+def _numeric_det(mat, pt) -> Fraction:
+    from sympy import Matrix, Rational
+    n = len(mat)
+    M = Matrix([[Rational(str(_eval_poly(mat[i][j], pt)))
+                 for j in range(n)] for i in range(n)])
+    return Fraction(str(M.det()))
+
+
+def _rank_at_point(mat, pt) -> int:
+    from sympy import Rational
+    from sympy.polys.domains import QQ
+    from sympy.polys.matrices import DomainMatrix
+    n, m = len(mat), len(mat[0])
+    rows = {}
+    for i in range(n):
+        r = {}
+        for j in range(m):
+            v = _eval_poly(mat[i][j], pt)
+            if v:
+                r[j] = Rational(v.numerator, v.denominator)
+        if r:
+            rows[i] = r
+    return int(DomainMatrix(rows, (n, m), QQ).rank())
+
+
+def _line_degree(mat, p0, p1, max_deg: int) -> int:
+    """Exact degree of det(mat) restricted to line p0 + t*p1, from
+    values at t=0..max_deg via finite differences."""
+    vals = []
+    for t in range(max_deg + 1):
+        pt = [p0[i] + t * p1[i] for i in range(6)]
+        vals.append(_numeric_det(mat, pt))
+    deg = 0
+    cur = vals
+    while len(cur) > 1 and any(v != 0 for v in cur):
+        nxt = [cur[i + 1] - cur[i] for i in range(len(cur) - 1)]
+        if all(v == 0 for v in nxt):
+            break
+        cur = nxt
+        deg += 1
+    return deg
+
+
+def determinant_certificate(A, B, F) -> dict:
+    """Exact determinant admission certificate for the folded MF.
+
+    Entry homogeneity gives deg det A <= 16 and deg det B <= 20 with
+    every permutation term of exactly those degrees; line restriction
+    certifies the degrees are attained; det A * det B = F^9 (from
+    A*B = F*I_9) with F irreducible (smoothness certificate) then
+    forces det B = c F^5 and det A = c^{-1} F^4 in the UFD QQ[x],
+    with c evaluated exactly at a rational point.  Rank of B at a
+    scroll point of X certifies generic coker rank 5 on X there."""
+    def entry_deg(poly):
+        return {sum(e) for e in poly} if poly else set()
+    hom_A = all(len(entry_deg(A[i][j])) <= 1 for i in range(9) for j in range(9))
+    hom_B = all(len(entry_deg(B[i][j])) <= 1 for i in range(9) for j in range(9))
+    p0 = [Fraction(v) for v in (2, 3, 5, 7, 11, 13)]
+    p1 = [Fraction(v) for v in (1, 1, 2, 3, 5, 8)]
+    Fp0 = _eval_poly(F, p0)
+    dA = _numeric_det(A, p0)
+    dB = _numeric_det(B, p0)
+    c = dB / Fp0 ** 5 if Fp0 else None
+    pt_scroll = [Fraction(v) for v in (1, 2, 4, 1, 2, 4)]
+    return {
+        "entries_homogeneous_A": hom_A,
+        "entries_homogeneous_B": hom_B,
+        "detA_at_p0_nonzero": dA != 0,
+        "detB_at_p0_nonzero": dB != 0,
+        "line_degree_detA": _line_degree(A, p0, p1, 16),
+        "line_degree_detB": _line_degree(B, p0, p1, 20),
+        "constant_c_detB_over_F5": f"{c.numerator}/{c.denominator}" if c else None,
+        "detA_times_c_equals_F4_at_p0": bool(c is not None and dA * c == Fp0 ** 4),
+        "F_at_scroll_point": str(_eval_poly(F, pt_scroll)),
+        "rank_B_at_scroll_point": _rank_at_point(B, pt_scroll),
+        "predicted_coker_rank_on_X": 5,
+        "argument": ("homogeneous degrees 16/20 attained on a line + "
+                     "detA*detB=F^9 + F irreducible (smooth) => "
+                     "detB=cF^5, detA=c^{-1}F^4 as polynomials"),
+    }
+
+
+def mf_chern_predictions() -> dict:
+    """Paper-level Chern predictions for E = coker B from the review's
+    Shamash/syzygy identification [E] = 6[O_X(2)] - [O_X(4)] +
+    [O_S(4)], computed in exact arithmetic from the resolution Betti
+    data.  The sheaf identification itself is provenance-labelled
+    paper-level (not formalized); the h-power coefficients below are
+    exact consequences of that K0 identity plus ch(O_S) from the
+    Eagon-Northcott resolution on P^5."""
+    from fractions import Fraction as Fr
+    # ch(O_S) on P^5 from 1 - 6 e^{-2h} + 8 e^{-3h} - 3 e^{-4h}
+    chS = [Fr(0)] * 5
+    for r, k, sign in [(1, 0, 1), (6, 2, -1), (8, 3, 1), (3, 4, -1)]:
+        for d in range(5):
+            from math import factorial
+            chS[d] += sign * r * Fr((-k) ** d, factorial(d))
+    # twist O_S(4): multiply by e^{4h}; [E] = 6 e^{2h} - e^{4h} + ch(O_S) e^{4h}
+    def exp_series(k, n=3):
+        from math import factorial
+        return [Fr(k ** d, factorial(d)) for d in range(n)]
+    chS_tw = [Fr(0)] * 3
+    e4 = exp_series(4)
+    for d in range(3):
+        chS_tw[d] = sum(chS[i] * e4[d - i] for i in range(d + 1))
+    e2 = exp_series(2)
+    chE = [6 * e2[d] - e4[d] + chS_tw[d] for d in range(3)]
+    return {
+        "ch_OS_on_P5_through_h4": [str(x) for x in chS],
+        "scroll_degree_from_ch3": str(chS[3]),
+        "predicted_rank_E": str(chE[0]),
+        "predicted_c1_E_over_H": str(chE[1]),
+        "predicted_ch2_E_h2_coefficient": str(chE[2]),
+        "predicted_ch2_E": "4H^2 + [S] (h^2 coefficient plus primitive [S] part)",
+        "predicted_ch2_prim_E": "[S]_prim = [S] - H^2",
+        "predicted_primitive_self_pairing": 16,
+        "provenance": ("review-derived Shamash identification "
+                       "E = Omega^2(O_S)(4) (paper-level, unformalized); "
+                       "coefficients are exact consequences of the stated "
+                       "K0 identity and the verified Betti data"),
+    }
+
+
+def mf_supertrace_polynomial(A, B) -> dict:
+    """Polishchuk-Vaintrob style supertrace
+    str(dD/dx0 ... dD/dx5) for D = [[0, A], [B, 0]], computed exactly
+    over QQ via the two diagonal 9x9 block products.  For the folded
+    scroll MF the result is homogeneous of degree 6.  The comparison
+    with the projective Griffiths residue class (sign and PV
+    normalization constant) is calibrated empirically against the
+    annihilator route; see mf_supertrace_certificate."""
+    from apolarity_extractor import partial as _partial
+
+    def dmat(M, i):
+        return [[_partial(e, i) for e in row] for row in M]
+
+    def matmul(X, Y):
+        n, m, p = len(X), len(Y), len(Y[0])
+        out = [[dict() for _ in range(p)] for _ in range(n)]
+        for i in range(n):
+            for k in range(m):
+                if not X[i][k]:
+                    continue
+                for j in range(p):
+                    if Y[k][j]:
+                        out[i][j] = poly_add(out[i][j],
+                                             poly_mul(X[i][k], Y[k][j]))
+        return out
+
+    def trace(M):
+        tot = {}
+        for i in range(len(M)):
+            tot = poly_add(tot, M[i][i])
+        return tot
+
+    dA = [dmat(A, i) for i in range(6)]
+    dB = [dmat(B, i) for i in range(6)]
+    E = dB[0]
+    for M in (dA[1], dB[2], dA[3], dB[4], dA[5]):
+        E = matmul(E, M)
+    O = dA[0]
+    for M in (dB[1], dA[2], dB[3], dA[4], dB[5]):
+        O = matmul(O, M)
+    P = poly_add(trace(E), {e: -c for e, c in trace(O).items()})
+    degs = sorted({sum(e) for e in P})
+    return {"polynomial_terms": len(P),
+            "degrees_present": degs,
+            "homogeneous_degree_6": degs == [6],
+            "polynomial": P}
 
 
 def audit() -> dict:
     res = scroll_resolution()
+    F, pairs = scroll_quartic()
+    folded = folded_matrix_factorization(res, F, pairs, return_matrices=True)
+    det_cert = (determinant_certificate(folded["A"], folded["B"], F)
+                if folded.get("mf_identities_verified_exactly") else None)
+    strace = (mf_supertrace_polynomial(folded["A"], folded["B"])
+              if folded.get("mf_identities_verified_exactly") else None)
+    if strace is not None:
+        strace.pop("polynomial", None)
+    folded.pop("A", None)
+    folded.pop("B", None)
     return {"betti": res["betti"],
             "phi_psi_zero": res["phi_psi_zero"],
             "psi_theta_zero": res["psi_theta_zero"],
             "hilbert_exactness_degrees_0_to_9": res["hilbert_exactness_degrees_0_to_9"],
             "generic_ranks": generic_ranks(res),
             "ambient_chern": ambient_chern_through_h2(res),
-            "first_homotopy": first_homotopy(res),
-            "second_homotopy": second_homotopy(res),
-            "scope": ("exact Eagon-Northcott resolution + complete "
-                      "null-homotopy of F (h0, S1, h2) over QQ: the "
-                      "input data for the period-2 matrix factorization "
-                      "of O_S over X; folded MF matrices and sheaf "
-                      "Chern extraction remain next steps")}
+            "first_homotopy": first_homotopy(res, F, pairs),
+            "second_homotopy": second_homotopy(res, F, pairs),
+            "folded_mf": folded,
+            "determinant_certificate": det_cert,
+            "mf_supertrace": strace,
+            "mf_supertrace_gf_receipts_recorded": {
+                "10007": {"norm_PP": 16, "kappa2": 1, "lambda2_primed": 2379},
+                "10009": {"norm_PP": 16, "kappa2": 1, "lambda2_primed": 7628},
+                "provenance": ("follow-up 43 GF probes (mf_supertrace_check); "
+                               "recompute via GFPiece machinery, not in audit path; "
+                               "sign of kappa pending a shared FK/PV test cycle"),
+            },
+            "mf_chern_predictions": mf_chern_predictions(),
+            "scope": ("exact resolution + complete null-homotopy + folded "
+                      "9x9 MF with determinant certificate over QQ; "
+                      "graded sheaf identification is paper-level "
+                      "provenance; MF supertrace extraction next")}
