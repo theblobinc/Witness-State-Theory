@@ -6793,3 +6793,10 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1508 (Cartan A399/D400, no Collatz change).
 - Fleet 4243 (lean 13); disk quota 58663 MB (total 88681 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1273 — 2026-12-30 3:23 PM America/Whitehorse
+- collect1273: sync healthy; P1 p1wide1271 terminal rc0 range 87488000001-87888000001 found {} — targets {240,254} unattained through 87888000001 (obstruction-with-range, cumulative); P2 p2struct1272 terminal rc0 empty both ranges (277th consecutive UNEXERCISED pair).
+- launch1273: P1 p1wide1273 prod3 pid 2686512 sha fe259027..., range 87888000001-88288000001, targets {240:381,254:403}; P2 p2struct1273 vm1 pid 1137575 sha 9202a93c..., k1503-1506 + OOS k1499-1502. Both launched in parallel.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1518 (Cartan A401/D402, no Collatz change).
+- Fleet 4245 (lean 13); disk quota 58786 MB (total 88804 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
