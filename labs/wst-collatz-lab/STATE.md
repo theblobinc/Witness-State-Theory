@@ -6566,3 +6566,97 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - WCAS crosslab: latest note still 20261230-1243 (WCAS 1248 run was partial, no new note staged); s_min continuous to 66,400,001 and Cartan A374/D375 stand as WCAS-lane computational evidence, proof blank open. This lab's query1243 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
 - Fleet receipts 4183 (lean 11). Disk: math tree total 88742 MB, corpus 30018 MB excluded → quota 58724 MB / 100 GB.
 - Verdicts: P1 CONDITIONAL (attainment range extended, no discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1244 — 2026-12-30 12:58 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1242 still IN FLIGHT on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, no successor launched, no id re-minted. Targets {240,254} status unchanged: unattained through 81,888,000,001.
+- P2: p2struct1243 TERMINAL rc 0, inrange k1383-1386 {} / oos k1379-1382 {} — UNEXERCISED, 248th consecutive empty pair. Successor p2struct1244 launched vm1 pid 118628, sha cde314e3…, k1387-1390 + OOS k1383-1386, in flight.
+- WCAS crosslab note 20261230-1253: s_min continuous to 66,600,001; Cartan ladder A375/D376 confirmed (computational evidence, proof blank open). This lab's query1244 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4185 (lean 11). Disk: math tree total 88742 MB, corpus 30018 MB excluded → quota 58724 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (in-flight check only, no discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1245 — 2026-12-30 1:03 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1242 TERMINAL rc 0 on prod3, range [81888000001, 82288000001], found {} — targets {240, 254} UNATTAINED through 82,288,000,001 (obstruction-with-range, computational evidence only). Successor p1wide1243 launched prod3 pid 793283, sha 39ee9436c8aa398151937a7756ccb54e7995eb118ec094f2e0c75c193bc9abab, range [82288000001, 82688000001], in flight.
+- P2: p2struct1244 TERMINAL rc 0 on vm1, inrange k1387-1390 {} / oos k1383-1386 {} — UNEXERCISED, 249th consecutive empty pair. Successor p2struct1245 launched vm1 pid 152120, sha 25a1817e9ca664dcd7c0bdd5451964743ad0ae7128c643dd4ca6acff9dbe7276, k1391-1394 + OOS k1387-1390, in flight.
+- WCAS crosslab note 20261230-1258: s_min continuous to 66,800,001; Cartan ladder A376/D377 confirmed (computational evidence, proof blank open). This lab's query1245 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4187 (lean 11). Disk: math tree total 88743 MB, corpus 30018 MB excluded → quota 58725 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (range extension only, no discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1246 — 2026-12-30 1:08 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1243 STILL IN FLIGHT on prod3 (process alive, no DONE/result yet), range [82288000001, 82688000001] — left alone per watchdog rule, no successor launched, no blind relaunch. Targets {240, 254} remain UNATTAINED through 82,288,000,001 (obstruction-with-range, computational evidence only).
+- P2: p2struct1245 TERMINAL rc 0 on vm1, inrange k1391-1394 {} / oos k1387-1390 {} — UNEXERCISED, 250th consecutive empty pair. Successor p2struct1246 launched vm1 pid 189749, sha edc72e8fc09f0fedac8d523f34e74d4d204b8f2cb8470dee936c0955c4587b6a, k1395-1398 + OOS k1391-1394, in flight.
+- WCAS crosslab note 20261230-1303: s_min continuous to 67,000,001; Cartan ladder A377/D378 confirmed (computational evidence, proof blank open). This lab's query1246 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4189 (lean 11). Disk: math tree total 88743 MB, corpus 30018 MB excluded → quota 58725 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (in-flight unit, no new discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1247 — 2026-12-30 1:13 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1243 TERMINAL rc 0 on prod3, range [82288000001, 82688000001], found {} — targets {240, 254} UNATTAINED through 82,688,000,001 (obstruction-with-range, computational evidence only). Successor p1wide1244 launched prod3 pid 924020, sha 9d53f68ee076467aa4f051325cc71831456a776fea7a9b1c7a72c9121956eb84, range [82688000001, 83088000001], in flight.
+- P2: p2struct1246 TERMINAL rc 0 on vm1, inrange k1395-1398 {} / oos k1391-1394 {} — UNEXERCISED, 251st consecutive empty pair. Successor p2struct1247 launched vm1 pid 216028, sha ee88d5cf26ee935639ae6cd0a62055442aab66df4a475c256389d9fd1fe2c57b, k1399-1402 + OOS k1395-1398, in flight.
+- WCAS crosslab note 20261230-1308: s_min continuous to 67,200,001; Cartan ladder A378/D379 confirmed (computational evidence, proof blank open). This lab's query1247 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4191 (lean 11). Disk: math tree total 88743 MB, corpus 30018 MB excluded → quota 58725 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (range extension only, no discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1248 — 2026-12-30 1:18 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1244 IN FLIGHT on prod3 (process alive, no DONE/result yet), range [82688000001, 83088000001], targets {240, 254} — left alone per watchdog rule, no successor launched, no duplicate minted. Attainment through 82,688,000,001 stands unattained (obstruction-with-range, computational evidence only).
+- P2: p2struct1247 TERMINAL rc 0 on vm1, inrange k1399-1402 {} / oos k1395-1398 {} — UNEXERCISED, 252nd consecutive empty pair. Successor p2struct1248 launched vm1 pid 244495, sha 252b971fbf61866e1b97ea4556381115bb39200c1bcc27154f610a9ab9189474, k1403-1406 + OOS k1399-1402, in flight.
+- WCAS crosslab note 20261230-1313: s_min continuous to 67,400,001; Cartan ladder A379/D380 confirmed (computational evidence, proof blank open). This lab's query1248 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4193 (lean 11). Disk: math tree total 88743 MB, corpus 30018 MB excluded → quota 58725 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (in-flight check only, no discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1249 — 2026-12-30 1:23 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1244 TERMINAL rc 0 on prod3, range [82688000001, 83088000001], found {}, unattained {240, 254} — obstruction-with-range extended through 83,088,000,001 (computational evidence only). Successor p1wide1245 launched prod3 pid 1053903, sha 2e59a1863d5486587e9d4741b621b00f86f042d64d526edd4d1317c33ad68f63, range [83088000001, 83488000001], in flight.
+- P2: p2struct1248 TERMINAL rc 0 on vm1, inrange k1403-1406 {} / oos k1399-1402 {} — UNEXERCISED, 253rd consecutive empty pair. Successor p2struct1249 launched vm1 pid 279357, sha 41a4d8e1fb2d2a76a4b16e1709fbd7897fdc4909f1c1c3cc763049230ca03c62, k1407-1410 + OOS k1403-1406, in flight.
+- WCAS crosslab note 20261230-1318: s_min continuous to 67,600,001; Cartan ladder A380/D381 confirmed (computational evidence, proof blank open). This lab's query1249 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4195 (lean 11). Disk: math tree total 88744 MB, corpus 30018 MB excluded → quota 58726 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (range extension is volume, no discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1250 — 2026-12-30 1:28 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1245 IN FLIGHT on prod3 — no DONE/result file, process alive (PROC_ALIVE True). Left alone per watchdog rule; no successor launched and the unit was not re-launched blind. Its range [83088000001, 83488000001] for unattained {240, 254} remains unsettled this run.
+- P2: p2struct1249 TERMINAL rc 0 on vm1, inrange k1407-1410 {} / oos k1403-1406 {} — UNEXERCISED, 254th consecutive empty pair. Successor p2struct1250 launched vm1 pid 316263, sha fc0c99e4ec00160774f03abcaf3379ee7487c09304516d6cdce4a5b7cfefd4a7, k1411-1414 + OOS k1407-1410, in flight.
+- WCAS crosslab note 20261230-1323: s_min continuous to 67,800,001; Cartan ladder A381/D382 confirmed (computational evidence, proof blank open). This lab's query1250 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4197 (lean 11). Disk: math tree total 88744 MB, corpus 30018 MB excluded → quota 58726 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (in-flight unit, no new discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1251 — 2026-12-30 1:33 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1245 TERMINAL rc 0 on prod3, range [83088000001, 83488000001], found {}, unattained [240, 254] — window settled as obstruction-with-range for both targets. Successor p1wide1251 launched prod3 pid 1174848, sha a38c23cbe0a53cbfcf26cc4a860e77faaaee31f49caed0446ef620d4746c146e, range [83488000001, 83888000001], in flight.
+- P2: p2struct1250 TERMINAL rc 0 on vm1, inrange k1411-1414 {} / oos k1407-1410 {} — UNEXERCISED, 255th consecutive empty pair. Successor p2struct1251 launched vm1 pid 342940, sha 1d8290b9ead794b910b226b01affb2f10e96383f484dcfb001689d568ce97f18, k1415-1418 + OOS k1411-1414, in flight.
+- WCAS crosslab note 20261230-1328: s_min continuous to 68,000,001; Cartan ladder A382/D383 confirmed (computational evidence, proof blank open). This lab's query1251 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4199 (lean 11). Disk: math tree total 88744 MB, corpus 30018 MB excluded → quota 58726 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (attainment window extension is volume, not convergence), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1252 — 2026-12-30 1:38 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1251 STILL IN FLIGHT on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, NOT relaunched. Its range [83488000001, 83888000001], targets {240, 254} remain unsettled this run.
+- P2: p2struct1251 TERMINAL rc 0 on vm1, inrange k1415-1418 {} / oos k1411-1414 {} — UNEXERCISED, 256th consecutive empty pair. Successor p2struct1252 launched vm1 pid 372414, sha 60f4ca23594383b8a0fc4b5d11217d0db0ace69e523d7f52cdf4b5ddea188e01, k1419-1422 + OOS k1415-1418, in flight.
+- WCAS crosslab note 20261230-1333: s_min continuous to 68,200,001; Cartan ladder A383/D384 confirmed (computational evidence, proof blank open). This lab's query1252 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4201 (lean 11). Disk: math tree total 88744 MB, corpus 30018 MB excluded → quota 58726 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (successor still in flight; no new discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1253 — 2026-12-30 1:43 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1251 TERMINAL rc 0 on prod3, range [83888000001 is successor range; collected range was 83488000001, 83888000001], found {} — targets {240, 254} unattained through 83,888,000,001. Successor p1wide1253 launched prod3 pid 1301264, sha 790e0ae294ec805b1020ce9a8dc2ed2220b9cf15366e53c7664d013174e51a16, range 83,888,000,001–84,288,000,001, in flight.
+- P2: p2struct1252 TERMINAL rc 0 on vm1, inrange k1419-1422 {} / oos k1415-1418 {} — UNEXERCISED, 257th consecutive empty pair. Successor p2struct1253 launched vm1 pid 405564, sha 2f09d7d0d47e40f1cb8cb1a2aa787b533936a80e2aca33629f364252c86cdb99, k1423-1426 + OOS k1419-1422, in flight.
+- WCAS crosslab note 20261230-1338: s_min continuous to 68,400,001; Cartan ladder A384/D385 confirmed (computational evidence, proof blank open). This lab's query1253 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4203 (lean 11). Disk: math tree total 88744 MB, corpus 30018 MB excluded → quota 58726 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (range extension is volume, not a discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1254 — 2026-12-30 1:48 PM America/Whitehorse (watchdog)
+- coordination.sync healthy. Fleet receipts 4205 (lean 11). Disk: math tree 88,744 MB total, WCAS corpus 30,018 MB separate, quota number 58,726 MB (under 100 GB).
+- P1: p1wide1253 (prod3, range 83,888,000,001–84,288,000,001, targets {240,254}) still in flight — process alive, no DONE/result yet; left alone per watchdog rule, no successor launched, no re-mint.
+- P2: p2struct1253 terminal rc 0 — in-range joint k1423-1426 {} and OOS k1419-1422 {} — 258th consecutive UNEXERCISED pair (empty, not successful). Successor p2struct1254 launched vm1 pid 440151, sha 2451be9339cc354dadd3a97db43f554faf978f6f001d143236e8363086075e46, k1427-1430 in-range + OOS k1423-1426, in flight.
+- wg-faiss wcas-crosslab query ran rc 0 (positive control, query1254); latest WCAS crosslab note remains 20261230-1343.
+- Verdicts: P1 CONDITIONAL (in-flight, no discharge), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN. Routine increments only.
+
+## Run 1255 — 2026-12-30 1:53 PM America/Whitehorse (watchdog)
+- coordination.sync healthy. Fleet receipts 4209 (lean 11). Disk: math tree 88,744 MB total, WCAS corpus 30,018 MB separate, quota number 58,726 MB (under 100 GB).
+- P1: p1wide1253 terminal rc 0, found {} — targets {240, 254} unattained through 84,288,000,001 (obstruction-with-range, evidence only). Successor p1wide1255 launched prod3 pid 1445723, sha 9ca3bbf823c581d6a6e940afe0042813179526c32b3dea10f96c1ce36c231f4b, range 84,288,000,001–84,688,000,001, in flight.
+- P2: p2struct1254 terminal rc 0 — in-range joint k1427-1430 {} and OOS k1423-1426 {} — 259th consecutive UNEXERCISED pair (empty, not successful). Successor p2struct1255 launched vm1 pid 481550, sha 576942f5856a119f039b0305a49b3f649b7725c60ac3dd08c2f6933eb67432dd, k1431-1434 in-range + OOS k1427-1430, in flight.
+- wg-faiss wcas-crosslab query ran rc 0 (positive control, query1255); latest WCAS crosslab note 20261230-1348.
+- Verdicts: P1 CONDITIONAL (attainment range extended, no discharge), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN. Routine increments only.
