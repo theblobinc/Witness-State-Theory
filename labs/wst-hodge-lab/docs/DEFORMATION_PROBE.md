@@ -55,8 +55,18 @@ obstructed at order 1 (values `zeta^(#odd factors)`), kernel
 dimension 55 at first order. Higher-order conditions are
 polynomial in the direction, so the full unobstructed locus is
 a cone inside that hyperplane (the mixed example above lies in
-the hyperplane but is obstructed at order 3). Computing the
-order-2 and order-3 obstruction polynomials on the 55-dim
-hyperplane is the next computation.
+the hyperplane but is obstructed at order 3).
+
+Loop iteration 4 computed the order-2 obstruction as an exact
+quadratic form `Q2` over `Q(zeta)` on the 55-dim hyperplane
+(coefficient-level field arithmetic, cross-checked against the
+sympy recursion): `Q2` has **rank 18 and kernel dimension 37**,
+its diagonal vanishes on every basis monomial direction, and
+its polar form is nonzero, e.g. for the pair
+`x0^3` and `x1 x2 x4 - zeta * x0 x2 x4` the polar value is
+`zeta/6` (so their sum has order-2 obstruction `zeta/3`).
+Directions deforming through order 2 are exactly the quadric
+cone `Q2 = 0` inside the hyperplane; the order-3 obstruction is
+then a cubic form on that cone (next computation).
 
 SPDX-License-Identifier: MIT OR Apache-2.0
