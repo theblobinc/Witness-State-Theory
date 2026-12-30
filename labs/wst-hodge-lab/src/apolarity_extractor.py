@@ -328,6 +328,124 @@ def linear_syzygy_dimension(quadrics, nvar: int = 6) -> dict:
             "rank": len(pivots), "linear_syzygy_dim": col - len(pivots)}
 
 
+def _span_rank(polys, deg: int, nvar: int = 6) -> int:
+    mons = monomials(nvar, deg)
+    idx = {m: i for i, m in enumerate(mons)}
+    rows = [{idx[e]: c for e, c in p.items()} for p in polys]
+    _, pivots = _rref([r for r in rows if r], len(mons))
+    return len(pivots)
+
+
+def spans_equal(a_polys, b_polys, deg: int, nvar: int = 6) -> bool:
+    return (_span_rank(a_polys, deg, nvar) == _span_rank(b_polys, deg, nvar)
+            == _span_rank(list(a_polys) + list(b_polys), deg, nvar))
+
+
+def linear_syzygy_vectors(quadrics, nvar: int = 6) -> list:
+    """Basis of linear syzygies: each vector is a list, per quadric, of
+    the linear-form coefficients l_i with sum_i l_i f_i = 0."""
+    cubics = monomials(nvar, 3)
+    cidx = {m: i for i, m in enumerate(cubics)}
+    rows: list[dict[int, Fraction]] = [dict() for _ in cubics]
+    col = 0
+    for f in quadrics:
+        for v in range(nvar):
+            for e, c in poly_mul(f, _var(v, nvar)).items():
+                rows[cidx[e]][col] = c
+            col += 1
+    rref, pivots = _rref([r for r in rows if r], col)
+    free = [c for c in range(col) if c not in set(pivots)]
+    vecs = []
+    for fc in free:
+        vec = {fc: Fraction(1)}
+        for row, pc in zip(rref, pivots):
+            if row.get(fc):
+                vec[pc] = -row[fc]
+        per = []
+        for qi in range(len(quadrics)):
+            per.append({tuple(1 if j == v else 0 for j in range(nvar)):
+                        vec[qi * nvar + v]
+                        for v in range(nvar) if vec.get(qi * nvar + v)})
+        vecs.append(per)
+    return vecs
+
+
+def verify_syzygy_vector(quadrics, per_quadric_linears) -> bool:
+    total: Poly = {}
+    for f, l in zip(quadrics, per_quadric_linears):
+        total = poly_add(total, poly_mul(f, l))
+    return total == {}
+
+
+def minors_2x2(matrix) -> list:
+    """All 2x2 minors of a 2 x r matrix of linear forms."""
+    out = []
+    r = len(matrix[0])
+    for a in range(r):
+        for b in range(a + 1, r):
+            out.append(poly_add(poly_mul(matrix[0][a], matrix[1][b]),
+                                poly_mul(matrix[0][b], matrix[1][a]),
+                                s=Fraction(-1)))
+    return out
+
+
+def determinantal_verify(matrix, quadrics, nvar: int = 6) -> bool:
+    """Exact check: span of the matrix's 2x2 minors == span of quadrics."""
+    return spans_equal(minors_2x2(matrix), quadrics, 2, nvar)
+
+
+def reconstruct_hankel_2x4(quadrics, nvar: int = 6):
+    """Search variable permutations for a Hankel-block 2x4 matrix
+    [[v0,v1,v3,v4],[v1,v2,v4,v5]] whose 2x2 minors span the quadrics.
+    Returns the permutation or None.  This recovers determinantal
+    presentations of rational-normal-scroll type in monomial
+    coordinates; it is not a general determinantal reconstruction."""
+    from itertools import permutations
+    for perm in permutations(range(nvar)):
+        v = [_var(perm[i], nvar) for i in range(6)]
+        mat = [[v[0], v[1], v[3], v[4]], [v[1], v[2], v[4], v[5]]]
+        if determinantal_verify(mat, quadrics, nvar):
+            return perm
+    return None
+
+
+def thickened_plane_quadrics() -> list:
+    """Generators of (x0,x1,x2)^2: same syzygy signature as the scroll,
+    nonreduced geometry (adversarial control)."""
+    out = []
+    for a in range(3):
+        for b in range(a, 3):
+            e = [0] * 6
+            e[a] += 1; e[b] += 1
+            out.append({tuple(e): Fraction(1)})
+    return out
+
+
+def quadric_classification(quadrics, nvar: int = 6) -> dict:
+    """Exact numerical/geometric signature of a quadric set.  The
+    linear-square count distinguishes the thickened plane from the
+    scroll in the paired control; it is not a general reducedness test."""
+    syz = linear_syzygy_dimension(quadrics, nvar)
+    squares = []
+    for i in range(nvar):
+        e = [0] * nvar; e[i] = 2
+        sq = {tuple(e): Fraction(1)}
+        if _span_rank(list(quadrics) + [sq], 2, nvar) == _span_rank(quadrics, 2, nvar):
+            squares.append(i)
+    hilb = {}
+    for d in range(4):
+        if d < 2:
+            hilb[d] = len(monomials(nvar, d))
+        else:
+            gens = [poly_mul(f, {m: Fraction(1)})
+                    for f in quadrics for m in monomials(nvar, d - 2)]
+            hilb[d] = len(monomials(nvar, d)) - _span_rank(gens, d, nvar)
+    return {"linear_syzygy_dim": syz["linear_syzygy_dim"], "rank": syz["rank"],
+            "variable_squares_in_span": squares,
+            "hilbert_dims_0_to_3": hilb,
+            "hankel_2x4_permutation": reconstruct_hankel_2x4(quadrics, nvar)}
+
+
 def scroll_quadrics() -> list:
     """The six quadrics recovered for the S(2,2) scroll (2x2 minors)."""
     def mon(*pairs):

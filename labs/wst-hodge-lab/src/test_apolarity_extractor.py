@@ -102,6 +102,29 @@ def test_sextic_generalization():
     assert all(r.is_zero(poly_mul(p, sigma), 13) for p in k["kernel_polys"])
 
 
+def test_adversarial_thickened_plane_pair():
+    from apolarity_extractor import (linear_syzygy_vectors,
+                                     quadric_classification,
+                                     thickened_plane_quadrics,
+                                     verify_syzygy_vector)
+    scroll = quadric_classification(scroll_quadrics())
+    thick = quadric_classification(thickened_plane_quadrics())
+    # identical numerical signatures
+    assert scroll["linear_syzygy_dim"] == thick["linear_syzygy_dim"] == 8
+    assert scroll["rank"] == thick["rank"] == 28
+    assert scroll["hilbert_dims_0_to_3"] == thick["hilbert_dims_0_to_3"] == {
+        0: 1, 1: 6, 2: 15, 3: 28}
+    # geometric discriminators separate them
+    assert scroll["hankel_2x4_permutation"] == (0, 1, 2, 3, 4, 5)
+    assert thick["hankel_2x4_permutation"] is None
+    assert scroll["variable_squares_in_span"] == []
+    assert thick["variable_squares_in_span"] == [0, 1, 2]
+    for quads in (scroll_quadrics(), thickened_plane_quadrics()):
+        vecs = linear_syzygy_vectors(quads)
+        assert len(vecs) == 8
+        assert all(verify_syzygy_vector(quads, v) for v in vecs)
+
+
 def test_linear_syzygy_filter_separates_scroll():
     scroll = linear_syzygy_dimension(scroll_quadrics())
     assert scroll["linear_syzygy_dim"] == 8

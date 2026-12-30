@@ -1,0 +1,44 @@
+{
+  "schema": "wst-hodge-oma-dec30c-manifest/v1",
+  "date": "2026-12-30",
+  "scope": "Single-bridge intake from rationalhodge eb45d8ea. Elementary Euler-Maclaurin/Todd/count/continuation algebra; no geometric existence claim. Theorem 3 counts are arithmetic identities, not a monad construction.",
+  "provenance": {
+    "upstream_repository": "https://github.com/patrickkelava1994-bot/rationalhodge",
+    "base_head": "a465cd62be45c8bb0cf17c82898f43837198051e",
+    "new_head": "eb45d8ea638faac5550e08ccd9962f0b2d01cb46"
+  },
+  "bundle": "oma-dec30c-ramanujan-bundle.zip",
+  "bundle_sha256": "df2bd9bf6d12e0cac8a7f7bc44257b506631604b8069ceae7e3be4aea54b4531",
+  "bundle_bytes": 389411,
+  "qualification": {
+    "toolchain": "Lean 4.35.0 (proj435)",
+    "original_compile": "fail: Thm2 simp set leaves unsolved coeff goals on 4.35",
+    "lab_repair": {
+      "file": "lab-repaired/RamanujanMonadRegularityContinuationBridge.lean",
+      "staged_diff": "simp set += coeff_X_pow, coeff_one, coeff_X in todd_bernoulli_generating_series_order4_reciprocity",
+      "result": "compile rc 0; all 4 theorems [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "bundle_files": [
+    {
+      "path": "RamanujanMonadRegularityContinuationBridge.lean",
+      "bytes": 7421,
+      "sha256": "590b76708955d24c6fc5b0dd289f6a33739bd50ef76501183cd827207756d31d"
+    },
+    {
+      "path": "zero_point_apolarity_monad_atlas.png",
+      "bytes": 365114,
+      "sha256": "3dbb2b8785d0f6754857d9a4deb317a0c85ae9ca88b0eea9b388a5ce2fd31fd1"
+    },
+    {
+      "path": "zero_point_apolarity_monad_report.json",
+      "bytes": 8728,
+      "sha256": "bc37835e71bd9e04ddf344cb838ae5408309422827a002b013228a4796619146"
+    },
+    {
+      "path": "lab-repaired/RamanujanMonadRegularityContinuationBridge.lean",
+      "bytes": 7460,
+      "sha256": "acd2437c899d65bfb73a551aef579af7a60d0628ab69d0380d21bc75fb111f21"
+    }
+  ]
+}
