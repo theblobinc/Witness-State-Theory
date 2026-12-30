@@ -352,7 +352,10 @@ def poly_passes_hodge_orbit_support_gate(poly, hyp_deg: int) -> bool:
         fermat_monomial_rational_hodge(e, hyp_deg) for e in poly)
 
 
-# Backwards-compatible alias; prefer the explicit name above.
+# DEPRECATED alias (kept only for import compatibility): despite its
+# name it tests orbit SUPPORT only and must not be read as rational
+# Betti membership.  New callers must use
+# poly_passes_hodge_orbit_support_gate / rational_betti_gate_level.
 poly_is_rational_hodge_target = poly_passes_hodge_orbit_support_gate
 
 
@@ -371,16 +374,21 @@ def fermat_character_orbit(exp, hyp_deg: int) -> list:
 
 
 def single_monomial_is_rational(exp, hyp_deg: int) -> bool:
-    """A single Fermat monomial eigenspace is defined over QQ iff its
-    Galois orbit is a singleton and it is Hodge type."""
+    """A single Fermat monomial spans a Galois-stable (rational) LINE
+    iff its Galois orbit is a singleton and it is Hodge type.  This
+    certifies rationality of the line only; it does not by itself
+    normalize a particular residue representative as a rational
+    Betti vector."""
     return (fermat_monomial_rational_hodge(exp, hyp_deg)
             and len(fermat_character_orbit(exp, hyp_deg)) == 1)
 
 
 def rational_betti_gate_level(poly, hyp_deg: int) -> str:
     """Classify a Fermat Jacobian polynomial's rationality evidence:
-    - FAILS_ORBIT_SUPPORT: some monomial is outside Hodge-type orbits
-      (not a complex Hodge target in this basis at all);
+    - FAILS_ORBIT_SUPPORT: some monomial is outside Hodge-type orbits.
+      This excludes rational Betti Hodge membership for the polynomial
+      as written in the monomial residue basis; it does NOT by itself
+      exclude complex Hodge type in every conceivable basis;
     - SINGLE_MONOMIAL_RATIONAL: one monomial, singleton orbit;
     - ORBIT_CONSTANT_CANDIDATE: support is a union of full orbits with
       constant coefficients on each orbit.  NOTE: in Griffiths-residue
@@ -389,7 +397,10 @@ def rational_betti_gate_level(poly, hyp_deg: int) -> str:
       NOT certified here, so this level is a candidate, not a proof of
       rational Betti membership;
     - PARTIAL_ORBIT: orbit support holds but coefficients/support are
-      not orbit-constant (not rational in any understood basis)."""
+      not orbit-constant.  This is not promoted to a rationality
+      claim; note unequal orbit coefficients are also not proof of
+      irrationality, since residue-basis period normalization
+      (Gauss-sum factors) can relate unequal coefficients."""
     if not poly or not poly_passes_hodge_orbit_support_gate(poly, hyp_deg):
         return "FAILS_ORBIT_SUPPORT"
     if len(poly) == 1:

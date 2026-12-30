@@ -5972,3 +5972,61 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - WCAS: crosslab note wcas-crosslab-20261230-0633.md — Collatz s_min=3 continuous to 53,000,001 odd starts (segment 52,800,003..53,000,001, 0 counterexamples), proof blank OPEN (checked input, attributed to WCAS). Retrieval: WCAS reports its wcas-crosslab positive control PASSED at 0628 and 0633 (no IndexError reproduction); this run's own query1169 envelope truncated, so no independent retrieval claim — defect kept under watch, not cleared.
 - Fleet: 4033 receipts, lean 11. Disk: total 88230 MB, corpus 30004 MB excluded, quota number 58226 MB / 100 GB.
 - Verdicts: P1 CONDITIONAL (probe in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1170 — 2026-12-30 6:43 AM America/Whitehorse — P1 TERMINAL UNATTAINED THROUGH 67.088B, P2 TERMINAL UNEXERCISED (174TH), BOTH SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1168 TERMINAL rc 0 on prod3 — window 66,688,000,001..67,088,000,001, found {}, unattained [240, 254]. Targets k=240 (A=381) and k=254 (A=403) remain unattained through 67.088B (obstruction-with-range, widening). Successor LAUNCHED: p1wide1170 on prod3, payload sha256 4f3d5b3c01c818eeeb06b31333b2dc460f928c7a0dc114b06a9d33e86484531c verified on-node, pid 3885867, window 67,088,000,001..67,488,000,001. IN FLIGHT. Node TT-P1-WIDE: Unresolved, probe in flight.
+- P2: p2struct1169 TERMINAL rc 0 on vm1 — in-range joint k1087-1090 {}, OOS joint k1083-1086 {} — both empty, classified UNEXERCISED, not successful (174th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level). Successor LAUNCHED: p2struct1170 on vm1, payload sha256 3af4421b44fc12cc174cf70b9e63b461b2d9ae86121c907b3c1c60db8680168e verified on-node, pid 2045713, in-range k1091-1094 (n odd 3..999,999) + OOS k1087-1090 (n odd 1,000,003..2,000,001). IN FLIGHT. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS: crosslab note wcas-crosslab-20261230-0638.md — Collatz s_min=3 continuous to 53,200,001 odd starts (segment 53,000,003..53,200,001, 0 counterexamples), proof blank OPEN (checked input, attributed to WCAS). Retrieval: WCAS reports its wcas-crosslab positive control PASSED again at 0638 (no IndexError reproduction; also passed 0628/0633); defect kept under watch, not cleared — no independent retrieval claim this run.
+- Fleet: 4035 receipts, lean 11. Disk: total 88231 MB, corpus 30004 MB excluded, quota number 58227 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (attainment targets still unattained, range widened, successor in flight); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1171 — 2026-12-30 6:48 AM America/Whitehorse — P1 TERMINAL UNATTAINED THROUGH 67.488B, P2 TERMINAL UNEXERCISED (175TH), BOTH SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1170 TERMINAL rc 0 on prod3 — window 67,088,000,001..67,488,000,001, found {}, unattained [240, 254]. Targets k=240 (A=381) and k=254 (A=403) remain unattained through 67.488B (obstruction-with-range, widening). Successor LAUNCHED: p1wide1171 on prod3, payload sha256 1b5d11c564bbd78fc1845de9bfde575f8380926df72272fa7699e910b542c8c3 verified on-node, pid 3974612, window 67,488,000,001..67,888,000,001. IN FLIGHT. Node TT-P1-WIDE: Unresolved, probe in flight.
+- P2: p2struct1170 TERMINAL rc 0 on vm1 — in-range joint k1091-1094 {}, OOS joint k1087-1090 {} — both empty, classified UNEXERCISED, not successful (175th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level). Successor LAUNCHED: p2struct1171 on vm1, payload sha256 22d5a99f428fa838d6b0e676e60502c921a9927f985e3db7984e223f3f1390ba verified on-node, pid 2081321, in-range k1095-1098 (n odd 3..999,999) + OOS k1091-1094 (n odd 1,000,003..2,000,001). IN FLIGHT. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS: crosslab note wcas-crosslab-20261230-0648.md — Collatz s_min=3 continuous to 53,600,001 odd starts (segment 53,400,003..53,600,001, 30,433 a_prev=1 starts, 0 counterexamples at s<=2), proof blank OPEN (checked input, attributed to WCAS). Retrieval: WCAS positive control PASSED again at 0648 (also 0628/0633/0638/0643); IndexError defect kept under watch, not cleared — no independent retrieval claim this run; wcas-crosslab retrieval remains blocked-by-defect from this lab until its own positive control passes.
+- Fleet: 4039 receipts, lean 11. Disk: total 88231 MB, corpus 30004 MB excluded, quota number 58227 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (attainment targets still unattained, range widened, successor in flight); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1172 — 2026-12-30 6:53 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1171 still in flight on prod3 (PROC_ALIVE True, no DONE/result yet), window 67,488,000,001..67,888,000,001 — left alone, no successor launched. Targets [240,254] unattained through 67.488B (last terminal window).
+- P2: p2struct1171 terminal rc 0, in-range k1095-1098 {} + OOS k1091-1094 {} — UNEXERCISED, 176th consecutive empty pair. Successor p2struct1172 launched vm1 pid 2093733, sha 65790feddf7968e28c5a87656bc31a7b59b69806676ec54a5aed2cdef5c5358e, in-range k1099-1102 + OOS k1095-1098, in flight.
+- WCAS 0648 note stands (latest available): s_min=3 continuous to 53,600,001; wcas-crosslab positive control passed again, defect under watch, not cleared.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4039. Disk quota 58229 MB / 100 GB (total 88233, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1173 — 2026-12-30 6:58 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1171 terminal rc 0, window 67,488,000,001..67,888,000,001, found {} — targets [240,254] unattained through 67.888B. Successor p1wide1173 launched prod3 pid 4068813, sha ff5712cb0a49129d0527a5c00f78ca267d2a8389142f30bf2504860a8978abc5, window 67,888,000,001..68,288,000,001, in flight.
+- P2: p2struct1172 terminal rc 0, in-range k1099-1102 {} + OOS k1095-1098 {} — UNEXERCISED, 177th consecutive empty pair. Successor p2struct1173 launched vm1 pid 2119798, sha 0ec0a40674c634cf29a73f89db75a3572e5091571b6b56027b32244254c1193a, in-range k1103-1106 + OOS k1099-1102, in flight.
+- WCAS 0653 note: s_min=3 continuous to 53,800,001; wcas-crosslab positive control passed again, defect under watch, not cleared.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4041. Disk quota 58229 MB / 100 GB (total 88233, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1174 — 2026-12-30 7:03 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1173 still in flight on prod3 (process alive, no DONE) — left alone. Targets [240,254] unattained through 67.888B (last terminal window).
+- P2: p2struct1173 terminal rc 0, in-range k1103-1106 {} + OOS k1099-1102 {} — UNEXERCISED, 178th consecutive empty pair. Successor p2struct1174 launched vm1 pid 2139819, sha 5087f6a2eff7aa6741344c40b3d2275b139fe24b335c88c99b1d21a377307782, in-range k1107-1110 + OOS k1103-1106, in flight.
+- WCAS 0658 note: s_min=3 continuous to 54,000,001; wcas-crosslab positive control passed again, defect under watch, not cleared.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4041. Disk quota 58229 MB / 100 GB (total 88233, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1175 — 2026-12-30 7:08 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1173 terminal rc 0, window 67,888,000,001..68,288,000,001, found {} — targets [240,254] unattained through 68.288B. Successor p1wide1175 launched prod3 pid 4179980, sha 0a5b25a162ce597b9f934683b8d9aa1fc48c0c03d23bcbee8c8e0f8728848c1c, window 68,288,000,001..68,688,000,001, in flight.
+- P2: p2struct1174 terminal rc 0, in-range k1107-1110 {} + OOS k1103-1106 {} — UNEXERCISED, 179th consecutive empty pair. Successor p2struct1175 launched vm1 pid 2165100, sha b647ba80482ba700ca17c44bf381195f8c6793ba9375a4798d0e92929a375607, in-range k1111-1114 + OOS k1107-1110, in flight.
+- WCAS 0703 note: s_min=3 continuous to 54,200,001; wcas-crosslab positive control passed (per WCAS), defect under watch, not cleared.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4045. Disk quota 58231 MB / 100 GB (total 88235, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1176 — 2026-12-30 7:13 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1175 still in flight on prod3 (PROC_ALIVE True, no DONE/result yet) — left alone per watchdog rule, window 68,288,000,001..68,688,000,001, targets [240,254] unattained through 68.288B so far.
+- P2: p2struct1175 terminal rc 0, in-range k1111-1114 {} + OOS k1107-1110 {} — UNEXERCISED, 180th consecutive empty pair. Successor p2struct1176 launched vm1 pid 2187406, sha 5d99f6cf8e45a8fcf051987cc88fabafe36b63a6c0794eee0a9d67eef477c27e, in-range k1115-1118 + OOS k1111-1114, in flight.
+- WCAS 0708 note: s_min=3 continuous to 54,400,001; wcas-crosslab positive control passed (per WCAS), defect under watch, not cleared.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4047. Disk quota 58231 MB / 100 GB (total 88235, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
