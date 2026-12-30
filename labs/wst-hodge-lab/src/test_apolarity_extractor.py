@@ -6,7 +6,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from apolarity_extractor import (JacobianRing, apolarity_kernel,
-                                 fermat_quartic, poly_mul)
+                                 fermat_quartic, fermat_rational_qualification,
+                                 nonfermat_quartic, paired_controls, poly_mul,
+                                 restrict_zero_vars)
 
 
 def ring():
@@ -52,3 +54,35 @@ def test_generic_class_injective_in_degrees_1_and_2():
     k3 = apolarity_kernel(r, sigma, 3)
     assert k3["kernel_dim"] == 1
     assert all(r.is_zero(poly_mul(p, sigma), 9) for p in k3["kernel_polys"])
+
+
+def test_paired_positive_negative_controls():
+    c = paired_controls()
+    pos, neg = c["nonfermat_positive"], c["fermat_negative"]
+    for case in (pos, neg):
+        assert (case["e1_kernel_dim"], case["e2_kernel_dim"],
+                case["e3_kernel_dim"]) == (3, 15, 43)
+    # degree-1 kernel recovers exactly the candidate plane equations
+    assert sorted(tuple(b[0]) for b in pos["e1_kernel_basis"]) == [
+        (0, 0, 0, 0, 0, 1), (0, 0, 0, 1, 0, 0), (0, 1, 0, 0, 0, 0)]
+    assert pos["candidate_plane_contained"] is True
+    assert neg["candidate_plane_contained"] is False
+    assert neg["restriction_remainder_terms"] == 3
+    # direct substitution oracles, independent of the report builder
+    assert restrict_zero_vars(nonfermat_quartic(), (1, 3, 5)) == {}
+    assert restrict_zero_vars(fermat_quartic(6), (0, 2, 4)) != {}
+
+
+def test_ci_certificate_and_socle_pairing():
+    ci = paired_controls()["ci_certificate"]
+    assert ci["decomposition_verified"] is True
+    assert ci["pz_proportional_to_sigma_in_R6"] == "-27/1"
+    assert ci["socle_pairing_sigma_pz"]["nonzero"] is True
+    assert ci["socle_pairing_sigma_pz"]["socle_dim"] == 1
+
+
+def test_rational_qualification_orbit():
+    q = fermat_rational_qualification((2, 0, 2, 0, 2, 0))
+    assert q["is_hodge_character"] is True
+    assert q["orbit_size"] == 2
+    assert q["single_monomial_is_rational"] is False

@@ -196,6 +196,100 @@ def fermat_quartic(nvar: int = 6) -> Poly:
             for i in range(nvar)}
 
 
+def nonfermat_quartic() -> Poly:
+    """F = sum_{i=0,2,4} (x_i^3 x_{i+1} + x_{i+1}^4); contains the plane
+    x_1 = x_3 = x_5 = 0.  Positive control paired against Fermat."""
+    F: Poly = {}
+    for i in (0, 2, 4):
+        e1 = [0] * 6; e1[i] = 3; e1[i + 1] = 1; F[tuple(e1)] = Fraction(1)
+        e2 = [0] * 6; e2[i + 1] = 4; F[tuple(e2)] = Fraction(1)
+    return F
+
+
+def restrict_zero_vars(poly: Poly, zero_vars) -> Poly:
+    """Set the given variables to 0 (restriction to a linear subspace)."""
+    return {e: c for e, c in poly.items()
+            if all(e[v] == 0 for v in zero_vars)}
+
+
+def verify_ci_decomposition(F: Poly, pairs) -> bool:
+    """Exact check F == sum_i f_i g_i.  If it holds, V(f_1..f_r) lies in
+    V(F): a support-containment certificate (dimension of the support
+    still requires its own check)."""
+    total: Poly = {}
+    for f, g in pairs:
+        total = poly_add(total, poly_mul(f, g))
+    return total == F
+
+
+def jacobian_determinant(polys, nvar: int) -> Poly:
+    """det( d polys_i / d x_j ) exactly, by permutation expansion."""
+    from itertools import permutations
+    jac = [[partial(p, j) for j in range(nvar)] for p in polys]
+    total: Poly = {}
+    for perm in permutations(range(nvar)):
+        inv = sum(1 for a in range(nvar) for b in range(a + 1, nvar)
+                  if perm[a] > perm[b])
+        term: Poly = {tuple([0] * nvar): Fraction(-1 if inv % 2 else 1)}
+        for i in range(nvar):
+            term = poly_mul(term, jac[i][perm[i]])
+            if not term:
+                break
+        total = poly_add(total, term)
+    return total
+
+
+def socle_pairing(ring: JacobianRing, a: Poly, b: Poly,
+                  deg_a: int = 6, deg_b: int = 6) -> dict:
+    """Reduce a*b in the socle degree.  Nonvanishing is basis-invariant;
+    the coordinate value itself depends on the chosen quotient basis."""
+    top = deg_a + deg_b
+    coords = ring.reduce(poly_mul(a, b), top)
+    return {"socle_degree": top, "socle_dim": ring.dim(top),
+            "coords": {str(i): f"{c.numerator}/{c.denominator}"
+                       for i, c in sorted(coords.items())},
+            "nonzero": bool(coords)}
+
+
+def proportional_in_quotient(ring: JacobianRing, a: Poly, b: Poly,
+                             deg: int = 6):
+    """Return scalar c with a = c*b in R_G(deg), or None."""
+    ca, cb = ring.reduce(a, deg), ring.reduce(b, deg)
+    if not cb:
+        return None
+    i0 = next(iter(cb))
+    if i0 not in ca:
+        return None
+    c = ca[i0] / cb[i0]
+    keys = set(ca) | set(cb)
+    return c if all(ca.get(k, Fraction(0)) == c * cb.get(k, Fraction(0))
+                    for k in keys) else None
+
+
+def fermat_rational_qualification(exp, m: int = 4, k: int = 2) -> dict:
+    """For a Fermat-degree-m Jacobian monomial: Hodge-character check
+    over all units and the rational (Galois-orbit) qualification.
+    A single monomial is generally only a cyclotomic eigenspace class;
+    the rational Betti class is its unit-orbit sum."""
+    a = tuple(e + 1 for e in exp)
+    target = (k + 1) * m
+    units = [t for t in range(1, m) if _gcd(t, m) == 1]
+    def age(t):
+        return sum(((t * x - 1) % m) + 1 for x in a)
+    orbit = sorted({tuple(((t * x - 1) % m) + 1 - 1 for x in a) for t in units})
+    return {"character_word": list(a),
+            "is_hodge_character": all(age(t) == target for t in units),
+            "unit_orbit_exponents": [list(o) for o in orbit],
+            "orbit_size": len(orbit),
+            "single_monomial_is_rational": len(orbit) == 1}
+
+
+def _gcd(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+
+
 def build_report() -> dict:
     ring = JacobianRing(fermat_quartic(6), 6)
     dims = {d: ring.dim(d) for d in range(13)}
@@ -221,6 +315,56 @@ def build_report() -> dict:
                              "rank": k["rank"], "kernel_dim": k["kernel_dim"],
                              "kernel_replay_annihilates": replay}
         out["cases"][name] = case
+    out["controls"] = paired_controls()
+    return out
+
+
+def _var(i, nvar=6, e=1):
+    v = [0] * nvar; v[i] = e
+    return {tuple(v): Fraction(1)}
+
+
+def paired_controls() -> dict:
+    """Positive (non-Fermat) / negative (Fermat) paired control for the
+    same Sigma = x0^2 x2^2 x4^2, plus the complete-intersection
+    certificate for the positive plane."""
+    sigma = {(2, 0, 2, 0, 2, 0): Fraction(1)}
+    out = {}
+    for name, F, cand in (("nonfermat_positive", nonfermat_quartic(), (1, 3, 5)),
+                          ("fermat_negative", fermat_quartic(6), (0, 2, 4))):
+        ring = JacobianRing(F, 6)
+        case = {"jacobian_dims": {d: ring.dim(d) for d in (1, 2, 3, 6, 12)}}
+        for e in (1, 2, 3):
+            kk = apolarity_kernel(ring, sigma, e)
+            case[f"e{e}_kernel_dim"] = kk["kernel_dim"]
+            if e == 1:
+                case["e1_kernel_basis"] = [sorted(p.keys())
+                                           for p in kk["kernel_polys"]]
+        rest = restrict_zero_vars(F, cand)
+        case["candidate_plane_vars"] = list(cand)
+        case["candidate_plane_contained"] = rest == {}
+        case["restriction_remainder_terms"] = len(rest)
+        out[name] = case
+    # CI certificate for the positive plane: F = sum f_i g_i
+    F = nonfermat_quartic()
+    pairs = []
+    polys = []
+    for i in (0, 2, 4):
+        f = _var(i + 1)
+        g = poly_add(_var(i, e=3), _var(i + 1, e=3))
+        pairs.append((f, g)); polys += [f, g]
+    ring = JacobianRing(F, 6)
+    pz = jacobian_determinant(polys, 6)
+    ratio = proportional_in_quotient(ring, pz, sigma, 6)
+    out["ci_certificate"] = {
+        "decomposition_verified": verify_ci_decomposition(F, pairs),
+        "pz_terms": len(pz),
+        "pz_proportional_to_sigma_in_R6": (
+            None if ratio is None else f"{ratio.numerator}/{ratio.denominator}"),
+        "socle_pairing_sigma_pz": socle_pairing(ring, sigma, pz),
+        "fermat_rational_qualification_sigma":
+            fermat_rational_qualification((2, 0, 2, 0, 2, 0)),
+    }
     return out
 
 
