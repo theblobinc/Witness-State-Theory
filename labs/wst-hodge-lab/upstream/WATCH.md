@@ -114,3 +114,5 @@ mutates the lab tree.
    exported files are byte-identical to the intake download of PR #405404.
 6. `oma_upstream_adapter.py frontier` recomputes the open H-node list
    from the latest archived bundle + staged drafts.
+
+- 2026-12-30 7:23 AM America/Whitehorse (run 0723): rationalhodge HEAD 2c1727cd -> 430114c98aa87c5e8f5d63323d710dad719235b0 (signed-liaison descent bridge + OMA leaf R2.H3.R2.H1); intake docs/OMA_DEC30G_SIGNED_LIAISON_INTAKE.md + witnesses/oma-dec30g-manifest.json. formal-research unchanged f754de19.
