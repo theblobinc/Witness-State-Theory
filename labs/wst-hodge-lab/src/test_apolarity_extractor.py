@@ -138,6 +138,32 @@ def test_presentation_complex_and_graded_betti():
         assert gb[2] == {"syzygy_dim": 45, "generated_rank": 45, "betti": 0}
 
 
+def test_normalized_plane_pairing_27_over_4():
+    from apolarity_extractor import (jacobian_determinant,
+                                     normalized_primitive_pairing, poly_add, _var)
+    F = nonfermat_quartic()
+    ring = JacobianRing(F, 6)
+    polys = []
+    for i in (0, 2, 4):
+        polys += [_var(i + 1), poly_add(_var(i, e=3), _var(i + 1, e=3))]
+    pz = jacobian_determinant(polys, 6)
+    out = normalized_primitive_pairing(ring, F, pz, pz)
+    assert out["tau_ab"] == "729"
+    assert out["tau_hess"] == "-19683"
+    assert out["mu"] == 729
+    assert out["normalized"] == "27/4"
+
+
+def test_closed_form_oracle_vs_engine_quartic():
+    from apolarity_extractor import (complementary_kernel_dim_closed_form,
+                                     complementary_sigma, hodge_sigma_degree)
+    r = ring()
+    s = complementary_sigma(4)
+    for e in range(1, 7):
+        assert apolarity_kernel(r, s, e, sigma_deg=hodge_sigma_degree(4))["kernel_dim"] \
+            == complementary_kernel_dim_closed_form(4, e)
+
+
 def test_rational_orbit_sum_apolarity():
     from apolarity_extractor import poly_add
     r = ring()

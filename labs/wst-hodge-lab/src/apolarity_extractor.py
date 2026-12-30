@@ -323,6 +323,45 @@ def _gcd(a, b):
     return a
 
 
+def _bounded_series_coeff(c: int, k: int, e: int) -> int:
+    """Coefficient of t^e in (1 + t + ... + t^c)^k by exact DP."""
+    poly = [1]
+    for _ in range(k):
+        nxt = [0] * (len(poly) + c)
+        for i, v in enumerate(poly):
+            for j in range(c + 1):
+                nxt[i + j] += v
+        poly = nxt
+    return poly[e] if e < len(poly) else 0
+
+
+def complementary_kernel_dim_closed_form(hyp_deg: int, e: int) -> int:
+    """Closed-form apolar kernel dimension for the complementary-support
+    pair Sigma = x0^c x2^c x4^c + x1^c x3^c x5^c (c = d-2) in the Fermat
+    Jacobian ring: for e < 3c the two multiplication images have
+    disjoint monomial supports, giving rank 2*[t^e](1+..+t^c)^3; at the
+    endpoint e = 3c both images are the socle line, giving rank 1.
+    An independent oracle for the general extractor, valid only for
+    this structured family."""
+    c = hyp_deg - 2
+    src = _bounded_series_coeff(c, 6, e)
+    if e < 3 * c:
+        return src - 2 * _bounded_series_coeff(c, 3, e)
+    if e == 3 * c:
+        return src - 1
+    raise ValueError("closed form stated only for e <= 3c")
+
+
+def complementary_sigma(hyp_deg: int) -> Poly:
+    c = hyp_deg - 2
+    a = [0] * 6; b = [0] * 6
+    for i in (0, 2, 4):
+        a[i] = c
+    for i in (1, 3, 5):
+        b[i] = c
+    return {tuple(a): Fraction(1), tuple(b): Fraction(1)}
+
+
 def sparse_socle_pairing_fermat(a: Poly, b: Poly, hyp_deg: int,
                                 nvar: int = 6) -> Fraction:
     """Socle coefficient of ``a*b`` in the Fermat Jacobian ring by the
@@ -339,6 +378,43 @@ def sparse_socle_pairing_fermat(a: Poly, b: Poly, hyp_deg: int,
         if comp in b:
             total += c * b[comp]
     return total
+
+
+def hessian_determinant(F: Poly, nvar: int = 6) -> Poly:
+    second = [[partial(partial(F, i), j) for j in range(nvar)] for i in range(nvar)]
+    from itertools import permutations
+    total: Poly = {}
+    for perm in permutations(range(nvar)):
+        inv = sum(1 for a in range(nvar) for b in range(a + 1, nvar)
+                  if perm[a] > perm[b])
+        term: Poly = {tuple([0] * nvar): Fraction(-1 if inv % 2 else 1)}
+        for i in range(nvar):
+            term = poly_mul(term, second[i][perm[i]])
+            if not term:
+                break
+        total = poly_add(total, term)
+    return total
+
+
+def normalized_primitive_pairing(ring: JacobianRing, F: Poly, a: Poly, b: Poly,
+                                 hyp_deg: int = 4) -> dict:
+    """Candidate Betti-normalized primitive pairing
+    ``-(mu/d) * tau(a*b) / tau(hess_F)`` where ``tau`` is the socle
+    coordinate and ``mu`` the total Jacobian dimension.  Calibrated so
+    the non-Fermat paired-control plane gives exactly
+    ``[L]_prim^2 = 27/4`` (normal-bundle formula ``d^2-3d+3-1/d`` at
+    ``d=4``).  Universality of the constant is a recorded conjecture
+    pending a second independent calibration (scroll benchmark)."""
+    sigma_deg = hodge_sigma_degree(hyp_deg)
+    top = 2 * sigma_deg
+    tau_ab = ring.reduce(poly_mul(a, b), top)
+    tau_h = ring.reduce(hessian_determinant(F, ring.nvar), top)
+    assert len(tau_h) == 1, "socle must be one-dimensional (smoothness)"
+    (idx_h, th), = tau_h.items()
+    tab = tau_ab.get(idx_h, Fraction(0))
+    mu = sum(ring.dim(d) for d in range(top + 1))
+    return {"tau_ab": str(tab), "tau_hess": str(th), "mu": mu,
+            "normalized": str(-Fraction(mu, hyp_deg) * tab / th)}
 
 
 def fermat_hypersurface(deg: int, nvar: int = 6) -> Poly:

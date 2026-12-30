@@ -5,9 +5,11 @@ from fractions import Fraction
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from apolarity_extractor import (JacobianRing, fermat_quartic, socle_pairing,
+from apolarity_extractor import (JacobianRing, complementary_kernel_dim_closed_form,
+                                 fermat_quartic, socle_pairing,
                                  sparse_socle_pairing_fermat)
-from wcas_hodge_geometry import geometric_witness_v1, geometry_measurement
+from wcas_hodge_geometry import (case_parameters, geometric_witness_v1,
+                                 geometry_measurement)
 
 
 def test_sparse_socle_pairing_matches_general():
@@ -20,23 +22,33 @@ def test_sparse_socle_pairing_matches_general():
     assert general["coords"] == {"0": f"{sparse.numerator}/{sparse.denominator}"}
 
 
-def test_geometry_campaigns_dispatch():
-    seen = {}
-    for case in range(5):
-        out = geometry_measurement(case)
-        assert out["schema"] == "wcas_hodge_geometry_v2"
-        assert out["input_sha256"]
-        seen[out["campaign"]] = out
-    assert seen["WCAS-HODGE-IDEAL"]["positive_contained"] is True
-    assert seen["WCAS-HODGE-IDEAL"]["negative_contained"] is False
-    assert seen["WCAS-HODGE-DECOMP"]["hankel_minors_span_scroll"] is True
-    assert seen["WCAS-HODGE-DECOMP"]["hankel_minors_span_thickened"] is False
-    assert seen["WCAS-HODGE-PAIRING"]["orbit_sum_e2_kernel_dim"] == 9
+def test_closed_form_oracle_table():
+    assert [complementary_kernel_dim_closed_form(4, e) for e in range(1, 7)] == \
+        [0, 9, 36, 78, 120, 140]
+    assert [complementary_kernel_dim_closed_form(6, e) for e in range(1, 7)] == \
+        [0, 9, 36, 96, 210, 388]
+    assert [complementary_kernel_dim_closed_form(8, e) for e in range(1, 7)] == \
+        [0, 9, 36, 96, 210, 406]
+
+
+def test_parameterized_dispatch_distinct_inputs():
+    outs = [geometry_measurement(c) for c in (0, 1, 2, 3, 4, 5, 15)]
+    inputs = {o["input_sha256"] for o in outs}
+    assert len(inputs) == len(outs)
+    assert all(o["source_sha256"] for o in outs)
+    assert all(o["result_sha256"] for o in outs)
+    by_case = {o["case"]: o for o in outs}
+    assert by_case[0]["engine_cross_check"] is True
+    assert by_case[1]["transformed_scroll_syzygy_dim"] == 8
+    assert by_case[2]["presentation"]["psi_phi_zero"] is True
+    assert by_case[3]["permutation_recovered"] is True
+    assert case_parameters(0) != case_parameters(5)
 
 
 def test_geometric_witness_schema_states_separated():
     w = geometric_witness_v1(0)
     assert w["schema"] == "GeometricWitness/v1"
+    assert "cyclotomic" not in w["target_residual"]
     ev = w["evidence_states"]
     assert ev["valid_algebraic_support"] is True
     assert ev["nonzero_primitive_pairing"] is True
