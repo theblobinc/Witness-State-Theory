@@ -85,3 +85,31 @@ Q14. **F3 orbit-sector generalization** — smallest genuinely unresolved
 ## Verdict vocabulary
 PROVED (receipt) / VERIFIED (our exact recomputation) / LEAD-unverified /
 NEEDS_HIGHER_DEGREE_RUNG / REFUTED / CONDITIONAL / OPEN.
+
+## Track B audit verdict — H3 leaf R3.H2.R1.H3.R2.H3 (landed Dec 30, 2026)
+
+Documentation completion of the Track B audit completed Dec 30, 2026, 7:53 AM.
+This section records the audit's verdict in the queue; the L2 line and Q13
+above already carry the short form.
+
+- Leaf: R3.H2.R1.H3.R2.H3 — the H3 leaf under root leaf L2
+  (wp-hodge-conjecture.R2.H3.R3.H1, the middle-degree core; queue item Q13).
+- Verdict: CONDITIONAL — NOT closable as stated.
+- Grounds (all three from the audit):
+  1. The leaf's statement demands a geometric retraction plus an all-powers
+     ambient-realization clause; no material in tree supplies that geometric
+     input.
+  2. The module's own header admits the formalization lives in the
+     hypotheses — the geometric content is assumed, not proved, in the
+     module as written.
+  3. Upstream PR #406851 is OPEN / unmerged (head 716dbc13…); the Wave-2
+     child was NOT submitted anywhere public.
+- The associate's "sole remaining R2 leaf" claim is UNVERIFIED (only
+  partially verified). It stays UNVERIFIED until the associate's 62-step
+  audit is reconciled against our Dec29c frontier count; do not quote it
+  as settled before that reconciliation lands.
+- Correction cross-reference: Q1 (pairing / Jacobian-membership
+  certificate) is CLOSED — both identities VERIFIED by our own exact
+  instruments; full record docs/VERIFY-20261230-FU44.md. Any run record
+  still listing "pairing/Jacobian-membership verification" as open is
+  stale bookkeeping, superseded by the Q1 entry above.

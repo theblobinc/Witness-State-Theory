@@ -6707,3 +6707,12 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - wg-faiss wcas-crosslab query ran rc 0 (query1261, positive control passed); WCAS crosslab latest note 20261230-1418.
 - Fleet receipts 4219 (lean 11). Disk: math tree total 91183 MB, corpus 30018 MB excluded → quota 61165 MB / 100 GB.
 - Verdicts: P1 CONDITIONAL (obstruction-with-range extended, no discharge), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN.
+
+
+## Run 1262 — 2026-12-30 2:28 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1261 IN FLIGHT on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, no successor launched, no re-mint. Range 85,488,000,001–85,888,000,001 still open; unattained {240,254} stands through 85,488,000,001.
+- P2: p2struct1261 TERMINAL rc 0 on vm1, inrange k1455-1458 {} / oos k1451-1454 {} — UNEXERCISED, 266th consecutive empty pair. Successor p2struct1262 launched vm1 pid 712601, sha e9318d0742510653a89230a7a21929c052a7e0d2af2dde693a2efbdc8f6a8fa4, k1459-1462 + OOS k1455-1458, in flight.
+- wg-faiss wcas-crosslab query ran rc 0 (query1262, positive control passed); WCAS crosslab latest note 20261230-1423.
+- Fleet receipts 4221 (lean 11). Disk: math tree total 91204 MB, corpus 30018 MB excluded → quota 61186 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (successor unit still in flight, no discharge), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN.
