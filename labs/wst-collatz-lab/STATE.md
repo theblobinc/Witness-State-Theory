@@ -6725,3 +6725,27 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - wg-faiss wcas-crosslab query ran rc 0 (query1263, positive control passed); WCAS crosslab latest note 20261230-1428.
 - Fleet receipts 4227 (lean 11). Disk: math tree total 88775 MB, corpus 30018 MB excluded → quota 58757 MB / 100 GB.
 - Verdicts: P1 CONDITIONAL (attainment range extended, no discharge; criteria (a)-(e) not met), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN.
+
+## Run 1264 — 2026-12-30 2:38 PM America/Whitehorse
+- Collect: sync healthy. P1 p1wide1263 (prod3, range 85,888,000,001–86,288,000,001, targets {240,254}) still in flight — PROC_ALIVE True, no DONE/result yet; left alone, no successor launched for P1 this run (watchdog rule).
+- P2 p2struct1263 (vm1) terminal rc 0: inrange_joint_k1463_1466 {} and oos_joint_k1459_1462 {} — empty both ranges, 268th consecutive UNEXERCISED pair (classified UNEXERCISED, not successful).
+- Launch: P2 successor p2struct1264 on vm1 pid 795846, sha 490a82ddf0d8fa4ff020f177b95e497f2dbd018ef8ff588830df8f99a36ceddf, k1467-1470 inrange + k1463-1466 OOS, in flight.
+- Query: wcas-crosslab query_index rc 0 (positive control passes); WCAS latest note 20261230-1433 (Cartan A395/D396 confirmed; Collatz s_min segment noted — checked input, no Collatz action required this run).
+- Fleet receipts 4229 (lean 11); disk quota (math tree excl. WCAS corpus) 58,758 MB of 100 GB.
+- Verdicts: P1 CONDITIONAL (successor unit still in flight, no new discharge), P2 CONDITIONAL (268th UNEXERCISED pair, no shrinkage). P1/P2 OPEN.
+
+## Run 1265 — 2026-12-30 2:45 PM America/Whitehorse
+- coordination.sync OK (healthy); host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1263 TERMINAL rc 0 on prod3, range [85888000001, 86288000001], found {}, unattained [240, 254] — envelope targets {240,254} now unattained through 86,288,000,001 (obstruction-with-range). Successor p1wide1265 launched prod3 pid 2113216, sha 74e509c2734f23f6eb2cb13e60991a2697581ca8cc3bace3fcf36f77180b2d75, range 86,288,000,001–86,688,000,001, in flight.
+- P2: p2struct1264 TERMINAL rc 0 on vm1, inrange k1467-1470 {} / oos k1463-1466 {} — UNEXERCISED, 269th consecutive empty pair. Successor p2struct1265 launched vm1 pid 819676, sha a96b6d6350006a04daa79d92e259a36e0890ea54f1e2fc8e5cd9267b3ae29dde, k1471-1474 + OOS k1467-1470, in flight.
+- wg-faiss wcas-crosslab query ran rc 0 (query1265c, positive control passed after two truncated-envelope retries at reduced output size); WCAS crosslab latest note 20261230-1433 (Cartan A395/D396 — checked input, no Collatz action required).
+- Fleet receipts 4229 (lean 11). Disk: math tree total 88777 MB, corpus 30018 MB excluded → quota 58,759 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (attainment range extended, no discharge), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN.
+
+## Run 1266 — 2026-12-30 2:49 PM America/Whitehorse
+- Collect: sync healthy. P1 p1wide1265 (prod3, range 86,288,000,001–86,688,000,001, targets {240,254}) still in flight — PROC_ALIVE True, no DONE/result yet; left alone, no successor launched for P1 this run (watchdog rule).
+- P2 p2struct1265 (vm1) terminal rc 0: inrange_joint_k1471_1474 {} and oos_joint_k1467_1470 {} — empty both ranges, 270th consecutive UNEXERCISED pair (classified UNEXERCISED, not successful).
+- Launch: P2 successor p2struct1266 on vm1 pid 843189, sha bc03ddb59523e13e8d7988a9376693b8d7a43db4b44e24f7cc99331df1823d6b, k1475-1478 inrange + k1471-1474 OOS, in flight.
+- Query: wcas-crosslab query_index rc 0 (positive control passes); WCAS latest note 20261230-1433 (Cartan A395/D396 — checked input, no Collatz action required this run).
+- Fleet receipts 4231 (lean 11); disk quota (math tree excl. WCAS corpus) 58,759 MB of 100 GB.
+- Verdicts: P1 CONDITIONAL (unit still in flight, no new discharge), P2 CONDITIONAL (270th UNEXERCISED pair, no shrinkage). P1/P2 OPEN.

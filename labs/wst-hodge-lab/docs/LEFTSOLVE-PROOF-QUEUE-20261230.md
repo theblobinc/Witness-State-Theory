@@ -38,9 +38,17 @@ Q1. **Pairing / Jacobian-membership certificate (FU44)** — identities
     identities by independent exact QQ multiplication. → ATTEMPTED THIS RUN. → SETTLED (Dec 30, 2026, FU44 fix lane): BOTH identities VERIFIED independently — annihilator by CRT (37 primes) with a Dixon cross-check, pairing by Dixon lifting (step 625); certificates preserved on the recurrence share. Full record: docs/VERIFY-20261230-FU44.md. Q1 CLOSED.
 Q2. **Norm-16 supertrace replay (FU43 leftover)** — `mf_supertrace_check` probe
     never committed by the peer; norm 16 rested on peer receipts.
-    Subsumed by Q1 if the pairing identity verifies (it yields Q(P,P)=16
-    under the plane-calibrated normalization). Plane Koszul sign calibration
-    κ=+1 remains conditional on the scroll-side comparison.
+    → SETTLED (Dec 30, 2026, Hodge exact-computation bundle): the supertrace
+    polynomial was recomputed INDEPENDENTLY from the serialized A, B in
+    witnesses/scroll-mf-matrices.json (sha e9e3d992…) with our own exact-ℚ
+    implementation of str(∂D/∂x0…∂D/∂x5): 461 terms, homogeneous degree 6,
+    term-identical to the stored supertrace_P and to the P consumed by the
+    FU44 verification; AB = BA = F·I confirmed exactly. With the FU44-verified
+    pairing identity, τ(P²)/τ(detHess) = −64/729, hence Q(P,P) = 16 under the
+    plane-calibrated normalized pairing. Verdict: REPRODUCED via the FU44
+    pairing route, with every link now our own exact computation.
+    Full record: docs/VERIFY-20261230-Q2-SUPERTRACE.md. Plane Koszul sign
+    calibration κ=+1 remains conditional on the scroll-side comparison.
 Q3. **scroll_quartic_certificate.audit() P0** — still returns calibration
     literals instead of computing (peer lane; not discharged by FU44, whose
     own audit() computes). Cheapest test: read committed audit() source —
@@ -63,8 +71,24 @@ Q9. **Signed-cancellation degree law** (associate Item 1) — HYPOTHESIS.
     liaison peeling monotonicity = NEEDS_GEOMETRIC_STEP. Cheapest probe:
     exact-Q peeler replay on tree signed cycles (gorestein_lll_descent.py,
     Dec30I) vs Miranda–Morrison / OSCAR oracles — QUEUED (main-chat lane).
-    NOTE: review #4 cross-term correction (Δ(aP−bS) = 27a² + 64b² + 8ab)
-    downgrades all Regime A numbers to UNVERIFIED until Gram recomputation.
+    NOTE: review #4 cross-term correction (Δ(aP−bS) = 27a² + 64b² +
+    8ab) downgrades all Regime A numbers to UNVERIFIED until Gram
+    recomputation.
+    → REPLAYED (Dec 30, 2026, Hodge exact-computation bundle): our own
+    exact-ℤ reimplementation on the tree's signed data. The one-step law
+    as stated is REFUTED: on the minimal pair (Z⁺ = plane, deg 1;
+    Z⁻ = scroll S(2,2), deg 4) NO single CI residual step (k = 1..6)
+    lowers either degree (plane 1 → 3,7,11,15,19,23; scroll → 0 invalid,
+    4,8,12,16,20), and the Gorenstein peel of the plane off the scroll
+    lowers degree 4 → 3 but RAISES Δ 64 → 99, breaking (Δ, deg)
+    lexicographic descent. Degree descent holds exactly in the unwinding
+    regime d > 2k (Δ is link-invariant throughout). The spiral
+    non-overlap shadow at ν = ⟨P,S⟩ = 0 PASSES (union Δ = 83; peeling
+    either component strictly drops Δ). The geometric step remains
+    NEEDS_GEOMETRIC_STEP. Full record: docs/VERIFY-20261230-Q9-PEELER.md.
+    Regime A numbers: recomputed with the full Gram matrix in
+    docs/VERIFY-20261230-REGIMEA-GRAM.md (max 6336 at (8,8)) — the
+    review-#4 downgrade is lifted on OUR numbers.
 Q10. **OMA leaf queue (HODGE-LEAN-UNCONDITIONAL)** — Dec30K H2/H3 + reduction
     leaves, Dec30J Rank2HassettQuantization bridge, Dec30L WasmNTM bridge:
     all intake DRAFTs with blanket `import Mathlib` in several files;
