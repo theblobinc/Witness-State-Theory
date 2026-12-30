@@ -1,0 +1,97 @@
+{
+  "schema": "wst-hodge-oma-dec30-repair/v1",
+  "repair": "set_option maxHeartbeats 400000 in -> 800000 in (per-declaration, local_tubular_chart)",
+  "leaves": [
+    {
+      "leaf": "wp-hodge-conjecture.R2.H3.R3.H3.R1.H2.R1.H1.lean",
+      "original_sha256": "9767db3cbeb1eaf411d9bf0e96d44cbff3b37433ed689e5e32568fe148cc2746",
+      "repaired_sha256": "e478f550282c17351edad0af48d5fcb3ce9861aff8eeda71a01f943b0daddd7c",
+      "staged_sha256": "e53476f4b05bff3e4b4cc47e34f8ad46936abd075f17fe5eee32930fc2c10a71",
+      "heartbeat_replacements": 1,
+      "exit_code": 0,
+      "seconds": 119.5,
+      "pass": true,
+      "reports": [
+        "propext, Classical.choice, Quot.sound"
+      ],
+      "errors": []
+    },
+    {
+      "leaf": "wp-hodge-conjecture.R3.H2.R1.H1.R1.H2.lean",
+      "original_sha256": "d2868199366296867f76806e3c6d27621474345b1faf35eda17e6cb74f03dc03",
+      "repaired_sha256": "aeda26d149354c50f4087f3562904b9810e44cd2adc896acbfbb540c36eeecc7",
+      "staged_sha256": "83ab47ae94b50e90d8c83b9594654d77a3f18c3c1c2d2f268571a8d793edd605",
+      "heartbeat_replacements": 1,
+      "exit_code": 0,
+      "seconds": 124.4,
+      "pass": true,
+      "reports": [
+        "propext, Classical.choice, Quot.sound"
+      ],
+      "errors": []
+    },
+    {
+      "leaf": "wp-hodge-conjecture.R3.H2.R1.H2.R1.H2.R1.H1.lean",
+      "original_sha256": "4f435f5ab031204cf85d00192f0114037795890b5181fe5daaa6ee8cc86673c0",
+      "repaired_sha256": "488ebeb8fecd83a680c9bf9a0978c0b45d313351438b17992f89934ac1d11fd8",
+      "staged_sha256": "ceaea0abba038675f08ebfd4620417c0ae5d8490d0f0bbbab1712159adce4e6e",
+      "heartbeat_replacements": 1,
+      "exit_code": 0,
+      "seconds": 125.5,
+      "pass": true,
+      "reports": [
+        "propext, Classical.choice, Quot.sound"
+      ],
+      "errors": []
+    },
+    {
+      "leaf": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean",
+      "original_sha256": "17720135ae4c953349d2ea4022b75b78fbd4a2f74750dad8fded2e9a7f2d3525",
+      "repaired_sha256": "b1cd3e115bfafce114fe8b82ff0201ed3f6f86cde7d410eb0743429ca6997320",
+      "staged_sha256": "dae7a24e4a68bc4d0705eda3d46c2da6953f6cedbdf1b6b397d4203dc6f3928d",
+      "heartbeat_replacements": 1,
+      "exit_code": 1,
+      "seconds": 141.5,
+      "pass": false,
+      "reports": [
+        "propext, sorryAx, Classical.choice, Quot.sound"
+      ],
+      "errors": [
+        "/tmp/muse-c00869f8b65d/tmp.JP90jSbTpo/build30/leaves-repaired/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean:5208:50: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+        "/tmp/muse-c00869f8b65d/tmp.JP90jSbTpo/build30/leaves-repaired/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean:5206:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+        "/tmp/muse-c00869f8b65d/tmp.JP90jSbTpo/build30/leaves-repaired/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean:5210:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+        "/tmp/muse-c00869f8b65d/tmp.JP90jSbTpo/build30/leaves-repaired/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean:5212:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class",
+        "/tmp/muse-c00869f8b65d/tmp.JP90jSbTpo/build30/leaves-repaired/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean:5215:2: error: Type mismatch",
+        "/tmp/muse-c00869f8b65d/tmp.JP90jSbTpo/build30/leaves-repaired/wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean:5224:75: error: unsolved goals"
+      ]
+    },
+    {
+      "leaf": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H4.R1.H2.lean",
+      "original_sha256": "e76461f1668f1d64ec53efa6475a6df7f179988e8bcf8d054230ac9c2516f91a",
+      "repaired_sha256": "b791d7a6f6a7664252e8fd6f42a15d59f7b8e77fe46e29e70c7595b882883a08",
+      "staged_sha256": "63b4d8d8664a73fdb261efeb045c33a4a945bd5f52f70f9ba76c26c348021d61",
+      "heartbeat_replacements": 1,
+      "exit_code": 0,
+      "seconds": 131.6,
+      "pass": true,
+      "reports": [
+        "propext, Classical.choice, Quot.sound"
+      ],
+      "errors": []
+    },
+    {
+      "leaf": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H4.R1.H3.R1.H2.lean",
+      "original_sha256": "c619f2b7088cfa8e723b10704284df4592f211c235d33b21e6233f1718513666",
+      "repaired_sha256": "e57344819e575174bfcc53a7fb60f9541ed037ad297e1d042e66ecc4614194f1",
+      "staged_sha256": "6a9df67f18a5b237a7c9668dc168c74ef13a0f628bccf858a5b1e974e93085e4",
+      "heartbeat_replacements": 1,
+      "exit_code": 0,
+      "seconds": 130.6,
+      "pass": true,
+      "reports": [
+        "propext, Classical.choice, Quot.sound"
+      ],
+      "errors": []
+    }
+  ]
+}

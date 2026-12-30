@@ -112,7 +112,11 @@ def main():
         receipt["main_audits"].append({"module": stem, "target": target, "axiom_audit_pass": ok, "axiom_reports": reps, **r}); save()
         print("MAIN", stem, r["exit_code"], ok, flush=True)
         if not ok: return 1
-    for entry in m30["staged_drafts"]:
+    drafts = list(m30["staged_drafts"])
+    repair_manifest = LAB / "witnesses/oma-dec30-repair-manifest.json"
+    if repair_manifest.exists():
+        drafts += json.loads(repair_manifest.read_text())["staged_drafts"]
+    for entry in drafts:
         name = entry["draft"]; src = LAB / "lean/drafts" / name; data = src.read_bytes()
         assert sha(data) == entry["staged_sha256"], name
         r = run([src], a.timeout); ok, reps = audit_ok(r["output"], "OMA.solution"); ok = ok and r["exit_code"] == 0
