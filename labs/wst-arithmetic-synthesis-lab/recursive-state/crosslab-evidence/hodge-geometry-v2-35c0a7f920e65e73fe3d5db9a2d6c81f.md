@@ -1,0 +1,9 @@
+# WCAS cross-lab bounded evidence: hodge-geometry-v2
+
+Job 35c0a7f920e65e73fe3d5db9a2d6c81f; case 2; source-bound local measurement and fresh deterministic revalidation. Authority none, production eligible false. Not a sibling-lab promotion, physical claim, or theorem outside declared scope.
+
+Measurement SHA256 ef149dbd824e68ec332e60b081959f3ff0b578b8e1603eea5d8346a07d605155; revalidation SHA256 ef149dbd824e68ec332e60b081959f3ff0b578b8e1603eea5d8346a07d605155.
+
+{"apolarity_e":1,"campaign":"WCAS-HODGE-MONAD","case":2,"evidence":"verified complex fragment under coordinate change; not exactness/sheaf existence","fermat_degree":4,"input_sha256":"e1f3850cd660132061a740243f2f991587d77cc0f04b3c5e5b7b4b11bfe6f484","permutation_index":2,"presentation":{"phi_F_zero":true,"phi_columns":8,"psi_columns":3,"psi_phi_zero":true},"result_sha256":"f8b01f58bf8ee5ce95e47c916072695d6cdfda5607b617dfc5bd9f1e08202422","schema":"wcas_hodge_geometry_v2","scope":"source-bound finite exact replay; distinct parameters per case; no theorem promotion","seed":120567,"source_sha256":"3b47c36635d95129c9515ce316c8ad1d7acce267825e9e4468d87482e2b26377","witness":null}
+
+Source hashes: {"/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-arithmetic-synthesis-lab/crosslab_adapters.py":"777b0d25c379a13aeac214136eccc02d3c78cb8956bbd0fe509cca483ea8f11f","/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/docs/APOLARITY_EXTRACTOR.md":"828d4fa589c21b69fc26d65f5ff10993c73d200408a62ac4ac6a1470601c8aed","/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/src/apolarity_extractor.py":"cde76a11fb385a7d7cea82c02b732f28020ab208ad38222dee0642fd2b59824f","/datastore2/xavi-wg/math/Witness-State-Theory/labs/wst-hodge-lab/src/wcas_hodge_geometry.py":"953e5bd7575ae19b86d0ac254f588a64b39cbb3d74fedb9886cf306ad4283785"}
