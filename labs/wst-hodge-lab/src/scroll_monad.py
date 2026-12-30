@@ -231,7 +231,7 @@ def first_homotopy(res, F=None, pairs=None, return_matrix: bool = False) -> dict
     return out
 
 
-def second_homotopy(res, F=None, pairs=None) -> dict:
+def second_homotopy(res, F=None, pairs=None, return_matrix: bool = False) -> dict:
     """Solve simultaneously theta*h2 + S1*psi = F*I_8 and h2*theta =
     F*I_3 for cubic-entry h2 (3x8), completing the null-homotopy of
     multiplication by F on the scroll resolution."""
@@ -317,6 +317,7 @@ def second_homotopy(res, F=None, pairs=None) -> dict:
             break
         flat[pc] = Fraction(str(rd.get(ri, {}).get(nunk, 0)))
     verified = False
+    h2 = None
     if solvable:
         h2 = [[dict() for _ in range(npsi)] for _ in range(nth)]
         for k in range(nth):
@@ -340,9 +341,159 @@ def second_homotopy(res, F=None, pairs=None) -> dict:
                 for a in range(npsi):
                     tot = poly_add(tot, poly_mul(h2[k][a], theta[l][a]))
                 verified &= (tot == (F if k == l else {}))
-    return {"solvable": solvable, "verified_exactly": verified,
-            "unknowns": nunk, "equations": len(keys),
-            "identities": "theta*h2 + S1*psi = F*I_8 and h2*theta = F*I_3"}
+    out = {"solvable": solvable, "verified_exactly": verified,
+           "unknowns": nunk, "equations": len(keys),
+           "identities": "theta*h2 + S1*psi = F*I_8 and h2*theta = F*I_3"}
+    if return_matrix:
+        out["h2"] = h2
+        out["S1"] = S1
+    return out
+
+
+def _solve_augmented(eqs, nunk):
+    """Solve sparse exact linear system eqs: key -> {unknown: coeff,
+    'rhs': value}; returns (solvable, flat solution list)."""
+    from sympy import Rational
+    from sympy.polys.domains import QQ
+    from sympy.polys.matrices import DomainMatrix
+    keys = sorted(eqs, key=str)
+    aug_rows = {}
+    for rn, key in enumerate(keys):
+        r = dict(eqs[key])
+        rv = r.pop("rhs", Fraction(0))
+        row = {j: Rational(v.numerator, v.denominator)
+               for j, v in r.items() if v}
+        if rv:
+            row[nunk] = Rational(rv.numerator, rv.denominator)
+        if row:
+            aug_rows[rn] = row
+    dm = DomainMatrix(aug_rows, (len(keys), nunk + 1), QQ)
+    rref, pivots = dm.rref()
+    rd = dict(rref.rep.items())
+    flat = [Fraction(0)] * nunk
+    for ri, pc in enumerate(pivots):
+        if pc == nunk:
+            return False, []
+        flat[pc] = Fraction(str(rd.get(ri, {}).get(nunk, 0)))
+    return True, flat
+
+
+def folded_matrix_factorization(res, F=None, pairs=None) -> dict:
+    """Fold the resolution + complete null-homotopy into explicit
+    9x9 matrix-factorization maps (Shamash folding):
+
+        A = [[h0, psi], [u, h2]],  B = [[phi, 0], [S1, theta]]
+
+    on odd part C1+C3 (6+3) and even part C0+C2 (1+8), where the
+    second-order homotopy u (3 quartic entries) solves simultaneously
+    theta*u = -S1*h0 and u*phi + h2*S1 = 0.  The identities
+    A*B = B*A = F*I_9 are then verified entrywise over QQ.  Graded
+    twist bookkeeping for the associated MCM sheaf on X is recorded
+    as provenance; Chern extraction is the next step."""
+    if F is None:
+        F, pairs = scroll_quartic()
+    second = second_homotopy(res, F, pairs, return_matrix=True)
+    if not second["verified_exactly"]:
+        return {"solvable": False, "reason": "null-homotopy unavailable"}
+    S1, h2 = second["S1"], second["h2"]
+    Q = res["phi"]
+    psi, theta = res["psi_cols"], res["theta_cols"]
+    h0 = [h for _, h in pairs]
+    npsi, nth = len(psi), len(theta)
+    mons4 = monomials(6, 4)
+
+    def uidx(k, ci):
+        return k * len(mons4) + ci
+
+    eqs: dict = {}
+    # theta*u + S1*h0 = 0  (entries a in 0..7, degree 5)
+    mons5 = monomials(6, 5)
+    idx5 = {m: i for i, m in enumerate(mons5)}
+    for a in range(npsi):
+        rhs_poly = {}
+        for j in range(6):
+            for e, c in poly_mul(S1[a][j], h0[j]).items():
+                rhs_poly[e] = rhs_poly.get(e, Fraction(0)) - c
+        for e, c in rhs_poly.items():
+            if c:
+                eqs.setdefault(("U1", a, idx5[e]), {})["rhs"] = c
+        for k in range(nth):
+            for e1, c1 in theta[k][a].items():
+                for ci, m1 in enumerate(mons4):
+                    e = tuple(e1[t] + m1[t] for t in range(6))
+                    d = eqs.setdefault(("U1", a, idx5[e]), {})
+                    d[uidx(k, ci)] = d.get(uidx(k, ci), Fraction(0)) + c1
+    # u*phi + h2*S1 = 0  (entries k in 0..2, j in 0..5, degree 6)
+    mons6 = monomials(6, 6)
+    idx6 = {m: i for i, m in enumerate(mons6)}
+    for k in range(nth):
+        for j in range(6):
+            rhs_poly = {}
+            for a in range(npsi):
+                for e, c in poly_mul(h2[k][a], S1[a][j]).items():
+                    rhs_poly[e] = rhs_poly.get(e, Fraction(0)) - c
+            for e, c in rhs_poly.items():
+                if c:
+                    eqs.setdefault(("U2", k, j, idx6[e]), {})["rhs"] = c
+            for e1, c1 in Q[j].items():
+                for ci, m1 in enumerate(mons4):
+                    e = tuple(e1[t] + m1[t] for t in range(6))
+                    d = eqs.setdefault(("U2", k, j, idx6[e]), {})
+                    d[uidx(k, ci)] = d.get(uidx(k, ci), Fraction(0)) + c1
+    nunk = nth * len(mons4)
+    solvable, flat = _solve_augmented(eqs, nunk)
+    verified = False
+    if solvable:
+        u = []
+        for k in range(nth):
+            entry = {}
+            for ci, m1 in enumerate(mons4):
+                v = flat[uidx(k, ci)]
+                if v:
+                    entry[m1] = v
+            u.append(entry)
+
+        def matmul(A, B):
+            n, m, p = len(A), len(B), len(B[0])
+            out = [[dict() for _ in range(p)] for _ in range(n)]
+            for i in range(n):
+                for kk in range(m):
+                    if not A[i][kk]:
+                        continue
+                    for j in range(p):
+                        if B[kk][j]:
+                            out[i][j] = poly_add(out[i][j],
+                                                 poly_mul(A[i][kk], B[kk][j]))
+            return out
+
+        zero = {}
+        # A: rows C1(6)+C3(3), cols C0(1)+C2(8)
+        A = [[zero] * 9 for _ in range(9)]
+        for i in range(6):
+            A[i][0] = h0[i]
+            for a in range(npsi):
+                A[i][1 + a] = psi[a][i]
+        for k in range(nth):
+            A[6 + k][0] = u[k]
+            for a in range(npsi):
+                A[6 + k][1 + a] = h2[k][a]
+        # B: rows C0(1)+C2(8), cols C1(6)+C3(3)
+        B = [[zero] * 9 for _ in range(9)]
+        for j in range(6):
+            B[0][j] = Q[j]
+        for a in range(npsi):
+            for j in range(6):
+                B[1 + a][j] = S1[a][j]
+            for k in range(nth):
+                B[1 + a][6 + k] = theta[k][a]
+        FI9 = [[F if i == j else zero for j in range(9)] for i in range(9)]
+        verified = (matmul(A, B) == FI9 and matmul(B, A) == FI9)
+    return {"solvable": solvable, "mf_identities_verified_exactly": verified,
+            "unknowns": nunk, "equations": len(eqs),
+            "mf_size": 9,
+            "odd_part": "C1(6) + C3(3)", "even_part": "C0(1) + C2(8)",
+            "scope": ("explicit polynomial MF pair A*B=B*A=F*I_9 over QQ; "
+                      "graded twists and MCM sheaf Chern extraction next")}
 
 
 def audit() -> dict:

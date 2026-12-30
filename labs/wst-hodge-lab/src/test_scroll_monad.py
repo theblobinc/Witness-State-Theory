@@ -5,6 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from scroll_monad import (ambient_chern_through_h2, first_homotopy,
+                          folded_matrix_factorization,
                           generic_ranks, scroll_resolution, second_homotopy)
 
 
@@ -38,3 +39,12 @@ def test_second_mf_homotopy_exact():
     out = second_homotopy(res)
     assert out["solvable"] is True
     assert out["verified_exactly"] is True
+
+
+def test_folded_matrix_factorization_exact():
+    from scroll_monad import folded_matrix_factorization
+    res = scroll_resolution()
+    out = folded_matrix_factorization(res)
+    assert out["solvable"] is True
+    assert out["mf_identities_verified_exactly"] is True
+    assert out["mf_size"] == 9
