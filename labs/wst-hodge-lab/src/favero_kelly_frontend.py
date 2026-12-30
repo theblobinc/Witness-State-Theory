@@ -185,6 +185,78 @@ def matrix_factorization_supertrace(m: int, k: int, variables,
             "projection": proj}
 
 
+FK_SHIODA_MAP_EXPONENTS = [
+    (16, -8, 4, -2, 1, 0),
+    (1, 16, -8, 4, -2, 0),
+    (-2, 1, 16, -8, 4, 0),
+    (4, -2, 1, 16, -8, 0),
+    (-8, 4, -2, 1, 16, 0),
+    (0, 0, 0, 0, 0, 11),
+]
+FK_ALPHA = (19, 7, 13, 10, 28, 22)
+
+
+def fk_degree33_replay() -> dict:
+    """Finite replay of FK Section 4.3 (Shioda map pullback)."""
+    rows = FK_SHIODA_MAP_EXPONENTS
+    terms = []
+    for i in range(5):
+        terms.append(tuple(2 * rows[i][j] + rows[(i + 1) % 5][j]
+                           for j in range(6)))
+    terms.append(tuple(3 * x for x in rows[5]))
+    common = None
+    permutation = []
+    for guess in range(6):
+        cand = tuple(terms[0][j] - (33 if j == guess else 0)
+                     for j in range(6))
+        perm = []
+        ok = True
+        for tvec in terms:
+            diff = tuple(tvec[j] - cand[j] for j in range(6))
+            hits = [j for j in range(6) if diff[j] == 33]
+            if len(hits) == 1 and all(
+                    diff[j] == (33 if j == hits[0] else 0)
+                    for j in range(6)):
+                perm.append(hits[0])
+            else:
+                ok = False
+                break
+        if ok:
+            common, permutation = cand, perm
+            break
+    pullback = tuple(rows[0][j] + rows[4][j] + rows[5][j] + 10
+                     for j in range(6))
+    from math import gcd
+    w33 = (1, 4, 16, 22, 25, 31)
+    orbit_units = [
+        e for e in range(1, 33) if gcd(e, 33) == 1
+        and tuple(sorted((e * a) % 33 for a in w33))
+        == tuple(sorted(FK_ALPHA))]
+    proj = project_hodge_coefficients(
+        33, 2, {pullback: Fraction(33**4)})
+    return {
+        "shioda_map_exponent_rows": [list(r) for r in rows],
+        "loop_cubic_terms_common_laurent_factor":
+            list(common) if common else None,
+        "loop_cubic_term_permutation": permutation,
+        "FA_pullback_is_monomial_times_F33": common is not None
+        and sorted(permutation) == list(range(6)),
+        "pullback_monomial_exponents": list(pullback),
+        "pullback_character": list(character_of_exponents(pullback)),
+        "pullback_character_equals_alpha":
+            character_of_exponents(pullback) == FK_ALPHA,
+        "constant_1185921_equals_33_4": 1185921 == 33**4,
+        "alpha_in_w33_galois_orbit_units": orbit_units,
+        "frontend_projection_nonzero":
+            str(FK_ALPHA) in proj["nonzero_coefficients"],
+        "dependencies": [
+            "BGM26 scroll generation of H(X_A) cap H^{2,2} "
+            "(existence of S(0,4,5) with c_(0,4,5) != 0)",
+            "BvGK12 Sec 2.7 residue pullback formula",
+            "FK Prop 4.4 character projection"],
+    }
+
+
 def build_report() -> dict:
     # Positive control: monomial for w33 on the degree-33 fourfold.
     w33 = (1, 4, 16, 22, 25, 31)
@@ -199,6 +271,7 @@ def build_report() -> dict:
                 str(w33) in control["nonzero_coefficients"],
             "hodge_monomial_count_33_2":
                 control["hodge_monomial_count"]},
+        "fk_degree33_replay": fk_degree33_replay(),
         "geometric_algebraicity_claimed": False,
     }
 

@@ -48,13 +48,23 @@ Acceptance tests implemented exactly:
 
 FK prove the degree-33 Fermat fourfold by pulling rational normal
 scrolls back along a Shioda map to a loop cubic fourfold — not by
-complete intersections. Replaying that specific construction
-(scroll equations, Shioda map (4.3), Props. 4.3–4.4) is the next
-FK work package; this frontend currently certifies the
-*output side* (residue polynomial -> character coefficients ->
-innovation) and the CI/MF identity inputs. Generating a sheaf or
-matrix factorization for an arbitrary residual remains the open
-search problem (frontier items 18–21); nothing here asserts
-existence.
+complete intersections. Follow-up 17 replayed that construction's
+finite layer (`fk_degree33_replay`): the Shioda map exponent rows
+pull the loop cubic `F_A` back to *exactly* `F_33` (common
+Laurent factor 1, term permutation the identity), the residue
+pullback monomial is `x0^18 x1^6 x2^12 x3^9 x4^27 x5^21` with
+character `alpha=(19,7,13,10,28,22)`, the constant is
+`1185921 = 33^4`, and `alpha` lies in the `w33` Galois orbit
+(units 7,10,13,19,28 each send the `w33` multiset to the
+`alpha` multiset). Remaining dependencies: BGM26 scroll generation (existence
+of `S(0,4,5)` with nonzero coefficient), the BvGK12 §2.7 residue
+pullback formula, and FK Proposition 4.4. This frontend
+certifies the *output side* (residue polynomial -> character
+coefficients -> innovation) and the CI/MF identity inputs.
+Generating a sheaf or matrix factorization for an arbitrary
+residual remains the open search problem (frontier items 18–21);
+FK Remark 4.10 conjectures no Koszul factorization realizes the
+new degree-33 monomial, so MF search must go beyond Koszul type.
+Nothing here asserts existence.
 
 SPDX-License-Identifier: MIT OR Apache-2.0
