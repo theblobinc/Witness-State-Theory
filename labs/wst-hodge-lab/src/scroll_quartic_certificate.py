@@ -12,9 +12,23 @@ vanishing over QQ, hence the Jacobian ideal is m-primary over QQ and
 X is smooth.  Containment is the exact decomposition itself.
 
 Predicted primitive self-intersection for the scroll class at d=4 is
-16 (normal-bundle formula 4d^2-18d+28-16/d); extracting its Jacobian
-representative and calibrating the normalized pairing against 16 is
-the recorded next step, not part of this certificate.
+16 (normal-bundle formula 4d^2-18d+28-16/d).
+
+Class-line and pairing calibration (modular, follow-up 38): the
+apolar annihilator of the six scroll quadrics in R_F(6) has nullity
+exactly 1 over GF(p) for p in {10007, 10009, 10037, 10039}.  Since
+GF nullity bounds QQ nullity from above and the scroll class (via
+the cited Griffiths residue identification) supplies a nonzero QQ
+kernel element, the QQ kernel is exactly the scroll class line.
+With the intrinsic normalization phi(v) = tau(v*m0)/tau(hess_F),
+m0 = x0^2 x1^2 x2^2, the candidate scale lambda'^2 = 16 *
+phi(v)^2 / <v,v>_norm must be a rational square; its Legendre
+symbol is +1 at all four primes, consistent with the plane-calibrated
+normalized pairing and the prediction 16.  Rational reconstruction
+of lambda' itself exceeds the height reachable from four 10^4-scale
+primes (Farey bound 7.1e7); the exact QQ kernel vector and lambda
+remain the recorded next step.  This is modular consistency
+evidence, not an exact QQ pairing certificate.
 """
 import random
 from fractions import Fraction
@@ -90,6 +104,15 @@ def audit(degrees=tuple(range(14))) -> dict:
             "vanishing at top degree forces QQ m-primary Jacobian"),
         "qq_corroboration_recorded": {"degree_6": 141, "degree_7": 126},
         "predicted_scroll_primitive_self_intersection_d4": 16,
-        "scope": ("exact containment + modular smoothness certificate; "
-                  "scroll class extraction/calibration pending"),
+        "class_line_modular_calibration": {
+            "primes": [10007, 10009, 10037, 10039],
+            "annihilator_nullity_each_prime": 1,
+            "lambda2_primed_residues": {"10007": 2379, "10009": 7628,
+                                        "10037": 1006, "10039": 3784},
+            "legendre_lambda2_primed_all_plus_one": True,
+            "exact_lambda_status": "pending QQ kernel (height exceeds 4-prime Farey bound)",
+        },
+        "scope": ("exact containment + modular smoothness certificate + "
+                  "modular class-line/pairing calibration; exact QQ "
+                  "lambda pending"),
     }
