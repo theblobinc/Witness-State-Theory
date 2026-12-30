@@ -1,0 +1,105 @@
+{
+  "schema": "wst-hodge-oma-dec30d-manifest/v1",
+  "date": "2026-12-30",
+  "scope": "argon10_neural_manifold package intake from rationalhodge d1552813. Neural-model elementary analysis; no Hodge geometric content and no OMA leaf. Lean qualification BLOCKED: imports UniruledConteMurreAndMultiJetGloveBridge, CertifiedManifoldsKernel, TransfiniteGermBlackHoleSynthesis - none present upstream (tree 979 files checked) or in lab bundles. Python package not executed (upstream code; intake is archival).",
+  "provenance": {
+    "upstream_repository": "https://github.com/patrickkelava1994-bot/rationalhodge",
+    "base_head": "eb45d8ea638faac5550e08ccd9962f0b2d01cb46",
+    "new_head": "d1552813a87d79483f5de8a33294cbf6c2b89cf8"
+  },
+  "bundle": "oma-dec30d-argon10-bundle.zip",
+  "bundle_sha256": "5fa5471023c28b230789d34506ee1f5ac686c2a47746912ac61a2bd9d2c59629",
+  "bundle_bytes": 185602,
+  "qualification": {
+    "toolchain": "Lean 4.35.0 (proj435)",
+    "result": "qualified-with-lab-reconstructed-dependencies (follow-up 33)",
+    "repair_manifest": "oma-dec30d-repair-manifest.json"
+  },
+  "bundle_files": [
+    {
+      "path": "argon10_neural_manifold/LICENSE",
+      "bytes": 1071,
+      "sha256": "7a0eb8d53f7fab71a4b8263cf6361fae6adeef3fa57679883ae9953b5bc512ea"
+    },
+    {
+      "path": "argon10_neural_manifold/README.md",
+      "bytes": 10324,
+      "sha256": "cb56bace41cde93e35907067693884bf8fecc569b92fa192ed0076b864e9c486"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/__init__.py",
+      "bytes": 3317,
+      "sha256": "13f9caca9a5143943d432fed709fde80aaf8abe86dfa25427b020cc90745b226"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/combinatorics_attention.py",
+      "bytes": 8161,
+      "sha256": "7ab6b388a52fd9e00f9383cd96b8dbf5eec62d639a8d3c346d79a114b4c8ec05"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/hyperzoom.py",
+      "bytes": 31318,
+      "sha256": "c3f3ec0f5c0b0bdbd1a56b1c681656ca015d38fdd5b30f49cb3bd27610868567"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/moe_optimizer.py",
+      "bytes": 12097,
+      "sha256": "f0a1151ecb70fbb7659c03044a19f7e29cf9197a81740407e4840f5a8259a656"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/network.py",
+      "bytes": 18463,
+      "sha256": "d651ec758bc12ff8af069511b1458e8920ff5b32c49beb72d70a8d6dd893f102"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/siegert.py",
+      "bytes": 8298,
+      "sha256": "2786060002e0f83a3491e24068146365bd7de4273061e2a5376f150501f8a113"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/soma.py",
+      "bytes": 15738,
+      "sha256": "f9e03e526bf08ad16d67fffb6d5b3e659a648635590fd3d76799450b32367414"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/spiking_cascade.py",
+      "bytes": 7739,
+      "sha256": "71d994605771c05e99761c26546e8fac20ebbce06370324f310a7b62bb695510"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/tokenizer.py",
+      "bytes": 4209,
+      "sha256": "bf7187256008fb5e52a11727fca30756983c061666671e576d3469ec3004ef5e"
+    },
+    {
+      "path": "argon10_neural_manifold/argon10_manifold/topology_pde.py",
+      "bytes": 28268,
+      "sha256": "8fa834c7502d03487d44015fd9fa61e3e2760094f184fc57174c5c294e5df637"
+    },
+    {
+      "path": "argon10_neural_manifold/examples/quickstart_architecture_demo.py",
+      "bytes": 3058,
+      "sha256": "7e33bcf19901b28f5aaff34dc1737445fd9c17edd920769311f17b32c19a4176"
+    },
+    {
+      "path": "argon10_neural_manifold/lean/CertifiedArgon10SiegertAdjointMoEBridge.lean",
+      "bytes": 13023,
+      "sha256": "b05549d75b3d404d72397280bb986bc8162c44f07d4aa2d5b63762b6b4113957"
+    },
+    {
+      "path": "argon10_neural_manifold/lean/CertifiedProperSpikingSiegertBridge.lean",
+      "bytes": 8696,
+      "sha256": "78b9c37c92e844bc5020cef4905390317dff22bc1814b22c8e83521828202ea6"
+    },
+    {
+      "path": "argon10_neural_manifold/pyproject.toml",
+      "bytes": 654,
+      "sha256": "9205e4ee097d3572d85ada84c2245b86c1ef7aeaf6669a75b22d9cc9e2dd0688"
+    },
+    {
+      "path": "argon10_neural_manifold/tests/test_argon10_package.py",
+      "bytes": 8038,
+      "sha256": "18043bb5ffcc4118c96abbf92b623e42af53976bc55183389f7210c412f8ecf5"
+    }
+  ]
+}

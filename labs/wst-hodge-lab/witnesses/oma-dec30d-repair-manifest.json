@@ -1,0 +1,49 @@
+{
+  "schema": "wst-hodge-oma-dec30d-repair-manifest/v1",
+  "date": "2026-12-30",
+  "scope": "Argon10 Lean qualification unblocked. Three dependency modules reconstructed in-lab from use-site signatures (CertifiedManifolds aTerm/telescoping, TransfiniteGerm f_p/oplus_p/homomorphism, BubbleFilter enApolarEqs/enIntrinsicModuli/dichotomy - the last is an interface placeholder away from p in {5,6}, NOT upstream-identical). UniruledConteMurreAndMultiJetGloveBridge and WitnessStateBijectiveSecantAndGlnBridge are associate originals delivered via inbox (fa5b03b3 / b7826334); an earlier lab reconstruction of the glove lemma was superseded by the original. CertifiedManifoldsKernel also re-imports ZeroPointMacaulayApolarityMonadBridge (transitive visibility the argon file relies on).",
+  "bundle": "oma-dec30d-repair-bundle.zip",
+  "bundle_sha256": "0f2bfff72cab92aa41eef32aa9ae6636c226e24d4478e6e851d5680fb19d0709",
+  "bundle_bytes": 26253,
+  "qualification": {
+    "toolchain": "Lean 4.35.0 (proj435)",
+    "compiled": [
+      "CertifiedManifoldsKernel",
+      "TransfiniteGermBlackHoleSynthesis",
+      "WitnessStateBubbleFilterAndEmin4Bridge",
+      "WitnessStateBijectiveSecantAndGlnBridge (inbox original)",
+      "UniruledConteMurreAndMultiJetGloveBridge (inbox original)",
+      "CertifiedArgon10SiegertAdjointMoEBridge",
+      "CertifiedProperSpikingSiegertBridge"
+    ],
+    "axiom_audit": "16 theorems across argon (8), uniruled (4), bijective (3) + ambient_host: all [propext, Classical.choice, Quot.sound] or subset; no sorryAx",
+    "note": "Bijective inbox file version differs from associate message summaries (theorems witness_state_bijective_match_then_extrapolate_contract, gln_parabolic_constant_term_levi_determinant_factorization, ambient_host_lift..., eagon_northcott_saturation...). Content remains elementary interfaces/counts; no OMA leaf discharged."
+  },
+  "bundle_files": [
+    {
+      "path": "lab-reconstructed/CertifiedManifoldsKernel.lean",
+      "bytes": 1583,
+      "sha256": "7764c187012db40c5350e270723b6eab880ef9d6bf07f12b5823bdb9919171fe"
+    },
+    {
+      "path": "lab-reconstructed/TransfiniteGermBlackHoleSynthesis.lean",
+      "bytes": 1481,
+      "sha256": "c45c38a0532252cc3f74ca3f700a3b1e611bf750c30b2d9f1943aca48ef6ae9d"
+    },
+    {
+      "path": "lab-reconstructed/WitnessStateBubbleFilterAndEmin4Bridge.lean",
+      "bytes": 1624,
+      "sha256": "c3aa47cbcd8fdd1ad58fa2f30f5efc9438331591bb210e80c261494a33de3482"
+    },
+    {
+      "path": "inbox-originals/WitnessStateBijectiveSecantAndGlnBridge.lean",
+      "bytes": 10726,
+      "sha256": "b7826334ceca44b9577a284ab3513e0078ad2880dd318308f9eb3bceb0621f64"
+    },
+    {
+      "path": "inbox-originals/UniruledConteMurreAndMultiJetGloveBridge.lean",
+      "bytes": 9867,
+      "sha256": "fa5b03b31630c4b3d2f50ff0d9cd7e6c5ef00aa095a683e7e7862bb35bde1cfb"
+    }
+  ]
+}
