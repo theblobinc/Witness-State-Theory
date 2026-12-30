@@ -35,7 +35,7 @@ Q1. **Pairing / Jacobian-membership certificate (FU44)** — identities
     Status before this run: PEER CLAIM (FU44 committed, audit() computes);
     effect-verification OWED. Cheapest deciding test: run
     src/scroll_membership_certificates.py off prod4 and re-verify both
-    identities by independent exact QQ multiplication. → ATTEMPTED THIS RUN.
+    identities by independent exact QQ multiplication. → ATTEMPTED THIS RUN. → SETTLED (Dec 30, 2026, FU44 fix lane): BOTH identities VERIFIED independently — annihilator by CRT (37 primes) with a Dixon cross-check, pairing by Dixon lifting (step 625); certificates preserved on the recurrence share. Full record: docs/VERIFY-20261230-FU44.md. Q1 CLOSED.
 Q2. **Norm-16 supertrace replay (FU43 leftover)** — `mf_supertrace_check` probe
     never committed by the peer; norm 16 rested on peer receipts.
     Subsumed by Q1 if the pairing identity verifies (it yields Q(P,P)=16

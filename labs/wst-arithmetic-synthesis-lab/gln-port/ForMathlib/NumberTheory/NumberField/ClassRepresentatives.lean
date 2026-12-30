@@ -1,4 +1,5 @@
 import ForMathlib.NumberTheory.NumberField.Ideals
+set_option synthInstance.maxHeartbeats 80000
 
 noncomputable section
 namespace AlgebraicNumberTheory

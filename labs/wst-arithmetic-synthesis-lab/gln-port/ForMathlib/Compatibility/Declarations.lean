@@ -979,7 +979,7 @@ theorem CompatibilityTheory.MvPolynomial.constantCoeff_eq.{u, u_1} {R : Type u} 
   intros; ext; apply _root_.MvPolynomial.constantCoeff_eq <;> assumption
 
 theorem CompatibilityTheory.padicValNat.maxPowDiv_eq_multiplicity {p n : ℕ} (hp : p ≠ (1 : ℕ)) (hn : n ≠ (0 : ℕ)) : padicValNat p n = multiplicity p n := by
-  apply _root_.padicValNat.maxPowDiv_eq_multiplicity <;> assumption
+  apply Nat.padicValNat_def <;> assumption
 
 theorem CompatibilityTheory.padicValNat_def' {p n : ℕ} (hp : p ≠ (1 : ℕ)) (hn : n ≠ (0 : ℕ)) : padicValNat p n = multiplicity p n := by
   apply _root_.padicValNat_def' <;> assumption
@@ -1456,7 +1456,7 @@ theorem CompatibilityTheory.MvPolynomial.coeff_homogeneousComponent.{u_1, u_3} {
   apply _root_.MvPolynomial.coeff_homogeneousComponent <;> assumption
 
 theorem CompatibilityTheory.MvPolynomial.coeff_mapRange.{u, v, u_1} {R : Type u} {S₁ : Type v} {σ : Type u_1} [CommSemiring R] [CommSemiring S₁] (g : S₁ →+ R) (φ : MvPolynomial σ S₁) (m : σ →₀ ℕ) : MvPolynomial.coeff m (AddMonoidAlgebra.map g φ) = (g : S₁ → R) (MvPolynomial.coeff m φ) := by
-  apply _root_.MvPolynomial.coeff_mapRange <;> assumption
+  apply _root_.MvPolynomial.coeff_addMonoidAlgebraMap <;> assumption
 
 @[simp 1100] theorem CompatibilityTheory.MvPolynomial.coeff_monomial_mul.{u, u_1} {R : Type u} {σ : Type u_1} [CommSemiring R] (m s : σ →₀ ℕ) (r : R) (p : MvPolynomial σ R) : MvPolynomial.coeff (s + m) ((MvPolynomial.monomial s : R → MvPolynomial σ R) r * p) = r * MvPolynomial.coeff m p := by
   apply _root_.MvPolynomial.coeff_monomial_mul <;> assumption

@@ -1,0 +1,609 @@
+# Challenge.lean sorry triage — gln-main (2026-12-30)
+
+Directive: Hugh, Dec 30, 2026, 10:46 AM — "When ready, try resolve the sorry's." Toolchain probe verdict (b) (the tree ports to our Mathlib with mechanical fixes) made triage the ready first step. **This pass is classification and candidate mapping only — no proof attempts, no compilation.**
+
+Source: `corpus/ext-tools/gln-main/Challenge.lean` — 1,927,468 B, sha256 `7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d`, 37,780 lines, 5,224 declarations. gln-main is read-only; nothing here is a result — every Challenge.lean claim remains a LEAD.
+
+## Headline numbers
+
+- **516 sorry lines map to 516 distinct declarations — exactly one sorry per declaration.** (Verified two independent ways: the census metric and a fresh parse. 427 of the 516 sorries sit on the declaration's first line; 422 are the entire body, `... := sorry`.)
+- Kinds of the sorry-bearing declarations: 419 theorem, 87 instance, 10 lemma. No def/structure/class/abbrev carries a sorry.
+- Classes: **A (tree-supplied) 378 · B (literature) 83 · D (glue/definitional) 54 · C (open) 1.**
+- Suspect-representation flags: 29 (see below) — 28 inside class A and 1 on the class C item.
+
+## Method
+
+1. Parsed Challenge.lean for declarations and standalone `sorry` tokens (word-boundary, `sorryAx` excluded — the census metric); each sorry assigned to its enclosing declaration, with the full statement header captured.
+2. Candidate mapping against the landed census (`recursive-state/gln-census/*.jsonl`, 1,002,717 distinct declaration names indexed): for every sorry-bearing declaration, same-name declarations in sorry-free modules were collected with their census statements.
+3. Grounding test for class A: same name **and** statement agreement — identical statement opening (prefix match between the Challenge header and the census statement), or first-line token Jaccard ≥ 0.75, or ≥ 0.40 for a distinctive (non-generic) name. Same-name/different-statement collisions (49 records, e.g. `exists_theta`, the generic `add`/`mul`/`tr` names) were rejected as suppliers and are named as collisions in the JSONL grounding text.
+4. Every record in the ambiguous bands (Jaccard 0.28–0.75, all 66 no-match instances, the whole tail cluster) was adjudicated individually against its statement text; 7 anonymous instances whose names follow a `(priority := ...)` annotation were recovered by direct source reads (shExt, topRing, unifGroup, instTopologicalLattice_gaussianModel, instOrderClosedTopology_gaussianModel, unitaryIsGroup, topologicalRingMatrix).
+
+## Class A — TREE-SUPPLIED (378) — the first attack batch
+
+Each of these has a same-named, statement-matching declaration in a sorry-free module of gln-main. Resolution route: port the supplier's proof (the toolchain probe's mechanical-fix path), then qualify on our side (clean build, axiom audit, sorryAx 0) before any of them counts as resolved. Supplier families: GaussianModel 179, Functoriality 81, PadicHodgeTheory 50, Results 29, Reciprocity 9, Motives 9, AnabelianGeometry 8, ArtinConjecture 6, AutomorphicForms 5, AbelianVarieties 1, ForMathlib 1.
+
+Full per-item grounding (supplier path, supplier kind, statement-agreement score) is in the companion JSONL. The complete list (line · name → supplier):
+
+- L562 `ext_ev` → `Functoriality/SmallRank/AutomorphicForms/Definitions/CuspidalRepresentations.lean`
+- L594 `ev_update_self` → `Functoriality/SmallRank/AutomorphicForms/Definitions/CuspidalRepresentations.lean`
+- L596 `ev_update_ne` → `Functoriality/SmallRank/AutomorphicForms/Definitions/CuspidalRepresentations.lean`
+- L1083 `Gal_anti` → `ArtinConjecture/SolubleLayers/ClassicalTheorems/Foundations/ClassFieldTheory/Part01.lean`
+- L1172 `isIrr_triv` → `Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/Defs.lean`
+- L1202 `instNonempty` → `Functoriality/SmallRank/GaloisRepresentations/WeilDeligne/Defs.lean`
+- L1513 `exists_over` → `AbelianVarieties/IsogenyEstimate/Assembly/PlaceBoundDescent.lean`
+- L1676 `mem_int_iff` → `Functoriality/SmallRank/Adeles/AdelicGroups/LocalField.lean`
+- L1705 `borelSpace_subgroup` → `Functoriality/SmallRank/Adeles/AdelicGroups/Topology.lean`
+- L1737 `infPl` → `Functoriality/SmallRank/Adeles/AdelicGroups/ProductMeasures.lean`
+- L1821 `factorPow_comp_completionLevel` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/TiltAndAinf.lean`
+- L1827 `compMap_of` → `Functoriality/SmallRank/GaloisRepresentations/FontaineMazurCompatibleSystems/Statement.lean`
+- L1846 `isometry_gal` → `Functoriality/SmallRank/GaloisRepresentations/FontaineMazurCompatibleSystems/Statement.lean`
+- L1851 `σC_coe` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/TiltAndAinf.lean`
+- L1853 `norm_σC` → `Functoriality/SmallRank/GaloisRepresentations/FontaineMazurCompatibleSystems/Statement.lean`
+- L1855 `mem_padicComplexInt_iff_norm_le_one₃` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/TiltAndAinf.lean`
+- L1862 `p_ne_zero` → `Reciprocity/RegularWeight/GaloisRepresentations/CrystallinePotentialAutomorphy/DecompositionRootsOfUnity.lean`
+- L1883 `wittVector_map_padicInt` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/TiltAndAinf.lean`
+- L1897 `θ_σA` → `Functoriality/SmallRank/GaloisRepresentations/FontaineMazurCompatibleSystems/Statement.lean`
+- L1979 `ainfExtension_algebraMap` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean`
+- L1986 `Good.mem` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean`
+- L1991 `ainfExtension_algebraMap_of_good` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean`
+- L2006 `σF_injective` → `Functoriality/SmallRank/GaloisRepresentations/FontaineMazurCompatibleSystems/Statement.lean`
+- L2008 `good_σ` → `Functoriality/SmallRank/GaloisRepresentations/FontaineMazurCompatibleSystems/Statement.lean`
+- L2010 `φA_sub` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean`
+- L2012 `good_φ` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean`
+- L2041 `ker_σ` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean`
+- L2045 `gen_σ` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/CrystallineDeRhamRings.lean`
+- L2052 `instIsLocalizationBdRpDeRhamSubmonoidBdR` → `Functoriality/SmallRank/GaloisRepresentations/FontaineMazurCompatibleSystems/Statement.lean`
+- L2574 `finite_placeLiesOver` → `Functoriality/SmallRank/AutomorphicForms/CMFields/Statement.lean`
+- L2766 `charP_residueField_padicInt` → `Reciprocity/FontaineMazur/DeRham/Statement.lean`
+- L2833 `isDomain_tilt` → `PadicHodgeTheory/PeriodRings/FontaineTheta.lean`
+- L2860 `discreteAbsoluteValue_le_pow_iff` → `PadicHodgeTheory/PeriodRings/AbsoluteValue.lean`
+- L2871 `ultraK` → `PadicHodgeTheory/PeriodRings/AbsoluteValue.lean`
+- L2873 `completeK` → `PadicHodgeTheory/PeriodRings/AbsoluteValue.lean`
+- L2900 `exists_galoisAction_completion` → `PadicHodgeTheory/PeriodRings/AbsoluteValue.lean`
+- L2908 `isC` → `PadicHodgeTheory/PeriodRings/AbsoluteValue.lean`
+- L2932 `qp_coe_eq_zp` → `PadicHodgeTheory/PeriodRings/DeRhamPeriodRing.lean`
+- L2934 `coeff_tiltMap` → `PadicHodgeTheory/PeriodRings/DeRhamPeriodRing.lean`
+- L2956 `exists_deRhamPlusAction` → `PadicHodgeTheory/PeriodRings/DeRhamPeriodRing.lean`
+- L3015 `exists_tiltValuation` → `PadicHodgeTheory/PeriodRings/TiltValuation.lean`
+- L3055 `gaussSup_add_mul` → `PadicHodgeTheory/PeriodRings/WittVectorGaussValuation.lean`
+- L3058 `gaussSup_add_le` → `PadicHodgeTheory/PeriodRings/WittVectorGaussValuation.lean`
+- L3061 `gaussSup_mul_le` → `PadicHodgeTheory/PeriodRings/WittVectorGaussValuation.lean`
+- L3064 `le_gaussSup_mul` → `PadicHodgeTheory/PeriodRings/WittVectorGaussValuation.lean`
+- L3079 `gaussValuation_p` → `PadicHodgeTheory/PeriodRings/WittVectorGaussValuation.lean`
+- L3081 `gaussValuation_ne_zero` → `PadicHodgeTheory/PeriodRings/WittVectorGaussValuation.lean`
+- L3158 `isUnit_p_gaussCompletion` → `PadicHodgeTheory/PeriodRings/GaussNormCompletion.lean`
+- L3165 `exists_fr` → `PadicHodgeTheory/PeriodRings/GaussNormCompletion.lean`
+- L3170 `fr_ιB` → `PadicHodgeTheory/PeriodRings/GaussNormCompletion.lean`
+- L3193 `rad_mem` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3206 `exists_toDeRham` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3213 `toDeRham_apply_Ainf` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3215 `toDeRham_injective₂` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3217 `toDeRham_frobenius_mem_Bcris` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3220 `exists_padicToTiltCompletion` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3229 `exists_tiltCompletion_action` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3234 `smul_ιb` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3237 `fr_smul` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3239 `toDeRham_smul₂` → `PadicHodgeTheory/PeriodRings/MapToDeRhamRing.lean`
+- L3267 `eigenvector_teichmullerLog` → `PadicHodgeTheory/PeriodRings/TiltPeriodRing.lean`
+- L3269 `norm_sharp_sub_one` → `PadicHodgeTheory/PeriodRings/TiltPeriodRing.lean`
+- L3273 `exists_cyclotomicPeriod_associated` → `PadicHodgeTheory/PeriodRings/TiltPeriodRing.lean`
+- L3303 `continuous_galois_smul_tiltCompletion` → `PadicHodgeTheory/PeriodRings/ResidueWittField.lean`
+- L3326 `exists_smul_eq_mul_tilt` → `PadicHodgeTheory/PeriodRings/KummerTower.lean`
+- L3413 `Plus.a_q` → `PadicHodgeTheory/PeriodRings/MonodromyTheorem.lean`
+- L3435 `cyclotomicPeriod_spec` → `PadicHodgeTheory/PeriodRings/ApproximateEigenbases.lean`
+- L3457 `eig_iff` → `PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean`
+- L3459 `eig_one` → `PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean`
+- L3461 `tB_pow_dvd_of_eigenvector` → `PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean`
+- L3464 `eq_zero_of_lt` → `PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean`
+- L3467 `isInducing_cyclotomicPeriod_mul` → `PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean`
+- L3472 `exists_pow_mul_eq_of_frobenius_fixed` → `PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean`
+- L3474 `eventually_eq_pow_mul_of_frobenius_fixed` → `PadicHodgeTheory/PeriodRings/LogarithmEigenvectors.lean`
+- L3500 `log_kummerCocycle_mul` → `PadicHodgeTheory/PeriodRings/KummerCocycle.lean`
+- L3504 `continuousOn_log_kummerCocycle` → `PadicHodgeTheory/PeriodRings/KummerCocycle.lean`
+- L3532 `exists_pFlat₂` → `PadicHodgeTheory/PeriodRings/PeriodRingProperties.lean`
+- L3539 `pflat_ne_zero` → `PadicHodgeTheory/PeriodRings/PeriodRingProperties.lean`
+- L3541 `smul_sharp_pFlat₂` → `PadicHodgeTheory/PeriodRings/PeriodRingProperties.lean`
+- L3544 `sharp_kummerCocycle_pflat` → `PadicHodgeTheory/PeriodRings/PeriodRingProperties.lean`
+- L3546 `toDeRham_log_kummerCocycle_pflat` → `PadicHodgeTheory/PeriodRings/PeriodRingProperties.lean`
+- L3615 `instPerfectFieldResidueFieldPadicInt` → `Reciprocity/FontaineMazur/Local/Periods/PeriodRing.lean`
+- L3628 `fr_algebraMap` → `Reciprocity/FontaineMazur/Local/Periods/PeriodRing.lean`
+- L3631 `exists_twoPiI` → `Reciprocity/FontaineMazur/Local/Periods/PeriodRing.lean`
+- L3656 `IntermediateField.isScalarTower_of_isScalarTower` → `ForMathlib/Field/Adjoin.lean`
+- L3680 `chi_ne_zero` → `Reciprocity/FontaineMazur/Local/Periods/HodgeTateRange/Action.lean`
+- L3742 `isUnit_incl` → `Reciprocity/FontaineMazur/Local/Parameters/AtEll/PeriodRing.lean`
+- L3755 `polynomialGaloisAction_twoPiI` → `Reciprocity/FontaineMazur/Local/Parameters/AtEll/PeriodRing.lean`
+- L3757 `polynomialFrobenius_twoPiI` → `Reciprocity/FontaineMazur/Local/Parameters/AtEll/PeriodRing.lean`
+- L4425 `ev_int` → `Functoriality/SmallRank/AutomorphicForms/LocalComponents/AdelicTopology.lean`
+- L4544 `mem_trivialAtSubgroup_iff₂` → `Functoriality/SmallRank/AutomorphicForms/FlathNumberField/Main.lean`
+- L4603 `q_ne` → `ArtinConjecture/SolubleLayers/ClassicalTheorems/Foundations/ClassFieldTheory/Part11.lean`
+- L4630 `weil` → `ArtinConjecture/SolubleLayers/ClassicalTheorems/Foundations/ClassFieldTheory/Part03.lean`
+- L4688 `ord_units_mul₂` → `Functoriality/SmallRank/LFunctions/EpsilonFactors/LocalValuations.lean`
+- L4819 `iso_reidx_of_iso` → `Functoriality/SmallRank/PadicGroups/ZelevinskyClassification/DualQuotients.lean`
+- L4821 `reidx_perm_iso` → `Functoriality/SmallRank/PadicGroups/ZelevinskyClassification/DualQuotients.lean`
+- L4823 `rx2` → `Functoriality/SmallRank/PadicGroups/ZelevinskyClassification/DualQuotients.lean`
+- L4826 `reidx_reidx_iso` → `Functoriality/SmallRank/PadicGroups/ZelevinskyClassification/DualQuotients.lean`
+- L4990 `iwasawa_decomposition₂` → `Functoriality/SmallRank/AutomorphicForms/LocalComponents/RealStandardModules.lean`
+- L5033 `embeddingComponent_mul` → `Functoriality/SmallRank/ClassFieldTheory/HeckeCharacters/Parameters.lean`
+- L5035 `idele_ext_embeddingComponent` → `Functoriality/SmallRank/ClassFieldTheory/HeckeCharacters/Parameters.lean`
+- L5221 `morphism_map_ainf` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/BreuilKisinCrystallineLattices.lean`
+- L5227 `P_alg` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/BreuilKisinCrystallineLattices.lean`
+- L5229 `P_mem` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/BreuilKisinCrystallineLattices.lean`
+- L5246 `J0_map` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/BreuilKisinCrystallineLattices.lean`
+- L5337 `iP_mem_M0_of_mem_Acris0` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/BreuilKisinCrystallineLattices.lean`
+- L5343 `kerP_le` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/BreuilKisinCrystallineLattices.lean`
+- L5517 `D_unit` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/AinfCompleteness.lean`
+- L5550 `ex_iota` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/MaxToDeRham.lean`
+- L5571 `cM_alg` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/MaxToDeRham.lean`
+- L5573 `t_set` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/MaxToDeRham.lean`
+- L5575 `max` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/MaxToDeRham.lean`
+- L5577 `drs` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/MaxToDeRham.lean`
+- L5602 `thetaBdR_padicInt` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/SwissCheeseGaussNorms.lean`
+- L5610 `ex_alg` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/SwissCheeseGaussNorms.lean`
+- L5615 `algClosureToBdRPlus_padicInt` → `Functoriality/SmallRank/PadicHodgeTheory/PotentialDiagonalisability/SwissCheeseGaussNorms.lean`
+- L5640 `coef_padicInt₂` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/DeRhamCoefficients.lean`
+- L5642 `jD_padicInt_bijective` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/DeRhamCoefficients.lean`
+- L5689 `tT_unit` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/FrobeniusMaxToCrystalline.lean`
+- L5732 `ιp_i` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/FrobeniusMaxToCrystalline.lean`
+- L5737 `associated_tBdRPlus_xi` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/FrobeniusMaxToCrystalline.lean`
+- L5765 `ex_ell` → `Functoriality/SmallRank/PadicHodgeTheory/PeriodRings/FrobeniusMaxToCrystalline.lean`
+- L5794 `isUnit_dD_xB` → `Functoriality/SmallRank/PadicHodgeTheory/AdmissibleRepresentations/WittIdempotents.lean`
+- L5799 `tBdRPlus_associated_xi` → `Functoriality/SmallRank/PadicHodgeTheory/AdmissibleRepresentations/WittIdempotents.lean`
+- L5907 `exists_completion_hom_of_mem_plOv` → `Functoriality/SmallRank/ClassFieldTheory/HeckeCharacters/IdeleNorm.lean`
+- L6121 `mem_under` → `Functoriality/SmallRank/AutomorphicForms/QuadraticInduction/HeckeCharacterRestriction.lean`
+- L6125 `norm_iL_le_one` → `Functoriality/SmallRank/AutomorphicForms/QuadraticInduction/HeckeCharacterRestriction.lean`
+- L6138 `exists_ideleInclusion` → `Functoriality/SmallRank/AutomorphicForms/QuadraticInduction/HeckeCharacterRestriction.lean`
+- L6148 `continuous_iI` → `Functoriality/SmallRank/AutomorphicForms/QuadraticInduction/HeckeCharacterRestriction.lean`
+- L6150 `iI_ratI_eq_ratI_map` → `Functoriality/SmallRank/AutomorphicForms/QuadraticInduction/HeckeCharacterRestriction.lean`
+- L6181 `instCharCusp` → `Functoriality/SmallRank/AutomorphicForms/LocalBaseChange/SupportCounting.lean`
+- L6693 `shAb_aux` → `Functoriality/SmallRank/EtaleCohomology/Foundations/EtaleSheaves.lean`
+- L6717 `e_ext` → `Functoriality/SmallRank/EtaleCohomology/Foundations/EtaleSheaves.lean`
+- L6719 `e_w` → `Functoriality/SmallRank/EtaleCohomology/Foundations/EtaleSheaves.lean`
+- L6732 `etaleBaseChange_isPullback` → `Functoriality/SmallRank/EtaleCohomology/Foundations/EtaleSheaves.lean`
+- L6735 `etaleBaseChange_map_fst` → `Functoriality/SmallRank/EtaleCohomology/Foundations/EtaleSheaves.lean`
+- L6861 `dNat_comp` → `Functoriality/SmallRank/EtaleCohomology/Foundations/EtaleSheaves.lean`
+- L6864 `dNat_id` → `Functoriality/SmallRank/EtaleCohomology/Foundations/EtaleSheaves.lean`
+- L7092 `ofD_eq_mk` → `Functoriality/SmallRank/EtaleCohomology/Foundations/ExtAsArrows.lean`
+- L7095 `ofD_bijective₂` → `Functoriality/SmallRank/EtaleCohomology/Foundations/ExtAsArrows.lean`
+- L7350 `cst_isIso` → `Functoriality/SmallRank/EtaleCohomology/WeilCohomology/SkyscraperProducts.lean`
+- L7412 `chg_bij` → `Functoriality/SmallRank/EtaleCohomology/WeilCohomology/SkyscraperProducts.lean`
+- L7549 `cmp_toZModPow_smul` → `Functoriality/SmallRank/EtaleCohomology/WeilCohomology/Product.lean`
+- L7552 `cmp_symm_smul_toZModPow` → `Functoriality/SmallRank/EtaleCohomology/WeilCohomology/Product.lean`
+- L8723 `W_le` → `Functoriality/Statements/ArchimedeanParameters/Statement.lean`
+- L10166 `app_natural` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10176 `comp_app` → `GaussianModel/FiniteCovers/Algebraicity/Noise/FiniteCarriers.lean`
+- L10180 `pull_app` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10188 `pair_app` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10200 `one_app` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10202 `zero_app` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10204 `add_app` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10206 `neg_app` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10208 `sub_app` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10254 `_root_.GaussianFoundations.sup_eq_map` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10302 `map_le_iff` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10304 `map_bot` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10308 `comap_one` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10312 `sup_eq_map` → `GaussianModel/Foundations/LinearAlgebra/Basic.lean`
+- L10341 `rk_mono` → `GaussianModel/Foundations/LinearAlgebra/Lattice.lean`
+- L10343 `rk_nonneg` → `GaussianModel/Foundations/Laurent/Series/ValuationRank.lean`
+- L10345 `rk_eq_zero` → `GaussianModel/QuaternionForms/Length/Packing/Rank.lean`
+- L10349 `exc_nonneg` → `GaussianModel/Foundations/LinearAlgebra/Lattice.lean`
+- L10351 `excess_self₃` → `GaussianModel/Foundations/LinearAlgebra/Lattice.lean`
+- L10353 `excess_eq_zero₂` → `GaussianModel/Foundations/LinearAlgebra/Lattice.lean`
+- L10355 `excess_triangle₄` → `GaussianModel/Foundations/LinearAlgebra/Lattice.lean`
+- L10367 `continuous_excess₃` → `GaussianModel/Foundations/LinearAlgebra/Lattice.lean`
+- L10397 `rank_bot` → `GaussianModel/Foundations/LinearAlgebra/Rank.lean`
+- L10402 `rank_prod` → `GaussianModel/Foundations/LinearAlgebra/Rank.lean`
+- L10418 `Lin.Sub.continuous_map` → `GaussianModel/Foundations/LinearAlgebra/Rank.lean`
+- L10420 `Lin.Sub.continuous_comap` → `GaussianModel/Foundations/LinearAlgebra/Rank.lean`
+- L10495 `map_right` → `GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean`
+- L10497 `map_left` → `GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean`
+- L10539 `excess_hom_eq` → `GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean`
+- L10541 `isometry` → `GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean`
+- L10717 `continuous_pos` → `GaussianModel/Foundations/Flow/Defs.lean`
+- L10721 `exp_real` → `GaussianModel/Foundations/Flow/Defs.lean`
+- L10728 `pos_phase` → `GaussianModel/Foundations/Flow/Defs.lean`
+- L10751 `isCompact_setOf_pos_mem_Icc` → `GaussianModel/Foundations/Flow/HaarVolume.lean`
+- L10759 `instBorelSpaceCarrier` → `AnabelianGeometry/TeichmullerForms/Transfer/Analytic/Volume.lean`
+- L10763 `measurePreserving_pos` → `GaussianModel/Foundations/Flow/HaarVolume.lean`
+- L10831 `nsmul_app` → `GaussianModel/Foundations/Classes/IntegerMatrices.lean`
+- L10833 `zsmul_app` → `GaussianModel/Foundations/Classes/IntegerMatrices.lean`
+- L11148 `val_perm` → `GaussianModel/Foundations/Places/Defs.lean`
+- L11176 `ht_map_le` → `GaussianModel/Foundations/Slopes/Height.lean`
+- L11178 `ht_sup_add_inf` → `GaussianModel/Foundations/Slopes/Height.lean`
+- L11180 `ht_inf_le` → `GaussianModel/Foundations/Slopes/Height.lean`
+- L11182 `ht_comap_le` → `GaussianModel/Foundations/Slopes/Height.lean`
+- L11191 `closed_neutral` → `GaussianModel/Foundations/Slopes/Height.lean`
+- L11201 `neutral_perm` → `GaussianModel/Foundations/Slopes/Height.lean`
+- L11222 `sheaf_top` → `GaussianModel/Foundations/Sheaves/Basic.lean`
+- L11224 `sheaf_inf` → `GaussianModel/Foundations/Sheaves/Basic.lean`
+- L11226 `sheaf_prod` → `GaussianModel/Foundations/Sheaves/Basic.lean`
+- L11228 `height_bot` → `GaussianModel/Foundations/Sheaves/Basic.lean`
+- L11230 `sheaf_ker` → `GaussianModel/Foundations/Sheaves/Basic.lean`
+- L11280 `perm_perm_inv` → `GaussianModel/Foundations/Sites/Supports.lean`
+- L11282 `on_image_perm` → `GaussianModel/Foundations/Sites/Supports.lean`
+- L11311 `rk_tens` → `GaussianModel/Foundations/Sites/Independence.lean`
+- L11330 `move_mul` → `ArtinConjecture/AllFieldsProofs/EveryField/Automorphy/Devissage/ParabolicSystem.lean`
+- L11332 `sat_move` → `GaussianModel/Foundations/Sheaves/Supports.lean`
+- L11334 `move_move_inv` → `GaussianModel/Foundations/Sheaves/Supports.lean`
+- L11336 `move_le_move` → `GaussianModel/Foundations/Sheaves/Supports.lean`
+- L11338 `height_move` → `GaussianModel/Foundations/Sheaves/Supports.lean`
+- L11361 `vol_zero'` → `GaussianModel/Foundations/Slopes/Degree.lean`
+- L11363 `deg_le_vol` → `GaussianModel/Foundations/Slopes/Degree.lean`
+- L11365 `deg_sup_add_inf` → `GaussianModel/Foundations/Slopes/Degree.lean`
+- L11367 `abs_vol_sub_vol_le_sum` → `GaussianModel/Foundations/Slopes/Degree.lean`
+- L11428 `iInf_apply` → `GaussianModel/Foundations/Classes/GeneratedClasses.lean`
+- L11452 `closed_top` → `GaussianModel/Foundations/Classes/GeneratedClasses.lean`
+- L11454 `Closed.inf` → `GaussianModel/Foundations/Classes/GeneratedClasses.lean`
+- L11456 `closed_iInf` → `GaussianModel/Foundations/Classes/GeneratedClasses.lean`
+- L11458 `Closed.image` → `GaussianModel/Foundations/Classes/GeneratedClasses.lean`
+- L11576 `sInf_apply` → `GaussianModel/Foundations/Galois/Field.lean`
+- L11588 `perm_iff` → `GaussianModel/Foundations/Galois/Field.lean`
+- L11656 `Rel.zero` → `GaussianModel/Foundations/Classes/LinearRelations.lean`
+- L11658 `Rel.add` → `GaussianModel/Foundations/Classes/LinearRelations.lean`
+- L11671 `rel_relOfMat` → `GaussianModel/Foundations/Classes/LinearRelations.lean`
+- L11673 `rel_relComp` → `GaussianModel/Foundations/Classes/LinearRelations.lean`
+- L11675 `rel_relProd` → `GaussianModel/Foundations/Classes/LinearRelations.lean`
+- L11926 `antitone` → `GaussianModel/Foundations/Flag/Defs.lean`
+- L11938 `law_univ` → `GaussianModel/Foundations/Flag/Defs.lean`
+- L11940 `law_Ici` → `GaussianModel/Foundations/Flag/Defs.lean`
+- L11991 `rk_le_top` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L11995 `joint_univ` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L11997 `joint_and` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L11999 `joint_or` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12001 `memLp_fst` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12003 `memLp_snd` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12005 `memLp_sub` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12007 `memLp_add` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12009 `d2_comm` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12011 `d2_self` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12015 `eq_of_ae` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12017 `d2_eq_zero` → `GaussianModel/Foundations/Flag/JointLaw.lean`
+- L12064 `on_empty` → `GaussianModel/Foundations/Flag/MonotoneFunctions.lean`
+- L12066 `on_univ` → `GaussianModel/Foundations/Flag/MonotoneFunctions.lean`
+- L12068 `on_Ici` → `GaussianModel/Foundations/Flag/MonotoneFunctions.lean`
+- L12121 `exists_tendsto_finset_inf` → `GaussianModel/Foundations/Flag/CompleteLattice.lean`
+- L12124 `exists_lub` → `GaussianModel/Foundations/Flag/CompleteLattice.lean`
+- L12130 `glb_le` → `GaussianModel/Foundations/Flag/CompleteLattice.lean`
+- L12132 `le_lub` → `GaussianModel/Foundations/Flag/CompleteLattice.lean`
+- L12136 `le_glb` → `GaussianModel/Foundations/Flag/CompleteLattice.lean`
+- L12138 `lub_le` → `GaussianModel/Foundations/Flag/CompleteLattice.lean`
+- L12156 `PartialRankEmbedding.exists_closure` → `GaussianModel/Foundations/Classes/Extension.lean`
+- L12170 `exists_adjoin` → `GaussianModel/Foundations/Classes/Extension.lean`
+- L12245 `apply_apply` → `GaussianModel/Foundations/Integers/Basic.lean`
+- L12505 `isCountable_iSup` → `GaussianModel/Foundations/Classes/Countable.lean`
+- L12535 `rel_graph` → `GaussianModel/Foundations/Classes/GraphMaps.lean`
+- L12621 `image_one` → `GaussianModel/Foundations/Classes/GraphMaps.lean`
+- L12623 `image_comp` → `GaussianModel/Foundations/Classes/GraphMaps.lean`
+- L12711 `closed_alg` → `GaussianModel/Foundations/Curve/Defs.lean`
+- L12713 `alg_of_const` → `GaussianModel/Foundations/Curve/Defs.lean`
+- L12715 `reg_of_alg` → `GaussianModel/Foundations/Curve/Defs.lean`
+- L12756 `tr_const` → `GaussianModel/Foundations/Curve/Translation.lean`
+- L12758 `alg_tr` → `GaussianModel/Foundations/Curve/Translation.lean`
+- L12764 `tr_perm` → `GaussianModel/Foundations/Curve/Translation.lean`
+- L12766 `continuous_tr` → `GaussianModel/Foundations/Curve/Translation.lean`
+- L12844 `eventually_dom` → `GaussianModel/Foundations/Curve/GenericPoint.lean`
+- L13103 `stepClosure_le` → `GaussianModel/Foundations/RiemannRoch/Regular.lean`
+- L13105 `hasSteps_stepClosure` → `GaussianModel/Foundations/RiemannRoch/Regular.lean`
+- L13115 `perm_iff` → `GaussianModel/Foundations/Galois/Field.lean`
+- L13117 `regular_step` → `GaussianModel/Foundations/RiemannRoch/Regular.lean`
+- L13119 `ample_algebraic` → `GaussianModel/Foundations/RiemannRoch/Regular.lean`
+- L13121 `ample_regular` → `GaussianModel/Foundations/RiemannRoch/Regular.lean`
+- L13123 `exists_regular_subbundle_near` → `GaussianModel/Foundations/RiemannRoch/Regular.lean`
+- L13127 `sheavesOff_move` → `GaussianModel/Foundations/RiemannRoch/Regular.lean`
+- L13296 `continuous_bump` → `GaussianModel/Foundations/Graphs/Bump.lean`
+- L13298 `bump_one_pos` → `GaussianModel/Foundations/Graphs/Bump.lean`
+- L13300 `isProfile_bump` → `GaussianModel/Foundations/Graphs/Bump.lean`
+- L13747 `log_prime_pos` → `GaussianModel/QuaternionForms/Cone/ExplicitFormula/MutuallySingular.lean`
+- L13749 `prime_pos` → `GaussianModel/Foundations/Integers/PrimeIntervals.lean`
+- L13751 `tendsto_log_prime` → `GaussianModel/Foundations/Integers/PrimeIntervals.lean`
+- L13790 `eventually_unit` → `ArtinConjecture/SolubleLayers/LinearMethod/Multivectors/PrincipalSeries/Modulus.lean`
+- L13826 `inorm_diag` → `GaussianModel/Foundations/Ideles/Defs.lean`
+- L13833 `one_lt_pnorm` → `GaussianModel/Foundations/Ideles/Defs.lean`
+- L13837 `norm_uniformiser` → `GaussianModel/Foundations/Ideles/Defs.lean`
+- L13907 `excess_submodular₃` → `GaussianModel/Foundations/CurveSquare/Smoothing/SupermodularMaxima.lean`
+- L13939 `finite_pnorm_le` → `GaussianModel/Foundations/Ideles/BoxRadius.lean`
+- L14054 `exists_pnorm_eq_pow` → `GaussianModel/MaassForms/TwoLegs/Covers/PlacesOverPrimes.lean`
+- L14146 `integrates_abs` → `GaussianModel/Foundations/Flag/Integrals.lean`
+- L14184 `exists_law_map` → `GaussianModel/Foundations/Flag/Map.lean`
+- L14226 `joint_real_le_add_eq_rk_glb` → `GaussianModel/Foundations/Flag/Sum.lean`
+- L14267 `d2_triangle` → `GaussianModel/Foundations/Flag/TriangleInequality.lean`
+- L14328 `smul_le_smul` → `GaussianModel/Foundations/Motives/FlagAutomorphisms.lean`
+- L14332 `smul_top` → `GaussianModel/AllRanks/Weight/Image.lean`
+- L14334 `rk_smul` → `GaussianModel/Foundations/Motives/FlagAutomorphisms.lean`
+- L14367 `GateOn.one` → `GaussianModel/Foundations/Motives/Readings/Defs.lean`
+- L14369 `GateOn.mul` → `GaussianModel/Foundations/Motives/Readings/Defs.lean`
+- L14371 `GateOn.mono` → `GaussianModel/Foundations/Motives/Readings/Defs.lean`
+- L14373 `GateOn.inv` → `GaussianModel/Foundations/Motives/Readings/Defs.lean`
+- L14590 `of_zero_one` → `GaussianModel/LanglandsGroup/Models/Scale/Theta/Matrices.lean`
+- L14713 `weight_cast_pos` → `GaussianModel/MaassForms/AdicConstants/LargeMatrices/Size.lean`
+- L14715 `sum_weight` → `GaussianModel/MaassForms/AdicConstants/LargeMatrices/Size.lean`
+- L14720 `liftSize_apply` → `GaussianModel/MaassForms/AdicConstants/LargeMatrices/Size.lean`
+- L14752 `kernel_map` → `GaussianModel/MaassForms/AdicConstants/Chart.lean`
+- L14836 `restrict_act` → `GaussianModel/MaassForms/AdicConstants/LargeMatrices/Basic.lean`
+- L14846 `divisor_nonneg` → `GaussianModel/MaassForms/AdicConstants/LargeMatrices/Basic.lean`
+- L14848 `divisor_inf` → `GaussianModel/MaassForms/AdicConstants/LargeMatrices/Basic.lean`
+- L15033 `div_inf` → `GaussianModel/Foundations/Limit/Extensions.lean`
+- L15035 `distAt_eq` → `GaussianModel/Foundations/LargeExtensions/TiltedSlopes.lean`
+- L15100 `mem_symmetries` → `GaussianModel/Foundations/Integers/ThetaCode.lean`
+- L15614 `PadicAbsoluteGaloisGroup.norm_apply` → `GaussianModel/QuaternionForms/Statement/WeilGroup.lean`
+- L15616 `PadicAbsoluteGaloisGroup.norm_pow_sub_le` → `GaussianModel/QuaternionForms/Statement/WeilGroup.lean`
+- L15706 `det_pauli` → `GaussianModel/Foundations/CompactLieGroups/RankOne/Rotation.lean`
+- L15712 `toSU2_bijective` → `GaussianModel/Foundations/CompactLieGroups/RankOne/Rotation.lean`
+- L16010 `s_Ra_adelesLocallyCompact` → `AutomorphicForms/GeneralLinear/BridgeRamanujan/Main.lean`
+- L16340 `HasManyDisjointDivisors.prices` → `GaussianModel/Foundations/CurveSquare/Smoothing/SlopeAdditivityPrice.lean`
+- L16342 `HasManyDisjointDivisors.smoothing` → `GaussianModel/Foundations/CurveSquare/Smoothing/SlopeAdditivityPrice.lean`
+- L16361 `Constants.Regular.integrable` → `GaussianModel/Foundations/MovingDivisors/Vanishing.lean`
+- L16363 `Constants.Regular.nonneg` → `GaussianModel/Foundations/MovingDivisors/Vanishing.lean`
+- L16381 `box_eq_zero` → `GaussianModel/Foundations/CurveSquare/ThinBoxes/Main.lean`
+- L16404 `graph_add` → `GaussianModel/Foundations/Graphs/DivisorKernels.lean`
+- L16411 `integral_graph` → `GaussianModel/Foundations/Graphs/DivisorKernels.lean`
+- L16419 `graph_add` → `GaussianModel/Foundations/Graphs/DivisorKernels.lean`
+- L16509 `Graphs.nonempty` → `GaussianModel/Foundations/Graphs/Thickness.lean`
+- L16569 `hasManyDisjointDivisors_sheaves` → `GaussianModel/Foundations/CurveSquare/Curve/DistantTranslates.lean`
+- L16571 `distant` → `GaussianModel/Foundations/CurveSquare/Curve/DistantTranslates.lean`
+- L16595 `Class.Ample.hasSteps` → `GaussianModel/Foundations/CurveSquare/Curve/Square.lean`
+- L17008 `κ_spec` → `GaussianModel/Foundations/Motives/Crossings/Measure.lean`
+- L17139 `Local.exists_model` → `GaussianModel/Foundations/Motives/Reductions/Main.lean`
+- L18134 `borelSpace` → `GaussianModel/QuaternionForms/Statement/WeilMeasure.lean`
+- L18161 `factPrime` → `AutomorphicForms/GeneralLinear/NumberFields/LFunctions/QuarticConverseTheorem/ExplicitFormulaSteps.lean`
+- L18163 `compactInertia` → `AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/LocalParameters/Statement.lean`
+- L18299 `push_id` → `GaussianModel/FiniteCovers/Algebraicity/Flags/Defs.lean`
+- L18322 `_root_.GaussianFoundations.Flag.Map.monotone` → `GaussianModel/FiniteCovers/Algebraicity/Flags/Images.lean`
+- L18369 `len_modular` → `GaussianModel/FiniteCovers/Algebraicity/NeutralBundle/EmbeddingsHeights.lean`
+- L18371 `len_le_len` → `GaussianModel/FiniteCovers/Algebraicity/NeutralBundle/EmbeddingsHeights.lean`
+- L18396 `factPrime` → `AutomorphicForms/GeneralLinear/NumberFields/LFunctions/QuarticConverseTheorem/ExplicitFormulaSteps.lean`
+- L18695 `instFactPrimeValNat_gaussianModel_2` → `GaussianModel/Varieties/Fibre/TraceFormula.lean`
+- L20060 `norm_gal` → `ArtinConjecture/AllFieldsProofs/AdelicLevels/DistinctPlaces/Place.lean`
+- L20062 `norm_pow_sub` → `AutomorphicForms/GeneralLinear/NumberFields/Statements/Representations/Statement.lean`
+- L26284 `isAlgebraic_id` → `Results/AllFields/TensorMotives/Defs.lean`
+- L28786 `natOf_injective` → `Motives/AbelianVarieties/Model/PrimeDivisors.lean`
+- L28788 `natOf_spec` → `Motives/AbelianVarieties/Model/PrimeDivisors.lean`
+- L28803 `divisorDegree_div_oneOver` → `Motives/AbelianVarieties/Model/PrimeDivisors.lean`
+- L28805 `over_inf` → `Motives/AbelianVarieties/Model/PrimeDivisors.lean`
+- L28807 `over_nonneg` → `Motives/AbelianVarieties/Model/PrimeDivisors.lean`
+- L29050 `nonempty_completes` → `Motives/AbelianVarieties/Covers/Flags/LatticeCompletion.lean`
+- L29062 `len_of` → `Motives/AbelianVarieties/Covers/Flags/LatticeCompletion.lean`
+- L29091 `le_eval` → `Motives/AbelianVarieties/Shtukas/Model/FreeSpace.lean`
+- L29197 `grade_redTo` → `Motives/AbelianVarieties/Shtukas/Model/ReductionsAnyDepth.lean`
+- L30256 `instNormalAutRangeInn` → `AnabelianGeometry/TeichmullerForms/LGroup/Defs.lean`
+- L30276 `map_surfaceWord` → `AnabelianGeometry/TeichmullerForms/LGroup/Defs.lean`
+- L30279 `relation` → `AnabelianGeometry/TeichmullerForms/LGroup/Defs.lean`
+- L36161 `derived_normal` → `AnabelianGeometry/CoveringTowers/Statement.lean`
+- L36505 `instNormalInner` → `AnabelianGeometry/CoveringTowers/Surface/OuterStatement.lean`
+- L36666 `instNumberFieldSubtypeAlgebraicClosureMemIntermediateFieldFieldOf` → `AnabelianGeometry/CoveringTowers/Forms/Statement.lean`
+- L37163 `comp_inv_left_eq_iff` → `AnabelianGeometry/ProPReciprocityLaw/ReciprocityAtEveryPrime/UniqueIsomorphism/Statement.lean`
+- L37337 `matrixAt_exp` → `GaussianModel/ArthurParameters/Statement.lean`
+- L37437 `matrixAt_torus` → `GaussianModel/ArthurParameters/Statement/Reductive.lean`
+- L37627 `cusp_forms_are_covers` → `Results/Main.lean`
+- L37630 `ramanujan_selberg` → `Results/Main.lean`
+- L37634 `riemann_hypothesis_standard_and_pairs` → `Results/Main.lean`
+- L37639 `base_change_induction_strong_artin` → `Results/Main.lean`
+- L37643 `purity_and_riemann_hypothesis` → `Results/Main.lean`
+- L37647 `eigenvalue_one_quarter_implies_artin` → `Results/Main.lean`
+- L37650 `cusp_forms_equiv_irreducible_representations` → `Results/Main.lean`
+- L37658 `functoriality_all_representations` → `Results/Main.lean`
+- L37661 `galois_to_automorphic` → `Results/Main.lean`
+- L37664 `riemann_hypothesis_automorphic_and_sato_tate` → `Results/Main.lean`
+- L37672 `automorphic_to_galois` → `Results/Main.lean`
+- L37677 `arithmetic_representations_de_rham` → `Results/Main.lean`
+- L37681 `weight_monodromy_theorem` → `Results/Main.lean`
+- L37684 `artin_type_implies_artin` → `Results/Main.lean`
+- L37686 `weights_zero_one_iff_abelian_varieties` → `Results/Main.lean`
+- L37692 `hasse_weil_smooth_proper` → `Results/Main.lean`
+- L37699 `section_conjecture_theorem` → `Results/Main.lean`
+- L37725 `p_curvature_theorem` → `Results/Main.lean`
+- L37730 `ramanujan` → `Results/Main.lean`
+- L37732 `riemannForMotives` → `Results/Main.lean`
+- L37734 `automorphyOfMotives` → `Results/Main.lean`
+- L37736 `grandRiemann` → `Results/Main.lean`
+- L37738 `eigenvalueOneQuarter` → `Results/Main.lean`
+- L37753 `points_are_zeros_definition` → `Results/Definitions.lean`
+- L37755 `shtukas_definition` → `Results/Definitions.lean`
+- L37757 `periodRings` → `Results/Definitions.lean`
+- L37770 `arthurForm` → `Results/Beyond.lean`
+- L37775 `genericTempered` → `Results/Beyond.lean`
+
+## Class D — GLUE / DEFINITIONAL (54)
+
+Sorries in instances or statements whose proof is a definitional unfolding, an operation law of an in-file definition, an extensionality/reindexing step, or a by-construction/inherited instance property — visible from the statement. Per-item grounding in the JSONL.
+
+- L446 `instFactPrimeL` (instance) — Projection glue: Fact ι.l.Prime — primality of ι.l is part of the data of a PrimeWithPadicComplexIso; the instance projects it.
+- L694 `instNonemptyRp` (instance) — By-construction nonempty: Rp H is the source quotient/representation space, which contains the trivial class; Nonempty is witnessed by construction.
+- L2886 `instCompleteSpaceCompletedAlgebraicClosure` (instance) — By-construction instance: CompleteSpace of CompletedAlgebraicClosure — a completion is complete by construction.
+- L2894 `instCharZeroCompletedAlgebraicClosure` (instance) — Inherited instance: CharZero of CompletedAlgebraicClosure, inherited through the construction over the characteristic-zero field K.
+- L2896 `instIsUltrametricDistCompletedAlgebraicClosure` (instance) — Inherited instance: IsUltrametricDist of CompletedAlgebraicClosure, inherited from the valued-field construction.
+- L3736 `instIsScalarTowerPadicBmaxBcris` (instance) — By-construction instance: IsScalarTower ℚ_[ℓ] (Bmax ℓ) (Bcris ℓ) — Bcris is constructed from Bmax by localization in the source period-ring development, so the scalar-tower compatibility is a property of the construction (algebra-map compatibility, rfl-shaped for the constructed maps).
+- L4815 `tr` (theorem) — Equivalence-relation glue: transitivity of the in-file IsIsomorphicRep relation, by composing the witnessing isomorphisms.
+- L4817 `sy` (theorem) — Equivalence-relation glue: symmetry of the in-file IsIsomorphicRep relation, by inverting the witnessing isomorphism.
+- L5078 `instCharPCfl` (instance) — By-construction instance: CharP (Cfl p) p — Cfl p is the source characteristic-p field construction.
+- L5862 `gB` (instance) — Definitional wrapper: BorelSpace (G 𝕜 n) for the borel σ-algebra — the sibling instance gM in the same file is `:= borel _`; the BorelSpace instance is the ⟨measurable-space = borel⟩ wrapper. Scoped instance gB.
+- L6712 `instEtaleEh` (instance) — By-construction instance: Etale (eh V) — eh is the source étale-site construction; its values are étale by construction.
+- L6738 `instPreservesFiniteLimitsEtaleBcE` (instance) — Functor-property glue: PreservesFiniteLimits for the sheaf pushforward functor bcE — a property of the constructed functor, discharged by the general sheaf-pushforward machinery.
+- L6740 `instIsContinuousEtaleBcESmallEtaleTopology` (instance) — Functor-property glue: continuity of the sheaf pushforward bcE between the small étale topologies.
+- L6747 `shExt` (instance) — Category-infrastructure instance: HasExt for the sheaf category Sh Λ X — inferInstance-shaped (the sibling instance shLin in the same file is proved by inferInstanceAs). Name in source: shExt.
+- L6751 `instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousBcE` (instance) — Functor-property glue: the sheaf pushforward along bcE is a right adjoint (pushforward ⊣ pullback for sheaves).
+- L6758 `instAdditiveShPush` (instance) — Functor-property glue: additivity of the sheaf pushforward functor.
+- L6760 `instLinearShPush` (instance) — Functor-property glue: Λ-linearity of the sheaf pushforward functor.
+- L6762 `instAdditiveShPb` (instance) — Functor-property glue: additivity of the sheaf pullback functor.
+- L6764 `instLinearShPb` (instance) — Functor-property glue: Λ-linearity of the sheaf pullback functor.
+- L6766 `instPreservesFiniteColimitsShPb` (instance) — Functor-property glue: the sheaf pullback preserves finite colimits (left-adjoint property).
+- L6768 `instPreservesFiniteLimitsShPb` (instance) — Functor-property glue: the sheaf pullback preserves finite limits in the source construction.
+- L7018 `instIsContinuousEtaleEtMapSmallEtaleTopology` (instance) — Functor-property glue: continuity of etMap between the small étale topologies.
+- L7044 `instIsRightAdjointSheafEtaleSmallEtaleTopologyModuleCatSheafPushforwardContinuousEtMap` (instance) — Functor-property glue: the sheaf pushforward along etMap is a right adjoint.
+- L7289 `instPreservesFiniteLimitsShPush` (instance) — Functor-property glue: PreservesFiniteLimits for the sheaf pushforward (push Λ c).
+- L7324 `instPreservesFiniteColimitsShRestrictScalarsSheaf` (instance) — Functor-property glue: restrictScalarsSheaf preserves finite colimits.
+- L7326 `instPreservesFiniteLimitsShRestrictScalarsSheaf` (instance) — Functor-property glue: restrictScalarsSheaf preserves finite limits.
+- L7328 `instAdditiveShRestrictScalarsSheaf` (instance) — Functor-property glue: additivity of restrictScalarsSheaf.
+- L9527 `topRing` (instance) — By-construction instance: IsTopologicalRing (PadicAlgCl p) — PadicAlgCl is built as a normed field; the topological-ring structure is inherited from the construction. Name in source: topRing.
+- L9529 `unifGroup` (instance) — By-construction instance: IsUniformAddGroup (PadicAlgCl p) — inherited from the norm/uniform structure of the PadicAlgCl construction. Name in source: unifGroup.
+- L10240 `instAddSubgroupClassForallM` (instance) — Class-instance glue: AddSubgroupClass structure on the source L.Sub family.
+- L10242 `ext` (theorem) — Extensionality glue: SetLike extensionality for L.Sub (Subtype.ext/Submodule.ext shape).
+- L10300 `mem_prod` (theorem) — Definitional unfolding: membership in X.prod Y is the defining clause of the .prod operation for L.Sub (simp-lemma shape).
+- L10310 `map_map` (theorem) — Operation law of the in-file .map operation for Mat/Sub (functoriality of a defined operation; ext/simp-shaped, cf. tree analogues).
+- L10365 `instTopologicalLattice_gaussianModel` (instance) — By-construction instance: TopologicalLattice α for the source Gaussian lattice type with its built-in topology. Name in source: instTopologicalLattice_gaussianModel.
+- L10370 `instOrderClosedTopology_gaussianModel` (instance) — By-construction instance: OrderClosedTopology α for the same source lattice type. Name in source: instOrderClosedTopology_gaussianModel.
+- L10713 `instIsTopologicalGroupCarrier` (instance) — By-construction instance: IsTopologicalGroup of the source carrier group Z with its built-in topology.
+- L11409 `ext` (theorem) — Extensionality glue: two predicates on L.Sub agreeing everywhere are equal (funext shape).
+- L11564 `ext` (theorem) — Extensionality glue: two predicates agreeing everywhere are equal (funext shape).
+- L11924 `ext` (theorem) — Extensionality glue: flags agreeing at every t are equal (funext shape).
+- L11936 `instIsFiniteMeasureRealLaw` (instance) — By-construction instance: the law of a random variable is a probability measure, hence a finite measure.
+- L11993 `instIsFiniteMeasureProdRealJoint` (instance) — By-construction instance: the joint law of two random variables is a probability measure, hence a finite measure.
+- L12531 `ext` (theorem) — Extensionality glue: L.Map maps agreeing at every x are equal (funext shape).
+- L12560 `pair_apply` (theorem) — Definitional unfolding: f.pair g applied is Sum.elim by the definition of .pair.
+- L12762 `tr_tr` (theorem) — Operation law of the in-file tr action (multiplicativity in the acting element); the analogous tree lemma is a one-line ext/simp proof.
+- L14140 `zero` (theorem) — Base case of the Integrates relation: the zero function integrates to 0 (∫ 0 = 0 shape).
+- L14958 `instChargedBitModelsWithSwapsExistOfFirstChargedBitModelsExist` (instance) — Implication glue between the source existence classes: ChargedBitModelsWithSwapsExist follows from the hypothesis class FirstChargedBitModelsExist by the in-file swaps construction.
+- L15676 `inv_eq` (theorem) — Finite check: inverse equals star in the explicit S3 structure — decide/rfl-shaped for a finite type.
+- L15894 `instNumberFieldSubtypeQbarMemIntermediateFieldRatBot` (instance) — Definitional: NumberField of (⊥ : IntermediateField ℚ Qbar) — the bottom intermediate field is ℚ itself, and NumberField ℚ is the base instance.
+- L16917 `instCompleteLoc` (instance) — By-construction instance: Complete (Loc v a) — Loc is the source completion/localization construction at a place.
+- L18336 `id` (theorem) — Base case: the identity map satisfies the in-file IsEmb predicate by its defining clauses.
+- L25345 `unitaryIsGroup` (instance) — Instance-implication glue: IsTopologicalGroup of the unitary group as a subgroup of matrices with the subspace topology — standard inferInstance territory. Name in source: unitaryIsGroup.
+- L27606 `instIsAlgClosureRatQbar` (instance) — Defining property: IsAlgClosure ℚ Qbar — Qbar is the source algebraic-closure construction; the instance is its defining closure property.
+- L28782 `exists_label` (theorem) — Explicit reindexing construction: an injective enumeration of the primes with 0 adjoined (send the first prime to 0, shift the rest) — pure countability bookkeeping, no arithmetic content.
+- L32260 `topologicalRingMatrix` (instance) — Instance-implication glue: IsTopologicalRing of the matrix ring over ℂ with the Pi topology — inferInstance-shaped. Name in source: topologicalRingMatrix.
+
+## Class B — LITERATURE (83)
+
+Published mathematics not supplied by the tree; formalizing any of these is real work, but the math exists. Anchors are named where a specific one is known; where the grounding says "no individual anchor nameable", the item is an internal lemma of the source formalism whose statement is standard-shaped — that is stated plainly rather than dressed up with a citation. Named anchors used: Fontaine's period-ring theory (the unmatched period-ring instances/lemmas: Bcris/BdR localizations, IsDomain of BdRPlus, the completed-algebraic-closure cluster); Serre, *Complex Semisimple Lie Algebras* (exists_dual, L37497 — a Lie algebra with prescribed Cartan matrix); Chow moving lemma tradition (nonempty MovingDivisors, L16451); Tate's thesis / Weil, *Basic Number Theory* (exists_frac, L17295 — additive characters of ℚ_[ℓ]); SGA 4 / Stacks Project (red_mul, L7581).
+
+- L412 `instNumberFieldSubtypeOmMemIntermediateFieldRatK` (instance)
+- L1294 `instNumberFieldSubtypeQbMemFldK` (instance)
+- L1864 `instFactNotIsUnitPadicComplexIntegers₃Cast` (instance)
+- L1866 `instIsAdicCompletePadicComplexIntegers₃SpanSingletonSetCast` (instance)
+- L1927 `instAwayAinfCastAinfP` (instance)
+- L1952 `instIsLocalizationAcrisMuMonBcris` (instance)
+- L2172 `instIsGaloisRatOm` (instance)
+- L2744 `instFactNotIsUnitAlgClosureIntegersCastOfIsFractionRingOfCharPResidueField` (instance)
+- L2816 `exists_theta` (theorem)
+- L2898 `instIsAlgClosedCompletedAlgebraicClosure` (instance)
+- L2912 `instIsActGalKAlgClosureIntegersCompletedAlgebraicClosure` (instance)
+- L3124 `instAwayWittVectorCastB0` (instance)
+- L3151 `instIsDomainGaussNormCompletionRing` (instance)
+- L3732 `instAwayBmaxTwoPiIBcris` (instance)
+- L3923 `blk_mul` (theorem)
+- L4514 `instFactCharCusp` (instance)
+- L5073 `instIsDomainFl` (instance)
+- L5167 `instAwayAinfWithCoefficientsCastRP` (instance)
+- L5186 `instAwayAmaxWithCoefficientsCastBmaxPlusWithCoefficients` (instance)
+- L5519 `instIsDomainBdRPlus` (instance)
+- L5644 `ex_t` (theorem)
+- L5679 `instAwayBmaxPlusWithCoefficientsTBBmaxInvertT` (instance)
+- L6410 `instIsMaximalZbP` (instance)
+- L7581 `red_mul` (theorem)
+- L8012 `instNumberFieldF` (instance)
+- L9742 `X_mem` (theorem)
+- L10306 `map_one` (theorem)
+- L10399 `rank_map` (theorem)
+- L10456 `bot` (theorem)
+- L10460 `prod` (theorem)
+- L10462 `sup` (theorem)
+- L10493 `mono` (theorem)
+- L10513 `map_inf` (theorem)
+- L10543 `le_iff` (theorem)
+- L10545 `eq_iff` (theorem)
+- L11387 `on_val` (theorem)
+- L11389 `val_map` (theorem)
+- L11928 `step_le` (theorem)
+- L12049 `const` (theorem)
+- L12051 `add` (theorem)
+- L12053 `mul` (theorem)
+- L12055 `cases` (theorem)
+- L12057 `memLp` (theorem)
+- L12070 `on_mono` (theorem)
+- L12249 `exists_acts` (theorem)
+- L12650 `comp` (theorem)
+- L12652 `one` (theorem)
+- L12751 `sameRanks` (theorem)
+- L12760 `tr_one` (theorem)
+- L12811 `alg` (theorem)
+- L12813 `on` (theorem)
+- L12842 `instCountableInterFilterPointGeneric` (instance)
+- L12873 `instNeBotPointGeneric` (instance)
+- L13113 `perm` (theorem)
+- L13249 `add` (theorem)
+- L13302 `exists_bump` (theorem)
+- L13895 `of_tendsto` (theorem)
+- L13915 `exists_best` (theorem)
+- L14134 `add` (theorem)
+- L14136 `le` (theorem)
+- L14138 `unique` (theorem)
+- L14204 `scales` (theorem)
+- L14592 `neg` (theorem)
+- L14594 `add` (theorem)
+- L14596 `mul` (theorem)
+- L14686 `exists_fibre` (theorem)
+- L14724 `map` (theorem)
+- L14730 `map` (theorem)
+- L14937 `exists_move` (theorem)
+- L15194 `instPrimeNumbers` (instance)
+- L16432 `instRegularDivisors` (instance)
+- L16451 `nonempty` (theorem)
+- L16470 `instPurePlaces` (instance)
+- L16494 `inst` (instance)
+- L16528 `exists_boxes` (theorem)
+- L16669 `instFirstChargedBitModelsExist` (instance)
+- L17295 `exists_frac` (theorem)
+- L27616 `instBorelSpaceGalQ` (instance)
+- L27628 `exists_over` (theorem)
+- L29089 `eval_le` (theorem)
+- L29153 `val_sub` (theorem)
+- L29207 `tendsto_share` (theorem)
+- L37497 `exists_dual` (theorem)
+
+## Class C — OPEN (1)
+
+- L37621 `words` — No tree supplier (only name collisions). Conjunction asserts the full local-global Langlands dictionary incl. general reciprocity clauses — open.
+
+Class C is deliberately small, and that is an evidence statement, not optimism: every other conjecture-named declaration in the file has a same-named supplier in the tree's `Results/` files (see the suspect section). Inside this formal system those sorries are portable; the underlying classical conjectures remain open, which is exactly what the suspect flag records.
+
+## SUSPECT — representation flags (29, all class A)
+
+The tail cluster of Challenge.lean (lines 37621–37775) consists of "grand conjunction" theorems — `ramanujan_selberg`, `riemann_hypothesis_standard_and_pairs`, `grandRiemann`, `section_conjecture_theorem`, `p_curvature_theorem`, `functoriality_all_representations`, `galois_to_automorphic`, `automorphic_to_galois`, and their kin — whose statements are conjunctions of **in-house Prop atoms named after classical conjectures** (`MainClauses.ArithmeticGeometry.Model.GrandRiemann`, `FontaineMazurTheory.HasseWeilWithTrueFactors`, `GrothendieckKatz.GrothendieckConjecture`, ...). Five of them (`ramanujan`, `riemannForMotives`, `automorphyOfMotives`, `grandRiemann`, `eigenvalueOneQuarter`) are pure wrappers whose statements are literally `(type_of% @other_theorem) ∧ ...`.
+
+28 of the 29 have exactly one same-named supplier in a sorry-free module — `Results/Main.lean` (23), `Results/Definitions.lean` (3: periodRings, shtukas_definition, points_are_zeros_definition), `Results/Beyond.lean` (2: arthurForm, genericTempered) — so they are class A by the triage rule. The 29th, `words` (L37621), has no supplier and is class C. **But the flag stands for all 29: this triage verifies that a supplier exists; it does not verify that the Prop atoms faithfully formalize the classical statements they are named for. Porting the Results proofs discharges these sorries inside gln's own system only. None of these 29 may ever be reported as "the Riemann hypothesis / Ramanujan / Fontaine–Mazur proved" — the fidelity of the atoms is a separate, unaudited question.**
+
+- L37621 `words` — class C, no supplier
+- L37627 `cusp_forms_are_covers` → `Results/Main.lean`
+- L37630 `ramanujan_selberg` → `Results/Main.lean`
+- L37634 `riemann_hypothesis_standard_and_pairs` → `Results/Main.lean`
+- L37639 `base_change_induction_strong_artin` → `Results/Main.lean`
+- L37643 `purity_and_riemann_hypothesis` → `Results/Main.lean`
+- L37647 `eigenvalue_one_quarter_implies_artin` → `Results/Main.lean`
+- L37650 `cusp_forms_equiv_irreducible_representations` → `Results/Main.lean`
+- L37658 `functoriality_all_representations` → `Results/Main.lean`
+- L37661 `galois_to_automorphic` → `Results/Main.lean`
+- L37664 `riemann_hypothesis_automorphic_and_sato_tate` → `Results/Main.lean`
+- L37672 `automorphic_to_galois` → `Results/Main.lean`
+- L37677 `arithmetic_representations_de_rham` → `Results/Main.lean`
+- L37681 `weight_monodromy_theorem` → `Results/Main.lean`
+- L37684 `artin_type_implies_artin` → `Results/Main.lean`
+- L37686 `weights_zero_one_iff_abelian_varieties` → `Results/Main.lean`
+- L37692 `hasse_weil_smooth_proper` → `Results/Main.lean`
+- L37699 `section_conjecture_theorem` → `Results/Main.lean`
+- L37725 `p_curvature_theorem` → `Results/Main.lean`
+- L37730 `ramanujan` → `Results/Main.lean`
+- L37732 `riemannForMotives` → `Results/Main.lean`
+- L37734 `automorphyOfMotives` → `Results/Main.lean`
+- L37736 `grandRiemann` → `Results/Main.lean`
+- L37738 `eigenvalueOneQuarter` → `Results/Main.lean`
+- L37753 `points_are_zeros_definition` → `Results/Definitions.lean`
+- L37755 `shtukas_definition` → `Results/Definitions.lean`
+- L37757 `periodRings` → `Results/Definitions.lean`
+- L37770 `arthurForm` → `Results/Beyond.lean`
+- L37775 `genericTempered` → `Results/Beyond.lean`
+
+No statement was found vacuous in the strict sense (no bare `True` conclusions, no self-referential statements); the representation flag above is the suspect category for this file. One statement worth a second look for a different reason: `exists_label` (L28782, class D) — an injective enumeration of the primes with 0 adjoined; it looks odd but is a true, purely set-theoretic reindexing, and the tree's own `natOf_spec` proof already routes through its tree analogue (`exists_label.choose_spec`).
+
+## Files
+
+- This note: `labs/wst-arithmetic-synthesis-lab/recursive-state/crosslab-evidence/wcas-crosslab-20261230-challenge-sorry-triage.md`
+- Complete per-declaration table (516 records: name, kind, line range, sorry lines, full statement header, class, per-item grounding, supplier path/kind/score, suspect flag): `labs/wst-arithmetic-synthesis-lab/recursive-state/gln-census/challenge-sorry-triage.jsonl` — 436605 bytes, sha256 `0d1b1783600be2e0c021803bdfcc5d6bb6d014474c8defc2ce607a4bee755e57`.
+- Method artifacts on prod4 (same census folder): `challenge-triage-raw.json` (extraction + census matches), `challenge-triage-matches.json` (statement-similarity scoring), extractor scripts `triage-extract3.py` / `triage-extract4.py`.
+
+## Recommended attack order
+
+1. Class A outside the suspect cluster (349 items): port supplier proofs in supplier-family batches (GaussianModel first — 179 suppliers, the densest cluster), qualifying per batch.
+2. Class D (54): most should fall to short terms / inferInstance / the constructions named in their groundings during the same port pass.
+3. Class B (83): real formalization work queue, ordered by lab need (period-ring items first for the Hodge/WCAS bridge work).
+4. Suspect cluster (29): port last, and only together with an atom-fidelity audit — never as headline resolutions.
+5. Class C (1, `words`): typed open outcome; no attack scheduled.

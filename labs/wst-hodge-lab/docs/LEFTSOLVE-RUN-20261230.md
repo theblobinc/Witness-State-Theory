@@ -95,3 +95,39 @@ HODGE-LEAN-UNCONDITIONAL queue.
    Gram recomputation after the peer's cross-term fix.
 4. HODGE-DUAL-JACOBIAN (Q12) λ-functional construction.
 5. scroll_quartic_certificate.audit() compute-wiring (Q3, peer lane).
+
+## Step 3a outcome — FU44 decisive verification (Dec 30, 2026, Muse FU44 fix lane)
+
+Full record: docs/VERIFY-20261230-FU44.md (sha 39fed7b029531dfb4181a8724b4ce4a920760d7defd3acae78c12958641f7a19).
+Receipts on the recurrence share, folder fu44verify-20261230/:
+fu44verify-result.json (decisive result), fu44-certificates.json
+(certificates / witness), fu44-decisive-progress.log, ann_rerun.json.
+
+- Driver 2's crash was OUR defect (KeyError on the peer module's empty
+  certificates dict when synthesis returns None; no result file
+  written). Standing rule adopted: verification drivers write a result
+  file on every exit path.
+- Driver 2's all_verified=False is sub-case (ii): CRT/Farey
+  reconstruction never feasible within the peer's 60 primes — NOT a
+  modular inconsistency (no inconsistent_prime in stats) and NOT an
+  exact-ℚ verification failure (per_quadric empty; verification never
+  reached). Established by the instrumented ann_rerun (753.3 s).
+- Decisive check (independent implementation; inputs only; own
+  GF(p)/CRT/Farey; det(Hess F) by own permutation expansion, 6,188
+  terms, evaluation cross-checks pass):
+  Annihilator identity VERIFIED for all six quadrics (37 primes,
+  single pivot group of 1,197; certificates 1,172–1,183 terms each;
+  exact ℚ substitution). The peer's FU44 claim for this identity is
+  confirmed independently of the peer's code.
+- Pairing identity VERIFIED by Dixon p-adic lifting (single prime
+  10007; LU rank 6,187 factored once; run 1 UNRESOLVED at 400 steps
+  with no obstruction; run 2 resumed and VERIFIED at step 625;
+  certificate 6,187 terms, fu44-dixon-pairing-cert.json sha
+  42da6f58…). The CRT route for the pairing was abandoned (first
+  prime's RREF unfinished after 9+ min) and that run stopped; its
+  annihilator verdicts were already banked. Q(P,P) = 16 follows
+  under the plane-calibrated normalization; κ = +1 stays conditional
+  per Q2.
+- Driver 1 (pid 1964308) STOPPED by this lane after both identities
+  settled: final ps elapsed = CPU 2:16:45, Rl, 99.9% CPU, 8.7% MEM,
+  no output produced in 2 h 17 min; redundant.

@@ -77,8 +77,7 @@ theorem primeNorm_eq_under_pow_inertiaDeg (w : NonzeroPrime L) : primeNorm w = p
 
 theorem valuation_algebraMap_eq_under_pow (w : NonzeroPrime L) (x : K) :
     w.valuation L (algebraMap K L x) = (w.under (𝓞 K)).valuation K x ^ (w.asIdeal.ramificationIdx (𝓞 K)) := by
-  rw [← HeightOneSpectrum.valuation_liesOver L (w.under (𝓞 K)) w x,
-    Ideal.ramificationIdx'_eq_ramificationIdx (w.under (𝓞 K)).asIdeal w.asIdeal (w.under (𝓞 K)).ne_bot]
+  rw [← HeightOneSpectrum.valuation_liesOver L (w.under (𝓞 K)) w x]
 
 lemma card_quotient_asIdeal_pow (v : NonzeroPrime K) (k : ℕ) :
     Nat.card (𝓞 K ⧸ v.asIdeal ^ k) = Ideal.absNorm v.asIdeal ^ k := by
