@@ -20,8 +20,12 @@ behalf; stage lab updates for their review.
 
 ## Baseline at 2026-12-30 (last check, Muse)
 
-- `rationalhodge` main head: `d1552813a87d79483f5de8a33294cbf6c2b89cf8`
-  (2026-12-30T08:28:31Z, argon10 package; Dec30d intake staged,
+- `rationalhodge` main head: `314b33a8f17aed36d76071d507aef8f92d12c367`
+  (2026-12-30T12:19:58Z, Argon-10 SOTA; Dec30e intake staged —
+  4/11 new bridges qualify on 4.35, 7 blocked by Ramanujan coeff
+  failure; see `docs/OMA_DEC30E_RATIONALHODGE_INTAKE.md`;
+  previous head `d1552813a87d79483f5de8a33294cbf6c2b89cf8`
+  2026-12-30T08:28:31Z argon10 package; Dec30d intake staged,
   Lean blocked on 3 missing dependency modules, see STATE follow-up 31;
   previous heads `eb45d8ea`, `a465cd62`, `5a620c87`,
   `693a4d19a9ce1f06ca9a98397edcfbdfb51e175e`); MIT license observed.

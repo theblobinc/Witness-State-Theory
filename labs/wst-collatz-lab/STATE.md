@@ -5726,3 +5726,138 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - wg-faiss query (query1146): host rc 0; inner query output was truncated in the connector preview and not independently extractable this run — no new constraint claimed from it.
 - Fleet: 3985 receipts, lean 11. Disk: total 88136 MB, corpus 30004 MB excluded, quota number 58132 MB / 100 GB.
 - Verdicts: P1 CONDITIONAL (unattained-with-extended-range, no discharge; successor in flight); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1147 — 2026-12-30 4:48 AM America/Whitehorse — P1 1146 IN FLIGHT (LEFT ALONE), P2 TERMINAL UNEXERCISED (151ST), P2 SUCCESSOR LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1146 on prod3 (tbi-production-3) — no DONE/result yet, PROC_ALIVE True — silent unit with live process, left alone per watchdog rule. Window 62,288,000,001..62,688,000,001, targets k=240 (A=381) / k=254 (A=403). No successor launched, no new identity minted. Node TT-P1-WIDE: Unresolved, probe in flight.
+- P2: p2struct1146 TERMINAL rc 0 on vm1 — in-range joint k995-998 {}, OOS joint k991-994 {} — both empty, classified UNEXERCISED, not successful (151st consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1147 on vm1, payload sha256 080d86c8957843578f94c99ca5595f707135e34b3a4f5df32116a20553b18a82 verified on-node, pid 1507969, in-range k999-1002 (n odd 3..999,999) + OOS k995-998 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired (local client allowlist lacks wst_fleet_dispatch, flagged Run 811). Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS: newest crosslab note still wcas-crosslab-20261229-2143.md — a_{k-1}=1 => s_min=3 continuous to odd starts 3..48,800,001, 0 counterexamples — checked input, attributed to WCAS; proof-layer blank remains open. No new note this tick.
+- wg-faiss query (query1147): host rc 0; inner query output truncated in connector preview — no new constraint claimed from it.
+- Fleet: 3987 receipts (+2 vs 1146), lean 11. Disk: total 88139 MB, corpus 30004 MB excluded, quota number 58135 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (probe in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1148 — 2026-12-30 4:53 AM America/Whitehorse — P1 1146 TERMINAL UNATTAINED (62.688B), P2 TERMINAL UNEXERCISED (152ND), BOTH SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1146 TERMINAL rc 0 on prod3 (tbi-production-3) — range 62,288,000,001..62,688,000,001, found {}, unattained [240, 254]. Targets k=240 (A=381) / k=254 (A=403) remain obstruction-with-range, now through 62,688,000,001. Node TT-P1-WIDE: Unresolved.
+- P1 successor LAUNCHED this run: p1wide1148 on prod3, payload sha256 c5e11c018fae913766d10b91f1a7a370ef93dac0c95f7a4825262c91d8eab719 verified on-node, pid 2683354, window 62,688,000,001..63,088,000,001, same targets. IN FLIGHT; collect next tick.
+- P2: p2struct1147 TERMINAL rc 0 on vm1 — in-range joint k999-1002 {}, OOS joint k995-998 {} — both empty, classified UNEXERCISED, not successful (152nd consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1148 on vm1, payload sha256 150a944f4e227425db1789f9d70ef204716b3605cd564ea2129a49d84570adc3 verified on-node, pid 1530054, in-range k1003-1006 (n odd 3..999,999) + OOS k999-1002 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired (local client allowlist lacks wst_fleet_dispatch, flagged Run 811). Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS: new crosslab note wcas-crosslab-20261230-0448.md — a_{k-1}=1 => s_min=3 continuous to odd starts 3..49,000,001, 0 counterexamples — checked input, attributed to WCAS; proof-layer blank remains open.
+- wg-faiss query (query1148): host rc 0; inner query output truncated in connector preview — no new constraint claimed from it.
+- Fleet: 3989 receipts (+2 vs 1147), lean 11. Disk: total 88139 MB, corpus 30004 MB excluded, quota number 58135 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (unattained-with-range extended, successor in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1149 — 2026-12-30 4:58 AM America/Whitehorse — P1 1148 STILL IN FLIGHT (LEFT ALONE), P2 TERMINAL UNEXERCISED (153RD), P2 SUCCESSOR LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1148 on prod3 (tbi-production-3) STILL IN FLIGHT at collection — no DONE/result file, process alive (pgrep True). Per watchdog rule a silent unit with a live process is left alone; NOT re-launched, no new P1 window minted. Window in flight: 62,688,000,001..63,088,000,001, targets k=240 (A=381) / k=254 (A=403). Obstruction-with-range stands through 62,688,000,001. Node TT-P1-WIDE: Unresolved, probe in flight.
+- P2: p2struct1148 TERMINAL rc 0 on vm1 — in-range joint k1003-1006 {}, OOS joint k999-1002 {} — both empty, classified UNEXERCISED, not successful (153rd consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1149 on vm1, payload sha256 fc19cfed157f051c1f32ad9172f798a42d3da6124294de9c31b4e08739b602a7 verified on-node, pid 1561136, in-range k1007-1010 (n odd 3..999,999) + OOS k1003-1006 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired (local client allowlist lacks wst_fleet_dispatch, flagged Run 811). Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS: latest crosslab note wcas-crosslab-20261230-0453.md present in the evidence folder (Collatz segment detail to be folded from that note next collection; prior note 0448: s_min=3 continuous to 49,000,001 stands as checked input).
+- wg-faiss query (query1149): host rc 0; inner query output truncated in connector preview — no new constraint claimed from it.
+- Fleet: 3993 receipts (+4 vs 1148), lean 11. Disk: total 88139 MB, corpus 30004 MB excluded, quota number 58135 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (successor window still in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1150 — 2026-12-30 5:03 AM America/Whitehorse — P1 TERMINAL UNATTAINED THROUGH 63.088B, P2 TERMINAL UNEXERCISED (154TH), BOTH SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1148 TERMINAL rc 0 on prod3 (tbi-production-3) — range 62,688,000,001..63,088,000,001, found {}, unattained [240, 254]. Obstruction-with-range for k=240 (A=381) / k=254 (A=403) now extends through 63,088,000,001. Node TT-P1-WIDE: Unresolved.
+- P1 successor LAUNCHED this run: p1wide1150 on prod3, payload sha256 72c7689fa57de267eb4540903dd03d9ba14b39794522200230ff68adb77c26fb verified on-node, pid 2796253, window 63,088,000,001..63,488,000,001, targets k=240/k=254. IN FLIGHT; collect next tick.
+- P2: p2struct1149 TERMINAL rc 0 on vm1 — in-range joint k1007-1010 {}, OOS joint k1003-1006 {} — both empty, classified UNEXERCISED, not successful (154th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1150 on vm1, payload sha256 4488738b82d4361971e182c8f2d4baf03e1948bae56fce2ff0bb3a6063338345 verified on-node, pid 1579651, in-range k1011-1014 (n odd 3..999,999) + OOS k1007-1010 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired (local client allowlist lacks wst_fleet_dispatch, flagged Run 811). Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0458.md (checked input): Collatz s_min=3 iff a_{k-1}=1 segment continuous to 49,400,001 odd starts, 0 counterexamples; Cartan ladder A289/D290 confirmed (sibling lab, computational).
+- wg-faiss query (query1150): host rc 0; inner query output truncated in connector preview — no new constraint claimed from it.
+- Fleet: 3995 receipts (+2 vs 1149), lean 11. Disk: total 88142 MB, corpus 30004 MB excluded, quota number 58138 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (obstruction range extended, no discharge; successor in flight); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1151 — 2026-12-30 5:08 AM America/Whitehorse — P1 IN FLIGHT (63.088–63.488B), P2 TERMINAL UNEXERCISED (155TH), P2 SUCCESSOR LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1150 STILL IN FLIGHT on prod3 (tbi-production-3) — process alive, no DONE/result file yet; window 63,088,000,001..63,488,000,001, targets k=240 (A=381) / k=254 (A=403). Left alone per watchdog rule (silent unit with live process); no duplicate successor launched. Node TT-P1-WIDE: Unresolved, probe in flight. Obstruction-with-range stands through 63,088,000,001.
+- P2: p2struct1150 TERMINAL rc 0 on vm1 — in-range joint k1011-1014 {}, OOS joint k1007-1010 {} — both empty, classified UNEXERCISED, not successful (155th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1151 on vm1, payload sha256 e19e8177f0155cf57f8815f8a802ad05a1dfdce74a5d3de6af837f51d75fe43c verified on-node, pid 1603237, in-range k1015-1018 (n odd 3..999,999) + OOS k1011-1014 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired (local client allowlist lacks wst_fleet_dispatch, flagged Run 811). Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0503.md (checked input): Collatz s_min=3 iff a_{k-1}=1 segment continuous to 49,600,001 odd starts, 0 counterexamples; Cartan ladder A290/D291 confirmed (sibling lab, computational).
+- wg-faiss query (query1151): host rc 0; inner query output truncated in connector preview — no new constraint claimed from it.
+- Fleet: 3997 receipts (+2 vs 1150), lean 11. Disk: total 88142 MB, corpus 30004 MB excluded, quota number 58138 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (unit in flight, no discharge; obstruction range stands); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1152 — 2026-12-30 5:13 AM America/Whitehorse — P1 TERMINAL (OBSTRUCTION TO 63.488B), P2 TERMINAL UNEXERCISED (156TH), BOTH SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1150 TERMINAL rc 0 on prod3 (tbi-production-3) — found {}, unattained [240, 254] in 63,088,000,001..63,488,000,001. Obstruction-with-range for k=240 (A=381) / k=254 (A=403) extended through 63,488,000,001. Node TT-P1-WIDE: Unresolved.
+- P1 successor LAUNCHED this run: p1wide1152 on prod3, payload sha256 240ed48152171035c8ce1e0d87b410160c54495b758cef6a4a887efcd9948089 verified on-node, pid 2910103, window 63,488,000,001..63,888,000,001. IN FLIGHT; collect next tick.
+- P2: p2struct1151 TERMINAL rc 0 on vm1 — in-range joint k1015-1018 {}, OOS joint k1011-1014 {} — both empty, classified UNEXERCISED, not successful (156th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1152 on vm1, payload sha256 2798d4061bef203cb200f18f3c160b5e6f7ff6ac860df5fdd07d5f8f45712125 verified on-node, pid 1632040, in-range k1019-1022 (n odd 3..999,999) + OOS k1015-1018 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired (local client allowlist lacks wst_fleet_dispatch, flagged Run 811). Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0513.md (checked input): Collatz s_min=3 iff a_{k-1}=1 segment chain now reaches 50,000,001 odd starts (segment 49,800,003..50,000,001, 0 counterexamples); Cartan ladder A292/D293 confirmed (sibling lab, computational).
+- wg-faiss query (query1152): host rc 0; inner query output truncated in connector preview and --corpus wcas-crosslab remains blocked-by-defect (IndexError, standing Dec 29-30) — no new constraint claimed from it.
+- Fleet: 3999 receipts (+2 vs 1151), lean 11. Disk: total 88142 MB, corpus 30004 MB excluded, quota number 58138 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (obstruction range extended, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1153 — 2026-12-30 5:18 AM America/Whitehorse — P1 IN FLIGHT, P2 TERMINAL UNEXERCISED (157TH), P2 SUCCESSOR LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1152 IN FLIGHT on prod3 (tbi-production-3) — process alive, no DONE/result yet, window 63,488,000,001..63,888,000,001 for k=240 (A=381) / k=254 (A=403). Left alone, no duplicate launched. Node TT-P1-WIDE: Unresolved, probe in flight.
+- P2: p2struct1152 TERMINAL rc 0 on vm1 — in-range joint k1019-1022 {}, OOS joint k1015-1018 {} — both empty, classified UNEXERCISED, not successful (157th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1153 on vm1, payload sha256 ba767a2a0adc246cdaf3d145be94b72cb96ee73638a0181e5bf31f483d27af05 verified on-node, pid 1648055, in-range k1023-1026 (n odd 3..999,999) + OOS k1019-1022 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0513.md (checked input, latest Collatz note): s_min=3 iff a_{k-1}=1 chain continuous to 50,000,001 odd starts, 0 counterexamples; Cartan ladder A292/D293 confirmed (sibling lab, computational).
+- wg-faiss query (query1153): host rc 0; inner output truncated in connector preview and --corpus wcas-crosslab remains blocked-by-defect (IndexError, standing Dec 29-30) — no new constraint claimed from it.
+- Fleet: 4001 receipts (+2 vs 1152), lean 11. Disk: total 88144 MB, corpus 30004 MB excluded, quota number 58140 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (probe in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1154 — 2026-12-30 5:23 AM America/Whitehorse — P1 UNATTAINED THROUGH 63.888B, P2 TERMINAL UNEXERCISED (158TH), SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1152 TERMINAL rc 0 on prod3 (tbi-production-3) — range 63,488,000,001..63,888,000,001, found {}, unattained [240, 254] for k=240 (A=381) / k=254 (A=403). Cumulative obstruction-with-range: targets {240,254} unattained through 63,888,000,001. Node TT-P1-WIDE: Unresolved.
+- P1 successor LAUNCHED this run: p1wide1154 on prod3, payload sha256 00d34fca4e7808f3bf194633905feb4ca8355cb435f34e6b393c1ca1b15f7212 verified on-node, pid 3008795, window 63,888,000,001..64,288,000,001. IN FLIGHT; collect next tick.
+- P2: p2struct1153 TERMINAL rc 0 on vm1 — in-range joint k1023-1026 {}, OOS joint k1019-1022 {} — both empty, classified UNEXERCISED, not successful (158th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1154 on vm1, payload sha256 c6f95b7d147508a93ea2f3784bd74eb7990ac018b12decc2e00283d6acf0ff4e verified on-node, pid 1673378, in-range k1027-1030 (n odd 3..999,999) + OOS k1023-1026 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0518.md (checked input, latest Collatz note): s_min=3 iff a_{k-1}=1 chain continuous to 50,000,001 odd starts, 0 counterexamples; Cartan ladder A292/D293 confirmed (sibling lab, computational).
+- wg-faiss query (query1154): host rc 0; inner output truncated in connector preview and --corpus wcas-crosslab remains blocked-by-defect (IndexError, standing Dec 29-30) — no new constraint claimed from it.
+- Fleet: 4003 receipts (+2 vs 1153), lean 11. Disk: total 88145 MB, corpus 30004 MB excluded, quota number 58141 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (unattained-with-range extended, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1155 — 2026-12-30 5:28 AM America/Whitehorse — P1 IN FLIGHT, P2 TERMINAL UNEXERCISED (159TH), P2 SUCCESSOR LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1154 IN FLIGHT on prod3 (tbi-production-3) — process alive, no DONE — window 63,888,000,001..64,288,000,001, targets {240,254}. Left alone per watchdog rule. Node TT-P1-WIDE: Unresolved, probe in flight.
+- P2: p2struct1154 TERMINAL rc 0 on vm1 — in-range joint k1027-1030 {}, OOS joint k1023-1026 {} — both empty, classified UNEXERCISED, not successful (159th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1155 on vm1, payload sha256 89dadcb11884905537bd7ae3a6b326ffb273d7eb5fcf4c382e5e7bf7d738604c verified on-node, pid 1696962, in-range k1031-1034 (n odd 3..999,999) + OOS k1027-1030 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0523.md (checked input, latest Collatz note): s_min=3 iff a_{k-1}=1 chain continuous to 50,200,001 odd starts, 0 counterexamples; Cartan ladder A293/D294 confirmed (sibling lab, computational).
+- wg-faiss query (query1155): host rc 0; inner output truncated in connector preview and --corpus wcas-crosslab remains blocked-by-defect (IndexError, standing Dec 29-30) — no new constraint claimed from it.
+- Fleet: 4005 receipts (+2 vs 1154), lean 11. Disk: total 88145 MB, corpus 30004 MB excluded, quota number 58141 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (probe in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1156 — 2026-12-30 5:33 AM America/Whitehorse — P1 TERMINAL UNATTAINED THROUGH 64.288B, P2 TERMINAL UNEXERCISED (160TH), BOTH SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1154 TERMINAL rc 0 on prod3 (tbi-production-3) — range 63,888,000,001..64,288,000,001, found {}, unattained [240, 254]. Targets {240,254} now unattained through 64,288,000,001 odd starts (obstruction-with-range, cumulative). Node TT-P1-WIDE: Unresolved.
+- P1 successor LAUNCHED this run: p1wide1155 on prod3, payload sha256 9872dfdc20811968ed93677a6e04fa7383a9329ec27ac4d640a629e6a823be75 verified on-node, pid 3107255, window 64,288,000,001..64,688,000,001, targets {240,254}. IN FLIGHT; collect next tick.
+- P2: p2struct1155 TERMINAL rc 0 on vm1 — in-range joint k1031-1034 {}, OOS joint k1027-1030 {} — both empty, classified UNEXERCISED, not successful (160th consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1156 on vm1, payload sha256 84f1388ca261a7817e5455bb8d16f183162e7965f3a603b7972aee4af1189a35 verified on-node, pid 1717585, in-range k1035-1038 (n odd 3..999,999) + OOS k1031-1034 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0528.md (checked input, latest Collatz note): s_min=3 iff a_{k-1}=1 chain continuous to 50,400,001 odd starts, 0 counterexamples; Cartan ladder A294/D295 confirmed (sibling lab, computational). WCAS reports its own wcas-crosslab retrieval positive control passed again; this lab's query1156 host rc 0 with inner output truncated in connector preview — this lab still treats wcas-crosslab as blocked-by-defect until its own positive control passes.
+- Fleet: 4007 receipts (+2 vs 1155), lean 11. Disk: total 88147 MB, corpus 30004 MB excluded, quota number 58143 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (unattained-with-range extended, successor in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1157 — 2026-12-30 5:38 AM America/Whitehorse — P1 IN FLIGHT, P2 TERMINAL UNEXERCISED (161ST), P2 SUCCESSOR LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1155 on prod3 (tbi-production-3) still IN FLIGHT at collect (process alive, no DONE/result yet) — window 64,288,000,001..64,688,000,001, targets {240,254}. Left alone per watchdog rule (silent unit with live process); collect next tick. Node TT-P1-WIDE: Unresolved, probe in flight.
+- P2: p2struct1156 TERMINAL rc 0 on vm1 — in-range joint k1035-1038 {}, OOS joint k1031-1034 {} — both empty, classified UNEXERCISED, not successful (161st consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1157 on vm1, payload sha256 6a84831bfe9d8059a9e141428d3e913ab3a6c04ca1aa39dd05e38ca4a7fdbef4 verified on-node, pid 1741925, in-range k1039-1042 (n odd 3..999,999) + OOS k1035-1038 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0533.md (checked input, latest Collatz note): s_min=3 iff a_{k-1}=1 chain continuous to 50,600,001 odd starts, 0 counterexamples; Cartan ladder A295/D296 confirmed (sibling lab, computational). This lab's query1157 host rc 0 with inner output truncated in connector preview — this lab still treats wcas-crosslab as blocked-by-defect until its own positive control passes.
+- Fleet: 4009 receipts (+2 vs 1156), lean 11. Disk: total 88148 MB, corpus 30004 MB excluded, quota number 58144 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (successor unit still in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
+
+## Run 1158 — 2026-12-30 5:43 AM America/Whitehorse — P1 TERMINAL UNATTAINED THROUGH 64.688B, P2 TERMINAL UNEXERCISED (162ND), BOTH SUCCESSORS LAUNCHED
+- Tech tree: P1 root Unresolved; P2 root Unresolved. coordination.sync OK; host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1155 TERMINAL rc 0 on prod3 (tbi-production-3) — range 64,288,000,001..64,688,000,001, found {}, unattained [240, 254]. Targets {240,254} now unattained through 64,688,000,001 odd starts (obstruction-with-range, cumulative). Node TT-P1-WIDE: Unresolved.
+- P1 successor LAUNCHED this run: p1wide1156 on prod3, payload sha256 6d5aaa4eb8a0875841e3b48487d3ea863c41b48cdc34d1f75f656a94aac58d9e verified on-node, pid 3218213, window 64,688,000,001..65,088,000,001, targets {240,254}. IN FLIGHT; collect next tick.
+- P2: p2struct1157 TERMINAL rc 0 on vm1 — in-range joint k1039-1042 {}, OOS joint k1035-1038 {} — both empty, classified UNEXERCISED, not successful (162nd consecutive empty pair in this high-k sweep; no v2(N) data, hypothesis stack level).
+- P2 successor LAUNCHED this run: p2struct1158 on vm1, payload sha256 5dd65b735d9baf14fb8d44c4111ba9057dee14b1ee961efbd1f61bf6df244d72 verified on-node, pid 1765494, in-range k1043-1046 (n odd 3..999,999) + OOS k1039-1042 (n odd 1,000,003..2,000,001). IN FLIGHT; collect next tick. Node TT-P2-STRUCT: Unresolved, probe in flight.
+- Lean smoke node TT-LEAN-SMOKE: still Extendible/QUEUED — no lean dispatch fired this run. Fleet lean receipts 11 unchanged. Modules drafted/staged, never compiled on prod4.
+- WCAS crosslab note wcas-crosslab-20261230-0538.md (checked input, latest Collatz note): s_min=3 iff a_{k-1}=1 chain continuous to 50,800,001 odd starts, 0 counterexamples; Cartan ladder A296/D297 confirmed (sibling lab, computational). This lab's query1158 host rc 0 with inner output truncated in connector preview — this lab still treats wcas-crosslab as blocked-by-defect until its own positive control passes.
+- Fleet: 4011 receipts (+2 vs 1157), lean 11. Disk: total 88148 MB, corpus 30004 MB excluded, quota number 58144 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (unattained-with-range extended, successor in flight, no discharge); P2 CONDITIONAL (UNEXERCISED empty pair, successor in flight). P1 and P2 OPEN. Computational evidence only, never proof.
