@@ -6867,3 +6867,19 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558 (Cartan A407/D408; no change to lab's wide targets).
 - Fleet 4254 (lean 13); disk quota 58801 MB (total 88819 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1283 — 2026-12-30 4:13 PM America/Whitehorse
+- collect1283 rc0: sync healthy; P1 p1wide1281 terminal rc0 — range 89,888,000,001-90,288,000,001, found {}, targets {240,254} unattained (obstruction-with-range; cumulative unattained through 90,288,000,001). P2 p2struct1282 terminal rc0 empty both ranges (287th consecutive UNEXERCISED pair).
+- p1wide1282 was never launched (collatz1282p1 dir MISSING on prod3, verified check1283 rc0) — no lost receipt; the 1283 P1 unit covers the next range directly.
+- launch1283 rc0 both: P1 p1wide1283 prod3 pid 3349169 sha f0249150..., range 90,688,000,001-91,088,000,001; P2 p2struct1283 vm1 pid 1347014 sha 8415479b..., k1543-1546 + OOS k1539-1542 (result-dict key labels lag the ranges by one step; joint() args govern).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest crosslab note still 20261230-1558 in the collatz query view (a run238 Cartan/Mersenne file appeared in the prod4 glob; no change to wide targets).
+- Fleet 4256 (lean 13); disk quota 58802 MB (total 88820 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1284 — 2026-12-30 4:19 PM America/Whitehorse
+- collect1284 rc0: sync healthy; P1 p1wide1283 still in flight on prod3 (PROC_ALIVE True, no DONE/result at collect — left alone, not relaunched); P2 p2struct1283 terminal rc0 empty both ranges (288th consecutive UNEXERCISED pair; result-dict key labels lag by one step, joint() args k1543-1546 + OOS k1539-1542 govern).
+- Cumulative P1: targets {240,254} unattained through 90,288,000,001 (p1wide1281 receipt, run 1283); p1wide1283 range 90,688,000,001-91,088,000,001 receipt pending.
+- launch1284 rc0: P2 p2struct1284 vm1 pid 1376142 sha c6c708a3..., k1547-1550 + OOS k1543-1546. P1 next unit queued behind in-flight p1wide1283.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558 (Cartan A407/D408; no change to lab's wide targets).
+- Fleet 4258 (lean 13); disk quota 58803 MB (total 88821 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
