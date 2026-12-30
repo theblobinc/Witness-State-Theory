@@ -323,6 +323,46 @@ def _gcd(a, b):
     return a
 
 
+def fermat_monomial_rational_hodge(exp, hyp_deg: int) -> bool:
+    """Rational Betti admission gate for a Fermat middle monomial.
+
+    The monomial x^exp in the Fermat Jacobian ring (exp_i <= d-2,
+    sum exp = 3(d-2)) carries character alpha_i = exp_i + 1.  It lies
+    in a rational Hodge (2,2) class on the Fermat fourfold iff every
+    Galois conjugate is again of type (2,2): for every unit t mod d,
+    sum_i ((t*alpha_i) mod d) == 3d.  A rational-coefficient Jacobian
+    polynomial failing this for some monomial is a complex Hodge
+    object at best, not a rational Betti target."""
+    from math import gcd
+    alpha = [e + 1 for e in exp]
+    if any(a < 1 or a > hyp_deg - 1 for a in alpha):
+        return False
+    if sum(exp) != 3 * (hyp_deg - 2):
+        return False
+    return all(sum((t * a) % hyp_deg for a in alpha) == 3 * hyp_deg
+               for t in range(1, hyp_deg) if gcd(t, hyp_deg) == 1)
+
+
+def poly_is_rational_hodge_target(poly, hyp_deg: int) -> bool:
+    """True iff every monomial of the (reduced) Jacobian polynomial
+    passes the rational Hodge orbit gate."""
+    return bool(poly) and all(
+        fermat_monomial_rational_hodge(e, hyp_deg) for e in poly)
+
+
+def strong_lefschetz_sigma(hyp_deg: int) -> Poly:
+    """(x0+...+x5)^{3(d-2)} in the polynomial ring (unreduced)."""
+    lin: Poly = {}
+    for i in range(6):
+        e = [0] * 6
+        e[i] = 1
+        lin[tuple(e)] = Fraction(1)
+    out: Poly = {tuple([0] * 6): Fraction(1)}
+    for _ in range(3 * (hyp_deg - 2)):
+        out = poly_mul(out, lin)
+    return out
+
+
 def _bounded_series_coeff(c: int, k: int, e: int) -> int:
     """Coefficient of t^e in (1 + t + ... + t^c)^k by exact DP."""
     poly = [1]

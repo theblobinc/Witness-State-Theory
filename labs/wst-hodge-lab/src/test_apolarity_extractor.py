@@ -164,6 +164,27 @@ def test_closed_form_oracle_vs_engine_quartic():
             == complementary_kernel_dim_closed_form(4, e)
 
 
+def test_rationality_gate_quintic_negative_sextic_positive():
+    from apolarity_extractor import (fermat_hypersurface,
+                                     fermat_monomial_rational_hodge,
+                                     poly_is_rational_hodge_target,
+                                     strong_lefschetz_sigma)
+    # Review's quintic counterexample monomial: alpha=(1,2,2,2,4,4)
+    assert not fermat_monomial_rational_hodge((0, 1, 1, 1, 3, 3), 5)
+    r5 = JacobianRing(fermat_hypersurface(5), 6, gdeg=5)
+    red5 = r5.reduce(strong_lefschetz_sigma(5), 9)
+    basis5 = r5.piece(9)["basis_mons"]
+    poly5 = {basis5[i]: v for i, v in red5.items()}
+    assert (0, 1, 1, 1, 3, 3) in poly5
+    assert not poly_is_rational_hodge_target(poly5, 5)
+    # Sextic: units are {1,5} and every middle monomial passes.
+    r6 = JacobianRing(fermat_hypersurface(6), 6, gdeg=6)
+    red6 = r6.reduce(strong_lefschetz_sigma(6), 12)
+    basis6 = r6.piece(12)["basis_mons"]
+    poly6 = {basis6[i]: v for i, v in red6.items()}
+    assert poly_is_rational_hodge_target(poly6, 6)
+
+
 def test_rational_orbit_sum_apolarity():
     from apolarity_extractor import poly_add
     r = ring()
