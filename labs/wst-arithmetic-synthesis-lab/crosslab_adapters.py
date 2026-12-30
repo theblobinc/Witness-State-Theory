@@ -168,3 +168,13 @@ def _hodge_measurement(case):
     return measurement(case)
 SOURCES['hodge-research']=[_HODGE/'src'/n for n in ('cycle_certificates.py','characters.py','frontier.py','wcas_hodge.py')]+[MATH/'wst-memory-stack/PIN.json',_HODGE/'docs/replication-v2.md']+sorted(MEM.glob('wg_faiss*.py'))+sorted(MEM.glob('faiss_*.py'))
 ADAPTERS['hodge-research']=_hodge_measurement
+
+# WCAS Hodge geometry v2: apolarity/syzygy/determinantal/pairing workloads.
+def _hodge_geometry_measurement(case):
+    import sys
+    p=str(_HODGE/'src')
+    if p not in sys.path: sys.path.insert(0,p)
+    from wcas_hodge_geometry import geometry_measurement
+    return geometry_measurement(case)
+SOURCES['hodge-geometry-v2']=[_HODGE/'src'/n for n in ('apolarity_extractor.py','wcas_hodge_geometry.py')]+[_HODGE/'docs/APOLARITY_EXTRACTOR.md']
+ADAPTERS['hodge-geometry-v2']=_hodge_geometry_measurement

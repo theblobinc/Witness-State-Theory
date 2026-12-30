@@ -70,29 +70,57 @@ def partial(poly: Poly, var: int) -> Poly:
 
 
 def _rref(rows: list[dict[int, Fraction]], ncols: int):
-    """Sparse exact RREF. Returns (rows, pivot_cols)."""
-    rows = [dict(r) for r in rows if r]
+    """Sparse exact RREF with column indexing and shortest-row pivots.
+    Returns (rows, pivot_cols) in increasing pivot order."""
+    active = [dict(r) for r in rows if r]
+    # column -> set of active row indices containing it
+    col_rows: list[set] = [set() for _ in range(ncols)]
+    for i, r in enumerate(active):
+        for c in r:
+            if c < ncols:
+                col_rows[c].add(i)
     pivots: list[int] = []
-    r = 0
+    out: list[dict[int, Fraction]] = []
+    used = [False] * len(active)
     for c in range(ncols):
-        piv = next((i for i in range(r, len(rows)) if rows[i].get(c)), None)
-        if piv is None:
+        cand = [i for i in col_rows[c] if not used[i]]
+        if not cand:
             continue
-        rows[r], rows[piv] = rows[piv], rows[r]
-        inv = Fraction(1) / rows[r][c]
-        rows[r] = {k: v * inv for k, v in rows[r].items()}
-        for i in range(len(rows)):
-            if i != r and rows[i].get(c):
-                f = rows[i][c]
-                for k, v in rows[r].items():
-                    rows[i][k] = rows[i].get(k, Fraction(0)) - f * v
-                    if rows[i][k] == 0:
-                        del rows[i][k]
+        piv = min(cand, key=lambda i: len(active[i]))
+        used[piv] = True
+        prow = active[piv]
+        inv = Fraction(1) / prow[c]
+        prow = {k: v * inv for k, v in prow.items()}
+        # eliminate c from already-chosen pivot rows (back-substitution)
+        for j, orow in enumerate(out):
+            if orow.get(c):
+                f = orow[c]
+                for k, v in prow.items():
+                    orow[k] = orow.get(k, Fraction(0)) - f * v
+                    if orow.get(k) == 0:
+                        orow.pop(k, None)
+                out[j] = orow
+        # eliminate c from remaining active rows containing c
+        for i in list(col_rows[c]):
+            if used[i] or i == piv:
+                continue
+            row = active[i]
+            if not row.get(c):
+                continue
+            f = row[c]
+            for k in list(row):
+                col_rows[k].discard(i)
+            for k, v in prow.items():
+                row[k] = row.get(k, Fraction(0)) - f * v
+                if row.get(k) == 0:
+                    row.pop(k, None)
+            active[i] = row
+            for k in row:
+                if k < ncols:
+                    col_rows[k].add(i)
+        out.append(prow)
         pivots.append(c)
-        r += 1
-        if r == len(rows):
-            break
-    return rows[:r], pivots
+    return out, pivots
 
 
 class JacobianRing:
@@ -293,6 +321,24 @@ def _gcd(a, b):
     while b:
         a, b = b, a % b
     return a
+
+
+def sparse_socle_pairing_fermat(a: Poly, b: Poly, hyp_deg: int,
+                                nvar: int = 6) -> Fraction:
+    """Socle coefficient of ``a*b`` in the Fermat Jacobian ring by the
+    complementary-exponent dot product: the socle monomial is
+    ``(d-2, ..., d-2)``, so the coefficient is
+    ``sum_nu a_nu * b_{(d-2,...,d-2)-nu}``.  Precondition: ``a`` and
+    ``b`` are represented with exponents `<= d-2` (quotient basis).
+    This is the raw socle coordinate `tau`, not the Betti-normalized
+    intersection pairing."""
+    top = tuple([hyp_deg - 2] * nvar)
+    total = Fraction(0)
+    for e, c in a.items():
+        comp = tuple(top[i] - e[i] for i in range(nvar))
+        if comp in b:
+            total += c * b[comp]
+    return total
 
 
 def fermat_hypersurface(deg: int, nvar: int = 6) -> Poly:
