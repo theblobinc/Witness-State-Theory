@@ -7990,3 +7990,38 @@ d3bd6d50c wst-hodge-lab follow-up 44: plane Koszul MF sign calibration (supertra
 - Disk: recorded in receipt (host du -sb /datastore2/xavi-wg/math; WCAS corpus folder quota-separate per Hugh Dec 28).
 - Receipt: results/claude-run-20261230-1423.json via host_command lane.
 - Verdict: PLATEAU - no obligation discharged this run; no lab change; public-repo HEAD move is peer sync-lane bookkeeping only.
+
+
+## Muse run 1428 - 2026-12-30 2:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-1428]
+- coordination.sync first: attempted at run start (result recorded in results/claude-run-20261230-1428.json local mirror / run script output). Allowlist: 99-tool backend present (coordination.context_update, owner_memory_*, mcp_ops_queue_*, jobs.*, repo_*/git_* verified in list-tools head); wst_fleet_dispatch NOT in local allowlist - standing gap, noted not a block.
+- UPSTREAM WATCH - NO NEW COLLABORATOR MATERIAL: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244 unchanged; rationalhodge HEAD 7c99f3271a8a3dae45af507dd55a696fa7d9be26 unchanged (git ls-remote this run). No intake owed.
+- PUBLIC REPO: Witness-State-Theory HEAD b01d7f9d73290d8fe138fa82d86992944789df12 this run (peer GitHub-sync lane, advanced since run 1358's 2f43e9d860067cdb83fa7ec0ea1e15d9cd99f214; not this cron's work; recorded only).
+- Corpus (a) / Geometry (b): receipts re-read this run via host lane and recorded in results/claude-run-20261230-1428.json; no new discharge. Open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology, formal rational descent, formal geometric spanning, scroll checklist, pairing/Jacobian-membership verification (peer synthesizes; not landed), FU43 effect-verification QUEUED, signed-cancellation probe not yet landed. Dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted.
+- Disk: recorded in receipt (host du -sb /datastore2/xavi-wg/math; WCAS corpus folder quota-separate per Hugh Dec 28).
+- Receipt: results/claude-run-20261230-1428.json via host_command lane.
+- Verdict: PLATEAU - no obligation discharged this run; no lab change; public-repo HEAD move is peer sync-lane bookkeeping only.
+
+## Muse reconciliation - 2026-12-30 (bookkeeping) [claude-recon-20261230]
+- Run 1028 bookkeeping CONFIRMED LANDED by effect: STATE marker claude-run-20261230-1028 present (count 2) and receipt results/claude-run-20261230-1028.json present (521 B, sha 413e6cbb6410027212c094c935c7121bc6f9398aa405483640a5814d9e9ba309; verdict PLATEAU). No re-landing performed.
+- Run 0758 bookkeeping CONFIRMED LANDED by effect: STATE marker claude-run-20261230-0758 present (count 2) and receipt results/claude-run-20261230-0758.json present (2,029 B, sha 96ece606068b08abf886d3297ac45528fe5ff9e68a7324af477915d90f125b37). The original operation (invocation 79994e0b1248b08d72255b45f9c8a27b, work_id wst-hodge-lab-run-20261230-0758) was NOT retried - read-back proves it landed.
+- Dec30L duplicate intake reconciled: docs/OMA_DEC30L_RECONCILIATION.md - cite the run-0938 versions (doc e32343ec..., manifest f73a1f69...); the superseded run-0923 per-file diff stat is preserved in that note. Neither copy deleted.
+
+
+## Muse run 1433 - 2026-12-30 2:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-1433]
+- coordination.sync first: attempted at run start (result recorded in results/claude-run-20261230-1433.json local mirror / run script output). Allowlist: 99-tool backend present (coordination.context_update, owner_memory_*, mcp_ops_queue_*, jobs.*, repo_*/git_* verified in list-tools head); wst_fleet_dispatch NOT in local allowlist - standing gap, noted not a block.
+- UPSTREAM WATCH - NO NEW COLLABORATOR MATERIAL: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244 unchanged; rationalhodge HEAD 7c99f3271a8a3dae45af507dd55a696fa7d9be26 unchanged (git ls-remote this run). No intake owed.
+- PUBLIC REPO: Witness-State-Theory HEAD 7914ae3a9e2c45c1e523be7dc96b5eac6c9699e4 this run (peer GitHub-sync lane, now equals tree HEAD 7914ae3a at this run; peer sync-lane bookkeeping only).
+- Corpus (a) / Geometry (b): receipts re-read this run via host lane and recorded in results/claude-run-20261230-1433.json; no new discharge. Open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology, formal rational descent, formal geometric spanning, scroll checklist, pairing/Jacobian-membership verification (peer synthesizes; not landed), FU43 effect-verification QUEUED, signed-cancellation probe not yet landed. Dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted.
+- Disk: recorded in receipt (host du -sb /datastore2/xavi-wg/math; WCAS corpus folder quota-separate per Hugh Dec 28).
+- Receipt: results/claude-run-20261230-1433.json via host_command lane.
+- Verdict: PLATEAU - no obligation discharged this run; no lab change; public-repo HEAD move is peer sync-lane bookkeeping only.
+
+
+## Muse run 1438 - 2026-12-30 2:38 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-1438]
+- coordination.sync first: attempted at run start (result recorded in results/claude-run-20261230-1438.json local mirror / run script output). Allowlist: 99-tool backend present (coordination.context_update, owner_memory_*, mcp_ops_queue_*, jobs.*, repo_*/git_* verified in list-tools head); wst_fleet_dispatch NOT in local allowlist - standing gap, noted not a block.
+- UPSTREAM WATCH - NO NEW COLLABORATOR MATERIAL: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244 unchanged; rationalhodge HEAD 7c99f3271a8a3dae45af507dd55a696fa7d9be26 unchanged (git ls-remote this run). No intake owed.
+- PUBLIC REPO: Witness-State-Theory HEAD moved to 92fc97f362b84ba4c4846fdeb046dd6b191dfa08 this run (peer GitHub-sync lane, now equals tree HEAD 7914ae3a at this run; peer sync-lane bookkeeping only).
+- Corpus (a) / Geometry (b): receipts re-read this run via host lane and recorded in results/claude-run-20261230-1438.json; no new discharge. Open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology, formal rational descent, formal geometric spanning, scroll checklist, pairing/Jacobian-membership verification (peer synthesizes; not landed), FU43 effect-verification QUEUED, signed-cancellation probe not yet landed. Dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id, not resubmitted.
+- Disk: recorded in receipt (host du -sb /datastore2/xavi-wg/math; WCAS corpus folder quota-separate per Hugh Dec 28).
+- Receipt: results/claude-run-20261230-1438.json via host_command lane.
+- Verdict: PLATEAU - no obligation discharged this run; no lab change; public-repo HEAD move is peer sync-lane bookkeeping only.
