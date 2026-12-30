@@ -13,8 +13,9 @@ behalf; stage lab updates for their review.
   `patrickkelava1994-bot` (Hodge batches land here first)
 - https://github.com/PhantasticUniverse/formal-research/tree/main/papers/hodge-conjecture
   (Xavier Butler; six preprint tracks with exact verifiers; head
-  `476511efadf16e18e639bbe17e5ae4c6b8ea21d1` at intake 2026-12-30;
-  see `docs/PHANTASTIC_FORMAL_RESEARCH_INTAKE.md`; license NOASSERTION,
+  `905cbc79bb` at tracks 7-8 intake 2026-12-30 (prior `476511ef`);
+  see `docs/PHANTASTIC_FORMAL_RESEARCH_INTAKE.md` and
+  `docs/PHANTASTIC_TRACKS_7_8_INTAKE.md`; license NOASSERTION,
   cite rather than redistribute)
 
 ## Baseline at 2026-12-30 (last check, Muse)
