@@ -6897,3 +6897,33 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558, no change to wide targets.
 - Fleet 4262 (lean 13); disk quota 59224 MB (total 89242 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1287 — 2026-12-30 4:33 PM America/Whitehorse
+- collect1287 rc0: sync healthy; P1 p1wide1285 terminal rc0 on prod3 range 91,088,000,001-91,488,000,001 found {} — wide targets {240,254} unattained through 91,488,000,001 (obstruction-with-range); P2 p2struct1286 terminal rc0 on vm1 empty both ranges (291st consecutive UNEXERCISED pair; inrange k1555-1558, OOS k1551-1554).
+- launch1287 rc0 (parallel): P1 p1wide1287 prod3 pid 3603454 sha 7cce17aa..., range 91,488,000,001-91,888,000,001; P2 p2struct1287 vm1 pid 1474220 sha 41baa8ef..., k1559-1562 + OOS k1555-1558.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558, no change to wide targets.
+- Fleet 4266 (lean 13); disk quota 59234 MB (total 89252 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1288 — 2026-12-30 4:38 PM America/Whitehorse
+- collect1288 rc0: sync healthy; P1 p1wide1287 still in flight on prod3 (alive, no DONE) — not re-launched; P2 p2struct1287 terminal rc0 on vm1 empty both ranges (292nd consecutive UNEXERCISED pair; inrange k1559-1562, OOS k1555-1558).
+- launch1288 rc0: P2 p2struct1288 vm1 pid 1511229 sha 6298eeba..., k1563-1566 + OOS k1559-1562. P1 not launched (unit in flight).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1558, no change to wide targets.
+- Fleet 4269 (lean 13); disk quota 59350 MB (total 89368 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1289 — 2026-12-30 4:43 PM America/Whitehorse
+- collect1289 rc0: sync healthy; P1 p1wide1287 TERMINAL rc0 on prod3, range [91488000001, 91888000001], found {}, unattained {240, 254} — cumulative unattained through 91,888,000,001 (obstruction-with-range). P2 p2struct1288 terminal rc0 on vm1 empty both ranges (293rd consecutive UNEXERCISED pair; inrange k1563-1566, OOS k1559-1562).
+- launch1289 rc0 (parallel): P1 p1wide1289 prod3 pid 3759441 sha 7b70f5a6..., range [91888000001, 92288000001], targets {240, 254}; P2 p2struct1289 vm1 pid 1548677 sha 2e5b2e2e..., k1567-1570 + OOS k1563-1566.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1628, no change to wide targets.
+- Fleet 4271 (lean 13); disk quota 59362 MB (total 89380 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1290 — 2026-12-30 4:48 PM America/Whitehorse
+- collect1290 rc0: sync healthy; P1 p1wide1289 STILL IN FLIGHT on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, not re-launched; its range [91888000001, 92288000001] remains the open P1 window, cumulative unattained {240, 254} through 91,888,000,001 stands. P2 p2struct1289 terminal rc0 on vm1 empty both ranges (294th consecutive UNEXERCISED pair; inrange k1567-1570, OOS k1563-1566).
+- launch1290 rc0: P2 p2struct1290 launched on vm1 pid 1575088 sha cb70f35d..., k1571-1574 + OOS k1567-1570. P1 launch held this run only because its unit is verifiably alive (not a park of the root).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest notes are the L2S corpus collection registration (20261230), no change to wide targets {240, 254}.
+- Fleet 4272 (lean 13); disk quota 59359 MB (total 89377 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+- Dec 30, 2026 frontier scan (Hugh-supplied context, Dec 30 2026): docs/FRONTIER-SCAN-20261230-HUGH-CONTEXT.md (sha256 c7857f31eb9c950bf18410cee54c4bea82f38d3e76999ab83af9d56b3de42be6) - 1 lead (operational-calculus generating-function recurrence test on non-descending prefix counts, n=703/k=94 window), video no-hits: Fredholm determinant, Riemann-Hilbert, CNNs; transcript typed-zero/bijective note sharpens standing witness-typing practice. WCAS handoff work_id wcas-collatz-hugh-context-20261230.
