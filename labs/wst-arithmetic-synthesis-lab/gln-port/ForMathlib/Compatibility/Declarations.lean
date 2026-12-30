@@ -216,6 +216,24 @@ set_option backward.isDefEq.respectTransparency false in
 
 variable {M₁ M₂ M₃ M₄}
 
+
+/-- Port fix (Dec 30, 2026): the carrier of the restrictScalars object at M.obj Y
+is definitionally the carrier of M.obj Y (restrictScalars is built as ModuleCat.of over
+the same carrier, with a compHom module structure for the restricted ring), so it
+carries the original R.obj Y-module structure of M.obj Y. Mathlib 4.35.0 registers no
+instance for this shape, which blocked tensorObj_map_tmul at the tmul over R.obj Y in
+its statement (225:4, lean.synthInstanceFailed). This instance supplies exactly that
+original structure: it is inferInstanceAs of the module structure of M.obj Y, so it
+changes no statement and no proof. The ring hom must be written in the elaborated form
+(RingCat.Hom.hom of the forgetful composite's map) for typeclass resolution to match
+it against the goal; the (R.map f).hom form does not match. -/
+noncomputable instance module_objY_restrictScalars {X Y : Cᵒᵖ} (f : X ⟶ Y)
+    (M : PresheafOfModules.{u} (R ⋙ forget₂ _ _)) :
+    Module (R.obj Y)
+      ((ModuleCat.restrictScalars
+        (RingCat.Hom.hom ((R ⋙ forget₂ CommRingCat RingCat).map f))).obj (M.obj Y)) :=
+  inferInstanceAs (Module (R.obj Y) (M.obj Y))
+
 set_option backward.isDefEq.respectTransparency false in
 @[simp]
 lemma tensorObj_map_tmul {X Y : Cᵒᵖ} (f : X ⟶ Y) (m₁ : M₁.obj X) (m₂ : M₂.obj X) :

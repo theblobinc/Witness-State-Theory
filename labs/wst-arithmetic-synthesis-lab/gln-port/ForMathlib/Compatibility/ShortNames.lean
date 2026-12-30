@@ -1964,7 +1964,7 @@ theorem RelIso.cof_eq_lift.{u, v} {α : Type u} {β : Type v} [Preorder α] [Pre
   apply _root_.OrderIso.lift_cof_congr <;> assumption
 
 theorem Relation.map_transitive.{u_1, u_2} {α : Type u_1} {β : Type u_2} {r : α → α → Prop} [IsTrans α r] {f : α → β} (hf : ∀ (x y : α), f x = f y → r x y) : IsTrans β (Relation.Map r f f) := by
-  apply _root_.Relation.isTrans_map <;> assumption
+  apply _root_.IsTrans.map <;> assumption
 
 theorem Relation.reflTransGen_of_transitive_reflexive.{u_1} {α : Type u_1} {r r' : α → α → Prop} [Std.Refl r] [IsTrans α r] (h : r' ≤ r) : Relation.ReflTransGen r' ≤ r := by
   apply _root_.Relation.reflTransGen_le_of_le <;> assumption

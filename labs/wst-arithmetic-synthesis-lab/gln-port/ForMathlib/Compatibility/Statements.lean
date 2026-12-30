@@ -162,7 +162,7 @@ theorem CompatibilityTheory.MeasureTheory.eLpNorm_eq_eLpNorm'.{u_1, u_2} {α : T
   apply _root_.MeasureTheory.eLpNorm_eq_eLpNorm' <;> assumption
 
 theorem CompatibilityTheory.MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm.{u_1, u_2} {α : Type u_1} {ε : Type u_2} {m0 : MeasurableSpace α} {p : ENNReal} [ENorm ε] [TopologicalSpace ε] {μ : MeasureTheory.Measure α} (hp_ne_zero : p ≠ (0 : ENNReal)) (hp_ne_top : p ≠ ⊤) {f : α → ε} (hnew0 : MeasureTheory.AEStronglyMeasurable f μ := by first | assumption | fun_prop | measurability) : MeasureTheory.eLpNorm f p μ = (∫⁻ (x : α), ‖f x‖ₑ ^ ENNReal.toReal p ∂μ) ^ ((1 : ℝ) / ENNReal.toReal p) := by
-  apply _root_.MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm <;> assumption
+  apply _root_.MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm_toReal <;> assumption
 
 theorem CompatibilityTheory.MeasureTheory.eLpNorm_mono_enorm.{u_1, u_2, u_3} {α : Type u_1} {ε : Type u_2} {ε' : Type u_3} {m0 : MeasurableSpace α} {p : ENNReal} {μ : MeasureTheory.Measure α} [ENorm ε] [ENorm ε'] [TopologicalSpace ε] [TopologicalSpace ε'] {f : α → ε} {g : α → ε'} (h : ∀ (x : α), ‖f x‖ₑ ≤ ‖g x‖ₑ) (hnew0 : MeasureTheory.AEStronglyMeasurable f μ := by first | assumption | fun_prop | measurability) : MeasureTheory.eLpNorm f p μ ≤ MeasureTheory.eLpNorm g p μ := by
   apply _root_.MeasureTheory.eLpNorm_mono_enorm <;> assumption
@@ -207,7 +207,7 @@ theorem CompatibilityTheory.MeasureTheory.eLpNorm_indicator_sub_le_of_dist_bdd.{
   apply _root_.MeasureTheory.eLpNorm_indicator_sub_le_of_dist_bdd <;> assumption
 
 theorem CompatibilityTheory.MeasureTheory.eLpNorm_indicator_le.{u_1, u_7} {α : Type u_1} {m0 : MeasurableSpace α} {p : ENNReal} {μ : MeasureTheory.Measure α} {ε : Type u_7} [TopologicalSpace ε] [ESeminormedAddMonoid ε] {s : Set α} (f : α → ε) (hnew0 : MeasurableSet s := by first | assumption | fun_prop | measurability) : MeasureTheory.eLpNorm (Set.indicator s f) p μ ≤ MeasureTheory.eLpNorm f p μ := by
-  apply _root_.MeasureTheory.eLpNorm_indicator_le <;> assumption
+  exact _root_.MeasureTheory.eLpNorm_indicator_le f hnew0.nullMeasurableSet
 
 theorem CompatibilityTheory.MeasureTheory.eLpNorm_sub_le_of_dist_bdd.{u_1, u_9} {α : Type u_1} {m0 : MeasurableSpace α} {p : ENNReal} {s : Set α} {β : Type u_9} [NormedAddCommGroup β] (μ : MeasureTheory.Measure α := by volume_tac) (hp : p ≠ ⊤) (hs : MeasurableSet s) {c : ℝ} (hc : (0 : ℝ) ≤ c) {f g : α → β} (h : ∀ (x : α), Dist.dist (f x) (g x) ≤ c) (hs₁ : Function.support f ⊆ s) (hs₂ : Function.support g ⊆ s) (hnew0 : MeasureTheory.NullMeasurableSet s μ := by first | assumption | fun_prop | measurability) (hnew1 : MeasureTheory.AEStronglyMeasurable (f - g) μ := by first | assumption | fun_prop | measurability) : MeasureTheory.eLpNorm (f - g) p μ ≤ ENNReal.ofReal c * (μ : Set α → ENNReal) s ^ ((1 : ℝ) / ENNReal.toReal p) := by
   apply _root_.MeasureTheory.eLpNorm_sub_le_of_dist_bdd <;> assumption
