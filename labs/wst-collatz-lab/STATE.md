@@ -6667,3 +6667,11 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - P2: p2struct1255 terminal rc 0 — in-range joint k1431-1434 {} and OOS k1427-1430 {} — 260th consecutive UNEXERCISED pair (empty, not successful). Successor p2struct1256 launched vm1 pid 509645, sha d619fe1bc7334a37c1ac6dacbf910ca31cfc5a0788250ff9011eaeb29902bd31, k1435-1438 in-range + OOS k1431-1434, in flight.
 - wg-faiss wcas-crosslab query ran rc 0 (positive control, query1256); latest WCAS crosslab note 20261230-1353.
 - Verdicts: P1 CONDITIONAL (in-flight unit, no discharge), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN. Routine increments only.
+
+## Run 1257 — 2026-12-30 2:03 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1255 TERMINAL rc 0 on prod3, range [84288000001, 84688000001], found {} — targets {240, 254} unattained through 84,688,000,001 (obstruction-with-range). Successor p1wide1257 launched prod3 pid 1574718, sha 39641f985ae7b159ff15f20837c20ed41ee515b6316bc9efea16ef3645fd36f4, range 84,688,000,001–85,088,000,001, in flight.
+- P2: p2struct1256 TERMINAL rc 0 on vm1, inrange k1435-1438 {} / oos k1431-1434 {} — UNEXERCISED, 261st consecutive empty pair. Successor p2struct1257 launched vm1 pid 544792, sha 7109f10bf04404909d4d861838b4ee8ba7365b7806b98eb1006dba30f704f1c3, k1439-1442 + OOS k1435-1438, in flight.
+- WCAS crosslab latest note 20261230-1358 (from collect glob). This lab's query1257 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
+- Fleet receipts 4213 (lean 11). Disk: math tree total 88746 MB, corpus 30018 MB excluded → quota 58728 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (obstruction range extended; no new discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
