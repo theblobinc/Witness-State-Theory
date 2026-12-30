@@ -6757,3 +6757,11 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query: wcas-crosslab query_index rc 0 (positive control passes, envelope hits returned); WCAS latest note 20261230-1448 (Projection Cartan A396/D397 — checked input, no Collatz action required this run).
 - Fleet receipts 4234 (lean 12); disk quota (math tree excl. WCAS corpus) 58,759 MB of 100 GB (total 88,777 MB, corpus 30,018 MB).
 - Verdicts: P1 CONDITIONAL (attainment range extended, no discharge), P2 CONDITIONAL (271st UNEXERCISED pair, no shrinkage). P1/P2 OPEN.
+
+## Run 1268 — 2026-12-30 2:58 PM America/Whitehorse
+- Collect: sync healthy. P1 p1wide1267 (prod3) still IN FLIGHT (process alive, no DONE/result yet) — left alone per watchdog rule, no successor launched, no re-mint. Its range 86,688,000,001–87,088,000,001 remains pending; envelope targets {240,254} unattained through 86,688,000,001 (last terminal range).
+- P2 p2struct1267 (vm1) terminal rc 0: inrange_joint_k1479_1482 {} and oos_joint_k1475_1478 {} — empty both ranges, 272nd consecutive UNEXERCISED pair (classified UNEXERCISED, not successful).
+- Launch: P2 successor p2struct1268 on vm1 pid 909621, sha 3a16108a58168e63c74a7b80636c72192c1ff852d7dbab832bb2c8746be54f9b, k1483-1486 inrange + k1479-1482 OOS; in flight. P1 successor QUEUED behind in-flight p1wide1267 (same unit, not a new identity).
+- Query: wcas-crosslab query_index rc 0 (positive control passes, envelope hits returned); WCAS latest notes 20261230-1448 and 20261230-arxiv2404.07891 (paper staged into WCAS corpus per Hugh's Dec 30 directive — checked input, no Collatz action required this run).
+- Fleet receipts 4236 (lean 12); disk quota (math tree excl. WCAS corpus) 58,760 MB of 100 GB (total 88,778 MB, corpus 30,018 MB).
+- Verdicts: P1 CONDITIONAL (in-flight unit pending, no discharge), P2 CONDITIONAL (272nd UNEXERCISED pair, no shrinkage). P1/P2 OPEN.
