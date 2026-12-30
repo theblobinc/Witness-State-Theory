@@ -139,7 +139,7 @@ def ambient_chern_through_h2(res) -> dict:
             "primitive_ch2_from_ambient_bundles": str(coeffs[2])}
 
 
-def first_homotopy(res, F=None, pairs=None) -> dict:
+def first_homotopy(res, F=None, pairs=None, return_matrix: bool = False) -> dict:
     """Solve psi*S1 + h0*phi = F*I_6 for cubic-form matrix S1 (8x6)."""
     from sympy import Rational
     from sympy.polys.domains import QQ
@@ -206,6 +206,7 @@ def first_homotopy(res, F=None, pairs=None) -> dict:
         flat = []
     # exact verification
     verified = False
+    S1 = None
     if solvable:
         S1 = [[dict() for _ in range(6)] for _ in range(npsi)]
         for k in range(npsi):
@@ -222,9 +223,126 @@ def first_homotopy(res, F=None, pairs=None) -> dict:
                     tot = poly_add(tot, poly_mul(psi[k][i], S1[k][j]))
                 target = F if i == j else {}
                 verified &= (tot == target)
-    return {"homotopy_solvable": solvable, "homotopy_verified_exactly": verified,
+    out = {"homotopy_solvable": solvable, "homotopy_verified_exactly": verified,
+           "unknowns": nunk, "equations": len(keys),
+           "identity": "psi*S1 + h0*phi = F*I_6 with S1 cubic, h0 from F=sum q_i h_i"}
+    if return_matrix:
+        out["S1"] = S1
+    return out
+
+
+def second_homotopy(res, F=None, pairs=None) -> dict:
+    """Solve simultaneously theta*h2 + S1*psi = F*I_8 and h2*theta =
+    F*I_3 for cubic-entry h2 (3x8), completing the null-homotopy of
+    multiplication by F on the scroll resolution."""
+    from sympy import Rational
+    from sympy.polys.domains import QQ
+    from sympy.polys.matrices import DomainMatrix
+    if F is None:
+        F, pairs = scroll_quartic()
+    first = first_homotopy(res, F, pairs, return_matrix=True)
+    if not first["homotopy_verified_exactly"]:
+        return {"solvable": False, "reason": "first homotopy unavailable"}
+    S1 = first["S1"]            # S1[k][j], k in 0..7, j in 0..5
+    psi = res["psi_cols"]       # psi[j][i]
+    theta = res["theta_cols"]   # theta[l][a], l in 0..2, a in 0..7
+    npsi, nth = len(psi), len(theta)
+    mons3 = monomials(6, 3)
+    mons4 = monomials(6, 4)
+    idx4 = {m: i for i, m in enumerate(mons4)}
+
+    def uidx(k, a, ci):
+        return (k * npsi + a) * len(mons3) + ci
+
+    eqs: dict = {}
+
+    def add_term(key, u, coeff):
+        d = eqs.setdefault(key, {})
+        d[u] = d.get(u, Fraction(0)) + coeff
+
+    def add_rhs(key, poly_delta):
+        for e, c in poly_delta.items():
+            kk = key + (idx4[e],)
+            d = eqs.setdefault(kk, {})
+            d["rhs"] = d.get("rhs", Fraction(0)) + c
+
+    # (1) theta*h2 = F*I_8 - S1*psi  (entries a,b in 0..7)
+    for a in range(npsi):
+        for b in range(npsi):
+            rhs_poly = {}
+            if a == b:
+                for e, c in F.items():
+                    rhs_poly[e] = rhs_poly.get(e, Fraction(0)) + c
+            for j in range(6):
+                for e, c in poly_mul(S1[a][j], psi[b][j]).items():
+                    rhs_poly[e] = rhs_poly.get(e, Fraction(0)) - c
+            add_rhs(("A", a, b), rhs_poly)
+            for k in range(nth):
+                for e1, c1 in theta[k][a].items():
+                    for ci, m1 in enumerate(mons3):
+                        e = tuple(e1[t] + m1[t] for t in range(6))
+                        add_term(("A", a, b, idx4[e]), uidx(k, b, ci), c1)
+    # (2) h2*theta = F*I_3  (entries k,l in 0..2)
+    for k in range(nth):
+        for l in range(nth):
+            if k == l:
+                add_rhs(("B", k, l), dict(F))
+            for a in range(npsi):
+                for e1, c1 in theta[l][a].items():
+                    for ci, m1 in enumerate(mons3):
+                        e = tuple(e1[t] + m1[t] for t in range(6))
+                        add_term(("B", k, l, idx4[e]), uidx(k, a, ci), c1)
+    keys = sorted(eqs, key=str)
+    nunk = nth * npsi * len(mons3)
+    aug_rows = {}
+    rhs = []
+    for rn, key in enumerate(keys):
+        r = dict(eqs[key])
+        rv = r.pop("rhs", Fraction(0))
+        rhs.append(rv)
+        row = {j: Rational(v.numerator, v.denominator)
+               for j, v in r.items() if v}
+        if rv:
+            row[nunk] = Rational(rv.numerator, rv.denominator)
+        if row:
+            aug_rows[rn] = row
+    dm = DomainMatrix(aug_rows, (len(keys), nunk + 1), QQ)
+    rref, pivots = dm.rref()
+    rd = dict(rref.rep.items())
+    flat = [Fraction(0)] * nunk
+    solvable = True
+    for ri, pc in enumerate(pivots):
+        if pc == nunk:
+            solvable = False
+            break
+        flat[pc] = Fraction(str(rd.get(ri, {}).get(nunk, 0)))
+    verified = False
+    if solvable:
+        h2 = [[dict() for _ in range(npsi)] for _ in range(nth)]
+        for k in range(nth):
+            for a in range(npsi):
+                for ci, m1 in enumerate(mons3):
+                    v = flat[uidx(k, a, ci)]
+                    if v:
+                        h2[k][a][m1] = v
+        verified = True
+        for a in range(npsi):
+            for b in range(npsi):
+                tot = {}
+                for k in range(nth):
+                    tot = poly_add(tot, poly_mul(theta[k][a], h2[k][b]))
+                for j in range(6):
+                    tot = poly_add(tot, poly_mul(S1[a][j], psi[b][j]))
+                verified &= (tot == (F if a == b else {}))
+        for k in range(nth):
+            for l in range(nth):
+                tot = {}
+                for a in range(npsi):
+                    tot = poly_add(tot, poly_mul(h2[k][a], theta[l][a]))
+                verified &= (tot == (F if k == l else {}))
+    return {"solvable": solvable, "verified_exactly": verified,
             "unknowns": nunk, "equations": len(keys),
-            "identity": "psi*S1 + h0*phi = F*I_6 with S1 cubic, h0 from F=sum q_i h_i"}
+            "identities": "theta*h2 + S1*psi = F*I_8 and h2*theta = F*I_3"}
 
 
 def audit() -> dict:
@@ -236,6 +354,9 @@ def audit() -> dict:
             "generic_ranks": generic_ranks(res),
             "ambient_chern": ambient_chern_through_h2(res),
             "first_homotopy": first_homotopy(res),
-            "scope": ("exact Eagon-Northcott resolution + first MF "
-                      "homotopy over QQ; full period-2 MF assembly and "
-                      "sheaf extraction remain next steps")}
+            "second_homotopy": second_homotopy(res),
+            "scope": ("exact Eagon-Northcott resolution + complete "
+                      "null-homotopy of F (h0, S1, h2) over QQ: the "
+                      "input data for the period-2 matrix factorization "
+                      "of O_S over X; folded MF matrices and sheaf "
+                      "Chern extraction remain next steps")}

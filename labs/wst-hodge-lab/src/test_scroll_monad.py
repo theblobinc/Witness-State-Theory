@@ -5,7 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from scroll_monad import (ambient_chern_through_h2, first_homotopy,
-                          generic_ranks, scroll_resolution)
+                          generic_ranks, scroll_resolution, second_homotopy)
 
 
 def test_scroll_resolution_exact():
@@ -31,3 +31,10 @@ def test_first_mf_homotopy_exact():
     out = first_homotopy(res)
     assert out["homotopy_solvable"] is True
     assert out["homotopy_verified_exactly"] is True
+
+
+def test_second_mf_homotopy_exact():
+    res = scroll_resolution()
+    out = second_homotopy(res)
+    assert out["solvable"] is True
+    assert out["verified_exactly"] is True
