@@ -24,10 +24,39 @@ Scope: formal power-series transport of one explicit linear
 cycle off the Fermat locus. Algebraization (existence of an
 algebraic line family over a curve germ through the Hilbert
 scheme) and the Hodge-class transport statement in a smooth
-family are standard next steps, not asserted here. The same
-probe template applies to higher-codimension pair-join linear
-spaces on Fermat fourfolds, where the graph-slice operator is
-the normal-bundle `H^0` map and surjectivity becomes a genuine
-question — that is the next deformation work package.
+family are standard next steps, not asserted here.
+
+## Fourfold follow-up (loop iteration 3)
+
+`src/fermat_fourfold_deformation.py` runs the same probe for the
+pair-join linear plane on the Fermat cubic fourfold over
+`Q(sqrt(-3))`. There the operator
+`(A,B,C) -> -3 zeta^2 (u^2 A + v^2 B + w^2 C)` is injective with
+image exactly the cubics in `(u,v,w)` with zero `uvw`
+coefficient, so the `uvw` coefficient of each order's source is
+an exact obstruction functional:
+
+| Direction `G` | Result |
+|---|---|
+| `x0 x2 x4` | obstructed at order 1, obstruction `1` |
+| `x1 x2 x4` | obstructed at order 1, obstruction `zeta` |
+| `x0^2 x2` | unobstructed through order 5 (closed u,v subsystem) |
+| `x0^2 x4`, `x0 x2^2` | unobstructed through order 5 |
+| `x0^2 x2 + x2^2 x4` | passes orders 1–2, obstructed at order 3, obstruction `2/9` |
+
+This is the expected picture from deformation theory: a linear
+plane on a cubic fourfold deforms only along a proper
+Hodge-locus-type sublocus of directions, and the probe returns
+the exact obstruction value rather than a numerical residual.
+The order-1 obstruction is a single linear functional on the
+56-dimensional space of cubic monomial directions: exactly the
+8 monomials with one factor from each complementary pair are
+obstructed at order 1 (values `zeta^(#odd factors)`), kernel
+dimension 55 at first order. Higher-order conditions are
+polynomial in the direction, so the full unobstructed locus is
+a cone inside that hyperplane (the mixed example above lies in
+the hyperplane but is obstructed at order 3). Computing the
+order-2 and order-3 obstruction polynomials on the 55-dim
+hyperplane is the next computation.
 
 SPDX-License-Identifier: MIT OR Apache-2.0
