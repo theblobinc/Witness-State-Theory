@@ -1,0 +1,87 @@
+# Left-to-solve proof queue — algebraic reconstruction of Hodge (inventory, Dec 30, 2026)
+
+Orchestration run per Hugh's approval (Dec 30, 2026, ~9:33 AM) of Patrick Kelava's
+request: generate the next lefttosolve proofs with the evolving wasm neural network
+(the Dec30L Wasm/NTM seam machine), AI-orchestrated, everything verified by our
+own exact instruments before it counts.
+
+Sources read this run: tree docs/proof-obligations.md (gates 1–5), docs/FRONTIERS.md
+(F1–F3), docs/LTS_HODGE_TWO_LEAF_FRONTIER_20261229.md, docs/OMA_DEC30L_INTAKE.md +
+witnesses/oma-dec30l-manifest.json, the claim ledger
+(files/corrected-assumptions-for-hodge-collaborators.md, Parts 1–16+), tree STATE
+records via the Dec 30 run summaries.
+
+## The lefttosolve root frontier (from LTS doc, Dec 29)
+
+The lefttosolve wiki frontier for wp-hodge-conjecture has exactly TWO open leaves
+(openNeeded=2, settled=false):
+- L1: wp-hodge-conjecture.R2.H1.R1.H2.R2.H1 — classical resolution-lifting theorem
+  (Deligne MHS weight argument; Voisin, *The Hodge conjecture*, Thm 3, Lemmas 5–6).
+  Status: classical proof SKETCHED in the LTS doc; NOT formalized, NOT discharged.
+  Cheapest deciding test: none computational — this is a formalization task
+  (Lean statement + proof against the OMA shell), blocked on the shell's
+  uninterpreted primitives (ledger Part 8: HSpace/SmoothProj/Chain are variables).
+- L2: wp-hodge-conjecture.R2.H3.R3.H1 — the middle-degree core. Per the Track B
+  audit (Dec 30, 2026) the R3.H2.R1.H3.R2.H3 leaf is CONDITIONAL: its own module
+  text demands a geometric retraction + all-powers ambient-realization clause.
+  Status: OPEN / CONDITIONAL — not closable as stated.
+  Cheapest deciding test: none — needs the missing geometric input, not compute.
+
+## Ordered queue of unproven algebraic-reconstruction items (ours)
+
+Q1. **Pairing / Jacobian-membership certificate (FU44)** — identities
+    729·P² + 64·det(Hess F) = Σ T_i·∂F/∂x_i (deg T_i = 9) and
+    q_j·P = Σ R_ji·∂F/∂x_i (deg R_ji = 5), giving Q(P,P) = 16.
+    Status before this run: PEER CLAIM (FU44 committed, audit() computes);
+    effect-verification OWED. Cheapest deciding test: run
+    src/scroll_membership_certificates.py off prod4 and re-verify both
+    identities by independent exact QQ multiplication. → ATTEMPTED THIS RUN.
+Q2. **Norm-16 supertrace replay (FU43 leftover)** — `mf_supertrace_check` probe
+    never committed by the peer; norm 16 rested on peer receipts.
+    Subsumed by Q1 if the pairing identity verifies (it yields Q(P,P)=16
+    under the plane-calibrated normalization). Plane Koszul sign calibration
+    κ=+1 remains conditional on the scroll-side comparison.
+Q3. **scroll_quartic_certificate.audit() P0** — still returns calibration
+    literals instead of computing (peer lane; not discharged by FU44, whose
+    own audit() computes). Cheapest test: read committed audit() source —
+    already confirmed open. Peer-lane fix.
+Q4. **Chow-to-Betti cycle-class map (formal)** — obligations gate 5:
+    conditional algebra qualified; geometric instantiation OPEN.
+    Cheapest test: none small; Lean formalization programme.
+Q5. **Residue-cohomology correspondence (formal)** — gate 1: Pham basis
+    certified computationally (2,605 + 1, rank 2,606); actual singular
+    cohomology still a draft; integral Pham map / UCT / residue
+    normalization unformalized. OPEN.
+Q6. **Geometric spanning (formal)** — two computational certificates exist;
+    formal proof OPEN. Tame-block route: 4/154 blocks kernel-qualified.
+Q7. **Formal Lean purity** — classical proof VERIFIED in tree (Part 27);
+    formal Lean proof OUTSTANDING.
+Q8. **Formal rational descent** — construction established; formal
+    correspondence OPEN (under Q4).
+Q9. **Signed-cancellation degree law** (associate Item 1) — HYPOTHESIS.
+    Dec30g verdict: descent proved only for an abstract step function;
+    liaison peeling monotonicity = NEEDS_GEOMETRIC_STEP. Cheapest probe:
+    exact-Q peeler replay on tree signed cycles (gorestein_lll_descent.py,
+    Dec30I) vs Miranda–Morrison / OSCAR oracles — QUEUED (main-chat lane).
+    NOTE: review #4 cross-term correction (Δ(aP−bS) = 27a² + 64b² + 8ab)
+    downgrades all Regime A numbers to UNVERIFIED until Gram recomputation.
+Q10. **OMA leaf queue (HODGE-LEAN-UNCONDITIONAL)** — Dec30K H2/H3 + reduction
+    leaves, Dec30J Rank2HassettQuantization bridge, Dec30L WasmNTM bridge:
+    all intake DRAFTs with blanket `import Mathlib` in several files;
+    qualification = narrowed imports + clean build rc 0 + axiom audit +
+    sorryAx 0 via fleet Lean. QUEUED (fleet-Lean lane).
+Q11. **Ramanujan bridge blocker** (Dec30H) — line-105 coefficient-normalization
+    goal patched upstream, UNVERIFIED (no compile receipt); 7 downstream
+    bridges gated on its qualification. QUEUED with Q10.
+Q12. **HODGE-DUAL-JACOBIAN** — dual route to the pairing: construct
+    λ : S₁₂ → ℚ (degree-12 analogue of the verified degree-6 restricted
+    dual). First checkable certificate wins vs Q1's primal route.
+Q13. **General Hodge conjecture / H3 millennium core** — OPEN. The OMA master
+    reduction (ledger Part 8) takes H3 as a hypothesis; nothing in the
+    material discharges it. NEEDS the geometric input, not more compute.
+Q14. **F3 orbit-sector generalization** — smallest genuinely unresolved
+    generalized-Fermat case; literature screening first. OPEN.
+
+## Verdict vocabulary
+PROVED (receipt) / VERIFIED (our exact recomputation) / LEAD-unverified /
+NEEDS_HIGHER_DEGREE_RUNG / REFUTED / CONDITIONAL / OPEN.

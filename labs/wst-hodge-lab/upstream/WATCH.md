@@ -116,3 +116,5 @@ mutates the lab tree.
    from the latest archived bundle + staged drafts.
 
 - 2026-12-30 7:23 AM America/Whitehorse (run 0723): rationalhodge HEAD 2c1727cd -> 430114c98aa87c5e8f5d63323d710dad719235b0 (signed-liaison descent bridge + OMA leaf R2.H3.R2.H1); intake docs/OMA_DEC30G_SIGNED_LIAISON_INTAKE.md + witnesses/oma-dec30g-manifest.json. formal-research unchanged f754de19.
+
+- 2026-12-30 8:08 AM America/Whitehorse (run 0808): rationalhodge HEAD 2e58979381740bb23913e62fa2cb110c4338db8e -> 8d5f4491ceafaa9b4ebee69b76adf99e6e6ec2de; formal-research unchanged f754de19ebc834293e01751b6f713ae862372244. Intake: docs/OMA_DEC30I_INTAKE.md (Gorenstein biliaison / LLL bridge, UNVERIFIED).

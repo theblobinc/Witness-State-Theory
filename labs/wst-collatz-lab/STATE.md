@@ -6110,3 +6110,187 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - WCAS 0758: s_min=3 continuous to 56,400,001 odd starts; Cartan ladder A324/D325 confirmed.
 - Lean smoke QUEUED, lean receipts 11. Fleet 4067. Disk quota 58238 MB / 100 GB (total 88242, corpus 30004 excluded).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1187 — 2026-12-30 8:08 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4. Allowlist carries coordination.context_update/handoff, mcp_ops_*, jobs.*, repo_*/git_* (per Dec 30 backend note).
+- P1: p1wide1185 TERMINAL rc 0 on prod3 — range [70,288,000,001, 70,688,000,001], found {}, targets {240, 254} UNATTAINED through 70.688B (obstruction-with-range, cumulative). Successor p1wide1187 launched prod3 pid 648578, sha 731eedc036a4047860d17682329c6017b82399d105d1ce2a9b79dccfc149a0d2, range [70,688,000,001, 71,088,000,001], targets {240, 254}, in flight.
+- P2: p2struct1186 terminal rc 0, in-range k1155-1158 {} + OOS k1151-1154 {} — UNEXERCISED, 191st consecutive empty pair. Successor p2struct1187 launched vm1 pid 2446159, sha 12b5388a8475719460beb8ec66774c1ad60fa59a59715eca4cd446562fee5c82, in-range k1159-1162 + OOS k1155-1158, in flight.
+- WCAS 0803: s_min=3 continuous to 56,600,001 odd starts; Cartan ladder A325/D326 confirmed.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4069. Disk quota 58239 MB / 100 GB (total 88243, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1188 — 2026-12-30 8:13 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4. Allowlist carries coordination.context_update/handoff, mcp_ops_*, jobs.*, repo_*/git_* (per Dec 30 backend note).
+- P1: p1wide1187 IN FLIGHT on prod3 — no DONE, process alive; range [70,688,000,001, 71,088,000,001], targets {240, 254}. No successor launched (would duplicate an in-flight unit; one stable identity per operation).
+- P2: p2struct1187 terminal rc 0, in-range k1159-1162 {} + OOS k1155-1158 {} — UNEXERCISED, 192nd consecutive empty pair. Successor p2struct1188 launched vm1 pid 2469498, sha 59980ca18f73d9e56432f67d691dce1476b0239991a35f3ca649bb3439d3eb58, in-range k1163-1166 + OOS k1159-1162, in flight.
+- WCAS 0808: s_min=3 continuous to 56,800,001 odd starts; Cartan ladder A326/D327 confirmed.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4071. Disk quota 58239 MB / 100 GB (total 88243, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1189 — 2026-12-30 8:18 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4. Allowlist carries coordination.context_update/handoff, mcp_ops_*, jobs.*, repo_*/git_* (per Dec 30 backend note).
+- P1: p1wide1187 terminal rc 0, found {} — targets {240, 254} UNATTAINED through 71,088,000,001 (range [70,688,000,001, 71,088,000,001]); obstruction-with-range extended. Successor p1wide1189 launched prod3 pid 754484, sha d1add60b6962024ab725b6f44d76f7419ee61857ccd3deff1dfbe6a46ecfa9cb, range [71,088,000,001, 71,488,000,001], in flight.
+- P2: p2struct1188 terminal rc 0, in-range k1163-1166 {} + OOS k1159-1162 {} — UNEXERCISED, 193rd consecutive empty pair. Successor p2struct1189 launched vm1 pid 2492455, sha 507eaa13281b300e70d5072a2d849ab44e5af1835d1683cecd061b3b2a555f49, in-range k1167-1170 + OOS k1163-1166, in flight.
+- WCAS 0813: s_min=3 continuous to 57,000,001 odd starts; Cartan ladder A327/D328 confirmed.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4073. Disk quota 58239 MB / 100 GB (total 88243, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1190 — 2026-12-30 8:23 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1189 IN FLIGHT on prod3 (process alive, no DONE/result yet) — range [71,088,000,001, 71,488,000,001], targets {240, 254}; left alone per watchdog rule, no successor launched.
+- P2: p2struct1189 terminal rc 0, in-range k1167-1170 {} + OOS k1163-1166 {} — UNEXERCISED, 194th consecutive empty pair. Successor p2struct1190 launched vm1 pid 2515613, sha 904c3fc6c5655e943a2f4404cbe4dbe6e6d6420813c78efe36d667be611e7482, in-range k1171-1174 + OOS k1167-1170, in flight.
+- WCAS latest note is a Hodge search-proof lead (arXiv:1808.01179), no Collatz input this run; wcas-crosslab retrieval remains blocked-by-defect per standing note.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4075. Disk quota 58239 MB / 100 GB (total 88243, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1191 — 2026-12-30 8:28 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1189 terminal rc 0, range [71,088,000,001, 71,488,000,001], found {} — targets {240, 254} UNATTAINED through 71.488B (obstruction-with-range). Successor p1wide1191 launched prod3 pid 873474, sha 592ecc6418b979964b995e5aacb0874127de56f3bf5379eea827141b90200f13, range [71,488,000,001, 71,888,000,001], in flight.
+- P2: p2struct1190 terminal rc 0, in-range k1171-1174 {} + OOS k1167-1170 {} — UNEXERCISED, 195th consecutive empty pair. Successor p2struct1191 launched vm1 pid 2544462, sha 8bbfed47f236eb02fdee18df830c69c3408ec84cf78fa3bf2817dc7efeeefd9b, in-range k1175-1178 + OOS k1171-1174, in flight.
+- WCAS cross-feed (checked input, crosslab note 20261230-0823): Collatz s_min=3 iff a_{k-1}=1 verified continuously to 57,400,001 odd starts (segment 57,200,003..57,400,001, 0 counterexamples) — evidence only, proof blank remains. wcas-crosslab retrieval still blocked-by-defect (IndexError positive control failed again in WCAS run).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4077. Disk quota 60662 MB / 100 GB (total 90666, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1192 — 2026-12-30 8:33 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1191 still in flight on prod3 (pid 873474, PROC_ALIVE True, no DONE/result yet) — range [71,488,000,001, 71,888,000,001], targets {240, 254} remain unattained through 71.488B from the prior terminal unit. No successor launched this run (would duplicate the live unit); next run collects its terminal receipt first.
+- P2: p2struct1191 terminal rc 0, in-range k1175-1178 {} + OOS k1171-1174 {} — UNEXERCISED, 196th consecutive empty pair. Successor p2struct1192 launched vm1 pid 2566695, sha 2f24d9270a42a8cff5912f2600b9f81083527613dc986e566ee161cc47889e7c, in-range k1179-1182 + OOS k1175-1178, in flight.
+- WCAS cross-feed (checked input, crosslab note 20261230-0828): Collatz s_min=3 iff a_{k-1}=1 verified continuously to 57,600,001 odd starts (segment 57,400,003..57,600,001, 0 counterexamples) — evidence only, proof blank remains. CHANGE: wcas-crosslab retrieval positive control PASSED this run (3 hits, no IndexError) — first pass in this sequence; defect not yet declared durably fixed until it passes again next run.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4082. Disk quota 58296 MB / 100 GB (total 88300, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1193 — 2026-12-30 8:38 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1191 terminal rc 0, range [71,488,000,001, 71,888,000,001], found {} — targets {240, 254} remain unattained through 71.888B (obstruction-with-range, cumulative). Successor p1wide1192 launched prod3 pid 975745, sha b0310bebc831b41d90d3f467e9896e96e38baba864639cbe37e444bf66b1e9e6, range [71,888,000,001, 72,288,000,001], in flight.
+- P2: p2struct1192 terminal rc 0, in-range k1179-1182 {} + OOS k1175-1178 {} — UNEXERCISED, 197th consecutive empty pair. Successor p2struct1193 launched vm1 pid 2598699, sha 4eaf316bbcc3544da5c3e544e393eb99e5c79c319eed45caa5d3fd9c0c9bfd02, in-range k1183-1186 + OOS k1179-1182, in flight.
+- WCAS cross-feed (checked input, crosslab note 20261230-0833): Collatz s_min=3 iff a_{k-1}=1 verified continuously to 57,800,001 odd starts (segment 57,600,003..57,800,001, 0 counterexamples) — evidence only, proof blank remains. wcas-crosslab retrieval positive control PASSED again (second consecutive pass, no IndexError) — defect kept under watch, not yet declared durably fixed.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4085. Disk quota 58296 MB / 100 GB (total 88300, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1194 — 2026-12-30 8:43 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1192 terminal rc 0, range [71,888,000,001, 72,288,000,001], found {} — targets {240, 254} remain unattained through 72.288B (obstruction-with-range, cumulative). Successor p1wide1193 launched prod3 pid 1064928, sha 7e52db2fd15ce8d76436d64dce409d22ef71adbcaa0e2c55d10711747b5334c5, range [72,288,000,001, 72,688,000,001], in flight.
+- P2: p2struct1193 terminal rc 0, in-range k1183-1186 {} + OOS k1179-1182 {} — UNEXERCISED, 198th consecutive empty pair. Successor p2struct1194 launched vm1 pid 2626364, sha 15dadb2d8ae61e4fc00553fc7eaa4835a3849ffdb055f21d60ebccb133bee955, in-range k1187-1190 + OOS k1183-1186, in flight.
+- WCAS cross-feed: no new crosslab note since 20261230-0833 (s_min continuous to 57,800,001, proof blank open; wcas-crosslab retrieval positive control passed second consecutive run at 0833, defect under watch).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4087. Disk quota 58296 MB / 100 GB (total 88300, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1195 — 2026-12-30 8:48 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1193 still in flight on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, not relaunched. Targets {240, 254} unattained through 72.288B confirmed; current window to 72.688B pending.
+- P2: p2struct1194 terminal rc 0, in-range k1187-1190 {} + OOS k1183-1186 {} — UNEXERCISED, 199th consecutive empty pair. Successor p2struct1195 launched vm1 pid 2633352, sha 208f7446a52c2493c362e1d1821934602cdd6888bd1dae2ac17aada1ebd4f85b, in-range k1191-1194 + OOS k1187-1190, in flight.
+- WCAS cross-feed: new note 20261230-0838 — s_min continuous to 58,000,001 odd starts (segment 57,800,003..58,000,001, 0 counterexamples, proof blank open); wcas-crosslab retrieval positive control passed third consecutive run, defect under watch, not yet declared durably fixed.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4087. Disk quota 58296 MB / 100 GB (total 88300, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1196 — 2026-12-30 8:53 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1193 still in flight on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, not relaunched. Targets {240, 254} unattained through 72.288B confirmed; current window to 72.688B pending.
+- P2: p2struct1195 terminal rc 0, in-range k1191-1194 {} + OOS k1187-1190 {} — UNEXERCISED, 200th consecutive empty pair. Successor p2struct1196 launched vm1 pid 2658004, sha 07b07e0811456692f455316cf4fcaac641f3cd4594986fd68528aae9e290bf6b, in-range k1195-1198 + OOS k1191-1194, in flight.
+- WCAS cross-feed: new note 20261230-0848 — s_min continuous to 58,200,001 odd starts (segment 58,000,003..58,200,001, 0 counterexamples, proof blank open); wcas-crosslab retrieval positive control passed fourth consecutive run, defect under watch, not yet declared durably fixed.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4089. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1197 — 2026-12-30 8:58 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1193 terminal rc 0, range [72,288,000,001, 72,688,000,001], found {} — targets {240, 254} unattained through 72.688B (obstruction-with-range extended). Successor p1wide1197 launched prod3 pid 1263103, sha 272d81f2b9ff13c587e55dfeda4fd234bc719750c57caca3b821b77156ff4245, window 72.688B..73.088B, in flight.
+- P2: p2struct1196 terminal rc 0, in-range k1195-1198 {} + OOS k1191-1194 {} — UNEXERCISED, 201st consecutive empty pair. Successor p2struct1197 launched vm1 pid 2695425, sha 8c47b4d1fb9788eb1f5477ff42b44fa1d2a96945f7d1eac5414e79a7b6845e19, in-range k1199-1202 + OOS k1195-1198, in flight.
+- WCAS cross-feed: newest crosslab notes are 20261230-0852 alghunt liaison/lattice-inverse notes (no new Collatz s_min segment this run); s_min stands continuous to 58,200,001 (note 0848). wcas-crosslab retrieval defect remains under watch (last positive controls passed; not declared durably fixed).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4091. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1198 — 2026-12-30 9:03 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1197 IN FLIGHT at collection (prod3 process alive, no DONE/result yet) — left alone per watchdog rule, no successor launched this run. Targets {240, 254} remain unattained through 72.688B (last terminal range); window 72.688B..73.088B still searching.
+- P2: p2struct1197 terminal rc 0, in-range k1199-1202 {} + OOS k1195-1198 {} — UNEXERCISED, 202nd consecutive empty pair. Successor p2struct1198 launched vm1 pid 2738354, sha f9a17ba3691a1684dbd572c0ee9050ed064cf312b550e8a1de12408c638221ae, in-range k1203-1206 + OOS k1199-1202, in flight.
+- WCAS cross-feed: newest crosslab notes remain 20261230-0852/0853 alghunt liaison notes (Hodge-serving, no new Collatz segment); s_min stands to 58,200,001.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4093. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1199 — 2026-12-30 9:08 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1197 terminal rc 0, range 72.688B..73.088B, found {} — targets {240, 254} unattained through 73.088B (obstruction-with-range). Successor p1wide1199 launched prod3 pid 1462121, sha d4a1a0594dd24a1ddef310b50612a6ec78288d1687276e35b5dbf1e9c8aaf174, window 73.088B..73.488B, in flight.
+- P2: p2struct1198 terminal rc 0, in-range k1203-1206 {} + OOS k1199-1202 {} — UNEXERCISED, 203rd consecutive empty pair. Successor p2struct1199 launched vm1 pid 2776112, sha 42c9d0993fa50b9381a738b43cbe279264d4a2ac3e61a3d4c9d4e1e5dab98d2f, in-range k1207-1210 + OOS k1203-1206, in flight.
+- WCAS cross-feed: newest crosslab notes remain 20261230-0852/0853 alghunt liaison notes (Hodge-serving, no new Collatz segment); s_min stands to 58,200,001. wcas-crosslab retrieval remains blocked-by-defect (IndexError, standing Dec 29-30).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4095. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1200 — 2026-12-30 9:13 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1199 in flight on prod3 (PROC_ALIVE, no DONE) — left alone, no successor; targets {240,254} unattained through 73.088B.
+- P2: p2struct1199 terminal rc 0, in-range k1207-1210 {} + OOS k1203-1206 {} — UNEXERCISED, 204th consecutive empty pair. Successor p2struct1200 launched vm1 pid 2800272, sha 6079643c095def11f1c75470b674cb029bc834b8ba92c6950bf9fd49669371c7, in-range k1211-1214 + OOS k1207-1210, in flight.
+- WCAS cross-feed: newest crosslab notes remain 20261230-0852/0853 alghunt liaison notes (Hodge-serving, no new Collatz segment); s_min stands to 58,200,001. wcas-crosslab retrieval remains blocked-by-defect (IndexError, standing Dec 29-30).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4097. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1201 — 2026-12-30 9:18 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1199 terminal rc 0, range 73.088B..73.488B, found {} — targets {240, 254} unattained through 73.488B (obstruction-with-range). Successor p1wide1201 launched prod3 pid 1657606, sha 76867aa906e21f9e6424d50d79f10560fc2ed1adc6d8ba07ba451a7c823ec175, window 73.488B..73.888B, in flight.
+- P2: p2struct1200 terminal rc 0, in-range k1211-1214 {} + OOS k1207-1210 {} — UNEXERCISED, 205th consecutive empty pair. Successor p2struct1201 launched vm1 pid 2839976, sha 9bde0387b9cc4c3a6a1dfef65696d8373389dc75828fbe6a2f539c44e8abc267, in-range k1215-1218 + OOS k1211-1214, in flight.
+- WCAS cross-feed: new note wcas-crosslab-20261230-0913.md — Collatz s_min continuous verified range extended to 58,800,001 (segments 58.4M..58.8M, s_min=3, 0 counterexamples; proof blank remains open); Projection Cartan ladder A336/D337 confirmed (checked input, attributed to WCAS). wcas-crosslab retrieval remains blocked-by-defect (IndexError, standing Dec 29-30).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4101. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1202 — 2026-12-30 9:23 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1201 in flight (prod3 alive, no DONE) — left alone; targets {240, 254} unattained through 73.488B.
+- P2: p2struct1201 terminal rc 0, in-range k1215-1218 {} + OOS k1211-1214 {} — UNEXERCISED, 206th consecutive empty pair. Successor p2struct1202 launched vm1 pid 2878465, sha 30df9d2e8cc38b548ba67b219fcb18fedbefd4c20fcf8733f2a8af592af5ccfd, in-range k1219-1222 + OOS k1215-1218, in flight.
+- WCAS: no new crosslab note since 0913 (recorded run 1201); s_min stands to 58,800,001. wcas-crosslab retrieval blocked-by-defect (IndexError, standing).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4103. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1203 — 2026-12-30 9:28 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1201 terminal rc 0, range [73488000001, 73888000001], found {} — targets {240, 254} unattained through 73.888B (obstruction-with-range). Note: p1wide1202 was never launched (1201 was in flight at run 1202); its window is now carried by p1wide1203 launched prod3 pid 1831606, sha 7a74deec9f5a7fe4f2679e403a0ee255147050be4fa8d2485e2a45f4e64de229, range 73.888B-74.288B, in flight.
+- P2: p2struct1202 terminal rc 0, in-range k1219-1222 {} + OOS k1215-1218 {} — UNEXERCISED, 207th consecutive empty pair. Successor p2struct1203 launched vm1 pid 2913377, sha 6edee5af1964f651f6e2c32d326279f8087ed7e5e0957a8af449cfb42a7d9430, in-range k1223-1226 + OOS k1219-1222, in flight.
+- WCAS: new note wcas-crosslab-20261230-0923.md — s_min continuous to 59,000,001 (segment 58,800,003..59,000,001, 0 counterexamples); wcas-crosslab retrieval positive control PASSED in that WCAS run (no IndexError reproduced; defect kept under watch, not cleared — Collatz treats retrieval as watch, not cleared).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4103. Disk quota 58297 MB / 100 GB (total 88301, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1204 — 2026-12-30 9:33 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1203 still in flight on prod3 (PROC_ALIVE True, no DONE/result yet) — left alone, not re-launched. Its window 73.888B-74.288B remains the current P1 window; no new P1 launch this run.
+- P2: p2struct1203 terminal rc 0, in-range k1223-1226 {} + OOS k1219-1222 {} — UNEXERCISED, 208th consecutive empty pair. Successor p2struct1204 launched vm1 pid 2939599, sha 2e687c0ad77f30b16ed0641164e0f4176fbb6952935e198803c34f9fc17aaaf7, in-range k1227-1230 + OOS k1223-1226, in flight.
+- WCAS: new note wcas-crosslab-20261230-0928.md — s_min continuous to 59,200,001 (segment 59,000,003..59,200,001, 0 counterexamples); Cartan A338/D339 confirmed by WCAS (checked input, attributed).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4105. Disk quota 58298 MB / 100 GB (total 88302, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1205 — 2026-12-30 9:38 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1203 terminal rc 0, unattained {240,254} through 74.288B (range 73.888B-74.288B, found {}). Successor p1wide1205 launched prod3 pid 2003915, sha a15f3f56ac6b625537d8dc06f49d655983e8581137a3f99002dcb3c99d59f380, window 74.288B-74.688B, in flight.
+- P2: p2struct1204 terminal rc 0, in-range k1227-1230 {} + OOS k1223-1226 {} — UNEXERCISED, 209th consecutive empty pair. Successor p2struct1205 launched vm1 pid 2983319, sha 4ffad90643835c758b045446f9cd18d219cfdded505e41af15e093c95ded641a, in-range k1231-1234 + OOS k1227-1230, in flight.
+- WCAS: new note wcas-crosslab-20261230-0933.md — s_min continuous to 59,400,001 (segment 59,200,003..59,400,001, 0 counterexamples); Cartan A339/D340 confirmed by WCAS (checked input, attributed).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4107. Disk quota 58298 MB / 100 GB (total 88302, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1206 — 2026-12-30 9:43 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1205 still in flight on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule; window 74.288B-74.688B, targets {240,254} still unattained through 74.288B.
+- P2: p2struct1205 terminal rc 0, in-range k1231-1234 {} + OOS k1227-1230 {} — UNEXERCISED, 210th consecutive empty pair. Successor p2struct1206 launched vm1 pid 3009416, sha 44c00af3c7a2aec7645b3af0ed66ebe422aab8f929eb67c18ca111166eedd059, in-range k1235-1238 + OOS k1231-1234, in flight.
+- WCAS: new note wcas-crosslab-20261230-0938.md — s_min continuous to 59,600,001 (segment 59,400,003..59,600,001, 0 counterexamples); Cartan A340/D341 confirmed by WCAS (checked input, attributed).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4111. Disk quota 58298 MB / 100 GB (total 88302, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1207 — 2026-12-30 9:48 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1205 terminal rc 0, range [74288000001,74688000001], found {}, unattained [240,254] — targets {240,254} now unattained through 74.688B (obstruction-with-range). Successor p1wide1207 launched prod3 pid 2162717, sha 189c1209a075235d767ceecc86de30b69a39173f78257c499278c32ca2974b90, window 74.688B-75.088B, in flight.
+- P2: p2struct1206 terminal rc 0, in-range k1235-1238 {} + OOS k1231-1234 {} — UNEXERCISED, 211th consecutive empty pair. Successor p2struct1207 launched vm1 pid 3049025, sha 28e770b215095c964a0a746f0a39a3907530e656a55e817f06df0e43c5753867, in-range k1239-1242 + OOS k1235-1238, in flight.
+- WCAS: new note wcas-crosslab-20261230-0943.md — s_min continuous to 59,800,001 (segment 59,600,003..59,800,001, 0 counterexamples); Cartan A341/D342 confirmed by WCAS (checked input, attributed).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4111. Disk quota 58298 MB / 100 GB (total 88302, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1208 — 2026-12-30 9:53 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1207 still in flight on prod3 (PROC_ALIVE True, no DONE/result yet) — left alone per watchdog rule; no successor launched, window 74.688B-75.088B still running. Targets {240,254} remain unattained through 74.688B (obstruction-with-range, unchanged).
+- P2: p2struct1207 terminal rc 0, in-range k1239-1242 {} + OOS k1235-1238 {} — UNEXERCISED, 212th consecutive empty pair. Successor p2struct1208 launched vm1 pid 3075894, sha ecdc1855425aa80954e86f281cf185e9c9b5187e282242a2bb272a83ac899207, in-range k1243-1246 + OOS k1239-1242, in flight.
+- WCAS: new note wcas-crosslab-20261230-0948.md — s_min continuous to 60,000,001 (segment 59,800,003..60,000,001, 0 counterexamples); Cartan A342/D343 confirmed by WCAS (checked input, attributed). WCAS also reports its wcas-crosslab retrieval positive control PASSED (6th consecutive run, no IndexError) — standing defect not reproduced, kept under watch, not cleared. A Langlands Handbook manifest note also staged (no Collatz bearing).
+- Lean smoke QUEUED, lean receipts 11. Fleet 4115. Disk quota 58300 MB / 100 GB (total 88304, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
+
+## Run 1209 — 2026-12-30 9:58 AM America/Whitehorse
+- coordination.sync OK. host_command rc 0 on prod3/vm1/prod4.
+- P1: p1wide1207 terminal rc 0, range [74688000001, 75088000001], found {} — targets {240,254} remain unattained through 75,088,000,001 (obstruction-with-range extended). Successor p1wide1209 launched prod3 pid 2340117, sha b26583d1033c500bfa60c5339f1d900455a0d97fb815b3023dd68a6528c30119, window 75.088B-75.488B, in flight.
+- P2: p2struct1208 terminal rc 0, in-range k1243-1246 {} + OOS k1239-1242 {} — UNEXERCISED, 213th consecutive empty pair. Successor p2struct1209 launched vm1 pid 3120348, sha c1fb97afd2226bb5226aa493c97cc54d01e9ed98ed82278356e0742ae88fcb50, in-range k1247-1250 + OOS k1243-1246, in flight.
+- WCAS: new note wcas-crosslab-20261230-0953.md — s_min continuous to 60,200,001 (segment 60,000,003..60,200,001, 0 counterexamples); Cartan A343/D344 confirmed by WCAS (checked input, attributed); wcas-crosslab retrieval positive control PASSED (7th consecutive run, no IndexError) — standing defect not reproduced, kept under watch, not cleared. Collatz LEAD unchanged: Zenodo DOI 10.5281/zenodo.23268828, unverified.
+- Lean smoke QUEUED, lean receipts 11. Fleet 4115. Disk quota 58300 MB / 100 GB (total 88304, corpus 30004 excluded).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Computational evidence only.
