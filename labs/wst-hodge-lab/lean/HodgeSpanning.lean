@@ -21,7 +21,7 @@ def traceDigit (d : Nat) : Int :=
   if d = 0 then 2 else if d = 1 ∨ d = 5 then 1 else -1
 
 /-- On the digits that can occur at the first non-3 coordinate of a
-    census character, the trace is +/-1. -/
+    census character, the trace is ±1. -/
 theorem traceDigit_pm_one :
     ∀ d ∈ ([1, 2, 4, 5] : List Nat), traceDigit d = 1 ∨ traceDigit d = -1 := by
   decide
@@ -30,7 +30,7 @@ theorem traceDigit_pm_one :
 theorem blockDet2 (q t : Int) :
     (2 * q) * (2 * q) - (t * q) * (t * q) = q ^ 2 * (4 - t ^ 2) := by ring
 
-/-- At trace +/-1 the determinant is 3 q^2. -/
+/-- At trace ±1 the determinant is 3 q^2. -/
 theorem blockDet2_at_pm_one (q t : Int) (ht : t = 1 ∨ t = -1) :
     (2 * q) * (2 * q) - (t * q) * (t * q) = 3 * q ^ 2 := by
   rcases ht with rfl | rfl <;> ring
