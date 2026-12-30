@@ -153,6 +153,84 @@ def _membership_solve_modular(target, coeff_deg: int, primes):
                      "modulus_bits": M.bit_length()}
 
 
+def _membership_matrix(coeff_deg: int):
+    """Coefficient matrix rows (dict col -> Fraction) for
+    sum_i T_i * dF/dx_i at total degree coeff_deg+3, shared by all
+    targets of that degree."""
+    F, _ = scroll_quartic()
+    partials = [partial(F, i) for i in range(6)]
+    mons_u = monomials(6, coeff_deg)
+    mons_t = monomials(6, coeff_deg + 3)
+    idx_t = {m: i for i, m in enumerate(mons_t)}
+
+    def uidx(i, ci):
+        return i * len(mons_u) + ci
+
+    eqs: dict = {}
+    for i, part in enumerate(partials):
+        for e1, c1 in part.items():
+            for ci, m1 in enumerate(mons_u):
+                e = tuple(e1[t] + m1[t] for t in range(6))
+                d = eqs.setdefault(idx_t[e], {})
+                d[uidx(i, ci)] = d.get(uidx(i, ci), Fraction(0)) + c1
+    return eqs, 6 * len(mons_u), mons_u, idx_t
+
+
+def _solve_gf_numpy(eqs, nunk: int, rhs_list, idx_t, p: int):
+    """Dense numpy GF(p) RREF solve for multiple RHS sharing one
+    matrix.  rhs_list: list of dict monomial-exponent -> Fraction.
+    Returns list of flat solutions (free vars 0) or None if any RHS
+    is inconsistent.  Requires p < 2^31 (int64 products < p^2)."""
+    import numpy as np
+    from scroll_quartic_certificate import _frac_mod
+    keys = sorted(eqs)
+    nrow = len(keys)
+    nrhs = len(rhs_list)
+    A = np.zeros((nrow, nunk + nrhs), dtype=np.int64)
+    for rn, key in enumerate(keys):
+        for j, v in eqs[key].items():
+            A[rn, j] = _frac_mod(v, p)
+    key_pos = {k: i for i, k in enumerate(keys)}
+    for ri, rhs in enumerate(rhs_list):
+        for e, c in rhs.items():
+            v = _frac_mod(c, p) if c else 0
+            if v:
+                if idx_t[e] not in key_pos:
+                    return None  # zero matrix row, nonzero RHS at this prime
+                A[key_pos[idx_t[e]], nunk + ri] = v
+    pivots = []
+    r = 0
+    for col in range(nunk):
+        nz = np.nonzero(A[r:, col])[0]
+        if nz.size == 0:
+            continue
+        piv = r + int(nz[0])
+        if piv != r:
+            A[[r, piv]] = A[[piv, r]]
+        inv = pow(int(A[r, col]), -1, p)
+        A[r] = (A[r] * inv) % p
+        others = np.nonzero(A[:, col])[0]
+        others = others[others != r]
+        if others.size:
+            factors = A[others, col].copy()
+            A[others] = (A[others] - factors[:, None] * A[r][None, :]) % p
+        pivots.append(col)
+        r += 1
+        if r >= nrow:
+            break
+    # consistency: zero coefficient rows must have zero RHS
+    for row in range(nrow):
+        if not A[row, :nunk].any() and A[row, nunk:].any():
+            return None
+    sols = []
+    for ri in range(nrhs):
+        flat = [0] * nunk
+        for i, pc in enumerate(pivots):
+            flat[pc] = int(A[i, nunk + ri])
+        sols.append(flat)
+    return sols
+
+
 def _membership_solve_qq(target, coeff_deg: int):
     """Solve target = sum_i T_i * dF/dx_i with deg T_i = coeff_deg over
     QQ. Returns (solvable, [T_0..T_5], stats)."""
@@ -200,24 +278,87 @@ def verify_membership(target, T) -> bool:
     return tot == {e: c for e, c in target.items() if c}
 
 
-def annihilator_certificates(P=None) -> dict:
+DEFAULT_PRIMES = (10007, 10009, 10037, 10039)
+
+
+def annihilator_certificates(P=None, primes=DEFAULT_PRIMES,
+                             return_certificates: bool = False,
+                             max_primes: int = 60) -> dict:
+    """Shared-matrix modular synthesis: one GF solve per prime covers
+    all six quadric targets; primes are added until CRT/Farey
+    reconstruction succeeds for every coefficient, then each
+    identity is verified by exact QQ polynomial multiplication."""
+    from sympy import nextprime
     if P is None:
         P = supertrace_P()
+    targets = [poly_mul(q, P) for q in scroll_quadrics()]
+    eqs, nunk, mons_u, idx_t = _membership_matrix(5)
+    prime_list = list(primes)
+    residues = []  # per prime: list over targets of flat solutions
+    solved = None
+    stats = {"unknowns": nunk, "equations": len(eqs)}
+    while len(residues) < max_primes:
+        while len(prime_list) <= len(residues):
+            prime_list.append(int(nextprime(prime_list[-1])))
+        p = prime_list[len(residues)]
+        sols = _solve_gf_numpy(eqs, nunk, targets, idx_t, p)
+        if sols is None:
+            stats["inconsistent_prime"] = p
+            break
+        residues.append((p, sols))
+        # attempt reconstruction
+        flat_all = []
+        feasible = True
+        for ti in range(len(targets)):
+            flat_qq = []
+            for j in range(nunk):
+                x, M = residues[0][1][ti][j], residues[0][0]
+                for pp, ss in residues[1:]:
+                    x, M = _crt_pair(x, M, ss[ti][j], pp)
+                v = _farey(x, M)
+                if v is None:
+                    feasible = False
+                    break
+                flat_qq.append(v)
+            if not feasible:
+                break
+            flat_all.append(flat_qq)
+        if feasible:
+            solved = flat_all
+            stats["primes_used"] = [pp for pp, _ in residues]
+            stats["modulus_bits"] = M.bit_length()
+            break
     out = {}
-    all_ok = True
-    for j, q in enumerate(scroll_quadrics()):
-        target = poly_mul(q, P)
-        ok, T, stats = _membership_solve_qq(target, 5)
-        verified = bool(ok and verify_membership(target, T))
-        all_ok &= verified
-        out[f"q{j}"] = {"solvable_qq": ok, "verified_exactly": verified,
-                        **stats,
-                        "certificate_terms": sum(len(t) for t in T)}
-    return {"all_verified": all_ok, "per_quadric": out,
-            "identity": "q_j * P = sum_i R_ji dF/dx_i, deg R_ji = 5"}
+    certs = {}
+    all_ok = solved is not None
+    if solved is not None:
+        for j, target in enumerate(targets):
+            T = []
+            for i in range(6):
+                entry = {}
+                for ci, m1 in enumerate(mons_u):
+                    v = solved[j][i * len(mons_u) + ci]
+                    if v:
+                        entry[m1] = v
+                T.append(entry)
+            verified = verify_membership(target, T)
+            all_ok &= verified
+            out[f"q{j}"] = {"verified_exactly_over_qq": verified,
+                            "certificate_terms": sum(len(t) for t in T)}
+            if return_certificates:
+                certs[f"q{j}"] = T
+    result = {"all_verified": bool(all_ok), "per_quadric": out, **stats,
+              "identity": "q_j * P = sum_i R_ji dF/dx_i, deg R_ji = 5",
+              "synthesis": "shared-matrix numpy GF solves + CRT/Farey; "
+                           "verification by exact QQ polynomial "
+                           "multiplication is the certificate"}
+    if return_certificates:
+        result["certificates"] = certs
+    return result
 
 
-def pairing_certificate(P=None) -> dict:
+def pairing_certificate(P=None, primes=DEFAULT_PRIMES,
+                        return_certificate: bool = False) -> dict:
     if P is None:
         P = supertrace_P()
     F, _ = scroll_quartic()
@@ -228,15 +369,19 @@ def pairing_certificate(P=None) -> dict:
     for e, c in hess.items():
         target[e] = target.get(e, Fraction(0)) + 64 * c
     target = {e: c for e, c in target.items() if c}
-    ok, T, stats = _membership_solve_qq(target, 9)
+    ok, T, stats = _membership_solve_modular(target, 9, primes)
     verified = bool(ok and verify_membership(target, T))
-    return {"solvable_qq": ok, "verified_exactly": verified, **stats,
-            "certificate_terms": sum(len(t) for t in T),
-            "identity": "729 P^2 + 64 detHess(F) = sum_i T_i dF/dx_i, deg T_i = 9",
-            "consequence": ("with tau(detHess) != 0 (smoothness certificate) "
-                            "this gives tau(P^2)/tau(detHess) = -64/729 over QQ, "
-                            "hence Q(P,P) = 16 under the plane-calibrated "
-                            "normalized pairing")}
+    out = {"reconstructed_modular": ok,
+           "verified_exactly_over_qq": verified, **stats,
+           "certificate_terms": sum(len(t) for t in T),
+           "identity": "729 P^2 + 64 detHess(F) = sum_i T_i dF/dx_i, deg T_i = 9",
+           "consequence": ("with tau(detHess) != 0 (smoothness certificate) "
+                           "this gives tau(P^2)/tau(detHess) = -64/729 over QQ, "
+                           "hence Q(P,P) = 16 under the plane-calibrated "
+                           "normalized pairing")}
+    if return_certificate:
+        out["certificate"] = T
+    return out
 
 
 def audit() -> dict:
