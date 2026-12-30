@@ -20,11 +20,26 @@ degrees m/d with modified Mobius mu'(d) = 1.
 The signed-profile map sends Hodge tuples to the integer odd
 Stickelberger kernel K, standard tuples to the corrected standard
 generators L_std (follow-up 12, including the p=2 family), and
-linear pairs to zero.  It therefore induces a map from B_m/S_m to
-the profile saturation quotient K/L_std, surjective whenever
-Hodge-tuple profiles span K rationally (verified by rank in every
-case below).  Injectivity is NOT a theorem here; equality of the two
-quotients in the computed range is an exact finite observation.
+linear pairs to zero.
+
+Follow-up 16 correction (checkpoint 15 §5): surjectivity onto K
+does not rest on rational rank. It is constructive — the word with
+`v_a` copies of `a` resp. `-v_a` copies of `m-a` has signed
+profile `v`, with one midpoint entry correcting parity at even
+`m` (at odd `m` the `t=1` kernel equation forces even length) —
+and formalized in Lean as
+`signedProfile_surjective_on_integerKernel`, with
+`signedProfile_eq_zero_iff` characterizing the kernel on words
+(pair joins plus at most one midpoint). The induced map
+`B_m/S_m -> K/L_std` is therefore surjective. The remaining
+identification obligations are exactly: (i) `psi(S_m) = L_std`
+for the implemented corrected generators, and (ii) the
+group-level kernel inclusion in `S_m` (on tuple differences the
+pair-coordinate differences are equal pairs, with midpoint parity
+forced by even length — sketched, not yet formalized in the free
+abelian group). Until those are theorems, equality of the two
+quotients in the computed range remains an exact finite
+observation, not a general identification.
 
 ## Census (exact Smith computations)
 

@@ -671,6 +671,149 @@ theorem exists_nonpair_hodge_of_kernel {m : ℕ} (hm : 3 ≤ m) (z : ℕ → ℤ
     exact hza hw0
   exact ⟨γ0, isHodge_of_gform_sum (profWord_mem hm w (le_refl k)) hlen hsum0, hcnt0⟩
 
+/-! ## Constructive signed-profile surjection (follow-up 16)
+
+The profile word `profWord` already realizes any prescribed
+signed multiplicities.  What remains for an exact (undoubled)
+lift of an integer kernel profile is parity of the word length:
+for odd `m` the `t = 1` kernel equation forces even length; for
+even `m` one self-complementary entry `m/2` corrects the parity
+without changing any signed profile coordinate. -/
+
+/-- Signed Stickelberger profile of a word at the pair `a, m-a`. -/
+def signedProfile (m : ℕ) (γ : List ℕ) (a : ℕ) : ℤ :=
+  (γ.count a : ℤ) - (γ.count (m - a) : ℤ)
+
+lemma signedProfile_profWord {m : ℕ} (hm : 3 ≤ m) (z : ℕ → ℤ)
+    {a : ℕ} (ha1 : 1 ≤ a) (hak : a ≤ (m - 1) / 2) :
+    signedProfile m (profWord m z ((m - 1) / 2)) a = z a := by
+  have hc := profWord_count hm z (le_refl _) ha1 hak
+  simp only [signedProfile, hc.1, hc.2]
+  exact toNat_sub_toNat_neg (z a)
+
+lemma gform_mid {m q t : ℕ} (hm : m = 2 * q) (hq : 0 < q)
+    (htodd : t % 2 = 1) : gform m t q = 0 := by
+  obtain ⟨s, hs⟩ : Odd t := Nat.odd_iff.mpr htodd
+  have hmod : (t * q) % m = q := by
+    rw [hm, hs]
+    have h1 : ((2 * s + 1) * q) % (2 * q) = (q + s * (2 * q)) % (2 * q) := by
+      ring_nf
+    rw [h1, mul_comm s (2 * q), Nat.add_mul_mod_self_left,
+      Nat.mod_eq_of_lt (by omega)]
+  simp only [gform, hmod]
+  omega
+
+/-- **Constructive integral lift.** Every integer signed profile
+in the kernel of the representative-unit Stickelberger system is
+the signed profile of an actual Hodge character.  This is the
+surjectivity of the signed-profile map from Hodge tuples onto the
+integer kernel; rational spanning alone would not suffice. -/
+theorem signedProfile_surjective_on_integerKernel {m : ℕ} (hm : 3 ≤ m)
+    (z : ℕ → ℤ)
+    (hz : ∀ t : ℕ, 1 ≤ t → t ≤ (m - 1) / 2 → Nat.gcd t m = 1 →
+      ∑ a ∈ Finset.range ((m - 1) / 2), z (a + 1) * gform m t (a + 1) = 0) :
+    ∃ γ : List ℕ, IsHodgeChar m γ ∧
+      ∀ a : ℕ, 1 ≤ a → a ≤ (m - 1) / 2 → signedProfile m γ a = z a := by
+  set k := (m - 1) / 2 with hkdef
+  set γ0 := profWord m z k with hγ0def
+  have hsum0 : ∀ t : ℕ, 0 < t → t < m → Nat.gcd t m = 1 →
+      (γ0.map (gform m t)).sum = 0 := by
+    intro t h0 ht hg
+    rw [hγ0def, profWord_sum_gform hm z hg (le_refl k)]
+    exact kernel_sum_all_units hm z hz h0 ht hg
+  have hprof0 : ∀ a : ℕ, 1 ≤ a → a ≤ (m - 1) / 2 →
+      signedProfile m γ0 a = z a :=
+    fun a ha1 hak => signedProfile_profWord hm z ha1 hak
+  by_cases hpar : γ0.length % 2 = 0
+  · exact ⟨γ0,
+      isHodge_of_gform_sum (profWord_mem hm z (le_refl k)) hpar hsum0,
+      hprof0⟩
+  · by_cases hmEven : m % 2 = 0
+    · obtain ⟨q, hq⟩ : ∃ q : ℕ, m = 2 * q := ⟨m / 2, by omega⟩
+      have hq0 : 0 < q := by omega
+      have hlen : (γ0 ++ [q]).length % 2 = 0 := by
+        rw [List.length_append, List.length_singleton]
+        omega
+      have hmem : ∀ x ∈ γ0 ++ [q], 0 < x ∧ x < m := by
+        intro x hx
+        rw [List.mem_append, List.mem_singleton] at hx
+        rcases hx with hx | rfl
+        · exact profWord_mem hm z (le_refl k) x hx
+        · omega
+      have hsum : ∀ t : ℕ, 0 < t → t < m → Nat.gcd t m = 1 →
+          ((γ0 ++ [q]).map (gform m t)).sum = 0 := by
+        intro t h0 ht hg
+        have htodd : t % 2 = 1 := by
+          by_contra hcon
+          have hlt := Nat.mod_lt t (show 0 < 2 by norm_num)
+          have h2t : 2 ∣ t := Nat.dvd_of_mod_eq_zero (by omega)
+          have h2g : 2 ∣ Nat.gcd t m :=
+            Nat.dvd_gcd h2t ⟨q, hq⟩
+          rw [hg] at h2g
+          norm_num at h2g
+        rw [List.map_append, List.sum_append, hsum0 t h0 ht hg]
+        simp [gform_mid hq hq0 htodd]
+      have hprof : ∀ a : ℕ, 1 ≤ a → a ≤ (m - 1) / 2 →
+          signedProfile m (γ0 ++ [q]) a = z a := by
+        intro a ha1 hak
+        have haq : a ≠ q := by omega
+        have hmaq : m - a ≠ q := by omega
+        have e1 : (γ0 ++ [q]).count a = γ0.count a := by
+          rw [List.count_append]
+          simp [List.count_singleton, Ne.symm haq]
+        have e2 : (γ0 ++ [q]).count (m - a) = γ0.count (m - a) := by
+          rw [List.count_append]
+          simp [List.count_singleton, Ne.symm hmaq]
+        rw [← hprof0 a ha1 hak]
+        simp only [signedProfile, e1, e2]
+      exact ⟨γ0 ++ [q], isHodge_of_gform_sum hmem hlen hsum, hprof⟩
+    · exfalso
+      have h1 := sum_gform m 1 γ0
+      rw [hsum0 1 (by norm_num) (by omega) (Nat.gcd_one_left m)] at h1
+      have hev : Even ((γ0.length : ℤ) * (m : ℤ)) :=
+        ⟨(weightSum m 1 γ0 : ℤ), by linarith⟩
+      rcases Int.even_mul.mp hev with hL | hmE
+      · have hL2 : Even γ0.length := by exact_mod_cast hL
+        rw [Nat.even_iff] at hL2
+        exact hpar hL2
+      · have hmE2 : Even m := by exact_mod_cast hmE
+        rw [Nat.even_iff] at hmE2
+        exact hmEven hmE2
+
+/-- Kernel of the signed-profile map on words: vanishing signed
+profile iff the word is, up to permutation, a join of complementary
+pairs plus at most one self-complementary midpoint entry. -/
+theorem signedProfile_eq_zero_iff {m : ℕ} (hm : 2 ≤ m) {γ : List ℕ}
+    (hγ : ∀ a ∈ γ, 0 < a ∧ a < m) :
+    (∀ a : ℕ, 1 ≤ a → 2 * a < m → signedProfile m γ a = 0) ↔
+      ∃ ps : List ℕ, (∀ a ∈ ps, 0 < a ∧ 2 * a ≤ m) ∧
+        γ.Perm (pairJoin m ps ++ List.replicate (midRem m γ) (m / 2)) := by
+  constructor
+  · intro h0
+    have hmir : ∀ a : ℕ, 1 ≤ a → 2 * a < m →
+        γ.count a = γ.count (m - a) := by
+      intro a ha1 ha2
+      have h := h0 a ha1 ha2
+      simp only [signedProfile, sub_eq_zero] at h
+      exact_mod_cast h
+    exact ⟨pairList m γ, pairList_mem hm hγ,
+      perm_pairJoin_of_mirror hm hγ hmir⟩
+  · rintro ⟨ps, hps, hp⟩ a ha1 ha2
+    have hps' : ∀ x ∈ ps, 0 < x ∧ x < m :=
+      fun x hx => by have := hps x hx; omega
+    have hrepl : (List.replicate (midRem m γ) (m / 2)).count a =
+        (List.replicate (midRem m γ) (m / 2)).count (m - a) := by
+      by_cases hev : 2 * (m / 2) = m
+      · have e1 : a ≠ m / 2 := by omega
+        have e2 : m - a ≠ m / 2 := by omega
+        simp [List.count_replicate, Ne.symm e1, Ne.symm e2]
+      · simp [midRem, hev]
+    have hcount : γ.count a = γ.count (m - a) := by
+      rw [hp.count_eq, hp.count_eq, List.count_append,
+        List.count_append, pairJoin_count_symm hps' ha1 (by omega),
+        hrepl]
+    simp only [signedProfile, hcount, sub_self]
+
 theorem not_pairJoin_of_count_ne {m : ℕ} {γ : List ℕ} {a : ℕ} (ha0 : 0 < a) (ham : a < m)
     (hcnt : γ.count a ≠ γ.count (m - a)) :
     ¬ ∃ ps : List ℕ, (∀ x ∈ ps, 0 < x ∧ 2 * x ≤ m) ∧ γ.Perm (pairJoin m ps) := by
@@ -1580,3 +1723,5 @@ end FermatStickelbergerAllDim
 #print axioms FermatStickelbergerAllDim.sigmaOdd_mem_of_invariants_mem
 #print axioms FermatStickelbergerAllDim.complementary_projector_identity
 #print axioms FermatStickelbergerAllDim.mem_of_supported_error
+#print axioms FermatStickelbergerAllDim.signedProfile_surjective_on_integerKernel
+#print axioms FermatStickelbergerAllDim.signedProfile_eq_zero_iff
