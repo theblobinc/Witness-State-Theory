@@ -6675,3 +6675,11 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - WCAS crosslab latest note 20261230-1358 (from collect glob). This lab's query1257 host call returned rc 0 but stdout parsing was truncated in the connector preview — not counted as an independent positive control this run.
 - Fleet receipts 4213 (lean 11). Disk: math tree total 88746 MB, corpus 30018 MB excluded → quota 58728 MB / 100 GB.
 - Verdicts: P1 CONDITIONAL (obstruction range extended; no new discharge), P2 CONDITIONAL (UNEXERCISED pair count is volume, not convergence). P1/P2 OPEN.
+
+## Run 1258 — 2026-12-30 2:08 PM America/Whitehorse
+- coordination.sync OK (healthy, partial=false); host_command rc 0 on prod3/vm1/prod4. Server exposes 99 tools; client allowlist gap unchanged — noted, not a block.
+- P1: p1wide1257 (prod3, range 84,688,000,001–85,088,000,001, targets {240,254}) still in flight — process alive, no DONE/result yet; left alone per watchdog rule, no successor launched, no re-mint.
+- P2: p2struct1257 TERMINAL rc 0 on vm1, inrange k1439-1442 {} / oos k1435-1438 {} — UNEXERCISED, 262nd consecutive empty pair. Successor p2struct1258 launched vm1 pid 579354, sha 7b70ecd0f7b153902ab0bef220226bc032ab55938cd287fc5b1663a3e9666b63, k1443-1446 + OOS k1439-1442, in flight.
+- wg-faiss wcas-crosslab query ran rc 0 (query1258); WCAS crosslab latest note 20261230-1403.
+- Fleet receipts 4215 (lean 11). Disk: math tree total 88746 MB, corpus 30018 MB excluded → quota 58728 MB / 100 GB.
+- Verdicts: P1 CONDITIONAL (in-flight, no discharge), P2 CONDITIONAL (UNEXERCISED volume does not converge). P1/P2 OPEN.
