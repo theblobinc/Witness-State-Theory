@@ -468,6 +468,44 @@ def hodge_sigma_degree(hyp_deg: int) -> int:
     return 3 * hyp_deg - 6
 
 
+def syzygy_basis(gens: list, coeff_deg: int, nvar: int = 6) -> list:
+    """Basis of syzygies sum_i a_i gens_i = 0 with deg a_i = coeff_deg,
+    returned as lists of polynomials (one list per basis syzygy).
+    Exact over QQ via sympy DomainMatrix nullspace."""
+    from sympy import Rational
+    from sympy.polys.domains import QQ
+    from sympy.polys.matrices import DomainMatrix
+    if not gens:
+        return []
+    gdeg = sum(next(iter(gens[0])))
+    total = gdeg + coeff_deg
+    mons_t = monomials(nvar, total)
+    idx = {m: i for i, m in enumerate(mons_t)}
+    mons_c = monomials(nvar, coeff_deg)
+    cols = [(gi, m) for gi in range(len(gens)) for m in mons_c]
+    rows: dict = {}
+    rn = 0
+    eqs: dict = {}
+    for cj, (gi, m) in enumerate(cols):
+        for e, c in poly_mul(gens[gi], {m: Fraction(1)}).items():
+            eqs.setdefault(idx[e], {})[cj] = c
+    for r in eqs.values():
+        rows[rn] = {j: Rational(v.numerator, v.denominator)
+                    for j, v in r.items()}
+        rn += 1
+    dm = DomainMatrix(rows, (rn, len(cols)), QQ)
+    ns = dm.nullspace()
+    out = []
+    for row in ns.to_Matrix().tolist():
+        syz = [dict() for _ in gens]
+        for cj, val in enumerate(row):
+            if val:
+                gi, m = cols[cj]
+                syz[gi][m] = Fraction(str(val))
+        out.append(syz)
+    return out
+
+
 def linear_syzygy_dimension(quadrics, nvar: int = 6) -> dict:
     """Exact dimension of linear syzygies sum_i l_i f_i = 0 (l_i linear)
     among the given quadrics.  Determinantal (Eagon-Northcott) quadric
