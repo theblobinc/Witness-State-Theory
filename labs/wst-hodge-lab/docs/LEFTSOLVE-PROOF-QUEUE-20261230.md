@@ -162,7 +162,7 @@ Q11. **Ramanujan bridge blocker** (Dec30H) — line-105 coefficient-normalizatio
     bridges gated on its qualification. QUEUED with Q10.
 Q12. **HODGE-DUAL-JACOBIAN** — dual route to the pairing: construct
     λ : S₁₂ → ℚ (degree-12 analogue of the verified degree-6 restricted
-    dual). First checkable certificate wins vs Q1's primal route.
+    dual). → SETTLED (Dec 30, 2026): the dual route WON its certificate independently — exact rational λ constructed as the left null vector of A9 (rank 6,187 mod 10007, so (S/J_F)₁₂ is 1-dimensional; Dixon lift, 640 steps, gauge λ(x₀¹²) = 1; λ dense, 6,188/6,188 entries nonzero), annihilation verified exactly on all 12,012 generators, λ(det Hess F) ≠ 0, and 729·λ(P²) + 64·λ(det Hess F) = 0 exactly over ℚ, i.e. Q(P,P) = 16 — agreeing with Q1's primal FU44 route by a disjoint synthesis path. Record: docs/VERIFY-20261230-Q12-DUAL-JACOBIAN.md (sha c32bc87a…); flat λ witness on the share, q12dual-20261230/q12-lambda.json (sha 845775f3…).
 Q13. **General Hodge conjecture / H3 millennium core** — OPEN. The OMA master
     reduction (ledger Part 8) takes H3 as a hypothesis; nothing in the
     material discharges it. NEEDS the geometric input, not more compute.
