@@ -3,8 +3,8 @@
   "date": "2026-12-30",
   "scope": "Lab-side Lean 4.35 repair of Dec30 leaves whose embedded TubularCore exceeded the in-file 400000 heartbeat budget at local_tubular_chart. Original upstream bytes remain in oma-dec30-rationalhodge-bundle.zip; upstream 4.33.1 acceptance of the repaired text is not claimed.",
   "bundle": "oma-dec30-repair-bundle.zip",
-  "bundle_sha256": "bc3e5e0c6f22e422af80486ee6ee00c60aedbe7edae87f03e8046788e2dcf31c",
-  "bundle_bytes": 1057396,
+  "bundle_sha256": "c340cc966e3b656f234bd5f8c9fed735b755db7d1c00450c7577a0d228f3dd34",
+  "bundle_bytes": 1367111,
   "tubular_bridge": {
     "file": "TubularSmoothing.lean",
     "repaired_sha256": "459d2fbdc23363dc010a374d79c3b99815c1594bf72d7fe5eec67fdf148b0340",
@@ -105,12 +105,26 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "duo_ordinal": {
+        "codec": "duo-meta-bijective-20/v1",
+        "token": "k",
+        "host_value": 20
+      },
+      "draft": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean",
+      "original_sha256": "17720135ae4c953349d2ea4022b75b78fbd4a2f74750dad8fded2e9a7f2d3525",
+      "repaired_sha256": "7ca8acdcdae3d4fb5fafccdfc2bc79844b2a1cbba67eb2f300343ddd424a043a",
+      "staged_sha256": "630bd760a57390efb7f0237aa77257cd546b35f73df5e79b3415d44f91e545c6",
+      "staged_diff": "set_option maxHeartbeats 400000->800000 on local_tubular_chart + set_option maxSynthPendingDepth 3 on wedgeOp (Lean 4.35 instance pending-depth) + appended #print axioms OMA.solution",
+      "target": "OMA.R_wp_hodge_conjecture_R3_H2_R1_H3_R2_H2_R1_H1_R1_H1_R1.H1",
+      "qualified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ],
-  "still_failing": [
-    {
-      "leaf": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H2.R1.H1.R1.H1.R1.H1.lean",
-      "reason": "Mathlib 4.35 instance drift in wedgeOp: TopologicalSpace synthesis fails for nested ContinuousLinearMap.compL over ContinuousAlternatingMap spaces (lines 5206-5212), cascading to change-tactic failure at 5611 and sorryAx dependence. Needs instance-strategy repair, not heartbeats."
-    }
-  ]
+  "still_failing": []
 }
