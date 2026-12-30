@@ -6,9 +6,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from apolarity_extractor import (JacobianRing, apolarity_kernel,
-                                 fermat_quartic, fermat_rational_qualification,
-                                 nonfermat_quartic, paired_controls, poly_mul,
-                                 restrict_zero_vars)
+                                 fermat_hypersurface, fermat_quartic,
+                                 fermat_rational_qualification,
+                                 hodge_sigma_degree, linear_syzygy_dimension,
+                                 monomials, nonfermat_quartic, paired_controls,
+                                 poly_mul, restrict_zero_vars, scroll_quadrics)
 
 
 def ring():
@@ -86,3 +88,25 @@ def test_rational_qualification_orbit():
     assert q["is_hodge_character"] is True
     assert q["orbit_size"] == 2
     assert q["single_monomial_is_rational"] is False
+
+
+def test_sextic_generalization():
+    assert hodge_sigma_degree(4) == 6
+    assert hodge_sigma_degree(6) == 12
+    r = JacobianRing(fermat_hypersurface(6), 6, gdeg=6)
+    # coefficients of (1+t+t^2+t^3+t^4)^6 in low degrees
+    assert [r.dim(d) for d in range(5)] == [1, 6, 21, 56, 126]
+    sigma = {(4, 4, 4, 0, 0, 0): Fraction(1)}
+    k = apolarity_kernel(r, sigma, 1, sigma_deg=12)
+    assert k["kernel_dim"] == 3
+    assert all(r.is_zero(poly_mul(p, sigma), 13) for p in k["kernel_polys"])
+
+
+def test_linear_syzygy_filter_separates_scroll():
+    scroll = linear_syzygy_dimension(scroll_quadrics())
+    assert scroll["linear_syzygy_dim"] == 8
+    mons = monomials(6, 2)
+    generic = [{mons[(i * 3) % 21]: Fraction(1),
+                mons[(i * 3 + 7) % 21]: Fraction(2),
+                mons[(i * 5 + 11) % 21]: Fraction(-1)} for i in range(6)]
+    assert linear_syzygy_dimension(generic)["linear_syzygy_dim"] == 0

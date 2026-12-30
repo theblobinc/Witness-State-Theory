@@ -115,7 +115,12 @@ class JacobianRing:
                 for m in monomials(self.nvar, pd):
                     prod = poly_mul(p, {m: Fraction(1)})
                     rows.append({idx[e]: c for e, c in prod.items()})
-        rref, pivots = _rref(rows, len(mons))
+        if rows and all(len(r) == 1 for r in rows):
+            # monomial Jacobian (e.g. Fermat): pivots are covered monomials
+            pivots = sorted({next(iter(r)) for r in rows})
+            rref = [{c: Fraction(1)} for c in pivots]
+        else:
+            rref, pivots = _rref(rows, len(mons))
         free = [c for c in range(len(mons)) if c not in set(pivots)]
         piece = {
             "mons": mons, "idx": idx, "rref": rref, "pivots": pivots,
@@ -288,6 +293,58 @@ def _gcd(a, b):
     while b:
         a, b = b, a % b
     return a
+
+
+def fermat_hypersurface(deg: int, nvar: int = 6) -> Poly:
+    return {tuple(deg if j == i else 0 for j in range(nvar)): Fraction(1)
+            for i in range(nvar)}
+
+
+def hodge_sigma_degree(hyp_deg: int) -> int:
+    """Jacobian degree of a primitive (2,2)-class on a degree-d fourfold
+    in P^5: (2+1)*d - 6."""
+    return 3 * hyp_deg - 6
+
+
+def linear_syzygy_dimension(quadrics, nvar: int = 6) -> dict:
+    """Exact dimension of linear syzygies sum_i l_i f_i = 0 (l_i linear)
+    among the given quadrics.  Determinantal (Eagon-Northcott) quadric
+    sets carry many linear syzygies; generic apolar quadrics carry few.
+    This is a candidate filter only: linear syzygies are necessary for
+    a linear determinantal presentation, not sufficient for geometric
+    realization."""
+    cubics = monomials(nvar, 3)
+    cidx = {m: i for i, m in enumerate(cubics)}
+    rows: list[dict[int, Fraction]] = [dict() for _ in cubics]
+    col = 0
+    for f in quadrics:
+        for v in range(nvar):
+            prod = poly_mul(f, _var(v, nvar))
+            for e, c in prod.items():
+                rows[cidx[e]][col] = c
+            col += 1
+    rref, pivots = _rref([r for r in rows if r], col)
+    return {"n_quadrics": len(quadrics), "unknowns": col,
+            "rank": len(pivots), "linear_syzygy_dim": col - len(pivots)}
+
+
+def scroll_quadrics() -> list:
+    """The six quadrics recovered for the S(2,2) scroll (2x2 minors)."""
+    def mon(*pairs):
+        e = [0] * 6
+        for i, k in pairs:
+            e[i] = k
+        return tuple(e)
+    def q(a, b):
+        return {a: Fraction(1), b: Fraction(-1)}
+    return [
+        q(mon((0, 1), (2, 1)), mon((1, 2))),
+        q(mon((0, 1), (4, 1)), mon((1, 1), (3, 1))),
+        q(mon((0, 1), (5, 1)), mon((2, 1), (3, 1))),
+        q(mon((1, 1), (4, 1)), mon((2, 1), (3, 1))),
+        q(mon((1, 1), (5, 1)), mon((2, 1), (4, 1))),
+        q(mon((3, 1), (5, 1)), mon((4, 2))),
+    ]
 
 
 def build_report() -> dict:
