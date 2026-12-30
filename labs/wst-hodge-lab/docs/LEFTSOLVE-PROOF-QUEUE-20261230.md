@@ -104,7 +104,7 @@ Q13. **General Hodge conjecture / H3 millennium core** — OPEN. The OMA master
     reduction (ledger Part 8) takes H3 as a hypothesis; nothing in the
     material discharges it. NEEDS the geometric input, not more compute.
 Q14. **F3 orbit-sector generalization** — smallest genuinely unresolved
-    generalized-Fermat case; literature screening first. OPEN.
+    generalized-Fermat case; literature screening first. → DECIDING TEST RUN (Dec 30, 2026): screening done (quartic = validation / literature-covered; quintic = smallest genuinely unresolved; corpus holds no retrievable AG literature — recorded gap, lab docs are the screening record). Character-level battery PASSES at d = 5 (400 characters, 100 Galois-orbit sectors of rank 4, checks (i)–(iii) hold at unit orbit scale, all sector Gram det signs +1) and at the d = 4 validation case (141 characters, 71 sectors). Record: docs/VERIFY-20261230-Q14-F3.md (sha 6b26cd6d…). Remaining for the full cycle-level form of (i): the d = 5 projector-block scales q_O from linear-plane Fourier coefficients.
 
 ## Verdict vocabulary
 PROVED (receipt) / VERIFIED (our exact recomputation) / LEAD-unverified /
