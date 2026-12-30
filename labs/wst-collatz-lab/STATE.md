@@ -6765,3 +6765,24 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query: wcas-crosslab query_index rc 0 (positive control passes, envelope hits returned); WCAS latest notes 20261230-1448 and 20261230-arxiv2404.07891 (paper staged into WCAS corpus per Hugh's Dec 30 directive — checked input, no Collatz action required this run).
 - Fleet receipts 4236 (lean 12); disk quota (math tree excl. WCAS corpus) 58,760 MB of 100 GB (total 88,778 MB, corpus 30,018 MB).
 - Verdicts: P1 CONDITIONAL (in-flight unit pending, no discharge), P2 CONDITIONAL (272nd UNEXERCISED pair, no shrinkage). P1/P2 OPEN.
+
+## Run 1269 — 2026-12-30 3:03 PM America/Whitehorse
+- collect1269: sync healthy; P1 p1wide1267 terminal rc0 range [86688000001,87088000001] found {} unattained [240,254] -> through 87,088,000,001; P2 p2struct1268 terminal rc0 empty both ranges (273rd consecutive UNEXERCISED pair).
+- launch1269: P1 p1wide1269 prod3 pid 2359319 sha e863c93a..., range 87088000001-87488000001; P2 p2struct1269 vm1 pid 940420 sha cde615e6..., k1487-1490 + OOS k1483-1486; both in flight.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1453 (Projection Cartan A397/D398, no Collatz change).
+- Fleet 4238 (lean 12); disk quota 58761 MB (total 88779 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1270 — 2026-12-30 3:08 PM America/Whitehorse
+- collect1270: sync healthy; P1 p1wide1269 IN FLIGHT (process alive, no DONE) — left alone per watchdog rule, NOT relaunched; P2 p2struct1269 terminal rc0 empty both ranges (274th consecutive UNEXERCISED pair).
+- launch1270: P2 p2struct1270 vm1 pid 965279 sha b68c22ad..., k1491-1494 + OOS k1487-1490; no new P1 launch (p1wide1269 still in flight, range 87088000001-87488000001).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1503 (Projection Cartan A398/D399, no Collatz change).
+- Fleet 4240 (lean 12); disk quota 58761 MB (total 88779 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1271 — 2026-12-30 3:13 PM America/Whitehorse
+- collect1271: sync healthy; P1 p1wide1269 terminal rc0 found {} unattained [240,254] through 87,488,000,001 (obstruction-with-range extended); P2 p2struct1270 terminal rc0 empty both ranges (275th consecutive UNEXERCISED pair).
+- launch1271: P1 p1wide1271 prod3 pid 2525496 sha 8c18eb01..., range 87488000001-87888000001; P2 p2struct1271 vm1 pid 1036815 sha 604a5114..., k1495-1498 + OOS k1491-1494. Both launched in parallel.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest 20261230-1508 (Projection Cartan A399/D400, no Collatz change).
+- Fleet 4243 (lean 13); disk quota 58762 MB (total 88780 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
