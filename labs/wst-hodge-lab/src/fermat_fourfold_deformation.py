@@ -431,7 +431,7 @@ def _source2_fc(G):
     return total, forms
 
 
-def _obstruction3_fc(G):
+def _source3_fc(G):
     S2, forms1 = _source2_fc(G)
     if S2.get((1, 1, 1), (Fraction(0), Fraction(0))) != (0, 0):
         raise ValueError("obstructed at order 2")
@@ -458,7 +458,12 @@ def _obstruction3_fc(G):
             factor = Fraction(1, 2) if a == b else Fraction(1)
             total = _padd(total, _pscale(
                 prod, (factor, Fraction(0))))
-    return total.get((1, 1, 1), (Fraction(0), Fraction(0)))
+    return total, forms1, forms2
+
+
+def _obstruction3_fc(G):
+    S3, _, _ = _source3_fc(G)
+    return S3.get((1, 1, 1), (Fraction(0), Fraction(0)))
 
 
 def obstruction_order3(G) -> tuple:
@@ -466,6 +471,73 @@ def obstruction_order3(G) -> tuple:
     with vanishing order-1 and order-2 obstructions."""
     Gf = {e: (Fraction(c), Fraction(0)) for e, c in G.items()}
     return _obstruction3_fc(Gf)
+
+
+def _obstruction4_fc(G):
+    S3, forms1, forms2 = _source3_fc(G)
+    if S3.get((1, 1, 1), (Fraction(0), Fraction(0))) != (0, 0):
+        raise ValueError("obstructed at order 3")
+    forms3 = _first_order_forms(S3)
+    zeta = (Fraction(0), Fraction(1))
+    total = {}
+    for f1, f2, f3, var_exp in zip(
+            forms1, forms2, forms3, ((1, 0, 0), (0, 1, 0), (0, 0, 1))):
+        term = _pmul({var_exp: (Fraction(6), Fraction(0))},
+                     _pmul(f1, f3))
+        total = _padd(total, _pscale(term, zeta))
+        term2 = _pmul({var_exp: (Fraction(3), Fraction(0))},
+                      _pmul(f2, f2))
+        total = _padd(total, _pscale(term2, zeta))
+        term3 = _pmul(_pmul(f1, f1), f2)
+        total = _padd(total, _pscale(
+            term3, (Fraction(-3), Fraction(0))))
+    for f3, deriv in zip(forms3, (1, 3, 5)):
+        total = _padd(total, _pscale(
+            _pmul(_restrict_fc(G, (deriv,)), f3),
+            (Fraction(-1), Fraction(0))))
+    odd = (1, 3, 5)
+    for a in range(3):
+        for b in range(3):
+            d2 = _restrict_fc(G, (odd[a], odd[b]))
+            prod = _pmul(d2, _padd(
+                _pmul(forms1[a], forms2[b]),
+                _pmul(forms2[a], forms1[b])))
+            total = _padd(total, _pscale(
+                prod, (Fraction(1, 2), Fraction(0))))
+    for a in range(3):
+        for b in range(3):
+            for c in range(3):
+                d3 = _restrict_fc(G, (odd[a], odd[b], odd[c]))
+                if not d3:
+                    continue
+                prod = _pmul(d3, _pmul(
+                    _pmul(forms1[a], forms1[b]), forms1[c]))
+                total = _padd(total, _pscale(
+                    prod, (Fraction(-1, 6), Fraction(0))))
+    return total.get((1, 1, 1), (Fraction(0), Fraction(0)))
+
+
+def obstruction_order4(G) -> tuple:
+    """Order-4 obstruction for a rational direction unobstructed
+    through order 3."""
+    Gf = {e: (Fraction(c), Fraction(0)) for e, c in G.items()}
+    return _obstruction4_fc(Gf)
+
+
+def obstruction4_on_radical_basis() -> dict:
+    """Order-4 obstruction values on the Q2 radical basis
+    (diagonal values only; identical vanishing of the quartic
+    form would need its full polarization)."""
+    vectors = _radical_G_vectors()
+    values = []
+    for i, G in enumerate(vectors):
+        val = _obstruction4_fc(G)
+        if val != (0, 0):
+            values.append({"index": i,
+                           "value": [str(val[0]), str(val[1])]})
+    return {"radical_dim": len(vectors),
+            "nonzero_basis_values": values,
+            "all_basis_values_zero": not values}
 
 
 def _hyperplane_basis_field():

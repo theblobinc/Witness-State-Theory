@@ -34,10 +34,12 @@ generator w/o Fermat symmetry [theorem]; 4 arbitrary codimension
 [partial: Fermat explicit equations]; 10 geometric completeness
 [theorem — the core WST problem].
 
-Hilbert/Chow (11-17): 11 Hilbert frontend [open]; 12 Chow
+Hilbert/Chow (11-17): 11 Hilbert frontend [partial: line chart
+on cubic surfaces, 18+9=27 accounted]; 12 Chow
 varieties [open]; 13 component decomposition [open]; 14 incidence
-correspondences [open]; 15 relative Hilbert dominance [theorem];
-16 flatness certificates [open]; 17 coverage accounting [open].
+correspondences [partial: graph universal family in chart]; 15 relative Hilbert dominance [theorem];
+16 flatness certificates [open]; 17 coverage accounting [partial:
+chart exclusion class identified].
 
 Sheaves/derived (18-26): 18 sheaf generator [partial:
 favero_kelly_frontend output side]; 19 matrix factorizations
@@ -47,8 +49,9 @@ favero_kelly_frontend output side]; 19 matrix factorizations
 [open]; 24 stability [open]; 25 moduli of sheaves [open];
 26 hyperholomorphic sheaves [open].
 
-Deformation (27-35): 27 Fermat-to-general transport [open;
-experiment protocol below]; 28 Gauss-Manin tracking [open];
+Deformation (27-35): 27 Fermat-to-general transport [partial:
+formal graph-slice transport with exact obstruction theory
+through order 4, DEFORMATION_PROBE.md]; 28 Gauss-Manin tracking [open];
 29 Hodge loci [open]; 30 variational Hodge [theorem in
 generality]; 31 semiregularity [open]; 32 infinitesimal
 obstructions [open]; 33 monodromy [open]; 34 degeneration
