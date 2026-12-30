@@ -69,4 +69,17 @@ Directions deforming through order 2 are exactly the quadric
 cone `Q2 = 0` inside the hyperplane; the order-3 obstruction is
 then a cubic form on that cone (next computation).
 
+Loop iteration 5: the order-3 obstruction formula (derived in
+`fermat_fourfold_deformation.py`, cross-validated: the mixed
+direction gives exactly `2/9`, matching the sympy recursion)
+**vanishes identically on the 37-dimensional radical of `Q2`**:
+basis, pair-sum, triple-sum and double-sum values all vanish,
+which by polarization determines every coefficient of a cubic
+form. Hence every radical direction deforms through order 3.
+This does not identify the radical with coordinate-change
+directions: e.g. the tangent monomial `x0^2 x5` is not in the
+radical, because second-order obstruction along a *linear*
+path is path-dependent. Order 4 on the radical and the cubic
+form's behavior on the wider `Q2=0` cone remain open.
+
 SPDX-License-Identifier: MIT OR Apache-2.0

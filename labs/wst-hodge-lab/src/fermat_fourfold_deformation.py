@@ -391,6 +391,214 @@ def _obstruction2_field_coeffs(G):
     return total.get((1, 1, 1), (Fraction(0), Fraction(0)))
 
 
+def _restrict_fc(G, derivs=()):
+    """Restrict a field-coefficient G (or its partials) to L0."""
+    out = {}
+    for e, coeff in G.items():
+        ee = list(e)
+        c = coeff
+        ok = True
+        for d in derivs:
+            if ee[d] == 0:
+                ok = False
+                break
+            c = _fscale(c, Fraction(ee[d]))
+            ee[d] -= 1
+        if not ok:
+            continue
+        exp = (ee[0] + ee[1], ee[2] + ee[3], ee[4] + ee[5])
+        if sum(exp) > 3:
+            continue
+        zpow = _zeta_pow(ee[1] + ee[3] + ee[5])
+        out[exp] = _fadd(out.get(exp, (Fraction(0), Fraction(0))),
+                         _fmul(c, zpow))
+    return {e: c for e, c in out.items() if c != (0, 0)}
+
+
+def _source2_fc(G):
+    G0 = _restrict_fc(G)
+    forms = _first_order_forms(G0)
+    zeta = (Fraction(0), Fraction(1))
+    total = {}
+    for form, var_exp in zip(forms, ((1, 0, 0), (0, 1, 0), (0, 0, 1))):
+        term = _pmul({var_exp: (Fraction(3), Fraction(0))},
+                     _pmul(form, form))
+        total = _padd(total, _pscale(term, zeta))
+    for form, deriv in zip(forms, (1, 3, 5)):
+        total = _padd(total, _pscale(
+            _pmul(_restrict_fc(G, (deriv,)), form),
+            (Fraction(-1), Fraction(0))))
+    return total, forms
+
+
+def _obstruction3_fc(G):
+    S2, forms1 = _source2_fc(G)
+    if S2.get((1, 1, 1), (Fraction(0), Fraction(0))) != (0, 0):
+        raise ValueError("obstructed at order 2")
+    forms2 = _first_order_forms(S2)
+    zeta = (Fraction(0), Fraction(1))
+    total = {}
+    for f1, f2, var_exp in zip(
+            forms1, forms2, ((1, 0, 0), (0, 1, 0), (0, 0, 1))):
+        term = _pmul({var_exp: (Fraction(6), Fraction(0))},
+                     _pmul(f1, f2))
+        total = _padd(total, _pscale(term, zeta))
+        cube = _pmul(_pmul(f1, f1), f1)
+        total = _padd(total, _pscale(
+            cube, (Fraction(-1), Fraction(0))))
+    for f2, deriv in zip(forms2, (1, 3, 5)):
+        total = _padd(total, _pscale(
+            _pmul(_restrict_fc(G, (deriv,)), f2),
+            (Fraction(-1), Fraction(0))))
+    odd = (1, 3, 5)
+    for a in range(3):
+        for b in range(a, 3):
+            d2 = _restrict_fc(G, (odd[a], odd[b]))
+            prod = _pmul(d2, _pmul(forms1[a], forms1[b]))
+            factor = Fraction(1, 2) if a == b else Fraction(1)
+            total = _padd(total, _pscale(
+                prod, (factor, Fraction(0))))
+    return total.get((1, 1, 1), (Fraction(0), Fraction(0)))
+
+
+def obstruction_order3(G) -> tuple:
+    """Order-3 obstruction for a rational-coefficient direction
+    with vanishing order-1 and order-2 obstructions."""
+    Gf = {e: (Fraction(c), Fraction(0)) for e, c in G.items()}
+    return _obstruction3_fc(Gf)
+
+
+def _hyperplane_basis_field():
+    monos = _cubic_monomial_exponents()
+    obstructed, plain = [], []
+    for e in monos:
+        G0 = _restrict(_monomial_dict(e))
+        if G0.get((1, 1, 1), (Fraction(0), Fraction(0))) != (0, 0):
+            obstructed.append((e, G0[(1, 1, 1)]))
+        else:
+            plain.append(e)
+    pivot_e, pivot_c = obstructed[0]
+    a, b = pivot_c
+    norm = a * a + a * b + b * b
+    inv = ((a + b) / norm, -b / norm)
+    basis = [{e: (Fraction(1), Fraction(0))} for e in plain]
+    labels = [str(e) for e in plain]
+    for e, c in obstructed[1:]:
+        ratio = _fmul(c, inv)
+        basis.append({e: (Fraction(1), Fraction(0)),
+                      pivot_e: _fscale(ratio, Fraction(-1))})
+        labels.append(f"{e} - ({ratio})*{pivot_e}")
+    return basis, labels
+
+
+def _radical_G_vectors():
+    """Basis of the Q2 radical as field-coefficient G dicts."""
+    basis, labels = _hyperplane_basis_field()
+    n = len(basis)
+
+    def q2(G):
+        S2, _ = _source2_fc(G)
+        return S2.get((1, 1, 1), (Fraction(0), Fraction(0)))
+
+    diag = [q2(b) for b in basis]
+    matrix = [[None] * n for _ in range(n)]
+    for i in range(n):
+        matrix[i][i] = diag[i]
+    for i in range(n):
+        for j in range(i + 1, n):
+            Gij = _add_G({"__combo__": list(basis[i].items())},
+                         {"__combo__": list(basis[j].items())})
+            polar = _fscale(
+                _fadd(q2(Gij),
+                      _fscale(_fadd(diag[i], diag[j]), Fraction(-1))),
+                Fraction(1, 2))
+            matrix[i][j] = matrix[j][i] = polar
+    from sympy.polys.matrices import DomainMatrix
+    K = sp.QQ.algebraic_field(ZETA)
+    raw = [[[sp.Rational(b.numerator, b.denominator),
+             sp.Rational(a.numerator, a.denominator)]
+            for a, b in row] for row in matrix]
+    dm = DomainMatrix.from_list(raw, K)
+    radical = dm.nullspace().to_list()
+
+    def to_pair(anp):
+        rep = [Fraction(int(x.numerator), int(x.denominator))
+               for x in anp.rep]
+        if len(rep) == 0:
+            return (Fraction(0), Fraction(0))
+        if len(rep) == 1:
+            return (rep[0], Fraction(0))
+        return (rep[1], rep[0])
+
+    vectors = []
+    for vec in radical:
+        G = {}
+        for coeff, base in zip(vec, basis):
+            cp = to_pair(coeff)
+            if cp == (0, 0):
+                continue
+            for e, c in base.items():
+                G[e] = _fadd(G.get(e, (Fraction(0), Fraction(0))),
+                             _fmul(cp, c))
+        vectors.append(G)
+    return vectors
+
+
+def obstruction3_on_radical() -> dict:
+    """Restrict the order-3 obstruction cubic form to the radical
+    of Q2 (where Q2 vanishes identically)."""
+    vectors = _radical_G_vectors()
+    values = []
+    for G in vectors:
+        val = _obstruction3_fc(G)
+        values.append([str(val[0]), str(val[1])])
+    # Pair polar probe: C(v_i + v_j) for all radical basis pairs.
+    pair_nonzero = []
+    for i in range(len(vectors)):
+        for j in range(i + 1, len(vectors)):
+            Gij = _add_G({"__combo__": list(vectors[i].items())},
+                         {"__combo__": list(vectors[j].items())})
+            val = _obstruction3_fc(Gij)
+            if val != (0, 0):
+                pair_nonzero.append(
+                    {"pair": [i, j], "value": [str(val[0]), str(val[1])]})
+    from itertools import combinations
+
+    def sum_G(idxs):
+        G = {}
+        for i in idxs:
+            G = _add_G({"__combo__": list(G.items())},
+                       {"__combo__": list(vectors[i].items())})
+        return G
+
+    triple_nonzero = 0
+    for idxs in combinations(range(len(vectors)), 3):
+        if _obstruction3_fc(sum_G(idxs)) != (0, 0):
+            triple_nonzero += 1
+    double_nonzero = 0
+    for i in range(len(vectors)):
+        for j in range(len(vectors)):
+            if i != j and _obstruction3_fc(sum_G((i, i, j))) != (0, 0):
+                double_nonzero += 1
+    identical = (all(v == ["0", "0"] for v in values)
+                 and not pair_nonzero and triple_nonzero == 0
+                 and double_nonzero == 0)
+    return {
+        "radical_dim": len(vectors),
+        "obstruction3_values_on_radical_basis": values,
+        "all_zero_on_radical_basis":
+            all(v == ["0", "0"] for v in values),
+        "pair_sum_nonzero_count": len(pair_nonzero),
+        "pair_sum_first_examples": pair_nonzero[:5],
+        "triple_sum_nonzero_count": triple_nonzero,
+        "double_sum_nonzero_count": double_nonzero,
+        "cubic_identically_zero_on_radical": bool(identical),
+        "note": "basis + pair + triple + double sums determine "
+                "all polar coefficients of a cubic form "
+                "(polarization), hence identical vanishing",
+    }
+
+
 def build_report() -> dict:
     return {
         "schema": "wst-hodge-fermat-fourfold-deformation/v1",

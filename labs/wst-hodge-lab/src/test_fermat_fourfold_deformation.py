@@ -9,7 +9,8 @@ from fractions import Fraction
 
 from fermat_fourfold_deformation import (
     build_report, deform_plane, first_order_obstruction_map,
-    obstruction2_quadratic_form, obstruction_order2,
+    obstruction2_quadratic_form, obstruction3_on_radical,
+    obstruction_order2, obstruction_order3,
     operator_image_characterization, x0, x2, x4)
 
 
@@ -49,6 +50,17 @@ class FourfoldDeformationTests(unittest.TestCase):
         self.assertEqual(q["kernel_dim"], 37)
         self.assertEqual(q["nonzero_diagonal_count"], 0)
         self.assertIsNotNone(q["nonzero_polar_example"])
+
+    def test_order3_and_radical(self):
+        def G(*terms):
+            return {e: Fraction(1) for e in terms}
+        self.assertEqual(
+            obstruction_order3(
+                G((2, 0, 1, 0, 0, 0), (0, 0, 2, 0, 1, 0))),
+            (Fraction(2, 9), Fraction(0)))
+        r = obstruction3_on_radical()
+        self.assertEqual(r["radical_dim"], 37)
+        self.assertTrue(r["cubic_identically_zero_on_radical"])
 
     def test_unobstructed_and_higher_obstruction(self):
         rep = build_report()
