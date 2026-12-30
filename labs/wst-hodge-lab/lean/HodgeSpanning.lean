@@ -1,4 +1,7 @@
 import Std.Tactic
+import Mathlib.Algebra.GroupWithZero.Basic
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 namespace WST.Hodge
 -- Finite arithmetic only, not formal algebraic geometry.
 -- Geometric spanning, finite layer for the Fermat sextic blocks.
