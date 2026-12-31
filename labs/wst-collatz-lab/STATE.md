@@ -8268,3 +8268,11 @@ values. H2 remains OPEN as a universal statement; P1/P2 CONDITIONAL, OPEN.
 - coordination.sync healthy. wg-faiss positive-control query PASSED (rc 0, top hits wcas-crosslab envelope/Mersenne notes). WCAS crosslab latest wcas-crosslab-20261231-1348 (Collatz frontier scan, kernel coverage to 1,114,400,001, checked input only).
 - Fleet 4,423 (lean 14); disk quota 60,082 MB (total 90,361 MB minus corpus 30,279 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1447 — 2026-12-31 2:06 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1446 (138.288B..138.688B, k=254 target) verified TERMINAL rc 0, found {}, unattained [254] — terminal P1 coverage now through 138.688B. Successor p1wide1447 (138.688B..139.088B) launched prod3 pid 1756279 sha ab9aeadb..., verified PROC_ALIVE True, left alone under its original identity.
+- P2: p2struct1447 launched vm1 pid 891687 sha 4a30e5df... (in-range k2191-2194, OOS k2187-2190); verified terminal rc 0 empty both — 451st consecutive UNEXERCISED pair.
+- coordination.sync healthy. wg-faiss positive-control query PASSED (rc 0, top hits wcas-crosslab envelope/Mersenne notes). WCAS crosslab latest wcas-crosslab-20261231-1358 (Collatz frontier scan, kernel coverage to 1,124,400,001, checked input only).
+- Fleet 4,423 (lean 14); disk quota 60,084 MB (total 90,363 MB minus corpus 30,279 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.

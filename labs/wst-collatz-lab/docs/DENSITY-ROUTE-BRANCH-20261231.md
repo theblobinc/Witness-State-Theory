@@ -1309,3 +1309,53 @@ results/affine-filter-attack-20261231/ (sha-verified).
   changes status — H2 is still a universal open hypothesis, and the
   Section 15 closure gates (band-max → 0 and J(N) → d_1, under the standing
   conditions) remain the sharp targets. P1/P2 OPEN and CONDITIONAL.
+
+
+## §22. D1 port launched — first batches and the friction rate — Dec 31, 2026 (America/Whitehorse)
+
+- PORT RUNNING under Hugh's approval (§21): the Q1 harness is built
+  (direct-`lean` on the fleet image, LEAN_PATH per the scoping probe;
+  standing claim-locked queue across prod3/vm1 with per-module receipts;
+  persistent state in `lean/valbuena-port/STATUS.json`). Import graph:
+  1,530 modules, zero distinct-content name collisions, longest chain 121
+  layers (entry point at layer 121, boundary pair at layer 96 — Q5 is a
+  late-pass event by construction). Run record:
+  `docs/D1-PORT-RUN-20261231.md`; ledger: `lean/valbuena-port/QUALIFICATION.md`.
+- FIRST VALID BATCHES (an initial batch was invalidated by a harness defect —
+  `lean -o` does not create parent directories — diagnosed, fixed, and
+  discarded in full): layers 0–2, 131 modules attempted — 70 COMPILED clean
+  unmodified, 21 FAILED, 40 BLOCKED-DEP. Among modules whose dependencies
+  were all in hand, the zero-friction rate is 77% (70/91); all 21 failures
+  are proof-body drift (simp normal-form drift 11, application type
+  mismatch 2, `dsimp` no-progress 2, instance synthesis 1, tactic-level 3,
+  possible renames 2). **DRIFT-STOPs: zero** — no statement-level drift has
+  appeared, and the D1-NATIVE fallback has not been triggered.
+- The 21 failures gate the frontier (after layers 0–5: 88 COMPILED, and all
+  109 blocked modules trace transitively to the failure set). Load-bearing:
+  OptimalCylinderPacking (Q3 interface module, `dsimp` failure) and the two
+  Probability.Finite copies. Fix pass order: OptimalCylinderPacking, then
+  the simp-drift cluster, then the Finite pair — mechanical proof repairs
+  only, ported copies with provenance; any meaning-changing repair becomes
+  a DRIFT-STOP and a D1-NATIVE decision item.
+- Timescale (ESTIMATE, labelled): the compile frontier advances in days at
+  observed throughput; if the ~23% friction rate held uniformly, ~350
+  modules would need per-site repairs, making full closure weeks-scale
+  unless the dominant simp-drift shape collapses into a few recurring
+  repair patterns. Layers 6–11 were in flight at this addendum's writing
+  (94 COMPILED and rising); layer bands continue upward under the standing
+  queue, then the fix pass, then Q3 fidelity checks, Q5 audit, Q6
+  dispositions (initial dispositions in QUALIFICATION.md).
+- Q5 watch item: the staged `FormalConjectures.Wikipedia.CollatzConjecture`
+  module contains a `sorry` token and is imported by two Basic modules —
+  the entry-point audit must establish whether any closure depends on the
+  sorry-bearing declaration. No staged module declares a custom axiom.
+
+
+## Erratum note (Dec 31, 2026) — Duplicate §22 numbering
+
+Two addenda carry the number 22, appended concurrently by sibling lanes:
+"## 22. Addendum — WCAS crosslab connection scan" (earlier in the file) and
+"## §22. D1 port launched — first batches and the friction rate" (the final
+section). Neither is renumbered (append-only discipline); cite them by title.
+The D1 port section's content is unchanged and its canonical record is
+`docs/D1-PORT-RUN-20261231.md`.
