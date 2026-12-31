@@ -252,3 +252,95 @@ CLAIMS (formalization-backed per their sources, unrefereed, not
 independently rebuilt). DENS-P1: COMPLETE (empirical, Section 6).
 DENS-P2, DENS-P3: OPEN, unstarted. No desk submission arises from
 this branch at seeding.
+
+
+## 9. Addendum — Dec 31, 2026, 11:16 AM (America/Whitehorse): component-level reduction reviewed; lanes D1–D8 adopted
+
+The ChatGPT session's component-level density reduction
+(`docs/CHATGPT-DENSITY-COMPONENT-RECIPROCAL-20261231.md`, coordination
+event 228843) has been independently reviewed by Us; the full review is
+`docs/REVIEW-CHATGPT-DENSITY-COMPONENT-20261231.md`
+(sha256 80e922d836bab3d9547e28f041359c07379d9ca214dfafb9dd997fbc371a843a).
+Verdicts, in brief (the review record governs):
+
+- The derivation is CORRECT as a conditional reduction. Disjointness of
+  basins at distinct component minima: HOLDS. Containment
+  B(r) subset {n : m(n) = r}: HOLDS. The factor 2 (128 -> 256): HOLDS AS
+  WRITTEN — it is the worst case a <= 2r when the component minimum r is
+  divisible by 3 and the bound must be applied at the next odd iterate
+  a = (3r + 1)/2^{v2(3r+1)}; the sharper per-component bound
+  3/(128 * K_seed * a) stands in the document itself.
+- Limit bookkeeping: HOLDS WITH NAMED CORRECTIONS. q(M) is the genuine
+  limit of the reduction document's Section A (existence conditional on
+  Valbuena's all-target basin-density existence), not merely a limsup.
+  The component-density distribution (each d(C) exists; sum_C d(C) = 1)
+  depends on q(M) -> 0, i.e. on Mazur's unrefereed natural-density
+  almost-boundedness (leaf (ii)) — dependence confirmed. Sharpening
+  recorded in the review: the gate inequality
+  q(M) >= (3/(256 * K_seed)) * sum_{r in R, r >= M} 1/r, the summability
+  of sum_{r in R} 1/r, and the least-counterexample bound
+  N * q(N) >= 3/(256 * K_seed) follow from Valbuena's bound ALONE under
+  liminf bookkeeping; Mazur carries only the distribution claims.
+- Least counterexample (N is its component's minimum, cycle and
+  divergent cases alike): HOLDS. Sufficient criterion (effective
+  M * q(M) < 3/(256 * K_seed) at every M >= B over a verified cutoff B
+  settles the conjecture): HOLDS AS WRITTEN, with the document's own
+  caveats adopted — q(M) -> 0 or an ineffective o(1/M) does not suffice.
+- Citation correction: the ordinary-map input is Valbuena's
+  prop:ct-ordinary-inverse-linear-floor (per
+  `docs/LTS-VALBUENA-BASIN-DENSITY-INTAKE-20261231.md`), not the
+  headline shortcut-map theorem alone.
+- Both inputs remain PEER CLAIMS, NOT YET QUALIFIED. Nothing in the
+  reduction is yet a result about Collatz itself; the conjecture
+  remains open; no desk submission arises from it.
+
+WORK ORDER. The reduction document's recommended lanes D1–D8 are
+adopted as this branch's work order: D1 qualify Valbuena's theorem in
+Lean (critical); D2 extract an explicit value or bound for K_seed —
+AS RE-SPECIFIED in the Valbuena intake: derive a rigorous closed-form
+upper bound Kbar >= K_seed (the useful direction; exact evaluation is
+infeasible at the source's scales) (critical); D3 formalize the
+orbit-component density theorem (high); D4 effective upper bound on
+q(M) (critical) — specified honestly in the review's Step 7: D4 is a
+proof-side lane (an effective rate for almost-boundedness, necessarily
+with sign-sensitive input per Section 3 of this record); no finite
+trajectory computation can upper-bound the full-orbit q(M), and
+computation serves D4 only by extending the verified cutoff B and by
+measuring the windowed surrogate curve of DENS-P1; D5 connect density
+bounds with the inverse-branch certificates (high); D6 stationary
+Syracuse measures / occupation-density bounds (high); D7 signed-system
+negative controls (high); D8 continue the W7 universal-descent and
+cycle-exclusion obligations independently (critical). CRITICAL PATH:
+D4 and D2-as-re-specified — the criterion becomes usable exactly when
+an effective q(M) rate and an explicit constant 3/(256 * Kbar) can be
+compared at every M >= B. DENS-P2 of Section 5 is the branch's existing
+probe aimed at D4's first step and is to be read as part of D4.
+
+Handoff status note (Dec 31, 2026, 11:16 AM): the verdict handoff
+accompanying the review above (work_id
+collatz-density-component-review-20261231, naming event 228843) was
+submitted once and returned the ambiguous adapter response "the
+operation was not replayed". Per invocation discipline it stands
+QUEUED / UNCONFIRMED and has NOT been resubmitted; the review
+record in the tree is the durable acknowledgment of event 228843 in
+the meantime.
+
+Correction to Section 9 (Dec 31, 2026, 11:27 AM, Hugh's direction):
+D2 is DEMOTED. Hugh: "stop treating the numerical extraction of
+K_seed as the main path toward closure. Bounding it is still useful
+for completeness, but its scale makes the resulting quantitative
+criterion extremely difficult to use." Accordingly: D2 (a rigorous
+closed-form upper bound Kbar >= K_seed, as re-specified in the
+Valbuena intake) is recorded as COMPLETENESS-ONLY, not critical path;
+the critical path of this branch is D4 (effective upper bound on
+q(M)) alone on the quantitative side. The review verdicts in
+REVIEW-CHATGPT-DENSITY-COMPONENT-20261231.md are unaffected.
+Superseding direction: a NEW constant-free route — dyadic saturation
+(docs/CHATGPT-DYADIC-SATURATION-20261231.md; coordination events
+228862 and 228867) — is under review in a parallel lane. If it holds,
+it becomes this branch's MAIN LINE: it consumes only the POSITIVITY
+of Valbuena's predecessor density — no K_seed value or bound, and no
+Mazur natural-density strengthening. Until that review lands, the
+component reduction of Section 9 remains the branch's recorded
+conditional framework, with D4 as its critical path and D2 as
+completeness-only.
