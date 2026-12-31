@@ -7651,3 +7651,11 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS crosslab note advanced to wcas-crosslab-20261231-0028 (kernel coverage to 664,400,001 odd starts, 0 counterexamples in segment).
 - Fleet 4,423 (lean 14); disk quota 59,782 MB (total 89,803 MB minus corpus 30,021 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1383 — 2026-12-31 12:52 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1382 still alive prod3 (114.288B..114.688B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Recheck of p1wide1381 returned a transient MCP non-completion (outcome unknown, read-only, no relaunch). Successor p1wide1383 launched prod3 pid 1402321 sha 0d90d1e1... (114.688B..115.088B).
+- P2: p2struct1382 terminal rc 0 vm1, empty both — 387th consecutive UNEXERCISED pair. Successor p2struct1383 launched vm1 pid 245902 sha f33acf7c... (in-range k1939-1942, OOS k1935-1938).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0028 (kernel coverage to 664,400,001 odd starts).
+- Fleet 4,423 (lean 14); disk quota 59,782 MB (total 89,803 MB minus corpus 30,021 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
