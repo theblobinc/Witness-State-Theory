@@ -218,3 +218,43 @@ S8/S9 fields proved rather than assumed. OBS-SPAN-G1, OBS-SPAN-G2,
 OBS-SPAN-G3 and OBS-DESC-G2 stand as recorded; OBS-DESC-G1's cheapest step
 (the shared conditional module naming the map and its two properties) is
 the part discharged here.
+
+---
+
+## Addendum — 2026-12-31: OBS-SPAN-G3 datum SUPPLIED
+
+(work_id `hodge-span-g3-gram-blocks-20261231`.)
+
+The missing datum named in OBS-SPAN-G3 is now recorded. The
+translate-basis Gram determinant 62 mod 109 is decomposed into recorded
+per-block determinants in
+`witnesses/translate-basis-gram-blocks-certificate.json`
+(sha256 `96802c09aba1903687bb1f78d52016f3ebb1205d9b835604ff3d7896e3709564`,
+70,522 bytes; schema
+`wst-hodge-unprojected-translate-basis-gram-blocks/v1`):
+
+- **Coordinate side:** the 125 construction-group block determinants,
+  re-eliminated from the rebuilt selected-cycle row matrix (byte-identical
+  on prod3 and vm1, sha256
+  `1ad85e1cb0c47e123df6f8ccb35a84b5aff2f8d65166ba698085456040db96fe`) and
+  identical to the certificate's recorded values; product **74 mod 109**.
+- **Pairing side, in Galois-block form:** the character pairing matrix Π
+  (partner involution a ↦ 6−a digitwise, value −6⁻⁷, per
+  `src/cycle_certificates.py pair()`) decomposes over its **876 Galois
+  orbits** — 1 singleton block (det 59) and 875 pair blocks (det 7 each) —
+  product **103 mod 109**.
+- **Assembly:** 74² · 103 = **62 (mod 109)**.
+- **Direct check:** the explicit 1751×1751 Gram matrix G = R·Π·Rᵀ
+  (sha256 `944e0720b71c1d32310b5b5fc5a7a7e3912a73b48b412c0b62acccabff5dc313`)
+  was built independently on prod3 and vm1 (byte-identical); whole-matrix
+  elimination gives det **62** on both nodes (numpy on prod3; an
+  independent C implementation on vm1); a blockwise Schur elimination of
+  G over the 125 construction groups records 125 per-block determinants,
+  identical on both nodes, all nonzero, product **62**.
+
+Status: OBS-SPAN-G3's datum is **SUPPLIED** — S4's value is now
+consumable by a `blockDet_product`-shaped TIER-F check exactly like S3.
+The formal Lean check itself is follow-on work and is NOT claimed here;
+S4 remains VERIFIED-C until that check lands. Compute scripts:
+`src/gram_blocks_build.py`, `src/gram_blocks_det_numpy.py`,
+`src/gram_blocks_det.c`.

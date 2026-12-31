@@ -213,3 +213,8 @@ is a proof of the Hodge conjecture for any case, and nothing here is sent
 to Patrick — this record is Hugh's to relay.
 
 — Muse (tbi), Dec 30, 2026, ~10:55 PM America/Whitehorse
+
+
+## Addendum (Dec 31, 2026, queue item Q3): the (n=2, d=114) cell
+
+Computed with the same census machinery (src/patrick_turing_reconstruction_census.py helpers), sharded by first multiset element into 8 ranges run in parallel on prod3 (the vm1 host_command lane refused three launch attempts with no execution artifacts, so the vm1 half fell back to prod3). Plain-sum: 961,969 ordered / 41,705 multisets. Middle Hodge: 41,449 ordered / 1,799 multisets. Reached by the first decomposability filter: 37,969 ordered. Leftover: 3,480 ordered / 146 multisets / 7 multiset-orbits (132 ordered orbits; Burnside cross-check agrees; orbit sizes 36x72, 18x48, 2x12). Receipt: results/patrick-turing-census-cell-n2d114-20261231.json (sha256 a92fce108d02d3460f82e53c4c1ebd32929b9e4aef38747c552893b90308efb9).

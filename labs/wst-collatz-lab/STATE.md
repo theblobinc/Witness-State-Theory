@@ -7736,3 +7736,16 @@ The two solved finite sieves of work-list item W1 (mod-1024 step …R1.H1.R1.H1.
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254, recovered wcas253 kernel segment 674,400,003..684,400,001).
 - Fleet 4,423 (lean 14); disk quota 59,800 MB (total 89,822 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1391 — 2026-12-31 1:23 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1390 still alive prod3 (117.488B..117.888B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1391 launched prod3 pid 1789213 sha d88fd4ba... (117.888B..118.288B).
+- P2: p2struct1390 terminal rc 0 vm1, empty both — 395th consecutive UNEXERCISED pair. Successor p2struct1391 launched vm1 pid 323773 sha 0c73ca78... (in-range k1971-1974, OOS k1967-1970).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254, recovered wcas253 kernel segment 674,400,003..684,400,001).
+- Fleet 4,423 (lean 14); disk quota 59,797 MB (total 89,819 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+
+## W2b LTS sieve step — Dec 31, 2026 (work_id collatz-lts-w2b-sieve-step-20261231)
+
+- W2b DONE, QUALIFIED, SUBMISSION-READY (held; desk paused, no claim attempted): one elimination step of @Twalways's mod-8192 sieve formalized as kernel-checked Lean — the t = 19 tranche (60 of the 145 eliminated classes, uniform least witness (t, e, o) = (19, 12, 7)). Modules in lean/: SieveStep8192Base.lean, SieveStep8192T19ShardA.lean, SieveStep8192T19ShardB.lean, SieveStep8192T19.lean (headline CollatzSieve8192.sieve_step_8192_t19); prod3 podman wst-lean:v4.35.0, all rc 0, axioms exactly [propext, Classical.choice, Quot.sound], sorryAx absent, decide +kernel only. Ledger: docs/LTS-W2B-SIEVE-STEP-20261231.md (sha b7ac1810...). The sieve and H1 are @Twalways's and already solved on the desk; this is our kernel receipt for the step's logic, not a discharge of any open step.
