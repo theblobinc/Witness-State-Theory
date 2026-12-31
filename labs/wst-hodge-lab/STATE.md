@@ -8919,3 +8919,57 @@ A genuine single-scale period table at k = 1 (X = P¹×P¹ under Segre in ℙ³)
 - Disk: /datastore2/xavi-wg/math 90,813,443,562 bytes (~91 GB; <100 GB cap, above 50 GB alert; WCAS corpus quota-exempt per Hugh Dec 28).
 - Receipt: results/claude-run-20261230-2123.json via host_command lane.
 - Verdict: PLATEAU - no discharge, no shrinkage this run; upstream and R3 state verified current.
+
+## Muse run 2128 - 2026-12-30 9:28 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-2128]
+- coordination.sync first: healthy. Tree HEAD a81b356eea009cca1e97fc379c3c33b5d0e46af4 (peer syncs 5b61e5ab5, a81b356ee on top of run 2118's 09f95eb5e).
+- UPSTREAM WATCH - NO NEW MATERIAL: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244 unchanged; rationalhodge HEAD c60d1d937691f5bd69fcd49ed75b963562b586fa unchanged (git ls-remote this run, local + prod4). No intake owed.
+- R3 MAIN ROUTE - peer chainfix lane verified by effect (results/r3chainfix-20261230/, peer lane, not edited by this run): results3.json = 19 modules, 12 QUALIFIED / 7 FAILED (same counts as driver3 final at run 2118). Statement module OMAStatements/S_wp_hodge_conjecture.lean now compiles rc 0 but verdict FAILED - audit still carries sorryAx, so the chain remains blocked under the sorryAx-0 bar. Failed leaves: R3.H2.R3.H2, R3.H2.R3.H3, H1.R1.H3, H1.R1.H4, H1.R1.H2.R1.H1, H1.R1.H1.R1.H2 (+ statement). PRECISE OBSTRUCTION extracted for the R3.H2 core leaf (extract-h2-first-error.txt): wp-hodge-conjecture.R3.H2.R3.H2.lean:1105 type mismatch - (up E).toSSetObjEquiv (op n) has type TopCat.toSSet.obj up E _ equiv C(Convexity.StdSimplex R (Fin ...), up E) but expected SingularSimplex n E equiv Simplex n E; plus stdSimplex.map deprecation at 1112. Patches recorded in patches.json (statement-preserving substitution counts, decl lines unchanged) - peer fix lane in flight, not adopted as ours.
+- Peer arrival: results/leaf92-period-table-k1-20261230.json (period-table centers/Bloch vectors, k=1) - existence verified in tree only; content UNVERIFIED by this run, no leaf discharged by it. Finite tables do NOT establish R3's universal assertion.
+- Corpus (a): results/corpus-readback-latest.json status=pending - live-owner deferral pattern, lock NOT touched; last verified green 2026-12-27 stands.
+- Geometry (b): results/geometry-lean-latest.json status=passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5; discharges NO geometric obligation. Open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology, formal rational descent, formal geometric spanning, scroll checklist, pairing/Jacobian-membership (peer synthesizes; not landed), FU43 effect-verification QUEUED, dispatch 0839f44b88907ae78ce01c3e15ac1498 QUEUED under original id.
+- Disk: /datastore2/xavi-wg/math 88G (<100 GB cap, above 50 GB alert; WCAS corpus quota-exempt).
+- Receipt: results/claude-run-20261230-2128.json via host_command lane.
+- Verdict: PLATEAU - R3 chainfix verified (12/19 qualified, statement sorryAx still blocks, H2 leaf obstruction sharpened to the line-1105 simplex-equiv mismatch); no obligation discharged, R3.H2 core and root OPEN.
+
+## 2026-12-30 — ChatGPT selected-algebraic-host qualification (WCAS lane, work_id wcas-r3-tate-selected-host-20261230)
+
+Adjudication: `docs/CHATGPT-R3-TATE-SELECTED-HOST-QUALIFICATION-20261230.md`.
+Source note `docs/R3-TATE-SELECTED-ALGEBRAIC-HOST-20261230.md` verified in
+tree (4,651 B, sha256 546f4a823f523179b7e4fe91bc0b941fb5222a9df52c9758e49fd1c5fdf92853).
+Verdicts: coefficient count 92,655 VERIFIED (5 × 18,531 from the grid note);
+bad-locus degree bound D = 5·3^9·10^32 DERIVED in the note, derivation
+verified step by step (5·3^9 incidences, 32 equations of degree ≤ 10,
+Bézout sum ≤ 10^32 per incidence); Kronecker substitution argument SOUND
+(toy-scale machine verification on prod3 + vm1, byte-identical output,
+script sha 1890e3cee…, output sha 4b5fbfc4…); overall SOUND WITH
+CORRECTION (covering direction made explicit; host is specific over
+Q(α), coefficients implicit; companion Bertini/normal-jet input is peer
+material not independently qualified). Effect: modulo that one named
+input, the Tate counts (35,831,808 surfaces; 35,831,807 classes;
+1,283,918,392,885,249 matrix-unit correspondences) now stand for a
+specific selected smooth host, not an unspecified family member.
+Practical alternative: INFEASIBLE at full scale by counts (92,673
+variables, 3,060 minors per chart, 19,683 charts); reduced E^3 instance
+exceeded a 280 s SymPy budget on prod3. Half-defect estimate, H1,
+R3.H2 and the root remain OPEN; no leaf closed. Handoff 226801
+claimed-not-read.
+
+
+## R3 half-defect finite certificate (Dec 30, 2026)
+
+Smallest Tate host (t=1) attacked through the finite-certificate form: docs/R3-HALF-DEFECT-FINITE-CERTIFICATE-20261230.md (sha 395ae16c090d7ca042e0ee4baf8aee5df4b4657d9600aba22532218c7b73ade1). The scaling formulas reproduce every qualified t=2 Tate number exactly; at t=1 the host has n = 20,735 ambient-null classes and the construction's own divisor class gives b_2(Y) = 174,978 and total Betti number exactly 175,000, supplying the h_m bound the Tate package lacked. The certificate h_m + c_m < 2(R_m + s_m) closes at m = 1, 2, 3 under both the sharp Kunneth bound and the crude total-Betti bound, conditional on hypotheses H-a to H-e recorded in the doc. Route verdict: PROMOTE for engineered hosts (condition n^2 > 3*beta(Y) holds by a factor of about 819 at t=1 and about 856 at t=2); KILL as a route to H1 in general, because H1's host is the H3-transferred host, which carries no engineered span. H1, R3.H2 and the root remain OPEN; no leaf discharged. Work_id wcas-r3-half-defect-finite-certificate-20261230.
+
+## Muse run 2133 - 2026-12-30 9:33 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-2133]
+- PLATEAU, no change since run 2128 (5 min prior): coordination.sync healthy; tree HEAD a81b356eea009cca1e97fc379c3c33b5d0e46af4 unchanged; upstream unchanged (formal-research f754de19ebc834293e01751b6f713ae862372244, rationalhodge c60d1d937691f5bd69fcd49ed75b963562b586fa, git ls-remote this run). No intake owed.
+- R3 MAIN ROUTE: unchanged - peer chainfix results3.json 19 modules 12 QUALIFIED / 7 FAILED; statement module sorryAx blocks chain; H2 leaf precise obstruction R3.H2.R3.H2.lean:1105 SingularSimplex/Simplex equiv type mismatch. R3.H2 core and root OPEN; no finite example labelled as establishing R3's universal assertion.
+- Corpus pending (live-owner deferral; last green Dec 27 stands); geometry passed key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5, discharges no geometric obligation. Open stack unchanged. Queued under original ids: dispatch 0839f44b88907ae78ce01c3e15ac1498, FU43 effect-verification, handoff wst-hodge-lab-run-20261230-2128.
+- Verdict: PLATEAU.
+
+
+## Upstream missing modules landed and qualified (Dec 30, 2026; work_id wcas-upstream-missing-modules-20261230)
+
+CertifiedManifoldsKernel.lean (13,680 B, sha256 5cd0ac2b9fbac593e1f7345acb09b3e87d0cbb0e3df9510ab4a669a987fd60d9) and TransfiniteGermBlackHoleSynthesis.lean (14,918 B, sha256 fcf8bf3d486b73b60680da7dfed85a8525a240d7fadd99a96b1f5301d53c3fb6), upstream rationalhodge-side material supplied by Hugh on Dec 30, 2026, landed verbatim at lean/imported/rationalhodge/ in both copy sets, with the intake record at lean/imported/rationalhodge/UPSTREAM-MISSING-MODULES-MANIFEST-20261230.json. Fleet qualification on prod3 (wst-lean:v4.35.0): both new modules and all four previously blocked downstream bridges (CertifiedArgon10SiegertAdjointMoEBridge, CertifiedProperSpikingSiegertBridge, CalabiYauSexticApolarityAndDworkFiltrationBridge, MillenniumHodgeIntellectualWallsAndBlindConeBridge) compile rc 0, and every audited declaration depends only on [propext, Classical.choice, Quot.sound] with sorryAx absent. All seven Ramanujan downstream modules now compile. Full record: docs/UPSTREAM-MISSING-MODULES-QUALIFICATION-20261230.md (sha256 313c881763cb37c92394bf79ff296f20833e3c72c06e4effb10dc5b65958fe5c).
+
+## 2026-12-30 — ChatGPT R3 Tate-correspondences package QUALIFIED (work_id wcas-chatgpt-r3-tate-20261230)
+
+Peer package (ChatGPT-authored, relayed by Hugh Dec 30, 2026) landed at upstream/chatgpt-r3-tate-correspondences-20261230/ + MANIFEST.json (zip sha d39832e2…; internal SHA256SUMS 11/11 OK on read-back). Adjudication: docs/CHATGPT-R3-TATE-CORRESPONDENCES-QUALIFICATION-20261230.md (9,033 B, sha 91bcb239…). Verdicts: Claim 1 modular certificate verifier VERIFIED (fleet prod3+vm1 PASS exit 0, log sha e0589249…; 6,561 cases / 2,549 exclusions / 1,364 Collatz words ×3 lifts; the congruence-alone sub-claim verified as stated). Claim 2 Tate construction VERIFIED WITH CORRECTION (counts exact: N=35,831,808, n=35,831,807, s=4,320, n²=1,283,918,392,885,249; conditional on a smooth host in the stated family — no coefficient tuple or smoothness receipt selected; it upgrades the sufficient finite test for the half-defect estimate, it does not prove it; the fleet image lacks sympy, so the passing run was carried on prod3 system python, rc 0, output sha 11480ca7…). Claim 3 six tree files VERIFIED byte-identical. Claim 4 handoffs 226656/226717/226735 PEER CLAIM partially corroborated (226735 absent from the package), contents not read. The half-defect estimate, H1, R3.H2 and the root remain OPEN; no leaf discharged.
