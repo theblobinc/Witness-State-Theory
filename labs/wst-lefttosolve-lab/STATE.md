@@ -274,3 +274,7 @@ These entries are copied from the preceding GitHub main checkpoint for continuit
 - Official acceptance and fleet distribution remain outstanding; require actual checker output, isolation and exact immutable image readback. No external proof submitted.
 
 Follow-up readback: all **8,690/8,690** Mathlib cache downloads reported complete; last visible decompression count 1,378 and receipt still running. This is download completion, not completed installation or final image qualification. Scoped diagnostic staging request returned a transport error and context was absent on readback; source code is published, deployment not verified.
+
+## Dec 31, 2026, ~3:05 AM — R3.H2 lease attempt 3 (work_id lts-first-lease-r3h2-20261230)
+
+Hugh reported the desk unpaused (3:02 AM); the lease lane stopped at the takeable verification: /api/stats and the MCP surface both return Cloudflare Error 1102 (Worker exceeded resource limits), no desk payload received, takeable unverified. No claim call made, no lease exists, nothing submitted. Full record: LEASE-R3H2-ATTEMPT-20261231.md (sha 9ccfa97c…). Next attempt under the same work_id once the desk Worker answers read-only checks again.

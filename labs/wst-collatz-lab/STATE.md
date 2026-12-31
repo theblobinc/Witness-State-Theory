@@ -7892,3 +7892,25 @@ W4 (2026-12-31, collatz-lts-w4-candidate-bound-20261231): candidate-bound attack
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). No new WCAS Collatz crosslab note (last still scroll-socle replay).
 - Fleet 4,423 (lean 14); disk quota 59,853 MB (total 89,875 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+- Dec 31, 2026, ~3:05 AM - W7 submission attempt (work_id lts-w7-submit-20261231): desk eligibility for CollatzConjecture.collatz_conjecture.R1.H2 still step_late (takeable null, LTS MCP check 2026-12-31T10:05:00Z); STOPPED before any claim, nothing submitted. Reduction route identified from the desk record: reductions/CollatzConjecture.collatz_conjecture.R1.H2.R1.lean skeleton (H1/H2 Props + main implication) matches the W7 package shape (BridgeHypothesis / RemainingCycles / h2_of_bridge_and_remaining); desk-form assembly + re-qualification still owed before posting. R1.H2 remains OPEN. Record: docs/LTS-W7-SUBMIT-ATTEMPT-20261231.md (sha 2cd23808).
+
+## Run 1406 — 2026-12-31 2:43 AM America/Whitehorse
+- MCP lane unavailable this run — NOT a lab result. coordination.sync, wg-faiss query, collect (300s timeout), and a bare list-tools probe all returned "MCP request did not complete". Per Hugh Dec 28, 2026: lane-wide MCP failures under load are busyness first — no incident, no fresh ids minted.
+- No writes attempted (reads only). Launch1406 prepared but NOT launched, QUEUED under its original tags: p1wide1406 prod3 (123.888B..124.288B, k=254), p2struct1406 vm1 (in-range k2031-2034, OOS k2027-2030).
+- Carried forward unverified from run 1405: P1 terminal through 122.688B; p1wide1403/1404 alive, p1wide1405 pid 2359395 at last check; p2struct1405 terminal empty (410th UNEXERCISED pair pending collection).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1407 — 2026-12-31 2:44 AM America/Whitehorse
+- MCP lane unavailable again this run — NOT a lab result. list-tools timed out at 60s and coordination.sync produced no output within 100s. Per Hugh Dec 28, 2026: lane-wide MCP failures under load are busyness first — no incident declared, no fresh invocation ids minted.
+- No writes or launches attempted beyond read probes. Run 1406's queued items remain QUEUED under their original tags: STATE append1406, p1wide1406 prod3 (123.888B..124.288B, k=254 target A=403), p2struct1406 vm1 (in-range k2031-2034, OOS k2027-2030). This run's STATE append is likewise QUEUED locally (entry1407.txt, not landed on prod4).
+- State carried forward unverified from run 1405: P1 terminal coverage through 122.688B; p1wide1403/1404 alive prod3 and p1wide1405 launched prod3 pid 2359395 at last verified check; p2struct1405 terminal rc 0 empty both (410th consecutive UNEXERCISED pair pending collection).
+- Verdicts unchanged: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1408 — 2026-12-31 3:02 AM America/Whitehorse
+- MCP lane RECOVERED (coordination.sync healthy this run, after runs 1406-1407 busyness). Queued items from 1406/1407 executed under their original tags this run; no fresh ids minted for them.
+- P1: p1wide1403, p1wide1404, p1wide1405 all terminal rc 0 prod3, found {} each (k=254 unattained) — terminal P1 coverage now through 123.888B in one line (122.688B..123.888B). Queued p1wide1406 launched prod3 pid 2535196 sha 7b65435d... (123.888B..124.288B); successor p1wide1408 launched prod3 pid 2536400 sha 03bd7458... (124.288B..124.688B).
+- P2: p2struct1405 terminal rc 0 vm1, empty both — 410th consecutive UNEXERCISED pair. Queued p2struct1406 launched vm1 pid 670363 sha 01bd5f84... (in-range k2031-2034, OOS k2027-2030); successor p2struct1408 launched vm1 pid 673173 sha 57ab1327... (in-range k2035-2038, OOS k2031-2034). Both p2struct1406 and p2struct1408 already terminal rc 0 empty both at verify — 411th and 412th consecutive UNEXERCISED pairs. p1wide1406 and p1wide1408 both verified alive prod3.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). New WCAS crosslab note wcas-crosslab-20261231-0259 (compiled-kernel segment 694.4M..704.4M, s_min=3 continuous — WCAS kernel line, checked input only).
+- Fleet 4,423 (lean 14); disk quota 59,860 MB (total 89,882 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL (routine increments only, no discharge). P1/P2 OPEN; remaining wide target k=254 only.

@@ -224,7 +224,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   gate. Do not edit the peer's in-flight scroll files; verification only.
 - **Landing.** Verification note under `docs/`; STATE.md pointer; WCAS
   handoff.
-- **Status.** STANDBY — UNCLAIMED CLAIMED wcas-r3-chain-fix-20261230 2026-12-31 02:24 MST
+- **Status.** STANDBY — UNCLAIMED CLAIMED wcas-r3-chain-fix-20261230 2026-12-31 02:24 MST DONE — verdict: VERIFIED (wcas-r3-chain-fix-20261230, 2026-12-31). Regression case x0^2 x2^2 x4^2: orbit support True reported separately, descent level PARTIAL_ORBIT (fails as rational); central monomial SINGLE_MONOMIAL_RATIONAL; 141-monomial consistency sweep 0 inconsistencies; both descent test suites pass; cross-node (prod3+vm1) byte-identical. Doc: docs/Q9-RATIONAL-BETTI-GATE-VERIFICATION-20261231.md sha 7f2ce6c6.
 
 ## Q10. Product/join image profiles vs z_λ — CONTINGENT
 
