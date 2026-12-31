@@ -13,19 +13,24 @@ theorem subgroup_fg_of_commGroup_fg [Group.FG M] (H : Subgroup M) : H.FG := by
   simpa using h
 
 theorem fg_of_ker_fg_of_range_fg (f : A →* B) (hk : f.ker.FG) (hr : f.range.FG) : Group.FG A := by
-  obtain ⟨S, hS⟩ := hr
-  obtain ⟨T, hT⟩ := hk
-  have hSr : (S : Set B) ⊆ f.range := hS ▸ Subgroup.subset_closure
+  obtain ⟨S, hS, hSfin⟩ := (Subgroup.fg_iff f.range).mp hr
+  obtain ⟨T, hT, hTfin⟩ := (Subgroup.fg_iff f.ker).mp hk
+  have hSr : S ⊆ f.range := hS ▸ Subgroup.subset_closure
   choose g hg using fun s : S => hSr s.2
-  refine ⟨⟨T ∪ Finset.univ.image g, ?_⟩⟩
-  rw [Finset.coe_union, Subgroup.closure_union, hT, sup_comm, ← Subgroup.comap_map_eq,
-    MonoidHom.map_closure, eq_top_iff]
+  haveI := hSfin.fintype
+  have hfin : (T ∪ g '' Set.univ).Finite := hTfin.union (Set.Finite.image g Set.finite_univ)
+  refine (Group.fg_iff).mpr ⟨T ∪ g '' Set.univ, ?_, hfin⟩
+  rw [Subgroup.closure_union, hT, sup_comm, ← Subgroup.comap_map_eq, MonoidHom.map_closure,
+    eq_top_iff]
   intro x _
   rw [Subgroup.mem_comap]
-  have hx : f x ∈ Subgroup.closure (S : Set B) := hS ▸ ⟨x, rfl⟩
+  have hx : f x ∈ Subgroup.closure S := hS ▸ ⟨x, rfl⟩
   refine Subgroup.closure_mono ?_ hx
   intro s hs
-  exact ⟨g ⟨s, hs⟩, by simp, hg ⟨s, hs⟩⟩
+  have hs' : (⟨s, hs⟩ : S) ∈ (Set.univ : Set S) := Set.mem_univ _
+  have hmem : s ∈ f '' (g '' Set.univ) :=
+    ⟨g ⟨s, hs⟩, Set.mem_image_of_mem g hs', hg ⟨s, hs⟩⟩
+  exact hmem
 
 theorem fg_of_subgroup_fg_of_index_ne_zero (H : Subgroup M) (hf : H.FG) (h : H.index ≠ 0) : Group.FG M := by
   have : H.FiniteIndex := ⟨h⟩

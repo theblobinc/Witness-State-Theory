@@ -16,7 +16,7 @@ theorem denseRange_of_isAlgClosed {K : Type*} [Field K] [IsAlgClosed K]
     rw [DenseRange, Subtype.dense_iff, ← Set.range_comp]
     rfl
   have : CompleteSpace C := closed.completeSpace_coe
-  have : IsAlgClosed C := .of_denseRange dense
+  have : IsAlgClosed C := IsAlgClosed.of_denseRange (L := C) dense
   have algebraic_mem (a : PadicAlgCl p) : (a : ℂ_[p]) ∈ C := by
     have integral : IsIntegral ℚ_[p] (a : ℂ_[p]) := (Algebra.IsIntegral.isIntegral a).algebraMap
     exact integral.mem_intermediateField_of_minpoly_splits (IsAlgClosed.splits _)
