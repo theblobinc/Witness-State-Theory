@@ -8204,3 +8204,19 @@ W4-FORM-GATE (2026-12-31, collatz-w4-form-gate-20261231): RECOVERY class (b) —
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest wcas-crosslab-20261231-1258.md (compiled-kernel segment to 1,074,400,001, checked input only).
 - Fleet 4,423 (lean 14); disk quota 60,048 MB (total 90,072 MB minus corpus 30,024 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1442 — 2026-12-31 1:16 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1441 terminal rc 0 (137.088B..137.488B, found {}, k=254 unattained) — terminal P1 coverage now through 137.488B. Successor p1wide1442 launched prod3 pid 1303910 sha 053cde2f... (137.488B..137.888B), verified alive, left alone.
+- P2: p2struct1442 launched vm1 pid 662486 sha 3785eaa0... (in-range k2171-2174, OOS k2167-2170); verified terminal rc 0 empty both — 446th consecutive UNEXERCISED pair.
+- coordination.sync healthy. NOTE: wg-faiss positive-control query returned rc 1 with empty output on two attempts this run (passed run 1441) — recorded as a failed positive control this run, not a no-hit; recheck next run. WCAS livefeed latest b42 (checked input only).
+- Fleet 4,423 (lean 14); disk quota 60,806 MB (total 90,085 MB minus corpus 30,279 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1443 — 2026-12-31 1:33 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1442 (137.488B..137.888B, k=254 target) still running on prod3 at both checks this run (PROC_ALIVE True, no DONE) — left alone under its original identity; terminal P1 coverage remains through 137.488B, successor launches when its receipt lands.
+- P2: p2struct1443 launched vm1 pid 678516 sha 16708bdb... (in-range k2175-2178, OOS k2171-2174); verified terminal rc 0 empty both — 447th consecutive UNEXERCISED pair.
+- coordination.sync healthy. wg-faiss positive-control query PASSED this run (rc 0, top hits wcas-crosslab envelope/Mersenne notes) — run 1442's failed positive control did not recur. WCAS crosslab latest 20261231-1308 (checked input only).
+- Fleet 4,423 (lean 14); disk quota 60,078 MB (total 90,357 MB minus corpus 30,279 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
