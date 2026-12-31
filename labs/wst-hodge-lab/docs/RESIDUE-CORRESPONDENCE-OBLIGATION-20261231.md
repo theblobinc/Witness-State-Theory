@@ -287,4 +287,26 @@ primitive self-pairing is forced to be `125/6`, the residue-side
 evaluation (`plane_pairing_compatibility`). L8's status is
 therefore refined, not discharged: its plane-component arithmetic
 premise is now INSTANTIATED, and the remaining blockers at this
-component are exactly the four 
+component are exactly the four definitional premises named in the
+module's `L8PlanePremises` structure — plane fundamental class,
+intersection pairing, UCT identification, residue plane
+representative. Full record:
+`docs/RESIDUE-L8-PLANE-INSTANTIATION-20261231.md`.
+
+## 7. Dated note — 2026-12-31 (L8 plane component; work_id `hodge-residue-l8-plane-20261231`)
+
+The §6 cheapest next step was enacted. The module
+`lean/HodgeResidueL8Plane.lean` (sha `e6d30b8b…`) compiles rc 0 on
+prod3 (podman `wst-lean:v4.35.0`) with standard axioms only and
+sorryAx absent, and proves the plane component's complete
+arithmetic leg: for any symmetric bilinear pairing carrying the
+certified values `B p p = 21`, `B p h = 1`, `B h h = 6`, the
+primitive self-pairing is forced to be `125/6`, the residue-side
+evaluation (`plane_pairing_compatibility`). L8's status is
+therefore refined, not discharged: its plane-component arithmetic
+premise is now INSTANTIATED, and the remaining blockers at this
+component are exactly the four definitional premises named in the
+module's `L8PlanePremises` structure — plane fundamental class,
+intersection pairing, UCT identification, residue plane
+representative. Full record:
+`docs/RESIDUE-L8-PLANE-INSTANTIATION-20261231.md`.
