@@ -9789,3 +9789,8 @@ only (prod4 coordination).
   prod3 swap-thrashed (26/31 GB swap in use).
 
 - 2026-12-31 — F114 Gysin/cup self-production (work_id hodge-f114-gysin-cup-ours-20261231): our own driver computed the two supports Gysin/cup data in the finite Betti/profile model; all 114 Dec31g predicted pairings and the Gram -18mG reproduced entry by entry; acceptance package join-mixed-divisor-orbit1 passes A1-A4 at the A3 bar on prod3+vm1 (byte-identical). Record: docs/F114-GYSIN-CUP-SELF-PRODUCTION-20261231.md; receipts results/f114-gysin-cup-20261231/.
+
+## Muse run 0441 - 2026-12-31 4:41 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261231-0441]
+- PLATEAU check, no change since run 0426: coordination.sync OK (healthy, partial=false). Upstream unchanged: formal-research HEAD 35379283154ce61d8c55dd350fd379d3c07580a5, rationalhodge c60d1d937691f5bd69fcd49ed75b963562b586fa (git ls-remote, this run). Backend queue doc unchanged (61,437 B, sha 588ce99f097604e2e99f4278daa14dfc05a71f53f58ee372f8d1322609fb6010); Q1 driver still running prod3 pid 1631966 (q1_driver.py, lts-q1fu44-20261231); Q5 STANDBY trigger absent (PAIRING_NEW []). Corpus readback pending 2026-12-31T11:23:41Z (live-owner deferral; last green Dec 27 stands). Geometry-lean passed key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5. Disk 89,962 MB.
+- R3 main route unchanged: R3.H2 core OPEN; leaf 92 step 2 OPEN; root OPEN. Standing obligations OPEN: formal Lean purity, Chow-to-Betti, residue-cohomology correspondence, formal rational descent, formal geometric spanning. No discharge, no computational evidence labelled proof.
+- Verdict: PLATEAU.

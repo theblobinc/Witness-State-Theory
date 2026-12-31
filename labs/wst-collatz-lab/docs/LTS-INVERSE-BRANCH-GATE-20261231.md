@@ -196,7 +196,7 @@ WCAS integration consumes; it asserts nothing about the census, and
 this record states the counts failure in full.
 
 Handoff: posted to the WCAS coordination topic under work identity
-`collatz-inverse-branch-gate-20261231` — HANDOFF_RECEIPT — asking
+`collatz-inverse-branch-gate-20261231` — coordination event 228729 (`recorded: true`, event_uuid 42497d99-f7d9-4cfe-af83-cfd31b213605) — asking
 for integration into avenue COLLATZ-W4-G2-CORE as a per-prefix
 pruning gate for the depth ≥ 24 gate-silent core enumeration.
 
