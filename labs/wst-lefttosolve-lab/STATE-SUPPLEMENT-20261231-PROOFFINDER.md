@@ -1,0 +1,9 @@
+# STATE supplement — prooffinder engine v1 (Dec 31, 2026)
+
+On Dec 30, 2026, Patrick Kelava asked, through Hugh Armstrong, for a streamlined prooffinder and proof upload: proof commits if the engine finds a proof, and completion of the tree toward the Millennium prize using that engine. Hugh directed Muse to build it. The prooffinder engine v1 is landed in this lab at `src/prooffinder/`, extending the reduction-graph scaffold in `src/reduction_graph/`.
+
+The engine classifies all ninety-two frontier leaves of the wp-hodge-conjecture tree by decidability. Nine leaves are exact-probe-definable, one leaf is Lean-draftable, twenty-four leaves are core-bound, forty-six leaves are shell-internal, and twelve leaves are unclassified with the reason recorded in each case. The ranked queue is landed at `challenges/hodge/PROOFFINDER-QUEUE-20261231.json` and `challenges/hodge/PROOFFINDER-QUEUE-20261231.md`. The internal node `wp-hodge-conjecture.R3.H2.R1.H3`, which lies on twenty-two of the twenty-eight R3 leaf chains, is flagged in the queue as the highest-leverage shared obstruction in the frontier.
+
+The proof-commit pipeline in `src/prooffinder/commit.py` was tested in dry-run mode only, against the already fleet-qualified R3.H1 proof. The dry run validated the evidence, reproduced the artifact hash recorded at qualification, simulated the closure state (249 of 442 nodes closed, root still open, no newly closed nodes, because R3.H1 is already closed in the graph), and wrote nothing. A separate refusal test with deliberately failing evidence was refused with its reasons recorded. No real proof commit was performed in this run, and the `challenges/hodge/proof-commits/` directory remains empty until a newly qualified artifact is committed through the pipeline with the explicit commit flag.
+
+This supplement is a pointer only. It does not edit any sibling lab's STATE file, and no Hodge lab files were edited by this work.
