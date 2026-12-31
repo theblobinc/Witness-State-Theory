@@ -301,4 +301,4 @@ random compositions plus every counted form, per quotient: all
 agree, and the count is 0 for both v = a and v = b. Part 3 is the
 slot table of §2. Nothing in this record promotes any peer claim,
 supplies a host certificate, or touches a submission file; leaf 92
-and the universal pr
+and the universal proper-support theorem remain open.
