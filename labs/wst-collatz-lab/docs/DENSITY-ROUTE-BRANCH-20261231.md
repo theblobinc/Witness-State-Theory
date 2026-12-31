@@ -1105,3 +1105,67 @@ across the two parts). The clean canonical text of Section 16's
 review is `docs/REVIEW-CHATGPT-AFFINE-CYCLE-ENTRANCE-20261231.md`
 (sha256 1057024a…). Read Section 16 as: part 1, then Section 17, then
 part 2.
+
+## 19. Coupling-bound correction (Dec 31, 2026) — the ⌈4·2^t/3⌉ lower-barrier figure is PROVED; §16's "not verified" annotation on this claim is superseded
+
+- The signed-survival lower-barrier coupling bound from the affine
+  document's §D addendum, |N_+(X,t) − N_−(X,t)| ≤ ⌈4·2^t/3⌉ uniformly
+  in shared time-varying lower barriers, which the §16 review could
+  not verify, is now PROVED as stated — in fact with one unit to
+  spare: the difference is at most ⌈4·2^t/3⌉ − 1. Full proof and
+  record: `docs/CORRECTION-COUPLING-BOUND-20261231.md`.
+- The missing step: the coupling shift n ↦ n + Δ_w (Δ_w the smallest
+  shift ≥ 2β_t(w) in the residue-difference class of w) injects the
+  positive survivors of each word into the negative survivors of the
+  same word inside [1, X + Δ_max], so the boundary error is the
+  integer content of ONE interval of length Δ_max = max_w Δ_w,
+  counted once — not a per-word error summed over the 2^t words.
+  Δ_w < 2β_t + 2^t ≤ 4·2^t/3 gives the claim; the reverse shift gives
+  N_− − N_+ ≤ max_w Δ′_w ≤ 2^t − 1 with no lower bound needed.
+- Finite verification (exact arithmetic, identical on prod3 and vm1;
+  receipts in `results/coupling-fix-20261231/`): all controls and the
+  direct injection check pass for t ≤ 8; over a 13-schedule barrier
+  family at X = 32,768 (constant barriers 3 and 7 also at 262,144),
+  all 126 rows satisfy the claimed bound and the sharper word-maximum
+  bounds, with max Δ_w = 2^t and max Δ′_w = 2^t − 2 throughout, and
+  the largest observed count difference in the sweep equal to 1.
+- Downstream quoting: the coupling claim is verified; quote it with
+  the correction record as its proof. The two-sided bound 2^{t+1}
+  and all other §16 verdicts are unaffected.
+
+## 20. Addendum — Dec 31, 2026, ~1:30 PM (America/Whitehorse): D1 scoping and dependency audit landed; port staging in the tree; scope recommendation recorded (renumbered from 16 on landing: sections 16–19 were taken by the affine-review lane and its errata while this addendum was in flight; content unchanged)
+
+- D1 SCOPING RECORD: `docs/D1-VALBUENA-QUALIFICATION-SCOPING-20261231.md` (D1 scoping
+  lane, under Hugh's Dec 31, 2026, 1:00 PM parallel-lanes direction). Source inventory
+  measured from the actual pinned tree (prod3): 4,508 Lean files / 47,548 census
+  declarations / 2,239 distinct contents (vendoring is pervasive — 1,527 identical-file
+  groups across bundles); zero oleans shipped, so any replay compiles from source.
+- DEPENDENCY AUDIT (bundle-scoped import closures): the three ordinary entry points
+  (OrdinaryPredecessorPolynomialFloor.lean) close over 40 periodic-census files plus 10
+  named native modules; those 10 modules' closure inside formal-basins-native is 1,454
+  files / 14,286 declarations (91% of the native tree); the boundary pair
+  (UniformBasinBoundaryFunction.lean) closes over 896 native files, self-contained but
+  for Lean core. Author's own build scope (bundle-manifest): 51 extension modules +
+  1,458 required native modules = 1,509 — agreeing with the audit's entry-point scope
+  to 1.4% (reconciliation items R-1/R-2 in the record).
+- EXTERNAL INPUTS CLASSIFIED (the §13 dependency-audit requirement is discharged):
+  Tao 2022 published = qualified input, consumed in formalized form via Mazur–
+  ProofAtlas (fidelity = sub-obligation D1-c); Mazur predecessors construction
+  CONSUMED (D1-a, peer claim); Mazur natural-counting transport CONSUMED (D1-b, peer
+  claim); Gao closure = third-party code inside scope (D1-d); Wirsching 2003 framing
+  only; Inselmann/Shaik/Nashida/Said Duran/Tavares cited, not consumed.
+- TOOLCHAIN: Lean 4.30.0-rc2 confirmed absent cluster-wide (prod4/prod3/vm1
+  inventories); no Mathlib 5450b53e artifacts in hand. Native replay = named
+  multi-day sub-project (fallback D1-NATIVE). First port probe: the extension leaf
+  TwoSiblingNonreturn.lean compiles UNMODIFIED at rc 0 on the fleet image
+  (4.35.0 / 56a00585), axioms exactly the standard three.
+- STAGING LANDED: `lean/valbuena-port/` (PROVENANCE.md + the 1,530 scope files
+  unmodified, sha-verified 1,530 OK / 0 bad); full repository in the WCAS corpus at
+  `imported-papers-20261231/valbuena-repo-a7275d5a-lean-sources/` (spot-verified
+  against the intake manifest).
+- RECOMMENDATION (decision remains Hugh's / main chat's): qualify by port at the
+  author's extension-build scope (the staged 1,530 files); full-closure native
+  replay only as the fallback if the port stops on a meaning-changing drift in a
+  load-bearing module. D1 work queue Q1–Q6 (harness → native closure leaves-up →
+  interface modules → 51 extension modules in manifest order → entry-point axiom
+  audit → external dispositions) is in the record, ready for the port lane.
