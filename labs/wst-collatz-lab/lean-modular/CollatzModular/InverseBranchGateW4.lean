@@ -69,7 +69,7 @@ theorem inv_branch_pullback (x a m : Nat) (ha : 1 ≤ a)
     · exact hpos
   -- key factorization: 3x + 1 = 4^b * (2^(c'+1) * m)
   have h3x : 3 * x + 1 = 4 ^ b * (2 ^ (c' + 1) * m) := by
-    have e : (2 : Nat) ^ (2 * b) = 4 ^ b := by rw [← Nat.pow_mul]
+    have e : (2 : Nat) ^ (2 * b) = 4 ^ b := by rw [Nat.pow_mul]
     calc 3 * x + 1 = 2 ^ a * m := h
     _ = (2 ^ (2 * b) * 2 ^ (c' + 1)) * m := by rw [hac, Nat.pow_add]
     _ = 4 ^ b * (2 ^ (c' + 1) * m) := by rw [e, Nat.mul_assoc]
@@ -117,7 +117,7 @@ theorem inv_branch_pullback (x a m : Nat) (ha : 1 ≤ a)
       rw [e1, e2, e3]
       omega
     have hxx : 3 * (4 ^ b * y + R) + 1 = 3 * x + 1 := by
-      rw [← hB, ← hy]; exact h3x
+      rw [← hB, ← hy]; exact h3x.symm
     omega
   · -- 3y + 1 = 2^(a - 2b) * m, and a - 2b = c' + 1
     have hceq : a - 2 * b = c' + 1 := by omega
