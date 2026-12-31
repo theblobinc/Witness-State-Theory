@@ -105,3 +105,21 @@ on read-back. All of Us's own output is MIT, completely free.
 The QUEUED status recorded above is SUPERSEDED. Hugh directed a fix on Dec 30, 2026, 5:09 PM. Findings: the original two handoff attempts, and two re-post attempts in the same call shape (project_key + work_id + subject), were rejected by the coordination server — the client surfaced this as empty responses and as "operation was not replayed", a masked server error; a control attempt with a fresh work_id in the same shape failed identically, proving the failure was the call shape, not this work_id. The handoff was therefore NOT recorded by those attempts. Re-posted Dec 30, 2026, 5:21 PM in the topic+summary shape the lab crons use successfully, under the same work_id wcas-hodge-r3-main-route-20261230 (named in the summary text): RECORDED, coordination event_id 225691, event_uuid 7c5b790d-0be2-49f6-9541-66e3dbed56ff, recorded_at 2026-12-31T00:21:05Z, topic wst-arithmetic-synthesis-lab; a continuation handoff carrying the frontier state, honesty rule, and WCAS avenue context (part 1 hit the server summary cap) was also recorded (recorded: true, same topic, minutes later). WCAS reads this topic via coordination.sync each run.
 
 **Frontier note (Dec 30, 2026, later):** the R3.H2 period-duality core is now stated standalone and exactly, with the full cheapest-path chain to leaf 92 (each level's file, line anchors, and sibling-hypothesis caveat) and the finite-evidence test outcome (NOT DECIDABLE from available data — the core's finite instance is not expressible in the lab's residue-model data; the precise obstruction and the chain-level bridge that would be needed are recorded), in `docs/R3-H2-PERIOD-DUALITY-CORE-20261230.md` (16,603 B, sha256 edb5726f330f85e9af5d7fb814624b5a356567bf6e2853562f98111a38564f1d). The core and leaf 92 remain OPEN.
+
+
+## Leaf-92 re-scope (Dec 31, 2026 — work_id leaf92-rescope-20261231)
+
+Amendment 2 to the Fermat-114 bridge obligation (docs/FERMAT-114-BRIDGE-AMENDMENT-2-20261231.md) records that step 1 is DISCHARGED at the profile/Betti level (iii): the Pham seed test answered the gamma-lambda span question YES, with witness profile(c_O) pairing to -72 gamma against z_lambda for all three exceptional orbits and quotient coefficient -81 gamma/5. Step 2 is restated as the explicit realization obligation: exhibit an algebraic cycle on X^4_114 whose signed profile equals profile(c_O) (or a named nonzero multiple / Galois conjugate with the stated z_lambda-component), under acceptance checks A1-A4 in Amendment 2. Three realization lanes are attacking it (join construction, carrier reconstruction, literature identification). Leaf 92, R3.H2, and the root remain OPEN; nothing at level (iv).
+
+## Dec 31, 2026 — shared node R3.H2.R1.H3 attacked (work_id `lts-r3h2-r1h3-shared-node-20261231`)
+
+The dominant shared obstruction on this route — hypothesis H3 of
+reduction R3.H2.R1, sitting on 22 of the 28 R3 leaf chains — now has a
+full record at `docs/R3H2-R1H3-SHARED-NODE-20261231.md`: the exact
+statement verbatim, its three upstream reductions (R1/R2/R3, all by
+@William7743), the decomposition into finite gate arithmetic (draft
+`lean/drafts/H3GateMargin.lean`, fleet-compiled, standard axioms) and
+the named remaining datum — a smooth projective 4-fold in the Segre
+ninth power of the Fermat cubic with its (2,2)-lattice and support
+filtration (reduction R2's H1 at t = 2; queue item Q7's missing
+datum). The 22-of-28 count was independently recounted cross-node.

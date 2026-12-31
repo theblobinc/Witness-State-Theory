@@ -138,3 +138,14 @@ Receipts (share folder `bhatt-gamma-20261230/`): `fu44x_verify.py`,
 `fu44x-rank-progress.log`. Results JSON landed beside this doc as
 `docs/FU44-XNODE-RESULTS-20261230.json` (the byte-identical
 canonical result).
+
+
+## Dated note - Dec 31, 2026 (work_id hodge-lean-bookkeeping-reconcile-20261231)
+
+The DomainMatrix rank recomputation (fu44x_rank.py) never landed a result
+file: fu44x-rank-result.json is absent from the recurrence share as of
+Dec 31, 2026; fu44x-rank.log and fu44x-rank-progress.log in the share
+folder bhatt-gamma-20261230/ end at the matrix-build stage (p=10007,
+rows=6188, cols=12012, nnz=544544, build done, elapsed 170s). The verdict
+above does not depend on that recomputation and is unchanged. Full
+record: docs/LEAN-BOOKKEEPING-RECONCILIATION-20261231.md.
