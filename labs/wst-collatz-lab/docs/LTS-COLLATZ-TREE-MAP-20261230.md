@@ -482,4 +482,68 @@ below are the first 110 characters of each statement, whitespace-normalized.
 | R2.H2.R2.H2.R2.H1.R1.H1 | 4 | 4 | ∀ n : ℕ, 1000 ≤ n → n ≤ 2000 → n % 256 = 27 → n % 3 ≠ 2 → ∃ k : ℕ, 0 < k ∧ ((Finset.range (1955 * k)).filter … |
 | R2.H2.R2.H2.R2.H1.R1.H2.R1.H1 | 5 | 2 | ∀ n : ℕ, 2000 < n → n ≤ 4000 → n % 256 = 27 → n % 3 ≠ 2 → ∃ k : ℕ, 0 < k ∧ ((Finset.range (1955 * k)).filter … |
 | R2.H2.R2.H2.R2.H1.R1.H2.R1.H2 | 5 | 2 | ∀ n : ℕ, 4000 < n → n % 256 = 27 → n % 3 ≠ 2 → ∃ k : ℕ, 0 < k ∧ ((Finset.range (1955 * k)).filter (fun i => c… |
-| R2.H2.R2.H2.
+| R2.H2.R2.H2.R2.H2.R1.H2.R1.H1 | 5 | 2 | ∀ (n : ℕ), n % 2 = 0 → 2000 < n → n % 256 ∈ ([31, 47, 63, 71, 91, 103, 111, 127, 155, 159, 167, 191, 207, 223… |
+| R2.H2.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2 | 6 | 1 | ∀ (n : ℕ), n % 2 ≠ 0 → n % 2 ≠ 0 → 2000 < n → n % 256 ∈ ([31, 47, 63, 71, 91, 103, 111, 127, 155, 159, 167, 1… |
+| R2.H2.R2.H2.R3.H1.R1.H1 | 4 | 4 | let F := (fun n : ℕ => if n % 2 = 0 then n / 2 else (3*n+1) / 2) ∀ n : ℕ, 1000 ≤ n → n % 256 ∈ ([27, 31, 47, … |
+| R2.H2.R2.H2.R3.H1.R1.H2 | 4 | 4 | let F := (fun n : ℕ => if n % 2 = 0 then n / 2 else (3*n+1) / 2) ∀ n : ℕ, 1000 ≤ n → n % 256 ∈ ([27, 31, 47, … |
+| R2.H2.R2.H2.R3.H2.R1.H1 | 4 | 4 | let F := (fun n : ℕ => if n%2=0 then n/2 else (3*n+1)/2) ∀ n p : ℕ, 2<n → 0<p → p=Function.minimalPeriod F n … |
+| R2.H2.R2.H2.R3.H2.R1.H2 | 4 | 4 | let F := (fun n : ℕ => if n%2=0 then n/2 else (3*n+1)/2) ∀ n p : ℕ, 2<n → 0<p → p=Function.minimalPeriod F n … |
+| R2.H2.R3.H1.R1.H1 | 3 | 8 | ∀ n : ℕ, 1000≤n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3≠2 → ∀ t p : ℕ, 106≤p → t+p≤18004*(n.log2+1)+60… |
+| R2.H2.R3.H1.R1.H2.R1.H1 | 4 | 4 | ∀ (n : ℕ), n % 2 = 0 → 1000≤n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3≠2 → (∀ i, 1000≤collatzStep^[i] n… |
+| R2.H2.R3.H1.R1.H2.R1.H2.R1.H1 | 5 | 2 | ∀ (n : ℕ), n % 2 = 0 → n % 2 ≠ 0 → 1000≤n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3≠2 → (∀ i, 1000≤colla… |
+| R2.H2.R3.H1.R1.H2.R1.H2.R1.H2 | 5 | 2 | ∀ (n : ℕ), n % 2 ≠ 0 → n % 2 ≠ 0 → 1000≤n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3≠2 → (∀ i, 1000≤colla… |
+| R2.H2.R3.H2.R1.H1.R1.H1.R1.H1 | 5 | 2 | ∀ (n : ℕ), n % 2 = 0 → 1000 ≤ n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3=0 → n%3072 ∈ [27, 603, 795, 11… |
+| R2.H2.R3.H2.R1.H1.R1.H1.R1.H2 | 5 | 2 | ∀ (n : ℕ), n % 2 ≠ 0 → 1000 ≤ n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3=0 → n%3072 ∈ [27, 603, 795, 11… |
+| R2.H2.R3.H2.R1.H1.R1.H2.R1.H1 | 5 | 2 | ∀ (n : ℕ), n % 2 = 0 → 1000 ≤ n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3=0 → n%3072 ∈ [63, 111, 159, 23… |
+| R2.H2.R3.H2.R1.H1.R1.H2.R1.H2 | 5 | 2 | ∀ (n : ℕ), n % 2 ≠ 0 → 1000 ≤ n → (n%32=7 ∨ n%32=15 ∨ n%32=27 ∨ n%32=31) → n%3=0 → n%3072 ∈ [63, 111, 159, 23… |
+| R2.H2.R3.H2.R1.H2.R1.H1.R1.H1 | 5 | 2 | ∀ n : ℕ, 1000 ≤ n → (n%32=7 ∨ n%32=15 ∨ n%32=27) → n%3=1 → n%3072 ∉ [79, 223, 271, 319, 463, 607, 655, 847, 8… |
+| R2.H2.R3.H2.R1.H2.R1.H1.R1.H2 | 5 | 2 | ∀ n : ℕ, 1000 ≤ n → (n%32=7 ∨ n%32=15 ∨ n%32=27) → n%3=1 → n%3072 ∉ [79, 223, 271, 319, 463, 607, 655, 847, 8… |
+| R2.H2.R3.H2.R1.H2.R1.H2.R1.H1.R1.H1 | 6 | 1 | ∀ n : ℕ, 1000 ≤ n → n%32=31 → n%3=1 → n%3072 ∉ [79, 223, 271, 319, 463, 607, 655, 847, 895, 991, 1039, 1087, … |
+| R2.H2.R3.H2.R1.H2.R1.H2.R1.H1.R1.H2 | 6 | 1 | ∀ n : ℕ, 1000 ≤ n → n%32=31 → n%3=1 → n%3072 ∉ [79, 223, 271, 319, 463, 607, 655, 847, 895, 991, 1039, 1087, … |
+| R2.H2.R3.H2.R1.H2.R1.H2.R1.H1.R1.H3 | 6 | 1 | ∀ n : ℕ, 1000 ≤ n → n%32=31 → n%3=1 → n%3072 ∉ [79, 223, 271, 319, 463, 607, 655, 847, 895, 991, 1039, 1087, … |
+| R2.H2.R3.H2.R1.H2.R1.H2.R1.H2 | 5 | 2 | ∀ n : ℕ, 1000 ≤ n → n%32=31 → n%3=1 → n%3072 ∉ [79, 223, 271, 319, 463, 607, 655, 847, 895, 991, 1039, 1087, … |
+| R3.H1.R1.H2.R1.H2.R1.H1 | 4 | 4 | ∀ b a c : ℕ, Odd a → ∃ A C : ℕ, Odd A ∧ ∀ k : ℕ, ∃ t : ℕ, collatzStep^[t] (a*(2^b*k)+c) = A*k+C |
+| R3.H1.R1.H2.R1.H2.R1.H2 | 4 | 4 | ∃ b r : ℕ, 0 < b ∧ r < 2^b ∧ ∀ d : ℕ, 0 < d → ∃ K₀ : ℕ, ∀ K : ℕ, K₀ ≤ K → d * ((range (2^K)).filter (fun x =>… |
+| R3.H1.R1.H2.R2.H2.R1.H1.R1.H1 | 5 | 2 | ∀ (d : ℕ), d % 2 = 0 → 0 < d → d ≤ 300 → ∃ M : ℕ, ∀ Z : ℕ, M ≤ Z → d * ((Finset.range Z).filter (fun u => 100… |
+| R3.H1.R1.H2.R2.H2.R1.H1.R1.H2 | 5 | 2 | ∀ (d : ℕ), d % 2 ≠ 0 → 0 < d → d ≤ 300 → ∃ M : ℕ, ∀ Z : ℕ, M ≤ Z → d * ((Finset.range Z).filter (fun u => 100… |
+| R3.H1.R1.H2.R2.H2.R1.H2.R1.H1 | 5 | 2 | ∀ (d : ℕ), d % 2 = 0 → 300 < d → ∃ M : ℕ, ∀ Z : ℕ, M ≤ Z → d * ((Finset.range Z).filter (fun u => 100000 ≤ u … |
+| R3.H1.R1.H2.R2.H2.R1.H2.R1.H2 | 5 | 2 | ∀ (d : ℕ), d % 2 ≠ 0 → 300 < d → ∃ M : ℕ, ∀ Z : ℕ, M ≤ Z → d * ((Finset.range Z).filter (fun u => 100000 ≤ u … |
+| R3.H1.R3.H1.R1.H2 | 3 | 5 | ∃ c k₀ : ℕ, 0 < c ∧ ∀ k : ℕ, k₀ ≤ k → 2 ^ k ≤ c * ({n : ℕ / 2 ^ k ≤ n ∧ n < 2 ^ (k + 1) ∧ Odd n ∧ ∃ t : ℕ, Co… |
+| R3.H1.R3.H1.R2.H2 | 3 | 5 | ∃ a : ℕ, (∃ t : ℕ, collatzStep^[t] a = 1) ∧ ∃ d k₀ : ℕ, 0 < d ∧ ∀ k : ℕ, k₀ ≤ k → 3 ^ k ≤ d * ((Finset.range … |
+| R3.H1.R3.H2.R1.H2.R1.H1 | 4 | 2 | ∃ (C : ℝ), C ≤ 1 ∧ ∀ K : ℕ, (∑ k ∈ Finset.range K, (({n : ℕ / 2 ^ k ≤ n ∧ n < 2 ^ (k + 1) ∧ ((∃ t : ℕ, Collat… |
+| R3.H1.R3.H2.R1.H2.R1.H2 | 4 | 2 | ∃ (C : ℝ), ¬ C ≤ 1 ∧ ∀ K : ℕ, (∑ k ∈ Finset.range K, (({n : ℕ / 2 ^ k ≤ n ∧ n < 2 ^ (k + 1) ∧ ((∃ t : ℕ, Coll… |
+| R3.H1.R3.H2.R2.H2.R1.H1 | 4 | 2 | ∃ C : ℝ, ∀ N : ℕ, (∑ n ∈ range N, if n % 2 = 0 ∧ (∃ t : ℕ, collatzStep^[t] n = 1) ∧ (∃ t : ℕ, collatzStep^[t]… |
+| R3.H1.R3.H2.R2.H2.R1.H2 | 4 | 2 | ∃ C : ℝ, ∀ N : ℕ, (∑ n ∈ range N, if n % 2 = 1 ∧ (∃ t : ℕ, collatzStep^[t] n = 1) ∧ (∃ t : ℕ, collatzStep^[t]… |
+| R3.H1.R3.H2.R2.H2.R3.H1 | 4 | 2 | Summable (fun k : ℕ => if (∃ t : ℕ, collatzStep^[t] (12*k+3) = 1) ∧ ¬ (∃ t : ℕ, collatzStep^[t] (12*k+5) = 1)… |
+| R3.H1.R3.H2.R2.H2.R3.H2 | 4 | 2 | Summable (fun k : ℕ => if (∃ t : ℕ, collatzStep^[t] (12*k+9) = 1) ∧ ¬ (∃ t : ℕ, collatzStep^[t] (12*k+11) = 1… |
+| R3.H1.R4.H2.R1.H2.R1.H2.R1.H1.R1.H1 | 6 | 1 | ∀ d : ℕ, 0 < d → d ≤ 300 → ∃ K : ℕ, ∀ k : ℕ, K ≤ k → (d : ℚ) * ∑ j ∈ range k, (((Ico (2^j) (2^(j+1))).filter … |
+| R3.H1.R4.H2.R1.H2.R1.H2.R1.H1.R1.H2 | 6 | 1 | ∀ d : ℕ, 300 < d → ∃ K : ℕ, ∀ k : ℕ, K ≤ k → (d : ℚ) * ∑ j ∈ range k, (((Ico (2^j) (2^(j+1))).filter (fun n :… |
+| R3.H1.R4.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1 | 7 | 1 | ∀ (d M : ℕ), d % 2 = 0 → d ≤ 300 → 0 < d → ∃ k : ℕ, M ≤ k ∧ (d : ℚ) * ∑ j ∈ range k, ((((Ico (2^j) (2^(j+1)))… |
+| R3.H1.R4.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2 | 7 | 1 | ∀ (d M : ℕ), d % 2 ≠ 0 → d ≤ 300 → 0 < d → ∃ k : ℕ, M ≤ k ∧ (d : ℚ) * ∑ j ∈ range k, ((((Ico (2^j) (2^(j+1)))… |
+| R3.H1.R4.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1 | 7 | 1 | ∀ d M : ℕ, 300 < d → d ≤ 600 → 0 < d → ∃ k : ℕ, M ≤ k ∧ (d : ℚ) * ∑ j ∈ range k, ((((Ico (2^j) (2^(j+1))).ima… |
+| R3.H1.R4.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2 | 7 | 1 | ∀ d M : ℕ, 600 < d → 0 < d → ∃ k : ℕ, M ≤ k ∧ (d : ℚ) * ∑ j ∈ range k, ((((Ico (2^j) (2^(j+1))).image (fun n … |
+| R3.H1.R4.H2.R2.H2.R1.H1.R1.H2.R1.H1 | 6 | 1 | let bits := fun (n L : ℕ) => n ≤ 2^L ∧ (L = 0 ∨ 2^(L-1) < n) let word := fun (m k : ℕ) (x e : ℕ→ℕ) => x 0 = m… |
+| R3.H1.R4.H2.R2.H2.R1.H1.R1.H2.R1.H2 | 6 | 1 | let bits := fun (n L : ℕ) => n ≤ 2^L ∧ (L = 0 ∨ 2^(L-1) < n) let word := fun (m k : ℕ) (x e : ℕ→ℕ) => x 0 = m… |
+| R3.H1.R4.H2.R2.H2.R1.H2 | 4 | 4 | ∀ d M : ℕ, 300 < d → 0 < d → ∃ k : ℕ, M ≤ k ∧ (d : ℚ) * ∑ m ∈ @Finset.filter ℕ (fun m => 13 ≤ m ∧ (m % 6 = 1 … |
+| R3.H2.R1.H3.R1.H2.R1.H2 | 4 | 2 | ∃ r C X₀ : ℕ, 6 < r ∧ ∀ X : ℕ, X₀ ≤ X → (Set.ncard {m : ℕ / m ≤ X ∧ m % 2 = 1 ∧ ¬ 3 ∣ m ∧ ¬ ∃ d k0 : ℕ, 0 < d… |
+| R3.H2.R1.H3.R2.H2.R1.H2.R1.H1.R1.H1 | 6 | 1 | ∀ c B : ℕ, c ≤ 150 → 0 < c → ∃ j : ℕ, B < 2 ^ j ∧ ∀ S : Finset ℕ, (∀ m ∈ S, m < 2 ^ j ∧ (m % 6 = 1 ∨ m % 6 = … |
+| R3.H2.R1.H3.R2.H2.R1.H2.R1.H1.R1.H2 | 6 | 1 | ∀ c B : ℕ, 150 < c → c ≤ 300 → 0 < c → ∃ j : ℕ, B < 2 ^ j ∧ ∀ S : Finset ℕ, (∀ m ∈ S, m < 2 ^ j ∧ (m % 6 = 1 … |
+| R3.H2.R1.H3.R2.H2.R1.H2.R1.H2.R1.H1 | 6 | 1 | ∀ c B : ℕ, 300 < c → c ≤ 600 → 0 < c → ∃ j : ℕ, B < 2 ^ j ∧ ∀ S : Finset ℕ, (∀ m ∈ S, m < 2 ^ j ∧ (m % 6 = 1 … |
+| R3.H2.R1.H3.R2.H2.R1.H2.R1.H2.R1.H2 | 6 | 1 | ∀ c B : ℕ, 600 < c → 0 < c → ∃ j : ℕ, B < 2 ^ j ∧ ∀ S : Finset ℕ, (∀ m ∈ S, m < 2 ^ j ∧ (m % 6 = 1 ∨ m % 6 = … |
+| R3.H2.R1.H3.R3.H2.R1.H2.R1.H1.R1.H1 | 6 | 1 | ∀ (c B : ℕ), c % 2 = 0 → c ≤ 300 → 0 < c → ∃ X : ℕ, B < X ∧ ∀ r : ℕ, (r = 1 ∨ r = 5) → ∀ S : Finset ℕ, (∀ m ∈… |
+| R3.H2.R1.H3.R3.H2.R1.H2.R1.H1.R1.H2 | 6 | 1 | ∀ (c B : ℕ), c % 2 ≠ 0 → c ≤ 300 → 0 < c → ∃ X : ℕ, B < X ∧ ∀ r : ℕ, (r = 1 ∨ r = 5) → ∀ S : Finset ℕ, (∀ m ∈… |
+| R3.H2.R1.H3.R3.H2.R1.H2.R1.H2.R1.H1 | 6 | 1 | ∀ c B : ℕ, 300 < c → c ≤ 600 → 0 < c → ∃ X : ℕ, B < X ∧ ∀ r : ℕ, (r = 1 ∨ r = 5) → ∀ S : Finset ℕ, (∀ m ∈ S, … |
+| R3.H2.R1.H3.R3.H2.R1.H2.R1.H2.R1.H2 | 6 | 1 | ∀ c B : ℕ, 600 < c → 0 < c → ∃ X : ℕ, B < X ∧ ∀ r : ℕ, (r = 1 ∨ r = 5) → ∀ S : Finset ℕ, (∀ m ∈ S, m < X ∧ m … |
+| R3.H2.R2.H2.R1.H2.R1.H1.R1.H1 | 5 | 2 | ∀ (u : ℕ), u % 2 = 0 → u ≤ 300 → (u % 96 = 17 ∨ u % 96 = 49 ∨ u % 384 = 325) → ∃ d N : ℕ, 0 < d ∧ ∀ X : ℕ, N … |
+| R3.H2.R2.H2.R1.H2.R1.H1.R1.H2 | 5 | 2 | ∀ (u : ℕ), u % 2 ≠ 0 → u ≤ 300 → (u % 96 = 17 ∨ u % 96 = 49 ∨ u % 384 = 325) → ∃ d N : ℕ, 0 < d ∧ ∀ X : ℕ, N … |
+| R3.H2.R2.H2.R1.H2.R1.H2.R1.H1 | 5 | 2 | ∀ (u : ℕ), u % 2 = 0 → 300 < u → (u % 96 = 17 ∨ u % 96 = 49 ∨ u % 384 = 325) → ∃ d N : ℕ, 0 < d ∧ ∀ X : ℕ, N … |
+| R3.H2.R2.H2.R1.H2.R1.H2.R1.H2 | 5 | 2 | ∀ (u : ℕ), u % 2 ≠ 0 → 300 < u → (u % 96 = 17 ∨ u % 96 = 49 ∨ u % 384 = 325) → ∃ d N : ℕ, 0 < d ∧ ∀ X : ℕ, N … |
+
+## Appendix B — lab window starts in the desk hard list (verified)
+
+Desk list L (64 residues mod 1024, from R1.H1.R1.H1.R1.H1's statement):
+703 ∈ L directly. 1055 mod 1024 = 31 ∈ L. 1407 mod 1024 = 383 ∈ L.
+2111 mod 1024 = 63 ∈ L. All four lab terminal-minimum window starts reduce
+into L; at mod 128 the same holds (703 mod 128 = 63, 1055 mod 128 = 31,
+1407 mod 128 = 127, 2111 mod 128 = 63 — the desk's 13 hard classes mod 128
+contain 31, 63, 127).

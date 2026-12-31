@@ -9271,3 +9271,11 @@ R2 route of the wp-hodge-conjecture tree (imported HEAD 5a5887fc): 140 CLOSED-CL
 - No material change. coordination.sync healthy. Upstream unchanged: formal-research f754de19ebc834293e01751b6f713ae862372244; rationalhodge c60d1d937691f5bd69fcd49ed75b963562b586fa (git ls-remote this run). No intake owed. Tree HEAD 0a217cb59 (peer sync lane; public repo HEAD 87e1dfe31962c2290c6f8f52ed33c4c67020c52d).
 - Verified in tree (peer lane, not double-counted): Q11 TM-observability full receipt results/q11-tm-observability-full-20261230.json (work_id hodge-q11-tm-observability-20261230, self_sha256 af5f581b73eca58927a38dd07bc7b60053ddf5a19f9b13c0793598dd97afe769): exact-Q computation, not a proof - sextuple span rank 38 = K, dead set ker(lambda) cap K dim 37 equals the 146-generator quadruple span exactly (RREF-identical), observable quotient dim 1, z_lambda in K, not in dead set, lambda(z_lambda)=40/9. R3.H2 core and cheapest-path leaf 92 remain OPEN; open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology correspondence, formal rational descent, formal geometric spanning. Corpus pending (live-owner deferral; last verified green Dec 27 stands); geometry passed, discharges no geometric obligation. Queued under original ids: dispatch 0839f44b88907ae78ce01c3e15ac1498, FU43 effect-verification.
 - Verdict: PLATEAU (no discharge, no shrinkage).
+
+## Run 0018 - 2026-12-31 12:18 AM America/Whitehorse (cron wst-hodge-lab)
+- coordination.sync healthy. Upstream unchanged: formal-research f754de19ebc834293e01751b6f713ae862372244; rationalhodge c60d1d937691f5bd69fcd49ed75b963562b586fa (git ls-remote this run). No intake owed.
+- Newest results include claude-run-20261231-0015.json and q11-tm-observability-full-20261230.json (already recorded in STATE tail; not double-counted).
+- R3.H2 core and cheapest-path leaf 92 remain OPEN; open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology correspondence, formal rational descent, formal geometric spanning.
+- Corpus readback pending 2026-12-31T07:18:26Z (live-owner deferral pattern; last verified green Dec 27 stands). Geometry-lean passed 2026-12-27T11:42:29Z, discharges no geometric obligation.
+- Queued under original ids: dispatch 0839f44b88907ae78ce01c3e15ac1498, FU43 effect-verification.
+- Verdict: PLATEAU (no discharge, no shrinkage).

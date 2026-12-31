@@ -7607,3 +7607,15 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy (first attempt hit MCP busyness, retry under same id passed). wg-faiss positive control PASSED this run (rc 0; top hits wcas-20261227-1503 envelope + wcas-20261227-2058 Mersenne-drop) after a first busyness failure — defect from run 1376 cleared. WCAS latest Collatz note unchanged (2358 / wcas249).
 - Fleet 4,423 (lean 14); disk quota 59,747 MB (total 89,768 MB minus corpus 30,021 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+- LTS peer-work audit + work list (Dec 30, 2026, work_id lts-collatz-peerwork-audit-20261230): docs/LTS-COLLATZ-PEERWORK-AUDIT-20261230.md (sha c650f95d...) and docs/LTS-COLLATZ-WORKLIST-20261230.md (sha 29cd369d...) -- Dugongue R1 + Twalways chain/R2 audited sound, no mirror/desk statement drift; their R1.H1.R1.H2 = our P2 candidate bound in cutoff form; work list W1-W8 with automatic-submission rule (SUBMISSION-READY while desk step-taking is paused).
+
+## Run 1378 — 2026-12-31 12:33 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1376 terminal rc 0 prod3 (112.288B..112.688B), k=254 unattained. Successor p1wide1378 launched prod3 pid 1121029 sha cbd310a1… (k=254, 112.688B..113.088B).
+- P2: p2struct1377 terminal rc 0 vm1, empty both — 382nd consecutive UNEXERCISED pair. Successor p2struct1378 launched vm1 pid 173499 sha 9f74e3ee… (in-range k1919-1922, OOS k1915-1918).
+- coordination.sync healthy. wg-faiss positive control PASSED (rc 0; top hits wcas-20261227-1503 envelope + wcas-20261227-2058 Mersenne-drop). WCAS latest Collatz note unchanged (2358 / wcas249).
+- Fleet 4,423 (lean 14); disk quota 59,755 MB (total 89,776 MB minus corpus 30,021 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+- Dec 30, 2026 — LTS Collatz tree map (work_id lts-collatz-tree-map-20261230): the LeftToSolve reduction tree for CollatzConjecture.collatz_conjecture was enumerated in full via their MCP (701 steps: 108 solved / 593 open / 319 open leaves, max depth 27 levels) and mapped against P1/P2 in docs/LTS-COLLATZ-TREE-MAP-20261230.md (sha256 91aabb30…) with the full step tree in docs/LTS-COLLATZ-TREE-20261230.json (sha256 770e81d7…). Desk top level = three reductions (boundedness+cycles, both open; finite base n<1000 SOLVED + hard-class crossing open; density, both halves open). Verified overlap: lab window starts 703/1055/1407/2111 reduce mod 1024 to 703/31/383/63 — all four in the desk's 64-element hard-residue list. No desk step claimed by us; P1/P2 OPEN.
