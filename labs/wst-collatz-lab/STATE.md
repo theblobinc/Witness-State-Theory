@@ -7926,3 +7926,11 @@ The W5 finite probe family was extended from depths k ≤ 120 to k ≤ 2000 (doc
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). No new WCAS Collatz crosslab note (last Collatz-relevant still the envelope/Mersenne notes; newest WCAS files are livefeed/leaf92 items, checked input only).
 - Fleet 4,423 (lean 14); disk quota 59,862 MB (total 89,884 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1410 — 2026-12-31 3:18 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1408 terminal rc 0 prod3 (124.288B..124.688B, found {}, k=254 unattained) — terminal P1 coverage now through 124.688B. p1wide1409 (124.688B..125.088B) still alive prod3, left alone. Successor p1wide1410 launched prod3 pid 2659250 sha e2a9ae2d... (125.088B..125.488B), verified alive.
+- P2: p2struct1410 launched vm1 pid 755403 sha 69b3fb93... (in-range k2043-2046, OOS k2039-2042); verify already terminal rc 0 empty both — 414th consecutive UNEXERCISED pair.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits; two later replays under the same invocation id returned "not replayed", as expected for an already-executed id — original receipt stands). New WCAS Collatz crosslab note wcas-crosslab-20261231-0313.md (compiled-kernel segment 704,400,003..714,400,001, 0 counterexamples, Python spot-check exact) — checked input only, no Collatz result re-derived from it.
+- Fleet 4,423 (lean 14); disk quota 59,863 MB (total 89,885 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
