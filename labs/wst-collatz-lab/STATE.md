@@ -7014,3 +7014,25 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1733 (compiled-kernel Collatz segment continuous to 114,400,001; Cartan A418/D419), no change to wide targets {240, 254}.
 - Fleet 4291 receipts (lean 13); disk quota 59419 MB (total 89437 − corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1301 — 2026-12-30 5:43 PM America/Whitehorse
+- collect1301 rc0: sync healthy; P1 p1wide1294 terminal rc0 on prod3, range [93888000001, 94288000001], found {}, wide targets {240, 254} unattained through 94,288,000,001 (obstruction-with-range extended). P2 p2struct1300 terminal rc0 on vm1 empty both ranges (305th consecutive UNEXERCISED pair; inrange k1611-1614, OOS k1607-1610).
+- launch1301 rc0 (both roots, parallel): P1 p1wide1295 launched on prod3 pid 361864 sha 0aaeb710…, range [94288000001, 94688000001]; P2 p2struct1301 launched on vm1 pid 1915663 sha 62fd47bd…, k1615-1618 + OOS k1611-1614.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note still 20261230-1733 (Collatz segment to 114,400,001; Cartan A418/D419), no change to wide targets {240, 254}.
+- Fleet 4293 receipts (lean 13); disk quota 59420 MB (total 89438 − corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Block-conditioning probe (F2) — 2026-12-30 (Hugh law-of-total-variance direction, 5:26-5:30 PM)
+- Note landed: docs/BLOCK-CONDITIONING-PROBE-20261230.md sha256 cd0b8d5f71b076dad185ce039de995c28cfc433728f918295bd8a1808db44d2a (10,913 B). All compute on prod3, exact integers; scripts blockprobe.py sha 411863e8..., states.c sha 19946ffa... on the recurrence share collatzblock-20261230/ with receipts.
+- QUESTION: does conditioning on the first witness block (Hugh: total-expectation/total-variance decomposition) make the sub-envelope word problem composable, per frontier F2 of the speedup study?
+- COUNTS: YES, PROMOTE. State (j, A_j) suffices (<=24 distinct A at j=41); counts DP reproduces 476 (k=10), 5,936,673 (k=20), 6,113,392,816,333,320 (k=41) exactly. Conditioning/total expectation works perfectly for counts and any (j,A)-factored statistic.
+- EXTREMAL STATISTICS (min N/(D-P), min v2(N)): KILL for the block-conditioned DP. The unique composable state is (A,S) (residue at own modulus is not forward-closed; fixed-modulus residue coincides with full state for j<=38 at the 2^66 modulus). (A,S) is PROVABLY injective on prefixes (Rg is a function of (A,S); word recovered from Rg), so state count = prefix count at every length: verified by two implementations (Python + C) through j=23 (257,978,502 states, zero collisions); exact DP gives states_41 = 13,759,389,839,553,008 (~2.6^k growth). k=41 split combination = exactly words_41 = 6,113,392,816,333,320 pair evaluations = brute force (~890 core-years at the measured Python pair rate 2.18e5/s); forward DP to j=41 needs ~220 PB of state. Conditioning changes the bookkeeping, not the problem.
+- REPRODUCTION: block DP (full pairs AND class-aggregated min-S reps) reproduces brute force exactly at k=10 (min N 2,228,224, min v2 17) and k=20 (min N 3,925,600,108,544, min N/(D-P) 4857.3165, min v2 33, 0 violations), matching the study record. Composition law selftest 400/400.
+- F2 ITERATE paths (named): (i) gap G2 short-vector/lattice form of the per-suffix minimisation (Rg is a sawtooth in S_1 mod 2^(A+1)); (ii) fixed-modulus falsification sieve over (B_j, S mod 2^m), m~12-16 (polynomial state; finds violations only, certifies no minimum).
+
+## Run 1302 — 2026-12-30 5:48 PM America/Whitehorse
+- collect1302 rc0: sync healthy; P1 p1wide1295 still in flight on prod3 (PROC_ALIVE True, no DONE) — left alone, not re-launched. P2 p2struct1301 terminal rc0 on vm1 empty both ranges (306th consecutive UNEXERCISED pair; inrange k1615-1618, OOS k1611-1614).
+- launch1302 rc0 (P2 only, P1 held in flight): P2 p2struct1302 launched on vm1 pid 1946781 sha e504c5d2…, k1619-1622 + OOS k1615-1618. P1 successor p1wide1296 (range [94688000001, 95088000001]) staged in launch1302.py, fires when p1wide1295 terminates.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1738 (Collatz segment to 124,400,001; Cartan A418/D419), no change to wide targets {240, 254}.
+- Fleet 4294 receipts (lean 13); disk quota 59421 MB (total 89439 − corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
