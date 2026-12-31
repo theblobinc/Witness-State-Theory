@@ -1189,3 +1189,67 @@ part 2.
   receipts and a persistent queue (`lean/valbuena-port/STATUS.json`); the
   first batches measure the rc2 → 4.35.0 friction rate, which sets the
   qualification timescale. Run record: `docs/D1-PORT-RUN-20261231.md`.
+
+## 22. Addendum — Dec 31, 2026, ~1:55 PM (America/Whitehorse): WCAS crosslab connection scan over the branch's results — hC identified with the CRT/integrality gate at bounded length; entrance inversion matched to DUO fibre refinement at partition level; band-max/envelope identity refuted
+
+- Scan record (full ledger, provenance, probe numbers): WCAS tree
+  `recursive-state/crosslab-evidence/wcas-crosslab-20261231-collatz-frontier-scan.md`,
+  work_id wcas-collatz-frontier-scan-20261231. All probes ran on prod3;
+  probe driver sha256 a2969b19…, output sha256 c8c89a49…. Corpus queries
+  against the wcas-crosslab index timed out seven times under lane load
+  (RC 124) — the scan's corpus sweep is incomplete and no verdict rests
+  on it.
+- H-3 CONFIRMED AS AN IDENTIFICATION (the branch-relevant item): at
+  bounded word length, the W7 one-block hypothesis hC (BlockEq w x x)
+  is exactly the Section 16(A) CRT filter with past = future = w, i.e.
+  the H2 integrality test x = S_w/(2^A − 3^k). Probe: 699,048 words
+  (k ≤ 9, exponents ≤ 4, both signs) — integral returns are exactly the
+  known signed cycle words (positive: [2]^k → x = 1; negative: x = 1,
+  [1,2]^j → 5, [2,1]^j → 7, and the seven rotations of the 17-cycle
+  word, length 7, A = 11). The Section 16(E) join task is thereby
+  operationalized at bounded length as one gate (CRT class + integrality
+  + valley filter); the CRT filter's contribution is pruning and sign
+  separation, not deciding power beyond the enumeration. The k ≤ 30
+  extension remains the affine-filter attack lane's, in flight.
+- H-1 PARTIAL: the entrance inversion (Section 16(B)) is exactly a
+  recursive fibre partition of the entrance projection in the DUO
+  Projection lab's refinement shape (re-verified in finite counts in
+  this scan: 256/256 quotient vertices at R = 512, 512/512 at R = 1024,
+  flux formula exact on all test sets). The cost signature does NOT
+  match: Projection's proved M(P,X,C) = ⌈log₂|fibre|⌉ prices separation,
+  while the transport target μ(E_bad) = q(r) − q(R) prices mass. The
+  missing witness is named for the Projection lab as frontier F-5: a
+  measure-valued cost bridge C_μ. No transport is claimed until it
+  exists.
+- H-2 REFUTED as stated (the residue DP is not an instance of
+  Projection's additive rank refinement, nor of the affine P2 slack
+  recursion; its sub-multiplicativity was re-confirmed at modulus 3^6 —
+  703/703 norm checks, 3,645/3,645 residue-uniform checks, growth roots
+  decreasing 1.5525 → 1.3765 toward the reviewed 1.34). A bound on P2's
+  overshoot S would need a position-weight transfer lemma, which does
+  not exist yet.
+- H-4 PARTIAL: Δ's finite form is a typed unit — Δ_count(a) = −1 at
+  every nonperiodic a (scan: all 1,021 nonperiodic a ≤ 1024 at
+  X = 100,000; Section 17: all a ≤ 4096 at X = 1,000,000, both signs),
+  cycle sums exactly mass − |Γ|, J(N) = X − N exactly. Proposed DUO
+  type name: UnitDiagonalDefect (frontier F-3). Neither the Collatz
+  typed-state list nor Projection's rank-defect typing contains it.
+- H-5 REFUTED as a data identity: band maxima are (0,1)-valued masses
+  indexed by height R; envelope maxima are integer A-sums indexed by
+  word length (scan shadow: 16, 17, 16, 17, 18, 21, … at k = 1..20,
+  non-monotone in the finite shadow). No per-length envelope receipt
+  file exists in this lab's results/ area, so the identity could not
+  be posed against P1 receipts either. The branch's own Section 15(A)
+  criterion remains the genuine band-max connection. Frontier F-1
+  names the sharper entrance-mass maximum ℳ(R) ≤ M(R) (scan probe:
+  0.027622 at R = 512, 0.021421 at R = 1024), extractable for
+  R = 2048/4096 from the Section 17 lane's existing X = 1,000,000
+  outputs.
+- Frontier F-4 (growth-rate transfer to forward first-crossing word
+  counts) is STAGED with typed reason FiniteWindowSaturation: distinct
+  first-crossing words per length at X = 200,000 peak at length 10
+  (1,199) and saturate thereafter; a window-free residue-class count is
+  the named missing witness.
+- No branch theorem changes status: P1/P2 open and conditional, the
+  Section 15 gates remain the sharp targets, D1 remains the critical
+  external qualification.
