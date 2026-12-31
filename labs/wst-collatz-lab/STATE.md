@@ -6927,3 +6927,18 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
 
 - Dec 30, 2026 frontier scan (Hugh-supplied context, Dec 30 2026): docs/FRONTIER-SCAN-20261230-HUGH-CONTEXT.md (sha256 c7857f31eb9c950bf18410cee54c4bea82f38d3e76999ab83af9d56b3de42be6) - 1 lead (operational-calculus generating-function recurrence test on non-descending prefix counts, n=703/k=94 window), video no-hits: Fredholm determinant, Riemann-Hilbert, CNNs; transcript typed-zero/bijective note sharpens standing witness-typing practice. WCAS handoff work_id wcas-collatz-hugh-context-20261230.
+
+## Run 1291 — 2026-12-30 4:53 PM America/Whitehorse
+- collect1291 rc0: sync healthy; P1 p1wide1289 terminal rc0 on prod3, found {}, unattained {240, 254} over [91888000001, 92288000001] — cumulative unattained through 92,288,000,001. P2 p2struct1290 terminal rc0 on vm1 empty both ranges (295th consecutive UNEXERCISED pair; inrange k1571-1574, OOS k1567-1570).
+- launch1291 rc0: P1 p1wide1290 launched on prod3 pid 3879970 sha cb5b58c0..., range [92288000001, 92688000001]; P2 p2struct1291 launched on vm1 pid 1604784 sha cf389a46..., k1575-1578 + OOS k1571-1574. Both roots fanned out in parallel.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1648 (Cartan A411/D412 confirmed, Collatz segment to 73,800,001), no change to wide targets {240, 254}.
+- Fleet 4273 (lean 13); disk quota 59391 MB (total 89409 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Speedup + frontiers study — 2026-12-30 (Muse main chat, Hugh 4:28 PM direction)
+- Study landed: docs/SPEEDUP-AND-FRONTIERS-20261230.md sha256 ea990bcf3a027849ecc79619a8adad66a6df02cbd03735c6a7a8315d9ede1046 (18,216 B). Probes on prod3 only; no lane unit touched (p1wide1285 / p2struct1285 in flight, disjoint ranges/k-blocks).
+- P2 WINDOWS CLOSED (conditional on the terminal-minimum lemma): assembling the cutoff as a start bound gives B(41)=1134, B(82)=1089, B(94)=3240, max B(k) over k<=120 = 3240; all 1,619 odd starts <= 3240 verified descending at first crossing (failures [], max crossing k=51) => no minimal-depth failure at ANY depth <= 120, any start. The 4 window starts cross at k=50/51 (x=157), not in their windows. Cutoff code reproduces all 5 recorded t-bounds exactly.
+- B(k) CURVE: first B>100,001 at k=971 (329,298); first B>999,999 at k=2966 (1,162,350); peaks on ladder k=306+665m (99,650 ... 1,877,434). Extending descent verification to 1,162,350 closes all depths <= 3000 (frontier F1, cheapest next discharge).
+- WORD ENUMERATION COSTED-NOT-RUN: sub-envelope words 5,936,673 (k=20, fully evaluated: min N/(D-P)=4,857, min v2(N)=33, 0 violations) but 6.11e15 at k=41 — start-side assembly is the cheap direction.
+- P1 SPEEDUP MEASURED (prod3): CPython 1,025,126 odd starts/s/core; C (__int128) 51.3M starts/s/core at bases 300M and 91B (avg steps 3.49 both, cross-validated) => ~50x/core, ~1.64e9 starts/s on prod3's 32 cores. GPU present (RTX 2070) but not the next step.
+- FRONTIERS F1-F8 in the study doc; WCAS handoff wcas-collatz-frontiers-20261230. Correction recorded: v2(N)>=6 holds for k>=2 classes only (k=1: v2=3, min N=8, per run 894b).

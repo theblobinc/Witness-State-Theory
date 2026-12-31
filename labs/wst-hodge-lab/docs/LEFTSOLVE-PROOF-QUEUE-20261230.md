@@ -200,3 +200,35 @@ above already carry the short form.
   instruments; full record docs/VERIFY-20261230-FU44.md. Any run record
   still listing "pairing/Jacobian-membership verification" as open is
   stale bookkeeping, superseded by the Q1 entry above.
+
+
+---
+
+## Pointer (appended 2026-12-30, OMA import wave 2): the definitive what's-left ledger
+
+The complete wp-hodge-conjecture frontier ledger - recomputed mechanically from the
+OMA corpus imported into our tree (upstream HEAD 5a5887fc46e7df78fc997c898e0e174e1ba30b28) -
+is canonical at:
+
+`labs/wst-lefttosolve-lab/challenges/hodge/REMAINING-20261230.md`
+(164,908 bytes, sha256 1f7163fae31520cadc5771a583943a7c543e7e5139efe8c9ec5059999ae1a2aa)
+
+Headline: 442 nodes, 233 proved in main, closure fixpoint 249, **92 frontier leaves**
+(R1 26 / R2 38 / R3 28) - the earlier count of 96 was at HEAD d32ff8e1 (229 proofs);
+upstream's 4 new R2 proofs account for the difference exactly. Root NOT closed.
+The ledger carries every leaf's full hypothesis statement, a per-leaf classification
+(37 genuine geometric / 46 shell analytic-encoding / 9 finite), the usability verdict
+(imported set dependency-closed; qualification needs the OMAStatements/OMAReductions
+module layout + a smoke compile against our Lean 4.35.0 / Mathlib 56a00585), and the
+Q-stack reconciliation (none of our qualified material discharges any leaf).
+
+Companion landings of the same wave (Hodge tree):
+- Citations index: `docs/OMA-CITATIONS-20261230.md` + `docs/OMA-CITATIONS-20261230.json`
+  (407 Lean files indexed; 294 carry credit headers; all 14 PR-branch files have none).
+- Patrick Kelava's unmerged PR-branch files: `upstream/open-math-agents-pr-branches/`
+  (14 unique files from PRs #402823 / #405404 / #406851; manifest
+  `upstream/open-math-agents-pr-branches-MANIFEST.json`, sha256
+  4cd82a65ba68308151d5eb7f7ab514685f2786068825e0c55f4fde1e4418e5a3). They discharge
+  no main-tree frontier leaf (see ledger section 6).
+
+- Adjudication of the ChatGPT read-only sitrep (Dec 30, 2026): `docs/REVIEW-20261230-CHATGPT-SITREP-ADJUDICATION.md` - frontier corrected 96 -> 92 leaves (R2 42 -> 38) at imported HEAD 5a5887fc; report recommendations mapped to the standing queue vs proposals for Hugh.

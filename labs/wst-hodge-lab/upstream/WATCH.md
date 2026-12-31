@@ -118,3 +118,8 @@ mutates the lab tree.
 - 2026-12-30 7:23 AM America/Whitehorse (run 0723): rationalhodge HEAD 2c1727cd -> 430114c98aa87c5e8f5d63323d710dad719235b0 (signed-liaison descent bridge + OMA leaf R2.H3.R2.H1); intake docs/OMA_DEC30G_SIGNED_LIAISON_INTAKE.md + witnesses/oma-dec30g-manifest.json. formal-research unchanged f754de19.
 
 - 2026-12-30 8:08 AM America/Whitehorse (run 0808): rationalhodge HEAD 2e58979381740bb23913e62fa2cb110c4338db8e -> 8d5f4491ceafaa9b4ebee69b76adf99e6e6ec2de; formal-research unchanged f754de19ebc834293e01751b6f713ae862372244. Intake: docs/OMA_DEC30I_INTAKE.md (Gorenstein biliaison / LLL bridge, UNVERIFIED).
+
+
+## Import — Dec 30, 2026 (Hugh's order)
+
+Full Hodge upstream import landed: rationalhodge @ 7c99f3271a8a3dae45af507dd55a696fa7d9be26 (whole repo, 1,299 files, 76,411,289 B) and formal-research Hodge scope @ f754de19ebc834293e01751b6f713ae862372244 (papers/hodge-conjecture/, 36 files, 5,627,526 B), mirrored byte-identically under upstream/ with per-file sha manifests, and integrated as working copies under lean/imported/, src/imported/, docs/imported/, witnesses/imported/. Full record, completeness check and integration map: docs/UPSTREAM-IMPORT-20261230.md. The metadata-only intake practice is superseded for this material. Upstream files remain upstream work under their own licences.
