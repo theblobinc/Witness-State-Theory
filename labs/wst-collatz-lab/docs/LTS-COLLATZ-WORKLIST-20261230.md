@@ -192,4 +192,26 @@ takeable → `lts_get_workspace` → local Lean check of the exact file →
 `lts_prepare_submission` → sign locally → send → follow the verdict with
 `lts_submission_status`.
 
-**Current de
+**Current desk state (Dec 30, 2026, tonight):** step-taking is paused
+desk-side — the desk API returns `steps_paused` and the MCP surface
+returns `step_late` for step problems on both routes. A qualified
+solution whose step cannot yet be claimed is therefore recorded as
+**SUBMISSION-READY** and held for the pause lifting. It is never forced:
+no repeated claim attempts, no alternate-route submission, no
+workaround. When the pause lifts, SUBMISSION-READY items post in work
+list order under this standing authorization.
+
+**Per-item candidacy:** W1 — no (verification of others' solved steps).
+W2 — no (census data). W2b — **yes** (new finite step, ours, crediting
+@Twalways's pattern). W3 — no (bridge). W4 — **yes** (proof of
+`…R1.H1.R1.H2`). W5 — **yes** (proof of `…R1.H1.R1.H1`). W6 — **yes**
+(new reduction improving `…R2.H2`'s form, crediting @Twalways).
+W7 — **yes** (new reduction of `…R1.H2` from our formalized results).
+W8 — no.
+
+**Credit discipline:** any submission that builds on another solver's
+reduction, pattern or statement credits that solver by handle in the
+file and in the submission record (as W2b and W6 do for @Twalways, and
+as any proof discharging a step inside @Dugongue's R1 or @Twalways's
+reductions does by the tree's own structure). Our solutions are posted
+as ours; their work remains theirs.
