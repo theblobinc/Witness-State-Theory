@@ -7774,3 +7774,11 @@ The two solved finite sieves of work-list item W1 (mod-1024 step …R1.H1.R1.H1.
 - Compile receipt: prod3 (tbi-production-3), podman wst-lean:v4.35.0, Lean 4.35.0 / Mathlib 56a00585, rc 0, no errors. Axiom audit: all six theorems depend only on {propext, Classical.choice, Quot.sound}; sorryAx absent. Logs on the recurrence share, `w3bridge-20261231/compile-prod3.log` and `w3bridge-20261231/audit.log`. vm1 cross-compile not run: vm1 holds no wst-lean image (standing state since Dec 30, 2026) — recorded in the doc, not silently dropped.
 - Reverse direction: NOT a reformulation — typed obstruction W3-REV-1 in `docs/LTS-W3-BRIDGE-FORMALIZATION-20261231.md` (sha256 d3941f00fa50a1bdd490b1ee57f1de783f8f929e37ae3dfbf161966227f8cb2b): (1) H2 is an existential cutoff statement over starts ≥ M in 13 classes, the candidate is uniform over every word's least realizer, and a candidate failure at a small realizer is invisible to H2; (2) the slack band 1 ≤ N < D−P separates descent from the candidate. The bridge is one-way, the direction W4 needs: candidate bound ⇒ H2 discharged through Twalways's proved reductions. W3 is not a submission candidate; a W4 proof transported through W3 is.
 - Marker: w3-bridge-formalization-20261231
+
+## Run 1394 — 2026-12-31 1:38 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1393 still alive prod3 (118.688B..119.088B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1394 launched prod3 pid 1961507 sha 7694df50... (119.088B..119.488B).
+- P2: p2struct1393 terminal rc 0 vm1, empty both — 398th consecutive UNEXERCISED pair. Successor p2struct1394 launched vm1 pid 355477 sha 27970774... (in-range k1983-1986, OOS k1979-1982).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
+- Fleet 4,423 (lean 14); disk quota 59,802 MB (total 89,824 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.

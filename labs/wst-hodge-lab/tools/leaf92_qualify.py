@@ -223,6 +223,7 @@ def main():
         open(srcdst, "wb").write(cand_text.encode("utf-8"))
         compile_rc = {}
         for i, mp in enumerate(order):
+            os.makedirs(os.path.join(W, "build", os.path.dirname(mp)), exist_ok=True)
             tag = hashlib.md5((verdict["node"] + "|" + mp).encode()).hexdigest()[:12]
             rc = podman_lean(W, mp, mp.replace("/", "_") + ".log", "l92q-" + tag)
             compile_rc[mp] = rc
