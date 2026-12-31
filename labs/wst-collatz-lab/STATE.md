@@ -7835,3 +7835,19 @@ work_id `collatz-w2-deepen-20261231`: the W2 census was extended to 2^24 and the
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest Collatz crosslab note wcas-crosslab-20261231-0108 (wcas254); newest crosslab file is a GLN triage note, not Collatz.
 - Fleet 4,423 (lean 14); disk quota 59,816 MB (total 89,838 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1400 — 2026-12-31 2:09 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1399 still alive prod3 (121.088B..121.488B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1400 launched prod3 pid 2209100 sha 6ca70eb2... (121.488B..121.888B); verify shows it alive.
+- P2: p2struct1399 terminal rc 0 vm1, empty both — 404th consecutive UNEXERCISED pair. Successor p2struct1400 launched vm1 pid 423909 sha 0bb41b21... (in-range k2007-2010, OOS k2003-2006); verify already shows p2struct1400 terminal rc 0 empty both (will be counted as 405th next run).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest Collatz crosslab note wcas-crosslab-20261231-0108 (wcas254); newest crosslab file is a GLN triage note, not Collatz.
+- Fleet 4,423 (lean 14); disk quota 59,819 MB (total 89,841 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1401 — 2026-12-31 2:15 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1400 still alive prod3 (121.488B..121.888B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1401 launched prod3 pid 2246303 sha 3613ab21... (121.888B..122.288B); first launch attempt rc 255 did not land (directory missing on verify), relaunched under the same invocation identity and verified alive.
+- P2: p2struct1400 terminal rc 0 vm1, empty both — 405th consecutive UNEXERCISED pair. Successor p2struct1401 launched vm1 pid 436784 sha 9261b097... (in-range k2011-2014, OOS k2007-2010); verify already shows p2struct1401 terminal rc 0 empty both (will be counted as 406th next run).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest Collatz crosslab note wcas-crosslab-20261231-0108 (wcas254); newest crosslab file is a proof-dependency-leverage note, not Collatz.
+- Fleet 4,423 (lean 14); disk quota 59,820 MB (total 89,842 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
