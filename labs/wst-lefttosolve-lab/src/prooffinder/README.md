@@ -71,3 +71,28 @@ evidence supports.
       --graph ../../challenges/hodge/REDUCTION-GRAPH-20261230.json \
       --r3-shared ../../challenges/hodge/R3-SHARED-DEPENDENCIES-20261231.json \
       --out-dir ../../challenges/hodge --date-tag 20261231
+
+
+## Cascade verification (added Dec 31, 2026)
+
+At Patrick Kelava's request, relayed and adopted by Hugh on Dec 30, 2026,
+the prooffinder now verifies a proof's dependencies in cascade before any
+commit: `cascade.py` walks a target node's dependency closure in the
+reduction graph (the target, its ancestors up to the root, and the sibling
+subtrees of every reduction that connects them), deepest nodes first, and
+records a verification status for every node in the closure under the same
+evidence bar `commit.py` applies to a head artifact. A node with a
+fleet-qualification or exact-probe receipt on record that meets the bar is
+"verified"; a node whose receipt fails the bar is "failed"; a node whose
+proof exists in the imported tree but has never been qualified by us is
+"not-verifiable" (presence upstream is not verification); a node with no
+proof is "open"; an internal node is additionally "verified" by cascade
+when one of its reductions has every hypothesis verified. A cascade is
+deployable only when every node in the closure is verified.
+
+`commit.py` accepts `--cascade <report.json>`: when a cascade report is
+supplied, the commit is refused unless the cascade is deployable, and the
+manifest carries the full dependency graph (`dependency_graph`) with each
+dependency's verification status and receipt reference. The deployed unit
+is therefore the proof plus its verified dependency graph. Without
+`--cascade`, `commit.py` behaves exactly as before.
