@@ -6942,3 +6942,19 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - WORD ENUMERATION COSTED-NOT-RUN: sub-envelope words 5,936,673 (k=20, fully evaluated: min N/(D-P)=4,857, min v2(N)=33, 0 violations) but 6.11e15 at k=41 — start-side assembly is the cheap direction.
 - P1 SPEEDUP MEASURED (prod3): CPython 1,025,126 odd starts/s/core; C (__int128) 51.3M starts/s/core at bases 300M and 91B (avg steps 3.49 both, cross-validated) => ~50x/core, ~1.64e9 starts/s on prod3's 32 cores. GPU present (RTX 2070) but not the next step.
 - FRONTIERS F1-F8 in the study doc; WCAS handoff wcas-collatz-frontiers-20261230. Correction recorded: v2(N)>=6 holds for k>=2 classes only (k=1: v2=3, min N=8, per run 894b).
+
+## Run 1292 — 2026-12-30 4:58 PM America/Whitehorse
+- collect1292 rc0: sync healthy; P1 p1wide1290 still IN FLIGHT on prod3 (process alive, no DONE/result yet) — left alone per watchdog rule, not relaunched; its range [92288000001, 92688000001] remains pending, cumulative unattained {240, 254} through 92,288,000,001 stands. P2 p2struct1291 terminal rc0 on vm1 empty both ranges (296th consecutive UNEXERCISED pair; inrange k1575-1578, OOS k1571-1574).
+- launch1292 rc0: P2 p2struct1292 launched on vm1 pid 1645560 sha 1863b53d..., k1579-1582 + OOS k1575-1578. P1 successor not launched (predecessor still running).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1653 (Cartan A412/D413 confirmed, Collatz segment to 74,000,001), no change to wide targets {240, 254}.
+- Fleet 4275 (lean 13); disk quota 59414 MB (total 89432 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+
+## 2026-12-30 - OMA Collatz import + assessment (main-chat run)
+
+- Imported the Collatz scope of lefttosolve2/open-math-agents @ HEAD 41854acd006d295af8fad6110197b422e7b6da6d into upstream/open-math-agents-collatz/ (728 files, 13,531,881 B; manifest upstream/open-math-agents-collatz-MANIFEST.json; re-hash 728/728, 0 mismatches) with working copies under lean/imported/open-math-agents-collatz/ (726 .lean files, 0 collisions). Record: docs/UPSTREAM-IMPORT-20261230-OMA-COLLATZ.md.
+- Status: 6 problems. oeis-a006577 IS the conjecture (stopping-time form; root OPEN; only the n<1000 finite check and fragments of the [10^4, 2^68) branch proved). CollatzConjecture.collatz_conjecture (statement external, in FormalConjectures): 841 nodes, 213 closed, 315 frontier leaves, root OPEN; the classical halves (boundedness / no nontrivial cycles) are both open. Arxiv.2107.12475.CollatzLike is the Erdos ternary-digit conjecture, not a Collatz-dynamics statement.
+- Usefulness vs P1/P2: NO proved OMA leaf touches crossing existence/envelope attainment, descent at first crossing, the candidate bound N >= D-P, or 64 | N. Hugh's named targets checked individually (Dec 30, 4:28 PM): the 8 terminal-minimum windows (703/1055/1407/2111 at k in {41, 82, 94}) - NO HIT (numerals occur only as finite-table data); envelope attainment at k in {240, 254} - NO HIT; descent at first crossing - NO HIT (nearest: OMA R2's open mod-96 crossing-ratio hypothesis, margin 3.001, n >= 1000).
+- One actionable cross-connection (LEAD): OMA's untouched collatz-four-block-escape is the expanding-block case of this lab's periodic-block theorem (directive section 7); formalization bridge owed (their T is the one-step shortcut map, aligned 5-blocks).
+- WCAS: corpus staged at labs/wst-arithmetic-synthesis-lab/l2s-corpus/oma-collatz/ (728 files, 0 hash mismatches) and registered as the OMA Collatz collection in recursive-state/crosslab-evidence/wcas-crosslab-20261230-oma-collatz-collection.md; coordination handoff work id wcas-oma-collatz-20261230.
