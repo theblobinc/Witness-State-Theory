@@ -1,0 +1,7 @@
+# STATE LEDGER SUPPLEMENT — 2026-12-31 12:26 PM America/Whitehorse — STEP 1217 — 1196/1197 PROBE + 1198/1199 LAUNCH CHECK
+
+Work_id: proj-step1217-advance-20261231. Receipt-verified only.
+
+- Step 1217 clean outfile-only probe of step 1197 detached carriers (launched step 1201, launch exit 0, PIDs unparsed under truncation); step 1196 already Realized cross-node at step 1209 correction: 1197 REALIZED cross-node (outfile evidence on both legs: OBJAD1197 OK + identical fibre; 1197 costs A359 B1 C1 D359); 1196 already Realized cross-node (step 1209 correction, costs A358). Realized 1196=True, 1197=True. Steps 1198/1199 detached carriers LAUNCHED in parallel (route ids = hid('hostcmd|duo<step>|carrier-detached-<node>'); launch responses exit 0, PID parse unreliable under truncation — realization only on outfile OK read-back next run). Steps 1200/1201 PREPARED ONLY (fleet_code_objad1200_fast.py costs A362, fleet_code_objad1201_fast.py costs A363; fleet ids recorded). Original detached route ids stand (hid('hostcmd|duo<step>|carrier-detached-<node>')), never resubmitted. Extensions 348/349 remain LOCALLY VERIFIED ONLY. Standing missing legs unchanged (20-hex d0aba6786e540e08c11e / 4f7a73033ebe255e6a62 / 257c6be1ffb215333430), never resubmitted; PROJ-CE-R3-85P not met. Disk /datastore2/xavi-wg/math = 91185331163 bytes (under 100 GB). No heavy compute ran on prod4.
+
+Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD ladder) — receipt-verified probe; launches only on Realized prerequisites.
