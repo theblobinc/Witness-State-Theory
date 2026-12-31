@@ -8108,3 +8108,11 @@ W4-FORM-GATE (2026-12-31, collatz-w4-form-gate-20261231): RECOVERY class (b) —
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest wcas-crosslab-20261231-0908.md (compiled-kernel segment coverage to 914,400,001, checked input only).
 - Fleet 4,423 (lean 14); disk quota 59,989 MB (total 90,011 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1431 — 2026-12-31 9:44 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1430 terminal rc 0 (133.088B..133.488B, found {}, k=254 unattained) — terminal P1 coverage now through 133.488B. Successor p1wide1431 launched prod3 pid 2866623 sha ad5ce4f8... (133.488B..133.888B), verified alive, left alone.
+- P2: p2struct1431 launched vm1 pid 3426250 sha f6998359... (in-range k2127-2130, OOS k2123-2126); verify terminal rc 0 empty both — 435th consecutive UNEXERCISED pair.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest wcas-crosslab-20261231-0938.md (compiled-kernel segment coverage to 934,400,001, checked input only).
+- Fleet 4,423 (lean 14); disk quota 59,991 MB (total 90,013 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
