@@ -7619,3 +7619,11 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
 
 - Dec 30, 2026 — LTS Collatz tree map (work_id lts-collatz-tree-map-20261230): the LeftToSolve reduction tree for CollatzConjecture.collatz_conjecture was enumerated in full via their MCP (701 steps: 108 solved / 593 open / 319 open leaves, max depth 27 levels) and mapped against P1/P2 in docs/LTS-COLLATZ-TREE-MAP-20261230.md (sha256 91aabb30…) with the full step tree in docs/LTS-COLLATZ-TREE-20261230.json (sha256 770e81d7…). Desk top level = three reductions (boundedness+cycles, both open; finite base n<1000 SOLVED + hard-class crossing open; density, both halves open). Verified overlap: lab window starts 703/1055/1407/2111 reduce mod 1024 to 703/31/383/63 — all four in the desk's 64-element hard-residue list. No desk step claimed by us; P1/P2 OPEN.
+
+## Run 1379 — 2026-12-31 12:23 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1378 still alive prod3 (112.688B..113.088B) — left alone, not re-launched. Successor p1wide1379 launched prod3 pid 1152071 sha 6d46af39… (k=254, 113.088B..113.488B). Last terminal P1 remains p1wide1376 rc 0 (collected run 1378), k=254 unattained through 112.688B.
+- P2: p2struct1378 terminal rc 0 vm1, empty both — 383rd consecutive UNEXERCISED pair. Successor p2struct1379 launched vm1 pid 186606 sha 9f569436… (in-range k1923-1926, OOS k1919-1922).
+- coordination.sync healthy. wg-faiss positive control PASSED (rc 0; top hits wcas-20261227-1503 envelope + wcas-20261227-2058 Mersenne-drop). WCAS latest Collatz note unchanged (2358 / wcas249).
+- Fleet 4,423 (lean 14); disk quota 59,752 MB (total 89,773 MB minus corpus 30,021 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
