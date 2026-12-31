@@ -1359,3 +1359,38 @@ Two addenda carry the number 22, appended concurrently by sibling lanes:
 section). Neither is renumbered (append-only discipline); cite them by title.
 The D1 port section's content is unchanged and its canonical record is
 `docs/D1-PORT-RUN-20261231.md`.
+
+
+## §24. F-1 entrance-mass extraction — ℳ(2048) and ℳ(4096) extracted; tracks below band-max as predicted (Dec 31, 2026)
+
+- Record: `docs/F1-ENTRANCE-MASS-20261231.md` (sha256
+  `509b13df11699580cc13d7d86850c676cbfa1e769f5e67b1ca50db02b0ef2ddc`);
+  extraction receipt `results/f1-entrance-mass-20261231/f1-receipt.json`
+  (sha256 `911ee06a8cb7732042ccfea727a5f1e7a4e7052a840a34ef97fdc5e3ad511fff`).
+  Work identity `collatz-f1-entrance-mass-20261231`. FINITE EVIDENCE
+  ONLY — exact finite counts, never density estimates.
+- Method: the criteria-empirics receipt stored only aggregate entrance
+  totals, so the extraction re-ran that lane's own Unit B driver
+  verbatim on prod3 (patched only to write out the per-block maxima its
+  counters already form; patched driver sha256
+  `ea6f71c151f33ef1294351d0045772ccd3d7bcc027d7eefca013fe3cd54049b0`).
+  Validation first: at the scan's X = 32,768 probe window the run
+  reproduced §22's probe values to all quoted digits — max mu_v = 891
+  at R = 512 (891/32,257 = 0.027622) and 680 at R = 1024
+  (680/31,745 = 0.021421) — pinning ℳ(R) = max_v mu_v / (X − R + 1),
+  starts in [R, X]. At X = 1,000,000 all four extracted (sign, R)
+  aggregates match the empirics receipt exactly (blocks, raw basin
+  sums, exact entrance masses), and the inversion identity holds on
+  every contracted block in all four runs.
+- Extracted (X = 1,000,000): positive ℳ(2048) = 10,980/997,953 =
+  0.011003, ℳ(4096) = 7,229/995,905 = 0.007259; negative
+  ℳ(2048) = 9,741/997,953 = 0.009761, ℳ(4096) = 7,694/995,905 =
+  0.007726. Both signs decrease from R = 2048 to R = 4096, continuing
+  the scan's decreasing probe pair at the larger window.
+- Comparison: at R = 4096, the one point where the empirics band-max
+  table has an entry, ℳ tracks strictly below M as F-1 predicted —
+  positive 0.007259 against M = 0.026257 (ratio 0.276), negative
+  0.007726 against M = 0.050228 (ratio 0.154). At R = 2048 the
+  empirics record carries no band-max entry, so no same-record
+  comparison is quoted there. ℳ(R) → 0 remains open; no theorem
+  changes status.
