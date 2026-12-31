@@ -241,3 +241,43 @@ Padic/Place/Dense (root). Fleet Mathlib's `IsAlgClosed.of_denseRange` is the nor
 Duality and HerbrandQuotient/Basic (cascades). Both files import only RelIndex from the port; with the ported RelIndex object file present, both compiled with return code 0 (94.2s and 191.6s) from their unmodified verbatim copies and passed the full-environment audit (2 of 2 and 28 of 28 constants, standard axioms only, sorryAx absent). Their ported sha256 values are unchanged from their source sha256 values.
 
 Totals after this run: compiled rc 0 = 142 of 142, FAILED = 0, QUALIFIED = 70. Challenge.lean and the files under attack by the parallel Class A sorry lane were not touched by this run.
+
+
+## Challenge.lean Class A closures (Dec 31, 2026, work_id `gln-classa-sorry-attack-20261231`)
+
+Separate ledger from the module ladder above: the module count
+QUALIFIED = 70 is unchanged by this section. Challenge.lean (the
+tree's only sorry-bearing file: 516 sorry lines in 510 declarations)
+is tracked here at declaration level.
+
+- Triage landed: `GLN-CLASSA-TRIAGE-20261231.md`. Class A
+  (self-contained under the precise token rule) = 447 declarations /
+  451 sorry lines; the earlier standing count of 349 is not
+  reproduced under any of the three stated rules and is retired.
+  The two cross-node triage outputs differ in exactly one field
+  (each node's own mount path of the shared source); the analytical
+  content is byte-identical (reconciled in the triage record).
+- Tranche 1 landed: `GLN-CLASSA-TRANCHE1-20261231.md`, receipts in
+  `challenge-closures-receipts-20261231.json`. Method: full
+  cumulative prefix files (byte-identical to the source up to the
+  target, mechanically verified) with only the target's whole-proof
+  sorry replaced; a closure requires fleet compile rc 0 plus an
+  axiom audit of exactly the standard set with sorryAx absent —
+  the same bar as the module ladder, applied per declaration.
+- **Challenge closures QUALIFIED: 9** —
+  SymmetricPowerDeduction.instNumberFieldSubtypeOmMemIntermediateFieldRatK,
+  SymmetricPowerDeduction.instFactPrimeL,
+  AutomorphicRepresentationsGL.ext_ev,
+  AutomorphicRepresentationsGL.ev_update_self,
+  AutomorphicRepresentationsGL.ev_update_ne,
+  AutomorphicRepresentationsGL.instNonemptyRp,
+  WeilDeligneTheory.WeilDeligneRep₂.instNonempty,
+  WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK,
+  PadicHodge.p_ne_zero. Closing files in `challenge-closures/`,
+  named by target, sha-verified against the compiled test files.
+- Goal-closed but NOT qualified (2): PadicHodge.ainfExtension_algebraMap
+  and PadicHodge.instAwayAinfCastAinfP — their axiom cones run
+  through sorry-proved foundational instances of the PadicHodge
+  block (kernel-level entanglement the textual Class A test cannot
+  see; mechanisms and repair path in the tranche record).
+- Remaining Class A: 438 declarations / 442 sorry lines.

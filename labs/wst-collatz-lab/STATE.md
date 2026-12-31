@@ -7996,3 +7996,14 @@ The W5 finite probe family was extended from depths k ≤ 120 to k ≤ 2000 (doc
 ## W6 LTS submission lane — 2026-12-31 (work lts-w6-submit-20261231)
 - Desk assigned the W6 threshold-split improvement of @Twalways R2 as new reduction R4; submission file lean/CollatzConjecture.collatz_conjecture.R4.lean (sha bdf1d46f...) adapted wrapper-only and re-verified byte-for-byte on prod3: all modules rc 0, R4.main and the W6 theorems on exactly {propext, Classical.choice, Quot.sound}, sorryAx absent. Full record: docs/LTS-W6-SUBMISSION-20261231.md (sha 356d84e5...).
 - The single claim call on the root returned steps_paused (503, solved-list renewal in progress; post-attempt read takeable null, code split_late, eligibilityCheckedAt 2026-12-31T10:52:49Z). No lease issued, nothing posted; lane stopped per its brief. Re-dispatch under the same work id when the renewal completes; posting route from this VM is the GitHub PR route (VM SSH key is not among @theblobinc GitHub keys).
+
+## W7 desk-form preparation — 2026-12-31 (work_id lts-w7-submit-20261231)
+- Desk-form reduction file assembled and QUALIFIED on prod3 and vm1 in the desk skeleton form exactly: lean/desk/W7R1H2Reduction.lean sha 89f48291... (H1 := BridgeHypothesis, H2 := RemainingCycles, main := h2_of_bridge_and_remaining against the ancestor H2 constant; compile rc 0 both nodes, statement check rc 0, axiom audit standard-only, sorryAx absent). Record: docs/LTS-W7-DESK-FORM-20261231.md sha 2ad143e4... Nothing claimed or posted; the submission lane resumes under the same work_id when the step takeable resolves true. R1.H2 remains OPEN (reduction only; both hypotheses still open).
+
+## Run 1418 — 2026-12-31 3:58 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1416 terminal rc 0 (127.488B..127.888B, found {}, k=254 unattained) — terminal P1 coverage now through 127.888B. p1wide1417 (127.888B..128.288B) still alive prod3, left alone. Successor p1wide1418 launched prod3 pid 2969933 sha c0dedcaf... (128.288B..128.688B), verified alive.
+- P2: p2struct1418 launched vm1 pid 1228628 sha d9e0ef83... (in-range k2075-2078, OOS k2071-2074); verify terminal rc 0 empty both — 422nd consecutive UNEXERCISED pair.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest unchanged (wcas-crosslab-20261231-peer-report-adjudication.md) — checked input only, no new segment statistic this run.
+- Fleet 4,423 (lean 14); disk quota 59,874 MB (total 89,896 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
