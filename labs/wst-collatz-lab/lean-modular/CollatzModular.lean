@@ -6,3 +6,5 @@ import CollatzModular.DualBound
 import CollatzModular.BridgeCorner
 import CollatzModular.CandidateBoundW4
 import CollatzModular.DisplacementGatesW4
+import CollatzModular.W7BridgeLemmas
+import CollatzModular.W7BlockClosure
