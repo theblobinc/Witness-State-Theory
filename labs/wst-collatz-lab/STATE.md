@@ -7575,3 +7575,11 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy this run; no Collatz-specific peer handoff in the returned preview. wg-faiss wcas-crosslab positive control passes (envelope + Mersenne-drop notes top hits). No new WCAS Collatz crosslab note since 20261230-2337; s_min coverage stands at 624,400,001 odd starts.
 - Fleet receipts 4,423 (lean 14) unchanged; disk quota math-tree excl. WCAS corpus: 89,763-30,021=59,742 MB (under 100 GB cap).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; routine-increment run only (no discharge, no state flip toward Realized).
+
+## Run 1374 — 2026-12-30 11:53 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1372 terminal rc 0 prod3 (110.688B..111.088B), k=254 unattained. p1wide1373 still alive prod3 (111.088B..111.488B) — left alone. Successor p1wide1374 launched prod3 pid 921798 sha 27c49e57… (k=254, 111.488B..111.888B).
+- P2: p2struct1373 terminal rc 0 vm1, empty both — 378th consecutive UNEXERCISED pair. Successor p2struct1374 launched vm1 pid 119809 sha 42808f40… (in-range k1903-1906, OOS k1899-1902).
+- coordination.sync healthy; wg-faiss positive control passes. WCAS note 2348 read: compiled-kernel segment 624,400,003..634,400,001 odd starts, a_{k-1}=1 branch s_min=3, 0 counterexamples — s_min coverage extends to 634,400,001.
+- Fleet 4,423 (lean 14); disk quota 59,744 MB (total 89,765 MB minus corpus 30,021 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
