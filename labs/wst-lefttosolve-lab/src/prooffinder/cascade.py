@@ -178,16 +178,36 @@ def run_cascade(graph, target, receipts, target_evidence=None):
     dict (with a "type" of "lean" or "probe").  Returns the cascade
     report dict."""
     nodes = graph.get("nodes") or {}
+    children = {}
+    for e in graph.get("hyperedges") or []:
+        children.setdefault(e["from"], []).append(list(e["to"]))
     ordered, parents = cascade_closure(graph, target)
     receipts = receipts or {}
     entries = []
     counts = {"verified": 0, "failed": 0, "not-verifiable": 0, "open": 0}
+    verified = set()
     for n in ordered:
         info = nodes.get(n) or {}
         has_proof = bool(info.get("has_proof") or info.get("state") == "proved")
         ev = receipts.get(n)
         if n == target and target_evidence is not None:
             ev = target_evidence
+        if ev is None and n in children:
+            # An internal node with no receipt of its own is verified by
+            # cascade when at least one of its reductions has every
+            # hypothesis already verified (entries are processed deepest
+            # first, so those verdicts are already in).
+            closing = [red for red in children[n]
+                       if red and all(k in verified for k in red)]
+            if closing:
+                entry = {"node": n, "status": "verified",
+                         "receipt_ids": None, "evidence_type": "cascade",
+                         "reasons": ["closes by a reduction whose hypotheses "
+                                     "are all verified: %s" % (closing[0],)]}
+                counts["verified"] += 1
+                verified.add(n)
+                entries.append(entry)
+                continue
         if ev is not None:
             reasons = _validate(ev)
             status = "verified" if not reasons else "failed"
@@ -209,6 +229,8 @@ def run_cascade(graph, target, receipts, target_evidence=None):
                      "reasons": ["no proof in the imported tree; the node is "
                                  "an open frontier or internal node"]}
         counts[status] += 1
+        if status == "verified":
+            verified.add(n)
         entries.append(entry)
     deployable = all(e["status"] == "verified" for e in entries)
     return {

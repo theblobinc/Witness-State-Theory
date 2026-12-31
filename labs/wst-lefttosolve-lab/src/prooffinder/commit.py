@@ -108,6 +108,7 @@ def main(argv=None):
     ap.add_argument("--commits-dir", required=True, help="path to the proof-commits directory")
     ap.add_argument("--provenance", default="", help="provenance note for the manifest")
     ap.add_argument("--commit", action="store_true", help="actually land the commit (default is dry-run)")
+    ap.add_argument("--cascade", default="", help="path to a cascade verification report JSON (cascade.py); when given, the commit is refused unless the cascade is deployable, and the manifest carries the dependency graph")
     args = ap.parse_args(argv)
 
     with open(args.evidence) as f:
@@ -115,6 +116,13 @@ def main(argv=None):
     with open(args.graph) as f:
         graph = json.load(f)
     reasons = validate_evidence(args.evidence_type, evidence)
+    cascade = None
+    if getattr(args, "cascade", ""):
+        with open(args.cascade) as f:
+            cascade = json.load(f)
+        if not cascade.get("deployable"):
+            bad = [n.get("node") for n in cascade.get("nodes", []) if n.get("status") != "verified"]
+            reasons.append("cascade verification is not deployable; unverified dependencies: %s" % (", ".join(str(b) for b in bad[:5]),))
     artifact_sha = sha256_of(args.artifact)
     before = closure_with(graph, [])
     result = {
@@ -139,6 +147,7 @@ def main(argv=None):
         "evidence_type": args.evidence_type,
         "receipt_ids": evidence.get("receipt_ids"),
         "evidence": evidence,
+        "dependency_graph": cascade,
         "date": date.today().isoformat(),
         "provenance": args.provenance,
         "closure_after": after,
