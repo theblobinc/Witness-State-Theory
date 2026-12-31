@@ -224,7 +224,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   gate. Do not edit the peer's in-flight scroll files; verification only.
 - **Landing.** Verification note under `docs/`; STATE.md pointer; WCAS
   handoff.
-- **Status.** STANDBY — UNCLAIMED
+- **Status.** STANDBY — UNCLAIMED CLAIMED wcas-r3-chain-fix-20261230 2026-12-31 02:24 MST
 
 ## Q10. Product/join image profiles vs z_λ — CONTINGENT
 
