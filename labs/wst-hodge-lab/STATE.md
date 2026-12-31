@@ -9727,3 +9727,63 @@ U16 proper-support hypotheses - Dec 31, 2026 (work_id hodge-u16-proper-support-h
 - PLATEAU check, no change since run 0403: coordination.sync OK (healthy, partial=false). Upstream unchanged: formal-research HEAD 35379283154ce61d8c55dd350fd379d3c07580a5, rationalhodge c60d1d937691f5bd69fcd49ed75b963562b586fa (git ls-remote, this run). Backend queue doc unchanged (61,437 B, sha 588ce99f...). Corpus readback pending (live-owner deferral; last green Dec 27 stands). Geometry-lean passed key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5. Disk 89,898 MB.
 - R3 main route unchanged: R3.H2 core OPEN; leaf 92 step 2 OPEN (= supply a Fermat-114 CycleSamples instance: chain-level cycle, simplexPeriod value, Gysin/cup matrices for the two supports still missing per Dec31h audit); root OPEN. Standing obligations OPEN: formal Lean purity, Chow-to-Betti, residue-cohomology correspondence, formal rational descent, formal geometric spanning. No discharge, no computational evidence labelled proof.
 - Verdict: PLATEAU.
+
+## Muse run 0413 - 2026-12-31 4:13 AM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261231-0413]
+- PLATEAU check, no change since run 0408: coordination.sync OK (healthy, partial=false). Upstream unchanged: formal-research HEAD 35379283154ce61d8c55dd350fd379d3c07580a5, rationalhodge c60d1d937691f5bd69fcd49ed75b963562b586fa (git ls-remote, this run). Corpus readback pending (live-owner deferral, receipt 2026-12-31T11:13:30Z; lock untouched; last verified green Dec 27 stands). Geometry-lean passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5 stands. results/latest.json: all six lanes passed. Disk /datastore2/xavi-wg/math = 89,899 MB (under 100 GB cap; corpus folder quota-separate).
+- R3 main route unchanged: R3.H2 core OPEN; leaf 92 step 2 OPEN (= supply CycleSamples); root OPEN. Standing obligations OPEN: formal Lean purity, Chow-to-Betti, residue-cohomology correspondence, formal rational descent, formal geometric spanning. No discharge, no computational evidence labelled proof.
+- Verdict: PLATEAU.
+
+## SCROLL CERTIFICATE COMPLETION — Dec 31, 2026 (Muse lane, work_id scroll-cert-completion-20261230)
+
+Q3 of docs/LEFTSOLVE-PROOF-QUEUE-20261230.md is COMPLETE. All items
+landed and sha-verified in the tree; heavy compute ran on prod3/vm1
+only (prod4 coordination).
+
+- A1 witnesses/scroll-restriction-matrix.json — LANDED (earlier run),
+  sha 5eca8f3f….
+- A2 witnesses/scroll-restricted-dual-witness.json — LANDED (earlier
+  run), sha 6ef4c0a8….
+- A3 — present as a test (test_scroll_quartic_certificate.py).
+- A4 witnesses/scroll-sigma-witness.json — LANDED, sha 3c21578002c51bb0f295ae786f15799e8de75e8123274bded9efbfe7bab8dc13.
+  Σ_QQ: 141 terms, max height 679 bits, e*-coefficient normalized to 1;
+  six annihilator identities certified by R′ certificates (7,488 terms)
+  verified by exact multiplication over ℚ (exp11); Σ_QQ mod 10007
+  equals the modular representative.
+- A5 witnesses/scroll-normalization-scalars.json — LANDED,
+  sha 65ddde77b4ac14d381ff0350bc4c70baaba11d5dc7dcca8e762bc901cec40bf0. φ = 299539482286526824439784278966136495541409918049440324509594744678653090762366987228521832454838046468513288102044599521785456446085024565939024785377934984879839985166579721727/6749006271894743819730237039288277147936370973588265957995810205533277403849923368732031531151438637419444545546066249585605433960163826066811663420962299937683775029949088424033596302723, s = -161250158259591565820816822417160969279511478197410385740725405968832672019474293481842766132192245101211954541460067692667689171644785864951895238558853014331673178506464789505499409925770203981637205665347580823041496095302841929954015451639803050360228550437407296/5606631050076763432835978094815713286877305237195618003923159124263896265439148517957247647238527692208358457220811770005898757218542507240833383273400561416306425392099147152168670963545006624072195849460663338849889511918350212795920248970353182233502937028263194338582328161, Q = −(729/4)s = 40312539564897891455204205604290242319877869549352596435181351492208168004868573370460691533048061275302988635365016923166922292911196466237973809639713253582918294626616197376374852481442550995409301416336895205760374023825710482488503862909950762590057137609351824/7690851920544257109514373243917302176786426937168200279729985081294782257118173550009941902933508494112974564088905034301644385759317568231595861829081702903026646628393891841109288015836771775133327639863735718586954062988134722628148489671266367947191957514764326939070409,
+  λ′² = 16φ²/Q = 35611311980595745304435105188956175380998654410659508926463323889162548837046481700558361/5922501970997671339713939273957313825624406909981227157407039730564463152175548808834157592806172481 = (188709596948845570111143657128636272339947269/76957793438986225521079022346142791940858570948191)², an exact rational
+  square. Computed by Dixon p-adic lifting (exp6) with exact rational
+  verification of both identities; cross-node: BOTH lifts were
+  independently reproduced on the other node with identical scalars
+  (φ on prod3 + vm1; s on vm1 + prod3; vm1 ran via a pip --target
+  numpy install, its host python having no numpy).
+- A6 docs/SCROLL-PRIM-SQUARE-20261231.md — [S]_prim² = 16 write-up,
+  sha 3f4680e2b7a81f00ed127ee1cd70da88d23885efe02e17df4b873c96d2c60e91.
+- A7 docs/SCROLL-RESIDUE-CROSSCHECK-20261231.md — λ′² mod p =
+  (2379, 7628, 1006, 3784) at p = (10007, 10009, 10037, 10039),
+  matching the independent GF(p) left-null route (exp5) at all four
+  primes, Legendre +1 each; sha bbf50dff1a6384145075d6e084899611fdc3a89d2aeebd95ad70fad673853abe.
+- A8 docs/SCROLL-METHOD-20261231.md — method write-up incl. the
+  int()-truncation defect and the denominator-scaling fix (validated by
+  the exp15 known-answer test: known coefficient 3/7 recovered
+  exactly), and the negative-results list; sha a2d33c38875fc02f5903ac89191a27596826b4534bbcc479b69c8bf547e21fd1.
+- Code: src/scroll_quartic_certificate.py audit() now COMPUTES the
+  calibration (sha 1e4d9e30…, landed earlier this run; backup
+  .bak-preQ3). src/apolarity_extractor.py: the misleading alias
+  poly_is_rational_hodge_target REMOVED (canonical name
+  poly_passes_hodge_orbit_support_gate everywhere; sha f1c6c3fb…;
+  backup .bak-preQ3); test call sites updated
+  (src/test_apolarity_extractor.py sha c2009fe2…).
+- Tests: tree scroll + apolarity suites re-run on prod3 against the
+  landed files: 18/18 passed (exp13). FU43/FU44 modules untouched
+  (scroll_membership_certificates.py sha 7de1419e…, scroll_monad.py
+  sha b2f87ba5…); FU44 verdict reproduction via the membership
+  module's own audit() route (exp14) did not complete — that module's
+  pairing_certificate CRT route ran > 3 h without finishing and was
+  stopped to protect the Dixon jobs from swap contention; the FU44
+  verdict itself stands on the original Dixon verification
+  (docs/VERIFY-20261230-FU44.md) and this run's exp11/exp13
+  revalidations.
+- Sharding: four-prime residues were computed as independent modular
+  units (exp5); the φ lift ran concurrently on prod3 and vm1 (pip --target numpy); factorizations serialized per node after concurrent LUs on
+  prod3 swap-thrashed (26/31 GB swap in use).
