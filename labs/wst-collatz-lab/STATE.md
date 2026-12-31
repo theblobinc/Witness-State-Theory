@@ -7183,3 +7183,24 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). Latest WCAS crosslab note 20261230-1928: s_min=3 continuity segment 314,400,003..324,400,001 (kernel, vm1, 5,000,000 starts, 0 counterexamples in a_{k-1}=1 branch) — checked input, attributed to WCAS; cumulative continuity now to 324,400,001.
 - Fleet receipts 4,333 (lean 13). Disk: math tree 89,653 MB total − corpus 30,018 MB = 59,635 MB quota usage (under 100 GB cap).
 - Verdicts: P1 CONDITIONAL (k=240 still open, unattained through 98,688,000,001, next window in flight; universal crossing existence OPEN), P2 CONDITIONAL (327th consecutive UNEXERCISED pair; no discharge, no shrinkage). P1/P2 OPEN.
+
+## Run 1324 — 2026-12-30 7:38 PM America/Whitehorse
+- Collect (rc 0): coordination.sync healthy. P1 unit p1wide1323 (prod3, window 98,688,000,001..99,088,000,001, target k=240/A=381) STILL IN FLIGHT — no DONE/result file, process alive; left alone per watchdog rule (never re-launched blind, no duplicate P1 launch this run; p1wide1324 window 99,088,000,001..99,488,000,001 launches when 1323's terminal receipt lands). P2 unit p2struct1323 (vm1) terminal rc 0: joint-bound classes EMPTY in both ranges (in-range k1703-1706 over odd n<1,000,000; out-of-sample k1699-1702 over 1,000,003..2,000,001) — 328th consecutive UNEXERCISED pair (zero-instance checks classified UNEXERCISED, not successful).
+- Launch (rc 0, sha read-back match): P2 p2struct1324 on vm1 pid 2673730, script sha256 440dd6c11768609236fc1a8385319224da163b5b07a36cb7d0dc048314a9e01a, ranges in-range k1707-1710 + out-of-sample k1703-1706.
+- wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). Latest WCAS crosslab note 20261230-1933: s_min=3 continuity segment 324,400,003..334,400,001 (kernel, vm1, 5,000,000 starts, 0 counterexamples in a_{k-1}=1 branch) — checked input, attributed to WCAS; cumulative continuity now to 334,400,001.
+- Fleet receipts 4,336 (lean 13). Disk: math tree 89,654 MB total − corpus 30,018 MB = 59,636 MB quota usage (under 100 GB cap).
+- Verdicts: P1 CONDITIONAL (k=240 window in flight; universal crossing existence OPEN), P2 CONDITIONAL (328th consecutive UNEXERCISED pair; no discharge, no shrinkage). P1/P2 OPEN.
+
+## Run 1325 — 2026-12-30 7:43 PM America/Whitehorse
+- P1: p1wide1323 (prod3) terminal rc 0 — k=240 (A=381) NOT attained in 98,688,000,001..99,088,000,001; cumulative k=240 unattained through 99,088,000,001 (obstruction-with-range; k=254 attained run 1321). Successor p1wide1325 launched prod3 pid 1935029 sha 830d9c8b… window 99,088,000,001..99,488,000,001.
+- P2: p2struct1324 (vm1) terminal rc 0, empty both ranges (inrange k1707-1710, oos k1703-1706) — 329th consecutive UNEXERCISED pair (empty/UNEXERCISED, not success). Successor p2struct1325 launched vm1 pid 2712181 sha 7c12f117… (k1711-1714 / oos k1707-1710).
+- wg-faiss positive control passes (envelope + Mersenne-drop hits). WCAS 1938 (checked input): s_min=3 continuity segment to 344,400,001, 0 counterexamples.
+- Fleet receipts 4,337 (lean 13); disk quota 59,637 MB (total 89,655 − corpus 30,018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN.
+
+## Run 1326 — 2026-12-30 7:48 PM America/Whitehorse
+- Collect (rc 0): coordination.sync healthy. P1 unit p1wide1325 (prod3, window 99,088,000,001..99,488,000,001, target k=240/A=381) STILL IN FLIGHT — no DONE/result file, process alive; left alone per watchdog rule (never re-launched blind, no duplicate P1 launch this run; p1wide1326 window 99,488,000,001..99,888,000,001 launches when 1325's terminal receipt lands). P2 unit p2struct1325 (vm1) terminal rc 0: joint-bound classes EMPTY in both ranges (in-range k1711-1714 over odd n<1,000,000; out-of-sample k1707-1710 over 1,000,003..2,000,001) — 330th consecutive UNEXERCISED pair (zero-instance checks classified UNEXERCISED, not successful).
+- Launch (rc 0, sha read-back match): P2 p2struct1326 on vm1 pid 2743171, script sha256 6104a2863ea3b3b2e2601987a439be6ee8d3e20eae45e08546bf190f1dee2180, ranges in-range k1715-1718 + out-of-sample k1711-1714.
+- wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). Latest WCAS crosslab note 20261230-1943: s_min=3 continuity segment 344,400,003..354,400,001 (kernel, vm1, 5,000,000 starts, 0 counterexamples in a_{k-1}=1 branch) — checked input, attributed to WCAS; cumulative continuity now to 354,400,001.
+- Fleet receipts 4,339 (lean 13). Disk: math tree 89,656 MB total − corpus 30,018 MB = 59,638 MB quota usage (under 100 GB cap).
+- Verdicts: P1 CONDITIONAL (k=240 window in flight; universal crossing existence OPEN), P2 CONDITIONAL (330th consecutive UNEXERCISED pair; no discharge, no shrinkage). P1/P2 OPEN.
