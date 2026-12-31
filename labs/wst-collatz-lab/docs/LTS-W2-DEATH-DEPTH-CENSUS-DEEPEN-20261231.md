@@ -26,7 +26,18 @@ no newly eliminated classes to formalize.
 ## 2. Method — the validated criterion, unchanged
 
 The deepened census reuses the validated capped-criterion program's
-criterion logic verbatim. Thetics are collected at the top level
+criterion logic verbatim. The functions `tc_of`, `pow3_lt_pow2` and
+`dacc_of` in the new program `src/lts_w2_census_deep.c` (sha256
+`725cc8f3703108325f453f599b062abd022c814539c83cb0986eefaafc7b2fdf`)
+are byte-for-byte the functions of `src/lts_w2_census.c` (sha256
+`db2985ee76546c6e4d121b2bbdef4c6123aa0749bb1b74c55c19f660a93d8ed6`):
+a lift x at level K is non-contracting exactly when it has no prefix t
+with 3^o(t) < 2^e(t) and e(t) ≤ K, the comparison is exact in 128-bit
+integer arithmetic in the range that arises, and the accelerated
+first-descent statistic is the same least-k search to a bound of 1000
+Syracuse steps. Only the level range and the bookkeeping were
+generalized (levels are parameters; per-level arrays are allocated for
+the lift count; the descent statistics are collected at the top level
 over all lifts, as the original collected them at its censoring
 level). Every level is computed independently for every lift — no
 heredity assumption is made, exactly as in the original. The widened
