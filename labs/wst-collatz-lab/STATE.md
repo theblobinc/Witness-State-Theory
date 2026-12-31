@@ -8236,3 +8236,35 @@ W4-FORM-GATE (2026-12-31, collatz-w4-form-gate-20261231): RECOVERY class (b) —
 - coordination.sync healthy. wg-faiss positive-control query PASSED (rc 0, top hits wcas-crosslab envelope/Mersenne notes). WCAS crosslab latest 20261231-1338 plus the 20261231 Collatz frontier scan (checked input only).
 - Fleet 4,423 (lean 14); disk quota 60,081 MB (total 90,360 MB minus corpus 30,279 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Affine-filter attack — CLOSED (Dec 31, 2026, completion pass)
+
+Work identity collatz-affine-filter-attack-20261231. Final record:
+docs/AFFINE-FILTER-ATTACK-20261231.md (sha b7753a7cc993fdfccdc62c729942feab553897f3bfa41394c3815f751e73c852);
+receipts in results/affine-filter-attack-20261231/, sha-verified against the
+recurrence-share originals. (1) H2 box verified to k ≤ 30 by MITM at witness
+cap 3: 767,506,930 probes total across vm1 (k ≤ 26) and prod3 (k = 27–30,
+694,607,124 probes, wall 74.48 s); exactly 30 integral fixed-point quotients,
+all the all-ones family [2]^k at x = 1 — no non-all-ones word of length ≤ 30
+has S/(2^A − 3^k) a positive integer ≠ 1 within the box. (2) DFS at length 15
+independently confirms (21,523,360 nodes; 15 integral quotients, all [2]^k);
+the three reviewed filters jointly reject 20,993,237 of 20,993,238 non-integral
+returning words — exactly one unnamed non-integral full pass (filters are
+necessary conditions; not a counterexample). (3) Borderline recheck VACUOUS:
+dfs_close.txt empty, near-miss smallest relative remainder 4.12e-07 vs the
+1e-9 band; exactcheck.py launch outcome UNKNOWN (safety refusal), never
+resubmitted, exactcheck.json absent by effect — expected output empty either way.
+(4) CRT sign separation HOLDS: four signed cycle controls all genuine, 0
+failures; 2,288 sampled segment tests, 0 congruence/CRT failures, 2,074
+separation tests, 0 violations. (5) Controls exact: exhibited word 1^17 2^24
+coarse permits / refined rejects / class cap rejects, quotient non-integral;
+negative-cycle inverse ratios 9/8 (min 5) and 2187/2048 (min 17) match the peer
+values. H2 remains OPEN as a universal statement; P1/P2 CONDITIONAL, OPEN.
+
+## Run 1446 — 2026-12-31 1:56 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1444 (137.888B..138.288B, k=254 target) verified TERMINAL rc 0, found {}, unattained [254] — terminal P1 coverage now through 138.288B. Successor p1wide1446 (138.288B..138.688B) launched prod3 pid 1633366 sha ab2ca7ab..., verified PROC_ALIVE True, left alone under its original identity.
+- P2: p2struct1446 launched vm1 pid 855847 sha 0f5e2de4... (in-range k2187-2190, OOS k2183-2186); verified terminal rc 0 empty both — 450th consecutive UNEXERCISED pair.
+- coordination.sync healthy. wg-faiss positive-control query PASSED (rc 0, top hits wcas-crosslab envelope/Mersenne notes). WCAS crosslab latest wcas-crosslab-20261231-1348 (Collatz frontier scan, kernel coverage to 1,114,400,001, checked input only).
+- Fleet 4,423 (lean 14); disk quota 60,082 MB (total 90,361 MB minus corpus 30,279 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.

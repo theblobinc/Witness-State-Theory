@@ -1253,3 +1253,59 @@ part 2.
 - No branch theorem changes status: P1/P2 open and conditional, the
   Section 15 gates remain the sharp targets, D1 remains the critical
   external qualification.
+
+## §23 — Joint word-level gate built and run at census scale (Dec 31, 2026)
+
+The §16(E) named task — one gate combining the CRT filter, the H2
+integrality condition, and the valley filter over the shared affine data
+(C_P, C_Q, A_t) — is discharged. Record:
+docs/JOINT-WORD-GATE-20261231.md; receipts and drivers in
+results/joint-word-gate-20261231/. Controls pass 12 of 12 (trivial cycle
+classified at quotient 1 in both signs; negative cycles with minima 5
+and 17 pass their own sign and fail the opposite; the exhibited word
+1^17 2^24 is rejected by F2 and independently by the refined-cap path;
+a word failing F3 alone is rejected jointly). The implementation
+reproduces the WCAS scan's bounded box (699,048 words, length at most 9)
+hit set exactly (33 integral returns, all known cycle words). At census
+scale, streamed over the full G2-core first-crossing set with the census
+driver's own definitions (per-length counts matching the census merged
+counts at every length, total 312,346,960 words, lengths 1-22, shards on
+prod3 and vm1), the gate's only survivor is the word [2] at length 1
+with quotient exactly 1 — the trivial cycle, classified. Zero
+nontrivial joint survivors at every length. The scan's caveat is
+answered at census scale: the division of labour persists and sharpens
+— F1's pruning over this set is exactly sign separation (the CRT class
+excludes no individual word), F2 integrality does all the deciding, and
+F3's independent killing power shows on the controls rather than on
+census survivors because F2 leaves it nothing else. Follow-on recorded:
+the affine-filter attack's H2 box sets to length 30 had not landed when
+checked; the same drivers take them when they land. This is
+computational evidence over a finite word set, not a proof of cycle
+exclusion; no branch theorem changes status.
+
+## 23. Affine-filter attack completion (Dec 31, 2026)
+
+Section 22 recorded that the k ≤ 30 extension of the H2 box "remains the
+affine-filter attack lane's, in flight." That lane is now CLOSED; record:
+docs/AFFINE-FILTER-ATTACK-20261231.md, receipts in
+results/affine-filter-attack-20261231/ (sha-verified).
+
+- The H2 box is verified to k ≤ 30 (MITM, witness cap 3): 767,506,930 probes;
+  exactly 30 integral fixed-point quotients, all [2]^k at x = 1. DFS at
+  length 15 independently confirms (15 integral quotients, all [2]^k), and
+  the three reviewed filters (valley mod-12, product bound, outgoing-run
+  congruence) jointly reject all but one of 20,993,238 non-integral returning
+  words at that length — the sieve in front of the integrality test is
+  measured, and the one full pass is a non-integral word, not a candidate.
+- CRT sign separation HOLDS with zero violations over the four signed cycle
+  controls (all genuine for their own sign) and 2,288 sampled trajectory
+  segments (2,074 separation tests). The exhibited-word control behaves
+  exactly as Section 16(C) established: coarse cap permits, refined cap and
+  valley class cap reject, quotient non-integral; the negative-cycle ratios
+  9/8 and 2187/2048 reproduce.
+- Effect on the branch position: the bounded-length joint gate of Section 22
+  (frontier F-2) now has its box-scale evidence base complete through
+  length 30; the census-scale run remains the joint-gate lane's. No theorem
+  changes status — H2 is still a universal open hypothesis, and the
+  Section 15 closure gates (band-max → 0 and J(N) → d_1, under the standing
+  conditions) remain the sharp targets. P1/P2 OPEN and CONDITIONAL.
