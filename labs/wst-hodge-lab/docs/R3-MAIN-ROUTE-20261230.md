@@ -99,3 +99,7 @@ on read-back. All of Us's own output is MIT, completely free.
   (unchanged from the Dec 30 late snapshot in memory; the Dec30f intake
   target 2c1727cd is superseded upstream — intake diff for 2c1727cd..7c99f327
   remains owed by the intake lane, recorded here, not fabricated).
+
+## Handoff status — CORRECTED (Dec 30, 2026, 5:21 PM America/Whitehorse)
+
+The QUEUED status recorded above is SUPERSEDED. Hugh directed a fix on Dec 30, 2026, 5:09 PM. Findings: the original two handoff attempts, and two re-post attempts in the same call shape (project_key + work_id + subject), were rejected by the coordination server — the client surfaced this as empty responses and as "operation was not replayed", a masked server error; a control attempt with a fresh work_id in the same shape failed identically, proving the failure was the call shape, not this work_id. The handoff was therefore NOT recorded by those attempts. Re-posted Dec 30, 2026, 5:21 PM in the topic+summary shape the lab crons use successfully, under the same work_id wcas-hodge-r3-main-route-20261230 (named in the summary text): RECORDED, coordination event_id 225691, event_uuid 7c5b790d-0be2-49f6-9541-66e3dbed56ff, recorded_at 2026-12-31T00:21:05Z, topic wst-arithmetic-synthesis-lab; a continuation handoff carrying the frontier state, honesty rule, and WCAS avenue context (part 1 hit the server summary cap) was also recorded (recorded: true, same topic, minutes later). WCAS reads this topic via coordination.sync each run.
