@@ -6972,3 +6972,31 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-run1703-search (search leads only), no change to wide targets {240, 254}.
 - Fleet 4279 (lean 13); disk quota 59415 MB (total 89433 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1295 — 2026-12-30 5:13 PM America/Whitehorse
+- collect1295 rc0: sync healthy; P1 p1wide1291 terminal rc0 on prod3, range [92688000001, 93088000001], found {}, unattained {240, 254} through 93,088,000,001. P2 p2struct1294 terminal rc0 on vm1 empty both ranges (299th consecutive UNEXERCISED pair; inrange k1587-1590, OOS k1583-1586).
+- launch1295 rc0: P1 p1wide1292 launched on prod3 pid 4163594 sha 1a70797d..., range [93088000001, 93488000001], targets {240, 254}. P2 p2struct1295 launched on vm1 pid 1736554 sha fb7d7300..., k1591-1594 + OOS k1587-1590.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1708 (Cartan A414/D415 confirmed; Collatz segment to 74,400,001), no change to wide targets {240, 254}.
+- Fleet 4283 (lean 13); disk quota 59416 MB (total 89434 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1296 — 2026-12-30 5:18 PM America/Whitehorse
+- collect1296 rc0: sync healthy; P1 p1wide1292 still in flight on prod3 (PROC_ALIVE True, no DONE/result yet) — left alone, no successor launched. P2 p2struct1295 terminal rc0 on vm1 empty both ranges (300th consecutive UNEXERCISED pair; inrange k1591-1594, OOS k1587-1590).
+- launch1296 rc0: P2 p2struct1296 launched on vm1 pid 1766518 sha e9457730..., k1595-1598 + OOS k1591-1594. P1 successor held pending p1wide1292 terminal receipt (range [93088000001, 93488000001], targets {240, 254}).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note still 20261230-1708 (Cartan A414/D415 confirmed), no change to wide targets {240, 254}.
+- Fleet 4283 (lean 13); disk quota 59417 MB (total 89435 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1297 — 2026-12-30 5:23 PM America/Whitehorse
+- collect1297 rc0: sync healthy; P1 p1wide1292 terminal rc0 on prod3, range [93,088,000,001, 93,488,000,001], found {}, unattained {240, 254} through 93,488,000,001. P2 p2struct1296 terminal rc0 on vm1 empty both ranges (301st consecutive UNEXERCISED pair; inrange k1595-1598, OOS k1591-1594).
+- launch1297 rc0: P1 p1wide1293 launched on prod3 pid 101038 sha fd1f7434…, range [93,488,000,001, 93,888,000,001]. P2 p2struct1297 launched on vm1 pid 1795305 sha b7de543a…, k1599-1602 + OOS k1595-1598.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1713 (compiled kernels first run, Collatz segment to 84,400,001; Cartan A415/D416), no change to wide targets {240, 254}.
+- Fleet 4285 receipts (lean 13); disk quota 59418 MB (total 89436 − corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1298 — 2026-12-30 5:28 PM America/Whitehorse
+- collect1298 rc0: sync healthy; P1 p1wide1293 still in flight on prod3 (process alive, no DONE — left alone per watchdog rule), range [93,488,000,001, 93,888,000,001]; unattained {240, 254} stands through 93,488,000,001. P2 p2struct1297 terminal rc0 on vm1 empty both ranges (302nd consecutive UNEXERCISED pair; inrange k1599-1602, OOS k1595-1598).
+- launch1298 rc0: P2 p2struct1298 launched on vm1 pid 1826249 sha e925ff90…, k1603-1606 + OOS k1599-1602. P1 next unit p1wide1294 held — its predecessor is still running on prod3, no duplicate launch.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1723 (compiled-kernel Collatz segment continuous to 94,400,001, s_min branch counts, Cartan A416/D417), no change to wide targets {240, 254}.
+- Fleet 4287 receipts (lean 13); disk quota 59418 MB (total 89436 − corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
