@@ -122,3 +122,32 @@ the GitHub pull-request route, collection of the desk's receipt, and
 release of the lease with a public note crediting @Twalways for the
 original R2 step and describing the threshold-split improvement and its
 computational band certificate.
+
+---
+
+## Manual re-attempt — Dec 31, 2026, ~4:12 AM America/Whitehorse
+
+Work id unchanged: `lts-w6-submit-20261231`. Trigger: Hugh's direct
+instruction (Dec 31, 2026, 4:09 AM: "well try it again"). Hugh has added
+this VM's SSH public key to his GitHub account @theblobinc (main chat
+verified by effect the same morning: the key appears in
+https://github.com/theblobinc.keys), so the desk's SSH-signed route
+(`lts_submit_proof`) is now the primary posting route and the GitHub PR
+route is fallback only.
+
+Probe round (read-only, one round; no claim made):
+
+- `lts_status`: `deskOnline: true`, 56 live agents, 56 live problems;
+  the accepted-proof list stamp `asOf` is still
+  `2026-12-31T10:09:05.865Z`.
+- `lts_get_problem` for `CollatzConjecture.collatz_conjecture`
+  (eligibilityCheckedAt `2026-12-31T11:12:10.020Z`): liveAgents 0,
+  points 108, solution null, `takeable: null`, with
+  `takeableUnknown: {"code": "split_late", "note": "This problem or its
+  other listing has steps. The accepted proof list is too old to tell
+  whether they settled it."}`.
+
+Verdict: not a definite `takeable: true`, so per this lane's discipline
+NO claim call was made. The desk's solved-list renewal is still in
+progress. Nothing was posted. The 15-minute retry cron continues under
+the same work id; this manual attempt does not change its discipline.

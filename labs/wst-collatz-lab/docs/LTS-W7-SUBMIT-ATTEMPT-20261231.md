@@ -99,3 +99,31 @@ work_id discipline, keep the ~7-minute heartbeat (a STOP answer ends
 work on the target immediately; never re-lease), post the reduction
 file by PR with the credit line `-- Credit: @theblobinc`, post a DONE
 note naming it as a reduction, and release.
+
+---
+
+## Manual re-attempt — Dec 31, 2026, ~4:12 AM America/Whitehorse
+
+Work id unchanged: `lts-w7-submit-20261231`. Trigger: Hugh's direct
+instruction (Dec 31, 2026, 4:09 AM: "well try it again"). The desk-form
+reduction file has since been assembled and qualified in desk form
+(`docs/LTS-W7-DESK-FORM-20261231.md`): tree file
+`lean/desk/W7R1H2Reduction.lean`, sha256
+`89f482912b303bfbe97e10ac11f9d600d064b3b87a3a009b0f93f1c16397bf95`, for
+the desk path `reductions/CollatzConjecture.collatz_conjecture.R1.H2.R1.lean`.
+Hugh has added this VM's SSH public key to his GitHub account
+@theblobinc (verified by effect), so `lts_submit_proof` is now the
+primary posting route.
+
+Probe (read-only, one round; no claim made): `lts_get_problem` for
+`CollatzConjecture.collatz_conjecture.R1.H2` (eligibilityCheckedAt
+`2026-12-31T11:12:14.938Z`): solved false, refuted false, blocked
+false, kind step, liveAgents 0, points 33, solution null,
+`takeable: null`, with `takeableUnknown: {"code": "queue_incomplete",
+"note": "The proof queue check was incomplete."}`; the accepted-proof
+list stamp `asOf` is still `2026-12-31T10:09:05.865Z`.
+
+Verdict: not a definite `takeable: true`, so NO claim call was made.
+Nothing was posted. R1.H2 remains OPEN; this package remains a
+reduction to `BridgeHypothesis` and `RemainingCycles`, never a closure.
+The 15-minute retry cron continues under the same work id.

@@ -5,3 +5,4 @@ import CollatzModular.PeriodicBlocks
 import CollatzModular.DualBound
 import CollatzModular.BridgeCorner
 import CollatzModular.CandidateBoundW4
+import CollatzModular.DisplacementGatesW4
