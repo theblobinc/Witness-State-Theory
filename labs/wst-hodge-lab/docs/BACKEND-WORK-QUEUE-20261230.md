@@ -174,7 +174,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   produces finite instances and sharpens the specification.
 - **Landing.** Probe doc under `docs/` + results JSON; STATE.md pointer;
   WCAS handoff.
-- **Status.** UNCLAIMED CLAIMED hodge-q7-h3-transfer-probes-20261230 2026-12-30 23:32 -0700
+- **Status.** DONE hodge-q7-h3-transfer-probes-20261230 2026-12-30 23:52 -0700 — t=1 probes complete: three admissible constructible hosts (A coordinate, B addition-graph, C CM-twisted), each with m=1 tuple h_1=4, u_1=2, c_1=3, dim(W meet bA)=0 (pullback rank 4), S-image = NS image (curve-class span rank 4), f_1=0, m=1 gate HOLDS at t=1 by both mechanisms; degenerate rank-1 control detected (pullback rank 1, kernel 3, not a host); t>=2 NOT CONSTRUCTIBLE from tree inputs (no explicit 4-fold Y in E^9 with (2,2)-lattice/support data — the transfer output itself is the missing input). Cross-node byte-identical (prod3/vm1), results sha256 1e8827c4. Doc docs/H3-TRANSFER-M1-PROBES-20261230.md; results/h3-transfer-m1-probes-20261230.json; script results/h3-transfer-m1-probes-compute-20261230.py.
 
 ## Q8. Qualification wave 2 (LeftToSolve tree)
 
@@ -197,7 +197,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   the local open-math-agents clone.
 - **Landing.** Wave-2 ledger under `docs/`; STATE.md pointer; WCAS
   handoff.
-- **Status.** UNCLAIMED CLAIMED bhattacharjee-gamma-extraction-20261230 2026-12-30 23:45  - scope: part (a) only (the seven Dec30K intake modules); part (b) is blocked on the absent wave-1 ledgers per the driver input note of 23:33 and is recorded as such, not attempted. CLAIMED hodge-q8-qualify-wave2-20261230 2026-12-30 23:49 -0700 - scope: wave-2 ledger + part (b) remainder; part (a) confirmation coordinated with the 23:45 claim on this line, no duplicate compiles.
+- **Status.** UNCLAIMED CLAIMED bhattacharjee-gamma-extraction-20261230 2026-12-30 23:45  - scope: part (a) only (the seven Dec30K intake modules); part (b) is blocked on the absent wave-1 ledgers per the driver input note of 23:33 and is recorded as such, not attempted. OBSTRUCTION RECORDED 2026-12-30 23:53 -0700 by hodge-q8-qualify-wave2-20261230 (NOT A CLAIM - this lane withdrew its 23:49 claim append on making this finding): the named input ledgers docs/LTS-QUALIFICATION-{R1,R2,R3}-WAVE1-20261230.md are verified ABSENT anywhere under labs/ (tree-wide find at 23:52 -0700: 0 files) - the R1/R2/R3 wave-1 agents are still in flight and their ledgers have not landed, so the part (b) remainder is underivable and was NOT attempted and no scope was fabricated. Item left UNCLAIMED by this lane for the queue driver to re-dispatch once the ledgers land. Part (a) stays with the 23:45 claimant on this line.
 
 ## Q9. Orbit-support gate fix verification — STANDBY
 
@@ -277,6 +277,7 @@ constraint.*
 - **Landing.** Results JSON + note under `docs/`; STATE.md pointer; WCAS
   handoff.
 - **Status.** UNCLAIMED
+- **Lane note (2026-12-30 23:52 -0700).** Dedicated completion lane active under this same work_id hodge-q11-tm-observability-20261230 (no second claim; claim of record remains the queue driver 23:44 claim under the same work_id). The driver probe 1 (23:46, results/q11-tm-obs-probe-{vm1,prod3}-20261230.json) is scope-limited -- 3 exceptional-orbit representative profiles only, sextuple span rank 3 -- and is NOT the Q11 verdict. This lane runs the full-span analysis (all 108 exceptional member profiles; span = K, rank 38) and its verdict supersedes probe 1 on landing.
 
 ---
 
@@ -293,3 +294,38 @@ from the adjudication in `docs/PATRICK-TM-DECOMPOSITION-LAB-20261230.md`).*
 - Receipt collection this run: Q1 (claimed 23:20), Q4 (23:35/23:36), Q6 (23:32), Q7 (23:32) claims are fresh (<30 min, prod4 clock) with no landed verdict docs yet — left in place, not stale. Q2/Q3/Q10 already DONE in-queue. Q5 trigger (pairing-finish certificate) not present in tree; Q9 trigger (scroll descent-gate fix) not present in the scroll lane files checked — both remain STANDBY.
 
 - Q11 PROBE 1 (recorded 2026-12-30 23:46 -0700, marker q11-probe1-recorded): probe computation ran on vm1 (PID 92135) and prod3 (PID 804605) via carrier; all computed values agree cross-node (ranks sextuple-exceptional-span 3, quadruple-span 37, combined 38; incidence cone 54/56 coordinates, outside {19, 38}); self-hashes differ only because the output embeds the node name. SCOPE LIMIT: the probe used only the 3 exceptional-orbit signed profiles in witnesses/fermat114-rank38-37.json, whose span has rank 3 — NOT the full 38-dimensional sextuple profile span the acceptance test specifies. dead_set_dim 2 and dead_set_equals_quadruple_span=false are artifacts of that reduced span and are NOT the Q11 verdict. Item remains CLAIMED by hodge-backend-queue-driver-20261230; completion requires the full sextuple profile set (census profiles, cf. Q10 witness data) as the span source. Receipts: results/q11-tm-obs-probe-vm1-20261230.json, results/q11-tm-obs-probe-prod3-20261230.json, src/q11_tm_observability.py; carrier originals in q11-tm-obs-20261230/.
+
+## Q12. Tame-block Lean-kernel tier - regenerate generated sources and run the kernel qualification pass
+
+- **Statement.** The wave-1 reproduction tier qualified all 154 tame blocks cross-node
+  (`docs/TAMEBLOCK-QUALIFICATION-WAVE1-20261230.md`), but the stricter Lean-kernel tier
+  (`src/qualify_tame_blocks.py`: per-block generated Lean modules, kernel evaluation plus
+  axiom audit) could not run because the generated `TameP*Block*.lean` sources are absent
+  from the tree. Regenerate them with `src/export_tame_block_lean.py` from
+  `witnesses/tame-block-rank.json` (sha `204f5c72...`), verify the regenerated manifest
+  equals the published `witnesses/tame-block-lean-manifest.json` (sha `ab6d5020...`),
+  and if it matches, run the kernel qualification pass on prod3 + vm1 via the
+  carrier/podman route (fleet Lean image wst-lean, Lean 4.35.0; fleet Job quota
+  exhausted). Qualification bar per block: clean build rc 0, axiom audit standard-only
+  (propext / Quot.sound / Classical.choice), sorryAx absent. A manifest mismatch stops
+  the pass and is recorded as a finding, not adjusted. Block P2-000 (1x1) carries the
+  wave-1 scoping: its F4-derived checks were scope-exempt at the reproduction tier
+  (recorded null, not passed); the kernel tier qualifies it on its two kernel-checked
+  theorems only.
+- **Inputs.** `witnesses/tame-block-rank.json`; `witnesses/tame-block-lean-manifest.json`;
+  `witnesses/lean-packed-list-qualification.json` (CORE dependencies HodgePackedAtom.lean,
+  HodgePackedRowTrace.lean); `src/export_tame_block_lean.py`; `src/qualify_tame_blocks.py`.
+- **Acceptance test.** Regenerated manifest equals the published manifest (else STOP,
+  discrepancy recorded exactly); per-block kernel receipts with return codes, axiom sets
+  and olean shas; counts attempted / kernel-qualified / failed with first-error classes.
+- **Landing.** Kernel-tier ledger doc under `docs/`; STATE.md pointer; WCAS handoff.
+- **Status.** CLAIMED hodge-tameblock-kernel-tier-20261230 2026-12-30 23:52 -0700
+
+## Driver amendment - backend queue driver run 2026-12-30 23:43 (America/Whitehorse schedule) [qdriver-20261230-2343]
+- Receipt collection: Q1 DONE recorded in-queue (2026-12-30 23:47 -0700, claimant bhattacharjee-gamma-extraction-20261230): FU44 sign/pairing claims CONFIRMED by independent cross-node exact-Q verification (result JSONs byte-identical sha 3718a6db; doc docs/FU44-XNODE-VERIFICATION-20261230.md sha eb950566). Q4 DONE recorded in-queue (23:41, hodge-q4-conductor-twist-finish-20261230 under the tameblock claim; the double-claim collision flagged at 23:33 is thereby resolved by completion): 114 control HOLDS, 57/76/171/228 NO EXCEPTIONAL STRUCTURE, cross-node sha c4de7764. STATE pointer for Q4 already present; Q1 STATE pointer appended by this driver (marker fu44-xnode-verification-20261230).
+- Q7 receipts LANDED (docs/H3-TRANSFER-M1-PROBES-20261230.md sha 41da9498; results/h3-transfer-m1-probes-20261230.json sha 1e8827c4, prod3/vm1 byte-identical; STATE pointer present): t=1 three admissible hosts, f_1=0, m=1 gate holds at t=1; t>=2 not constructible from tree inputs (missing input is the H3 transfer output itself). Item remains CLAIMED by hodge-q7-h3-transfer-probes-20261230 pending that lane's own DONE record in this queue; claim is active (receipts landed 23:50), not stale.
+- Q6 CLAIMED 23:32 (hodge-q6-gln-audits-20261230): no receipts in Hodge results/ at 23:51 check; claim age ~19 min, not stale; left in place.
+- Q8 part (a) CLAIMED 23:45 (bhattacharjee-gamma-extraction-20261230), in flight. Part (b) update: docs/LTS-QUALIFICATION-R2-WAVE1-20261230.md HAS landed (verified present this run, tree-wide find) - this corrects the 23:53 obstruction note's 0-files finding for R2; R1 and R3 ledgers still absent, so the part (b) remainder remains underivable until they land. No driver claim on part (b).
+- Q5 trigger re-verified absent (find *pairing*cert* in src/ + witnesses/ empty); Q9 trigger re-verified absent (no descent-gate text in the scroll lane files checked). Both remain STANDBY.
+- Q11 (driver's own claim): full-span source check - witnesses/fermat114-rank38-37.json carries only the COUNT sextuple_first_difference_profiles (an int) and the recorded sextuple_profile_rank 38, NOT the profiles themselves; the Q10 witness JSON (1,868 B) holds summary dicts only. The full 38-dim sextuple profile set must be sourced from the census profile generator machinery before the acceptance-test rerun can launch; item remains CLAIMED by hodge-backend-queue-driver-20261230, rerun owed, probe-1 scope limit stands.
+- No new claims this run: every remaining item is CLAIMED (Q6/Q7/Q8a/Q11), STANDBY (Q5/Q9), or DONE (Q1/Q2/Q3/Q4/Q10). Nothing UNCLAIMED fits a launch.
