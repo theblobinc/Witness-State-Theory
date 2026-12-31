@@ -81,9 +81,23 @@ def negative_tests(v):
         else:raise ValueError('negative contract test accepted')
 def main():
     rows=[]
+    deferred=[]
     for p in sorted((STATE/'crosslab-evidence').glob('*.json')):
+        # Directory also contains manifests, live-feed records and cross-lab graphs.
+        # They are not local measurement/revalidation receipts and must never be
+        # converted to supports edges by this bridge. Record exact deferrals.
+        raw=p.read_bytes()
+        record=json.loads(raw)
+        if record.get('schema')!='wcas-local-crosslab-evidence-v1':
+            deferred.append({'path':p.name,'schema':record.get('schema'),
+                             'source_sha256':hashlib.sha256(raw).hexdigest(),
+                             'reason':'separate-schema-consumer-required'})
+            continue
+        # Same-schema records remain subject to the existing strict authority,
+        # production eligibility, revalidation, and measurement digest checks.
         v=bridge(p);negative_tests(v);rows.append(v)
     receipt={'time':now(),'source_receipts':len(rows),'non_authoritative_edges':2*len(rows),
+             'deferred_source_count':len(deferred),'deferred_sources':deferred,
              'native_identity_and_edge_checks':True,'negative_tests_per_receipt':4,'authority':'disabled',
              'production_eligible':False,'activation_gates_completed':0,'local_registry_only':True}
     tmp=STATE/'.duotronic-overlay-status.tmp';tmp.write_text(json.dumps(receipt,indent=2));os.replace(tmp,STATE/'duotronic-overlay-status.json')
