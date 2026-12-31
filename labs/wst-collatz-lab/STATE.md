@@ -7409,3 +7409,11 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - Fleet receipts 4,407 (lean 14). Disk: math tree 89,709 MB total − corpus 30,018 MB = 59,691 MB quota usage (under 100 GB cap).
 - Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1351 in flight); P2 joint-bound node Unresolved (probe 1351 in flight). No state flip toward Realized this run.
 - Verdicts: P1 CONDITIONAL (k=240 obstruction range extended, no discharge), P2 CONDITIONAL (355th consecutive UNEXERCISED pair). P1/P2 OPEN.
+
+## Run 1352 — 2026-12-30 9:58 PM America/Whitehorse
+- Collect (rc 0): coordination.sync healthy. Allowlist unchanged (noted, not a block). P1 unit p1wide1351 (prod3) STILL IN FLIGHT (process alive, no DONE) — left alone per watchdog rule, window 104,288,000,001..104,688,000,001 for k=240. P2 unit p2struct1351 (vm1) TERMINAL rc 0: joint-bound classes EMPTY in both ranges (in-range k1815-1818 over odd n<1,000,000; out-of-sample k1811-1814 over 1,000,003..2,000,001) — 356th consecutive UNEXERCISED pair (zero-instance checks classified UNEXERCISED, not successful).
+- Launch (rc 0, landed sha matches local): P2 successor p2struct1352 on vm1 pid 3603543, script sha256 f11895662cb1b90d1ef6005a9ed0258b33f5090d1e6ba7ceb59630a835a1d37d, ranges in-range k1819-1822 + out-of-sample k1815-1818, dir collatz1352p2. P1 successor launches only on p1wide1351's terminal receipt.
+- wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). No new WCAS Collatz crosslab note since the bridge note adjudicated in run 1350. s_min coverage unchanged: continuous 3..534,400,001 odd (WCAS).
+- Fleet receipts 4,409 (lean 14). Disk: math tree 89,712 MB total − corpus 30,018 MB = 59,694 MB quota usage (under 100 GB cap).
+- Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1351 in flight); P2 joint-bound node Unresolved (probe 1352 in flight). No state flip toward Realized this run.
+- Verdicts: P1 CONDITIONAL (probe in flight, no discharge), P2 CONDITIONAL (356th consecutive UNEXERCISED pair). P1/P2 OPEN.
