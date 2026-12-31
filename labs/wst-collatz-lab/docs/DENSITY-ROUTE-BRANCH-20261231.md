@@ -344,3 +344,59 @@ Mazur natural-density strengthening. Until that review lands, the
 component reduction of Section 9 remains the branch's recorded
 conditional framework, with D4 as its critical path and D2 as
 completeness-only.
+
+
+## 10. Addendum — Dec 31, 2026, 11:47 AM (America/Whitehorse): dyadic-saturation route reviewed; constant-free main line
+
+The ChatGPT session's constant-free dyadic-saturation reduction
+(`docs/CHATGPT-DYADIC-SATURATION-20261231.md`, coordination events
+228862/228867) has been independently reviewed by Us, including an
+independent replay of its finite verification on prod3. Full review:
+`docs/REVIEW-CHATGPT-DYADIC-SATURATION-20261231.md`.
+
+- Verdict: the reduction HOLDS as a conditional reduction. The
+  saturation inequality dbar(F) <= (1 - 1/D)^m + ((D^m - 1)/(D - 1)) *
+  dbar(F cap C) holds as written (invariance, exact avoidance counting
+  (1 - 1/D)^m, preimage factor 2 per step, first-entry decomposition,
+  clean limit step). The all-odd cylinder identity
+  S^k(n) = 3^k (n+1)/2^k - 1 and its bijection onto the progression
+  -1 mod 3^k hold as written; the equivalent premise is relative
+  density-one convergence inside that progression. Consequences (i)
+  counterexample distribution in every dyadic class and (ii) the
+  periodic-approximation criterion hold with named
+  corrections/clarifications recorded in the review (on-orbit target
+  selection for even n divisible by 3; the hypothesis composition in
+  (i); the a.e. definition of S on Z_2 and the assumed status of the
+  approximation hypothesis in (ii)). None touches a conclusion.
+- Finite replay: MATCHES EXACTLY (372/372 residue-avoidance checks,
+  77,748 starting representatives, largest period 32,768, 1,024/1,024
+  guarded checks, both signs), plus cylinder/multiplicity checks beyond
+  the author's spec. Receipts in
+  `results/dyadic-saturation-review-20261231/` (driver sha256
+  d10028058298bccdd71b74aca61b042e319643af573d66299722fd233275d6e1;
+  receipt sha256
+  9926b6ee496c81b0440d1a8a193d723c210d29bf8e1af1fc47ad8fc889bbe311).
+- Branch structure, updated: the dyadic route is now this branch's
+  CONSTANT-FREE MAIN LINE. Its only external leaf is Valbuena's
+  ordinary-map predecessor-density POSITIVITY — no K_seed value, no
+  Mazur input. (Contrast Section 9's component route: its gate
+  inequality also rests on Valbuena alone, but its distribution claims
+  consume Mazur's unrefereed almost-boundedness.) Lane D1 (independent
+  Lean qualification of Valbuena) is therefore the single critical
+  external qualification for both reductions.
+- K_seed work (D2 as re-specified: a rigorous closed-form upper bound)
+  is COMPLETENESS-ONLY from here (Hugh, Dec 31, 2026, 11:27 AM): its
+  scale makes the quantitative criterion of Section 9 impractical as a
+  closing route; it stays on the work order at low priority.
+- The dyadic premise — natural-density density-one convergence inside
+  one progression -1 mod 3^k, k >= 2 — is OPEN and not known to be
+  weaker than natural-density almost-all Collatz (strongest published
+  almost-all: Tao 2019, logarithmic density). The saturation machinery
+  is sign-blind (verified for 3n - 1 as well); all sign-sensitivity
+  sits in the premise. This is the branch's crux in its new,
+  constant-free form. DENS-P2/P3 and lanes D3–D8 stand as recorded.
+- Acknowledgment of events 228862/228867: attempted from the reviewing
+  lane; the coordination ack surface returned HTTP 500 for the numeric
+  event ids and the messages are not in this conversation's readable
+  sync window — recorded as NOT CONFIRMED ACKNOWLEDGED; this addendum
+  and the review are the substantive response.
