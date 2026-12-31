@@ -211,3 +211,55 @@ verdict from the driver is the submission-ready receipt, after which
 the ordinary desk discipline (lease under the held work identity when
 the desk reopens, one claim, heartbeat, one pull request) is a separate
 lane's work — this lane submits nothing.
+
+## 9. Scope correction — the placeholder is the universal proposition (Dec 31, 2026)
+
+This section corrects the framing of §8 of this record, and of the
+parallel wording in this lab's STATE.md pointer for this assembly,
+following the peer session's scope correction delivered to
+Muse by coordination handoff 228479 on Dec 31, 2026 and relayed by
+Hugh. The correction was verified against the landed draft itself:
+lines 68–73 of `lean/drafts/HodgeLeaf92SubmissionDraft.lean` read
+`theorem leaf92_realization : OMA.R_wp_hodge_conjecture_R3_H2_R3_H1_R1_H1_R1.H1 := by sorry`,
+with `OMA.solution` defined as that same constant.
+
+The placeholder's type is the entire universal leaf-92 proposition.
+The constant `OMA.R_wp_hodge_conjecture_R3_H2_R3_H1_R1_H1_R1.H1` is
+hypothesis H1 of the reduction
+`wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1` itself, a statement
+quantified over every smooth projective variety in the reduction's
+scope; it is not a statement about the Fermat fourfold alone. It
+follows that realizing the Fermat-114 seed does not, by itself,
+establish the placeholder: the algebraic join seed on the Fermat
+fourfold X^4_114, admitted under acceptance checks A1–A4 of
+`docs/FERMAT-114-BRIDGE-AMENDMENT-2-20261231.md`, is one input toward
+the placeholder's content, not the whole of it.
+
+The open obligations standing between the present draft and a proof
+of `leaf92_realization` are therefore three, and they are recorded
+here as the named remaining content of leaf 92: first, the Fermat-114
+algebraic join seed realization, an algebraic cycle on the Fermat
+fourfold whose signed profile meets the step-1 seed data under
+acceptance checks A1–A4; second, a universal proper-support theorem,
+carrying the seed-level construction to the arbitrary smooth
+projective varieties that the universal proposition ranges over; and
+third, the formalized implication from the first two obligations to
+the universal statement H1, assembled inside the desk's reduction
+framework. Section 8's instruction — replace the placeholder's proof
+when the realization lands — understates the remaining step and is
+superseded by this section: replacing the proof requires all three
+obligations, not the first alone, and the final file reaches the desk
+bar only when the placeholder's proof discharges the universal
+proposition with no `sorry` remaining.
+
+Nothing about the machinery changes under this correction. The
+qualification driver's verdict on the draft stands exactly as
+recorded in §6: NOT-QUALIFIED, with the placeholder as the sole
+reason. What has changed is the recorded understanding of the
+placeholder's content, and with it the honest distance between the
+completed submission infrastructure and the completed mathematics:
+the infrastructure is finished, and the universal proposition it
+carries remains open on the three obligations named above. The draft
+Lean file itself is not edited by this correction; its single marked
+placeholder is correct as machinery, and only the records' framing of
+what that placeholder contains has changed.

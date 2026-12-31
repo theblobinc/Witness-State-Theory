@@ -7868,3 +7868,19 @@ work_id `collatz-w2-deepen-20261231`: the W2 census was extended to 2^24 and the
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
 
 W4 (2026-12-31, collatz-lts-w4-candidate-bound-20261231): candidate-bound attack landed -- docs/LTS-W4-CANDIDATE-BOUND-ATTACK-20261231.md. Proved: margin factorization (bound iff descent at Rg), quantization 2^(A+1) | N (G1 closed conditionally; v2(N) >= 6 for k >= 2 under descent), k=1 complete with sharp N >= 8, displacement t0/h gates (bulk G3 rigorous on paper). Lean: lean-modular/CollatzModular/CandidateBoundW4.lean compiled rc 0, axioms [propext, Quot.sound] only, sorryAx 0. Exact sweeps (prod3+vm1, byte-identical): 5,830,290 abstract words k<=18 and 503,538 words from starts <= 20,000,001, 0 violations, min N/E = 64/23 at (1,4), min margin 1.7472395084 at the (63,34) class; unique gate-residual word (2); core class empty in range; tail sampled to k=200 with margins growing to ~10^88. Refuted: universal prefix separation (min prefix ratio 0.557 < 1). P2 OPEN; obstruction W4-G2-CORE (short-vector lower bound for (D-S)P^-1 mod 2D) + W4-FORM-GATE named in the doc. Not submission-ready; desk paused, nothing posted.
+
+## Run 1403 — 2026-12-31 2:26 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1401 terminal rc 0 prod3 (121.888B..122.288B), k=254 unattained — terminal P1 coverage now through 122.288B. p1wide1402 still alive prod3 (122.288B..122.688B), left alone. Successor p1wide1403 launched prod3 pid 2321098 sha 3028e275... (122.688B..123.088B), verified alive.
+- P2: p2struct1402 terminal rc 0 vm1, empty both — 407th consecutive UNEXERCISED pair. Successor p2struct1403 launched vm1 pid 467106 sha 826f1504... (in-range k2019-2022, OOS k2015-2018); verify already shows p2struct1403 terminal rc 0 empty both (will be counted as 408th next run).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab files unchanged (gln-classa-triage, dependency-leverage; no new Collatz note).
+- Fleet 4,423 (lean 14); disk quota 60,701 MB (total 90,723 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1404 — 2026-12-31 2:30 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1402 (122.288B..122.688B) and p1wide1403 (122.688B..123.088B) both still alive prod3, left alone — terminal P1 coverage remains through 122.288B, k=254 unattained. Successor p1wide1404 launched prod3 pid 2343792 sha 63f8e880... (123.088B..123.488B), verified alive.
+- P2: p2struct1403 terminal rc 0 vm1, empty both — 408th consecutive UNEXERCISED pair. Successor p2struct1404 launched vm1 pid 472140 sha c12cf163... (in-range k2023-2026, OOS k2019-2022); verify already shows p2struct1404 terminal rc 0 empty both (will be counted as 409th next run).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS new crosslab file: wcas-crosslab-20261231-scroll-socle-replay.md (peer scroll replay, no new Collatz note).
+- Fleet 4,423 (lean 14); disk quota 59,853 MB (total 89,875 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
