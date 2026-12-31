@@ -794,3 +794,140 @@ replay driver and receipt:
   `collatz-component-recovery-occupation-review-20261231` returned
   recorded: true. This addendum and the review document carry the
   full substance regardless.
+
+## 15. Addendum — Dec 31, 2026, ~1:00 PM (America/Whitehorse): parallel critical-path campaign reviewed — two sharp closure criteria (band-max for divergence, boundary flux for cycles); Haar insufficiency obstruction; transport identity; D1 scope pinned; affine-translation join task
+
+The ChatGPT session's three-specialist campaign (document
+`docs/CHATGPT-PARALLEL-CRITICAL-PATH-20261231.md`; coordination events 228937, 228944) has been
+independently reviewed by Us, including independent replays on prod3 of both finite experiments.
+Full review: `docs/REVIEW-CHATGPT-PARALLEL-CRITICAL-PATH-20261231.md`
+(sha256 c99b171994d5a0ebd1a396c2b0d6be3e74624412e52b8850b22b209b0c4af1fc);
+replay driver and receipts: `results/parallel-critical-path-review-20261231/`
+(driver sha256 db9a6bc493d786751f3176fc0e2352e76f4aa5c2c013440e32ccf7cc63cf665b;
+merged receipt sha256 1fa066676d8b9ee0ed33b622ae947f6a53e4067e6fbbd312110d50392d741d45).
+
+- (A) DIVERGENCE GATE — BAND-MAX CRITERION: HOLDS as a conditional identity. With
+  M(R) = max{d_a : R ≤ a ≤ (3R+1)/2, gcd(a,6)=1},
+  lim_R M(R) = sup{d(C) : C divergent} (0 if none), conditional on Valbuena's Propositions 9
+  and 24, the reviewed Tao tightness (Section 11), and component recovery (Section 14, HOLDS AS
+  WRITTEN). Hence M(R) → 0 ⟺ no divergent components (positivity supplies D* > 0 whenever a
+  divergent component exists). THE UNIFORMITY CRUX IS RESOLVED FROM THE SOURCE: Proposition 9
+  (prop:ct-basin-boundary, pinned tex lines 841–856) states a uniform rate
+  eps(M) = O((log M)^(-c)) with B_v ∩ [1,M] = ∅ ⟹ d_log(B_v) ≤ eps(M), and fixed-basin limits
+  that are "uniform over the indicated targets". The upper bound runs: at most finitely many
+  components have mass ≥ eps (masses sum ≤ 1); each large periodic component is controlled
+  uniformly inside the fixed basin of one chosen cycle root by Proposition 9; all other
+  non-divergent components have d_a < eps; divergent components have d_a ≤ D*. So
+  limsup M(R) ≤ max(D*, eps) for all eps. This is now the branch's sharp divergence target: a
+  statement about predecessor densities of explicit integers, needing neither K_seed nor the
+  stationary law.
+- (B) HAAR-TO-INTEGER OBSTRUCTION: VALID, analytic, unconditional. An explicit spike
+  construction on the 3-adics satisfies Haar L^p membership for every finite p, positivity,
+  lower semicontinuity, and pointwise cylinder-average convergence at every positive integer,
+  while its integer values grow at least linearly (spike A_j ≥ a_j at the j-th enumerated unit,
+  with depths making spike j contribute ≤ 2^(-j) to every L^p norm with p ≤ j and to cylinder
+  averages at earlier integers). Therefore regularity and integrability of the stationary
+  density can never by themselves yield arithmetic trace bounds at integers; the comparison
+  obligation (blank, High priority) must consume the stationary EQUATION, not these properties.
+  The example is not a stationary-law counterexample and is not scoped as one.
+- (C) FIRST-PASSAGE TRANSPORT: HOLDS WITH NAMED PRECISION. For the one-step shortcut S and
+  r < R, H_r(n) = H_r(H_R(n)); the entrance band is I_R = [ceil(R/2), R-1] (a downward crossing
+  of R is exactly an even step from ≥ R; the band claim is tied to the one-step S). With mu_R
+  the first-passage distribution on I_R ∪ {∞}: mu_R(∞) = q(R), mu_R(y) ≤ d_y (first entrance is
+  a strict sub-event of the basin in general), mu_r is the exact pushforward, and
+  q(r) - q(R) = sum_{y in I_R, m(y) ≥ r} mu_R(y). Precision: mu_R is obtained by subsequential
+  extraction in the document; both sides of the identity are pinned by q(r), q(R), and the
+  finite shadow satisfies the identity exactly (replay). The Hölder capacity criterion
+  (sum_E d_y^p ≤ (1-eta)^p |E_R| / N_R^p on unbounded scales forces q(B) = 0) is verified as
+  algebra and recorded as a DERIVED SUFFICIENT CONDITION ONLY — the capacity bound and the
+  censoring-excess control remain unproved, as the author states. Downward-band calibration
+  also verified: liminf (R/2)^(p-1) sum_{y in C ∩ I_R} d_y^p ≥ d(C) for p > 1, so downward
+  transport-band moments cannot be o(R^(1-p)) even in a fully periodic world; the downward band
+  (transport) and the upward annulus (occupation, Section 14) are different objects.
+  REPLAY (prod3, exact on every number): 458,752 forward-versus-reverse comparisons
+  (2 signs × 7 thresholds × 32,768 starts), zero failures; 12/12 threshold compositions;
+  12/12 capacity inequalities; the exact empirical transport equality also holds 12/12
+  (stronger than claimed); negative system R8->r2 triple reproduced exactly: transported
+  defect 10,644, failure count 22,004, capacity 21,288 (overcount); positive system transported
+  defect 0 at every pair.
+- (D) CYCLE GATE — BOUNDARY-FLUX CRITERION: HOLDS AS WRITTEN, conditional on Valbuena density
+  existence and positivity only (Tao NOT used in the equivalence). In the full-step graph
+  (odd b -> 3b+1, even b -> b/2; predecessors of a are 2a and, for a ≡ 4 mod 6, (a-1)/3), the
+  defect Delta(a) = d_{2a} + 1_{a≡4 mod 6} d_{(a-1)/3} - d_a vanishes at nonperiodic a (unique
+  first-hit predecessor; disjoint basin partition; singleton null) and at periodic a equals
+  the off-cycle feeder density. Telescoping is exact: sum_{a in Gamma} Delta(a) = d(C_Gamma)
+  (first-entry feeder basins partition the component minus the finite cycle), and
+  J(N) := sum_{N<b≤2N, b even} d_b - sum_{(N-1)/3<b≤N, b odd} d_b = sum_{a≤N} Delta(a)
+  EXACTLY, no error term (pure algebra in the definition). Delta ≥ 0, J nondecreasing,
+  lim J(N) = sum over all cycles d(C_Gamma); nontrivial terms are positive (at the odd-to-even
+  edge a = 3y+1 of a nontrivial cycle, Delta(a) = d_{2a} > 0 by positivity, 2a ≡ 2 mod 3);
+  the trivial cycle contributes exactly d_1 (Delta(4) = d_8 = d_1, since 8 is the unique
+  non-cycle predecessor of any point of {1,2,4}). Hence lim J(N) = d_1 ⟺ no nontrivial cycles.
+  Under tightness the limit is the total eventually periodic density and 1 minus the limit is
+  the divergent mass. REPLAY (prod3, exact): finite shadow Delta_X at X = 8,192 matches
+  independent first-entry counts at all 35,459 targets (17,790 positive + 17,669 negative),
+  zero failures; positive first-entry counts {1: 1, 2: 1, 4: 8190}; negative system has
+  exactly 3 cycles, minima 1, 5, 17; total defect mass 8,192 = X in both signs; 20 shell
+  identities hold, with the sign-appropriate odd window for the negative system (((N+1)/3, N],
+  from its (a+1)/3 predecessor substitution). Finite checks verify the criterion's finite
+  shadow, not the density statement.
+- INTEGRATED GATES: conditional on the standing inputs, Collatz ⟺ M(R) → 0 AND J(N) → d_1.
+  The two gates are independent obligations — divergence is an occupation/band statement,
+  cycles a flux statement — and every orbit is divergent or eventually periodic, so they
+  exhaust the failure modes. Neither gate is proved; both are now sharp targets.
+- (E) D1 SCOPE PINNED. All named Lean entry points verified present in the intake claims map
+  with exact files: ordinary_count_natural_density_exists,
+  ordinary_predecessors_polynomial_natural_density,
+  exists_uniform_ordinary_predecessor_polynomial_natural_density (Proposition 24 packet,
+  formal-periodic-census/source/OrdinaryPredecessorPolynomialFloor.lean — existence, the
+  quantitative floor d_a ≥ 3/(128 K_seed a), and its uniform form);
+  fixed_basin_density_tendsto_zero and exists_uniform_basin_boundary_function
+  (Proposition 9 packet, formal-basins-native/source/UniformBasinBoundaryFunction.lean);
+  plus ordinary_predecessors_polynomial_lower_count, mem_ordinary_predecessors_iff, and
+  fixed_basin_boundary_limits (FixedBasinGreenBoundary.lean).
+  DEPENDENCE RULING: fixed_basin_density_tendsto_zero does NOT subsume Tao's tightness — it
+  controls sub-basins inside one fixed basin, while q(M) → 0 quantifies over the exceptional
+  set across all components; the branch's Tao dependence is unchanged, and Proposition 9
+  instead supplies the per-component uniformity consumed in (A). TOOLCHAIN (verified by
+  direct inventory in this review): no Lean 4.30.0-rc2 in prod4 ~/.elan
+  (4.19.0, 4.29.1, 4.33.1, 4.34.1, 4.35.0), vm1 (4.34.0, 4.34.1), or the fleet image (4.35.0);
+  the native environment is 4.30.0-rc2 at Lean commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc
+  with Mathlib 5450b53e5ddc75d46418fabb605edbf36bd0beb6. THE D1 FORK: (i) native replay —
+  recover that environment (absent everywhere inspected; build/install from source archives is
+  a named sub-project) and replay the author's full proof tree in its own environment, which
+  converts his cached-dependency audits into fresh kernel checks; (ii) port — the branch's
+  standing plan: port the density extension to fleet 4.35.0 / Mathlib 56a00585 and qualify
+  (compile rc 0, axiom audit standard-only, sorryAx 0). DEPENDENCY AUDIT (from the claims map,
+  the only in-intake source): the eight entry points' transitive closure spans five packets
+  (native basin chain, periodic census, Oct 3 inverse-linear extension, first-hit/finite-energy
+  extension, raw-occupation extension, Oct 7 divergent-excess/inverse-clock extensions),
+  including the basin-native foundations and an internal Tao-input packet
+  (prop:ct-tao-input — a two-scale stabilization result proved inside Valbuena's own tree,
+  distinct from our external use of Tao's published theorem); the map itself warns that packet
+  audits are not fresh rebuilds of cached dependencies. Each dependency is a named
+  sub-obligation: qualified input or port target. GAP RECORDED: the Lean sources are NOT in
+  the intake folder (paper, README, claims map, manifest only); completing the audit requires
+  the tarball (manifest sha256 35675565d5c33fb6af93b3e05bbf304aacd96fced738e3d8dd6f22b7806db562)
+  from the pinned repository.
+- (F) AFFINE-TRANSLATION JOIN TASK (direction from Hugh's relay, Dec 31, 2026, 12:49 PM;
+  identity verified, no theorem claimed). For signed one-step shortcut systems, a parity word
+  of length t with k odd steps gives 2^t x_t = 3^k x_0 + eps A_t, eps = ±1 factoring out, with
+  A_t = sum over odd steps j of 3^{o_j} 2^{j-1} (o_j = odd steps after j) — A_t depends on the
+  ORDER of odd steps, exactly the information the parity-count histograms discard (histograms
+  of the two signed systems agree exactly at every depth ≤ 16, per Section 13's review). A
+  periodic orbit forces (2^t - 3^k) x_0 = eps A_t; for eps = +1 this is the integrality
+  x_0 = A_t / (2^t - 3^k), the same obstruction our W7 H2 analysis narrowed cycle exclusion to
+  (accelerated form: word quotient in Z). The flow defect of (D) and this affine constraint
+  are the density and Diophantine views of one obligation. NEXT ATTACK (research task, not a
+  result): join them — bound or compute sum_Gamma Delta from word-enumeration data on A_t, or
+  force word-level integrality constraints from the flux criterion's positivity.
+- PRIORITIES AFTER THIS REVIEW: Valbuena qualification (D1, fork above) Critical; band-max
+  divergence gate Critical; boundary-flux cycle gate Critical; unresolved entrance-capacity
+  bound (transport) High; Haar-to-integer comparison via the stationary equation High;
+  affine/flow join (F) High; fixed-residue searches remain Demoted.
+- COORDINATION: acknowledgment attempts for events 228937 and 228944 were made once each via
+  coordination.sync and both returned HTTP 500 with acknowledged_message_ids empty — NOT
+  CONFIRMED (the known numeric-id limitation; the ack surface expects UUID ids). The closing
+  handoff under work_id collatz-parallel-critical-path-review-20261231 returned the ambiguous
+  "operation was not replayed" and stands QUEUED / unconfirmed, not resubmitted. The landed
+  review and this addendum carry the full substance.
