@@ -135,3 +135,29 @@ Date: Dec 30-31, 2026 (America/Whitehorse). Toolchain: fleet Lean 4.35.0, pinned
 | wp-hodge-conjecture.R1.H3.R3.H2.lean | proofs/wp-hodge-conjecture.R1.H3.R3.H2.lean | 145544 | 5de7d777ba7561f0 | 1 | DRAFT (D-rewrite-pattern-drift) | /work/src/wp-hodge-conjecture.R1.H3.R3.H2.lean:226:8: error: Tactic `rewrite` failed: Did not find an occurren |
 
 Receipts: staging lts-r1qual-20261230/ on the recurrence share (manifest.json, deps.json, compileset.json, compile-results-shard{0,1}.json, audit-results-shard{0,1}.json, ledger-rows.json, per-file logs in logs/).
+
+
+## Addendum (Dec 31, 2026): two feasibility scopes from the backend queue
+
+Recorded here because the queue items they answered belonged to a superseded numbering of
+docs/BACKEND-WORK-QUEUE-20261230.md (see the correction note in that document).
+
+**Scroll rational-point counts (feasibility scope).** The seed-555 quartic X is a smooth quartic
+fourfold in P^5. Direct projective enumeration costs ~p^5 point evaluations: p=31 -> 3x10^7
+(feasible, minutes, sharded), p=101 -> 1x10^10 (infeasible naive), the certificate primes
+p~10^4 -> 10^20 (impossible). Weil comparison values: #X(F_p) = 1 + p + p^2 + p^3 + p^4 +
+p^2 * t_p with |t_p| <= 22 (b_4 = 23, one algebraic class, 22-dimensional primitive H^4).
+Recommended: enumerate at p in {5,...,31} exactly and sharded, extract t_p, compare with the
+character machinery's predicted Frobenius traces; a compiled kernel (Collatz-lab pattern)
+extends the feasible range to p~200. Not built.
+
+**MF determinant identity + terminology (feasibility scope).** For the folded 9x9 matrix
+factorization A, B (AB = BA = F*I_9, verified in tree), the blocked identity det B = c F^5 /
+det A = c^-1 F^4 reduces to one exact determinant and one scalar once A and B are serialized
+(folded_matrix_factorization already returns them in-process; serialization is a polynomial-dict
+JSON dump). Compute det A by evaluation-interpolation or multi-prime modular determinant +
+CRT/Farey (budget ~80 primes at 10^4 scale or ~24 at 10^9 scale, per the ~679-bit coefficient
+heights seen in the sigma witness); estimated minutes-to-hours sharded, stdlib only.
+Terminology: the restriction matrix's kernel as computed is the RIGHT kernel (M w = 0 for column
+vectors w); audit strings saying left_nullity for it should read right_nullity — a string-level
+rename for the peer lane. Not built.

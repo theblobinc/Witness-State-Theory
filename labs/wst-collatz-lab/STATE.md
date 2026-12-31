@@ -7757,3 +7757,20 @@ The two solved finite sieves of work-list item W1 (mod-1024 step …R1.H1.R1.H1.
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
 - Fleet 4,423 (lean 14); disk quota 59,798 MB (total 89,820 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1393 — 2026-12-31 1:33 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1392 still alive prod3 (118.288B..118.688B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1393 launched prod3 pid 1902947 sha eb01c75b... (118.688B..119.088B).
+- P2: p2struct1392 terminal rc 0 vm1, empty both — 397th consecutive UNEXERCISED pair. Successor p2struct1393 launched vm1 pid 343935 sha 9836f24d... (in-range k1979-1982, OOS k1975-1978).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
+- Fleet 4,423 (lean 14); disk quota 59,799 MB (total 89,821 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+- LTS-W8 (work_id collatz-lts-w8-20261231): the a006577 residual is CLOSED AS CONTEXT - record docs/LTS-W8-20261231.md (sha256 46b5db5dfb0ddfd66c25c738c494f9ba2b8a3ab45028337c930a3442e6d46a47). Not a submission candidate and no probe, per the work list's own specification; Barina's published verification now stands at 2^71 (Journal of Supercomputing 81, 2025), above the step's 2^68 threshold, and our kernel coverage (~7x10^8 odd starts) is about eleven and a half orders of magnitude below that threshold; the only route to the step is the W4 + W5 theory line.
+
+## W3 bridge formalization — LANDED (Dec 31, 2026, work_id collatz-lts-w3-bridge-20261231)
+
+- `lean/W3Bridge.lean` (sha256 86671bb53121af3fc1d1b74b63a0a24c1dfa37619588b9ad8fa66523cd3a35e0): the W3 bridge between Twalways's H2 (desk step …R1.H1.R1.H2, `def H2` at R1.H1.R1.lean line 54) and our P2 candidate bound (run 804 form, run 894b genuine-realizer correction) is formalized. Proved sorry-free: `affine_form` (exact closed form 2^e·x_t = 3^o·n + S, the exact content of their proved `upper_prefix_bound`), `counts_det` + `sSum_det` (counts and S are word-determined), `candidate_descent` (candidate ⇒ its descent form), and `bridge_forward`: CandidateBound → H2Cutoff with M = 10000.
+- Compile receipt: prod3 (tbi-production-3), podman wst-lean:v4.35.0, Lean 4.35.0 / Mathlib 56a00585, rc 0, no errors. Axiom audit: all six theorems depend only on {propext, Classical.choice, Quot.sound}; sorryAx absent. Logs on the recurrence share, `w3bridge-20261231/compile-prod3.log` and `w3bridge-20261231/audit.log`. vm1 cross-compile not run: vm1 holds no wst-lean image (standing state since Dec 30, 2026) — recorded in the doc, not silently dropped.
+- Reverse direction: NOT a reformulation — typed obstruction W3-REV-1 in `docs/LTS-W3-BRIDGE-FORMALIZATION-20261231.md` (sha256 d3941f00fa50a1bdd490b1ee57f1de783f8f929e37ae3dfbf161966227f8cb2b): (1) H2 is an existential cutoff statement over starts ≥ M in 13 classes, the candidate is uniform over every word's least realizer, and a candidate failure at a small realizer is invisible to H2; (2) the slack band 1 ≤ N < D−P separates descent from the candidate. The bridge is one-way, the direction W4 needs: candidate bound ⇒ H2 discharged through Twalways's proved reductions. W3 is not a submission candidate; a W4 proof transported through W3 is.
+- Marker: w3-bridge-formalization-20261231
