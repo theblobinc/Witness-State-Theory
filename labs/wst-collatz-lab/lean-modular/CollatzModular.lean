@@ -4,3 +4,4 @@ import CollatzModular.Realizability
 import CollatzModular.PeriodicBlocks
 import CollatzModular.DualBound
 import CollatzModular.BridgeCorner
+import CollatzModular.CandidateBoundW4
