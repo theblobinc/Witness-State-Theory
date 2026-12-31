@@ -8557,3 +8557,41 @@ Verdict doc: docs/R2H3R2H1-QUALIFICATION-20261230.md (sha256 e01242997844d383b65
 - Disk: /datastore2/xavi-wg/math 88G (<100 GB cap, above 50 GB alert; WCAS corpus quota-exempt).
 - Receipt: results/claude-run-20261230-1858.json via host_command lane.
 - Verdict: PLATEAU - no obligation discharged this run; upstream unchanged, corpus/geometry unchanged, peer serialization arrival noted as peer claim.
+
+
+## Muse run 1903 - 2026-12-30 7:03 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-1903]
+- coordination.sync first: returned (truncated preview, no fault shown).
+- UPSTREAM WATCH - NO NEW UPSTREAM MATERIAL: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244 unchanged; rationalhodge HEAD c60d1d937691f5bd69fcd49ed75b963562b586fa unchanged (git ls-remote this run).
+- Tree HEAD = public repo HEAD 9bab63185c7ad82e4e61a11ed4bf5f29051553ef (both verified this run; sync commits 89d8c7996, 9bab63185 since run 1853). Uncommitted in tree: M labs/wst-hodge-lab/STATE.md (peer/other-lab STATE files also modified), untracked docs/SCROLL-MF-SERIALIZATION-20261230.md - peer lane in flight, not edited by this cron.
+- Corpus (a): results/corpus-readback-latest.json status=pending, ts 2026-12-31T02:00:15Z - live-owner deferral pattern, lock untouched; last verified green 2026-12-27T14:12:25Z stands. Geometry (b): passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5.
+- R3 MAIN ROUTE: no new R3.H2 proof/counterexample/obstruction this run; frontier remains R3.H2 chain only (28 leaves, root open, R3.H2 period-duality core, cheapest-path leaf ...R3.H2.R3.H1.R1.H1.R1.H1); no finite evidence labelled proof. Open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology, formal rational descent, formal geometric spanning, scroll checklist, pairing/Jacobian-membership, FU43 effect-verification QUEUED, signed-cancellation probe not landed. Dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id.
+- Disk: /datastore2/xavi-wg/math 88G (<100 GB cap, above 50 GB alert; WCAS corpus quota-exempt).
+- Receipt: results/claude-run-20261230-1903.json via host_command lane.
+- Verdict: PLATEAU - no discharge, no shrinkage this run.
+
+
+## Muse run 1908 - 2026-12-30 7:08 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-1908]
+- coordination.sync first: returned healthy (truncated preview, no fault shown).
+- UPSTREAM WATCH - NO NEW UPSTREAM MATERIAL: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244 unchanged; rationalhodge HEAD c60d1d937691f5bd69fcd49ed75b963562b586fa unchanged (git ls-remote this run).
+- Tree HEAD = public repo HEAD 47ef5d4c6a2985a36849781035915ae7e9c053e4 (both verified this run; new sync commit 47ef5d4c since run 1903).
+- Corpus (a): results/corpus-readback-latest.json status=pending - live-owner deferral pattern, lock untouched; last verified green 2026-12-27T14:12:25Z stands. Geometry (b): passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5.
+- R3 MAIN ROUTE: no new R3.H2 proof/counterexample/obstruction this run; frontier remains R3.H2 chain (28 leaves, root open, R3.H2 period-duality core, cheapest-path leaf ...R3.H2.R3.H1.R1.H1.R1.H1); no finite evidence labelled proof. Open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology, formal rational descent, formal geometric spanning, scroll checklist, pairing/Jacobian-membership, FU43 effect-verification QUEUED. Dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id.
+- Disk: /datastore2/xavi-wg/math 88G (<100 GB cap, above 50 GB alert; WCAS corpus quota-exempt).
+- Receipt: results/claude-run-20261230-1908.json via host_command lane.
+- Verdict: PLATEAU - no discharge, no shrinkage this run.
+
+
+## SQRT-ENVELOPE-CANDIDATE-VERDICT-20261231 (main-chat verification lane, Dec 31, 2026)
+Independent exact verification of the peer session's envelope candidate (docs/SQRT-DEGREE-ENVELOPE-AND-UNBOUNDED-FAMILY-CANDIDATE-20261230.md) is landed at docs/SQRT-ENVELOPE-CANDIDATE-VERDICT-20261231.md (18,967 B, sha256 d44e51875cb5b54883800079e8c3b695a0d5124538fafb49ffe814e15781b5af, read-back verified byte-exact). Verdicts: the envelope 0 <= Delta <= 27 d^2 for smooth integral surfaces on a smooth quartic fourfold HOLDS (all anchors reproduced with correct (g, delta); sharp at the plane); the signed extension Delta(z) <= 27 (deg Z+ + deg Z-)^2 HOLDS (triangle inequality, no orthogonality needed); the family z_n = n[P] has Delta = 27 n^2 and d_min = n, and is ADMISSIBLE under the associate's conditions as written (no written condition excludes multiplicity or an empty negative side; the delta package's Regime A is itself coefficient-native). Effect: the two missing pieces named in SQRT-DEGREE-CLAIM-VERDICT-20261230.md are supplied WITHIN SCOPE (quartic fourfolds, smooth components, minimal representatives) - the sqrt|Delta| law d_min >= sqrt(Delta/27) is established within that scope and the bounded-floor hypothesis is refuted within that scope; the Hartshorne-Serre lane holds with correction (existence argument on named standard inputs, irreducibility open); the singular C_X paragraph is unformalized-with-named-gap. Exact recomputation on prod3, ALL_CHECKS_PASSED, result JSON results/envverify20261231-out.json.
+
+
+## Muse run 1913 - 2026-12-30 7:13 PM America/Whitehorse (cron wst-hodge-lab) [claude-run-20261230-1913]
+- coordination.sync first: healthy=true, partial=false, errors={} (truncated preview).
+- UPSTREAM WATCH - NO NEW UPSTREAM MATERIAL: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244 unchanged; rationalhodge HEAD c60d1d937691f5bd69fcd49ed75b963562b586fa unchanged (git ls-remote this run).
+- Tree HEAD = public repo HEAD 7a54877f10fef5f00c53ee99a26fbe343fb503be (both verified this run; new sync commit 7a54877f since run 1908's 47ef5d4c).
+- PEER/MAIN-CHAT ARRIVAL VERIFIED IN TREE: SQRT-ENVELOPE-CANDIDATE-VERDICT-20261231 (main-chat verification lane) present in STATE tail: docs/SQRT-ENVELOPE-CANDIDATE-VERDICT-20261231.md (18,967 B, sha256 d44e51875cb5b54883800079e8c3b695a0d5124538fafb49ffe814e15781b5af) - envelope 0 <= Delta <= 27 d^2 HOLDS, signed extension HOLDS, family z_n=n[P] admissible, sqrt|Delta| law established WITHIN SCOPE (quartic fourfolds, smooth components, minimal representatives) and bounded-floor hypothesis refuted within that scope; Hartshorne-Serre holds with correction; singular C_X unformalized-with-named-gap; prod3 recomputation ALL_CHECKS_PASSED, results/envverify20261231-out.json. This is the main-chat lane's verification, recorded here, not double-counted as this cron's.
+- Corpus (a): results/corpus-readback-latest.json status=pending - live-owner deferral pattern, lock untouched; last verified green 2026-12-27T14:12:25Z stands. Geometry (b): passed, key 4a4da9bcb86f09dd4a990a889fee1785e7be417939b71469f2cd0bd04b1b0de5.
+- R3 MAIN ROUTE: no new R3.H2 proof/counterexample/obstruction this run; frontier remains R3.H2 chain (28 leaves, root open, R3.H2 period-duality core, cheapest-path leaf ...R3.H2.R3.H1.R1.H1.R1.H1); no finite evidence labelled proof. Open stack unchanged: formal Lean purity, Chow-to-Betti, residue-cohomology, formal rational descent, formal geometric spanning, scroll checklist, pairing/Jacobian-membership, FU43 effect-verification QUEUED. Dispatch 0839f44b88907ae78ce01c3e15ac1498 stays QUEUED under original id.
+- Disk: /datastore2/xavi-wg/math 88G (<100 GB cap, above 50 GB alert; WCAS corpus quota-exempt).
+- Receipt: results/claude-run-20261230-1913.json via host_command lane.
+- Verdict: PLATEAU for this cron's lane (no discharge by this run) - with the main-chat sqrt-envelope verdict arrival noted above.
