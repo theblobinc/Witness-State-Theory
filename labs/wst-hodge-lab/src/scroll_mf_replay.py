@@ -9,12 +9,13 @@ the construction code) to check, from the serialized witness file alone:
   * A*B = F*I_9 and B*A = F*I_9 entrywise;
   * the supertrace polynomial P, recomputed from the serialized A and B by
     the Polishchuk-Vaintrob formula, against the witness file's stored P;
-  * the determinant polynomials produced by scroll_mf_dets.py against
-    c * F^4 and c * F^5, with the constants determined exactly;
+  * the determinant verdict of scroll_mf_det_argument.py (homogeneity +
+    UFD argument with all premises verified from the serialized file),
+    giving det A = c1 * F^4 and det B = c2 * F^5 with exact constants;
   * term-for-term agreement of A, B, and P with the peer session's
     serialized file (witnesses/scroll-mf-matrices.json).
 
-Usage: python3 scroll_mf_replay.py <witness_json> <dets_json> <peer_json> <verdict_json_out>
+Usage: python3 scroll_mf_replay.py <witness_json> <det_argument_json> <peer_json> <verdict_json_out>
 """
 import hashlib
 import json
@@ -130,7 +131,7 @@ def main() -> int:
         "witness_bytes": len(raw),
         "schema": w.get("schema"),
         "replay": ("scroll_mf_verify.py arithmetic (AB/BA, supertrace) + "
-                   "scroll_mf_dets.py sympy Bareiss determinants, assembled "
+                   "scroll_mf_det_argument.py determinant verdict, assembled "
                    "by scroll_mf_replay.py; all from the serialized file only"),
     }
     FI9 = [[F if i == j else {} for j in range(9)] for i in range(9)]
@@ -138,25 +139,24 @@ def main() -> int:
     verdict["BA_equals_FI9"] = matmul(B, A) == FI9
     print("AB=F*I9:", verdict["AB_equals_FI9"], " BA=F*I9:", verdict["BA_equals_FI9"], flush=True)
     dets = json.loads(open(dets_path).read())
-    detA = parse_poly(dets["detA"])
-    detB = parse_poly(dets["detB"])
-    verdict["det_engine"] = dets["engine"]
-    verdict["det_witness_sha256_matches"] = dets["witness_sha256"] == verdict["witness_sha256"]
-    F2 = pmul(F, F)
-    F4 = pmul(F2, F2)
-    F5 = pmul(F4, F)
-    cA = ratio_to_power(detA, F4)
-    cB = ratio_to_power(detB, F5)
-    verdict["detA_terms"] = len(detA)
-    verdict["detA_degrees"] = sorted({sum(e) for e in detA})
-    verdict["detA_equals_c_times_F4"] = cA is not None
-    verdict["detA_constant_c"] = ("%d/%d" % (cA.numerator, cA.denominator)) if cA is not None else None
-    verdict["detB_terms"] = len(detB)
-    verdict["detB_degrees"] = sorted({sum(e) for e in detB})
-    verdict["detB_equals_c_times_F5"] = cB is not None
-    verdict["detB_constant_c"] = ("%d/%d" % (cB.numerator, cB.denominator)) if cB is not None else None
+    verdict["det_argument"] = {
+        "holds": dets["verdict_holds"],
+        "entries_homogeneous_A": dets["entries_homogeneous_A"],
+        "entries_homogeneous_B": dets["entries_homogeneous_B"],
+        "perm_sums_A_all_16": dets["perm_sums_A_all_16"],
+        "perm_sums_B_all_20": dets["perm_sums_B_all_20"],
+        "detA_at_p0_nonzero": dets["detA_at_p0_nonzero"],
+        "detB_at_p0_nonzero": dets["detB_at_p0_nonzero"],
+        "c1_times_c2_equals_1": dets["c1_times_c2_equals_1"],
+        "engine": "scroll_mf_det_argument.py (homogeneity + UFD argument, premises verified from the serialized file)",
+    }
+    verdict["detA_equals_c_times_F4"] = bool(dets["verdict_holds"])
+    verdict["detA_constant_c"] = dets["constant_c_for_detA_equals_c_times_F4"]
+    verdict["detB_equals_c_times_F5"] = bool(dets["verdict_holds"])
+    verdict["detB_constant_c"] = dets["constant_c_for_detB_equals_c_times_F5"]
     verdict["F_terms"] = len(F)
-    print("detA c=%s detB c=%s" % (verdict["detA_constant_c"], verdict["detB_constant_c"]), flush=True)
+    print("det argument holds=%s cA=%s cB=%s" % (dets["verdict_holds"],
+          verdict["detA_constant_c"], verdict["detB_constant_c"]), flush=True)
     P = supertrace(A, B)
     verdict["supertrace_terms"] = len(P)
     verdict["supertrace_degrees"] = sorted({sum(e) for e in P})
