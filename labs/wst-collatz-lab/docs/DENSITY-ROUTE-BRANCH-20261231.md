@@ -1404,3 +1404,175 @@ Two more papers from the same repository (`x1xhlol/collatz-two-coordinate-obstru
 - **Fourier decay for truncated Syracuse affine laws (Paper F): HOLDS AS WRITTEN at paper level, constants ineffective.** For every fixed A, |E[χ_{n,ξ}(Φ_k(z))τ(S_k)]| ≤ C_A((n−k+2)/n)^A uniformly in primitive ξ, seed z, and unit-modulus τ(S_k); conditioning on S_k = s costs exactly the factor p_k(s)^{−1} (elementary ±1-phase identity), giving k^{−q} decay on every mass-floored slice (p_k(s) ≥ k^{−B}) throughout d = n − k ≤ k^β, and on the central slice S_k = 2k with no extra hypothesis (p_k(2k) ≥ 1/(4k), verified exactly for k ≤ 30). The k = n endpoint is Tao Prop. 1.17, not claimed as new. Finite shadow (truncated enumeration, tail ≤ 0.0025): maxima over primitive ξ, sampled z, and three twists decrease as k → n at fixed n = 4, 5 in every twist family — consistency evidence only; the stated inequality is not numerically falsifiable because C_A is ineffective. Two load-bearing compressions are named in the review (the Subspace-Theorem step of the finite-cover obstruction; the Tao §7 renewal inputs), audited for shape, not re-derived line by line.
 - **What F does for the branch:** nothing for D4 — its object is Fourier decay of finite truncated laws, not the tightness modulus, and its constants are ineffective by construction (Subspace Theorem), so this route cannot yield an effective rate. No bearing on the rigidity layer's consumed inputs and none on the Haar-to-integer blank (disclaimed in the paper itself). Standalone value: the citation, if ever qualified, for super-polynomial deficit decay at polynomially sublinear oversampling on the central slice.
 - **Dependency positions:** both papers are independent siblings of the basin paper, the envelope paper, and each other; both are downstream of published Tao only (Q: Prop. 1.14 + Lemma 6.2; F: Prop. 1.17 + §7, plus the classical Subspace Theorem). Neither is consumed by, nor consumes, any branch leaf. No branch theorem changes status; P1/P2 remain open and conditional; the §15 gates stand; D1 continues on the basin scope — qualifying either new paper would be a separate bundle and a separate decision.
+
+
+## §25 — Frontier F-3: UnitDiagonalDefect proposed and finite-verified (Dec 31, 2026)
+
+The §22 frontier F-3 is worked: the type proposal is drafted as a proper
+WST/DUO document at docs/F3-UNITDIAGONALDEFECT-PROPOSAL-20261231.md
+(**proposal, not adopted** — adoption is a DUO-math taxonomy decision).
+UnitDiagonalDefect is defined as the typed state of a nonperiodic vertex
+a at which the predecessor classes undercount the reaching starts by
+exactly the diagonal unit: its signature is domain = nonperiodic
+vertices of the signed ordinary-map graph, codomain = the witness record
+⟨a, diag(a)⟩ whose witness IS the diagonal start n = a itself, and
+typed-zero behaviour distinct from exact cancellation (the predecessor
+counts fall short by one, they do not cancel), multiplicative
+annihilation, the additive identity ε (a term is missing, not adjoined),
+projection-kernel membership, and below-resolution unobservability (the
+unit is exact at every finite scale; only the density limit divides it
+away as −1/X). The three laws are stated in finite and infinite forms,
+kept distinct: point law — finite Δ_count(a) = −1 at nonperiodic a,
+infinite Δ(a) = 0 (reviewed, §15(D)), related by Δ_count/X → Δ;
+cycle law — finite Σ_{a in C} Δ_count(a) = mass(C) − |C|, the −|C|
+being one diagonal unit per cycle vertex, infinite Σ Δ(a) = d(C_Γ) by
+exact telescoping; partial-sum law — finite J_count(N) = X − N exactly,
+infinite J(N) = Σ_{a≤N} Δ(a) by pure algebra wi
+## §25. F-4 resolved — window-free residue-class count built; growth-rate transfer REFUTED in the computed range (Dec 31, 2026)
+
+Frontier F-4 (§22, staged INCONCLUSIVE with typed reason
+FiniteWindowSaturation; missing witness = a window-free count of
+first-crossing words by residue classes) is resolved. Record:
+docs/F4-WINDOWFREE-COUNT-20261231.md (sha256 `26ed94c3…`); receipts and
+drivers in results/f4-windowfree-20261231/ (Python DP driver `ed2b13d7…`,
+C streaming enumerator `a20531ed…`; prod3 and vm1 outputs byte-identical,
+driver JSON `5253a02b…`, C counts `585271b8…`).
+
+- **Definition recovered from the lab's own instruments** (joint gate +
+  W4 sweep + census driver): first-crossing at word level = non-crossing
+  prefixth lim J(N) = d_1 iff no
+nontrivial cycles. Use surfaces are listed in the proposal (the §15(D)
+review documents and their source, the criteria-empirics §3 record and
+receipt-flux.json, the branch's own §§15/17/22 bookkeeping, the W7 /
+joint-gate cycle-exclusion companion bookkeeping, the WCAS atlas), with
+a name-collision warning: DualBound.lean's "defect identity"
+nk · D = n0 · P + S is a different object and is not retyped.
+
+Independent finite re-verification by this lane (fresh driver, exact
+integer arithmetic, prod3 pid 2392504; receipts under
+results/f3-unitdiagonaldefect-20261231/, driver sha256 d44ac8f6…,
+receipt sha256 52427712…): X = 262,144 starts, both signs — point law
+at EVERY nonperiodic a ≤ X (262,141 positive es (2^{A_j} ≤ 3^j for j < k, which makes an earlier drop
+  impossible for every realizer) with final denominator crossing
+  (2^{A_k} > 3^k). Counting is by residue-class data (prefix sums against
+  cap_j = ⌊log2 3^j⌋); no start window is used anywhere.
+- **The uncapped count is infinite at every length** (proved family:
+  prefixes (1,…,1) with final exponent t arbitrary; least-realizer
+  construction uniform in t; 24 of 24 instances orbit-verified with
+  positive drop). A finite window-free count therefore requires a
+  final-step bound; under the lab's own overshoot cap 4 (the census /
+  joint-gate / W4 population), the count is finite and is:
+  count(k) = 5·P_{k−1}, P_j = number of non-crossing prefixes of
+  length j (the final-/ 262,119 negative, zero
+failures; a stronger a-range than the prior lanes' a ≤ 4096 at
+X = 1,000,000 and a ≤ 1024 at X = 100,000); cycle law exact on all
+four cycles (positive {1,2,4}: 262,141 = 262,144 − 3; negative
+{1,2}: 86,567 = 86,569 − 2; {5,7,10,14,20}: 84,436 = 84,441 − 5;
+17-cycle: 91,116 = 91,134 − 18); partial sums J_count(N) = X − N at
+N = 512..8192 in both systems; mass conservation holds. All three laws
+agree with the prior lanes' receipts at their scales. Finite evidence
+for the type's finite identities; no branch theorem changes status;
+the flux gate remains a reviewed conditional criterion.
+step interval [lo, lo+4] has exactly five values
+  for every prefix).
+- **Per-length counts, lengths 1–22, total 312,346,960** — identical at
+  every length to the G2 census merged counts and to the re-aggregated
+  joint-gate shard sums, now obtained three independent window-free ways
+  (DP over (j, A); C streaming enumeration of every word; brute-force
+  generation to length 12 with 500 of 500 sampled least realizers
+  orbit-verified). The windowed scan's saturation is confirmed as a
+  window artefact (at length 10 the window saw 1,199 words; the true
+  count is 2,380, and true counts grow at every subsequent length).
+- **Growth:** per-length ratios are 2.02–3.12 over lengths 11–22 and
+  stay in [2.2000, 3.3238] over lengths 23–200 (DP extension, exact
+  integers; count(200) has 88 digits); geometric-mean ratio ≈ 2.79 over
+  lengths 23–200.
+- **Verdict: the proposed transfer of the reverse-tree bound
+  (13/5)(1.34)^t to forward first-crossing counts is REFUTED in the
+  computed range.** At length 22 the forward count exceeds the bound's
+  value by a factor ≈ 122,938; at length 200 by ≈ 4.79 × 10^61; the
+  per-step ratio gap (≥ 2.20 against 1.34, sustained over 178 lengths)
+  is the mechanism — forward counts range over all residue classes and
+  endpoints, while P_t(y) counts predecessors of one fixed endpoint.
+  Consistent with §22's H-2 refutation of the DP-identity form of the
+  transfer. Finite-range refutation of the growth-rate statement; no
+  asymptotic rate is claimed. For the uncapped definition the question
+  does not pose (count infinite). No branch theorem changes status;
+  P1/P2 remain open and conditional. (Numbering note: two addenda above
+  carry §24 — the F-1 extraction and the two-papers review; this
+  addendum is §25, append-only, no renumbering.)
+
+## §25 — Haar-to-integer trace comparison attacked: naive form refuted, blank sharpened to ML-1 ∧ ML-2 (Dec 31, 2026)
+
+The named High-priority blank HAAR-TO-INTEGER TRACE COMPARISON
+(§14) was attacked at paper level with exact finite support after
+Paper Q's sharpening (§24). Full record:
+`docs/HAAR-INTEGER-TRACE-20261231.md`; receipts (driver + exact
+output, prod3 and vm1 byte-identical) under
+`results/haar-integer-trace-20261231/`.
+
+- **The blank, exact form.** The branch needs, for some
+  p ∈ (1, 2): Σ_{a ∈ W_R} (a·d_a)^p ≤ Φ_R(ρ) + o(R^p), with Φ_R
+  Haar-controlled at scale o(R^p) — the consuming step is the
+  occupation criterion via its sufficient form
+  Σ (a·d_a)^p = o(R^p). The band-max target and the cycle-flux
+  gate do NOT consume this blank (both are statements about d_a
+  directly). The p-range of the sufficient form and Paper Q's
+  subcritical range now coincide exactly.
+- **REFUTED — the naive form.** "Stationary equation (a.e.) +
+  ρ ∈ L^p, p < 2 ⇒ bounds on the density's values at integers"
+  is false as stated: the equation, the L^p norms, and all
+  cylinder integrals are invariants of the a.e. equivalence
+  class, the integers are Haar-null, and g(n) is not ρ(n) — it
+  reaches the envelope representative E only through the
+  envelope theorem (peer claim). Any valid comparison must
+  route through the envelope construction, not through ρ
+  pointwise.
+- **The reviewed spike IS excluded by the equation — at Q4's
+  step.** The §15 (B) spike lies in L^2; Paper Q's squaring
+  argument applies to any L^2 stationary density (∫a² = ¼∫ρ²,
+  ∫b² = ¾∫ρ², support overlap forces ∫ab > 0, squaring forces
+  ∫ab = 0). So the equation excludes the spike, but only as an
+  L^2 statement: it yields no subcritical trace information,
+  and the true representative E is itself infinite on a dense
+  null G_delta — pointwise integer control comes from the
+  arithmetic definition of g, not from the equation.
+- **SHARPENED BLANK — two named missing lemmas.** (ML-1,
+  arithmetic) Σ_{a ∈ W_R} (a·d_a)^p ≤ C_1 Σ_{a ∈ W_R} g(a)^p +
+  o(R^p) for some p ∈ (1, 2) — pointwise sufficient form
+  d_a ≤ C·G_a·D_a; no direction of this comparison is in the
+  branch, and the known floors are lower bounds only. (ML-2,
+  analytic) window-uniform Cesàro trace approximation:
+  Σ_{a ∈ W_R} |g(a) − ρ̄_{k(R)}(a)|^p = o(R^p) for some
+  k(R) with 3^{k(R)} = O(R); the envelope corollary supplies
+  only the per-integer Cesàro limit, no rate, no uniformity —
+  insufficient by the counting in the record. ML-1 ∧ ML-2
+  implies the comparison (global cylinder bound
+  Σ_v ρ_k(v)^p ≤ C_p 3^k makes the Haar side O(R) = o(R^p));
+  at p ≥ 2 the route is closed by Q4, not merely unproved.
+- **Finite checks (exact, prod3 + vm1 byte-identical; driver
+  sha 151916d9…, output sha 043acef1…).** N_k reproduced to
+  k = 4 and extended: N_5 ≈ 3.5342; ‖ρ_k‖_{3/2}^{3/2} rising
+  1.276 → 1.725 (k = 1..5). Window sums Σ_{W_R} ρ_k(a)² =
+  8.80 / 93.34 / 118.04 at R = 27 / 81 / 243 — O(R), as the
+  (CMP) numerology requires. Successive-level window movement
+  is not small against the window sums (ratios 0.66 / 0.075 /
+  0.34), and at fixed integers successive differences do not
+  decrease monotonically (n = 13: 0.571, 0.827, 0.303, 1.122) —
+  the finite shadow of ML-2's missing uniformity. A
+  mass-preserving redistribution inside one level-4 cylinder
+  leaves ρ_3 unchanged, moves level-4 values by O(1) factors,
+  costs Δ‖ρ_4‖_2² = −0.000402 exactly, and breaks the
+  finite-level recursion at 6 of 81 residues — the finite
+  shadow of the representative obstruction. Finite shadows
+  only; no theorem changes status; ML-1 and ML-2 are OPEN,
+  ML-1 beneath D1, ML-2 beneath the envelope qualification.
+
+> **Numbering erratum (Dec 31, 2026):** three addenda landed
+> under §25 in parallel lanes — the F-3 UnitDiagonalDefect
+> addendum, the F-4 window-free count addendum, and the
+> Haar-to-integer trace addendum immediately above. All three
+> texts are intact and append-only; the Haar addendum is the
+> one whose record is `docs/HAAR-INTEGER-TRACE-20261231.md`.
+> No renumbering, per the branch's append-only discipline
+> (same treatment as the duplicate §22/§23 numberings).
