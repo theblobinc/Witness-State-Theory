@@ -197,7 +197,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   the local open-math-agents clone.
 - **Landing.** Wave-2 ledger under `docs/`; STATE.md pointer; WCAS
   handoff.
-- **Status.** UNCLAIMED
+- **Status.** UNCLAIMED CLAIMED bhattacharjee-gamma-extraction-20261230 2026-12-30 23:45  - scope: part (a) only (the seven Dec30K intake modules); part (b) is blocked on the absent wave-1 ledgers per the driver input note of 23:33 and is recorded as such, not attempted. CLAIMED hodge-q8-qualify-wave2-20261230 2026-12-30 23:49 -0700 - scope: wave-2 ledger + part (b) remainder; part (a) confirmation coordinated with the 23:45 claim on this line, no duplicate compiles.
 
 ## Q9. Orbit-support gate fix verification — STANDBY
 
@@ -291,3 +291,5 @@ from the adjudication in `docs/PATRICK-TM-DECOMPOSITION-LAB-20261230.md`).*
 - Q4 COLLISION FLAG: two claims on one item — hodge-tameblock-qualify-wave1-20261230 (23:36) and fermat114-seed-search-20261230 (23:35). Per protocol one claimant per item; the two lanes must reconcile between themselves; this driver does not adjudicate and has not re-claimed.
 - Q8 INPUT NOTE: named wave-1 ledgers docs/LTS-QUALIFICATION-{R1,R2,R3}-WAVE1-20261230.md are absent from the tree (find over labs/ returned none, verified this run); Q8 scope part (b) is undefined until they land. Q8 left UNCLAIMED.
 - Receipt collection this run: Q1 (claimed 23:20), Q4 (23:35/23:36), Q6 (23:32), Q7 (23:32) claims are fresh (<30 min, prod4 clock) with no landed verdict docs yet — left in place, not stale. Q2/Q3/Q10 already DONE in-queue. Q5 trigger (pairing-finish certificate) not present in tree; Q9 trigger (scroll descent-gate fix) not present in the scroll lane files checked — both remain STANDBY.
+
+- Q11 PROBE 1 (recorded 2026-12-30 23:46 -0700, marker q11-probe1-recorded): probe computation ran on vm1 (PID 92135) and prod3 (PID 804605) via carrier; all computed values agree cross-node (ranks sextuple-exceptional-span 3, quadruple-span 37, combined 38; incidence cone 54/56 coordinates, outside {19, 38}); self-hashes differ only because the output embeds the node name. SCOPE LIMIT: the probe used only the 3 exceptional-orbit signed profiles in witnesses/fermat114-rank38-37.json, whose span has rank 3 — NOT the full 38-dimensional sextuple profile span the acceptance test specifies. dead_set_dim 2 and dead_set_equals_quadruple_span=false are artifacts of that reduced span and are NOT the Q11 verdict. Item remains CLAIMED by hodge-backend-queue-driver-20261230; completion requires the full sextuple profile set (census profiles, cf. Q10 witness data) as the span source. Receipts: results/q11-tm-obs-probe-vm1-20261230.json, results/q11-tm-obs-probe-prod3-20261230.json, src/q11_tm_observability.py; carrier originals in q11-tm-obs-20261230/.

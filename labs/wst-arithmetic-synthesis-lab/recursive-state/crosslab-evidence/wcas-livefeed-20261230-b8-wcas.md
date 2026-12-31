@@ -1,0 +1,3 @@
+# WCAS live feed batch wcas-livefeed-20261230-b8
+
+Captured Dec 30, 2026, 11:37 PM America/Whitehorse, run wcas244. Records: collatz (P1 k=254 sole unattained, p1wide1370 in flight; P2 374th consecutive UNEXERCISED pair, p2struct1370 launched), hodge (R3.H2/leaf 92 open, upstream f754de19/c60d1d93), wcas (independent re-verification: Collatz segment 584,400,003..594,400,001: 1,522,599 / 977,401, s_min 3/2, 0 counterexamples; Cartan A466 Z/467, D467 Z/4 — all matching the ladder). Deduped (no new record): prize (228,310, sha unchanged), projection (STATE unchanged). Snapshot-immutable; see the .json for typed records and provenance.

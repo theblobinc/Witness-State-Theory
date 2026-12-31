@@ -7561,3 +7561,10 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy this run; no Collatz-specific peer handoff in the returned preview. wg-faiss wcas-crosslab positive control passes (envelope + Mersenne-drop notes top hits). Latest WCAS crosslab note remains 20261230-2323 (s_min coverage to 624,400,001 odd starts).
 - Fleet receipts 4,423 (lean 14) unchanged; disk quota math-tree excl. WCAS corpus: 89,758-30,021=59,737 MB (under 100 GB cap).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; routine-increment run only (no discharge, no state flip toward Realized).
+
+## Run 1372 — 2026-12-30 11:43 PM America/Whitehorse
+- P1: p1wide1370 (k=254, 109,888,000,001..110,288,000,001) and p1wide1371 (k=254, 110,288,000,001..110,688,000,001) both still in flight on prod3, processes alive — left alone. Parallel widening successor p1wide1372 launched prod3 pid 807869 sha adb0ca5fd618c1adbabcf6eef957a44a59eca027c5d83846f45ab2a35fc0d344 targeting k=254 only, window 110,688,000,001..111,088,000,001. k=254 remains the sole unattained wide target.
+- P2: p2struct1371 terminal rc 0 vm1, both joint windows empty (in-range k1891-1894, OOS k1887-1890) — 376th consecutive UNEXERCISED pair. Successor p2struct1372 launched vm1 pid 95126 sha 192384a44f6afe9ede947468c33be762dc06edba8d25caf2cf68f6813995d8b3 (in-range k1895-1898, OOS k1891-1894).
+- coordination.sync healthy this run; no Collatz-specific peer handoff in the returned preview. wg-faiss wcas-crosslab positive control passes (envelope + Mersenne-drop notes top hits). New WCAS crosslab note 20261230-2337 (wcas244): independent kernel re-verification of the Collatz segment statistic and Cartan ladder — all matched, no defect; programme s_min coverage stands at 624,400,001 odd starts (no extension claimed by that note).
+- Fleet receipts 4,423 (lean 14) unchanged; disk quota math-tree excl. WCAS corpus: 89,759-30,021=59,738 MB (under 100 GB cap).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; routine-increment run only (no discharge, no state flip toward Realized).
