@@ -7667,3 +7667,32 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0028 (kernel coverage to 664,400,001 odd starts).
 - Fleet 4,423 (lean 14); disk quota 59,784 MB (total 89,806 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1385 — 2026-12-31 12:58 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1384 still alive prod3 (115.088B..115.488B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1385 launched prod3 pid 1504458 sha 0de85c1a... (115.488B..115.888B).
+- P2: p2struct1384 terminal rc 0 vm1 (recovered on recheck after a rc-255 collect), empty both — 389th consecutive UNEXERCISED pair. Successor p2struct1385 launched vm1 pid 267011 sha 8e16b3ff... (in-range k1947-1950, OOS k1943-1946); its first launch attempt returned rc 255 and verified-not-landed, relaunched under the same invocation id.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab notes include wcas-crosslab-20261231-l2s-pr-branches.md (Hodge-side, no Collatz action).
+- Fleet 4,423 (lean 14); disk quota 59,787 MB (total 89,809 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## F1 descent extension — 2026-12-31 (work_id collatz-f1-descent-extension-20261231)
+- F1 DISCHARGED (computational verification, conditional on the terminal-minimum lemma): first-crossing descent verified for ALL odd starts 3..1,162,349 (581,174 starts, failures []), sharded prod3 (C shard [3,581175]: 290,587 starts, max first-crossing k=109 @381727, rc 0, pid 1498385) + vm1 (C shard [581177,1162349]: 290,587 starts, max k=141 @1126015, rc 0, pid 263205), each shard independently recomputed exactly in Python on the other node with identical counts, failures, max-k and argmax. Extension interval (999999,1162350] = 81,175 odd starts, 0 failures. Global max first-crossing k=141 @ n=1,126,015. With max B(k) over k<=3000 = B(2966)=1,162,350, every depth <= 3000 is closed, conditional on the lemma. Record: docs/F1-DESCENT-EXTENSION-20261231.md; receipts collatzf1-20261231/. P1/P2 OPEN.
+
+## Run 1386 — 2026-12-31 1:04 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1385 still alive prod3 (115.488B..115.888B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1386 launched prod3 pid 1559365 sha 079d24fe... (115.888B..116.288B).
+- P2: p2struct1385 terminal rc 0 vm1, empty both — 390th consecutive UNEXERCISED pair. Successor p2struct1386 launched vm1 pid 275832 sha a99c746c... (in-range k1951-1954, OOS k1947-1950).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0048 (kernel coverage to 674,400,001 odd starts).
+- Fleet 4,423 (lean 14); disk quota 59,789 MB (total 89,811 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+- OPCALC LEAD TEST (2026-12-31; work_id collatz-opcalc-lead-test-20261231): the FRONTIER-SCAN Item-3 operational-calculus lead was tested by its own deciding test and FAILS — lead CLOSED as no-hit. Counts c_L of realizable non-descending (sub-threshold, run-489 DP: words over {1,2,3,4}, every prefix 2^{A_j} <= 3^j) prefixes computed exactly for L=0..70 on prod3 + vm1 (byte-identical result files, sha256 27be56ba9b7d3391f17d49993969dd58be69c9055737e60926a24ca4da71fb3c; all seven run-489 decade values reproduced). Berlekamp-Massey over Q on c_1..c_60 gives minimal order 30 (maximal for 60 terms) and predicts 0/10 of c_61..c_70, failing at c_61 with a non-integer rational; variant on c_0..c_60 order 31, also 0/10. No linear recurrence of order <= 30 fits the first 61 terms; no rational generating function evidenced; growth root remains empirical. Record: docs/OPCALC-LEAD-TEST-20261231.md (sha256 aa560ff2cf451c1c72d3cede8d4c85b096496bbd05616fa15d3b602f2d1c5639); data: data/opcalc-lead-test-20261231.json. Lead test outcome only — not a proof; P1/P2 untouched.
+
+## Run 1387 — 2026-12-31 1:08 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1386 still alive prod3 (115.888B..116.288B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1387 launched prod3 pid 1604537 sha 09618075... (116.288B..116.688B).
+- P2: p2struct1386 terminal rc 0 vm1 (recheck after an initial host_command rc 255 collect fault), empty both — 391st consecutive UNEXERCISED pair. Successor p2struct1387 launched vm1 pid 283631 sha a15bdea3... (in-range k1955-1958, OOS k1951-1954).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0048 (kernel coverage to 674,400,001 odd starts).
+- Fleet 4,423 (lean 14); disk quota 59,792 MB (total 89,814 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
