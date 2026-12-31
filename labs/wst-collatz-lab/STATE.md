@@ -7212,3 +7212,11 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Fleet receipts 4,341 (lean 13). Disk: math tree 89,656 MB total − corpus 30,018 MB = 59,638 MB quota usage (under 100 GB cap).
 - Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1326 in flight); P2 joint-bound node Unresolved (probe 1327 in flight). No state flip toward Realized this run.
 - Verdicts: P1 CONDITIONAL (k=240 unattained through 99,488,000,001 — obstruction-with-range widened, no attainment/discharge), P2 CONDITIONAL (331st consecutive UNEXERCISED pair; no discharge, no shrinkage). P1/P2 OPEN.
+
+## Run 1328 — 2026-12-30 7:58 PM America/Whitehorse
+- Collect (rc 0): coordination.sync healthy. P1 unit p1wide1326 (prod3, window 99,488,000,001..99,888,000,001, target k=240/A=381) STILL IN FLIGHT — process alive, no DONE/result yet; left alone per watchdog rule, no relaunch. P2 unit p2struct1327 (vm1) TERMINAL rc 0: joint-bound classes EMPTY in both ranges (in-range k1719-1722 over odd n<1,000,000; out-of-sample k1715-1718 over 1,000,003..2,000,001) — 332nd consecutive UNEXERCISED pair (zero-instance checks classified UNEXERCISED, not successful).
+- Launch (rc 0, sha read-back match): P2 p2struct1328 on vm1 pid 2818894, script sha256 da90c8848f421268f2b61c3d1b99cb91416cad4e74146222421733f75e46a98b, ranges in-range k1723-1726 + out-of-sample k1719-1722. No P1 launch (unit 1326 live).
+- wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). Latest WCAS crosslab note 20261230-1953: s_min=3 continuity segment 364,400,003..374,400,001 odd (kernel, vm1, 5,000,000 starts, 0 counterexamples in a_{k-1}=1 branch) — checked input, attributed to WCAS; cumulative continuity now to 374,400,001.
+- Fleet receipts 4,343 (lean 13). Disk: math tree 89,657 MB total − corpus 30,018 MB = 59,639 MB quota usage (under 100 GB cap).
+- Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1326 in flight); P2 joint-bound node Unresolved (probe 1328 in flight). No state flip toward Realized this run.
+- Verdicts: P1 CONDITIONAL (probe in flight; k=240 unattained through 99,488,000,001 at last terminal receipt), P2 CONDITIONAL (332nd consecutive UNEXERCISED pair; no discharge, no shrinkage). P1/P2 OPEN.

@@ -1,0 +1,13 @@
+# Minimal image carrying the genuine prooffinder engine (Python) + its data.
+# Built by Us for the container2wasm conversion; see ../wasm/README.md.
+FROM python:3.12-slim
+COPY bundle/prooffinder /opt/prooffinder/prooffinder
+COPY bundle/reduction_graph /opt/prooffinder/reduction_graph
+COPY bundle/data /opt/prooffinder/data
+COPY bundle/run_prooffinder.py bundle/verify_install.py bundle/worker.py /opt/prooffinder/
+COPY container/headline.py /opt/prooffinder/headline.py
+COPY container/entrypoint.sh /usr/local/bin/pf-entry
+RUN chmod +x /usr/local/bin/pf-entry
+WORKDIR /opt/prooffinder
+ENTRYPOINT ["/usr/local/bin/pf-entry"]
+CMD ["selfcheck"]

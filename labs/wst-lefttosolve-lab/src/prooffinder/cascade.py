@@ -169,7 +169,7 @@ def cascade_closure(graph, target):
                         stack.append((kid, d + 1))
         return best
 
-    ordered = sorted(closure, key=lambda n: (-depth(n), n))
+    ordered = sorted(closure, key=lambda n: (depth(n), n))
     return ordered, parents
 
 
