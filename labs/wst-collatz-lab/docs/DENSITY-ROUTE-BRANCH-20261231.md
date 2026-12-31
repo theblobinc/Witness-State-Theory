@@ -1,0 +1,254 @@
+# Density Route — new Collatz research branch (seeded 2026-12-31)
+
+Branch record, WST Collatz lab. Seeded Dec 31, 2026, ~10:08 AM
+America/Whitehorse, from the main chat, adopting the ChatGPT session's
+recommendation of the same morning (Hugh's standing rule, Dec 30, 2026:
+ChatGPT-session suggestions are adopted as direction automatically;
+their factual claims stay peer claims until verified by effect). The
+ChatGPT session's coordination post is event 228821 on the Collatz
+topic. This branch is an ADDITIONAL line alongside W4 universal descent,
+W7 cycle exclusion, and the P1/P2 programmes. It replaces nothing.
+
+## 1. The route's logical structure
+
+Let T be the ordinary Collatz map (T(n) = n/2 for even n, T(n) = 3n + 1
+for odd n). Define:
+
+- B(a) = { n >= 1 : T^k(n) = a for some k >= 0 } — the predecessor
+  basin of a.
+- m(n) = min over k >= 0 of T^k(n) — the minimum attained by n's orbit
+  (for an orbit that never reaches 1, the minimum over its whole
+  forward orbit).
+- S_M = { n >= 1 : m(n) >= M } — starts whose orbits never fall below M.
+- q(M) = limsup_{X -> infinity} |S_M cap [1, X)| / X — the upper natural
+  density of S_M.
+
+The route rests on two external leaves (Section 2), both peer claims:
+
+(i) Predecessor density: for every a with 3 ∤ a, B(a) has positive
+    lower natural density c(a) > 0.
+(ii) Almost-boundedness in natural density: for every f -> infinity,
+    the set of n whose orbit minimum exceeds f(n) has natural density
+    zero. A block-diagonal argument (Section 4) then gives
+    q(M) -> 0 as M -> infinity — qualitatively, with NO effective rate.
+
+The proposed contradiction: suppose N is a least counterexample (a
+least positive integer whose orbit never reaches 1). Every value on
+N's orbit is >= N (a smaller value on the orbit would itself be a
+smaller counterexample, and a value reaching 1 would make N reach 1).
+N's orbit contains a value a with 3 ∤ a (the orbit reaches an odd
+value; if that value is divisible by 3, the next odd step lands on a
+number congruent to 1 mod 3). Every n in B(a) lies in S_N: values on
+the path from n to a are themselves starts whose orbits pass through
+a, hence nonconverging, hence >= N by leastness; values after a lie on
+N's orbit, hence >= N. Therefore
+
+    c(a) <= (lower density of B(a)) <= q(N).
+
+A sufficient new research target is to prove the reverse strict
+inequality q(N) < c(a) for every prospective least counterexample N
+beyond the verified finite range (and some a on its orbit as above).
+That would contradict c(a) <= q(N) and establish universal convergence.
+
+## 2. External leaves — provenance (PEER CLAIMS, unrefereed)
+
+Leaf (i): Lech Mazur, "Positive Lower Density of Collatz Predecessors",
+ProofAtlas (proofatlas.ai), September 6, 2026, version 1.0. Claim: for
+every positive a with 3 ∤ a, P(a)(X) >= c_a X for all X >= X_a, with
+c_a > 0; corollary: either every positive integer reaches 1 or the
+exceptional set has positive lower natural density. Accompanied by a
+Lean 4 formalization; ProofAtlas reports a successful build of its
+388-file local import closure and an axiom audit using only the
+standard Lean axioms (propext, Classical.choice, Quot.sound). NOT
+human peer reviewed; no independent cold rebuild of all dependencies
+has been performed by us or, to our knowledge, reported by the source.
+Developed with AI assistance (OpenAI GPT models via Codex, ProofAtlas
+harness), disclosed by the author.
+
+Explicit constants for leaf (i): Kenny Lau (Axiom Math), "Explicit
+Positive Lower Density for the Collatz Conjecture", Hexagon
+(hexagonmath.org) 2610.00249, October 14, 2026 — a quantitative
+refinement of Mazur's construction giving explicit (X_0(t), c(t)) for
+targets t with 3 ∤ t, with an independent Lean formalization produced
+with AxiomProver (AxiomMath/CollatzPositiveDensity). Unrefereed
+repository. The explicit constants are astronomically weak: the
+density is a tower-type fraction (of order 1 / 2^(2^87640)-scale in
+the reported form) and the cutoff X_0 a tower of exponentials.
+
+Leaf (ii): Lech Mazur, "Natural-Density Almost-Bounded Collatz Orbits
+in Logarithmic Time", ProofAtlas, September 2026 (companion to the
+same author's "Explicit Positive-Density Collatz Convergence in
+Logarithmic Time", September 5/6, 2026, version 2.1, which gives an
+explicit positive fraction of starts reaching 1 within (523/50) ln n
+ordinary steps). Leaf (ii) strengthens Terence Tao's 2019 result
+("Almost all orbits of the Collatz map attain almost bounded values",
+Forum Math. Pi) from logarithmic density to natural density. Same
+status: formalization-backed per the source, unrefereed, AI-assisted,
+not independently rebuilt by us.
+
+Underlying published anchor: Tao 2019 (refereed) is logarithmic
+density; Krasikov–Lagarias 2003 gives the sublinear count X^0.84.
+Neither published result by itself supplies leaf (i) or the
+natural-density form of leaf (ii).
+
+A parallel intake lane (separate work item, main-chat directed
+Dec 31, 2026) is landing these papers in the WCAS corpus with
+provenance, verifying the elementary per-depth weight identity in our
+word formalism, and checking the LeftToSolve desk's R3 density route
+(lukmon15) against these statements. This branch does not duplicate
+that lane; it references it as a sibling work item.
+
+## 3. THE CRUX
+
+Neither external result supplies the comparison q(N) < c(a), and the
+comparison is exactly where a sign-sensitive argument must enter. For
+the 3x − 1 map, both density inputs remain plausible — inverse-basin
+weights and almost-boundedness are statements about the counting
+structure of inverse trees, which the two maps share — while
+universal convergence for 3x − 1 is FALSE (it has three known cycles
+and, empirically, three positive-density basins). Any estimate
+sign-blind between 3x + 1 and 3x − 1 that proved q(N) < c(a) for
+3x + 1 would, applied to 3x − 1, prove a false statement; therefore no
+such estimate exists, and the missing ingredient is necessarily an
+argument that uses something true of +1 and false of −1. On top of
+that, the known constants are astronomically weak on both sides:
+Lau's c(a) is a tower-type fraction with a tower-type cutoff, and
+q(M) -> 0 comes with no effective rate at all, so there is currently
+nothing quantitative to compare. This branch is therefore a research
+direction, not a near-term discharge: its work is to manufacture the
+two missing quantitative ingredients (an effective upper bound for
+q(M), and usable lower bounds c(a)) and to find where sign-sensitivity
+can enter their comparison.
+
+## 4. Audit of the route's logic as stated (Dec 31, 2026)
+
+- The step c(a) <= q(N): SOUND. Proof sketched in Section 1 (leastness
+  propagates along basin paths in both directions). It uses only
+  leaf (i) and the definition of a least counterexample.
+- The step "almost-boundedness implies q(M) -> 0 by a diagonal
+  argument": SOUND, but only under leaf (ii) in its strong form —
+  natural density, for every f -> infinity, with the exceptional set's
+  counting fraction tending to zero. The block diagonal: if
+  q(M) >= delta > 0 for all M, choose blocks (X_{k-1}, X_k] growing
+  fast enough that S_k occupies >= (delta/2) of [1, X_k] with
+  X_{k-1} <= (delta/4) X_k, and set f = k − 1 on block k; then
+  { n : m(n) > f(n) } has upper density >= delta/4, contradicting
+  leaf (ii). PROVENANCE PRECISION (the one tightening this audit
+  adds): the diagonal does NOT go through from Tao 2019 alone, whose
+  almost-boundedness is in logarithmic density with a weaker
+  threshold form. The route's q(M) -> 0 therefore rests on Mazur's
+  natural-density strengthening (leaf (ii), unrefereed), not on the
+  refereed literature alone. Recorded so the branch never cites
+  q(M) -> 0 as resting on published results.
+- The conclusion q(M) -> 0 carries NO effective rate (the diagonal is
+  non-effective), matching the crux in Section 3.
+
+## 5. First three named probes
+
+- DENS-P1 (EMPIRICAL, this record, Section 6): measure the empirical
+  q(M) curve and its log-time-window analogue over 10^8 odd starts on
+  prod3 with the branch's own orbit-minimum kernel. Evidence only: it
+  sizes the terrain any future effective bound must describe; it
+  proves nothing.
+- DENS-P2 (effective rate for q(M)): determine whether the weighted
+  inverse-orbit machinery (exact per-depth slot averages — the
+  average weight at every depth is exactly 1 in the return-word
+  formalism) can be pushed to ANY explicit upper bound on the density
+  of starts whose orbits avoid [1, M), starting at small depth where
+  the crowding/spreading bound can be made effective exactly. Success
+  criterion: one explicit bound q(M) <= g(M) with g(M) -> 0 and g
+  computed, however weak. Kill criterion: a demonstration that the
+  weight machinery's upper bounds are also sign-blind at every depth
+  (expected for the pure counting layer — the probe then re-scopes to
+  locating the first depth at which +1-specific input enters).
+- DENS-P3 (explicit c(a) evaluation + sign-sensitivity control):
+  evaluate Lau's explicit c(t) for small targets (t = 5, 7, 13, 341)
+  from the refinement's formulas, and set them beside the empirical
+  basin densities (e.g. ~94% of starts below 10^6 pass through 5) to
+  measure how much room an effective q bound has. In parallel, run
+  the identical density estimates for the 3x − 1 map, whose three
+  basins partition density: any candidate ingredient for the
+  comparison that does not separate the two maps is flagged
+  sign-blind and cannot be the crux ingredient.
+
+## 6. DENS-P1 — empirical results (EVIDENCE ONLY, not proof)
+
+Kernel: density-route/qmin_kernel.c (this lab's tree), a minimal
+extension of the WCAS Collatz segment kernel approach
+(labs/wst-arithmetic-synthesis-lab/src/kernels/collatz_kernel.c,
+Dec 30, 2026; WCAS sources untouched), measuring orbit minima under
+the ordinary map T. Executed on prod3 (never prod4), 20 shards of
+5,000,000 odd starts in parallel, u128 trajectory arithmetic with the
+WCAS kernel's overflow/step-cap discipline.
+
+Range: odd starts 1 .. 199,999,999 (step 2), starts counted
+100,000,000. Every start reached 1 within the step cap:
+not_converged = 0, overflow_aborts = 0. Maximum ordinary stopping
+time over the range: tau = 953 steps. Wall time 5.543 s (20 shards
+in parallel on prod3). Raw receipts: results.json / results.txt in
+the recurrence-share work dir density-route-20261231/ (kernel sha256
+dab0f52f5680632510c0613eca3fecb7a52beca6b45c8ccbbee50eb2f29d78b8;
+the same source is archived in this lab's tree at
+density-route/qmin_kernel.c).
+
+Starts reaching 1 within Mazur's log-time window,
+tau(n) <= (523/50) ln n: 50,766,950 of 100,000,000 — fraction
+0.507669. (Mazur's leaf-(ii)-companion theorem guarantees only some
+explicit positive fraction, tower-small; at this range the actual
+fraction inside the window is about one half.)
+
+| M | starts with full-orbit min >= M | fraction | starts with windowed min >= M | fraction |
+|---|---|---|---|---|
+| 1 | 100,000,000 | 1.000000 | 100,000,000 | 1.000000 |
+| 10 | 0 | 0.000000 | 44,679,096 | 0.446791 |
+| 100 | 0 | 0.000000 | 20,539,352 | 0.205394 |
+| 1,000 | 0 | 0.000000 | 11,964,542 | 0.119645 |
+| 10,000 | 0 | 0.000000 | 5,837,683 | 0.058377 |
+| 100,000 | 0 | 0.000000 | 2,609,547 | 0.026095 |
+| 1,000,000 | 0 | 0.000000 | 868,930 | 0.008689 |
+
+(windowed min = min over the first floor((523/50) ln n) ordinary
+steps of the orbit.)
+
+Reading of the table (evidence only): over this range every start
+reaches 1, so the full-orbit empirical q(M) is 1 at M = 1 and 0 for
+every M >= 10 — the empirical curve is degenerate exactly because the
+range is fully convergent; it carries no rate information about
+q(M) -> 0. The informative empirical object is the truncated curve:
+the fraction of starts whose orbit stays >= M throughout Mazur's
+log-time window of (523/50) ln n ordinary steps. Those fractions are
+the sizes an effective version of leaf (ii) must bound, and the
+fraction of starts reaching 1 inside the window measures how far
+above Mazur's guaranteed positive fraction the actual behaviour sits
+at this range. None of this is evidence about starts beyond the
+measured range.
+
+## 7. Relation to the existing lines
+
+- W4 (universal descent): independent. The density route would close
+  the conjecture by contradiction against a least counterexample
+  rather than by exhibiting descent; neither line's lemmas are
+  prerequisites of the other. The lab's inverse-branch gate
+  (LTS-INVERSE-BRANCH-GATE-20261231) is shared instrumentation: it
+  restricts candidate least counterexamples, which is the population
+  the comparison q(N) < c(a) must cover.
+- W7 (cycle exclusion): complementary. W7 attacks the cycle half of
+  failure (a counterexample caught in a nontrivial cycle); the
+  density route covers both failure modes at once (cycle or
+  divergence), since B(a) subset S_N holds for a on any
+  nonconverging orbit.
+- P1/P2: unaffected; the wide-search and structural programmes
+  continue. The verified finite range they extend is the range
+  beyond which this branch's comparison would have to hold.
+- Desk R3 route (lukmon15's density route on the LeftToSolve desk):
+  a sibling item owned by the parallel intake lane's statement
+  check; this branch is the lab-side research line, not a desk
+  submission.
+
+## 8. Status
+
+Branch state: OPEN, seeded Dec 31, 2026. External leaves: PEER
+CLAIMS (formalization-backed per their sources, unrefereed, not
+independently rebuilt). DENS-P1: COMPLETE (empirical, Section 6).
+DENS-P2, DENS-P3: OPEN, unstarted. No desk submission arises from
+this branch at seeding.
