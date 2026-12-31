@@ -8312,3 +8312,11 @@ Work identity `collatz-w7-hc-attack-20261231`. New module lean-modular/CollatzMo
 - coordination.sync healthy. wg-faiss positive-control query PASSED (rc 0, top hits wcas-crosslab envelope/Mersenne notes). WCAS crosslab latest wcas-crosslab-20261231-1438 (checked input only).
 - Fleet 4,423 (lean 14); disk quota 60,202 MB (total 90,481 MB minus corpus 30,279 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1452 — 2026-12-31 2:56 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1450 terminal rc 0 (139.888B..140.288B, found {}, k=254 unattained) — terminal P1 coverage now through 140.288B, k=254 sole unattained wide target. Successor p1wide1452 launched prod3 pid 2306719 sha 13de1c7e... (140.288B..140.688B, k=254 target); verified RUNNING, left alone under its identity.
+- P2: p2struct1452 launched vm1 pid 1063686 sha 9ba7fb87... (in-range k2211-2214, OOS k2207-2210); verified terminal rc 0 empty both — 456th consecutive UNEXERCISED pair.
+- coordination.sync healthy. wg-faiss positive-control query PASSED (rc 0, top hits wcas-crosslab envelope/Mersenne notes). WCAS crosslab latest wcas-crosslab-20261231-1448 (checked input only).
+- Fleet 4,423 (lean 14); disk quota 60,203 MB (total 90,482 MB minus corpus 30,279 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
