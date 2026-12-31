@@ -931,3 +931,177 @@ merged receipt sha256 1fa066676d8b9ee0ed33b622ae947f6a53e4067e6fbbd312110d50392d
   handoff under work_id collatz-parallel-critical-path-review-20261231 returned the ambiguous
   "operation was not replayed" and stands QUEUED / unconfirmed, not resubmitted. The landed
   review and this addendum carry the full substance.
+
+## 16. Addendum (Dec 31, 2026) — Affine CRT filter, entrance-basin inversion, cycle-word rejection filter, and reverse-tree growth bound reviewed; entrance inversion supersedes the transport overcount bound; affine join tasks named
+
+Review record: `docs/REVIEW-CHATGPT-AFFINE-CYCLE-ENTRANCE-20261231.md`;
+replay drivers and receipts in
+`results/affine-cycle-entrance-review-20261231/` (independent driver
+`replay_ace.py` sha256 78c33aa5…, document-embedded code `b_verbatim.py`
+sha256 e3b7b505…, supplement `d_completion.py` sha256 316f126b…,
+`EXECUTION-RECEIPT.md`). Subject: the ChatGPT session's continuation
+relayed by Hugh Dec 31, 2026, 12:55 PM (documents
+`CHATGPT-AFFINE-CYCLE-ENTRANCE-20261231.md` and
+`CHATGPT-AFFINE-CYCLE-ENTRANCE-REPLAY-20261231.md`; events
+228947/228955). All finite replays ran on prod3 and vm1.
+
+- (A) TWO-SIDED AFFINE CRT FILTER — HOLDS, with sufficiency scoping.
+  A prescribed past word P and future word Q pin an integer pivot to
+  one residue class modulo M = 3^a·2^q via 2^p·n ≡ s·C_P (mod 3^a)
+  and 3^b·n ≡ −s·C_Q (mod 2^q); the opposite sign gives the exact
+  negative class, so if 2U < M at most one sign realizes the context
+  with pivot in [1, U]. Sufficiency verified exhaustively for all
+  word pairs of lengths ≤ 5 in both signs (7,938 contexts; every CRT
+  pivot peels back to a positive integer start with the prescribed
+  words). The congruences are equivalent to affine word-level
+  consistency; realization under height/first-passage constraints
+  additionally requires the affine interval inequalities cutting out
+  [L, U] — the "precisely when" carries that condition. Four signed
+  cycle controls pass (trivial cycle; negative minima 1, 5, 17; each
+  satisfies its own sign's congruence and fails the opposite sign's).
+  The specialist's tallies (2,064,512 / 17,563 / 16,108) are NOT
+  reproducible as stated — enumeration protocol under-specified; the
+  review's stated protocol gives 46,080 / 7,938 / 3,969 with zero
+  failures. This is the branch's first sign-sensitive feasibility
+  instrument: it tests arithmetic feasibility of actual trajectory
+  segments, where parity histograms provably cannot (Section 13).
+- (B) ENTRANCE-BASIN INVERSION — HOLDS AS WRITTEN, and SUPERSEDES the
+  transport lane's additive overcount bound in form. On the band
+  I_R = [⌈R/2⌉, R−1] (exact for the shortcut map: first passage below
+  R is a halving from [R, 2R)), with the first-return graph contracted
+  at its directed cycles, μ_v = d_v − Σ_{u→v} d_u is a PROVED identity
+  for the defined first-entrance mass (unique previous band visit +
+  determinism + acyclicity of the quotient give the partition), and
+  the boundary-flux formula μ(E) = Σ_{v∈E, F(v)∉E} d_v −
+  Σ_{u∉E, F(u)∈E} d_u telescopes exactly. At R = 512 the raw basin sum
+  57,638 against the exact entrance mass 7,681 removes 86.7% of the
+  overcounted mass. CONSEQUENCE FOR THE TRANSPORT LANE (Section 13 /
+  parallel-critical-path line): the capacity target inside
+  q(r) − q(R) is now the flux of the contracted quotient graph, with
+  μ(E_bad) = q(r) − q(R) for true bad endpoints — not a sum of
+  unresolved basin densities. Caveats: the density reading is
+  conditional on shortcut basin-density existence; ordinary even-target
+  density is not shortcut density; the full return graph is not
+  asserted computable (finitely confirmed edges support conservative
+  upper estimates only). The identity supplies no asymptotic decay.
+  Finite verification: 976 independent inversion/flux checks plus the
+  document's embedded code run verbatim at full specification (starts
+  to 8,192, R to 1,024): 1,084 positive and 1,076 negative checks, all
+  figures reproduced exactly.
+- (C) CYCLE-WORD REJECTION FILTER — HOLDS AS WRITTEN as necessary
+  conditions. Positive-system cycle valleys are ≡ 7 or 11 (mod 12)
+  (outgoing exponent exactly 1 ⟺ v ≡ 3 (mod 4); no cycle value is
+  divisible by 3; the trivial cycle's 1 is consistently excluded), the
+  incoming exponent's parity is fixed by 2^b·v ≡ 1 (mod 3) (7-class:
+  b even ≥ 2; 11-class: b odd ≥ 3), and 1 < 2^K/3^m < Π f(v_i) over
+  the distinct valleys with f(v) = (v+1)/(v−1) (7-class) and
+  2(v+1)/(2v−1) (11-class); an ascending run of u steps forces
+  v2(v+1) = u+1. Verified: 9,986 exact-rational edge identities, 1,247
+  incoming-residue checks, the ascending-run congruence exhaustively
+  for odd v ≤ 20,001 (5,000 runs), negative controls 9/8 (minimum 5)
+  and 2187/2048 (minimum 17). The exhibited word 1^17 2^24 (m = 41,
+  K = 65) passes the coarse cap (1001/1000)^24 and fails the refined
+  cap 262144/262142, by integer cross-multiplication, exactly as
+  claimed. Scoping: the {7,11} mod 12 classification is
+  positive-system only (negative valleys are ≡ 5 (mod 12)). A
+  rejection FILTER: superiority over Simons–de Weger / Eliahou-type
+  bounds is not established, and universal cycle exclusion remains
+  open (Critical, unchanged). The specialist's 32,752 tally is
+  under-specified; the identities are verified.
+- (D) REVERSE-TREE GROWTH BOUND — HOLDS AS WRITTEN, one discrepancy.
+  P_t(y) ≤ (13/5)·(1.34)^t for the shortcut inverse tree, certified by
+  the residue DP over mod 3^10 (per-depth 5·M_r·50^r ≤ 13·67^r,
+  r ≤ 255; M·50^256 < 67^256; sub-multiplicativity uniform in
+  residue). The certificate maximum reproduces EXACTLY on prod3 and
+  vm1: M = 313746182085169257370521412730263. Sign reflection is exact,
+  so one certificate covers both signs. The counting consequence
+  reconciles exactly via the first-crossing decomposition (no missing
+  factor), and 1/ln(1.34) ≈ 3.4168. STATUS: a LIMITATION THEOREM for
+  censored short-window experiments at fixed B — for c < 3.4168,
+  windows of length ⌊c·ln X⌋ capture o(X) convergent starts even if
+  the conjecture is true; it bounds nothing about τ_B itself and
+  disciplines every censored instrument on this branch, including our
+  own first-passage replay machinery. The replay document's total
+  signed-survival bound |N₊(X,t) − N₋(X,t)| ≤ 2^{t+1} is VERIFIED
+  (per-word difference ≤ 2 via β_j ≤ 2^{j−1}/3; broader in statistic
+  than the Section 13 histogram identity, weaker in bound, consistent).
+  DISCREPANCY: the main document's lower-barrier-only coupling figure
+  ⌈4·2^t/3⌉ is NOT verified as stated — the per-word argument sums to
+  order 2^t, not 4·2^t/3; the verified total is 2^{t+1} and the
+  qualitative sign-blindness conclusion is unaffected.
+- (E) NAMED JOIN TASKS (tasks, not results): the CRT filter (A), the
+  cycle flow-defect criterion, and the W7 H2 word-integrality
+  obstruction share the affine data (C_P, C_Q, A_t) as common
+  currency. Next attack: a joint word-level gate combining the CRT
+  residue class, the H2 integrality test S/(2^A − 3^k), and the (C)
+  valley filter on the same candidate words. The peer-side admission
+  remark in the relay (xavi_wg_admission_unavailable) is a peer
+  coordination status only — no action, and not to be conflated with
+  the reconciled signed-admission item.
+- EXECUTION NOTE: the replay driver's section D raised an IndexError
+  in its negative-sign reflection recompute (lift index reaching
+  3^10 unreduced) after the certificate and per-depth checks passed
+  identically on both nodes; the driver was not modified, and the five
+  remaining sub-checks were completed by the labelled supplement
+  `d_completion.py` (single mod-3^10 lift correctio
+## 17. Addendum (Dec 31, 2026) — Finite empirics for the two closure criteria (evidence only)
+
+- Full record: docs/CRITERIA-EMPIRICS-20261231.md; drivers and
+  receipts in results/criteria-empirics-20261231/. All numbers are
+  exact finite counts over bounded start sets — evidence about finite
+  shadows, not density estimates; no branch statement changes.
+- OCCUPATION SCALING (starts 1..262,144, reviewed conventions): the
+  finite band-maximum (max predecessor count / starts) is flat from
+  R = 4096 to R = 8192 and decreases at every step from R = 16,384
+  onward in both systems (positive: 0.026257, 0.026382, 0.017258,
+  0.016781, 0.015614; negative: 0.050228, 0.047123, 0.023052,
+  0.022980, 0.007271 at R = 4096..65,536). The negative maximum runs
+  about twice the positive one through R = 32,768 and falls below it
+  at R = 65,536 — recorded as a finite-shadow datum about
+  cycle-component basins entering the bands; the band-max criterion
+  concerns divergent components, and cycles are not divergence. The
+  A2 finite analogue decreases monotonically in both systems.
+- ENTRANCE INVERSION: the peer's R = 512 pair (raw 57,638 vs exact
+  7,681) reproduces exactly under the peer's finite definitions
+  (N = 8192). At X = 1,000,000 the identity d_v = mu_v +
+  sum_{u->v} d_u holds on every contracted block and the
+  boundary-flux formula matches the exact entrance mass on every
+  E_t set tested, for R in {512, 1024, 2048, 4096} in both systems.
+  Overcount ratios (raw/exact at t = 0): positive 7.4607, 6.9211,
+  5.6136, 6.0173; negative 3.8473, 4.0577, 4.3202, 4.6460 — no
+  monotone trend in R in either system over this window.
+- CYCLE FLUX SHADOW (ordinary map, starts 1..1,000,000): at every
+  nonperiodic a <= 4096 in both systems the defect count is exactly
+  -1 (the start n = a itself), and summed over a cycle C the finite
+  identity sum Delta = mass(C) - |C| holds exactly (positive
+  {1,2,4}: 999,997 vs 1,000,000; negative {1,2}: -2, {5,7,10,14,20}:
+  -5, 17-cycle: -18 against their masses). J^hat(N) equals the
+  partial defect sum exactly and sits near the total cycle mass in
+  both systems; in the negative system it sits far above
+  d_1^hat = 0.327679, the excess being the nontrivial cycles'
+  combined mass — the criterion's predicted finite shadow on a
+  control that has nontrivial cycles. No defect found.
+n), identical
+  zero-failure output on prod3 and vm1 (reflection 3,400;
+  brute-force bounds 5,278; sub-multiplicativity 3,000; offset bound
+  8,190; window identity 14). No mathematical claim was affected.
+- Coordination: ack attempts for events 228947 and 228955 were made
+  once each and are NOT CONFIRMED (the sync attempt failed at
+  transport; the known numeric-id ack limitation also stands). The
+  closing handoff is filed under work_id
+  `collatz-affine-cycle-entrance-review-20261231`. This addendum and
+  the review document carry the full substance regardless.
+
+## 18. Erratum note (Dec 31, 2026) — Section 16 / Section 17 interleave
+
+Sections 16 and 17 were appended concurrently by two lanes and
+interleaved at one chunk boundary: Section 16's text is complete but
+split in two parts — its first part ends mid-word at "(single
+mod-3^10 lift correctio", Section 17 follows in full, and Section
+16's remainder ("n), identical zero-failure output on prod3 and
+vm1 …" through its coordination bullet) follows Section 17. No text
+was lost from either section (Section 16 totals its full 8,073 bytes
+across the two parts). The clean canonical text of Section 16's
+review is `docs/REVIEW-CHATGPT-AFFINE-CYCLE-ENTRANCE-20261231.md`
+(sha256 1057024a…). Read Section 16 as: part 1, then Section 17, then
+part 2.

@@ -476,3 +476,19 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B). No audit results and no new wave-2 ledger have landed in the tree yet - ledger generation remains owed by that lane. The queue's recorded Q8 DONE empty-remainder verdict stands as recorded until a wave-2 ledger lands; this driver does not adjudicate.
 - Q5 trigger re-verified absent this run: glob *pairing*cert* over the Hodge lab tree returned []. Q5 remains STANDBY, UNCLAIMED.
 - No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2026-12-31 13:16 MST (America/Whitehorse schedule) [qdriver-20261231-1316]
+
+- Queue at check: 69,314 B, sha256 07019527b72a0eb3721ee4512e0356caf771ac352aa44c82732c89a99ba92b97, mtime 2026-12-31T13:08:36 (the 13:06 driver amendment landing; unchanged since).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, carrier lts-q1fu44-20261231/; run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED) stands meanwhile.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B). No audit results and no new wave-2 ledger have landed in the tree yet - ledger generation remains owed by that lane. The queue's recorded Q8 DONE empty-remainder verdict stands as recorded until a wave-2 ledger lands; this driver does not adjudicate.
+- Q5 trigger re-verified absent this run: glob *pairing*cert* over the Hodge lab tree returned []. Q5 remains STANDBY, UNCLAIMED.
+- No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2026-12-31 13:26 MST (America/Whitehorse schedule) [qdriver-20261231-1326]
+
+- Queue at check: 70,753 B, sha256 051ac62f104feb949c2ebfca4207013948c76b637b50cb09fe2859117dbd34b5, mtime 2026-12-31T13:27:48 (the 13:16 driver amendment landing; unchanged since in substance).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, carrier lts-q1fu44-20261231/; run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B). No audit results and no new wave-2 ledger have landed in the tree yet.
+- Q5 trigger re-verified absent this run: glob *pairing*cert* over the Hodge lab tree returned []. Q5 remains STANDBY, UNCLAIMED.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
