@@ -58,7 +58,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   failure), not a verdict.
 - **Landing.** Verdict doc under `docs/` + results JSON in the Hodge tree;
   STATE.md pointer; WCAS handoff (minimal shape).
-- **Status.** UNCLAIMED CLAIMED bhattacharjee-gamma-extraction-20261230 2026-12-30 23:20 -0700
+- **Status.** UNCLAIMED CLAIMED bhattacharjee-gamma-extraction-20261230 2026-12-30 23:20 -0700 DONE (2026-12-30 23:47 -0700, bhattacharjee-gamma-extraction-20261230) - verdict: FU44 sign/pairing claims CONFIRMED: annihilator identities (all six quadrics) and the pairing identity verified over Q by independent cross-node (prod3+vm1) exact substitution of the preserved certificates, result JSONs byte-identical (sha 3718a6db); Q(P,P) = +16 follows under the plane-calibrated normalization given tau(detHess) != 0 (Dixon rank receipt + classical Hilbert series); the numpy route all_verified=false is adjudicated a synthesis artefact. Receipts: docs/FU44-XNODE-VERIFICATION-20261230.md (sha eb950566), docs/FU44-XNODE-RESULTS-20261230.json; share folder bhatt-gamma-20261230/.
 
 ## Q2. Half-defect source-side chain tuples z(2), z(3) (Fermat-114 host)
 
@@ -120,7 +120,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   the degrees nearest 114 sharing the 3·19 exceptional factor structure.
 - **Landing.** Probe doc under `docs/` + witness JSON; STATE.md pointer;
   WCAS handoff.
-- **Status.** UNCLAIMED CLAIMED hodge-tameblock-qualify-wave1-20261230 2026-12-30 23:36 -0700 CLAIMED fermat114-seed-search-20261230 2026-12-30 23:35 -0700
+- **Status.** UNCLAIMED CLAIMED hodge-tameblock-qualify-wave1-20261230 2026-12-30 23:36 -0700 CLAIMED fermat114-seed-search-20261230 2026-12-30 23:35 -0700 DONE (2026-12-30 23:41 -0700, completed by hodge-q4-conductor-twist-finish-20261230 under the tameblock claim) - verdicts: 114 control HOLDS (conductor 3, gamma^2 = -3, Gauss sum verified exactly); 57, 76, 171, 228 NO EXCEPTIONAL STRUCTURE (0 exceptional sextuples each); cross-node byte-identical output sha c4de77643018f059571d41f63e5b57625031404832f0ee5d477f9dce53a348f6; doc docs/CONDUCTOR-TWIST-GENERALITY-PROBE-20261230.md sha d4d27b14a5ce2d397bf19fe14bd443458deb979e8712862ad2de199c4af2d927; results/conductor-twist-probe-20261230.json; script src/conductor_twist_probe_q4.py sha 8ac73a66d4635d0af6ae78ff636121e0e5871a84c9a5410f9149c068c1d15eaa.
 
 ## Q5. Pairing-finish certificate verification — STANDBY
 
@@ -282,3 +282,12 @@ constraint.*
 
 *Q11 appended Dec 30, 2026 (work_id `patrick-tm-decomposition-lab-20261230`,
 from the adjudication in `docs/PATRICK-TM-DECOMPOSITION-LAB-20261230.md`).*
+
+
+---
+
+## Driver amendment — backend queue driver run 2026-12-30 23:33 (America/Whitehorse schedule)
+- Q11 CLAIMED hodge-backend-queue-driver-20261230 2026-12-30 23:44 -0700 — work_id hodge-q11-tm-observability-20261230; exact-Q observability computation launched detached on vm1 + prod3 via carrier share q11-tm-obs-20261230/; receipts q11-out-vm1.json / q11-out-prod3.json on the share, verdict recorded here on collection.
+- Q4 COLLISION FLAG: two claims on one item — hodge-tameblock-qualify-wave1-20261230 (23:36) and fermat114-seed-search-20261230 (23:35). Per protocol one claimant per item; the two lanes must reconcile between themselves; this driver does not adjudicate and has not re-claimed.
+- Q8 INPUT NOTE: named wave-1 ledgers docs/LTS-QUALIFICATION-{R1,R2,R3}-WAVE1-20261230.md are absent from the tree (find over labs/ returned none, verified this run); Q8 scope part (b) is undefined until they land. Q8 left UNCLAIMED.
+- Receipt collection this run: Q1 (claimed 23:20), Q4 (23:35/23:36), Q6 (23:32), Q7 (23:32) claims are fresh (<30 min, prod4 clock) with no landed verdict docs yet — left in place, not stale. Q2/Q3/Q10 already DONE in-queue. Q5 trigger (pairing-finish certificate) not present in tree; Q9 trigger (scroll descent-gate fix) not present in the scroll lane files checked — both remain STANDBY.

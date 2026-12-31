@@ -1,0 +1,23 @@
+# Conductor-twist generality probe — queue Q4 (Dec 30, 2026)
+
+**Item.** Backend work queue Q4: does the γλ phenomenon at Fermat degree 114 — the exceptional signed-profile functional λ is induced by no rational Betti class, while γλ is, with γ = ζ₁₁₄³⁸ − ζ₁₁₄⁷⁶ and γ² = −3 (the conductor-3 twist; `docs/FERMAT-114-PHAM-MARKING-20261230.md`) — occur at other Fermat degrees with a similar exceptional structure?
+
+**Claim and completion.** Claimed in the queue by `hodge-tameblock-qualify-wave1-20261230` (2026-12-30 23:36 -0700), which wrote and validated the probe script; the node launches and this landing were completed by `hodge-q4-conductor-twist-finish-20261230` under that claim.
+
+**Method.** Exact cyclotomic character computation in stdlib `fractions` arithmetic (script `src/conductor_twist_probe_q4.py`, sha256 `8ac73a66d4635d0af6ae78ff636121e0e5871a84c9a5410f9149c068c1d15eaa`, 12,206 B; staged copy verified by sha on each node before launch). Per degree d the script computes the signed-profile space, the quadruple span and its rank, the separating functional λ annihilating the quadruple span, the exceptional sextuples and their Galois orbits, and — where exceptional sextuples exist — the Galois ratio character χ(u) = λ(profile(u·w)) / λ(profile(w)), whether χ is a well-defined character independent of the orbit representative, and, if χ is a nontrivial quadratic character, its conductor f with exact Gauss-sum verification: τ(χ) ∈ ℚ(ζ_f), σ_u(τ) = χ(u)·τ for every unit u, and τ² = χ(−1)·f. Degrees probed: 57 = 3·19, 76 = 2²·19, 171 = 3²·19, 228 = 2²·3·19 — the degrees nearest 114 sharing its 3·19 exceptional factor structure — with 114 itself as the control.
+
+**Execution.** The identical script ran detached on prod3 (PID 738845) and on vm1 (PID 67568) over the degree list `114,57,76,171,228`. The two outputs are byte-identical: sha256 `c4de77643018f059571d41f63e5b57625031404832f0ee5d477f9dce53a348f6`, 2,170 B, confirmed from both nodes. The output is landed at `results/conductor-twist-probe-20261230.json`. No compute ran on prod4.
+
+## Verdicts, per degree
+
+- **Degree 114 (control) — HOLDS.** The control reproduces the known degree-114 data exactly: profile dimension 56, dim K = 38, quadruple rank 37, 108 exceptional sextuples in 3 Galois orbits of 36, with orbit representatives (1,7,78,79,86,91), (1,13,43,72,103,110), (1,13,43,80,102,103). The ratio character χ is a well-defined character, consistent across all three orbit representatives, nontrivial and quadratic, with values {+1, −1}. Its conductor is f = 3: χ mod 3 sends 1 ↦ +1 and 2 ↦ −1. The twist element satisfies γ² = −3, with minimal polynomial x² + 3, and χ(−1)·f = −3. The Gauss sum verifies exactly: σ_u(τ) = χ(u)·τ for all 36 units and τ² = −3 = χ(−1)·f.
+- **Degree 57 — NO EXCEPTIONAL STRUCTURE.** Profile dimension 28, dim K = 10, quadruple rank 9, so a separating functional exists, but the exceptional set is empty (0 exceptional sextuples). There is no exceptional functional for a twist to govern, and the γλ phenomenon does not arise.
+- **Degree 76 — NO EXCEPTIONAL STRUCTURE.** Profile dimension 37, dim K = 19, quadruple rank 18, 0 exceptional sextuples. The phenomenon does not arise.
+- **Degree 171 — NO EXCEPTIONAL STRUCTURE.** Profile dimension 85, dim K = 31, quadruple rank 28, 0 exceptional sextuples. The phenomenon does not arise. (Recorded as data: the annihilator of the quadruple span is 3-dimensional at this degree, against 1 at degree 114; the probe's twist test applies to functionals detected by exceptional sextuples, of which there are none.)
+- **Degree 228 — NO EXCEPTIONAL STRUCTURE.** Profile dimension 113, dim K = 77, quadruple rank 75, 0 exceptional sextuples. The phenomenon does not arise. (Annihilator dimension 2, recorded as data on the same basis as degree 171.)
+
+## Reading
+
+Within this probe, the conductor-twist phenomenon occurs exactly where the exceptional structure exists. At every probed neighbour of 114 sharing its factor structure, the exceptional set is empty, so there is nothing for an irrational twist to act on: the γλ twist is, so far, a degree-114 phenomenon tied to the ξ₅₇ exceptional orbits, not a generic feature of Fermat degrees with factors 3 and 19. This is exact finite computation at five degrees — computational evidence about these degrees in this profile model, not a proof about all degrees.
+
+**Receipts.** Script: `src/conductor_twist_probe_q4.py` (sha `8ac73a66…`). Results: `results/conductor-twist-probe-20261230.json` (sha `c4de7764…`). Run copies and logs remain on the recurrence share at `tbq-wave1-20261230/` (`q4-out-prod3.json`, `q4-out-vm1.json`, `q4-prod3.log`, `q4-vm1.log`).

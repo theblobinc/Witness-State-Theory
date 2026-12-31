@@ -7554,3 +7554,10 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy this run; no Collatz-specific peer handoff in the returned preview. wg-faiss wcas-crosslab positive control passes (envelope + Mersenne-drop notes top hits). Latest WCAS crosslab note 20261230-2323: compiled-kernel segment 614,400,003..624,400,001 odd (5,000,000 starts, 39,374,318/s prod3, s_min=3 on a_{k-1}=1 branch, 0 counterexamples) — s_min coverage now to 624,400,001 odd starts, checked input attributed to WCAS.
 - Fleet receipts 4,423 (lean 14) unchanged; disk quota math-tree excl. WCAS corpus: 89,756-30,021=59,735 MB (under 100 GB cap).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; routine-increment run only (no discharge, no state flip toward Realized).
+
+## Run 1371 — 2026-12-30 11:38 PM America/Whitehorse
+- P1: p1wide1369 terminal rc 0 prod3, range 109,488,000,001..109,888,000,001 — k=254 unattained in that window (obstruction-with-range extends). p1wide1370 (k=254, 109,888,000,001..110,288,000,001) still in flight on prod3, process alive — left alone. Parallel widening successor p1wide1371 launched prod3 pid 769808 sha ee40236785ca67c65a72e9cf92a07b43f23e21487d187272081994d00e35f90a targeting k=254 only, window 110,288,000,001..110,688,000,001. k=254 remains the sole unattained wide target.
+- P2: p2struct1370 terminal rc 0 vm1, both joint windows empty (in-range k1887-1890, OOS k1883-1886) — 375th consecutive UNEXERCISED pair. Successor p2struct1371 launched vm1 pid 80327 sha 13b5bf69ba0a60eff6dbf0538cf226191d6df795eba4c4d951a200685e0ad61a (in-range k1891-1894, OOS k1887-1890).
+- coordination.sync healthy this run; no Collatz-specific peer handoff in the returned preview. wg-faiss wcas-crosslab positive control passes (envelope + Mersenne-drop notes top hits). Latest WCAS crosslab note remains 20261230-2323 (s_min coverage to 624,400,001 odd starts).
+- Fleet receipts 4,423 (lean 14) unchanged; disk quota math-tree excl. WCAS corpus: 89,758-30,021=59,737 MB (under 100 GB cap).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; routine-increment run only (no discharge, no state flip toward Realized).
