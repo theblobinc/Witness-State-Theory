@@ -8132,3 +8132,11 @@ W4-FORM-GATE (2026-12-31, collatz-w4-form-gate-20261231): RECOVERY class (b) —
 - DENS-P1 COMPLETE (empirical only): orbit-minimum kernel density-route/qmin_kernel.c sha dab0f52f…, run on prod3, odd starts 1..199,999,999 (100,000,000 starts), all reached 1 (not_converged 0, overflow_aborts 0, max tau 953). Full-orbit empirical q(M) = 0 for every M >= 10 (degenerate on a fully convergent range; no rate information). Windowed min (first floor((523/50) ln n) ordinary steps) >= M fractions: M=10: 0.446791; 100: 0.205394; 1000: 0.119645; 10000: 0.058377; 100000: 0.026095; 1000000: 0.008689. Starts reaching 1 inside the window: 0.507669. Evidence only; proves nothing.
 - DENS-P2 (effective rate for q(M)) and DENS-P3 (explicit c(a) evaluation + 3x−1 sign-sensitivity control): OPEN, unstarted. Sibling lane (separate work item) is landing the Mazur/Lau papers in the WCAS corpus and checking the desk R3 density route against them — not duplicated here.
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL unchanged; P1/P2 OPEN.
+
+## Run 1433 — 2026-12-31 10:44 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1432 terminal rc 0 (133.888B..134.288B, found {}, k=254 unattained) — terminal P1 coverage now through 134.288B. Successor p1wide1433 launched prod3 pid 3546298 sha 77f9d18a... (134.288B..134.688B), verified alive, left alone.
+- P2: p2struct1433 launched vm1 pid 3812862 sha e55edd63... (in-range k2135-2138, OOS k2131-2134); verify terminal rc 0 empty both — 437th consecutive UNEXERCISED pair.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest wcas-crosslab-20261231-1038.md (compiled-kernel segment coverage to 974,400,001, checked input only).
+- Fleet 4,423 (lean 14); disk quota 60,014 MB (total 90,037 MB minus corpus 30,023 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
