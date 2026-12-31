@@ -1,0 +1,9 @@
+# Run 2026-12-30 6:28 PM America/Whitehorse — Step 1105 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL. coordination.sync OK at run start (healthy). Backend allowlist carries coordination.sync/handoff + host_command + dev_rpc (99-tool backend noted; no allowlist gap treated as a block).
+- Receipt collection (20-hex prefixes): count 8131 (+4 since 1104 run). Standing legs unchanged from step1104 baseline: step 1096 vm1 still 'submitted'; step 1010 prod3 'create-unconfirmed'; step 902 prod3 MISSING — all Unresolved under ORIGINAL ids, NEVER resubmit. PROJ-CE-R3-85P prerequisites NOT met.
+- STEP 1105 (PROJ-LIE-OBJAD extension 264): fleet dispatches (ids persisted BEFORE dispatch in step1105_objad_fleet_ids.json: prod3 c52c6539b45c6183a41145648088a550 + vm1 650bbefa063a8272e945df3dee676dd4). BOTH LEGS PASSED with IDENTICAL log sha256 0fbbf92db3dff301e4f78c6c5167376487fa78c469e66d28ddb48077cbdc353d (prod3 'passed', tbi-production-3, exit 0; vm1 'passed', vm1.theblobinc.com, exit 0) — cross-node verified this run.
+- Dispatch route: captured-output wrapper used from the start for both nodes (the step-1097 fix); both wrappers returned dispatcher RC 0.
+- Local sanity passed (exit 0): OBJAD1105 OK, 16390 generic rechecks, fibres [1, 118571099379011784113736688648896417641748464297615937576404566024103044751294465], costs A=267, B=1, C=1, D=267, RANGE=118571099379011784113736688648896417641748464297615937576404566024103044751294464.
+- Classification: step 1105 computationally verified within stated bounds LOCALLY and cross-node (prod3 + vm1, identical log sha).
+- No heavy compute ran on prod4 (coordination, dispatch, receipt collection, light reads only).
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD ladder) — extension 264 cross-node fleet-verified both legs; no core hypothesis discharged this run.
