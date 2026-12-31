@@ -7982,3 +7982,17 @@ The W5 finite probe family was extended from depths k ≤ 120 to k ≤ 2000 (doc
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab note advanced to wcas-crosslab-20261231-0343.md (compiled-kernel segment 724,400,003..734,400,001, 0 counterexamples; prod3 SSH banner timeout this WCAS run, vm1 carried rc 0) — checked input only.
 - Fleet 4,423 (lean 14); disk quota 59,872 MB (total 89,894 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+- 2026-12-31 (recovery lane, class b): collatz-w4-g2-core-attack-20261231 COMPLETE as evidence, W4-G2-CORE OPEN — census of first-crossing words extended to length 22 (312,346,960 words, prod3 merged sha 4a8ab493…): core class EMPTY at lengths 19-22, t0-gate universal there, candidate-bound violations 0, extrema unchanged (min N/E 64/23 at (1,4)); CF/lattice analyze conclusive on all 152,987 sampled+special words (condA 123,836, condB-only 29,151, CF-core empty; naive lambda1 bound refuted on 17 words); cross-node subset 6/6 shards byte-identical vm1 vs prod3, vm1 full-census merged comparison QUEUED in share staging w4g2core-20261231/. Record: docs/LTS-W4-G2-CORE-ATTACK-20261231.md sha 586233a4…
+
+## Run 1417 — 2026-12-31 3:53 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1415 terminal rc 0 (127.088B..127.488B, found {}, k=254 unattained) — terminal P1 coverage now through 127.488B. p1wide1416 (127.488B..127.888B) still alive prod3, left alone. Successor p1wide1417 launched prod3 pid 2903491 sha 96cedea6... (127.888B..128.288B), verified alive.
+- P2: p2struct1417 launched vm1 pid 1034623 sha 9a2ff8ec... (in-range k2071-2074, OOS k2067-2070); verify terminal rc 0 empty both — 421st consecutive UNEXERCISED pair.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest is wcas-crosslab-20261231-peer-report-adjudication.md (peer-claim adjudication by effect, Dec 31) — checked input only, no new segment statistic this run.
+- Fleet 4,423 (lean 14); disk quota 59,873 MB (total 89,895 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## W6 LTS submission lane — 2026-12-31 (work lts-w6-submit-20261231)
+- Desk assigned the W6 threshold-split improvement of @Twalways R2 as new reduction R4; submission file lean/CollatzConjecture.collatz_conjecture.R4.lean (sha bdf1d46f...) adapted wrapper-only and re-verified byte-for-byte on prod3: all modules rc 0, R4.main and the W6 theorems on exactly {propext, Classical.choice, Quot.sound}, sorryAx absent. Full record: docs/LTS-W6-SUBMISSION-20261231.md (sha 356d84e5...).
+- The single claim call on the root returned steps_paused (503, solved-list renewal in progress; post-attempt read takeable null, code split_late, eligibilityCheckedAt 2026-12-31T10:52:49Z). No lease issued, nothing posted; lane stopped per its brief. Re-dispatch under the same work id when the renewal completes; posting route from this VM is the GitHub PR route (VM SSH key is not among @theblobinc GitHub keys).
