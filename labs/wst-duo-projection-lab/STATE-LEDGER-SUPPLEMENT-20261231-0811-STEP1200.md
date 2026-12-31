@@ -1,0 +1,7 @@
+# STATE LEDGER SUPPLEMENT — 2026-12-31 8:11 AM America/Whitehorse — STEP 1200 — 1194/1195 CLEAN OUTFILE-ONLY PROBE
+
+Work_id: proj-step1200-advance-20261231. Receipt-verified only.
+
+- Step 1200 CLEAN probe (outfile-only evidence + /proc pid existence; no pgrep/cmdline matching — step1199 false-positive method retired) of steps 1194/1195 detached carriers: STILL RUNNING — legs_ok={(1194, 'prod3'): True, (1194, 'vm1'): True, (1195, 'prod3'): True, (1195, 'vm1'): False}, pids_alive={(1194, 'vm1'): False, (1195, 'prod3'): False, (1195, 'vm1'): True}; NOT Realized, NO resubmission while processes live. Realized 1194=True, 1195=False. Legs OK: {(1194, 'prod3'): True, (1194, 'vm1'): True, (1195, 'prod3'): True, (1195, 'vm1'): False}. Original detached route ids stand (1194: 91116a3f8691477ee170ceac9c582e3c / 315215fb0a16cfde4845daab0a1ca7cf; 1195: 266ef2cf01e594e3531dcfc16eb0dcea / e2d053d6ba21daf7f35991619a74db23), never resubmitted. Extensions 348/349 remain LOCALLY VERIFIED ONLY. Standing missing legs unchanged (20-hex d0aba6786e540e08c11e / 4f7a73033ebe255e6a62 / 257c6be1ffb215333430), never resubmitted; PROJ-CE-R3-85P not met. Disk /datastore2/xavi-wg/math = 91108297515 bytes. No heavy compute ran on prod4; no new launches (prerequisite 1194/1195 cross-node Realized not met unless stated above).
+
+Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD ladder) — clean outfile-only probe; no resubmission.
