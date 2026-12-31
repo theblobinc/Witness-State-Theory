@@ -7064,3 +7064,10 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1803 (kernel segment 154,400,003..164,400,001 odd, N=5,000,000: a_{k-1}=1 branch s_min=3, 0 counterexamples; a_{k-1}>1 branch s_min=2; 0 aborts/bailouts) — checked input, s_min continuity extends to 164,400,001.
 - Fleet 4301 receipts (lean 13); disk quota 59470 MB (total 89488 − corpus 30018), under 100 GB cap.
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only; no discharge.
+
+## Run 1307 — 2026-12-30 6:13 PM America/Whitehorse
+- collect1307 rc0: sync healthy. P1 p1wide1297 terminal rc0 on prod3, unattained {240,254} through 95,488,000,001. P2 p2struct1306 terminal rc0 on vm1, empty both ranges (311th consecutive UNEXERCISED pair; inrange k1635-1638, OOS k1631-1634) — classified UNEXERCISED, not successful.
+- launch1307 rc0: P1 p1wide1298 launched on prod3 pid 731062 sha d5f911b3…, range 95,488,000,001..95,888,000,001; P2 p2struct1307 launched on vm1 pid 2112339 sha d5264849…, inrange k1639-1642 + OOS k1635-1638 — launched in parallel.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1810 (kernel segment 164,400,003..174,400,001 odd, N=5,000,000: a_{k-1}=1 branch s_min=3, 0 counterexamples; a_{k-1}>1 branch s_min=2; 0 aborts/bailouts) — checked input, s_min continuity extends to 174,400,001.
+- Fleet 4303 receipts (lean 13); disk quota 59471 MB (total 89489 − corpus 30018), under 100 GB cap.
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only; no discharge.

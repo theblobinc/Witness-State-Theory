@@ -1,0 +1,10 @@
+# Run 2026-12-30 6:10 PM America/Whitehorse — Step 1101 watchdog (DUO Projection)
+- Adopted directive read; A.1–A.3 closed per STATE-CURRENT (steps 448/451), temporal claims scoped to ABSTRACT STACK MODEL. coordination.sync OK at run start (healthy). Backend allowlist carries coordination.sync/handoff + host_command + dev_rpc (99-tool backend noted; no allowlist gap treated as a block).
+- Receipt collection (20-hex prefixes): count 8115 (+4 since 1100 run). Standing legs unchanged from step1100 baseline (verified by direct receipt read-back this run): step 1096 vm1 still 'submitted'; step 1010 prod3 'create-unconfirmed'; step 902 prod3 MISSING — all Unresolved under ORIGINAL ids, NEVER resubmit. PROJ-CE-R3-85P prerequisites NOT met.
+- STEP 1101 (PROJ-LIE-OBJAD extension 260): fleet dispatches (ids persisted BEFORE dispatch in step1101_objad_fleet_ids.json: prod3 3ae6d9a0271ea6104b516283019bbaf8 + vm1 2eeca66bc84a1ff6a1b4ef20f2507e36). BOTH LEGS PASSED with IDENTICAL log sha256 8a8313062b0fab6598bad45da9179b69c061fe547b9b77fdb78ed26cf56c057a (prod3 'passed', tbi-production-3, exit 0; vm1 'passed', vm1.theblobinc.com, exit 0) — cross-node verified this run.
+- Dispatch route: captured-output wrapper used from the start for both nodes (the step-1097 fix); both wrappers returned dispatcher RC 0.
+- Local sanity passed (exit 0): OBJAD1101 OK, 16390 generic rechecks, fibres [1, 7410693711188236507108543040556026102609279018600996098525285376506440296955905], costs A=263, B=1, C=1, D=263, RANGE=7410693711188236507108543040556026102609279018600996098525285376506440296955904.
+- Classification: step 1101 computationally verified within stated bounds LOCALLY and cross-node (prod3 + vm1, identical log sha).
+- No heavy compute ran on prod4 (coordination, dispatch, receipt collection, light reads only).
+- Disk: /datastore2/xavi-wg/math measured this run at 89,489 MB total, under the 100 GB cap.
+- Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD ladder) — extension 260 cross-node fleet-verified both legs; no core hypothesis discharged this run.
