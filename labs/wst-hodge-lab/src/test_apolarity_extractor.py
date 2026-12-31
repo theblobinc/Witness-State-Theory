@@ -167,7 +167,7 @@ def test_closed_form_oracle_vs_engine_quartic():
 def test_rationality_gate_quintic_negative_sextic_positive():
     from apolarity_extractor import (fermat_hypersurface,
                                      fermat_monomial_rational_hodge,
-                                     poly_is_rational_hodge_target,
+                                     poly_passes_hodge_orbit_support_gate,
                                      strong_lefschetz_sigma)
     # Review's quintic counterexample monomial: alpha=(1,2,2,2,4,4)
     assert not fermat_monomial_rational_hodge((0, 1, 1, 1, 3, 3), 5)
@@ -176,7 +176,7 @@ def test_rationality_gate_quintic_negative_sextic_positive():
     basis5 = r5.piece(9)["basis_mons"]
     poly5 = {basis5[i]: v for i, v in red5.items()}
     assert (0, 1, 1, 1, 3, 3) in poly5
-    assert not poly_is_rational_hodge_target(poly5, 5)
+    assert not poly_passes_hodge_orbit_support_gate(poly5, 5)
     from apolarity_extractor import (fermat_character_orbit,
                                      rational_betti_gate_level,
                                      single_monomial_is_rational)
@@ -185,7 +185,7 @@ def test_rationality_gate_quintic_negative_sextic_positive():
     # passes orbit support but its orbit has size 2, so it is NOT a
     # rational single monomial.
     mono = {(2, 0, 2, 0, 2, 0): __import__("fractions").Fraction(1)}
-    assert poly_is_rational_hodge_target(mono, 4)
+    assert poly_passes_hodge_orbit_support_gate(mono, 4)
     assert len(fermat_character_orbit((2, 0, 2, 0, 2, 0), 4)) == 2
     assert not single_monomial_is_rational((2, 0, 2, 0, 2, 0), 4)
     assert rational_betti_gate_level(mono, 4) == "PARTIAL_ORBIT"
@@ -197,7 +197,7 @@ def test_rationality_gate_quintic_negative_sextic_positive():
     red6 = r6.reduce(strong_lefschetz_sigma(6), 12)
     basis6 = r6.piece(12)["basis_mons"]
     poly6 = {basis6[i]: v for i, v in red6.items()}
-    assert poly_is_rational_hodge_target(poly6, 6)
+    assert poly_passes_hodge_orbit_support_gate(poly6, 6)
 
 
 def test_rational_orbit_sum_apolarity():

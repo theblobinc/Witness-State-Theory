@@ -352,11 +352,6 @@ def poly_passes_hodge_orbit_support_gate(poly, hyp_deg: int) -> bool:
         fermat_monomial_rational_hodge(e, hyp_deg) for e in poly)
 
 
-# DEPRECATED alias (kept only for import compatibility): despite its
-# name it tests orbit SUPPORT only and must not be read as rational
-# Betti membership.  New callers must use
-# poly_passes_hodge_orbit_support_gate / rational_betti_gate_level.
-poly_is_rational_hodge_target = poly_passes_hodge_orbit_support_gate
 
 
 def fermat_character_orbit(exp, hyp_deg: int) -> list:
