@@ -241,3 +241,40 @@ away from discharge — no mathematical content is missing; and H2 is
 confirmed, in exact return-equation form, to have no nontrivial
 candidate in wide boxes, with its full discharge identified as the
 classical cycle problem itself rather than a gap in our machinery.
+
+
+---
+
+## Addendum (Dec 31, 2026, ~2:00 PM) — hC DISCHARGED; bookkeeping cleared
+
+Work identity `collatz-w7-hc-attack-20261231`; full record:
+`docs/LTS-W7-HC-ATTACK-20261231.md`.
+
+- **hC is proved.** New module
+  `lean-modular/CollatzModular/W7BlockClosure.lean` (sha256
+  `803041f36ea0ae09836b81e0b00a32e82efeefbc8695f7940d1acf6856bc92e2`)
+  proves `hC_holds` (hC in the exact form `bridge_of_block_decomp`
+  consumes) via the route this record named: `one_block_step`
+  (`collatzStep^[a + 1] y = (3y + 1) / 2 ^ a`, odd, for
+  `a = v2(3y + 1) ≥ 1`) collected by strong induction on the
+  remaining period (`block_decomp`, distance form:
+  `w.sum + w.length = m` exactly). Hence
+  `bridge_unconditional`: **H1 holds unconditionally in the
+  lean-modular vocabulary.** Qualification: fleet Lean
+  `wst-lean:v4.35.0` on prod3, compile rc 0, axiom audit rc 0 —
+  `hC_holds`/`bridge_unconditional`/`block_decomp` on exactly
+  `[propext, Classical.choice, Quot.sound]`, sorryAx absent, no
+  native_decide.
+- **Bookkeeping cleared.** `W7BridgeLemmas` (and the new module)
+  are wired into the root `CollatzModular.lean` import list (root
+  sha256 `caba59ac1ed7421e5b32aa492785d9af07ce1765a3fd84e3a1ebeb40331bd206`);
+  the full chain (ten modules + root + root-level audit) recompiled
+  rc 0 at every step on prod3 (receipts in staging
+  `w7-hc-attack-20261231/` on the recurrence share).
+- **Integrality form proved** (frontier-scan §22 identification):
+  `blockEq_self_integrality` — a returning word at an odd point
+  forces `3 ^ w.length < 2 ^ w.sum` and
+  `(2 ^ w.sum - 3 ^ w.length) * x = wordOffset w`, the H2
+  integrality shape with the divisibility witnessed by `x`.
+- **H2 is unchanged and now stands alone** as the only hypothesis
+  between the W7 reduction and desk step R1.H2.
