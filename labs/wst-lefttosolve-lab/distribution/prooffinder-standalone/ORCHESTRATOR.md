@@ -13,49 +13,53 @@ python3 worker.py --job job.json --out result.json
 
 `worker.py` lives at the bundle root and uses only the bundled engine and
 data. It is stateless: every job carries everything the worker needs, and
-the result file is the whole reply.
+the result file is the whole reply. Exit code 0 means the job was served;
+exit code 4 means the job was malformed or named a leaf that is not in
+the frontier queue — in both cases the result file is still written and
+carries an `"error"` field saying what was wrong.
 
 ## Job contract (input)
 
-A job is one JSON object:
+A job is one JSON object. Two kinds are served:
+
+A single leaf:
 
 ```json
-{"leaf": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R2.H2"}
+{
+  "job_id": "any-opaque-id",
+  "kind": "leaf",
+  "leaf": "wp-hodge-conjecture.R3.H2.R1.H3.R2.H1.R1.H2.R1.H2.R2.H2"
+}
 ```
 
-or a queue slice:
+A slice of the ranked probe queue:
 
 ```json
-{"leaves": ["wp-hodge-conjecture...", "wp-hodge-conjecture..."]}
+{"job_id": "any-opaque-id", "kind": "queue-slice", "offset": 0, "limit": 25}
 ```
 
-or a slice of the ranked queue by position:
-
-```json
-{"queue_offset": 0, "queue_count": 3}
-```
-
-The graph data is the bundle's own `data/` directory by default; a job may
-override it with `"graph_path"`, `"ledger_path"` and `"r3_path"` entries
+The graph data is the bundle's own `data/` directory by default; a job
+may override it with `"graph"`, `"ledger"` and `"r3_shared"` entries
 pointing at replacement data files in the same formats.
 
 ## Result contract (output)
 
-For each requested leaf the worker emits the prooffinder's own queue
-record, unchanged in shape: the leaf name, its classification (one of
-EXACT-PROBE-DEFINABLE, LEAN-DRAFTABLE, CORE-BOUND, SHELL-INTERNAL,
-UNCLASSIFIED), its route (R1, R2 or R3), its dependency chain from the
-route hypothesis down to the leaf, its closing set, the probe or action
-the classification calls for, and the statement summary taken from the
-ledger. The result file is a JSON object `{"results": [...]}` with one
-record per requested leaf, in request order. Leaves the engine does not
-know produce a record with `"error": "unknown leaf"` rather than a
-failure of the whole job.
+The result file is a JSON object with `"kind":
+"prooffinder-worker-result"`, the `"job_id"` echoed back,
+`"engine_problem": "wp-hodge-conjecture"`, the engine's
+`"shared_obstruction"` block, a `"note"` restating that worker records
+are not discharges, and `"records"`: the prooffinder queue records for
+the requested leaves, in exactly the record shape the engine writes into
+its queue output — `kind`, `leaf`, `route`, `classification`,
+`ledger_class`, `named_probe_or_strategy`, `estimated_cost_class`,
+`leverage`, `character`. For a `"leaf"` job the result also carries the
+leaf's full `"classification_record"`. For a `"queue-slice"` job it
+carries `"queue_total"` alongside the sliced records.
 
 These records are work orders, not verdicts: they say what would decide
 each leaf and what evidence a decision requires. The verdicts themselves
-are produced by doing the work — a fleet-Lean compile with its axiom
-audit, or an exact-arithmetic probe with its recomputation receipt.
+are produced by doing the work — a Lean compile with its axiom audit, or
+an exact-arithmetic probe with its recomputation receipt.
 
 ## How results come back: proof-commit candidates
 
@@ -78,5 +82,5 @@ by where the work was done:
   commit and is named.
 
 A candidate that does not clear the bar is refused with its reasons. A
-negative probe decision is a refutation of the statement as stated; it is
-recorded as a refutation, never committed as a proof.
+negative probe decision is a refutation of the statement as stated; it
+is recorded as a refutation, never committed as a proof.
