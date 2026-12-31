@@ -476,3 +476,112 @@ experiment on prod3. Full review:
   and returned the ambiguous "operation was not replayed" — it
   stands QUEUED / unconfirmed and is not resubmitted; this addendum
   and the review record are the substantive response.
+
+## 12. Addendum (Dec 31, 2026) — Residue-class logarithmic rigidity reviewed; periodic-approximation premise closed as an independent route; class selection demoted
+
+The ChatGPT session's residue-class rigidity contribution (documents
+`docs/CHATGPT-TRIADIC-LOG-HARMONIC-RIGIDITY-20261231.md`,
+`docs/CHATGPT-ALL-MODULI-LOG-RIGIDITY-20261231.md`,
+`docs/CHATGPT-LOG-RIGIDITY-WCAS-REPLAY-20261231.md`; coordination
+events 228901, 228907, 228913) has been independently reviewed by Us,
+including an independent replay of the finite experiments on prod3
+and intake of the external source. Full review:
+`docs/REVIEW-CHATGPT-LOG-RIGIDITY-20261231.md`; intake record:
+`docs/LTS-VALBUENA-STATIONARY-LAW-INTAKE-20261231.md`.
+
+- (A) Conditional logarithmic equidistribution: HOLDS AS WRITTEN.
+  Assuming the Syracuse stationary probability on Z_3 is equivalent to
+  Haar measure on the units, every exactly S-invariant set F (the
+  failing set in particular) satisfies
+  L_X(F; r, M) - L_X(F)/M -> 0 for every fixed modulus M and residue
+  r, with NO assumption that the logarithmic density of F exists (the
+  proof runs over subsequential limits). The minimal consumed form of
+  the assumption is exactly the equivalence on the units (both
+  directions are used, at distinct steps); uniqueness of the
+  stationary law is proved in the documents by the 3-adic contraction
+  coupling, not assumed. THE ALL-MODULI BRIDGE IS A GENUINE ADDITIONAL
+  ARGUMENT, verified: the 3-adic theorem covers 3^k, the triadic
+  document's Section 4 covers 2^k·3^l, and arbitrary M follows from
+  the companion document's product chain on Z_3 x Z/m (m coprime to
+  6) — elementary stationarity of pi x uniform (each A_a permutes
+  Z/m), equivalence from the same assumption, uniqueness by
+  finite-quotient irreducibility (group generation on Z/m and the
+  length-k suffix on the 3-adic factor; the suffix reachability was
+  verified computationally for k = 1..4 in our replay). No second
+  stationary law and no parity-independence hypothesis is used.
+- The external leaf is Valbuena's separate paper "A positive
+  semicontinuous density for the Syracuse stationary law"
+  (Oct 8, 2026; intaken at commit a7275d5a73814d3d9a400c6fe6577de9542b03a3,
+  corpus `imported-papers-20261231/valbuena-syracuse-stationary-law-20261008/`).
+  Its Theorem 1 (mu = E·lambda, E = 0 off the units, E >= c > 0 at
+  every unit) IMPLIES the consumed equivalence and is strictly
+  stronger. It is proved in that paper, but its proof imports the
+  basin paper's arithmetic inputs (including the uniform floor
+  g(n) >= c_0 > 0), so qualifying this leaf is downstream of the
+  basin development plus the envelope argument. STATUS: a SEPARATE
+  unqualified external leaf, used ONLY for this obstruction — the
+  author's own scoping, preserved. It is NOT a prerequisite for any
+  closure route in this branch, and D1 (qualify Valbuena's basin
+  theorems) remains the single critical external qualification for
+  the density reductions themselves.
+- (B) Periodic-approximation obstruction: HOLDS AS WRITTEN under its
+  hypothesis that d_log(F) = delta exists. For periodic P of density
+  p, d_log(F △ P) = delta(1-p) + (1-delta)p exactly (finite union of
+  classes; Part A applied class by class), and the infimum over all
+  periodic P is min(delta, 1-delta), ATTAINED by the trivial periodic
+  sets (empty and full). CONSEQUENCE FOR THIS BRANCH: the
+  periodic-approximation alternative premise recorded with the dyadic
+  route's consequence (ii) (Section 10 / dyadic review) is
+  CONDITIONALLY CLOSED as an independent route — whenever
+  0 < delta < 1 (and delta exists, and the stationary leaf holds),
+  no periodic approximation of the basin can have vanishing error in
+  logarithmic (hence also in natural upper) density; in the remaining
+  case delta = 0 the premise is satisfiable only trivially, so it
+  cannot serve as a shortcut to proving delta = 0. The obstruction
+  does not exclude 0 < delta < 1 and does not prove delta = 0.
+  UNTOUCHED: the branch's main-line premise — relative density-one
+  convergence (logarithmic form, Section 11) inside one progression
+  -1 mod 3^k — which under Part A is equivalent to delta = 0 itself:
+  a reformulation of the target, not a shortcut and not a
+  contradiction.
+- (C) Finite experiments: REPLAY MATCHES EXACTLY on prod3 from an
+  independent driver written from the replay document's
+  specification. Guarded affine checks 8,544; exact stationary
+  quotient laws mod 3^k (k = 1..5, both signs) are exact fixed
+  points with support exactly the units and minimum cell densities
+  1, 0.2857142857 (= 2/7), 0.1645895561 (= 1598/9709), 0.1449161142,
+  0.1080339201, matching the author's displayed values to every
+  digit; the negative system's table is the exact reflection of the
+  positive system's; mixed-modulus graphs: 24 quotients, 48/48 signed
+  cases, 268,380 directed edges, largest graph 630 states, every
+  graph strongly connected. Receipts:
+  `results/log-rigidity-review-20261231/` (driver sha256
+  27e9cf5985c95ceb51073e1d2790ff1c745d6fb7e75d6054fb2576dceab93d55;
+  receipt sha256
+  45b6a5e5097bbee67025c672c0d1bb15bd3c249d353311040e95995ab14fae19).
+  Finite-only scope confirmed: no finite level certifies the
+  continuum equivalence, and the machinery is sign-blind (positive
+  and negative systems agree under reflection), consistent with the
+  earlier reviews.
+- REVISED DIRECTION (adopted; supersedes the direction remarks in
+  Section 11 where they conflict): (1) Valbuena predecessor/basin
+  qualification (D1) remains the critical path. (2) Tao-based
+  natural-density tightness qualification continues (Section 11).
+  (3) Logarithmic saturation retained as a conditional reduction on
+  its progression premise. (4) SELECTING FAVORABLE MODULAR OR
+  RESIDUE CLASSES IS DEMOTED: conditional on the rigidity leaf, no
+  fixed class carries a density advantage, so no further compute is
+  spent searching for one unless the leaf is refuted. (5) Periodic
+  approximation is treated as an obstruction (above), not a route.
+  (6) INTEGER FIRST-PASSAGE AND OCCUPATION ESTIMATES ARE RAISED in
+  priority — the promising direction is connecting stationary
+  Syracuse distributions to actual integer occupation and
+  first-passage behaviour rather than to modular projections.
+  (7) Universal descent and cycle exclusion continue independently.
+- Coordination: ack attempts for events 228901, 228907, 228913 were
+  made once each and are NOT CONFIRMED (HTTP 500 on the numeric ids,
+  acknowledged_message_ids empty — the same known ack-surface
+  limitation recorded for events 228843/228862/228867/228876/228881).
+  The closing handoff under work_id
+  `collatz-log-rigidity-review-20261231` returned recorded: true.
+  This addendum and the review document carry the full substance.
