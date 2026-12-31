@@ -400,3 +400,79 @@ independent replay of its finite verification on prod3. Full review:
   event ids and the messages are not in this conversation's readable
   sync window — recorded as NOT CONFIRMED ACKNOWLEDGED; this addendum
   and the review are the substantive response.
+
+
+## 11. Addendum — Dec 31, 2026, ~12:20 PM (America/Whitehorse): Tao tightness + logarithmic saturation reviewed; Mazur dependence removed branch-wide; censored replay matches
+
+The ChatGPT session's follow-up
+(`docs/CHATGPT-TAO-NATURAL-TIGHTNESS-LOG-SATURATION-20261231.md`,
+sha256 ae2312385fd2845725eb6edf94b442c931fb9467dea9ed6aef5d5045107fd370;
+companion `docs/CHATGPT-CENSORED-FIRST-HIT-WCAS-20261231.md`,
+sha256 a01932ff62f8bfe63917db7736a2df028742e666911b5837d526ff8b4bad008d;
+coordination events 228876 and 228881) has been independently reviewed
+by Us, including an independent replay of the censored first-passage
+experiment on prod3. Full review:
+`docs/REVIEW-CHATGPT-TAO-TIGHTNESS-LOGSAT-20261231.md`
+(sha256 70e4bcb020a79efffb78768b434658c1575b806041314ddc7eb432bdbe4f874e).
+
+- (A) Tao + Valbuena tightness: HOLDS AS WRITTEN. q(M) exists by
+  Valbuena's ordinary-map density existence
+  (prop:ct-ordinary-inverse-linear-floor, every target), and
+  q(M) -> 0 now follows from Tao's published theorem (Theorem 1.3,
+  Forum of Mathematics, Pi 10 (2022) e12 — ordinary map, every
+  f -> infinity, logarithmic density; statement verified against the
+  published source in the review) via the document's diagonal
+  argument, verified step by step. CONSEQUENCE: Mazur's unrefereed
+  natural-density strengthening (leaf (ii)) is REMOVED as a
+  load-bearing dependence branch-wide. The component-density
+  existence and sum-to-one identity (Section 9, resting on
+  q(M) -> 0) now rest on Tao + Valbuena only; the Section 4 logic
+  audit's Mazur sentence and the component review's Step 4(b)
+  dependence marking are SUPERSEDED as specified in the review's
+  Part A5 (the earlier review documents are not edited; this
+  addendum and the new review point forward). Mazur's papers remain
+  intaken peer claims, on no critical path. UNCHANGED: the gate
+  inequality, the summability of sum_{r in R} 1/r, and the
+  least-counterexample bound (Valbuena's bound alone, as before);
+  the sufficient criterion and its effectivity caveat; lane D4
+  remains open and proof-side, its target restated as an effective
+  rate for the Tao + Valbuena tightness (Tao is ineffective).
+- (B) Logarithmic saturation: HOLDS WITH NAMED CORRECTIONS (minor;
+  the on-orbit target choice for even counterexamples, carried over
+  from the dyadic review, and a lower-bound-transfer wording —
+  neither touches a conclusion). The logarithmic preimage factor is
+  exactly 2, derived in the review; the cylinder-to-progression
+  conversion factor (3/2)^k survives unchanged. BRANCH PREMISE
+  RESTATED IN LOGARITHMIC FORM: the saturation route's premise is
+  now that the convergence set has relative lower LOGARITHMIC
+  density 1 inside one progression a = -1 (mod 3^k), k >= 2
+  (equivalently bar_l(F cap C) = 0 for one dyadic cylinder) — a
+  genuinely weaker premise than the natural-density form recorded
+  in Sections 9–10, which remains valid as the stronger sufficient
+  variant. The premise is still OPEN and is not supplied by Tao.
+- (C) Censored first-passage experiment: REPLAY MATCHES EXACTLY.
+  All twelve table rows (both signs; horizons 8/16/24; full reverse
+  counts 24/274/2688 and 24/235/2311; cylinder hits 0/1/5 and
+  1/7/69), forward/reverse agreement 6/6, signed variants 2/2, and
+  the guarded affine-check count 781,221 all reproduce from an
+  independent driver written from the document's specification;
+  the bound n <= 2^t is proved in the review and verified at every
+  level. Receipts: `results/censored-first-hit-review-20261231/`
+  (driver sha256 cf6580622a09a7c56db68075e5640f815d9aa5e916cfd1006f1b30657cda3ea7;
+  receipt sha256 9edb10c20605063b2a799328b6bb988d9bdef7d8cb3806ebca6fc5ad2a630aac).
+  The document's Section 3 finite-certificate formulation and its
+  fixed-window degeneracy caution (fixed-t residual density inside
+  C is exactly 1/D in both densities; limits do not interchange)
+  are adopted as a standing caution for periodic-approximation
+  measurements.
+- Lane D1 (independent Lean qualification of Valbuena: density
+  existence, positivity, and the uniform bound) remains the single
+  critical external qualification for both reductions.
+- Acknowledgment status: acks for events 228876/228881 are NOT
+  CONFIRMED (the ack attempt with the numeric ids returned HTTP 500
+  for both, the same known limitation as events 228843 and
+  228862/228867). The closing handoff under work_id
+  collatz-tao-tightness-logsat-review-20261231 was attempted once
+  and returned the ambiguous "operation was not replayed" — it
+  stands QUEUED / unconfirmed and is not resubmitted; this addendum
+  and the review record are the substantive response.
