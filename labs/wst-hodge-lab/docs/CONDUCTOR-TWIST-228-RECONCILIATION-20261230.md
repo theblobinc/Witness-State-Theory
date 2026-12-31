@@ -27,4 +27,41 @@ The divergence is the **selection test for the separating functional λ** in `an
 
   At degree 228 it finds 11 such functionals, takes the first as canonical, and verifies the induced value pattern is independent of the choice among them (`pattern_independent_of_functional_choice: true`). The census under any of them gives the same 108 exceptional sextuples.
 
-Why degree 114 cannot diverge: there the sextuple span has rank 38 = dim K, so a functional annihilating the quadruple span either annihilates K and the sextuple span together, or neither. The two selection tests coincide, and both scripts reproduce the control (dim K 38, quadruple rank 37, 108 exceptional in 3 orbits of 36, conductor 3, γ² = −3). The tests diverge exactly when the sextuple span is a **proper** subspace of K with quotient dimension ≥ 1 over the quadruple span — at 228: ranks 75 (quad) < 76 (sext) < 77 (K). The spare kernel direction (dim K − sextuple rank = 1) is what admits a K-detecting but sextuple-blind sep
+Why degree 114 cannot diverge: there the sextuple span has rank 38 = dim K, so a functional annihilating the quadruple span either annihilates K and the sextuple span together, or neither. The two selection tests coincide, and both scripts reproduce the control (dim K 38, quadruple rank 37, 108 exceptional in 3 orbits of 36, conductor 3, γ² = −3). The tests diverge exactly when the sextuple span is a **proper** subspace of K with quotient dimension ≥ 1 over the quadruple span — at 228: ranks 75 (quad) < 76 (sext) < 77 (K). The spare kernel direction (dim K − sextuple rank = 1) is what admits a K-detecting but sextuple-blind separator, and the landed script's basis order happened to select one.
+
+## Which criterion is the tree model's own
+
+The tree model (`src/fermat114_rank38_37.py`) defines the exceptional set through its separator λ, with λ required to separate the sextuple quotient: it is constructed from the annihilator of the quadruple span subject to pairing nontrivially with K, **and then used exactly as the functional whose unequal values on same-group triples enumerate the exceptional sextuples** — the model's own census is the statement that this λ sees the sextuple span (at 114 its values on the exceptional sextuples are the recorded λ = ±2 data, and the sextuple span there equals K). The invariant content of the model's definition is the quotient **sextuple span / quadruple span**: a sextuple is exceptional iff its profile lies outside the quadruple span, equivalently iff some (hence, when the quotient is 1-dimensional, every) sextuple-detecting separator assigns it a nonzero value. The seed lane's criterion — quotient dimension first, functionals filtered to those not annihilating the sextuple span, pattern-independence across all such functionals verified — is that definition, made basis-independent. The landed Q4 script's weaker test (not annihilating K) is a strictly weaker condition that agrees with the model's definition at 114 and at every degree where sextuple span = K or quotient dimension = 0, but is not equivalent in general.
+
+**Adopted reading (going forward):** exceptional structure at a degree is decided by the sextuple-span/quadruple-span quotient, with the separator required to not annihilate the sextuple span and the induced pattern verified independent of the separator choice (the seed lane's criterion). Reason: it is the tree model's own definition, it is basis-independent, and the weaker K-test is demonstrably capable of returning a false empty census (degree 228 is the counterexample). Any future probe using a single separator must verify the separator does not annihilate the sextuple span before an empty census is recorded.
+
+## Verdicts per degree, under each criterion
+
+| degree | dim K | quad rank | sext rank | quotient dim | weak K-test (landed Q4 script) | adopted quotient criterion (seed lane) |
+|---|---|---|---|---|---|---|
+| 114 (control) | 38 | 37 | 38 | 1 | 108 exceptional, 3 orbits of 36, HOLDS (conductor 3, γ²=−3) | identical — criteria coincide (sext span = K) |
+| 57 | 10 | 9 | 9 | 0 | 0 exceptional | 0 exceptional — agreement survives both criteria |
+| 76 | 19 | 18 | 18 | 0 | 0 exceptional | 0 exceptional — run under the seed criterion for this reconciliation (cross-node byte-identical, sha `ef4afdf6ba57a3ad1f88d2938e233dc5b01a425e15f9730fa73987b62fa397b3`), agreement survives both criteria |
+| 171 | 31 | 28 | 28 | 0 | 0 exceptional | 0 exceptional — agreement survives both criteria |
+| 228 | 77 | 75 | 76 | 1 | 0 exceptional (**artefact**: the selected separator annihilates the sextuple span) | **108 exceptional sextuples in 3 orbits of 36**, λ histogram {+2: 54, −2: 54}, conductor-3 character, γ² = −3 — the γλ phenomenon DOES arise at 228, on the ×2 images of the degree-114 exceptional set |
+
+At 57, 76 and 171 the quotient dimension is 0, so no functional of either kind can detect an exceptional sextuple, and both lanes' "no exceptional structure" verdicts stand under both readings. At 228 the verdict under the adopted reading is reversed: the exceptional structure exists and carries the same conductor-3 twist as at 114. Note the scope honestly: the 228 exceptional sextuples are exactly the imprimitive (collective gcd 2) lifts of the 114 set — the ×2 power-map images — so degree 228 presents no *new primitive* exceptional structure; what it shows is that the γλ phenomenon propagates along the ×2 lift, which the landed probe's headline ("specific to degree 114") understated.
+
+## Reconciliation run (this work_id)
+
+Script `recon228_check.py` (sha256 `fb66088999e60fff9312b6e5a76b823787d9fc92b66f75a19ab46b27a32afe7a`), retained on the recurrence share in `fermat114-seed-search-20261230/` with outputs `out-recon228b-{prod3,vm1}.json`. Exact integer arithmetic; the Q4 script's selected 228 functional was loaded verbatim from the landed results JSON (`lam228-q4.json` on the share), not transcribed. Results (cross-node byte-identical, output sha256 `8d03f77a96a305744bb62c762569a4213f48fc9acba1b565d72fc0bb1ca2d754`):
+
+- dim K = 77; the landed script's λ is nonzero on kernel basis vectors (passes the weak test) and annihilates the quadruple span — and **annihilates the sextuple span** (all first-difference sextuple profiles), while the seed lane's functional annihilates the quadruple span and does not annihilate the sextuple span.
+- Full triple-group census at 228: under the landed script's λ, 0 exceptional sextuples; under the seed functional, exactly 108, histogram {+2: 54, −2: 54}, orbit sizes [36, 36, 36].
+- Every one of the 108 has all entries even and entry-gcd exactly 2 (the ×2-lift property).
+
+An earlier run of the same check (`out-recon228-{prod3,vm1}.json`, sha256 `4a803f34831b02a12cd1bc354675e0b8c571dd592a012c2d203ba1f081b5506d`) used a hand-transcribed copy of the landed λ with one coordinate off by one (index 76 for 75) and is **superseded**; its functional-independent results (108 count, histogram, orbits, gcd) agree with the corrected run.
+
+## Corrections landed with this addendum
+
+- This addendum: `docs/CONDUCTOR-TWIST-228-RECONCILIATION-20261230.md`.
+- A dated correction appended to `docs/CONDUCTOR-TWIST-GENERALITY-PROBE-20261230.md` (original text untouched): its degree-228 line is corrected under the adopted reading, and its summary reading ("in this profile model the γλ phenomenon is so far specific to degree 114") is qualified — the phenomenon also arises at 228 on the imprimitive ×2 lifts; no new primitive exceptional structure was found at any probed neighbour degree.
+- The Q4 item in `docs/BACKEND-WORK-QUEUE-20261230.md` corrected: the 228 verdict reads 108 exceptional sextuples under the adopted quotient criterion, with the landed script's empty census recorded as a separator-selection artefact.
+- STATE.md pointer appended (marker `conductor-twist-228-reconciliation-20261230`).
+
+All results are exact computational evidence at the stated degrees, not proof.

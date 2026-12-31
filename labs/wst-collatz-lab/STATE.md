@@ -7591,3 +7591,11 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy; wg-faiss positive control passes. WCAS latest Collatz note unchanged (2348): s_min segment to 634,400,001 odd starts, 0 counterexamples on the a=1 branch.
 - Fleet 4,423 (lean 14); disk quota 59,744 MB (total 89,765 MB minus corpus 30,021 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1376 — 2026-12-31 12:03 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1374 terminal rc 0 prod3 (111.488B..111.888B), k=254 unattained. p1wide1375 still alive prod3 (111.888B..112.288B) — left alone. Successor p1wide1376 launched prod3 pid 1019246 sha 447678b7… (k=254, 112.288B..112.688B).
+- P2: p2struct1375 terminal rc 0 vm1, empty both — 380th consecutive UNEXERCISED pair. Successor p2struct1376 launched vm1 pid 149670 sha 89d6367c… (in-range k1911-1914, OOS k1907-1910).
+- coordination.sync healthy. wg-faiss positive-control query FAILED this run (rc 1 empty, then two MCP "request did not complete" busyness errors under the same deterministic id) — recorded as a defect/QUEUED, not a no-hit; last verified pass run 1375. WCAS latest Collatz note unchanged (2348).
+- Fleet 4,423 (lean 14); disk quota 59,746 MB (total 89,767 MB minus corpus 30,021 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
