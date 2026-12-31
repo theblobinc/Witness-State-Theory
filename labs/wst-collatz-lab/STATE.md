@@ -6958,3 +6958,10 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Usefulness vs P1/P2: NO proved OMA leaf touches crossing existence/envelope attainment, descent at first crossing, the candidate bound N >= D-P, or 64 | N. Hugh's named targets checked individually (Dec 30, 4:28 PM): the 8 terminal-minimum windows (703/1055/1407/2111 at k in {41, 82, 94}) - NO HIT (numerals occur only as finite-table data); envelope attainment at k in {240, 254} - NO HIT; descent at first crossing - NO HIT (nearest: OMA R2's open mod-96 crossing-ratio hypothesis, margin 3.001, n >= 1000).
 - One actionable cross-connection (LEAD): OMA's untouched collatz-four-block-escape is the expanding-block case of this lab's periodic-block theorem (directive section 7); formalization bridge owed (their T is the one-step shortcut map, aligned 5-blocks).
 - WCAS: corpus staged at labs/wst-arithmetic-synthesis-lab/l2s-corpus/oma-collatz/ (728 files, 0 hash mismatches) and registered as the OMA Collatz collection in recursive-state/crosslab-evidence/wcas-crosslab-20261230-oma-collatz-collection.md; coordination handoff work id wcas-oma-collatz-20261230.
+
+## Run 1293 — 2026-12-30 5:03 PM America/Whitehorse
+- collect1293 rc0: sync healthy; P1 p1wide1290 terminal rc0 on prod3, found {}, unattained {240, 254} over [92288000001, 92688000001] — cumulative unattained through 92,688,000,001. P2 p2struct1292 terminal rc0 on vm1 empty both ranges (297th consecutive UNEXERCISED pair; inrange k1579-1582, OOS k1575-1578).
+- launch1293 rc0: P1 p1wide1291 launched on prod3 pid 4023324 sha deaff7a0..., range [92688000001, 93088000001]; P2 p2struct1293 launched on vm1 pid 1673778 sha 90aeb336..., k1583-1586 + OOS k1579-1582. Both roots fanned out in parallel.
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1658 (Cartan A413/D414 confirmed, Collatz segment to 74,200,001), no change to wide targets {240, 254}.
+- Fleet 4277 (lean 13); disk quota 59415 MB (total 89433 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.

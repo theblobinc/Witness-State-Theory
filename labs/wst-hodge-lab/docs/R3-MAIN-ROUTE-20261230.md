@@ -1,0 +1,101 @@
+# R3 main route — Hodge lab research priority (Dec 30, 2026)
+
+## Decision
+
+Hugh Armstrong, Dec 30, 2026, 4:55 PM America/Whitehorse (main chat, options
+widget widget-efb66c1bec8e plus confirming message): **"Adopt R3 as the main
+Hodge research route."**
+
+This record enacts that decision in the lab tree. The Hodge cron body
+(job `wst-hodge-lab`) was updated the same day with a binding
+"R3 MAIN ROUTE" section prepended (body content_sha256 after update:
+7199f36b1a7cc6a6b5d63902c82bc9239190f6932ded317ee5a7de6b428890c5;
+schedule unchanged — interval 5m, America/Whitehorse, enabled).
+
+## What R3 is
+
+The Open Math Agents `wp-hodge-conjecture` tree (imported HEAD `5a5887fc`)
+carries three alternative reduction routes to the root statement. The
+frontier at that HEAD is 442 nodes with 92 open leaves — R1 26 / R2 38 /
+R3 28 — and the root remains open (canonical ledger:
+`labs/wst-lefttosolve-lab/challenges/hodge/REMAINING-20261230.md`).
+
+R3 is the finite-rational-linear-system obstruction route: establish
+failure of exactness in finite rational linear systems at arbitrary
+accuracy with uniform polynomial bounds. Its core is **R3.H2
+(period-duality)**. The R3 cheapest-path leaf is
+`…R3.H2.R3.H1.R1.H1.R1.H1` — finite-system exactness, class (ii) genuine
+geometric content. WCAS avenue context: HODGE-JACOBIAN-MEMBERSHIP, and the
+R3.H2 period-duality motif relation recorded in the L2S signature note
+(`labs/wst-arithmetic-synthesis-lab/recursive-state/crosslab-evidence/wcas-crosslab-20261230-l2s-signatures.md`).
+
+## What main-route priority means operationally
+
+- Each Hodge run's "advance the highest open item" step targets an exact
+  open R3 hypothesis FIRST: the R3.H2 core and its descendant leaves, in
+  the order of the REMAINING-20261230 ledger.
+- Per item, the run produces one of: a proof, a verified partial result, a
+  counterexample, or a precise obstruction — recorded with receipts.
+- R3 progress, verdicts, and frontier changes are recorded in this file's
+  lab records (STATE.md and run receipts) as they land.
+
+## Supporting lanes (continue — R3 is the main route, not the only route)
+
+- Standing obligations: formal Lean purity, Chow-to-Betti cycle-class map,
+  residue-cohomology correspondence, formal rational descent, formal
+  geometric spanning.
+- The scroll / pairing verification lane (including the pairing finish and
+  the FU43 effect-verification queue under its original ids).
+- Associate-frontier items: the signed-cancellation degree law
+  (HODGE-SIGNED-CANCELLATION / HODGE-LIAISON-PEEL) and
+  HODGE-LEAN-UNCONDITIONAL.
+- Corpus readback, the upstream watch (formal-research + rationalhodge),
+  and tree currency.
+
+## Honesty caveat
+
+Finite examples or larger searches do NOT establish R3's universal
+existence assertion and must never be labelled as doing so. Computational
+evidence is never labelled proof; the root Hodge statement remains open.
+
+## Cross-lab notification
+
+WCAS was notified the same day via coordination.handoff, work_id
+`wcas-hodge-r3-main-route-20261230`, so its Hodge avenues reprioritize
+toward R3.H2 / finite-system signature matching.
+
+— Record landed Dec 30, 2026 by the main-chat subagent lane, sha-verified
+on read-back. All of Us's own output is MIT, completely free.
+
+**Handoff status (Dec 30, 2026):** the WCAS handoff under work_id `wcas-hodge-r3-main-route-20261230` was attempted twice the same day; both attempts returned empty responses from the coordination lane and no recording could be confirmed in the truncated sync/history previews. Status: QUEUED under that work_id (never re-minted). WCAS can pick the decision up from this tree record.
+
+## Frontier work — run 2026-12-30 4:58 PM America/Whitehorse (cron wst-hodge-lab)
+
+- First R3 item worked under main-route priority: cheapest-path leaf
+  `wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.H1` (leaf 92, class (ii),
+  finite-system exactness).
+- Verified partial result (statement integrity): the parent reduction
+  `reductions/wp-hodge-conjecture.R3.H2.R3.H1.R1.H1.R1.lean` is present in
+  BOTH imported copies (lean/imported/open-math-agents/ and
+  upstream/open-math-agents/), byte-identical, 12,618 bytes, sha256
+  10645925cbe00c8bcfe0667c5627d7f208ffde6febab72e35edfe868c994f1fc,
+  containing `def H1`, `OffDiagonalTest` and `simplexPeriod` — the ledger's
+  extracted H1 statement matches the imported source.
+- Precise obstruction (typed outcome, not a proof attempt): H1 quantifies
+  over ALL smooth projective X, cycles c, and pure-type test forms; its
+  conclusion is the non-existence of a rational matrix A reproducing the
+  L-values of simplex periods from finitely many period data, under
+  hypotheses (off-diagonal annihilation, rational periods on all test
+  cycles, positivity on c, vanishing on all lower-dimensional smooth
+  subvarieties) that encode period-duality itself. Discharging it requires
+  the R3.H2 period-duality core, not finite computation: no finite example
+  or search can establish this universal assertion (honesty rule). Status:
+  OPEN, obstruction named = R3.H2 period-duality. Next R3 step: state the
+  period-duality core as a standalone exact hypothesis and test it against
+  the lab's verified sextic period data (finite evidence only, never
+  labelled proof).
+- Upstream watch this run: formal-research HEAD f754de19ebc834293e01751b6f713ae862372244
+  (unchanged); rationalhodge HEAD 7c99f3271a8a3dae45af507dd55a696fa7d9be26
+  (unchanged from the Dec 30 late snapshot in memory; the Dec30f intake
+  target 2c1727cd is superseded upstream — intake diff for 2c1727cd..7c99f327
+  remains owed by the intake lane, recorded here, not fabricated).

@@ -232,3 +232,6 @@ Companion landings of the same wave (Hodge tree):
   no main-tree frontier leaf (see ledger section 6).
 
 - Adjudication of the ChatGPT read-only sitrep (Dec 30, 2026): `docs/REVIEW-20261230-CHATGPT-SITREP-ADJUDICATION.md` - frontier corrected 96 -> 92 leaves (R2 42 -> 38) at imported HEAD 5a5887fc; report recommendations mapped to the standing queue vs proposals for Hugh.
+
+- R3 MAIN ROUTE (Hugh, Dec 30, 2026, 4:55 PM): R3 is now the Hodge lab's main research route — see labs/wst-hodge-lab/docs/R3-MAIN-ROUTE-20261230.md (sha256 a8c3673e39d432584faf1b805c475d7664d0210ff8c25fdf6a74609f6438fef8).
+- R3 record update (Dec 30, 2026): R3-MAIN-ROUTE-20261230.md amended with the WCAS handoff status (QUEUED under wcas-hodge-r3-main-route-20261230, two attempts, empty responses, unconfirmed); current doc sha256 8ffcb741fcd8fe9377eea859483bccf82eb5ebfe33de6d98327b459b7a3a621e.
