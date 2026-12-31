@@ -6965,3 +6965,10 @@ Run 1027 (2026-12-28 8:33 PM America/Whitehorse): Watchdog tick. coordination.sy
 - Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-1658 (Cartan A413/D414 confirmed, Collatz segment to 74,200,001), no change to wide targets {240, 254}.
 - Fleet 4277 (lean 13); disk quota 59415 MB (total 89433 - corpus 30018).
 - Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
+
+## Run 1294 — 2026-12-30 5:08 PM America/Whitehorse
+- collect1294 rc0: sync healthy; P1 p1wide1291 IN FLIGHT on prod3 (alive, no DONE) — not relaunched, successor held. P2 p2struct1293 terminal rc0 on vm1 empty both ranges (298th consecutive UNEXERCISED pair; inrange k1583-1586, OOS k1579-1582).
+- launch1294 rc0: P2 p2struct1294 launched on vm1 pid 1697494 sha daffafbe..., k1587-1590 + OOS k1583-1586. P1 successor held (predecessor running).
+- Query wcas-crosslab rc0 (positive control passes); WCAS latest note 20261230-run1703-search (search leads only), no change to wide targets {240, 254}.
+- Fleet 4279 (lean 13); disk quota 59415 MB (total 89433 - corpus 30018).
+- Verdicts: P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN. Routine increments only.
