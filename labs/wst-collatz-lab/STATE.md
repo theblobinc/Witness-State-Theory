@@ -7790,3 +7790,48 @@ The two solved finite sieves of work-list item W1 (mod-1024 step …R1.H1.R1.H1.
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
 - Fleet 4,423 (lean 14); disk quota 59,805 MB (total 89,827 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1396 — 2026-12-31 1:48 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1395 still alive prod3 (119.488B..119.888B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1396 launched prod3 pid 2055987 sha c42d6d40... (119.888B..120.288B); first launch attempt rc 255 verified not landed (no directory on prod3), retried under the same invocation id and landed sha-exact.
+- P2: p2struct1395 terminal rc 0 vm1, empty both — 400th consecutive UNEXERCISED pair. Successor p2struct1396 launched vm1 pid 379620 sha f96e4285... (in-range k1991-1994, OOS k1987-1990).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
+- Fleet 4,423 (lean 14); disk quota 59,813 MB (total 89,835 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+
+## W2 death-depth census deepened to 2^28 (Dec 31, 2026)
+
+work_id `collatz-w2-deepen-20261231`: the W2 census was extended to 2^24 and then 2^28 with the validated capped Terras cylinder criterion unchanged (deepened program `src/lts_w2_census_deep.c`, sha 725cc8f3..., validation against the original census: 367 classes x 10 fields, zero mismatches). No class dies by 2^28: every one of the 367 surviving classes has death depth 28, censored; surviving lifts 286,581 of 751,616 at 2^24 and 3,524,586 of 12,025,856 at 2^28; every lift at both depths descends within 1000 accelerated steps. Computational evidence only, not proof, not a submission candidate. Record: `docs/LTS-W2-DEATH-DEPTH-CENSUS-DEEPEN-20261231.md`; data: `data/lts-w2-death-depth-census-deepen-20261231.csv` (sha 57de7f4c...).
+
+## Run 1397 — 2026-12-31 1:58 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1396 still alive prod3 (119.888B..120.288B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1397 launched prod3 pid 2092478 sha 6038e364... (120.288B..120.688B).
+- P2: p2struct1396 terminal rc 0 vm1, empty both — 401st consecutive UNEXERCISED pair. Successor p2struct1397 launched vm1 pid 392076 sha d3779939... (in-range k1995-1998, OOS k1991-1994).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
+- Fleet 4,423 (lean 14); disk quota 59,820 MB (total 89,842 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## W6 — Threshold-split improvement of @Twalways's R2.H2 (2026-12-31)
+
+- Status: COMPLETE, SUBMISSION-READY (held while the desk is paused; Hugh's automatic-posting authorization, Dec 30, 2026, 11:57 PM). The improved reduction weakens R2.H2's ratio constant above a split threshold T = 1000000 from 3001/1000 to 3000001/1000000 (log2 excess over log2(3) falls from 4.8082e-4 to 4.8090e-7, a factor of about 999.83), with the original 3001/1000 ratio kept on the finite band below T.
+- Lean (qualified): `lean/W6R2ThresholdSplit.lean` (sha256 11df39ad6040fc5ec6f8bfa8afd0ac396a326ee42210e0bb507501a36bba2dfc) proves `descent_of_ratio_gen`, `H2_implies_H2'` (H2' T is a genuine weakening of H2), and `main'` / `main'_1000000` closing the conjecture from H1 + H2' T. Compiled on prod3 (podman wst-lean:v4.35.0, Lean 4.35.0 / Mathlib 56a00585) rc 0; axiom audit for all four declarations is exactly {propext, Classical.choice, Quot.sound}, sorryAx absent, no native_decide. Control: @Twalways's R2 file compiled verbatim rc 0 in the same staging, its main auditing to the same standard set.
+- Band discharged: all 83,249 surviving starting values in [1000, 1000000) carry an explicit exact witness (m <= 298, o <= 115); witness table `docs/LTS-W6-BAND-WITNESSES-20261231.csv` (sha256 a25b3a96a48e64958e6b315dd8abde653fba360634f65117abf865b62bf8dfd2), computed on prod3 + vm1 shards with a byte-identical overlap and independent cross-node rechecks (ALL-VERIFIED). Effective remaining hypothesis: the sharp clause alone, for n >= 1000000.
+- Record: `docs/LTS-W6-THRESHOLD-SPLIT-20261231.md` (sha256 c63f19373d798822b04d3ec8dc44e43896dab1b4821355edf1176fa6ce166383); scripts `src/lts_w6_band.py`, `src/lts_w6_recheck.py`; staging and receipts on the recurrence share at `w6-20261231/`.
+- Marker: collatz-lts-w6-threshold-split-20261231
+
+## Run 1398 — 2026-12-31 2:00 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1397 still alive prod3 (120.288B..120.688B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1398 launched prod3 pid 2141231 sha bd1bedba... (120.688B..121.088B).
+- P2: p2struct1397 terminal rc 0 vm1, empty both — 402nd consecutive UNEXERCISED pair. Successor p2struct1398 launched vm1 pid 404566 sha f0d55c79... (in-range k1999-2002, OOS k1995-1998).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
+- Fleet 4,423 (lean 14); disk quota 59,816 MB (total 89,838 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1399 — 2026-12-31 2:05 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1398 still alive prod3 (120.688B..121.088B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1399 launched prod3 pid 2171489 sha 0a808090... (121.088B..121.488B).
+- P2: p2struct1398 terminal rc 0 vm1, empty both — 403rd consecutive UNEXERCISED pair. Successor p2struct1399 launched vm1 pid 412053 sha e1969c5e... (in-range k2003-2006, OOS k1999-2002).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest Collatz crosslab note wcas-crosslab-20261231-0108 (wcas254); newest crosslab file is a GLN triage note, not Collatz.
+- Fleet 4,423 (lean 14); disk quota 59,816 MB (total 89,838 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
