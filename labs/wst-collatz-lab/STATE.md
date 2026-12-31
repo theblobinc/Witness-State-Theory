@@ -8116,3 +8116,19 @@ W4-FORM-GATE (2026-12-31, collatz-w4-form-gate-20261231): RECOVERY class (b) —
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest wcas-crosslab-20261231-0938.md (compiled-kernel segment coverage to 934,400,001, checked input only).
 - Fleet 4,423 (lean 14); disk quota 59,991 MB (total 90,013 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1432 — 2026-12-31 10:14 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1431 terminal rc 0 (133.488B..133.888B, found {}, k=254 unattained) — terminal P1 coverage now through 133.888B. Successor p1wide1432 launched prod3 pid 3201886 sha 42ac5b54... (133.888B..134.288B), verified alive, left alone.
+- P2: p2struct1432 launched vm1 pid 3619381 sha d70d9161... (in-range k2131-2134, OOS k2127-2130); verify terminal rc 0 empty both — 436th consecutive UNEXERCISED pair.
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS Collatz crosslab latest wcas-crosslab-20261231-1008.md (compiled-kernel segment coverage to 954,400,001, checked input only).
+- Fleet 4,423 (lean 14); disk quota 59,993 MB (total 90,016 MB minus corpus 30,023 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Density Route branch seeded — 2026-12-31 10:08 AM America/Whitehorse (main-chat directed)
+- NEW OPEN LINE: DENSITY ROUTE (branch record docs/DENSITY-ROUTE-BRANCH-20261231.md, sha 5500b6c4…). Additional branch alongside W4 descent / W7 cycle exclusion / P1 / P2; replaces nothing.
+- Route: least counterexample N plus Mazur predecessor density c(a) > 0 for 3∤a on N's orbit gives c(a) <= q(N) (q(M) = upper natural density of starts whose orbits never fall below M); closing the conjecture this way needs q(N) < c(a) — the comparison neither external result supplies, and exactly where a sign-sensitive argument must enter (3x−1 control: both density inputs plausible there, convergence false). External leaves are PEER CLAIMS (Mazur, ProofAtlas, Sep 6, 2026; Lau explicit constants, Hexagon 2610.00249, Oct 14, 2026), formalization-backed per source, UNREFEREED, not independently rebuilt. Adopted as direction per Hugh's Dec 30, 2026 rule, from the ChatGPT session's recommendation (its coordination event 228821).
+- Audit (branch record §4): c(a) <= q(N) step SOUND; the q(M) -> 0 diagonal is SOUND only under Mazur's natural-density almost-boundedness (leaf ii) — it does NOT follow from Tao 2019 alone (logarithmic density); q(M) -> 0 carries no effective rate.
+- DENS-P1 COMPLETE (empirical only): orbit-minimum kernel density-route/qmin_kernel.c sha dab0f52f…, run on prod3, odd starts 1..199,999,999 (100,000,000 starts), all reached 1 (not_converged 0, overflow_aborts 0, max tau 953). Full-orbit empirical q(M) = 0 for every M >= 10 (degenerate on a fully convergent range; no rate information). Windowed min (first floor((523/50) ln n) ordinary steps) >= M fractions: M=10: 0.446791; 100: 0.205394; 1000: 0.119645; 10000: 0.058377; 100000: 0.026095; 1000000: 0.008689. Starts reaching 1 inside the window: 0.507669. Evidence only; proves nothing.
+- DENS-P2 (effective rate for q(M)) and DENS-P3 (explicit c(a) evaluation + 3x−1 sign-sensitivity control): OPEN, unstarted. Sibling lane (separate work item) is landing the Mazur/Lau papers in the WCAS corpus and checking the desk R3 density route against them — not duplicated here.
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL unchanged; P1/P2 OPEN.
