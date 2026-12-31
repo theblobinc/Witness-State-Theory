@@ -1,0 +1,284 @@
+# Hodge Backend Work Queue — standing queue (opened Dec 30, 2026)
+
+Opened under Hugh's backend-first queue discipline (Dec 30, 2026, ~11:13 PM):
+when a backend task finishes, the next queued item starts — no idle gaps.
+Computations run on the xavi-wg backend (~140 threads + GPUs via xavi-wg),
+which computes faster and cheaper than agent turns. WCAS is the default
+routing for math that fits its machinery (kernels, avenues/blanks, crosslab
+pipeline); agent turns are for orchestration, receipt verification, and
+adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
+
+## Protocol (binding on every claimant)
+
+1. **Claim before work.** An item is claimed by appending
+   `CLAIMED <work_id> <timestamp>` to the item's Status line before work
+   starts. One claimant per item: a CLAIMED item is not re-claimed, and an
+   ambiguous claim outcome is recovered from this file, never re-claimed
+   blind.
+2. **Record on completion.** The claimant records the verdict and the
+   receipt/doc paths inside the item and marks it `DONE` (with the verdict)
+   or `KILLED` (with the reason). A KILLED item stays in the queue as a
+   recorded constraint.
+3. **Pull the next item.** Any lane finishing a Hodge computation pulls the
+   next UNCLAIMED item it fits and claims it under rule 1, instead of
+   stopping. STANDBY and CONTINGENT items are pulled only when their stated
+   trigger has landed / returned.
+4. **Backend only.** All compute runs sharded on prod3/vm1 via the xavi-wg
+   backend (carrier / podman / fleet dispatcher) — never on prod4 (front
+   door: coordination, receipts, light reads only). Exact arithmetic only;
+   verification items require cross-node byte-identical outputs.
+
+## Standing routing notes
+
+- WCAS (labs/wst-arithmetic-synthesis-lab) is the default lane for any item
+  whose computation fits its kernels / avenues / crosslab pipeline; the WCAS
+  watchdog (Mandate A4 session watch) reads this queue and may claim items
+  under the same protocol.
+- Invocation discipline stands: one operation, one stable invocation_id,
+  recorded before starting, reused until a terminal receipt exists.
+- Nothing in this queue is promoted beyond what its acceptance test passes;
+  peer claims stay peer claims until verified by exact recomputation here.
+
+---
+
+## Q1. FU44 sign/pairing verification
+
+- **Statement.** The peer's follow-up 44 landed
+  `src/scroll_membership_certificates.py`, whose `audit()` computes from
+  `supertrace_P()`. Its sign and pairing claims for the scroll membership
+  certificates are PEER CLAIMS. Recompute them exactly over ℚ and return a
+  verdict per claim.
+- **Inputs.** `src/scroll_membership_certificates.py` and its witness data
+  in the Hodge tree; `src/scroll_quartic_certificate.py` (supertrace_P,
+  461 terms) as the defining source.
+- **Acceptance test.** Independent exact-ℚ recomputation (no numpy float
+  route) of each stated sign/pairing claim, cross-node byte-identical.
+  Note: one numpy route already returned "all verified: false" — that is a
+  route-level negative to adjudicate (float/route artefact vs genuine
+  failure), not a verdict.
+- **Landing.** Verdict doc under `docs/` + results JSON in the Hodge tree;
+  STATE.md pointer; WCAS handoff (minimal shape).
+- **Status.** UNCLAIMED CLAIMED bhattacharjee-gamma-extraction-20261230 2026-12-30 23:20 -0700
+
+## Q2. Half-defect source-side chain tuples z(2), z(3) (Fermat-114 host)
+
+- **Statement.** The f₁-gates analysis
+  (`docs/R3-HALF-DEFECT-F1-GATES-FERMAT114-20261230.md`) left the source-side
+  gates at m=2 and m=3 undetermined for want of the product chain tuples
+  z(2) and z(3) of the Fermat-114 host. Compute them, or scope exactly why
+  they are out of reach.
+- **Inputs.** The f₁-gates doc and its compute script/results
+  (`results/half-defect-f1-gates-*.json`); the verified margin formula
+  h_m − c_m and thresholds: m=2 gate is f₂ < 10,133,754,233; m=3 gate is
+  2f₃ < 400,589,712,266,926,569,089.
+- **Acceptance test.** FEASIBILITY-SCOPE FIRST: report the estimated cost
+  (tuple sizes, operation counts) before running anything enormous; run
+  only what the scope shows is feasible on prod3/vm1. Verdict per gate:
+  f₂ and f₃ evaluated against the thresholds above, or an exact statement
+  of the obstruction with the range actually covered.
+- **Landing.** Addendum to the f₁-gates doc (dated correction/addendum,
+  never a rewrite) + results JSON; STATE.md pointer; WCAS handoff.
+- **Status.** UNCLAIMED DONE (feasibility scope) hodge-fu43-effect-verify-20261230 2026-12-30 23:33 -0700 — both gates UNDETERMINED, out of reach: no product dictionary for z(2)/z(3) (definitional) and 1.335e20 pairs / 1.991e30 triples (computational); addendum in docs/R3-HALF-DEFECT-F1-GATES-FERMAT114-20261230.md; results/half-defect-f2-f3-scope-20261230.json CLAIMED hodge-tameblock-qualify-wave1-20261230 2026-12-30 23:24 -0700 DONE (2026-12-30 23:33 -0700, hodge-tameblock-qualify-wave1-20261230 - first claim 23:24; the 23:28 fu43 claim appended after, collision noted, work already executed under the first claim) - verdict: f_2 and f_3 UNDETERMINED with the exact obstruction recorded (product-side small-support/ambient-boundary readings undefined in every tree document; m=2 space 102,692,974,854,845,418,289 and m=3 space ~1.04 x 10^30 ordered characters). Feasible exact computations run cross-node byte-identical (sha256 0c83f384f737cb01ea4078b69c697fd3e8e81a7459eb1d9ad08e9908d19c850f): m=1 machinery revalidated; pair/triple exceptionality counts computed. Receipts: results/half-defect-z2z3-scope-20261230.json; addendum in docs/R3-HALF-DEFECT-F1-GATES-FERMAT114-20261230.md.
+
+## Q3. Patrick census cell (n=2, d=114)
+
+- **Statement.** Extend the Turing-reconstruction census
+  (`docs/PATRICK-TURING-RECONSTRUCTION-CENSUS-20261230.md`) to the one
+  degree-114 cell it did not run: dimension n=2, degree d=114 — leftover
+  count and orbit structure under the same first filter.
+- **Inputs.** `src/patrick_turing_reconstruction_census.py` (the census's
+  own machinery and definitions); the census doc's Section 1 conventions
+  (ordered tuples; middle condition for every unit; decomposability = first
+  filter of the historical method, not the whole method).
+- **Acceptance test.** Same machinery, sharded across prod3/vm1, exact
+  integer arithmetic, cross-node byte-identical counts; orbit counts by the
+  census's two independent methods (canonical forms and Burnside) agreeing.
+  Labels kept: leftover is relative to the implemented first filter;
+  unreached never means non-algebraic.
+- **Landing.** Census addendum doc + results JSON alongside the census
+  files; STATE.md pointer; WCAS handoff. Record is Hugh's to relay.
+- **Status.** UNCLAIMED DONE hodge-fu43-effect-verify-20261230 2026-12-30 23:26 -0700 — leftover 146 multisets / 3,480 ordered, 132 ordered orbits (canonical=Burnside), cross-node byte-identical sha 0ebc13ec; addendum docs/PATRICK-TURING-CENSUS-N2-D114-ADDENDUM-20261230.md; results/patrick-turing-census-n2-d114-20261230.json
+
+## Q4. Conductor-twist generality probe (γλ phenomenon at other degrees)
+
+- **Statement.** At degree 114 the exceptional signed-profile functional λ
+  is not induced by any rational Betti class, while γλ is, with
+  γ = ζ₁₁₄³⁸ − ζ₁₁₄⁷⁶, γ² = −3 (the conductor-3 twist;
+  `docs/FERMAT-114-PHAM-MARKING-20261230.md`). Probe by exact character
+  computation whether an analogous irrational twist governs the exceptional
+  functionals at other Fermat degrees with a similar exceptional structure.
+- **Inputs.** The Pham adjudication doc; the Fermat-114 witness
+  (`witnesses/fermat114-rank38-37.json`) as the worked example; the
+  character-projector machinery in the Hodge tree.
+- **Acceptance test.** Per degree tested: exact cyclotomic computation of
+  the exceptional orbits, the profile functional, and the Galois sign
+  character; verdict HOLDS (name the twist element and its minimal
+  polynomial) / DOES NOT ARISE (the functional is rational as posed) /
+  NO EXCEPTIONAL STRUCTURE at that degree. Candidate degrees are the
+  claimant's to choose and justify from the exceptional-structure criterion
+  (a q ∈ 𝒬 with q | d and the orbit structure present); at minimum test
+  the degrees nearest 114 sharing the 3·19 exceptional factor structure.
+- **Landing.** Probe doc under `docs/` + witness JSON; STATE.md pointer;
+  WCAS handoff.
+- **Status.** UNCLAIMED CLAIMED hodge-tameblock-qualify-wave1-20261230 2026-12-30 23:36 -0700 CLAIMED fermat114-seed-search-20261230 2026-12-30 23:35 -0700
+
+## Q5. Pairing-finish certificate verification — STANDBY
+
+- **Statement.** The peer lane owes an exact ideal-membership certificate
+  for the scroll pairing finish (the membership
+  (I_F + I_S)^⊥₆ ⊆ (I_F + ⟨x₀²x₂²x₄²⟩)^⊥₆ direction). When that certificate
+  lands in the tree, verify it independently.
+- **Trigger.** The certificate file present in the Hodge tree (check
+  `src/` and `witnesses/`); until then this item is not claimable.
+- **Acceptance test.** Exact recomputation independent of the producer's
+  code: Gröbner / normal-form check of the membership from the printed
+  generators, cross-node byte-identical; verdict per component.
+- **Landing.** Verification doc under `docs/`; STATE.md pointer; WCAS
+  handoff.
+- **Status.** STANDBY — UNCLAIMED
+
+## Q6. GLN audit assist (WCAS lane)
+
+- **Statement.** The WCAS GLN port (Mandate A6) has modules COMPILED but
+  not QUALIFIED: the seven compiled Compatibility shim modules and
+  LatticeLemmas (compiled Dec 30, 2026, on prod3; axiom audits queued).
+  Run the outstanding axiom audits.
+- **Inputs.** The gln-port staging (`gln225-20261230`) and QUALIFICATION.md
+  in labs/wst-arithmetic-synthesis-lab; the fleet Lean image
+  (wst-lean, Lean 4.35.0, pinned Mathlib).
+- **Acceptance test.** Per module: axiom audit shows only the standard
+  axioms (propext, Classical.choice, Quot.sound) with sorryAx absent —
+  QUALIFIED; anything else is recorded with the offending axiom/failure.
+  Audits run on prod3/vm1, never prod4.
+- **Landing.** QUALIFICATION.md updated in the WCAS tree (its own lane's
+  file — hand the results to the WCAS topic by handoff if direct update is
+  out of lane); WCAS handoff with per-module verdicts.
+- **Status.** UNCLAIMED — CLAIMED hodge-q6-gln-audits-20261230 2026-12-30 11:32 PM America/Whitehorse
+
+## Q7. H3 transfer-output finite probes (Fermat-114 exceptional class)
+
+- **Statement.** The f₁-gates report names the H3 transfer output for the
+  Fermat-114 exceptional class — a specific pair (t, Y ⊆ E^{4t+1}) together
+  with its m=1 chain tuple (W, bY⊔S, bA, bY) — as the missing datum: no
+  transferred host for this class exists anywhere in the tree, so the
+  transferred-side gates are undetermined. Probe the smallest candidate
+  host parameters and report what the m=1 chain tuple gives in each
+  feasible case.
+- **Inputs.** `docs/R3-HALF-DEFECT-F1-GATES-FERMAT114-20261230.md` §1/§3
+  (the named missing datum and conditions C1–C5); the H1/H3 statements in
+  the reduction tree.
+- **Acceptance test.** Feasibility-scoped and exact: for each candidate
+  (t, Y) actually constructed, the m=1 tuple computed exactly and the gate
+  f₁ = 0 evaluated; cases not constructible are recorded with the precise
+  missing input. NO general transfer proof is claimed by this item — it
+  produces finite instances and sharpens the specification.
+- **Landing.** Probe doc under `docs/` + results JSON; STATE.md pointer;
+  WCAS handoff.
+- **Status.** UNCLAIMED CLAIMED hodge-q7-h3-transfer-probes-20261230 2026-12-30 23:32 -0700
+
+## Q8. Qualification wave 2 (LeftToSolve tree)
+
+- **Statement.** Close out the qualification status of (a) the seven
+  Dec30K intake modules (qualified but scoped separately in the theorem
+  inventory — confirm each one's current status against the tree as it now
+  stands) and (b) any CLOSED-CLASSICAL tree files the three wave-1 route
+  agents (work_ids lts-qualify-r1-wave1-20261230,
+  lts-qualify-r2-wave1-20261230, lts-qualify-r3-wave1-20261230) leave
+  unattempted — their ledgers name the remainder.
+- **Inputs.** `~/workspace/lts-oma/THEOREM-INVENTORY-20261230.md`; the
+  wave-1 ledgers `docs/LTS-QUALIFICATION-{R1,R2,R3}-WAVE1-20261230.md`;
+  per-route file lists from
+  `labs/wst-lefttosolve-lab/challenges/hodge/REMAINING-20261230.md` and the
+  mirror under `labs/wst-hodge-lab/upstream/open-math-agents/`.
+- **Acceptance test.** Per file: fleet-toolchain compile rc 0 + axiom
+  audit (standard axioms only) + sorryAx absent = QUALIFIED; failures
+  recorded with first-error class, never silently dropped. Compiles sharded
+  on prod3/vm1 (carrier/podman route), never prod4; nothing executed from
+  the local open-math-agents clone.
+- **Landing.** Wave-2 ledger under `docs/`; STATE.md pointer; WCAS
+  handoff.
+- **Status.** UNCLAIMED
+
+## Q9. Orbit-support gate fix verification — STANDBY
+
+- **Statement.** The FU40–42 review found that
+  `poly_is_rational_hodge_target` in the scroll lane is an orbit-support
+  gate, not a rational Betti gate (the quartic monomial x0²x2²x4² passes it
+  while single_monomial_is_rational=False, orbit size 2). The fix — rename
+  + a separate rational Betti descent gate + regression — is assigned in
+  `docs/REVIEW-20261230-COORDINATION.md`. When the fix lands in the tree,
+  verify it by effect.
+- **Trigger.** The renamed gate + descent gate + regression present in
+  `src/` (scroll lane files); until then this item is not claimable.
+- **Acceptance test.** The regression case decides: x0²x2²x4² must FAIL
+  the rational Betti descent gate while its orbit-support status is
+  reported separately and correctly; plus the fix's own test suite passing
+  and spot checks that genuine rational targets still pass the descent
+  gate. Do not edit the peer's in-flight scroll files; verification only.
+- **Landing.** Verification note under `docs/`; STATE.md pointer; WCAS
+  handoff.
+- **Status.** STANDBY — UNCLAIMED
+
+## Q10. Product/join image profiles vs z_λ — CONTINGENT
+
+- **Statement.** The bridge construction
+  (`docs/FERMAT-114-BRIDGE-CONSTRUCTION-20261230.md`) showed λ lies outside
+  the span of the carried algebraic families, with obstruction vector z_λ
+  and quotient coordinate 40/9; the Pham adjudication then showed the
+  Betti-real target is γλ. If the seed search
+  (work_id `fermat114-seed-search-20261230`) returns clean misses on the
+  split-plane family, test the next named family: product/join image
+  profiles at degree 114.
+- **Trigger.** The seed search's final report recording clean misses on
+  split planes; until then this item is not claimable.
+- **Acceptance test.** One exact test per candidate: compute the
+  candidate's signed profile and pair it against z_λ exactly. A single
+  nonzero pairing, jointly with the Pham result, closes bridge step 1 in
+  γλ form; clean misses are recorded with counts, family by family.
+- **Landing.** Test doc under `docs/` + witness JSON; STATE.md pointer;
+  WCAS handoff.
+- **Status.** DONE - CLEAN MISS (2026-12-30)
+- **Verdict (claimant fermat114-seed-search-20261230).** Product/join image profiles at degree 114 were paired against z_lambda exactly, computed independently on prod3 and vm1 with byte-identical outputs. Block products and direct joins: 40,941 decomposable profiles tested, 0 nonzero pairings. Joins with (57,57) cancellation: 42,345 distinct sextuples (from 104,139 quadruple-word pairs over the complete 1,799-word quadruple census), 0 nonzero pairings. The pairing identity p.z_lambda = lambda(p) was verified on all 43,677 census profiles with zero failures, and the positive control pairs the 108 exceptional profiles to +2 (54) and -2 (54). The split-plane classes (bridge doc section 5, candidate 1) are also closed: every support profile is the zero vector. Bridge step 1 is NOT closed by these families; it remains open on the carrier-certificate and Pham-marking side. Receipts: docs/FERMAT-114-Q10-ZLAMBDA-TEST-20261230.md; src/fermat114_q10_zlambda_test.py (sha256 001fe38a33259836f0e7864805e26298f5ce8996b3c9b5f6b128cfbea6795c95); witnesses/fermat114-q10-zlambda-test-20261230.json (sha256 b5f64fb06b78cc6cc2acfec5c3c896c7bdfad57405c3336ed69fe07faf09b6fb); STATE.md pointer appended (marker FERMAT114-Q10-ZLAMBDA-20261230).
+
+---
+
+*Queue opened Dec 30, 2026 (work_id `hodge-backend-queue-20261230`).
+Items: 10 (Q1–Q10), all UNCLAIMED at opening; Q5 and Q9 STANDBY on named
+triggers, Q10 CONTINGENT on the seed search. Amendments append below the
+line; items are never deleted — a KILLED item stays as a recorded
+constraint.*
+## Q11. Transition-matrix observability analysis of the Fermat-114 profile quotient
+
+- **Statement.** The peer TM lab adjudicated in
+  `docs/PATRICK-TM-DECOMPOSITION-LAB-20261230.md` implements a
+  backward-observability-cone analysis: given a transition/incidence
+  graph and a readout set, the states outside the readout's backward cone
+  are dead for that readout, and cyclic dead components disjoint from the
+  cone are certifiably prunable. Wire that analysis onto the actual
+  Fermat-114 profile quotient: model the 38-dimensional sextuple profile
+  span with the λ-annihilated quadruple span (dimension 37) as the
+  candidate dead directions and the γλ readout (Pham adjudication) as the
+  observation projection; compute the backward observability cone of the
+  readout in the profile-incidence graph and report whether the quotient's
+  "dead" set under this analysis is exactly the 37-dimensional quadruple
+  span or something smaller. (A profile direction outside the quadruple
+  span yet outside the cone would be a genuinely new dead direction; a
+  quadruple-span direction inside the cone would contradict the
+  annihilation record and must be surfaced as such.)
+- **Inputs.** `witnesses/fermat114-rank38-37.json`;
+  `docs/FERMAT-114-BRIDGE-OBLIGATION-SPEC-20261230.md` and its γλ
+  amendment; the peer analyzer's design in
+  `peer-material/patrick-ai-tm-lab-20261230/` as design input only — the
+  implementation is written in our own code, the peer file is not
+  imported or edited.
+- **Acceptance test.** Exact-ℚ computation, cross-node byte-identical;
+  the verdict stated as exactly-37, or the precise smaller/larger dead
+  set with an explicit basis.
+- **Landing.** Results JSON + note under `docs/`; STATE.md pointer; WCAS
+  handoff.
+- **Status.** UNCLAIMED
+
+---
+
+*Q11 appended Dec 30, 2026 (work_id `patrick-tm-decomposition-lab-20261230`,
+from the adjudication in `docs/PATRICK-TM-DECOMPOSITION-LAB-20261230.md`).*

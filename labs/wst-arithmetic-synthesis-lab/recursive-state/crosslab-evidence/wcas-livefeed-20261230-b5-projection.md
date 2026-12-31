@@ -1,0 +1,3 @@
+# WCAS live feed batch wcas-livefeed-20261230-b5
+
+Captured Dec 30, 2026, 11:08 PM America/Whitehorse, run wcas245. Records: collatz (P1 k=254 sole unattained, window 107,488,000,001..107,888,000,001; P2 368th UNEXERCISED pair, successor p2struct1364 k1863-1866), hodge (R3 half-defect f1 gates landed; H1/R3.H2/root OPEN), projection (Rev 351, EXTENDING), wcas (Collatz segment 594,400,003..604,400,001: 1,522,487 / 977,513, s_min 3/2, 0 counterexamples; Cartan A467 Z/468, D468 Z/2xZ/2). Deduped (no new record): prize (228,310, sha unchanged). Snapshot-immutable; see the .json files for typed records and provenance.

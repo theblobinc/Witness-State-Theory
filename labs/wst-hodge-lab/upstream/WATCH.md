@@ -123,3 +123,5 @@ mutates the lab tree.
 ## Import — Dec 30, 2026 (Hugh's order)
 
 Full Hodge upstream import landed: rationalhodge @ 7c99f3271a8a3dae45af507dd55a696fa7d9be26 (whole repo, 1,299 files, 76,411,289 B) and formal-research Hodge scope @ f754de19ebc834293e01751b6f713ae862372244 (papers/hodge-conjecture/, 36 files, 5,627,526 B), mirrored byte-identically under upstream/ with per-file sha manifests, and integrated as working copies under lean/imported/, src/imported/, docs/imported/, witnesses/imported/. Full record, completeness check and integration map: docs/UPSTREAM-IMPORT-20261230.md. The metadata-only intake practice is superseded for this material. Upstream files remain upstream work under their own licences.
+
+- 2026-12-30 9:48 PM America/Whitehorse (run 2148): rationalhodge HEAD 7c99f3271a8a3dae45af507dd55a696fa7d9be26 -> c60d1d937691f5bd69fcd49ed75b963562b586fa (one commit, 2026-12-31T01:38:44Z, "Add files via upload", 6 files all in argon10_wasm_dual_sandbox/, gemini-code-* uploads; no Hodge/Lean material - no intake owed; whole-repo import at 7c99f327 remains current for Hodge scope). formal-research unchanged f754de19ebc834293e01751b6f713ae862372244.

@@ -94,3 +94,8 @@ Watch items: refereeing outcomes for Bhattacharjee (doi:10.5281/zenodo.23401546)
 - Li, "Residual Characters of Odd-Degree Fermat Fourfolds", rStation 104 — https://rstation.ai/problems/hodge_conjecture/papers/104
 - rStation 184 (Kang-free synthesis; T₁₁₄ certificate) — https://rstation.ai/problems/hodge_conjecture/papers/184/v1
 - rStation 180 (ξ₅₅; Kang-gap summary) — https://rstation.ai/problems/hodge_conjecture/papers/180
+
+
+---
+
+**Correction (appended Dec 30, 2026, by work_id `bhattacharjee-gamma-extraction-20261230`; the original text above is unchanged).** §4 of this adjudication describes the Bhattacharjee deposit as "Zenodo deposit v1.6.0, Oct 11, 2026", while §3 cites the paper by DOI 10.5281/zenodo.23401546. That DOI is the version of record **v1.8.0** (Oct 15, 2026), as established by the intake (`docs/BHATTACHARJEE-FERMAT-114-INTAKE-20261230.md`, §1). The §4 version label should read v1.8.0. The content this adjudication cites from the deposit — in particular Remark 3.21 — is identical in v1.6.0 and v1.8.0, so no verdict of this adjudication is affected; this note is the correction of record.
