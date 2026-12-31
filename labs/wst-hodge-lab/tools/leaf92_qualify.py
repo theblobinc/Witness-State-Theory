@@ -236,7 +236,7 @@ def main():
         verdict["checks"]["candidate_log_has_error"] = (": error" in cand_log)
         if ": error" in cand_log:
             fail("candidate compile log contains errors")
-        verdict["checks"]["candidate_log_sorry_warning"] = ("declaration uses 'sorry'" in cand_log)
+        verdict["checks"]["candidate_log_sorry_warning"] = ("declaration uses" in cand_log and "sorry" in cand_log)
 
         # --- axiom audit of the candidate's theorems ---
         if compile_rc.get(cand_name) == 0:
