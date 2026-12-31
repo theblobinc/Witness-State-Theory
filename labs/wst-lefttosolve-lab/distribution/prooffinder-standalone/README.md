@@ -59,7 +59,7 @@ A commit made anywhere else is not a commit in the tree's sense.
   (closure fixpoint, cheapest closing sets, leverage ranking) in
   Rust, with a Node.js runner and a diff test against the Python
   engine's recorded outputs.
-- `deploy.sh` — the deployment script described below.
+- `install.sh` — the deployment script described below.
 - `PACKAGING-MANIFEST.json` — every file copied from the lab tree at
   packaging time, with sizes and sha256 hashes.
 
@@ -102,13 +102,53 @@ cluster intranet (10.77.0.x). A deployment needs:
 Deploy with:
 
 ```sh
-./deploy.sh /opt/prooffinder-standalone
+./install.sh /opt/prooffinder-standalone
 ```
 
 which copies the bundle to the target directory, checks the
 runtimes, runs the install self-check in place, and prints the
 worker invocation. The VPS step, once a host is provisioned, is
 exactly this copy-and-run.
+
+## WebAssembly artifacts
+
+Two WebAssembly routes were attempted for this bundle. One landed;
+one did not, and the failure is recorded here rather than smoothed
+over.
+
+**The native port — `wasm/prooffinder_core.wasm`** (the headline
+WASM deliverable). A hand-written Rust implementation of the
+engine's computational core (closure fixpoint, cheapest closing
+sets, leverage ranking), with no external crates, no node cap (all
+sets are input-sized bitsets), no caller-asserted triage (every
+verdict is computed from the graph data), and exact integer
+arithmetic throughout. Size 165,231 bytes, sha256
+`f3c3b91fcb248113d1f6d083745d62a34414b1c11371a7ceeb0ac20dd8f9cce8`.
+It passed a 23-check diff test against the Python engine on prod3:
+every compared output matched. Run it with the Node.js runner in
+`wasm/runner.mjs` (payload in as JSON, results out as JSON), or
+rebuild it from `wasm/src/lib.rs` with `wasm/build.sh`. Its own
+notes are in `wasm/README.md`.
+
+**The container conversion — attempted, not landed.** The genuine
+Python engine and its bundled data were packaged as a container
+image (python:3.12-slim; the image builds and its in-container
+self-check passes) and a conversion with container2wasm v0.8.5 was
+attempted on vm1. Both conversion attempts failed with exit code
+125: the podman/buildah builder rejected a step of container2wasm's
+internal build — `COPY --link --from=assets-base /assets /` — with
+the error `COPY only supports the --chmod=<permissions>
+--chown=<uid:gid> and the --from=<image|stage> flags`. The driver's
+fallback attempt with container2wasm's `--legacy` flag reached the
+same step and failed with the same error, so no
+`prooffinder-engine.wasm` exists and none is claimed. The full
+record (driver-2 STATUS2.json and logs) is summarized in the lab's
+STATE supplement for this bundle
+(STATE-SUPPLEMENT-20261231-PROOFFINDER-STANDALONE.md in
+labs/wst-lefttosolve-lab/). The native port above is therefore the
+bundle's WASM deliverable; the Python package itself also runs
+anywhere Python 3 does, which remains the simplest way to run the
+genuine engine.
 
 ## Honesty rules
 
