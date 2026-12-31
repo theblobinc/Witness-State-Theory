@@ -7696,3 +7696,43 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0048 (kernel coverage to 674,400,001 odd starts).
 - Fleet 4,423 (lean 14); disk quota 59,792 MB (total 89,814 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+
+## LTS W5 window probes — 2026-12-31 (collatz-lts-w5-window-probes-20261231)
+
+The eight P2 cutoff windows' directed residue-class probes ran (docs/LTS-W5-WINDOW-PROBES-20261231.md, sha f8e100a3b58fa40fbbea85f59999adcd56399684daab54b9b0a91a69657b6ade): 4,474 odd starts scanned across the windows' directed intervals on prod3 + vm1 (byte-identical outputs, results JSON sha fdc81e55f3a0265a5516590c5f3977f733079dfcce5478e4c846b7026889b92f; probe script sha 8c3379be0262cf98f324485bda17a059a7932ce44e1c17355f85490a41190e3d); ZERO hits and zero near misses — no failure shape in any window (703/1055/1407/2111 at k = 41/82/94). Finite evidence only; P1/P2 and the desk step R1.H1.R1.H1 remain open; W5 continues with W4 theory.
+
+## Run 1388 — 2026-12-31 1:12 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1387 still alive prod3 (116.288B..116.688B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1388 launched prod3 pid 1653103 sha 444c9db3... (116.688B..117.088B).
+- P2: p2struct1387 terminal rc 0 vm1, empty both — 392nd consecutive UNEXERCISED pair. Successor p2struct1388 launched vm1 pid 291788 sha 78ac2a59... (in-range k1959-1962, OOS k1955-1958).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0048 (kernel coverage to 674,400,001 odd starts).
+- Fleet 4,423 (lean 14); disk quota 59,794 MB (total 89,816 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## LTS W2 death-depth census — 2026-12-31 (work_id collatz-lts-w2-death-depth-20261231)
+
+- Survivor list derived from the mirror records and verified: 512 candidate classes mod 8192 (mod-1024 in @Twalways's 64-list) minus the 145 eliminated (list identical in the reduction's H1, its H2 restriction, and the proof file's private copy) = exactly 367 survivors; window starts 703, 1055, 1407, 2111 all survivors, none eliminated.
+- Census run elastically: one C program (src/lts_w2_census.c, sha db2985ee...) as 8 detached shards in parallel, prod3 shards 0-3 (pids 1630012-1630015) + vm1 shards 4-7 (pids 288138-288148); 9-class cross-check sample byte-identical on both nodes (sha prefix 321ee8d4...). No prod4 compute.
+- Result (computational evidence, not proof; W2 is not a submission candidate): under the desk's Terras cylinder criterion (no prefix t with 3^o < 2^e and e <= K), NO class dies by 2^20 - all 367 classes have death depth >= 2^20 (censored). Surviving lifts: 367/367 at 2^13 (independently reproduces the desk survivor set), 734/734 at 2^14, then 1295/1468, 2114/2936, 4228/5872, 7495/11744, 14990/23488, 27328/46976 at 2^20. Per-class survival fraction at 2^20: min 0.352, median 0.711, max 1.000 (class 8191). Windows: 703/1055 retain 119/128 lifts, 1407/2111 retain 91/128. Every one of the 46,976 lifts descends within 1000 accelerated steps (none unnamed). W2b has no newly eliminated classes at this depth; next probe is the deepened census (2^24-2^28).
+- Record: docs/LTS-W2-DEATH-DEPTH-CENSUS-20261231.md (sha edc9a8ef...); data data/lts-w2-death-depth-census-20261231.csv (sha b78c6aa5...) + widened companion run data/lts-w2-representative-contraction-run1-20261231.csv (sha 61054c3c...).
+
+## LTS W1 kernel re-verification — Dec 31, 2026 (work_id collatz-lts-w1-kernel-reverify-20261231)
+
+The two solved finite sieves of work-list item W1 (mod-1024 step …R1.H1.R1.H1.R1.H1 and mod-8192 step …R1.H1.R1.H1.R1.H2.R1.H1), plus the R2.H1 base-case proof named in the lane brief, were independently re-verified under our own kernel receipts: fleet Lean 4.35.0 compiles rc 0 on prod3, axiom audits standard-only with sorryAx absent and no native_decide, and the finite content of all three certificates was recomputed exactly on prod3 and vm1 with identical results (40/40 eliminated mod-1024 residues contract with t < 20 and e ≤ 10; 145/145 mod-8192 residues contract with t < 22 and e ≤ 13; every n < 1000 reaches 1, worst first-hitting index 178 at n = 871). Full record: `docs/LTS-W1-KERNEL-REVERIFY-20261231.md` (sha 8cd3c288…). Verification only — nothing discharged, nothing submitted; credit remains with the original authors.
+
+## Run 1389 — 2026-12-31 1:20 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1388 still alive prod3 (116.688B..117.088B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1389 launched prod3 pid 1739242 sha f3e6f097... (117.088B..117.488B).
+- P2: p2struct1388 terminal rc 0 vm1, empty both — 393rd consecutive UNEXERCISED pair. Successor p2struct1389 launched vm1 pid 312986 sha e788b8d5... (in-range k1963-1966, OOS k1959-1962).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254, recovered wcas253 kernel segment 674,400,003..684,400,001).
+- Fleet 4,423 (lean 14); disk quota 59,795 MB (total 89,817 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1390 — 2026-12-31 1:23 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1389 still alive prod3 (117.088B..117.488B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1390 launched prod3 pid 1767872 sha 7f768f88... (117.488B..117.888B).
+- P2: p2struct1389 terminal rc 0 vm1, empty both — 394th consecutive UNEXERCISED pair. Successor p2struct1390 launched vm1 pid 318913 sha bd7152d8... (in-range k1967-1970, OOS k1963-1966).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254, recovered wcas253 kernel segment 674,400,003..684,400,001).
+- Fleet 4,423 (lean 14); disk quota 59,800 MB (total 89,822 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.

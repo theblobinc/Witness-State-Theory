@@ -162,3 +162,59 @@ assembly module discharges both obligations' *conditional* forms.
   what closed this run is the finite layer beneath them (S3, S5, S7
   newly; S1, S2, D1–D3 already in tree) plus the named conditional
   assembly (S10) as the cheapest next formal step for both obligations.
+
+## OBS-DESC-G2 - datum SUPPLIED (Dec 31, 2026) [obs-desc-g2-supplied-20261231]
+
+The enlarged families' 45 cone-orbit directions are now exported in census schema: witnesses/enlarged-families-census-20261231.json (293,861 bytes, sha256 c1149d7504016643dcd79b3a7d0e3ad704a3c4f9efbd171d2eb4ca1301c9bc18), schema wst-hodge-enlarged-census/v1. Each of the 45 directions (orbit words taken verbatim from witnesses/cone-completion.json) carries its exact Fourier coefficients on the Fermat sextic census characters - 6-tuples over {1,2,3,4,5} with digit sum 18, the input form consumed by lean/HodgeDescent.lean - as exact pairs (x, y) = x + y*zeta6 under the cone_completion.fourier convention. Every direction's support has exactly 150 characters; the union support has 1,594 distinct characters.
+
+Validation (exact computation, two independent implementations - a numpy route on prod3 and a stdlib-only route on vm1 - producing byte-identical exports, sha256 c1149d75...): the surface support matches the cone-completion certificate; the cone period sha matches (9a90c5fa076c3498..., the sha of the affine cone row); the affine extension reconstructs the cone tensor; the 45 affine rows have rank 45 over F3; the numpy route additionally re-verified cone = -push(v, line), surface square -234, and cone primitive square 1,170. Descent finite checks against the export: digit sums are 18 throughout and are preserved under digitwise negation; the union character set is closed under negation; character orbit arithmetic 1,594 = 0 fixed + 2*797 pairs (797 orbits); at direction level all 45 directions are individually negation-fixed (each direction's conjugate coefficient function equals its own), with 0 pairs and 0 unmatched - orbit count 45. The D1 orbit-count machinery now applies verbatim to the enlarged census. Scope: finite character data only; the geometric descent obligation OBS-DESC-G1 remains open. Instruments: src/enlarged_census_export.py, src/enlarged_census_export_stdlib.py. work_id hodge-desc-g2-census-export-20261231.
+
+---
+
+## S10 assembly — LANDED (Dec 31, 2026, work_id `hodge-s10-conditional-assembly-20261231`)
+
+The conditional assembly named above as the cheapest next formal step for
+both obligations now exists and is QUALIFIED: `lean/HodgeSpanningDescentAssembly.lean`
+(sha256 `9cc77fde3e30a626a8946de8384fee7ee778710236aef6ba7b34c2f78c0032fa`, 13,066 B).
+It defines one hypothesis structure, `SpanningDescentInput`, whose fields are
+exactly the S8 residue-period comparison (comparison map, additivity,
+ℚ-linearity, two-sided inverse, family identification, census finrank 1,751,
+dimension preservation) and the S9 algebraicity/cone inputs (the cycle-class
+predicate and algebraicity of all 1,751 classes; Galois conjugation with its
+equivariance field `conj_family`; and the (SPAN-Z) prime-support field
+{2, 3} with power-surjectivity at 2 and at 3), and proves the three
+conditional endpoints from it with no sorries:
+
+- `spanningDescent_spanQ` — (SPAN-Q) conditional form: the family spans the
+  rational (2,2) space and every member is an algebraic cycle class. Proof:
+  the residue family's independence is transported along the comparison and
+  closed by the finite dimension count.
+- `spanningDescent_spanZ` — (SPAN-Z) conditional form: the quotient is a
+  subsingleton, by the kernel-proved closure lemma
+  `HodgeSpanningClosure.finite_quotient_trivial` (S7) fed with the support
+  and surjectivity fields.
+- `spanningDescent_descent` — (DESC) conditional statement form: every
+  Galois orbit average is conjugation-fixed, from equivariance and the
+  involution; the census counts are collected in
+  `spanningDescent_census_counts` (876 = 875 + 1; 875 · 2 + 1 = 1,751).
+- `spanningDescent_assembly` — the three endpoints composed as one theorem.
+
+Receipts: compiled on prod3 (podman `wst-lean:v4.35.0`, carrier pattern,
+LEAN_PATH = Mathlib + staging build) in two parallel independent chains;
+both chains returned rc 0 for all four files with byte-identical logs. The
+assembly module's log (sha256 `0550db055f8390f3…`) records the axiom audit:
+`spanningDescent_census_counts` depends on no axioms; `spanningDescent_spanQ`,
+`spanningDescent_spanZ`, `spanningDescent_descent` and
+`spanningDescent_assembly` depend only on [propext, Classical.choice,
+Quot.sound]; **sorryAx is absent from every declaration**. The dependency
+logs reproduce lane E's published receipts for `HodgeSpanning`
+(`5d1aa2ed…`) and `HodgeDescent` (`d451c134…`) exactly. Staging share:
+`s10-assembly-20261231/` on the recurrence share.
+
+Scope, unchanged: this is a conditional theorem. (SPAN-Q), (SPAN-Z) and
+(DESC) as geometric statements remain **OPEN** until a term of
+`SpanningDescentInput` for the actual Fermat sextic is supplied with the
+S8/S9 fields proved rather than assumed. OBS-SPAN-G1, OBS-SPAN-G2,
+OBS-SPAN-G3 and OBS-DESC-G2 stand as recorded; OBS-DESC-G1's cheapest step
+(the shared conditional module naming the map and its two properties) is
+the part discharged here.
