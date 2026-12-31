@@ -7425,3 +7425,11 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - Fleet receipts 4,409 (lean 14). Disk: math tree 89,713 MB total − corpus 30,018 MB = 59,695 MB quota usage (under 100 GB cap).
 - Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1353 in flight); P2 joint-bound node Unresolved (probe 1353 in flight). No state flip toward Realized this run.
 - Verdicts: P1 CONDITIONAL (k=240 obstruction-with-range extended, no discharge), P2 CONDITIONAL (357th consecutive UNEXERCISED pair). P1/P2 OPEN.
+
+## Run 1354 — 2026-12-30 10:08 PM America/Whitehorse
+- Collect (rc 0): coordination.sync healthy. Allowlist unchanged (noted, not a block). P1 unit p1wide1353 (prod3) STILL IN FLIGHT: no DONE/result file, process alive (pgrep true) — left alone per watchdog rule, never re-launched. Its window is 104,688,000,001..105,088,000,001 for k=240; cumulative k=240 unattained through 104,688,000,001 stands. P2 unit p2struct1353 (vm1) TERMINAL rc 0: joint-bound classes EMPTY in both ranges (in-range k1823-1826 over odd n<1,000,000; out-of-sample k1819-1822 over 1,000,003..2,000,001) — 358th consecutive UNEXERCISED pair (zero-instance checks classified UNEXERCISED, not successful).
+- Launch (rc 0, landed sha matches local): P2 successor p2struct1354 on vm1 pid 3670966, script sha256 7ab8a247da003fc1e1e5b953a112371d2547be25f8ad3f4fc4bb988f34407c56, ranges in-range k1827-1830 + out-of-sample k1823-1826, dir collatz1354p2. No P1 launch this run (predecessor alive).
+- wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). New WCAS crosslab note wcas-crosslab-20261230-2158.md: s_min=3 iff a_{k-1}=1 coverage extended — segment to 554,400,001, continuous coverage now 3..554,400,001 odd starts (WCAS checked input, attributed; binding spot-check PASS in that note).
+- Fleet receipts 4,411 (lean 14). Disk: math tree 89,714 MB total − corpus 30,018 MB = 59,696 MB quota usage (under 100 GB cap).
+- Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1353 in flight); P2 joint-bound node Unresolved (probe 1354 in flight). No state flip toward Realized this run.
+- Verdicts: P1 CONDITIONAL (predecessor still in flight, no new discharge), P2 CONDITIONAL (358th consecutive UNEXERCISED pair). P1/P2 OPEN.
