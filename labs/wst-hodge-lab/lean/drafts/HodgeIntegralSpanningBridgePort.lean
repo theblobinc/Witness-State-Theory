@@ -67,4 +67,15 @@ theorem integral_spanning (L : AddSubgroup A) (a b : ℕ)
   convert hs using 1 <;> abel
 
 theorem cancel_three_by_integral_coordinates {ι : Type*}
-    (f : A →+ (ι
+    (f : A →+ (ι → ℤ)) (hf : Function.Injective f) (x y : A)
+    (h : (3 : ℕ) • x = (3 : ℕ) • y) : x = y := by
+  apply hf
+  funext i
+  have hi := congrFun (congrArg f h) i
+  simp only [map_nsmul, Pi.smul_apply, nsmul_eq_mul, Nat.cast_ofNat] at hi
+  omega
+
+#print axioms lift_prime_power
+#print axioms integral_spanning
+#print axioms cancel_three_by_integral_coordinates
+end WST.Hodge.IntegralSpanningBridge

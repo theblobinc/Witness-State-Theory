@@ -40,7 +40,7 @@ matched all eight recorded bounds exactly (225, 197, 1339, 41, 17,
 
 ## Execution
 
-Script `results/lts-w5-window-probes-20261231.py` (stdlib only, exact
+Script `lts-w5-window-probes-20261231.py` (lab root) (stdlib only, exact
 integer arithmetic; sha256 8c3379be0262cf98f324485bda17a059a7932ce44e1c17355f85490a41190e3d),
 staged on the recurrence share `w5win-20261231/` and launched as
 detached server-side jobs in one batch (Hugh's elastic-compute
@@ -52,7 +52,7 @@ fdc81e55f3a0265a5516590c5f3977f733079dfcce5478e4c846b7026889b92f;
 content sha256 9d5decc8e842c9a296c9986d075b64d0b27c49a9cb81374a8228a191efd9d3d5),
 and a third independent run on the authoring workstation produced
 the identical file. Full results:
-`results/lts-w5-window-probes-20261231.json`.
+`lts-w5-window-probes-20261231.json` (lab root).
 
 ## Per-window verdicts
 
@@ -112,7 +112,7 @@ the qualified bar, not to this probe.
 
 ## Bookkeeping
 
-- Results JSON + probe script landed in this lab's `results/`
+- Results JSON + probe script landed in this lab's root
   (shas in the STATE pointer entry).
 - Tech-tree nodes TT-P2-WIN-703-41, TT-P2-WIN-703-82,
   TT-P2-WIN-703-94, TT-P2-WIN-1055-41, TT-P2-WIN-1055-82,

@@ -1,6 +1,9 @@
 
+import Mathlib.Data.Finset.Basic
+import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Range
-import Mathlib.Data.List.Forall
+import Mathlib.Algebra.Ring.Parity
+import Batteries.Data.List.Basic
 
 namespace W2BProto2
 

@@ -347,3 +347,14 @@ the port's pass is attributable to the F1 repair. F2/F3 concern
 The CB7 receipts no longer depend solely on the skeleton: the ported
 draft is an independent, self-contained qualified copy of the same
 three theorems.
+
+## Port record — 2026-12-31 (work_id hodge-integralspanningbridge-port-20261231)
+
+The §3.1 drift verdict on the peer draft `lean/drafts/HodgeIntegralSpanningBridge.lean` (sha256 31db5e5b…) is discharged. The peer file is unchanged; a statement-preserving port is landed beside it as `lean/drafts/HodgeIntegralSpanningBridgePort.lean` (3,403 B, sha256 26f80adb…), with the same namespace and theorem names, differing only in proof scripts:
+
+1. `lift_prime_power`, zero case: the drifted `by simp` (which left the goal `x - 1 • x ∈ L` open) is replaced by `rw [pow_zero, one_nsmul, sub_self]; exact L.zero_mem`.
+2. `lift_prime_power`, succ case: the stale rewrite step `Nat.mul_comm p (p ^ n)` is dropped. The baseline failure was reproduced first: after `nsmul_sub` and `← mul_nsmul`, the hypothesis already carries the scalar in the order `p ^ n * p` under the pinned Mathlib's `mul_nsmul`, and that is the order `pow_succ` produces on the goal, so the original closing `convert … <;> abel` then succeeds.
+3. `integral_spanning`: `Nat.mul_comm (3 ^ b) (2 ^ a)` is added to the `hm` rewrite. After `← mul_nsmul` the collapsed scalar there is `3 ^ b * 2 ^ a`, while the annihilator hypothesis `kill` carries `2 ^ a * 3 ^ b`, and `abel` does not normalize nsmul coefficients, so the two orders must be made syntactically equal.
+4. `cancel_three_by_integral_coordinates`: `Pi.nsmul_apply`, an unknown identifier in the pinned Mathlib, is replaced by `Pi.smul_apply`.
+
+Verification (prod3, podman `wst-lean:v4.35.0`, direct lean; staging share `isbport-20261231/`): the original draft was first reproduced at rc 1 with exactly the §3.1 error set, and the ported file — the exact bytes landed in the tree — compiles at rc 0. The axiom audit from the file's own `#print axioms` lines gives `lift_prime_power` depending only on [propext], `integral_spanning` on [propext, Classical.choice, Quot.sound], and `cancel_three_by_integral_coordinates` on [propext, Quot.sound], with sorryAx absent from all three. All three declarations are therefore PORTED, statement-preservingly; no declaration required a meaning change. This closes the §3.1 port item for this draft only; the obligation chain of §2 is unaffected.

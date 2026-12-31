@@ -97,7 +97,7 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
   unreached never means non-algebraic.
 - **Landing.** Census addendum doc + results JSON alongside the census
   files; STATE.md pointer; WCAS handoff. Record is Hugh's to relay.
-- **Status.** UNCLAIMED DONE hodge-fu43-effect-verify-20261230 2026-12-30 23:26 -0700 — leftover 146 multisets / 3,480 ordered, 132 ordered orbits (canonical=Burnside), cross-node byte-identical sha 0ebc13ec; addendum docs/PATRICK-TURING-CENSUS-N2-D114-ADDENDUM-20261230.md; results/patrick-turing-census-n2-d114-20261230.json
+- **Status.** CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:22 MST DONE hodge-fu43-effect-verify-20261230 2026-12-30 23:26 -0700 — leftover 146 multisets / 3,480 ordered, 132 ordered orbits (canonical=Burnside), cross-node byte-identical sha 0ebc13ec; addendum docs/PATRICK-TURING-CENSUS-N2-D114-ADDENDUM-20261230.md; results/patrick-turing-census-n2-d114-20261230.json
 
 ## Q4. Conductor-twist generality probe (γλ phenomenon at other degrees)
 
