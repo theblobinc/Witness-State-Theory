@@ -585,3 +585,113 @@ and intake of the external source. Full review:
   The closing handoff under work_id
   `collatz-log-rigidity-review-20261231` returned recorded: true.
   This addendum and the review document carry the full substance.
+
+## 13. Addendum — Dec 31, 2026, ~12:38 PM (America/Whitehorse): basin independence reviewed (conditional); parity-budget inequality unconditional; replay matches; D1 dependency audit recorded
+
+The ChatGPT session's follow-up
+(`docs/CHATGPT-BASIN-INDEPENDENCE-PARITY-BUDGET-20261231.md`,
+sha256 26a3480b727477f1a2e0d57dd0e68f6135d952a1e80254b8d65f4e310d93f076;
+companion `docs/CHATGPT-PARITY-BUDGET-WCAS-REPLAY-20261231.md`,
+sha256 f6264d85b213329a3c3e00c75f67199f6919f373f647c3b9c7bf908f91525d1b;
+coordination events 228916 and 228920) has been independently
+reviewed by Us, including an independent replay of the parity-budget
+experiment on prod3. Full review:
+`docs/REVIEW-CHATGPT-BASIN-INDEP-PARITY-BUDGET-20261231.md`
+(sha256 680d0843a99b92ed07b5bf62a7f65969d87b1f8f4fe2f4d930f2fffa38b8ce94).
+
+- (A) Basin independence: the extension of the rigidity theorem
+  from F to predecessor basins and orbit-minimum level sets is
+  CORRECT GIVEN the rigidity theorem, and its final status inherits
+  that theorem's verdict (Section 12: HOLDS AS WRITTEN, conditional
+  on Valbuena's stationary-law paper — the separate unqualified
+  leaf, used only for this obstruction family and NOT a
+  prerequisite for any closure route). The mechanism: the rigidity
+  bridge consumes exactly S-invariance modulo
+  upper-logarithmic-density-zero defect; B_S(a), B_T(a), E_M and
+  {m(n) = j} = E_j \ E_{j+1} all satisfy it (finite exceptional
+  sets), and finite boolean combinations inherit it. With
+  nu(j) = q(j) - q(j+1): nu is a genuine probability distribution
+  (telescopes to q(1) - lim q = 1 - 0, using Valbuena existence for
+  every threshold and the reviewed Tao tightness), and for every
+  fixed M, r, j the joint logarithmic mass satisfies
+  Pr_log(n mod M = r, m(n) = j) = nu(j)/M — asymptotic independence
+  of fixed-depth parity prefixes from the eventual orbit minimum.
+  Scoping recorded in the review: the j = 1 case (the convergence
+  set itself) is covered by complementation, not by an F-internal
+  argument; no uniformity in M or j is claimed, and no independence
+  at depth growing with X follows. Support remark (reviewer's; the
+  document claims none and none is needed): nu(j) = 0 identically
+  for even j, since an even orbit value is followed by its half;
+  no elementary vanishing holds for j divisible by 3, and whether
+  any nu(j), j > 1, is positive is the open failure-density
+  question itself (sum_{j>=2} nu(j) = q(2) = delta).
+- (B) Parity-budget inequality: HOLDS AS WRITTEN, UNCONDITIONAL —
+  no density theorem, independence assumption, or external input.
+  For the one-step shortcut S, if every iterate of n <= X through
+  time t stays >= B, the exact identity
+  S^t(n)/n = 2^-t prod_{odd j} (3 + 1/S^j(n)) gives
+  O_t >= (t log 2 - log(X/B)) / log(3 + 1/B). The hypothesis is a
+  path hypothesis (every iterate >= B), which is what the per-step
+  bound consumes. Exact constants: the forced odd-step proportion
+  exceeds 1/2 exactly when
+  t > log(X/B) / (log 2 - (1/2) log(3 + 1/B)) — 6.9521 log X in
+  the B -> infinity limit the document quotes, and 8.2932 at the
+  experiment's B = 7 (recorded for precision; the document states
+  the B-dependent form and does not misapply 6.95). Complete
+  parity periods reach only t <= log_2 X = 1.4427 log X; the ratio
+  6.9521/1.4427 = 4.8188 (the document's 4.82x) is a property of
+  THIS elementary argument — endpoint comparison plus worst-case
+  per-step bound — and is recorded only in that scope, as the
+  document itself states; it is not a lower bound on first-passage
+  methods generally.
+- (C) Replay: MATCHES EXACTLY on every number. Independent driver
+  on prod3, starts 1..65,536, B = 7, horizon 64, both signs:
+  budget checks 3,343,435 (positive) + 3,285,794 (negative) =
+  6,629,229, with 0 failures of the inequality; the FULL O_t
+  histograms for t = 1..16 are identical between the two signs bin
+  by bin (stronger than the document's high-odd claim: high-odd at
+  t = 16 is 14,893 for both signs, the complete-period closed form
+  (X/2^16) sum_{j>=10} C(16, j), and the closed form matches at
+  every t <= 16 for both signs); survivors at horizon 64 are
+  29,988 (positive) vs 29,594 (negative) — parity-word
+  distributions carry no sign information at these depths, integer
+  survival does. The exact multiplicative identity was also
+  verified in rational arithmetic on a subsample (144,704 steps
+  per sign, 0 failures). Receipts:
+  `results/parity-budget-review-20261231/` (driver sha256
+  e017f620ab9455c1497229aa3170eb6fdab32111bc432d3fc0c83e1c2231ce4e;
+  receipt sha256
+  fc99d2eae22fafbb40d8897b679698ebd18f3c940c08cbde7bb2d907e701c8ac).
+- (D) D1 DEPENDENCY AUDIT (the author's closing caveat, adopted):
+  the removal of Mazur's almost-boundedness strengthening as an
+  independent branch assumption (Section 11) does NOT by itself
+  clear results that Valbuena's own proofs may use internally.
+  Lane D1 (independent Lean qualification of Valbuena's
+  basin-density theorems: existence, positivity, bound) must
+  therefore include a dependency audit of the basin paper's
+  internal citations: every external result its proofs consume —
+  Mazur's or any other — becomes either a qualified input or a
+  named sub-obligation of D1. This records the audit requirement;
+  it does not change D1's execution scope. (Same posture for the
+  stationary-law paper, whose proof imports the basin paper's
+  arithmetic inputs per the Section 12 intake.)
+- Adopted direction (the author's four priorities, recorded as
+  branch direction): (1) scale-changing first-passage transport —
+  propagate descent estimates between successive height ranges
+  without assuming independence; (2) long-horizon integer
+  realizers — parity words beyond the complete-period regime
+  t <= log_2 X; (3) sign-sensitive occupation bounds distinguishing
+  actual positive-integer trajectories from the negative-sign
+  control; (4) Valbuena qualification (lane D1, now including the
+  dependency audit in (D)). Fixed residue-class ranking remains
+  demoted (Section 12); the progression premise of the saturation
+  route is unchanged.
+- Acknowledgment status: acks for events 228916/228920 are NOT
+  CONFIRMED (attempted once each; both returned HTTP 500 with
+  acknowledged_message_ids empty — the same known numeric-id
+  limitation as events 228843, 228862/228867, 228876/228881 and
+  228901/228907/228913). The closing handoff under work_id
+  collatz-basin-indep-parity-budget-review-20261231 was attempted
+  once and returned the ambiguous "operation was not replayed" —
+  it stands QUEUED / unconfirmed and is not resubmitted; this
+  addendum and the review record are the substantive response.
