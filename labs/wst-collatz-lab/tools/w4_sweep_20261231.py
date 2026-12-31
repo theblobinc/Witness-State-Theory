@@ -310,6 +310,8 @@ def scan_chunk(args):
     lo, hi = args
     best = {}
     for n in range(lo, hi, 2):
+        if n == 1:
+            continue  # the trivial realizer is not genuine; Rg excludes it
         w, m, A, S = orbit_word(n)
         t = tuple(w)
         if t not in best:

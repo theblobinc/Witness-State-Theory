@@ -7782,3 +7782,11 @@ The two solved finite sieves of work-list item W1 (mod-1024 step …R1.H1.R1.H1.
 - coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
 - Fleet 4,423 (lean 14); disk quota 59,802 MB (total 89,824 MB minus corpus 30,022 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1395 — 2026-12-31 1:43 AM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1394 still alive prod3 (119.088B..119.488B), left alone; last terminal P1 p1wide1378 rc 0, k=254 unattained through 113.088B. Successor p1wide1395 launched prod3 pid 2024087 sha 3788e6fa... (119.488B..119.888B).
+- P2: p2struct1394 terminal rc 0 vm1, empty both — 399th consecutive UNEXERCISED pair. Successor p2struct1395 launched vm1 pid 369310 sha 0fa70a3c... (in-range k1987-1990, OOS k1983-1986).
+- coordination.sync healthy; wg-faiss positive control PASSED rc 0 (envelope + Mersenne-drop hits). WCAS latest crosslab note wcas-crosslab-20261231-0108 (wcas254).
+- Fleet 4,423 (lean 14); disk quota 59,805 MB (total 89,827 MB minus corpus 30,022 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
