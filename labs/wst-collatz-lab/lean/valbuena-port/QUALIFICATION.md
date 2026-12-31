@@ -103,3 +103,50 @@ form changed between Mathlib pins), then the Finite pair.
   `OrdinaryPredecessorPolynomialFloor` sits at layer 121 and
   `UniformBasinBoundaryFunction` at layer 96, so Q5 is a late-pass event by
   construction.
+
+## Fix-pass (Dec 31, 2026, work identity `collatz-d1-port-fixpass-20261231`)
+
+The published failed set grew from 21 to 24 as the layers 6–11 batches
+completed: Erdos1135.Tao.Syracuse.Affine, Erdos1135SecondScale.Tao.Syracuse.Affine
+and Reloj (all F3-TACTIC) joined the original 21. The fix-pass worked the
+whole published set of 24 in the recorded order (OptimalCylinderPacking,
+the simp-drift cluster, the Finite pair, then the rest). Outcome:
+**24 of 24 REPAIRED and QUALIFIED** — every module compiles rc 0 on the
+fleet image from its ported copy, and the axiom audit over every public
+declaration (352 declaration axiom sets) shows only the standard three
+axioms, sorryAx absent. **DRIFT-STOPs: 0** — no repair changed any
+statement's meaning; the two statement-level touches (the Finite pair and
+Geom) are compatibility shims restoring definitions the current Mathlib
+pin removed, with identical signatures and definitional behaviour, and the
+affected statements re-pointed mechanically at the shims.
+
+Ported copies with per-file provenance (source sha256, ported sha256,
+every fix listed): `ported/PROVENANCE.md` in this folder. Full pass
+record: `docs/D1-PORT-FIXPASS-20261231.md`. Per-module audit outputs:
+queue share `d1-port-20261231/fixpass/audit/`.
+
+Outcome by harness class: F1-OTHER 16/16 repaired; F3-TACTIC 6/6;
+F2-RENAME 2/2. Repair patterns (catalogued in the pass record): P-DSIMP
+(delete no-progress dsimp — OptimalCylinderPacking, LcmGrowth), P-SIMP-A
+(simpa → exact on definitional gaps — SeparatedWindowFlattening ×3,
+LocalizedKoksma, Section7Geometry), P-SIMP-B (have + rw at h + exact —
+ClockMeanSqueeze), P-SIMP-UNFOLD (add the local def name to the simpa set
+— FiniteReciprocalPacking, DyadicPowerBounds), P-SIMP-ID + P-DIST-SHOW
+(TwoScaleAveraging), P-RWA-HSUM (NaturalDensity ×2), P-PROD0
+(RemainderCore), P-GCONGR (CountableMarkov), P-TERMEXT
+(ReciprocalProgression ×2), P-CONGRARG (Syracuse.Affine ×2 — the
+PNat-list dependent-definition transparency quirk), P-FUEERA-RW (Reloj),
+P-SHIM-FINITE (Finite ×2), P-SHIM-GEOM (Geom).
+
+Two notes for the standing queue. (1) The other two Geom copies
+(Erdos1135.Tao.Probability.Geom, Erdos1135SecondScale.Tao.Probability.Geom)
+use `geometricPMF` but were dependency-blocked, not in the published
+failed set; they will fail F2 identically when reached, and P-SHIM-GEOM
+is the recorded repair. (2) The repaired modules' oleans currently live
+in the fix driver's prod3-local build directory; the ported copies are
+also in the queue share overlay (`d1-port-20261231/fixpass/ported/`). To
+unblock the 229 BLOCKED-DEP modules on these repairs, the standing
+harness needs the ported overlay wired into its compiles (or the repaired
+oleans published into the shared build dir). The fix-pass did not touch
+harness claims, results or receipts, and the staged originals under
+`src/` are unmodified.

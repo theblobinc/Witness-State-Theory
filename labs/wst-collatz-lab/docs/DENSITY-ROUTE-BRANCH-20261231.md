@@ -1576,3 +1576,254 @@ output, prod3 and vm1 byte-identical) under
 > one whose record is `docs/HAAR-INTEGER-TRACE-20261231.md`.
 > No renumbering, per the branch's append-only discipline
 > (same treatment as the duplicate §22/§23 numberings).
+
+## 26. F-5 addendum — the measure-valued cost bridge: FORMULATED + FINITE-VERIFIED in the task-relative reading; the max-fibre and cardinality readings REFUTED on named instances (Dec 31, 2026)
+
+Frontier F-5 (the WCAS scan's named missing witness, H-1) is
+discharged at the level the frontier named it. Record:
+`docs/F5-COST-BRIDGE-20261231.md` (sha256 `c0414e02…`); receipts
+`results/f5-cost-bridge-20261231/` (driver sha `51cfe87b…`; six
+output files computed independently on prod3 and vm1,
+byte-identical). The bridge: adjoin the measure cost $C_\mu(A) :=
+\mu(A)$ to the Projection lab's $M(P,X,C)$ formalism and read $M$
+task-relatively — a reading the Projection programme itself
+contains ($b_{\min}(P,f)$). Then (i) every $T$-admissible witness
+prices $E_T$ at exactly $\mu(E_T)$ (refinement invariance), so the
+capacity target is an $M$-quantity: $\mu(E_{\mathrm{bad}}) = q(r) -
+q(R) = M(\pi_R, X, C_\mu; T_{\mathrm{bad}})$; (ii) staged pricing
+along the entrance recursion telescopes to $d_v$ under any staging
+order, the boundary-flux formula being the set-level price; (iii)
+the DUO witness is the typed refinement tree carrying $(d_v, \mu_v,
+F(v))$ per node, with $\mu_v = 0$ blocks typed as pure-transport
+states (0 such blocks in all six tested quotients). Finite test:
+the instrument first reproduces both published receipt sets exactly
+(criteria-empirics $E_t$ masses at $R = 512/1024$, both signs; the
+scan's probe_A aggregates), then all bridge checks pass — inversion
+identity, subtree telescoping, and singleton flux at all 2,304
+blocks; flux = greedy = level-order staged pricing on 54 named sets
+and 600 seeded random subsets; the finite transport identity
+$\#\{m \ge r\} - \#\{m \ge R\} = \mu(T(r))$ exact, nontrivially in
+the negative system ($R = 512$: $\mu(T(5)) = 671{,}998$,
+$\mu(T(17)) = 348{,}804$). The scan's probe question is answered
+affirmatively on its own ground: at $R = 512$ the odd and
+upper-quartile sets price at exactly $14{,}257$ and $16{,}875$
+under $C_\mu$. The two unrestricted readings are refuted on named
+instances: max-fibre semantics prices $\max_v \mu_v = 891$, not the
+union masses (that maximum is the F-1 quantity $\mathcal{M}(R)$,
+§24); the cardinality cost prices bits ($\lceil\log_2 891\rceil =
+10$, $\lceil\log_2 14{,}257\rceil = 14$). The additivity contrast
+on one line: $\mu_{\mathrm{odd}} + \mu_{\mathrm{even}} = 14{,}257 +
+18{,}000 = 32{,}257$, while max prices combine as $\max(634, 891) =
+891 \ne 1{,}525$. Scope: the bridge prices the capacity quantity;
+it does not prove the capacity hypothesis, density existence, or
+D4, and it imports no Projection theorem — H-1 is upgraded to a
+partition-level match with a priced bridge whose boundary of
+validity is §4 of the record. A Projection-topic handoff carries
+the receipt; the Projection tree is not edited.
+
+## 27. ML-1 finite test — the arithmetic comparison's finite shadow: FINITE-SUPPORT (Dec 31, 2026)
+
+Addendum from the ML-1 finite-test lane (work
+`collatz-ml1-finite-test-20261231`). Record:
+`docs/ML1-FINITE-TEST-20261231.md` (sha256
+6a20e3aacf2490d4a155f584fa55d4488542c15223aa7501feff48abd5646cb8);
+receipts `results/ml1-finite-test-20261231/` (driver sha256
+bcc40512…; receipt sha256 db7242cd…, 18,509,942 bytes, prod3 and
+vm1 outputs byte-identical). Exact arithmetic only; finite
+evidence only — ML-1 remains OPEN and this addendum changes no
+theorem status in the branch.
+
+The definitions are recovered verbatim from the basin paper's
+TeX (no ambiguity, no DEFINITION-BLOCKED outcome): weight
+w_N(q) = P_N(q)^{-1} = q·3^r/(N·2^ℓ) on the first-hit path,
+D_N the natural weighted density, g(N) = δ·B_N·N·D_N with
+δ = (1/2)·log(4/3) (the flagged convention confirmed in the
+source). On all windows tested every target is nonperiodic, so
+G_a = 1 and the pointwise ratio is ρ_a = d̂_a/D̂_a = cnt_a/ŵsum_a,
+the harmonic mean of the correction products P_a(q) over a's
+basin starts. The instrument reproduces the occupation lane's
+pinned figures exactly (52,179 vertices per system; R = 4096
+band sums 37,334 / 7,254,728 / max 844 positive, 41,973 /
+13,539,939 / max 1,691 negative) and the negative cycle masses
+of two independent lanes (10,764 / 10,644 / 11,360 at
+X = 32,768; 86,569 / 84,441 / 91,134 at X = 262,144).
+
+Findings (windows R ∈ {512, …, 16384}, cutoffs X ∈ {32,768,
+262,144}, both systems):
+
+- Pointwise form: sup_a ρ_a ≤ 1.0475 in the positive system at
+  every window and cutoff (argmax stable: a = 719, 1079, 2429
+  for R ≤ 2048; a = 5831, 9841, 23813 for R ≥ 4096, where
+  ρ_max ≈ 1.0027); the largest correction product realized
+  anywhere is 1.08205773, already attained at X = 32,768.
+  Between cutoffs ρ_max moves ≤ 3.2×10^{-4}. The paper's
+  comparison constant P_0 is ineffective; the realized
+  products are governed by the smallest odd states that can
+  precede a target (a state can precede a only if a lies on
+  its forward orbit, and the smallest states' orbits fall to
+  the cycle without reaching high windows).
+- Summed form at p = 3/2: Σ_{W_R} (a·d̂_a)^{3/2} ≤
+  C_1 · Σ_{W_R} ĝ(a)^{3/2} holds in finite shadow at every
+  tested (R, X) with explicit C_1(R; X) ∈ [18.354, 19.389]
+  (certified brackets in the record; worst case at R = 512),
+  against the forced floor δ^{-3/2} = 18.330… — the realized
+  ratio Σ(a·d̂)^{3/2}/Σ(a·D̂)^{3/2} ∈ [1.00130, 1.05780].
+- Negative control: same bounded, scale-stable behaviour
+  (ρ_max ≤ 1.0104, C_1 ≤ 18.459) with the signed weight; its
+  cycles have β > 1, so the paper's g has no instance there —
+  the control tests the comparison's arithmetic shape only.
+
+Typed outcome: FINITE-SUPPORT for ML-1's shape in both forms.
+What a proof still needs is a uniform bound on correction
+products along first-hit paths; the finite evidence indicates
+such a bound, if it exists, is set by small-state path factors
+of the size seen here rather than by anything P_0-scale.
+Nothing here is a density claim, and D1 remains the
+qualification path for the densities themselves.
+
+## 28. F-1 entrance-mass statistic at larger scales — ℳ(R) extended to R = 65,536; trend continues (Dec 31, 2026)
+
+Addendum from the F-1 larger-scales lane (work
+`collatz-f1-larger-scales-20261231`), continuing §24. Full record:
+`docs/F1-LARGER-SCALES-20261231.md` (sha b5d09b69…); receipts in
+`results/f1-larger-scales-20261231/`.
+
+- **Instrument validated before extending.** The F-1 lane's patched
+  entrance driver (sha ea6f71c1…) was re-run through a harness
+  carrying `scaling_R` byte-identical (f1_ext.py sha e3d8b000…)
+  and reproduced ℳ(4096) EXACTLY in both signs at X = 1,000,000:
+  positive max mu_v 7,229/995,905 at block 3844 (max d_v 392,435,
+  matching §24's quoted value), negative 7,694/995,905 at block
+  2878; inve
+## §26. Addendum — D2 closed: a rigorous closed-form upper bound K̄ ≥ K_seed is DERIVED (Dec 31, 2026)
+
+Record: `docs/D2-KSEED-BOUND-20261231.md` (sha256 13425df7…), receipts
+`results/d2-kseed-bound-20261231/`. Typed outcome: **BOUND DERIVED** —
+D2 as respecified (completeness-only, Hugh Dec 31, 2026, 11:27 AM) is
+discharged at the level it asked for.
+
+What was recovered: K_seed's definition chain is fully explicit in the
+source. The paper (eq:ct-seed-multiplier; scope section) and the Lean
+(`BoundedPredecessorDensity.lean`, `BoundedFrozenSeed.lean`) agree by
+definitional unfolding: K_seed = 4^{(16^b+3)·3^{q0}+1} with b = 2^80,
+q0 = ndRootCoreBackwardConductor b k0 G, k0 = explicitSeedFloor b G / 4,
+G = explicitLogarithmicSeedGersion identity on every block in both runs.
+- **Extended values** (X = 1,000,000 window, starts in [R, X];
+  prod3 positive pids 2842061/62/65/67, vm1 negative pids
+  1344633–36; identity on every block, sum mu_v = start count,
+  and t = 0 flux agreement in all eight runs): positive
+  ℳ(8192) = 2,924/991,809 = 0.002948, ℳ(16384) = 1,585/983,617
+  = 0.001611, ℳ(32768) = 764/967,233 = 0.000790, ℳ(65536)
+  = 451/934,465 = 0.000483; negative ℳ(8192) = 2,839/991,809
+  = 0.002862, ℳ(16384) = 1,868/983,617 = 0.001899, ℳ(32768)
+  = 862/967,233 = 0.000891, ℳ(65536) = 495/934,465 = 0.000530.
+- **TREND CONTINUES.** ℳ(R) decreases STRICTLY at every doubling
+  from R = 2048 through R = 65,536 in BOTH signs — no rise at
+  any of the eight new points. Finite log-log observation
+  (labelled as such): per-doubling local exponents 1.30, 0.87,
+  1.03, 0.71 (positive) and 1.43, 0.59, 1.09, 0.75 (negative);
+  overall exponent over 4096 → 65,536 is alpha ≈ 0.98
+  (positive) / ≈ 0.97 (negative) — the finite shadow falls
+  roughly like 1/R over this range. Not an asymptotic rate
+  claim.
+- **Ratio to the band maximum** (Unit A empirics window, starts
+  1..262,144 — the same cross-window comparison as §24):
+  positive falls monotonically, 0.276 → 0.112 → 0.093 → 0.047
+  → 0.031 (the band maximum's own overall exponent over the
+  range is only ≈ 0.19). Negative is non-monotone (0.154,
+  0.061, 0.082, 0.039, 0.073): the rises are denominator
+  effects — the neration b C. Every leaf unfolds to an
+explicit expression: the seed floor is a recursion with the source's own
+proved bound b ≤ F(b,n) ≤ b·2^n; the conductor is a recursion whose
+one-step horizon is H(x) = x + ⌊3x/5⌋; the generation is
+20000·(clog₂(2^467·b·16^b·(C+1)) + 64); and C unfolds through the
+renewal coefficient (32·6409·C_thr)^6409 to the monotonicity threshold,
+a max of three explicit thresholds whose only deep ingredient is
+Pmax = (f^[R−1]) T for the explicit cubic map
+f(q) = q + T + 1 + 10·8^32768·(q+1)^3, with T = 64090·2^{3·2^170} and
+R ≤ 2^{4·2^170+19}. No quantity in the chain is defined by an unbounded
+search or an ineffective existence statement; the paper's
+"noncomputable" flag is classical-choinegative band maximum carries cycle-component
+  basin mass and drops sharply at R = 65,536 (0.022980 →
+  0.007271) — while ℳ itself decreases at every step in that
+  system too. The monotone object in both systems is ℳ(R).
+- ℳ(R) → 0 remains OPEN. Finite evidence only; no theorem
+  changes status.
+ce packaging around explicit
+expressions. (This supersedes the intake record's framing of K_seed as
+having "no value anywhere": it has no *evaluated* value, but its
+definition is a closed expression tower, and that is what D2 needed.)
+
+The bound: propagating explicit majorants through the chain (iterate
+majorant Pmax ≤ (2^98310·(T+1))^{3^{R̄}}; conductor
+q0 ≤ 2^{89+Ḡ}; threshold, mixing, and generation majorants as in the
+record §2, steps B1–B8; the 17 elementary steps checked by exact integer
+arithmetic on prod3 and vm1, byte-identical, ALL PASS) gives
+
+K_seed ≤ K̄ := 4^{2^{2^{q̄+3}}}, with q̄, Ḡ, C̄, C̄_thr, P̄, R̄, T the
+explicit expressions displayed in the record §2 — a closed form in the
+source parameters (2^80, 2^170, 6409, 8192, 32768) only.
+
+What it buys, stated plainly (record §3): the component criterion
+M·q(M) < 3/(256·K̄) is now a statement with a fully explicit constant —
+the branch's quantitative core is logically complete — and it buys no
+usable cutoff: log₁₀(3/(256·K̄)) ≈ −0.602·2^{2^{q̄+3}}, no M ≥ 1 is
+certifiable from q(M) ≤ 1 alone, and D4's effective rate remains the
+operative blocker, now against a constant of tower height five over
+2^170. The bound loses little: K_seed itself already sits at tower
+height four over 2^80 (q0 ≥ G·2^80 from the conductor sum). D2 is
+closed; nothing else in the branch changes status — the density
+results still rest on D1 for qualification and on D4 for effectivity.
+
+Erratum note (Dec 31, 2026, D2 lane): the §26 addendum above was
+appended twice in error by the lane's own landing script (a verification
+re-run re-executed the append), and the duplicate copy was removed the
+same run by truncating the file back to the single-copy state —
+verified: size 115,364 B, sha256 74c28adc…, §26 header count exactly 1,
+tail byte-identical to the addendum's end. No other lane's text was in
+the removed span (the duplicate was the file's tail throughout).
+
+> **Splice erratum (Dec 31, 2026, F-1 larger-scales lane):** the
+> §28 addendum above and the D2 lane's §26 addendum were appended
+> concurrently and interleaved at the 750-byte chunk boundaries
+> (the §28 chunks sit at offsets 0/1500/2250/3750 of the region
+> after the pre-append size 109,808, with §26 chunks between
+> them). De-interleaving was verified byte-exact per chunk: both
+> addenda are complete and no text was lost from either. The
+> canonical, unspliced F-1 record is
+> `docs/F1-LARGER-SCALES-20261231.md` (sha b5d09b69…).
+
+## §25 addendum (fourth) — ML-2 finite shadow: levels 6–7 and the summed Cesàro defect (Dec 31, 2026)
+
+Record: `docs/ML2-FINITE-SHADOW-20261231.md` (sha d8c3d94f…);
+receipts `results/ml2-finite-shadow-20261231/` (driver sha
+e748a54e…, receipt sha a22b74da…, prod3 + vm1 byte-identical,
+all 13 validations against the Haar record pass). The Haar
+lane's exact recursion was extended to k = 6, 7 in integer-count
+form: N_6 ≈ 4.0003, N_7 ≈ 4.4658 (still growing — the L²
+shadow), ‖ρ_k‖_{3/2}^{3/2} rising to 1.800 / 1.866. The summed
+defect ML-2 asserts, D(R) = Σ_{a ∈ W_R} |g_fin(a) −
+ρ̄_{k(R)}(a)|^{3/2} with g_fin the ML-1 lane's recovered finite
+trace (δ·a·D̂_a at cutoff X; X = 32,768 and 262,144 agree to
+≤ 0.5% in every ratio), at R = 81 / 243 / 729 / 2187:
+D(R)/R^{3/2} = 0.0221 / 0.0610 / 0.0353 / 0.0336 under the
+schedule k(R) = log_3 R, and 0.0234 / 0.0629 / 0.0365 / 0.0345
+under k(R) − 1. Typed outcome **FINITE-AGAINST** (scoped: against
+ML-2 being visible at these levels, not against ML-2): the
+ratio is NOT monotone (rises 81 → 243 under both schedules, so
+finite support fails at the first step); where it falls, the
+fall is the volume factor — D(R)/R grows (0.199 → 1.573), the
+mean per-integer defect does not shrink (0.98 / 1.94 / 1.33 /
+1.38), the maximal single defect grows linearly in R (max/R
+≈ 0.036 → 0.072; at R = 2187 one element contributes ≈ 58% of
+the sum), and the schedule choice changes nothing (< 6%).
+Fixed integers: n = 13's differences at k = 6, 7 drop to 0.147 /
+0.173 (the k = 5 excursion does not repeat) but its Cesàro means
+still drift ≈ 0.07 per level (1.780, 1.706); n = 10 throws a
+fresh 0.956 excursion at k = 6. Successive-level window movement
+ratios stay non-monotone (0.66 / 0.075 / 0.34 / 0.090 / 0.147).
+Push recorded in the lane record: ML-2's content sits in the
+large-g tail — the summed form split at a growing threshold has
+its tail in exactly ML-1's Σ g(a)^p territory; ML-2 standalone
+gets no finite support at these scales. ML-2 remains OPEN; no
+branch theorem changes status.
