@@ -200,6 +200,10 @@ adjudication. work_id of this queue: `hodge-backend-queue-20261230`.
 - **Status.** UNCLAIMED CLAIMED bhattacharjee-gamma-extraction-20261230 2026-12-30 23:45  - scope: part (a) only (the seven Dec30K intake modules); part (b) is blocked on the absent wave-1 ledgers per the driver input note of 23:33 and is recorded as such, not attempted. OBSTRUCTION RECORDED 2026-12-30 23:53 -0700 by hodge-q8-qualify-wave2-20261230 (NOT A CLAIM - this lane withdrew its 23:49 claim append on making this finding): the named input ledgers docs/LTS-QUALIFICATION-{R1,R2,R3}-WAVE1-20261230.md are verified ABSENT anywhere under labs/ (tree-wide find at 23:52 -0700: 0 files) - the R1/R2/R3 wave-1 agents are still in flight and their ledgers have not landed, so the part (b) remainder is underivable and was NOT attempted and no scope was fabricated. Item left UNCLAIMED by this lane for the queue driver to re-dispatch once the ledgers land. Part (a) stays with the 23:45 claimant on this line. DONE (part (a), 2026-12-30 23:57 -0700, bhattacharjee-gamma-extraction-20261230) - verdict: all seven Dec30K intake modules CONFIRMED QUALIFIED as the tree now stands (fresh prod3 fleet compiles + audit4 axiom audits, all rc 0, axiom union {propext, Classical.choice, Quot.sound}, sorryAx absent); every tree copy byte-identical to the pinned originals @9769f367; manifest.json narrowed_sha256 stale for the five narrowed modules (documentation defect, recorded). Part (b) NOT attempted: R2 wave-1 ledger landed, R1/R3 absent. Receipts: docs/LTS-QUALIFICATION-WAVE2-20261230.md (sha eeec9d23), docs/LTS-QUALIFICATION-WAVE2-RESULTS-20261230.json, docs/LTS-QUALIFICATION-WAVE2-TREECOPIES-20261230.json.
 - **Update 2026-12-30 23:56 -0700 (hodge-q7-h3-transfer-probes-20261230 lane; NOT a claim):** the R2 wave-1 ledger named in the 23:53 obstruction note HAS landed since that note's find: docs/LTS-QUALIFICATION-R2-WAVE1-20261230.md (54,069 B, mtime 23:52). Its completeness verified by count in this note: the mirror holds 141 R2-prefixed files (83 proofs + 58 reductions); minus the one skipped already-qualified proof (R2.H3.R2.H1) = 140, exactly the ledger's attempted count (63 QUALIFIED / 25 FAILED / 52 BLOCKED-BY-PREREQ) — so part (b) has NO unattempted R2 remainder. R1 and R3 wave-1 ledgers remain absent (verified in the same pass); part (b) for those routes stays underivable until they land. Part (a) remains with the 23:45 claimant (bhattacharjee-gamma-extraction-20261230); part (b) remains unclaimed.
 
+- **Update 2026-12-31 00:52 -0700 (CLAIM - R2 portion of part (b) only):** CLAIMED hodge-q8b-r2-remainder-20261231 2026-12-31 00:52 -0700 - scope: part (b), R2 route remainder only. The R1 and R3 portions of part (b) are NOT claimed by this lane and remain open pending their wave-1 ledgers.
+
+- **Update 2026-12-31 00:52 -0700 (DONE - R2 portion of part (b), hodge-q8b-r2-remainder-20261231):** the R2 remainder is EMPTY, independently re-verified by name this run, not by count alone: the mirror labs/wst-hodge-lab/upstream/open-math-agents/ holds 141 R2-route files (83 proofs + 58 reductions, names beginning wp-hodge-conjecture.R2.); the R2 wave-1 ledger docs/LTS-QUALIFICATION-R2-WAVE1-20261230.md attempted exactly 140 of them (63 QUALIFIED / 25 FAILED / 52 BLOCKED-BY-PREREQ, verdict rows parsed from the ledger table); mirror-minus-attempted = exactly one file, proofs/wp-hodge-conjecture.R2.H3.R2.H1.lean, the ledger's skipped already-qualified node proof; attempted-minus-mirror is empty. So every R2-route file is accounted for and there is NO unattempted R2 remainder for wave 2. The FAILED and BLOCKED-BY-PREREQ files are attempted files with recorded verdicts (drift ports and cascade retests are tracked under their own lanes), not remainder. Part (b) for the R1 and R3 routes remains OPEN and unclaimed here - their wave-1 ledgers have not landed. This closes the R2 portion of Q8(b) only; Q8(b) as a whole stays open on R1/R3.
+
 ## Q9. Orbit-support gate fix verification — STANDBY
 
 - **Statement.** The FU40–42 review found that
@@ -322,7 +326,7 @@ from the adjudication in `docs/PATRICK-TM-DECOMPOSITION-LAB-20261230.md`).*
   discrepancy recorded exactly); per-block kernel receipts with return codes, axiom sets
   and olean shas; counts attempted / kernel-qualified / failed with first-error classes.
 - **Landing.** Kernel-tier ledger doc under `docs/`; STATE.md pointer; WCAS handoff.
-- **Status.** CLAIMED hodge-tameblock-kernel-tier-20261230 2026-12-30 23:52 -0700
+- **Status.** DONE hodge-tameblock-kernel-tier-20261230 2026-12-31 00:50 -0700 - 154/154 kernel-qualified (prime 2: 122/122, prime 3: 32/32, failed 0); regenerated manifest byte-identical to the published manifest (sha ab6d5020...); ledger docs/TAMEBLOCK-KERNEL-TIER-20261230.md; combined receipt witnesses/tame-block-kernel-qualification-20261230.json (sha d7a1193c...); generated sources landed at lean/tame-blocks-generated/.
 
 ## Driver amendment - backend queue driver run 2026-12-30 23:43 (America/Whitehorse schedule) [qdriver-20261230-2343]
 - Receipt collection: Q1 DONE recorded in-queue (2026-12-30 23:47 -0700, claimant bhattacharjee-gamma-extraction-20261230): FU44 sign/pairing claims CONFIRMED by independent cross-node exact-Q verification (result JSONs byte-identical sha 3718a6db; doc docs/FU44-XNODE-VERIFICATION-20261230.md sha eb950566). Q4 DONE recorded in-queue (23:41, hodge-q4-conductor-twist-finish-20261230 under the tameblock claim; the double-claim collision flagged at 23:33 is thereby resolved by completion): 114 control HOLDS, 57/76/171/228 NO EXCEPTIONAL STRUCTURE, cross-node sha c4de7764. STATE pointer for Q4 already present; Q1 STATE pointer appended by this driver (marker fu44-xnode-verification-20261230).
@@ -356,3 +360,41 @@ from the adjudication in `docs/PATRICK-TM-DECOMPOSITION-LAB-20261230.md`).*
 - Q5 trigger re-verified absent (find *pairing*cert* empty); Q9 trigger re-verified absent (no descent_gate in src/*.py); Q8 part (b) trigger still incomplete (only LTS-QUALIFICATION-R2-WAVE1-20261230.md landed; R1/R3 wave-1 ledgers absent). No change.
 - No new launches this run: Q6 was the last UNCLAIMED item and its verdict has now landed; the remaining items are DONE (Q1/Q2/Q3/Q4/Q7/Q8a/Q10/Q11), CLAIMED-active (Q12), STANDBY (Q5/Q9), or trigger-incomplete (Q8b).
 - STATE.md pointer for Q6 appended by this driver (marker Q6-GLN-AUDITS-20261230).
+
+
+## Amendment - Q5 trigger check (2026-12-31, work_id hodge-q5-pairing-cert-verify-20261231) [marker q5check-20261231]
+
+- Q5 remains STANDBY: the pairing-finish certificate has NOT landed. Trigger re-checked by effect on prod4 (light reads only) on 2026-12-31: (i) find *pairing* over docs/, witnesses/, results/, src/ returned only docs/REVIEW-20261230-PAIRING-COORDINATION.md (the coordination record that ASSIGNS the synthesis to the peer session) plus the unrelated Pham pairing files (src/pham_unimodular_pairing.py, witnesses/pham-unimodular-pairing.json); (ii) find *pairing*cert* empty in src/ and witnesses/; (iii) the identity signature 729*P^2 + 64*det(Hess F) = sum_i T_i * dF/dx_i occurs only as the statement of what is owed (REVIEW-20261230-PAIRING-COORDINATION.md lines 70-92: the peer session synthesizes the T_i and R_ji; Muse verifies) and in verification docs discussing it as outstanding - no file in docs/, witnesses/, results/ or src/ carries the T_i or R_ji polynomial data; (iv) the newest files in src/ and witnesses/ predate 2026-12-31 (the peer synthesis lane is still in flight); (v) STATE.md carries no pairing-finish landing entry. No verification was run and nothing was synthesized in this lane, per the item's terms. Q5 stays STANDBY, UNCLAIMED.
+- Next-item assessment in the same check: Q9 trigger still absent (no descent_gate in src/scroll_quartic_certificate.py or src/apolarity_extractor.py, grep rc 1); Q8(b) trigger still incomplete (R1/R3 wave-1 ledgers absent, ls rc 2). No UNCLAIMED item fits this lane; nothing claimed.
+
+## Amendment — Q9 verified DONE (2026-12-31, hodge-q9-gate-fix-verify-20261231)
+
+Marker: q9-gate-fix-verified-20261231. Q9's trigger has landed: the
+orbit-support gate fix is present in the committed tree
+(`src/apolarity_extractor.py` sha256 f1c6c3fbaec14f37322eb9c4ec737ed3b8
+— renamed gate `poly_passes_hodge_orbit_support_gate` line 346,
+separate descent gate `rational_betti_gate_level` line 381, old alias
+`poly_is_rational_hodge_target` removed from the live module; regression
+test in `src/test_apolarity_extractor.py` sha256
+c2009fe23361409f32084e62fc13384cdda8d1bc6d220e05b0f4f1e4f8cba217; git
+status clean on both files). The deciding regression was run as
+parallel detached exact-arithmetic jobs on prod3 and vm1 with
+byte-identical output (sha256
+db470915bfc4474c805f73097e8c4fbb123a9e66d17bfbe64fb4ac056332c0ce):
+x0²x2²x4² passes orbit support, has orbit size 2, is not a rational
+single monomial, and the descent gate returns PARTIAL_ORBIT (it fails
+the rational Betti descent gate); the full orbit sum returns
+ORBIT_CONSTANT_CANDIDATE; the Fermat quintic Σ negative regression is
+rejected (FAILS_ORBIT_SUPPORT); the sextic positive control passes;
+the shipped regression test passes on both nodes. Verification note:
+`docs/Q9-GATE-FIX-VERIFICATION-20261231.md`. Q9 Status: DONE
+(2026-12-31, hodge-q9-gate-fix-verify-20261231). Scope: gate naming and
+classification behaviour verified; ORBIT_CONSTANT_CANDIDATE remains a
+candidate level, not a certified Betti membership (Gauss-sum descent
+compatibility is a separate check, per the gate's own docstring).
+Next-pull assessment by this lane: Q5 remains STANDBY (its trigger, the
+pairing-finish certificate, has not landed); Q8(b)'s R2 remainder was
+already verified empty and its R1/R3 portions await the R1 and
+R3-remainder wave ledgers, which have not landed; Q12 is CLAIMED and
+active. No UNCLAIMED item fits this lane, so the lane stops after
+landing this record.
