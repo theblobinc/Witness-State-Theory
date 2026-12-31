@@ -1169,3 +1169,23 @@ part 2.
   load-bearing module. D1 work queue Q1–Q6 (harness → native closure leaves-up →
   interface modules → 51 extension modules in manifest order → entry-point axiom
   audit → external dispositions) is in the record, ready for the port lane.
+
+
+## §21. D1 decision — Hugh approves the port at the 1,530-file scope — Dec 31, 2026, 1:36 PM (America/Whitehorse)
+
+- DECISION (Hugh, Dec 31, 2026, 1:36 PM): the D1 Valbuena qualification proceeds
+  by PORT at the 1,530-file scope recommended in
+  `docs/D1-VALBUENA-QUALIFICATION-SCOPING-20261231.md` §6 — the 51 extension
+  modules plus their required native closure, staged unmodified at
+  `lean/valbuena-port/src/` — on the fleet toolchain (Lean 4.35.0, Mathlib
+  `56a00585`), following work queue Q1–Q6. Decision note:
+  `lean/valbuena-port/DECISION.md`.
+- D1-NATIVE (native replay in the author's Lean 4.30.0-rc2 / Mathlib
+  `5450b53e` environment) is the held fallback, scoped only if the port stops
+  on a meaning-changing drift in a load-bearing module (DRIFT-STOP rule:
+  mechanical fixes only; no statement is ever silently altered; ported copies
+  live in `lean/valbuena-port/ported/` with per-file provenance).
+- The port runs as detached server-side batches on prod3/vm1 with per-module
+  receipts and a persistent queue (`lean/valbuena-port/STATUS.json`); the
+  first batches measure the rc2 → 4.35.0 friction rate, which sets the
+  qualification timescale. Run record: `docs/D1-PORT-RUN-20261231.md`.
