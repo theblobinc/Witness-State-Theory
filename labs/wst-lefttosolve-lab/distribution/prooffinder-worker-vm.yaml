@@ -1,0 +1,45 @@
+apiVersion: kubevirt.io/v1
+kind: VirtualMachine
+metadata:
+  name: prooffinder-worker
+  namespace: xavi-coms
+  labels:
+    app: prooffinder-worker
+    xavi.com/workload-class: compute
+spec:
+  runStrategy: Always
+  template:
+    metadata:
+      labels:
+        app: prooffinder-worker
+    spec:
+      domain:
+        cpu:
+          cores: 4
+        devices:
+          disks:
+            - disk:
+                bus: virtio
+              name: root
+            - disk:
+                bus: virtio
+              name: cloudinit
+          interfaces:
+            - masquerade: {}
+              name: default
+        resources:
+          requests:
+            memory: 8Gi
+      networks:
+        - name: default
+          pod: {}
+      nodeSelector:
+        xavi.com/compute-node: "true"
+      volumes:
+        - containerDisk:
+            image: quay.io/containerdisks/ubuntu:24.04
+          name: root
+        - cloudInitNoCloud:
+            secretRef:
+              name: prooffinder-worker-cloudinit
+          name: cloudinit
