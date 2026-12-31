@@ -306,3 +306,44 @@ obligation, and its endpoint theorem is explicitly conditional.
    pushforward for projective surfaces on the tree's qualified cubical
    homology stack, following CHOW_BETTI_RESOLUTION_ROUTE.md §§1–3.
 4. CB4/CB5 as one Betti-substrate project shared with gate 1.
+
+## 6. Port of the CycleClassBridge representatives half (Dec 31, 2026)
+
+Dated note - work_id `hodge-cycleclassbridge-port-20261231`. Fix F1 of
+section 3.4 has been applied to a staging copy of the peer draft
+`lean/drafts/HodgeCycleClassBridge.lean` (original sha256 37e49668...,
+left untouched), and the ported copy is landed as the new file
+`lean/drafts/HodgeCycleClassBridgePort20261231.lean` (4,606 B, sha256
+bb8f25faa9b2d59404c2c5601ce9ea2c9b90e094762882e38936bcd212570306).
+The diff against the original is exactly three things: a port header
+comment, and the two failing proof scripts - in
+`prime_power_representatives`, the closing rw-chain plus `abel` is
+replaced by `rw [map_add, map_nsmul, hb, hz, nsmul_add, <- mul_nsmul,
+pow_succ', Nat.mul_comm (p ^ n) p, add_assoc]`, and in
+`integral_representatives` by `rw [map_add, map_add, map_nsmul, he,
+mul_nsmul, hy, hz, nsmul_add, <- mul_nsmul, <- mul_nsmul,
+Nat.mul_comm (3 ^ b) (2 ^ a), add_assoc]` - the chains verified in
+the skeleton (section 4). No statement changed (diff-verified line
+by line).
+
+Compile and audit (prod3, podman `docker.io/library/wst-lean:v4.35.0`,
+direct `lean`; staging on the recurrence share at
+`cbbridge-port-20261231/`): rc **0**. Per-declaration axioms from the
+file's own `#print axioms` lines: `prime_power_representatives`
+[propext]; `integral_representatives` [propext];
+`final_chow_surjection` [propext, Classical.choice, Quot.sound];
+`relation_invariance`, `descend`, `descend_mk`,
+`quotient_naturality` [propext, Classical.choice, Quot.sound].
+sorryAx is absent from all seven declarations and there is no
+`native_decide`. Verdict: the ported file is QUALIFIED - all seven
+declarations, including the three that carried error-induced sorryAx
+in the original. Control: the unmodified original, recompiled in
+parallel on the same image, returned rc 1 with the section 3.3
+errors reproduced exactly (line 60: `p . p ^ n . z` vs
+`p ^ n . p . z`; line 72: `3 ^ b . 2 ^ a . z` vs
+`2 ^ a . 3 ^ b . z`; sorryAx on the same three declarations), so
+the port's pass is attributable to the F1 repair. F2/F3 concern
+`HodgeIntegralSpanningBridge.lean` only and were not needed here.
+The CB7 receipts no longer depend solely on the skeleton: the ported
+draft is an independent, self-contained qualified copy of the same
+three theorems.

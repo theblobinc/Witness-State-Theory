@@ -13,7 +13,14 @@ No computation ran on prod4.
 
 - Current tree bytes: 42,333 B, sha256
   `bc9e80f22710f1488284c0909a079d3913c080c909bff15bc022e120a5d1dc81`.
-- M2_COMPILE_RESULT_PLACEHOLDER
+- Fresh compile on prod3 of exactly these bytes: COMPILE_RC=0. The
+  module's own `#print axioms` lines and an independent audit driver
+  (import the compiled module, `#print axioms` both theorems) agree:
+  `WST.Hodge.scrollMF_offdiag_0_6` and `WST.Hodge.scrollMF_diag_5_5`
+  each depend on axioms exactly [propext, Classical.choice,
+  Quot.sound]; sorryAx absent; AUDIT_RC=0. Receipt: share
+  `recon-20261231/m2.log`. (Wall time ~14 minutes under cluster load;
+  the original run's 8-9 minutes was in a quieter window.)
 - Records found: STATE.md line 8096 records the file at 42,333 B under
   the same sha with status DRAFT-UNQUALIFIED (the cron lane verified
   presence/sha/no-sorry only and collected no compile receipt);
@@ -23,7 +30,14 @@ No computation ran on prod4.
   full sha with "41,527 bytes": that size is WRONG for these bytes
   (the file under this sha is 42,333 B); the 41,527 figure is the
   stale/incorrect record. The sha itself was always correct.
-- M2_VERDICT_PLACEHOLDER
+- Settled status: QUALIFIED. The Method2 doc's own compile claim
+  (section 6: podman on prod3, wst-lean:v4.35.0, exit 0, axiom audits
+  as quoted in its section 4) is CONFIRMED for the current bytes by
+  this fresh receipt. The cron lane's DRAFT-UNQUALIFIED status was
+  the stale record: it meant only that that lane had collected no
+  receipt of its own, and it is superseded by this entry. The single
+  wrong datum in the Method2 doc is its byte count: 41,527 B should
+  read 42,333 B (its sha was always the current file's sha).
 
 ## 2. lean/HodgeLeaf92Propagation.lean
 
