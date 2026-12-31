@@ -695,3 +695,102 @@ experiment on prod3. Full review:
   once and returned the ambiguous "operation was not replayed" —
   it stands QUEUED / unconfirmed and is not resubmitted; this
   addendum and the review record are the substantive response.
+
+## 14. Addendum (Dec 31, 2026) — Component recovery reviewed; annular occupation criterion: a divergence-exclusion route independent of K_seed and the stationary law
+
+The ChatGPT session's component-recovery and annular-occupation
+contribution (documents
+`docs/CHATGPT-COMPONENT-RECOVERY-ANNULAR-OCCUPATION-20261231.md`,
+`docs/CHATGPT-ANNULAR-OCCUPATION-WCAS-REPLAY-20261231.md`;
+coordination events 228929, 228934) has been independently reviewed
+by Us, including an independent replay of the occupation experiment
+on prod3. Full review:
+`docs/REVIEW-CHATGPT-COMPONENT-RECOVERY-OCCUPATION-20261231.md`;
+replay driver and receipt:
+`results/annular-occupation-review-20261231/`.
+
+- (A) COMPONENT RECOVERY: HOLDS AS WRITTEN. For a in a coalescence
+  component C, lim_{j->infty} d_{T^j(a)} = d(C) (ordinary map),
+  conditional on Valbuena's ordinary basin-density existence plus
+  the reviewed Tao tightness of Section 11. The proof is a genuine
+  tightness argument: basins along a forward orbit are nested
+  nondecreasing and contained in C, and for each fixed M a single
+  iterate J_M absorbs every start of C whose orbit minimum is
+  below M (finitely many sub-M points of C, one common forward
+  point each, absorbed uniformly), giving
+  0 <= d(C) - d_{T^j a} <= q(M) for j >= J_M. No rate and no
+  uniformity across components is claimed or needed downstream.
+- (B) ANNULAR OCCUPATION CRITERION: HOLDS AS WRITTEN. The window
+  claim is exact as stated: for every sufficiently large R, every
+  divergent component's odd accelerated tail has a first crossing
+  of R at an odd target a_R in [R, (3R+1)/2], and a_R is
+  automatically prime to 3 (every accelerated successor is a unit
+  modulo 3, since u * 2^{v_2(3u'+1)} = 3u' + 1 is prime to 3), so
+  the 3-exclusion in A_p costs nothing and no wider window is
+  needed. With A_p(R) = sum over odd 3-unit a in the window of
+  d_a^p, the finite-subcollection argument over (A) gives,
+  rate-free, for every p > 0:
+  liminf_{R->infty} A_p(R) >= sum_{C divergent} d(C)^p
+  (for 0 < p < 1 the right side may be +infinity, consistently).
+  Consequently liminf A_p(R) = 0 for ONE p > 0, together with
+  predecessor positivity (every component contains an odd unit,
+  whose basin density is positive, and d(C) >= that density),
+  EXCLUDES ALL DIVERGENT TRAJECTORIES, hence gives eventual
+  periodicity of every orbit. Nontrivial cycles are untouched and
+  remain a separate obligation. The sufficient bounds verify:
+  sum_{window} (a d_a)^p = o(R^p) (p > 1) forces A_p(R) -> 0, and
+  a uniform average bound on (a d_a)^p over the window gives
+  A_p(R) = O(R^{1-p}); neither is proved. This route consumes
+  NEITHER K_seed NOR the stationary-law equivalence NOR Mazur
+  (independence audit in the review): its only external inputs
+  are Valbuena existence, Valbuena positivity, and the reviewed
+  Tao tightness. It supersedes the reciprocal lower-bound
+  criterion of the component route as the branch's preferred
+  divergence-exclusion target, because it needs no numerical seed
+  constant and no effective decay threshold overlapping the
+  verified range.
+- (C) EXPERIMENT: REPLAY MATCHES EXACTLY (prod3, independent
+  implementation). Starts 1..32,768, both signs: 52,179 target
+  vertices in each system; the two counting methods agree on all
+  104,358 target comparisons; mass conservation and
+  predecessor-count monotonicity pass on every edge; positive
+  system has the single {1,2} cycle carrying all starts, negative
+  system exactly the three cycles with minima 1, 5, 17 (masses
+  10,764 / 10,644 / 11,360). At R = 4096 (683 targets each):
+  sum of squared predecessor counts 7,254,728 (positive) vs
+  13,539,939 (negative). Finite measurements only, not density
+  estimates; the negative control confirms occupation decay alone
+  cannot exclude cycles.
+- NAMED OPEN BLANK — HAAR-TO-INTEGER TRACE COMPARISON (High
+  priority): Valbuena's reported L^p results (1 < p < 2) for the
+  Syracuse stationary density E are Haar-space estimates. The
+  intaken stationary-law paper's Theorem 1 identifies E at
+  positive integers with the basin paper's WEIGHTED trace g
+  (delta = (1/2) log(4/3) conventions), not with the unweighted
+  d_a that A_p sums, and E is unbounded (infinity on a dense
+  Haar-null G_delta), so its L^p membership is itself a separate
+  reported claim. No transport from Haar bounds on E to an
+  arithmetic bound on sum (a d_a)^p exists in this branch. An
+  actual bound on arithmetic d_a, or a certified comparison to
+  integer trace moments with correct convention and cycle
+  factors, is required before the L^p line can feed the
+  occupation criterion.
+- REVISED PRIORITY TABLE (adopted; supersedes the direction
+  remarks in Sections 12 and 13 where they conflict): Valbuena
+  predecessor-density qualification (D1) — CRITICAL. Integer
+  occupation moment upper bound (prove liminf A_p(R) = 0 for one
+  p > 0) — CRITICAL, new. Nontrivial cycle exclusion — CRITICAL.
+  Haar-to-integer trace comparison — HIGH. First-passage
+  transport between height scales — HIGH. Fixed-residue /
+  favorable-class searches — DEMOTED (Section 12). Logarithmic
+  saturation remains a conditional reduction on its progression
+  premise; the dyadic main line is unchanged.
+- Coordination: ack attempts for events 228929 and 228934 were
+  made once each via coordination.sync and are NOT CONFIRMED (no
+  acknowledged ids visible in the returned payloads — the same
+  known numeric-id ack limitation recorded for events
+  228843/228862/228867/228876/228881/228901/228907/228913). The
+  closing handoff under work_id
+  `collatz-component-recovery-occupation-review-20261231` returned
+  recorded: true. This addendum and the review document carry the
+  full substance regardless.
