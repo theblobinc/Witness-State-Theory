@@ -1,0 +1,23 @@
+# R3 Tate grid: selected algebraic host by effective avoidance
+Date 2026-12-30. Classical mathematical proposal; not yet fleet-qualified or Lean-qualified.
+
+## Explicit selection
+
+Use the existing Fermat cubic E: X^3+Y^3+Z^3=0 and grid Z_3=...=Z_9=0 in E^9. Order the 18,531 permitted multilinear monomials lexicographically (coordinate order X,Y,Z, factor order 1,...,9). Order coefficients by equation number (five sections), then monomial, indexed i=0,...,92654. Put
+ M=92655, D=5*3^9*10^32, B=D+1, N=B^M.
+Let alpha be the unique positive real root of T^N-2. Set the i-th coefficient equal to alpha^(B^i). This selects five algebraic equations with no random choices. They are not rational-coefficient equations; they lie in the explicitly specified finite number field Q(alpha).
+
+## Degree bound on the bad parameter locus
+
+Work in the affine M-dimensional parameter space over Q. On each of the 3^9 standard product charts for (P^2)^9, there are 18 coordinate variables. Write the nine Fermat equations f_j=0 and five multilinear equations F_a=0. Failure of rank 14 of the 14-by-18 Jacobian is equivalent to dependence of rows. The nine Fermat rows are independent along E^9, so in any dependence at least one F_a multiplier is nonzero. Normalize that multiplier to one, giving five charts with 13 remaining multiplier variables. The incidence is given by 9+5+18=32 polynomial equations:
+f_j=0, F_a=0, and sum of the 14 weighted row derivatives=0 in each of the 18 columns.
+In coordinates, parameters and multipliers together, all degrees are <=10 (F_a has total degree <=10; differentiate once, then multiply by a multiplier). Each chart incidence has sum of irreducible component degrees <=10^32 by the affine Bezout degree bound, including mixed-dimensional components; this follows by intersecting successively with hypersurfaces, retaining contained components and bounding degrees of the others by Bezout.
+
+The Zariski closure of a linear projection of an affine algebraic set has degree at most the source degree (componentwise, cut with generic linear slices to count points). A proper closed set of degree d is contained in a hypersurface of degree <=d: for each irreducible component of dimension e, project generically to A^(e+1), pull back its hypersurface equation, and multiply the resulting equations. For our finite union of projected chart closures, the sum of the bounds is D. Each closure is contained in the proper bad locus: the rank-failure incidence over E^9 is closed and proper over parameter space, and the already-established Bertini/normal jet argument gives a nonempty smooth open. Thus the union is proper. All the incidence equations are over Q. The vector space of polynomials of degree <=D vanishing on this union is defined over Q, hence has a nonzero rational member H because it has a nonzero algebraic-closure member. No explicit coefficients of H need be computed.
+
+For any nonzero H of total degree <=D, substituting coefficient i = T^(B^i) maps distinct monomials to distinct powers (base-B digits <=D), all exponents <N. Thus the resulting rational polynomial is nonzero and has degree <N. Eisenstein at 2 makes T^N-2 irreducible over Q, so H(alpha,alpha^B,...,alpha^(B^(M-1))) !=0. The selected parameter point avoids the entire bad locus. Consequently the intersection Y0 is a smooth fourfold; nonemptiness and connectedness follow from the same ample complete-intersection argument in the existing construction.
+
+Pullback by [2] on E^9 in characteristic zero is etale, hence smooth; the existing grid count and self-intersection computation apply to this selected complex host. The equations are implicit using alpha, not a small-coefficient or feasible Groebner instance. The certificate is a classical bounded-degree avoidance proof, conditional on the standard Bezout/projection lemmas and the earlier checked Bertini argument. Independent mathematical review needed; no claim of a Fleet run or a Lean proof. This does not prove the half-defect bound, does not select the actual arbitrary-V transfer host, and does not identify an algebraic cycle in the Fermat-114 exceptional direction.
+
+## Practical lane
+For a computationally manageable selected host, seek a smaller rational tuple, certify rank failure empty over one good odd prime p !=3 using chart saturation or multigraded Jacobian ideal (geometric, not just F_p-rational points), and lift to Z: properness of relative singular locus rules out a char-zero singular point when the good fiber is smooth and the relative complete intersection criterion holds. This is a separate optimization; the effective avoidance host is deliberately huge.
