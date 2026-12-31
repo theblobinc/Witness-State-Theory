@@ -7583,3 +7583,11 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - coordination.sync healthy; wg-faiss positive control passes. WCAS note 2348 read: compiled-kernel segment 624,400,003..634,400,001 odd starts, a_{k-1}=1 branch s_min=3, 0 counterexamples — s_min coverage extends to 634,400,001.
 - Fleet 4,423 (lean 14); disk quota 59,744 MB (total 89,765 MB minus corpus 30,021 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1375 — 2026-12-30 11:58 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1373 terminal rc 0 prod3 (111.088B..111.488B), k=254 unattained. p1wide1374 still alive prod3 (111.488B..111.888B) — left alone. Successor p1wide1375 launched prod3 pid 967166 sha 469612eb… (k=254, 111.888B..112.288B).
+- P2: p2struct1374 terminal rc 0 vm1, empty both — 379th consecutive UNEXERCISED pair. Successor p2struct1375 launched vm1 pid 131908 sha d0d48adc… (in-range k1907-1910, OOS k1903-1906).
+- coordination.sync healthy; wg-faiss positive control passes. WCAS latest Collatz note unchanged (2348): s_min segment to 634,400,001 odd starts, 0 counterexamples on the a=1 branch.
+- Fleet 4,423 (lean 14); disk quota 59,744 MB (total 89,765 MB minus corpus 30,021 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
