@@ -7449,3 +7449,19 @@ Recovered the first agent's staging (share collatzhodge-20261230/) and completed
 - Fleet receipts 4,417 (lean 14). Disk: math tree 89,716 MB total − corpus 30,018 MB = 59,698 MB quota usage (under 100 GB cap).
 - Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1355 in flight); P2 joint-bound node Unresolved (probe 1356 in flight). No state flip toward Realized this run.
 - Verdicts: P1 CONDITIONAL (in-flight probe, no new discharge), P2 CONDITIONAL (360th consecutive UNEXERCISED pair). P1/P2 OPEN.
+
+## Run 1357 — 2026-12-30 10:23 PM America/Whitehorse
+- Collect (rc 0): coordination.sync healthy. Allowlist unchanged (noted, not a block). P1 unit p1wide1355 (prod3) TERMINAL rc 0: k=240 (A=381) NOT attained in 105,088,000,001..105,488,000,001 — k=240 now obstruction-with-range through 105,488,000,001. P2 unit p2struct1356 (vm1) TERMINAL rc 0: joint-bound classes EMPTY in both ranges (in-range k1835-1838 over odd n<1,000,000; out-of-sample k1831-1834 over 1,000,003..2,000,001) — 361st consecutive UNEXERCISED pair (zero-instance checks classified UNEXERCISED, not successful).
+- Launch (rc 0, landed shas match local): P1 successor p1wide1357 on prod3 pid 4000378, script sha256 df28deabd1a5…, range 105,488,000,001..105,888,000,001 (k=240, A=381), dir collatz1357p1. P2 successor p2struct1357 on vm1 pid 3775388, script sha256 602e9f6a5be9…, ranges in-range k1839-1842 + out-of-sample k1835-1838, dir collatz1357p2. Both launched in parallel this run.
+- wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). New WCAS Collatz note 20261230-2212: s_min=3 iff a_{k-1}=1 coverage extended to 574,400,001 odd starts (segment 564,400,003..574,400,001, spot-check PASS, 0 counterexamples).
+- Fleet receipts 4,419 (lean 14). Disk: math tree 89,716 MB total − corpus 30,018 MB = 59,698 MB quota usage (under 100 GB cap).
+- Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1357 in flight; obstruction range extended); P2 joint-bound node Unresolved (probe 1357 in flight). No state flip toward Realized this run.
+- Verdicts: P1 CONDITIONAL (routine window extension only, no discharge), P2 CONDITIONAL (361st consecutive UNEXERCISED pair). P1/P2 OPEN.
+
+## Run 1358 — 2026-12-30 10:28 PM America/Whitehorse
+- Collect (rc 0): coordination.sync healthy. Allowlist unchanged (noted, not a block). P1 unit p1wide1357 (prod3) still IN FLIGHT — process alive, no DONE/result; left alone, no successor launched. P2 unit p2struct1357 (vm1) TERMINAL rc 0: joint-bound classes EMPTY in both ranges (in-range k1839-1842 over odd n<1,000,000; out-of-sample k1835-1838 over 1,000,003..2,000,001) — 362nd consecutive UNEXERCISED pair (zero-instance checks classified UNEXERCISED, not successful).
+- Launch (rc 0, landed sha matches local): P2 successor p2struct1358 on vm1 pid 3798550, script sha256 431fb93ceae6…, ranges in-range k1843-1846 + out-of-sample k1839-1842, dir collatz1358p2.
+- wg-faiss: query_index.py --corpus wcas-crosslab rc 0, positive control passes (envelope + Mersenne-drop notes retrieved). Latest WCAS Collatz note 20261230-2222 arrived; its truncated read-back did not verify a new s_min extension beyond the 2212 note, so coverage stands at 574,400,001 odd starts (checked input).
+- Fleet receipts 4,421 (lean 14). Disk: math tree 89,744 MB total − corpus 30,019 MB = 59,725 MB quota usage (under 100 GB cap).
+- Tech tree: P1 envelope-attainment node Unresolved (k=240 probe 1357 in flight; obstruction range through 105,488,000,001 stands); P2 joint-bound node Unresolved (probe 1358 in flight). No state flip toward Realized this run.
+- Verdicts: P1 CONDITIONAL (in-flight only), P2 CONDITIONAL (362nd consecutive UNEXERCISED pair). P1/P2 OPEN.
