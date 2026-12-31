@@ -56,10 +56,11 @@ theorem inv_branch_pullback (x a m : Nat) (ha : 1 ≤ a)
     ∃ y : Nat, (∃ k, y = 2 * k + 1) ∧ 1 ≤ y ∧
       x = 4 ^ ((a - 1) / 2) * y + (4 ^ ((a - 1) / 2) - 1) / 3 ∧
       3 * y + 1 = 2 ^ (a - 2 * ((a - 1) / 2)) * m := by
-  set b := (a - 1) / 2 with hb
+  obtain ⟨b, hb⟩ : ∃ b, b = (a - 1) / 2 := ⟨_, rfl⟩
+  rw [← hb]
   have hb2 : 2 * b ≤ a - 1 := by
     have hdm := Nat.div_add_mod (a - 1) 2
-    have hlt : (a - 1) % 2 < 2 := Nat.mod_lt _ (by norm_num)
+    have hlt : (a - 1) % 2 < 2 := Nat.mod_lt _ (by omega)
     omega
   obtain ⟨c', hac⟩ : ∃ c', a = 2 * b + (c' + 1) := ⟨a - 2 * b - 1, by omega⟩
   have hm1 : 1 ≤ m := by
@@ -89,7 +90,7 @@ theorem inv_branch_pullback (x a m : Nat) (ha : 1 ≤ a)
         _ = 2 * (2 ^ c' * m) := Nat.mul_comm _ _⟩
     exact ⟨y / 2, by omega⟩
   · -- y >= 1: the cofactor is >= 2
-    have h2p : 1 ≤ 2 ^ c' := inv_pow_pos 2 c' (by norm_num)
+    have h2p : 1 ≤ 2 ^ c' := inv_pow_pos 2 c' (by omega)
     have hprod : 1 ≤ 2 ^ c' * m := by
       calc 1 = 1 * 1 := (Nat.mul_one 1).symm
       _ ≤ 2 ^ c' * m := Nat.mul_le_mul h2p hm1
@@ -97,8 +98,9 @@ theorem inv_branch_pullback (x a m : Nat) (ha : 1 ≤ a)
       rw [Nat.pow_succ]; exact Nat.mul_right_comm _ _ _
     omega
   · -- x = 4^b * y + (4^b - 1) / 3
-    set R := (4 ^ b - 1) / 3 with hR
-    have h41 : 1 ≤ 4 ^ b := inv_pow_pos 4 b (by norm_num)
+    obtain ⟨R, hR⟩ : ∃ R, R = (4 ^ b - 1) / 3 := ⟨_, rfl⟩
+    rw [← hR]
+    have h41 : 1 ≤ 4 ^ b := inv_pow_pos 4 b (by omega)
     have h3R : 3 * R = 4 ^ b - 1 := by
       have hdm := Nat.div_add_mod (4 ^ b - 1) 3
       have hmod0 : (4 ^ b - 1) % 3 = 0 := by
@@ -153,8 +155,9 @@ theorem inv_branch_ineq (n x D P S k y R : Int) (hD : 0 < D) (hk : 0 ≤ k)
     _ = D * (k * y) + D * R := Int.mul_add _ _ _
     _ = (D * k) * y + D * R := by rw [Int.mul_assoc]
     _ = k * D * y + D * R := by rw [Int.mul_comm D k]
+  have hD0 : (0 : Int) ≤ D := by omega
   have step2 : k * D * n ≤ k * D * y :=
-    Int.mul_le_mul_of_nonneg_left hy (Int.mul_nonneg hk hD.le)
+    Int.mul_le_mul_of_nonneg_left hy (Int.mul_nonneg hk hD0)
   have step3 : k * D * n + D * R ≤ P * n + S := by
     calc k * D * n + D * R ≤ k * D * y + D * R := Int.add_le_add_right step2 _
     _ = D * x := step1.symm

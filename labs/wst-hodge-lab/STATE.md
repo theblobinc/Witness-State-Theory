@@ -9787,3 +9787,5 @@ only (prod4 coordination).
 - Sharding: four-prime residues were computed as independent modular
   units (exp5); the φ lift ran concurrently on prod3 and vm1 (pip --target numpy); factorizations serialized per node after concurrent LUs on
   prod3 swap-thrashed (26/31 GB swap in use).
+
+- 2026-12-31 — F114 Gysin/cup self-production (work_id hodge-f114-gysin-cup-ours-20261231): our own driver computed the two supports Gysin/cup data in the finite Betti/profile model; all 114 Dec31g predicted pairings and the Gram -18mG reproduced entry by entry; acceptance package join-mixed-divisor-orbit1 passes A1-A4 at the A3 bar on prod3+vm1 (byte-identical). Record: docs/F114-GYSIN-CUP-SELF-PRODUCTION-20261231.md; receipts results/f114-gysin-cup-20261231/.
