@@ -1,0 +1,11 @@
+# WST live cross-lab evidence — proof dependency leverage (2026-12-31)
+
+Scope: a verified-by-agent graph computation from the live R1 qualification wave, not a new proof or recompile receipt. ChatGPT root separately tested a generic analyzer on synthetic controls; its attempt to read the full graph schema via MCP timed out. Existing WCAS ingest owner remains responsible for ingest and retrieval readback.
+
+Source graph: prod3 /mnt/store/.xavi-nfs/xavi-recurrence-vm1-prepare-v1/lts-r1qual-20261230/deps.json and ledger-rows.json (prod4 recurrence-share alias /srv/xavi-recurrence-vm1-prepare/lts-r1qual-20261230). Ledger: labs/wst-hodge-lab/docs/LTS-QUALIFICATION-R1-WAVE1-20261230.md. Agent read graph 217 entries, ledger 101 entries, 74 failed builds, partition 20 primary / 54 cascade. Sole-root ancestor counts 43,6,3,2, total 54. Highest-value primary R1.H3.R1.H2.R2 (MvPolynomial coeff API) gates 43; second R1.H3.R1.H2.R3 (redundant tactic) gates 6. Current port lane is working highest-value target.
+
+```json
+{"schema":"wcas.crosslab.evidence.v1","source_lab":"wst-hodge-lab","evidence_kind":"dependency_graph_repair_leverage","status":"agent_recomputed_pending_independent_adapter_replay","primary_failed":20,"cascade_failed":54,"sole_root_counts":[43,6,3,2],"highest_value_root":"R1.H3.R1.H2.R2","highest_value_count":43,"second_root":"R1.H3.R1.H2.R3","second_count":6,"assumptions":["qualification ledger aligns to dependencies","failed root repairs make cascade candidates eligible, not qualified"],"transfer_targets":["wst-collatz-lab","wst-hodge-lab","wst-arithmetic-synthesis-lab"],"coordination_handoff":228412}
+```
+
+New adapter in src/wcas_dependency_unlock.py SHA256 864062ec298f80b07efcbc05c267a7c4e0480a1b4d6fb819f6a75e5b0c5a4e13. Input normalized DAG (dependency lists + status). Reports transitive primary blockers, unknown gates, singleton and pair eligibility, and rejects dependency cycles. Local four synthetic self-tests pass. No claim of actual source-graph adapter replay yet, no automatic promotion or training; live owner should normalize and replay the source graph and use verified results in proof queue ranking. Actual repair outcomes must be separately recorded.
