@@ -8480,3 +8480,18 @@ Work identity `collatz-w7-hc-attack-20261231`. New module lean-modular/CollatzMo
 - coordination.sync healthy (partial=false). wg-faiss positive-control query PASSED (host rc 0, envelope/Mersenne hits returned). WCAS crosslab latest wcas-crosslab-20261231-1808 (s_min=3 continuous to 1,354,400,001; checked input only).
 - Fleet 4,423 (lean 14); disk quota 82,114 MB (total 112,393 MB minus corpus 30,279 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1473 — 2026-12-31 6:26 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1472 terminal rc 0 (148.288B..148.688B, found {}, k=254 unattained) — terminal P1 coverage now through 148.688B, k=254 sole unattained wide target (run 1321 attainment discrepancy still unreconciled; current position unattained). Successor p1wide1473 launched prod3 pid 615910 sha d32525a1... (148.688B..149.088B, k=254 target); verified RUNNING (PROC_ALIVE, no DONE) — left alone under its original identity.
+- P2: p2struct1473 launched vm1 pid 2413383 sha 75af80f3... (in-range k2295-2298, OOS k2291-2294); verified terminal rc 0 empty both — 477th consecutive UNEXERCISED pair.
+- coordination.sync healthy (partial=false). wg-faiss query and prod4 du timed out this run (prod4 host lane slow; light check rc 0: fleet 4,423, lean 14, STATE 2,053,597 B) — no positive-control result returned, so none claimed; disk quota carried from run 1472 (82,114 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1474 — 2026-12-31 6:36 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1473 (148.688B..149.088B, k=254 target) still RUNNING on prod3 (PROC_ALIVE, no DONE) — left alone under its original identity; terminal P1 coverage remains through 148.688B, k=254 sole unattained wide target (run 1321 attainment discrepancy still unreconciled; current position unattained).
+- P2: p2struct1474 launched vm1 pid 2459753 sha 6ee22677... (in-range k2299-2302, OOS k2295-2298); verified terminal rc 0 empty both — 478th consecutive UNEXERCISED pair.
+- coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-1828: compiled-kernel s_min=3 coverage continuous to 1,374,400,001 odd starts, 0 counterexamples (checked input, attributed to WCAS).
+- prod4 light reads only: disk total 112,732 MB, corpus 30,279 MB excluded, quota number 82,453 MB (under 100 GB cap); fleet receipts 4,423, lean 14; STATE 2,046,649 B pre-append.
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
