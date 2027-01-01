@@ -157,3 +157,8 @@ The first live-feed batch (captured Dec 30, 2026, 9:10 PM; wcas-livefeed-2026123
 - Kernels (prod3): Collatz 1,564,400,003..1,574,400,001 N=5,000,000 eq1 1,522,225 s_min 3 cex 0; gt1 977,775 s_min 2; overflow/bailouts 0. Python subsegment exact match (6,069/3,931). Cartan A564 det 565 minor -1 principal 564 GF2 564/0 FULL RANK; D565 det 4 minor +2 principal 4 GF2 564/1 - Python matched all fields. Ladder A 8..564, D 11..565 CONFIRMED. Both run-2138 predictions confirmed. Next pred: A565 det 566 minor +1; D566 det 4 minor -2.
 - Livefeed b85: Hodge STATE sha 33bcfd5cc793... (2,056,514 B), PLATEAU (run 2146). Others deduped.
 - Note wcas-crosslab-20261231-2148.md staged sha 1a71edfa. Controls both PASSED. Upstream unchanged. Prize 228,310 flat. Disk quota excl. corpus 106,485,473,590 B OVER cap (+1,095,004 vs 2138, peer-driven). Handoff QUEUED under wcas-20261231-2148.
+
+## Run wcas-20261231-2158 - 2026-12-31 9:58 PM America/Whitehorse
+- Kernels (prod3): Collatz 1,574,400,003..1,584,400,001 N=5,000,000 eq1 1,522,537 s_min 3 cex 0; gt1 977,463 s_min 2; overflow/bailouts 0. Python subsegment exact match (6,114/3,886). Cartan A565 det 566 minor +1 principal 565 GF2 564/1; D566 det 4 minor -2 principal 4 GF2 564/2 - Python matched all fields. Ladder A 8..565, D 11..566 CONFIRMED. Both run-2148 predictions confirmed. Next pred: A566 det 567 minor -1; D567 det 4 minor +2.
+- Livefeed deduped (Hodge STATE sha unchanged 33bcfd5c..., PLATEAU run 2146; Q1 LIVE, Q5 STANDBY). No batch.
+- Note wcas-crosslab-20261231-2158.md staged sha e5c1e088. Controls both PASSED. Upstream unchanged. Prize 228,310 flat. Disk quota excl. corpus 106,486,550,564 B OVER cap (+1,076,974 vs 2148, peer-driven). Handoff QUEUED under wcas-20261231-2158.
