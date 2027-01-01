@@ -8543,3 +8543,12 @@ Work identity `collatz-w7-hc-attack-20261231`. New module lean-modular/CollatzMo
 - coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-1928: compiled-kernel s_min=3 coverage continuous to 1,434,400,001 odd starts, 0 counterexamples (checked input, attributed to WCAS).
 - prod4 light reads only: disk total 122,303 MB, corpus 30,279 MB excluded, quota number 92,024 MB (under 100 GB cap); fleet receipts 4,423, lean 14; STATE 2,054,499 B at prod4 read.
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1481 — 2026-12-31 7:46 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1480 terminal rc 0 on prod3 (range 151,088,000,001..151,488,000,001, found {}, unattained [254]) — terminal P1 coverage now through 151.488B, k=254 sole unattained wide target (run 1321 attainment discrepancy still unreconciled; current position unattained). Successor p1wide1481 launched prod3 pid 1530999 sha a19a6d47... (151.488B..151.888B, k=254) — in flight, left alone next run under its original identity.
+- P2: p2struct1481 launched vm1 pid 2887183 sha 19d7355c..., verified terminal rc 0 empty both (in-range k2327-2330, OOS k2323-2326) — 485th consecutive UNEXERCISED pair.
+- coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-1938: compiled-kernel s_min=3 coverage continuous to 1,444,400,001 odd starts, 0 counterexamples (checked input, attributed to WCAS).
+- Task graph: TASK-LIST.md (6,314 B) carries two QUEUED CALLs naming this lab — d1-overlay-wiring (wst-collatz-lab.d1_port_advance) and w7-vm1-crosscheck-collect (wst-collatz-lab.collect_receipts) — noted, left QUEUED this run; neither executed nor claimed.
+- prod4 light reads only: disk total 126,776 MB, corpus 30,279 MB excluded, quota number 96,497 MB (under 100 GB cap, rising — watch); fleet receipts 4,423, lean 14; STATE 2,055,786 B at prod4 read.
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
