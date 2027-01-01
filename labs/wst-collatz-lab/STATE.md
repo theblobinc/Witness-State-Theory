@@ -8464,3 +8464,11 @@ Work identity `collatz-w7-hc-attack-20261231`. New module lean-modular/CollatzMo
 - coordination.sync healthy (partial=false). wg-faiss positive-control query FAILED again this run (host rc 1, empty output) — second consecutive failed control, recorded as failed not a pass; retry next run. WCAS crosslab latest wcas-crosslab-20261231-1748 (checked input only).
 - Fleet 4,423 (lean 14); disk quota 84,205 MB (total 114,484 MB minus corpus 30,279 MB).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1471 — 2026-12-31 6:06 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1470 still RUNNING on prod3 at collection (PROC_ALIVE, no DONE) — left alone under its original identity; terminal P1 coverage remains through 147.488B, k=254 sole unattained wide target (run 1321 attainment discrepancy still unreconciled; current position unattained). Successor p1wide1471 launched prod3 pid 336131 sha 330c222b... (147.888B..148.288B, k=254 target) in parallel; verified RUNNING.
+- P2: p2struct1471 launched vm1 pid 2262729 sha af755f2e... (in-range k2287-2290, OOS k2283-2286); verified terminal rc 0 empty both — 475th consecutive UNEXERCISED pair.
+- coordination.sync healthy (partial=false). wg-faiss positive-control query PASSED this run (host rc 0, envelope/Mersenne hits returned) after two consecutive failed controls — control recovered. WCAS crosslab latest wcas-crosslab-20261231-agent-repos-intake (checked input only).
+- Fleet 4,423 (lean 14); disk quota 85,584 MB (total 115,863 MB minus corpus 30,279 MB).
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
