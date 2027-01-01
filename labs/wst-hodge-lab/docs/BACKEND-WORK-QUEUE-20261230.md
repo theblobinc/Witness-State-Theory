@@ -561,3 +561,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty. Q5 remains STANDBY, UNCLAIMED.
 - TASK-LIST check: no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state. The dec31n-zip-comparison CALL names wst-hodge-lab.verify_claim, not a driver sub-function, and is left to its owner.
 - No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2026-12-31 22:26 MST (America/Whitehorse schedule) [qdriver-20261231-2226]
+
+- Queue at check: 85,307 B, sha256 1cfa16da9075d1f483a692705cb5284f43cf5fb5034a8bf1ae5e7e21c42a931a, mtime 2026-12-31T20:10:44 -0700 (the 20:06 driver amendment landing; unchanged since in substance).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, carrier lts-q1fu44-20261231/; run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED, cross-node sha 3718a6db) stands meanwhile. vm1 shows no q1_driver process.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B). No audit results and no new wave-2 ledger have landed in the tree yet (tree wave2 glob []).
+- Q5 trigger re-verified absent this run: glob *pairing*cert* over the Hodge lab tree returned []. Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state.
+- No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
