@@ -8519,3 +8519,11 @@ Work identity `collatz-w7-hc-attack-20261231`. New module lean-modular/CollatzMo
 - coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-1858 (corrected landing): compiled-kernel s_min=3 coverage continuous to 1,404,400,001 odd starts, 0 counterexamples (checked input, attributed to WCAS).
 - prod4 light reads only: disk total 114,076 MB, corpus 30,279 MB excluded, quota number 83,797 MB (under 100 GB cap); fleet receipts 4,423, lean 14; STATE 2,050,618 B at prod4 read.
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1478 — 2026-12-31 7:18 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1477 terminal rc 0 on prod3 (range 149,888,000,001..150,288,000,001, found {}, unattained [254]) — terminal P1 coverage now through 150.288B, k=254 sole unattained wide target (run 1321 attainment discrepancy still unreconciled; current position unattained). Successor p1wide1478 launched prod3 pid 1165199 sha 56a753bb... (150.288B..150.688B, k=254) — in flight, left alone next run under its original identity.
+- P2: p2struct1478 launched vm1 pid 2693397 sha 74a0b9a6..., verified terminal rc 0 empty both (in-range k2315-2318, OOS k2311-2314) — 482nd consecutive UNEXERCISED pair.
+- coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-1908: compiled-kernel s_min=3 coverage continuous to 1,414,400,001 odd starts, 0 counterexamples (checked input, attributed to WCAS).
+- prod4 light reads only: disk total 116,524 MB, corpus 30,279 MB excluded, quota number 86,245 MB (under 100 GB cap); fleet receipts 4,423, lean 14; STATE 2,051,925 B at prod4 read.
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
