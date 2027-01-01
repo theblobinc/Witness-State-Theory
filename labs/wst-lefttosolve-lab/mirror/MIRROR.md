@@ -76,7 +76,15 @@ content; it is **not** a clone and does not contain upstream git history:
 `mirror/sync-open-math-agents.sh` syncs by `git fetch origin main` +
 `git merge --ff-only`. A fast-forward from the synthetic baseline to a real
 upstream commit is **not possible** (unrelated histories), and this record does
-not pretend otherwise. First manual sync (Dec 31, 2026): SYNC_RESULT_PLACEHOLDER.
+not pretend otherwise. First manual sync (Dec 31, 2026): the fetch from prod4
+stalled — `git fetch origin main` did not complete within a 1,200-second
+timeout wrapper and was killed (sync driver rc 124); no FETCH-FAILED or
+FF-FAILED line was written, because the script was killed mid-fetch. Mirror
+HEAD was unchanged by the attempt: 56fd33e5cccf6fdbc8bc7d8a2b03047a322de164.
+The re-enabled timer's first run (2027-01-01T01:21:26Z) did reach GitHub and
+was refused with HTTP 429 (rate limit; "expected 'packfile'"), logging
+FETCH-FAILED with the baseline HEAD unchanged — the standing state below
+operating exactly as documented.
 
 Standing state until a real-history baseline is established: the mirror stands
 at the tarball baseline (upstream tree of 4ca53ada…); upstream `main` HEAD at
@@ -88,5 +96,6 @@ one-time history adoption (a deliberate, recorded operation — never a silent
 reset), or by refreshing the tarball baseline the same way this one was built.
 `l2s-oma-sync.timer` was re-enabled Dec 31, 2026 (see the mirror state file);
 while the baseline is synthetic, its runs will log FETCH-FAILED or FF-FAILED
-in `mirror/sync.log` — that log line is the honest signal of the standing
-state, not an error being concealed.
+in `mirror/sync.log` — or, if a fetch stalls the way the manual one did,
+produce no new line while the fetch hangs. That log is the honest signal of
+the standing state, not an error being concealed.
