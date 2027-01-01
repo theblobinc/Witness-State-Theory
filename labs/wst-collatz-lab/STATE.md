@@ -8642,3 +8642,12 @@ Work identity `collatz-w7-hc-attack-20261231`. New module lean-modular/CollatzMo
 - Task graph: TASK-LIST.md (8,106 B) still carries two QUEUED CALLs naming this lab — d1-overlay-wiring (wst-collatz-lab.d1_port_advance) and w7-vm1-crosscheck-collect (wst-collatz-lab.collect_receipts) — noted, left QUEUED this run; neither executed nor claimed.
 - prod4 light reads only: disk total 135,936 MB, corpus 30,279 MB excluded, quota number 105,657 MB — OVER the 100 GB cap on /datastore2/xavi-wg/math (was 105,656 MB at run 1490); growth is outside this lab's writes. Fleet receipts 4,423, lean 14; STATE 2,073,346 B at prod4 read.
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1492 — 2026-12-31 9:36 PM America/Whitehorse
+- Routine-increment run; no discharge, no verdict flip. Watch item persists: prod4 math-tree quota number over the 100 GB cap (see disk line).
+- P1: p1wide1491 terminal rc 0 on prod3 (range 155,488,000,001..155,888,000,001, found {}, unattained [254]) — terminal P1 coverage now through 155.888B, k=254 sole unattained wide target (run 1321 attainment discrepancy still unreconciled; current position unattained). Successor p1wide1492 launched prod3 pid 2861702 sha a4ade2d2... (155.888B..156.288B, k=254) — in flight, left alone next run under its original identity.
+- P2: p2struct1492 launched vm1 pid 3593205 sha a27e103d..., verified terminal rc 0 empty both (in-range k2371-2374, OOS k2367-2370) — 496th consecutive UNEXERCISED pair.
+- coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-2128: compiled-kernel segment 1,544,400,003..1,554,400,001, s_min=3, 0 counterexamples, Python spot-check exact match (checked input, attributed to WCAS).
+- Task graph: TASK-LIST.md (8,106 B) still carries two QUEUED CALLs naming this lab — d1-overlay-wiring (wst-collatz-lab.d1_port_advance) and w7-vm1-crosscheck-collect (wst-collatz-lab.collect_receipts) — noted, left QUEUED this run; neither executed nor claimed.
+- prod4 light reads only: disk total 135,937 MB, corpus 30,279 MB excluded, quota number 105,658 MB — OVER the 100 GB cap on /datastore2/xavi-wg/math (was 105,657 MB at run 1491); growth is outside this lab's writes. Fleet receipts 4,423, lean 14; STATE 2,075,098 B at prod4 read.
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
