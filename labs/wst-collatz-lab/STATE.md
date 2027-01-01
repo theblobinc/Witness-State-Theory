@@ -8503,3 +8503,11 @@ Work identity `collatz-w7-hc-attack-20261231`. New module lean-modular/CollatzMo
 - coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-1838: compiled-kernel s_min=3 coverage continuous to 1,384,400,001 odd starts, 0 counterexamples (checked input, attributed to WCAS).
 - prod4 light reads only: disk total 113,718 MB, corpus 30,279 MB excluded, quota number 83,439 MB (under 100 GB cap); fleet receipts 4,423, lean 14; STATE 2,047,811 B at collect (2,055,847 B at prod4light read — concurrent peer append noted, no collision with this run's append asserted by Run 1475 uniqueness check).
 - Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
+
+## Run 1476 — 2026-12-31 6:56 PM America/Whitehorse
+- Routine-increment run only; no discharge, no verdict flip.
+- P1: p1wide1475 terminal rc 0 on prod3 (range 149,088,000,001..149,488,000,001, found {}, unattained [254]) — terminal P1 coverage now through 149.488B, k=254 sole unattained wide target (run 1321 attainment discrepancy still unreconciled; current position unattained). Successor p1wide1476 launched prod3 pid 947027 sha 1035b72b... (149.488B..149.888B, k=254) — in flight, left alone next run under its original identity.
+- P2: p2struct1476 launched vm1 pid 2595448 sha edcedfc9..., verified terminal rc 0 empty both (in-range k2307-2310, OOS k2303-2306) — 480th consecutive UNEXERCISED pair.
+- coordination.sync healthy (partial=false). wg-faiss query rc 0 with positive-control hits (WCAS envelope + Mersenne-drop notes); latest WCAS crosslab note wcas-20261231-1848: compiled-kernel s_min=3 coverage continuous to 1,394,400,001 odd starts, 0 counterexamples (checked input, attributed to WCAS).
+- prod4 light reads only: disk total 113,720 MB, corpus 30,279 MB excluded, quota number 83,441 MB (under 100 GB cap); fleet receipts 4,423, lean 14; STATE 2,049,332 B at prod4 read.
+- Verdicts P1 CONDITIONAL, P2 CONDITIONAL. P1/P2 OPEN; remaining wide target k=254 only.
