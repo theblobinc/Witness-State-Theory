@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b238 collatz captured 2027-01-02 12:58 AM America/Whitehorse. STATE sha changed; P1/P2 CONDITIONAL OPEN; v2(N)>6 on exercised windows; p2struct1680 on vm1. Snapshot-immutable; see .json.
