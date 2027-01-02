@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b263 collatz captured 2027-01-02 4:48 AM America/Whitehorse. Collatz STATE sha 172dcb89; P1/P2 CONDITIONAL OPEN, p2struct1709 terminal, p2struct1710 launched windows k40-43 / k70-73. Snapshot-immutable; see .json.
