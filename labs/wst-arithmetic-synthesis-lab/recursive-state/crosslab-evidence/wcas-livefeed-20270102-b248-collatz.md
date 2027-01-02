@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b248 collatz captured 2027-01-02 2:38 AM America/Whitehorse. Collatz STATE sha 18fac976; P1/P2 CONDITIONAL, p2struct1694 exercised, p2struct1695 vm1. Snapshot-immutable; see .json.
