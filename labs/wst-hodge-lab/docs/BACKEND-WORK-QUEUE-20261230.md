@@ -1634,3 +1634,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; no new CALL naming hodge-backend-queue-driver.
 - No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 21:46 MST [qdriver-20270101-2146]
+
+- Queue before: 234,773 B sha 5efc2b7fe1e479f393b0cd8c6a3171407e110d2d127044da98862cb203a5cbfe (the verified 21:36 append; no other change since).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 1-20:36:34, Rsl; no result JSON landed. Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101: driver1 LIVE prod3 pid 1700436, elapsed 01:58:34, Rsl (pairing solve); driver2 LIVE pid 2213029, elapsed 01:14:22, Rs (quadric 0 QQ solve); workers q1-q5 LIVE pids 2389544-2389548, elapsed 58:46, Rs; driver3 LIVE pid 2397509, elapsed 58:04, Rsl. Staging walk (prod3 /mnt/store/.xavi-nfs/xavi-recurrence-vm1-prepare-v1/pairing-cert-20270101): out/, out2/, out3/ contain only logs and pid files — no certificate, result JSON, or DONE; driver logs unchanged since the 21:36 check. Trigger not landed; Q5 not claimed.
+- Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
