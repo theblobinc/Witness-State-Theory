@@ -2021,3 +2021,11 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; its two hodge-backend-queue-driver entries are the known Q1 RUNNING and Q5 STANDBY entries; no new CALL naming hodge-backend-queue-driver.
 - No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
+
+## Driver amendment - backend queue driver run 2027-01-02 04:56 (America/Whitehorse schedule) [qdriver-20270102-0456]
+
+- Q1 second verification (lts-qualify-r1-wave1-20261230, CLAIMED 2026-12-31 01:16 MST): NOT stale - live job verified on prod3 this run (pid 1631966, elapsed 2d 03:48, q1_driver.py); no result JSON in share lts-q1fu44-20261231/ yet (run-prod3.log 0 B). Claim left in place; collect on landing. Q1 primary verdict (DONE, CONFIRMED) stands.
+- Q5 STANDBY trigger re-verified absent by effect: find *pairing*cert* in the Hodge tree returned no files. Manufacture (work_id hodge-wcas-pairing-cert-20270101, peer/WCAS lane, not this driver) is LIVE on prod3: driver.py/driver2.py/driver3.py running; share pairing-cert-20270101/out2/annihilator-result.json (2027-01-02 04:02) records exact-QQ annihilator certificates verified for q0,q1,q2 (q1-q5 worker results also present 2027-01-01 23:42-23:44, each solvable_over_qq + verified_exactly_over_qq_independent); driver3 CRT reconstruction still progressing (8 primes held at 2027-01-02 02:18, log updated 04:41). No certificate has landed in the tree, so Q5 is not claimable yet.
+- Q8: wave-2 ledger docs/LTS-QUALIFICATION-WAVE2-20261230.md + RESULTS/TREECOPIES JSONs present in tree; share lts-wave2-20261231/ compile shards DONE (Dec 31). No driver action.
+- Q9 DONE per amendment q9-gate-fix-verified-20261231. All other items DONE (Q2/Q3/Q4/Q6/Q7/Q10/Q11/Q12).
+- No new claims or launches this run: no UNCLAIMED item fits a launch (Q1 CLAIMED-live, Q5 STANDBY trigger absent, rest DONE).
