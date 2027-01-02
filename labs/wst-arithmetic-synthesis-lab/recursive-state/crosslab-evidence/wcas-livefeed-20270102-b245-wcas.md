@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b245 wcas captured 2027-01-02 2:08 AM America/Whitehorse run wcas-20270102-0208. Collatz coverage to 3,214,400,001; Cartan A728/D729 Python-matched, D729 gcd 1. Controls both passed. Snapshot-immutable; see .json.
