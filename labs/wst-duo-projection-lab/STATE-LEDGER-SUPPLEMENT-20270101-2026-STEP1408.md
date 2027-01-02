@@ -1,0 +1,7 @@
+# STATE LEDGER SUPPLEMENT — 2027-01-01 8:26 PM America/Whitehorse — STEP 1408 — 1200/1201 PROBE + 1202/1203 LAUNCH CHECK
+
+Work_id: proj-step1408-advance-20270101. Receipt-verified only.
+
+- Step 1408 clean outfile-only probe of steps 1200/1201 detached carriers (launched step 1306): 1200/1201 NOT both realized; legs_ok={(1200, 'prod3'): False, (1200, 'vm1'): False, (1201, 'prod3'): False, (1201, 'vm1'): False}; original launch ids stand, NO relaunch/resubmission this run — reconcile by outfile probe next run. Realized 1200=False, 1201=False. Alive check (pgrep by RANGE constant, REALMATCH counts={(1200, 'prod3'): 7, (1201, 'vm1'): 7, (1201, 'prod3'): 7, (1200, 'vm1'): 7}; >=3 = alive, 7 = full Pool signature per step-1220 correction): running={(1200, 'prod3'): True, (1201, 'vm1'): True, (1201, 'prod3'): True, (1200, 'vm1'): True}. Original detached route ids stand, never resubmitted. Extensions 348/349 remain LOCALLY VERIFIED ONLY. Standing missing legs unchanged (20-hex d0aba6786e540e08c11e / 4f7a73033ebe255e6a62 / 257c6be1ffb215333430), never resubmitted; PROJ-CE-R3-85P not met. Disk: math tree TOTAL 148214123939 bytes; WCAS corpus folder (excluded from 100 GB quota per Hugh Dec 28 2026) 31711046060 bytes; quota number (total excluding corpus) = 116503077879 bytes. No heavy compute ran on prod4.
+
+Verdict: EXTENDING (M(P,X,C) / B.8 OBJAD ladder) — receipt-verified probe; launches only on Realized prerequisites.
