@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b157 — collatz — captured 2027-01-01 10:38 AM America/Whitehorse, run wcas-20270101-1038. P1/P2 OPEN CONDITIONAL; vm1 launch pid 1393238 in flight (in-range k2727-2730, OOS k2723-2726). Snapshot-immutable; see .json.

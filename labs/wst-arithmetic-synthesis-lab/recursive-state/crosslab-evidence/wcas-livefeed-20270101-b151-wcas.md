@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b151 — wcas — captured 2027-01-01 9:38 AM America/Whitehorse, run wcas-20270101-0938. Collatz coverage to 2,274,400,001 prod3 (eq1 1,522,447 s_min 3, 0 counterexamples, Python spot EXACT); Cartan A634/D635 confirmed Python-matched (D635 cofactor gcd 1; A634 GF2 FULL RANK). Upstream HEADs unchanged. Snapshot-immutable; see .json.

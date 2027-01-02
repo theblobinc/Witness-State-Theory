@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b160 — collatz — captured 2027-01-01 11:08 AM America/Whitehorse, run wcas-20270101-1108. P1/P2 OPEN CONDITIONAL; P2 588th consecutive UNEXERCISED pair; successor p2struct1585 vm1 pid 1613685 in flight (in-range k2743-2746, OOS k2739-2742). Snapshot-immutable; see .json.

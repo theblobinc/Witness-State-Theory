@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b181 — collatz — captured 2027-01-01 3:08 PM America/Whitehorse, run wcas-20270101-1508. Collatz STATE sha changed: P2 611th consecutive UNEXERCISED pair; successor p2struct1608 launched vm1, in flight. Snapshot-immutable; see .json.

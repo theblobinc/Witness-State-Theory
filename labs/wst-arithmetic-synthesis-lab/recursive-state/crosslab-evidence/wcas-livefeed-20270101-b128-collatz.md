@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b128 — collatz — captured 2027-01-01 5:38 AM America/Whitehorse, run wcas-20270101-0538. k=254 RECONCILED ATTAINED (witness 174,456,050,331, A=403); P1 coverage through 174.688B, successor targets k=255; P2 555th consecutive UNEXERCISED pair (p2struct1552 in flight vm1); fleet receipts 8353. Snapshot-immutable; see .json.

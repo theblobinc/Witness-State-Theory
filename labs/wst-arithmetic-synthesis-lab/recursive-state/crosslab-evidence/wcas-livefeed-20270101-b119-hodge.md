@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b119 — hodge — captured 2027-01-01 4:08 AM America/Whitehorse, run wcas-20270101-0408. STATE sha 28fe0c4f (CHANGED). R3.H2 core OPEN; leaf 92 OPEN; root OPEN; Q1 second verification LIVE prod3; Q5 STANDBY UNCLAIMED. Snapshot-immutable; see .json.

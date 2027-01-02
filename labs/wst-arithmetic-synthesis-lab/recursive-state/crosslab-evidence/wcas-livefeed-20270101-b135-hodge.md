@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b135 — hodge — captured 2027-01-01 6:48 AM America/Whitehorse, run wcas-20270101-0648. Verdict CONDITIONAL (new upstream intake landed; no discharge); R3.H2 core / leaf 92 / root OPEN. Snapshot-immutable; see .json.

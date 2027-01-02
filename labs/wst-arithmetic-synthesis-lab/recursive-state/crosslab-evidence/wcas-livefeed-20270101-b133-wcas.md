@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b133 — wcas — captured 2027-01-01 6:28 AM America/Whitehorse, run wcas-20270101-0628. Collatz segment to 2,084,400,001 prod3 (eq1 1,522,354 s_min 3, 0 counterexamples, Python spot EXACT); Cartan A615/D616 confirmed, Python-matched (D616 cofactor gcd 4). formal-research HEAD changed to 77d5486a. Snapshot-immutable; see .json.

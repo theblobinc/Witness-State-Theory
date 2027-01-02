@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b129 — hodge — captured 2027-01-01 5:48 AM America/Whitehorse, run wcas-20270101-0548. Geometry-lean passed (key 4a4da9bc); verdict CONDITIONAL; R3.H2/leaf 92/root OPEN; 0839f44b QUEUED under original id. formal-research HEAD changed this run (LEAD for Hodge lane); rationalhodge unchanged. Snapshot-immutable; see .json.

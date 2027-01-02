@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b127 — collatz — captured 2027-01-01 5:28 AM America/Whitehorse, run wcas-20270101-0528. P1 coverage through 174.288B (p1wide1538 in flight prod3); P2 554th consecutive UNEXERCISED pair (p2struct1551 in flight vm1); fleet receipts 8353. Snapshot-immutable; see .json.

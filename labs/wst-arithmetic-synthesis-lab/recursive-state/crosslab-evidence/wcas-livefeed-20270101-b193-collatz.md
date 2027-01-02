@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b193 — collatz — captured 2027-01-01 5:08 PM America/Whitehorse, run wcas-20270101-1708. Collatz STATE sha changed: p2struct1622 on vm1 pid 3939529, windows k88-91 / OOS k102-105; wg-faiss query rc 0; P1/P2 CONDITIONAL OPEN. Snapshot-immutable; see .json.

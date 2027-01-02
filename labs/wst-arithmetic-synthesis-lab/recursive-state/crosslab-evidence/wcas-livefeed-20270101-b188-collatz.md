@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b188 — collatz — captured 2027-01-01 4:18 PM America/Whitehorse, run wcas-20270101-1618. Collatz run 1604: P1 k=255 UNATTAINED through 198.688B, successor p1wide1599 in flight; P2 619th consecutive UNEXERCISED pair, successor p2struct1616 in flight. P1/P2 CONDITIONAL OPEN. Snapshot-immutable; see .json.

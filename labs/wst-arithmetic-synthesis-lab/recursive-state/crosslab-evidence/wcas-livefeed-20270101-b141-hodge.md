@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b141 — hodge — captured 2027-01-01 7:48 AM America/Whitehorse, run wcas-20270101-0748. Verdict PLATEAU (no discharge; one upstream intake landed); R3.H2 core / leaf 92 / root OPEN; Q1 LIVE prod3, Q5 STANDBY. Snapshot-immutable; see .json.

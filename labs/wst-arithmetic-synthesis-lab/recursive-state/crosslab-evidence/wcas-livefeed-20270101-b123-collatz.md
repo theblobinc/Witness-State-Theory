@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b123 — collatz — captured 2027-01-01 4:48 AM America/Whitehorse, run wcas-20270101-0448. STATE sha 0c245578 (CHANGED). P1 coverage through 172.688B, k=254 unattained; P2 550th consecutive UNEXERCISED pair. Snapshot-immutable; see .json.

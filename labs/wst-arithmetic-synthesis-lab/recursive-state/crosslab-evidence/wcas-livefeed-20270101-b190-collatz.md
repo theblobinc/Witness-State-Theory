@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b190 — collatz — captured 2027-01-01 4:38 PM America/Whitehorse, run wcas-20270101-1638. Collatz STATE sha changed: P2 successor bands anchored to measured support (in-range k100-103, OOS k114-118); wg-faiss query recovered rc 0; P1/P2 CONDITIONAL OPEN. Snapshot-immutable; see .json.

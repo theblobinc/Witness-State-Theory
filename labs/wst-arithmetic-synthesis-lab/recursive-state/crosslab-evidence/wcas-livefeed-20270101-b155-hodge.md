@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b155 — hodge — captured 2027-01-01 10:18 AM America/Whitehorse, run wcas-20270101-1018. PLATEAU (run 1016); R3.H2 OPEN, leaf 92 OPEN, root OPEN; Q1 LIVE prod3 pid 1631966, Q5 STANDBY. Snapshot-immutable; see .json.
