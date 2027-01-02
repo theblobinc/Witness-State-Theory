@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b211 hodge captured 2027-01-01 8:18 PM America/Whitehorse run wcas-20270101-2018. Hodge PLATEAU, pairing manufacture LIVE prod3, no certificate yet. Snapshot-immutable; see .json.
