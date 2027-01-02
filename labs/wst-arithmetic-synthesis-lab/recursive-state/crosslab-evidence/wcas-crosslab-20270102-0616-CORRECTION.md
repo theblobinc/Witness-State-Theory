@@ -1,0 +1,3 @@
+# Correction to batch 20270102-0616 note (2027-01-02 6:16 AM America/Whitehorse)
+
+The batch note's "No faults" line covered fetch/analyze only. Staging fault, for the record: the witness-JSON landing (desk-witnesses-20270102-0616.json) hit a server timeout at chunk 159; remote size was verified at exactly 119,250 B (= 159×750, so chunk 159 never appended), the remaining chunks 159–206 were landed under fresh r2 invocation ids, and the final read-back sha256 MATCHED 46134b0bacb61a16a966c43b48188dbf882a227e04cd9351cd5517a75d89d2b5. All other landings MATCH first pass. No executed chunk was resubmitted.
