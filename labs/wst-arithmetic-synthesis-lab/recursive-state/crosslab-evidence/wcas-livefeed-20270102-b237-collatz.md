@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b237 collatz captured 2027-01-02 12:48 AM America/Whitehorse. STATE sha changed; P1/P2 CONDITIONAL OPEN; v2(N)>6 on exercised windows; its wg-faiss control PASSED this run (run-1653 failure did not recur). Snapshot-immutable; see .json.
