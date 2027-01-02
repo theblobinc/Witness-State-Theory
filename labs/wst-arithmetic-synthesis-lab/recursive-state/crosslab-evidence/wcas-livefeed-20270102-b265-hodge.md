@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b265 hodge captured 2027-01-02 5:28 AM America/Whitehorse. Hodge STATE sha a199d868; PLATEAU, R3.H2/leaf 92/root OPEN, Q1 CLAIMED-live, Q5 STANDBY. Snapshot-immutable; see .json.
