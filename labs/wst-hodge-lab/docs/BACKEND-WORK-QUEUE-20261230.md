@@ -1553,3 +1553,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Q5 STANDBY: pairing-cert trigger still absent (find -iname *pairing*cert* in Hodge tree empty, rc 0). Manufacture under hodge-wcas-pairing-cert-20270101 is LIVE on prod3 pid 1700436 (elapsed 20:44 at check): annihilator solve completed 20:00:11 (all_verified False at synthesis stage, exact-QQ admission check is the certificate step), pairing solve in progress; out/ holds only driver.log + driver.pid, no certificate.json / pairing-cert-result.json / DONE yet. Q5 not claimed; trigger not landed.
 - Full scan unchanged: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 18,697 B sha eb817a0ad3085a4fab117411d6239b39300cee9e8568a19c7ec4c78dab97f0c2; no CALL entries naming hodge-backend-queue-driver sub-functions beyond the standing Q1 RUNNING / Q5 STANDBY records. No new CALL/RESULT this run.
+
+## Backend queue driver — 2027-01-01 20:16 MST [qdriver-20270101-2016]
+
+- Queue before: 222,594 B sha dd38cc85c6a39479874402c68e002c220313a9b93f6fddf87f3ed1c059a33803 (unchanged from 20:06 run).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 1-19:06:45, Rsl, q1_driver.py prod3; staging lts-q1fu44-20261231 has no result JSON, run-prod3.log 0 B. Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101 LIVE prod3 pid 1700436; out/ has only driver.log + driver.pid; log last line 20:00:11 pairing solve start (annihilator all_verified False, admission pending). Trigger not landed; Q5 not claimed.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 18,697 B sha eb817a0ad3085a4fab117411d6239b39300cee9e8568a19c7ec4c78dab97f0c2 unchanged; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
