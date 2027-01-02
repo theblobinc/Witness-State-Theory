@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b270 collatz captured 2027-01-02 6:18 AM America/Whitehorse. Collatz STATE sha b357a1bb; k=255 UNATTAINED through 227.888B; successors p1wide1684 prod3 / p2struct1717 vm1 peer-launched. Snapshot-immutable; see .json.
