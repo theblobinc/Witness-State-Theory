@@ -1895,3 +1895,21 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; no new CALL naming hodge-backend-queue-driver.
 - No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-02 02:36 MST [qdriver-20270102-0236]
+
+- Queue before: 269,661 B sha 795fbdacf867886f8e6eec5ec543601de70e9211a0e953663b90604e76a642cc (the verified 02:26 append; no other change since).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 2-01:30:43, Rsl; staging lts-q1fu44-20261231/ unchanged (run-prod3.log 0 B, no result JSON landed). Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101: driver1 LIVE prod3 pid 1700436, elapsed 06:52:43, Rsl; driver2 LIVE pid 2213029, elapsed 06:08:31, Rs; driver3 LIVE pid 2397509, elapsed 05:52:13, Rsl. Stage progress in share staging only: pairing-cert-20270101/out2/annihilator-result.json (landed 2027-01-02 01:43) records q0/q1 solvable and verified exactly over QQ; driver2.log shows the exact-QQ solve proceeding to quadric 2. No pairing-finish certificate/result/DONE landed in the tree, so this is not a completion verdict and not the Q5 trigger. Trigger not landed; Q5 not claimed.
+- Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-02 02:46 MST [qdriver-20270102-0246]
+
+- Queue before: 271,151 B sha caf7f5bba88feec468f51ec422b5a01490ccb0681fcf59c5d0df97204b394c28 (the verified 02:36 append; no other change since).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 2-01:36:58, Rsl; no result JSON landed in prior checks. Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101: driver1 LIVE prod3 pid 1700436, elapsed 06:58:58, Rsl; driver2 LIVE pid 2213029, elapsed 06:14:47, Rs; driver3 LIVE pid 2397509, elapsed 05:58:28, Rsl. Drivers still live, no pairing-finish certificate/result/DONE landed in the tree, so this is not a completion verdict and not the Q5 trigger. Trigger not landed; Q5 not claimed.
+- Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
