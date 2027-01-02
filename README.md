@@ -4,7 +4,7 @@
 
 Founded and developed by **Hugh Armstrong — ThEbLoBiNc**.
 
-[Current manuscript (PDF)](revisions/rev57/manuscript/Witness_State_Theory_Complete.pdf) · [Revision history](REVISIONS.md) · [Research laboratories](#research-laboratories) · [Verification](#verification-and-reproducibility) · [Licensing](#copyright-and-licensing)
+[Current manuscript (PDF)](revisions/rev59/manuscript/Witness_State_Theory_Complete.pdf) · [Revision history](REVISIONS.md) · [Research laboratories](#research-laboratories) · [Verification](#verification-and-reproducibility) · [Licensing](#copyright-and-licensing)
 
 ## About the project
 
@@ -40,43 +40,40 @@ flowchart TD
 
 This is a methodological overview, not a claim that recursive refinement always converges. Recoverability, soundness and convergence must be established in the relevant mathematical setting.
 
-## Current manuscript — Revision 57
+## Current manuscript — Revision 59
 
-**Released 24 December 2026.** Latest manuscript documented in the public repository's revision index.
+**Released 1 January 2027.** Latest manuscript documented in the public repository's revision index.
 
-**[Read the complete manuscript (PDF)](revisions/rev57/manuscript/Witness_State_Theory_Complete.pdf)**
+**[Read the complete manuscript (PDF)](revisions/rev59/manuscript/Witness_State_Theory_Complete.pdf)**
 
 | Release metric | Reported result |
 |---|---:|
-| Combined manuscript | 793 pages |
+| Combined manuscript | 834 pages |
 | Chapters | 11 |
-| Effective verification suites | 442/442 passing |
+| Effective verification suites | 462/462 passing |
 | Lean sources | 7/7 compiling |
-| Registered claims | 206 |
-| Page-map sections located | 130 |
-| Page-map discrepancies | 0 |
+| Registered claims | 220 |
 
 ### Evidence and claim classification
 
 | Status | Claims | Interpretation |
 |---|---:|---|
 | Proved | 51 | Recorded as proved within the release's stated mathematical scope. |
-| Finite-checked | 116 | Verified over the documented finite cases or computational domains. |
+| Finite-checked | 118 | Verified over the documented finite cases or computational domains. |
 | Conditional | 23 | Depend on explicitly stated premises or model assumptions. |
-| Imported | 14 | Rely on results from established external work. |
+| Imported | 26 | Rely on results from established external work. |
 | Open | 2 | Remain unresolved in the release's claim census. |
-| **Total** | **206** | |
+| **Total** | **220** | |
 
-These figures are from the [Rev 57 release receipts](revisions/rev57/RELEASE_RECEIPTS57.txt), not a new independent execution of the verification campaign. The effective-suite tally excludes superseded checks identified in those receipts. A compiling Lean source does not by itself establish that every manuscript claim is formalized or proved.
+These figures are from the [Rev 59 release receipts](revisions/rev59/RELEASE_RECEIPTS59.txt), not a new independent execution of the verification campaign. The effective-suite tally excludes superseded checks identified in those receipts. A compiling Lean source does not by itself establish that every manuscript claim is formalized or proved.
 
 ### Manuscript downloads and evidence
 
-- [Complete combined manuscript](revisions/rev57/manuscript/Witness_State_Theory_Complete.pdf)
-- [Browsable manuscript sources](revisions/rev57/manuscript/)
-- [Full manuscript and source archive (ZIP)](revisions/rev57/Witness_State_Theory_Rev57_Manuscript.zip)
-- [Chapter PDFs and verification receipts (ZIP)](revisions/rev57/wst-rev57.zip)
-- [Global contents and page map](revisions/rev57/GLOBAL_CONTENTS.md)
-- [Release verification summary](revisions/rev57/RELEASE_RECEIPTS57.txt)
+- [Complete combined manuscript](revisions/rev59/manuscript/Witness_State_Theory_Complete.pdf)
+- [Browsable manuscript sources](revisions/rev59/manuscript/)
+- [Full manuscript and source archive (ZIP)](revisions/rev59/Witness_State_Theory_Rev59_Manuscript.zip)
+- [Global contents and page map](revisions/rev59/GLOBAL_CONTENTS.md)
+- [Release verification summary](revisions/rev59/RELEASE_RECEIPTS59.txt)
 - [SHA-256 checksums](SHA256SUMS)
 
 ### Manuscript contents
@@ -95,7 +92,7 @@ These figures are from the [Rev 57 release receipts](revisions/rev57/RELEASE_REC
 | 10 | Physical cuts, zero modes, worldsheet renormalization and evidence |
 | 11 | Composed evidence, resonance decay and dynamical obstructions |
 
-Chapter 11 also has a dedicated verification appendix. See the [global contents](revisions/rev57/GLOBAL_CONTENTS.md) for exact pagination, section titles and source concordances.
+Chapter 11 also has a dedicated verification appendix. See the [global contents](revisions/rev59/GLOBAL_CONTENTS.md) for exact pagination, section titles and source concordances.
 
 ## Research laboratories
 
@@ -126,7 +123,7 @@ For current counters, proof boundaries and toolchain requirements, consult each 
 | Path | Contents |
 |---|---|
 | [revisions/](revisions/) | Historical manuscripts, PDFs, source bundles and selected verification artifacts. |
-| [revisions/rev57/](revisions/rev57/) | Current documented manuscript release, source archive and release evidence. |
+| [revisions/rev59/](revisions/rev59/) | Current documented manuscript release, source archive and release evidence. |
 | [labs/](labs/) | Independent mathematical and computational research laboratories. |
 | [campaign/](campaign/) | Selected Lean, expansion and type-linter sources associated with the research campaign. |
 | [REVISIONS.md](REVISIONS.md) | Revision history and available source/manuscript collections. |
@@ -164,7 +161,7 @@ For mathematical reproduction:
 4. Re-run the relevant tests, certificate interpreters or formal proofs in an isolated environment.
 5. Record the source revision, toolchain, checker output, exit status and any unresolved obligations.
 
-Useful entry points include the [Rev 57 release receipts](revisions/rev57/RELEASE_RECEIPTS57.txt), [WSQIT reproducibility instructions](labs/wst-quantum-information/README.md), [Hodge qualification documentation](labs/wst-hodge-lab/docs/LEAN_QUALIFICATION.md) and [neurology checkers](labs/wst-neurology/README.md).
+Useful entry points include the [Rev 59 release receipts](revisions/rev59/RELEASE_RECEIPTS59.txt), [WSQIT reproducibility instructions](labs/wst-quantum-information/README.md), [Hodge qualification documentation](labs/wst-hodge-lab/docs/LEAN_QUALIFICATION.md) and [neurology checkers](labs/wst-neurology/README.md).
 
 ## Research boundaries and contributions
 
@@ -185,7 +182,7 @@ Please cite the precise revision, chapter, section, theorem or laboratory artifa
 
 Suggested manuscript citation:
 
-> Armstrong, Hugh. *Witness State Theory: Mathematical Foundations and String Physics*. Revision 57, 24 December 2026. https://github.com/theblobinc/Witness-State-Theory
+> Armstrong, Hugh. *Witness State Theory: Mathematical Foundations and String Physics*. Revision 59, 1 January 2027. https://github.com/theblobinc/Witness-State-Theory
 
 For laboratory work, cite the relevant path and immutable Git commit where possible, together with any original sources on which the result depends.
 

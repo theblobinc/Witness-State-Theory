@@ -49,5 +49,7 @@ The numbered folders preserve available revision artifacts, not a reconstructed 
 | [Rev 55](revisions/rev55/) | Full manuscript archive | 905 |
 | [Rev 56](revisions/rev56/) | Full manuscript archive | 929 |
 | [Rev 57](revisions/rev57/) | Full manuscript archive | 965 |
+| [Rev 58](revisions/rev58/) | Full manuscript archive | 990 |
+| [Rev 59](revisions/rev59/) | Full manuscript archive | 1015 |
 
 Earlier unnumbered chapter and draft material is in [the archive index](REVISION_INDEX.md). See the server and source-tree manifests for provenance.

@@ -135,6 +135,10 @@ Full manuscript ZIPs and numbered historical source bundles are listed below. So
 | 56 | manuscript | [57f012b4d1fe-Witness_State_Theory_Rev56_Manuscript.zip](revisions/rev56/variants/57f012b4d1fe-Witness_State_Theory_Rev56_Manuscript.zip) | 14,192,850 |
 | 57 | manuscript | [Witness_State_Theory_Rev57_Manuscript.zip](revisions/rev57/Witness_State_Theory_Rev57_Manuscript.zip) | 14,460,909 |
 | 57 | receipts | [receipts57.tar.gz](revisions/rev57/source-bundles/receipts57.tar.gz) | 23,568 |
+| 58 | manuscript | [Witness_State_Theory_Rev58_Manuscript.zip](revisions/rev58/Witness_State_Theory_Rev58_Manuscript.zip) | 14,737,336 |
+| 58 | receipts | [receipts58.tar.gz](revisions/rev58/source-bundles/receipts58.tar.gz) | 23,931 |
+| 59 | manuscript | [Witness_State_Theory_Rev59_Manuscript.zip](revisions/rev59/Witness_State_Theory_Rev59_Manuscript.zip) | 15,020,946 |
+| 59 | receipts | [receipts59.tar.gz](revisions/rev59/source-bundles/receipts59.tar.gz) | 24,572 |
 
 ## Revision 13 standalone package
 

@@ -5,7 +5,7 @@ type: book
 authors:
   - family-names: Armstrong
     given-names: Hugh
-version: "57"
-date-released: 2026-12-24
+version: "59"
+date-released: 2027-01-01
 repository-code: "https://github.com/theblobinc/Witness-State-Theory"
 abstract: "An independent research program in evidence-preserving mathematical records, scoped inference, verification, and their application to string theory. Research manuscript; not an empirical confirmation of string theory."

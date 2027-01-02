@@ -1,0 +1,110 @@
+{
+ "Witness_State_Theory_Chapter_1.pdf": {
+  "tag": "Witness_State_Theory_Chapter_1_pdf",
+  "chunks": 446,
+  "bytes": 400498,
+  "sha256": "64bbac739fcdaf48d0473c1924ea7d4fc976e65fefcbd56a46ee4089590b276b"
+ },
+ "Witness_State_Theory_Chapter_2.pdf": {
+  "tag": "Witness_State_Theory_Chapter_2_pdf",
+  "chunks": 272,
+  "bytes": 244347,
+  "sha256": "b8debd6fdf015466cb4206fc258666c92108f9587624057346377e8ea230b103"
+ },
+ "Witness_State_Theory_Chapter_3.pdf": {
+  "tag": "Witness_State_Theory_Chapter_3_pdf",
+  "chunks": 306,
+  "bytes": 275153,
+  "sha256": "1ebe2ba29490d06a23de7fbb6aabc4704b14c1e639d72f025a03553630eccbb5"
+ },
+ "Witness_State_Theory_Chapter_4.pdf": {
+  "tag": "Witness_State_Theory_Chapter_4_pdf",
+  "chunks": 796,
+  "bytes": 715035,
+  "sha256": "cb8583bf5559e01bc32c874d80f57cd745b342ac23ad746484806dc686b86257"
+ },
+ "Witness_State_Theory_Chapter_5.pdf": {
+  "tag": "Witness_State_Theory_Chapter_5_pdf",
+  "chunks": 750,
+  "bytes": 673836,
+  "sha256": "b01b526b0746c485f8c2a0537c995c93282692063cfca416ff5a65c16f545200"
+ },
+ "Witness_State_Theory_Chapter_6.pdf": {
+  "tag": "Witness_State_Theory_Chapter_6_pdf",
+  "chunks": 431,
+  "bytes": 386976,
+  "sha256": "86f5e196564275a17eec03424ca371b3480d7f630f3d1a8905a4c72734415298"
+ },
+ "Witness_State_Theory_Chapter_7.pdf": {
+  "tag": "Witness_State_Theory_Chapter_7_pdf",
+  "chunks": 298,
+  "bytes": 267604,
+  "sha256": "4b492e3a663f58056e4036c41c54634a2c8c0a4583e08402578bba5ad4fb938c"
+ },
+ "Witness_State_Theory_Chapter_8.pdf": {
+  "tag": "Witness_State_Theory_Chapter_8_pdf",
+  "chunks": 201,
+  "bytes": 180714,
+  "sha256": "b8455ad58c40ff4181f4b36f208c7e90469ecfe485d5f07d3f71701fec89106d"
+ },
+ "Witness_State_Theory_Chapter_9.pdf": {
+  "tag": "Witness_State_Theory_Chapter_9_pdf",
+  "chunks": 107,
+  "bytes": 96179,
+  "sha256": "c75e9e9ff00e5825991f541c22283dbfc4be73f4f2253708c4cf8cb29ef3ea6b"
+ },
+ "Witness_State_Theory_Chapter_10.pdf": {
+  "tag": "Witness_State_Theory_Chapter_10_pdf",
+  "chunks": 194,
+  "bytes": 173844,
+  "sha256": "f9db7794fbf05987f876a745890d39b3dd952bcd16f883921857ba3d5dc829dd"
+ },
+ "Witness_State_Theory_Chapter_11.pdf": {
+  "tag": "Witness_State_Theory_Chapter_11_pdf",
+  "chunks": 1602,
+  "bytes": 1439918,
+  "sha256": "fb9c7debafe775ff647a633e64c9c2123c7f63b6325c3cbfc37ab539e5ffe2c3"
+ },
+ "WST_Chapter_11_Verification_Appendix.pdf": {
+  "tag": "WST_Chapter_11_Verification_Appendix_pdf",
+  "chunks": 562,
+  "bytes": 504977,
+  "sha256": "37ec9aef7b81c1f35f19b353b31fece7a590e572a3b579c9cf6abc7243eb63e0"
+ },
+ "frontmatter59.pdf": {
+  "tag": "frontmatter59_pdf",
+  "chunks": 54,
+  "bytes": 48161,
+  "sha256": "2599473a101485db5a43531a752b9299bf0d086360927f2b7cb2f692c14e53fc"
+ },
+ "frontmatter59.tex": {
+  "tag": "frontmatter59_tex",
+  "chunks": 19,
+  "bytes": 16971,
+  "sha256": "569b3e34c0a0e4564e13c914f1c018c34b2d6ec5ccf4343d20c5f5b5c4985329"
+ },
+ "GLOBAL_CONTENTS.md": {
+  "tag": "GLOBAL_CONTENTS_md",
+  "chunks": 14,
+  "bytes": 12125,
+  "sha256": "e79f6f14b49af9718472cb08f96be09f859e4ca0487a1098e038dfe9ca5dcbf2"
+ },
+ "global_page_map_rev59.json": {
+  "tag": "global_page_map_rev59_json",
+  "chunks": 27,
+  "bytes": 23614,
+  "sha256": "0e3bda6404820f7974eb5cb46938650c3edc9531f03181f61577121286335646"
+ },
+ "receipts59.tar.gz": {
+  "tag": "receipts59_tar_gz",
+  "chunks": 28,
+  "bytes": 24572,
+  "sha256": "d120a1915bcc37b97c0e87393779bc65c8e4b67867508c77a1a78d3eb90bd41f"
+ },
+ "RELEASE_RECEIPTS59.txt": {
+  "tag": "RELEASE_RECEIPTS59_txt",
+  "chunks": 3,
+  "bytes": 2145,
+  "sha256": "b430ed1ee298b4302b2452976bea82f1fc0439c6a60dfeaaf2bf1b0303e59674"
+ }
+}

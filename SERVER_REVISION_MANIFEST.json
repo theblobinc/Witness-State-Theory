@@ -1,5 +1,5 @@
 {
-  "scope": "Named complete manuscript ZIPs and valid numbered source/receipt TAR.GZ bundles, through Rev 57; transfer fragments excluded; original source dirs untouched",
+  "scope": "Named complete manuscript ZIPs and valid numbered source/receipt TAR.GZ bundles, through Rev 59; transfer fragments excluded; original source dirs untouched",
   "candidate_directories": [
     "orch51",
     "orch52",
@@ -1064,6 +1064,48 @@
       "sha256": "0af5d22179bb4d3e39d643a7b98f62b9822576557213cafa1ac5bb7bc01fb2cd",
       "sources": [
         "orch57/out/receipts57.tar.gz"
+      ]
+    },
+    {
+      "revision": 58,
+      "kind": "manuscript",
+      "path": "revisions/rev58/Witness_State_Theory_Rev58_Manuscript.zip",
+      "size": 14737336,
+      "sha256": "9a85ba42929f9323a49eed830cc8db8fec26cd0a7a1a0798b6fa14f9a150e56e",
+      "sources": [
+        "orch58/release/Witness_State_Theory_Rev58_Manuscript.zip",
+        "orch58/release/Witness_State_Theory_Rev58_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 58,
+      "kind": "receipts",
+      "path": "revisions/rev58/source-bundles/receipts58.tar.gz",
+      "size": 23931,
+      "sha256": "6ad47a1e62212d66945d82f0e3d518553aaeb0f63ca489b8499605b7b63b0205",
+      "sources": [
+        "orch58/out/receipts58.tar.gz"
+      ]
+    },
+    {
+      "revision": 59,
+      "kind": "manuscript",
+      "path": "revisions/rev59/Witness_State_Theory_Rev59_Manuscript.zip",
+      "size": 15020946,
+      "sha256": "2e4ececf0b5cc0f671589dc29d35365b3cc1342477c9ed72ff9457fff628de85",
+      "sources": [
+        "orch59/release/Witness_State_Theory_Rev59_Manuscript.zip",
+        "orch59/release/Witness_State_Theory_Rev59_Manuscript.zip"
+      ]
+    },
+    {
+      "revision": 59,
+      "kind": "receipts",
+      "path": "revisions/rev59/source-bundles/receipts59.tar.gz",
+      "size": 24572,
+      "sha256": "d120a1915bcc37b97c0e87393779bc65c8e4b67867508c77a1a78d3eb90bd41f",
+      "sources": [
+        "orch59/out/receipts59.tar.gz"
       ]
     }
   ],
