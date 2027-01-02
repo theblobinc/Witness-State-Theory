@@ -1616,3 +1616,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST changed since 21:06: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 — the change is a main-chat PROGRESS entry for hodge-wcas-leaf92-research-20270101 (research note landed in Hodge tree), not a CALL to this driver. The two hodge-backend-queue-driver CALL entries are unchanged: Q1 RUNNING (pid 1631966), Q5 STANDBY UNCLAIMED. No new CALL naming hodge-backend-queue-driver.
 - No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 21:26 MST [qdriver-20270101-2126]
+
+- Queue before: 231,956 B sha 7168d636eb7ee4503a143e6a0c942423d9ab6b2d89c864929f1f6d2361d00778 (the verified 21:16 append; no other change since).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 1-20:17:11, Rsl; no result JSON landed. Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101: driver1 LIVE prod3 pid 1700436, elapsed 01:39:11, Rsl (pairing solve); driver2 LIVE pid 2213029, elapsed 54:59, Rs (quadric 0 QQ solve); workers q1-q5 LIVE pids 2389544-2389548, elapsed 39:23, Rs; driver3 LIVE pid 2397509, elapsed 38:41, Rsl. Staging walk (prod3 /mnt/store/.xavi-nfs/xavi-recurrence-vm1-prepare-v1/pairing-cert-20270101): out/, out2/, out3/ contain only logs and pid files — no certificate, result JSON, or DONE; driver logs show no new lines since the 21:16 check. Trigger not landed; Q5 not claimed.
+- Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
