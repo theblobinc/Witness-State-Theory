@@ -1589,3 +1589,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 18,697 B sha eb817a0ad3085a4fab117411d6239b39300cee9e8568a19c7ec4c78dab97f0c2 unchanged; no new CALL naming hodge-backend-queue-driver.
 - No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 20:56 MST [qdriver-20270101-2056]
+
+- Queue before: 227,355 B sha 638fae09027e0644f81bb3f1695eec00ee2b13a832662a4c499e60588fc7487f (the verified 20:46 append; no other change since).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 1-19:47:50, Rsl; no result JSON landed. Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101: driver1 LIVE prod3 pid 1700436, elapsed 1:09:53, Rsl, pairing solve running since 20:00:11; out/ only driver.log + driver.pid. Driver2 (exact-QQ annihilator, same work_id) LIVE prod3 pid 2213029, elapsed 25:43, Rs, quadric 0 QQ solve in progress; parallel workers for quadrics 1-5 started 20:48:35 (pids 2389544-2389548, pid files in out2/). Driver3 (fast pairing, numpy modular + fresh-prime consistency safeguard) staged in out3/: log shows P/F loaded 20:49:18, system 6,188 equations x 12,012 unknowns built 20:53:27, solve in progress, no result JSON yet. Trigger not landed; Q5 not claimed.
+- Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 18,697 B sha eb817a0ad3085a4fab117411d6239b39300cee9e8568a19c7ec4c78dab97f0c2 unchanged; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
