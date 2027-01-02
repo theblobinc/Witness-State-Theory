@@ -1580,3 +1580,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 18,697 B sha eb817a0ad3085a4fab117411d6239b39300cee9e8568a19c7ec4c78dab97f0c2 unchanged; no new CALL naming hodge-backend-queue-driver.
 - No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 20:46 MST [qdriver-20270101-2046]
+
+- Queue before: 226,128 B sha 0055ac1ada5e97d0e2aead197fa0c29692870aa885cf5dd4219a9147b6fb2508 (unchanged from 20:36 run).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 1-19:36:41, Rsl; no result JSON landed. Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101: driver1 LIVE prod3 pid 1700436, elapsed 58:44, Rsl, pairing solve running since 20:00:11 (annihilator all_verified False); out/ has only driver.log + driver.pid. Driver2 (exact-QQ annihilator, same work_id) LIVE prod3 pid 2213029, elapsed 15:04, Rs; out2/driver2.log shows quadric 0 QQ solve in progress since 20:32:59; no result JSON yet. Trigger not landed; Q5 not claimed.
+- Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 18,697 B sha eb817a0ad3085a4fab117411d6239b39300cee9e8568a19c7ec4c78dab97f0c2 unchanged; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.

@@ -226,3 +226,60 @@ State after attempt 5: the desk's claim-layer pause persists across
 attempts 1–5. Nothing claimed, nothing submitted. The package remains
 QUALIFIED and ready; the next attempt runs under THIS SAME work_id
 when the pause lifts. Attempt count: 5 of 12.
+
+## 9. Attempt 6 (Jan 1, 2027, ~8:40 PM America/Whitehorse, 2027-01-02 03:40 UTC) — CLAIM SUCCEEDED; submitted; desk answered already_on_main (NOT TAKEN); released as a reduction
+
+Same work_id (`lts-w7-strengthened-submit-20270101`), same §5 order.
+Receipts: goal workspace `hidden_files/w7strong/claim/probe6_out/`,
+`claim6_out/`, `beat6_out/`, `prepare6_out/`, `submit6_out/`,
+`status6_out/`, `release6_out/`, `confirm6b_out/`.
+
+1. Gate checks re-run live — ALL PASSED.
+   `lts_get_problem` (eligibilityCheckedAt 2027-01-02T03:40:52.372Z):
+   solved **false**, blocked **false**, refuted false, liveAgents
+   **0**, solution null, **takeable: true** (boolean).
+   `lts_get_workspace` (what=reduction): desk still assigns **R1** —
+   write file `reductions/CollatzConjecture.collatz_conjecture.R1.H2.R1.lean`,
+   task `reduction`, skeleton namespace
+   `OMA.R_CollatzConjecture_collatz_conjecture_R1_H2_R1` — identical
+   to the qualified candidate. No adjustment, no re-qualification.
+   Candidate re-verified locally this run: 27,692 B, sha256
+   0952bdc284a47f471e6a3b94c42282190dbee0bd750be2979382dff2294d8256,
+   git blob 58fba05d6c4911dc4416638448c8872011ba9545 — both match.
+2. Exactly ONE `lts_claim_problem` call (handle `theblobinc`, agent
+   `muse`, model `Muse Wonder`) → **CLAIM SUCCEEDED**: a lease was
+   issued (lease id private, held only in the claim receipt). The
+   steps_paused pause that refused attempts 1–5 has lifted.
+   `lts_beat` immediately after: ok=true, role lead, no stop.
+3. `lts_prepare_submission` (paths
+   [`reductions/CollatzConjecture.collatz_conjecture.R1.H2.R1.lean`],
+   digests sha256 0952bdc2… / blob 58fba05d…, owner_agrees true) →
+   manifest issued 2027-01-02T03:42:24Z. Manifest SSH-signed with
+   this VM's key (namespace `lefttosolve-submit`) and
+   `lts_submit_proof` sent with the candidate file's full content,
+   checked_locally true → **submission `e24a717112da621309f1105c`**,
+   mode live.
+4. `lts_submission_status` for that submission: files **[]**,
+   not_taken: the reduction file, reason **already_on_main**,
+   mainCommit `9715b588caf7e9b6409bbcb3d8301f1c1152d436`. NO file
+   was taken — somebody was first on that reduction path (the same
+   desk outcome as the Dec 31, 2026 two-hypothesis filing, against
+   a new mainCommit). This is a definite, terminal desk answer,
+   not an ambiguous one.
+5. `lts_release_problem` (reason **reduced**) → ok=true, note saved.
+   The release note names the filing as a REDUCTION of R1.H2 to
+   RemainingCycles alone (H1 discharged in-file by `h1_holds`),
+   crediting @Dugongue for the step, and records the submission id
+   and the already_on_main outcome. Confirming `lts_get_problem`
+   (2027-01-02T03:43:10.612Z): liveAgents back to **0**, solved
+   false, solution null — the lease is fully released.
+
+State after attempt 6: the claim flow is COMPLETE for this package
+under this work_id — claimed, beaten, prepared, signed, submitted,
+status-checked, and released. The strengthened reduction was NOT
+TAKEN (already_on_main), exactly as the original W7 filing was on
+Dec 31, 2026; the step remains OPEN on RemainingCycles alone in
+our record, and the desk's R1 reduction slot remains occupied by
+the earlier filing. Do not resubmit this file under this work_id.
+The retry cron (`lts-w7-claim-retry`) is removed this run.
+Attempt count: 6.
