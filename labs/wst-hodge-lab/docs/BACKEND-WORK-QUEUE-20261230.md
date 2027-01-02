@@ -570,3 +570,952 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Q5 trigger re-verified absent this run: glob *pairing*cert* over the Hodge lab tree returned []. Q5 remains STANDBY, UNCLAIMED.
 - TASK-LIST check: no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state.
 - No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2027-01-01 00:46 MST (America/Whitehorse schedule) [qdriver-20270101-0046]
+
+- Queue at check: 86,885 B, sha256 7b5dc47621e0ac92d462d08db1b3c3f9456810720063eaa487cb4b4f12bd3694, mtime 2026-12-31T22:31:30 -0700 (the 22:26 driver amendment landing; unchanged since in substance).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, elapsed 23:37:16 at this run's check; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED, cross-node sha 3718a6db) stands meanwhile. vm1 shows no q1_driver process.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B, mtimes 03:49/03:30 unchanged). No audit results and no new wave-2 ledger have landed in the tree yet (tree wave2 files are the Dec 30 wave-2 docs only) - ledger generation remains owed by that lane. The queue's recorded Q8 DONE verdict stands as recorded until a wave-2 ledger lands; this driver does not adjudicate.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned no pairing-certificate file. Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state. The dec31n-zip-comparison CALL names wst-hodge-lab.verify_claim, not a driver sub-function, and is left to its owner.
+- No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2027-01-01 01:56 MST (America/Whitehorse schedule) [qdriver-20270101-0156]
+
+- Queue at check: 88,874 B, sha256 06d8959ed8f8ac8a13f6968e439d4789766c285aff83668cefc557ebd030e69b.
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, elapsed 1-00:50:38 at check; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED, cross-node sha 3718a6db) stands meanwhile. vm1 shows no q1_driver process.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B). No audit results and no new wave-2 ledger have landed in the tree yet - ledger generation remains owned by the claiming lane.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty. Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state.
+- No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2027-01-01 02:06 MST (America/Whitehorse schedule) [qdriver-20270101-0206]
+
+- Queue at check: 90,424 B, sha256 cd79152199cbf28f52211b88dc64a3232ccc464243c12386e9992ee8a6fc2173 (growth since the 01:56 check is that run's own amendment landing; no other substantive change).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED, cross-node sha 3718a6db) stands meanwhile. vm1 shows no q1_driver process.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE per prior collection; no audit results and no new wave-2 ledger have landed in the tree yet - ledger generation remains owned by the claiming lane.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (PAIRING_CERT_HITS []). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state.
+- No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2027-01-01 02:16 MST (America/Whitehorse schedule) [qdriver-20270101-0216]
+
+- Queue at check: 92,088 B, sha256 727a3bd76a4f475cb3ef1870913cc57cea33c31cf7f496c66f25d19cef309350, mtime 2027-01-01T02:09:44 -0700 (the 02:06 driver amendment landing; unchanged since in substance).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, elapsed 1-01:08:30 at this run's check; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED, cross-node sha 3718a6db) stands meanwhile.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B). No audit results and no new wave-2 ledger have landed in the tree yet - ledger generation remains owned by the claiming lane. The queue's recorded Q8 DONE empty-remainder verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty. Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state.
+- No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Driver amendment - backend queue driver run 2027-01-01 02:26 MST (America/Whitehorse schedule) [qdriver-20270101-0226]
+
+- Queue at check: 93,778 B, sha256 cea83ba7e73be98fb535025c6007dd841b48b3935256db665d207c8b21e598aa (growth since the 02:16 check is that run's own amendment landing; no other substantive change).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - job still LIVE on prod3 (pid 1631966, q1_driver.py, elapsed 1-01:18:58, stat Rsl at this run's check; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED, cross-node sha 3718a6db) stands meanwhile. vm1 shows no q1_driver process.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ - both shards DONE (DONE-compile-shard0/1 markers present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B). No audit results and no new wave-2 ledger have landed in the tree yet - ledger generation remains owned by the claiming lane.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty. Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions; existing entries hodge-q1-fu44-second-verification (RUNNING prod3 pid 1631966) and hodge-q5-standby (STANDBY UNCLAIMED) match verified state.
+- No new claims or launches this run: every item is DONE (Q1/Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12), CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch.
+
+## Backend queue driver check 2027-01-01 02:36 MST [qdriver-20270101-0236]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q8 wave-2: no new audit results or ledger landed since the 02:26 check (queue otherwise unchanged at 95,528 B sha afd1d272 before this amendment).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty. Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Note: this run's first combined prod4 read returned "not replayed" (ambiguous, treated UNKNOWN); the queue state above was recovered by a smaller targeted read under a distinct invocation id, rc 0.
+
+## Backend queue driver check 2027-01-01 02:46 MST [qdriver-20270101-0246]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty. Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams unchanged: formal-research HEAD 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb, rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 (git ls-remote rc 0 both).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 96,769 B sha 5298cd644eaf5720a701402053e4e00eee5a99495638ac76f39b66412de96f49.
+
+## Backend queue driver check 2027-01-01 02:56 MST [qdriver-20270101-0256]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams unchanged: formal-research HEAD 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb, rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 (git ls-remote rc 0 both).
+- Main check read chk0256-main returned ambiguous ("operation was not replayed", RC None); not resubmitted under that id — queue/TASK-LIST/Q5/STATE state verified instead by a separate light read (chk0256-main2, RC 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 97,944 B sha 3da143fcda34ff2ead1af93753165ff736cbe9f8f2da8864eaca3e3b4a50f1f3.
+
+## Backend queue driver check 2027-01-01 03:06 MST [qdriver-20270101-0306]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams unchanged: formal-research HEAD 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb, rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 (git ls-remote rc 0 both).
+- coordination.sync healthy partial=false.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 99,347 B sha 4788f0dba9710b1322826278ccfcc7ed834ee21d3f4e5a02c2886e0449450e8e.
+
+## Backend queue driver check 2027-01-01 03:16 MST [qdriver-20270101-0316]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams unchanged: formal-research HEAD 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb, rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 (git ls-remote rc 0 both).
+- coordination.sync healthy partial=false.
+- Note: the large prod4 main check (chk0316-main) returned 'operation was not replayed' — outcome UNKNOWN for that read only; recovered by the separate small check2 read (rc 0) which verified queue/tasklist/Q5/STATE by effect. No operation was resubmitted under a fresh id for that read.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 100,572 B sha 094f690795c90aca8cee20e7b13d91ecdf37509e3fbc4bf96e881839c38c7cdb.
+
+## Backend queue driver check 2027-01-01 03:26 MST [qdriver-20270101-0326]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams unchanged: formal-research HEAD 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb, rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 (git ls-remote rc 0 both).
+- coordination.sync healthy partial=false.
+- Note: the large prod4 main check (chk0326-main) returned 'operation was not replayed' — outcome UNKNOWN for that read only; recovered by the separate small check2 read (rc 0) which verified queue/tasklist/Q5/STATE by effect. No operation was resubmitted under a fresh id for that read.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 102,088 B sha cf6fc72221ce0742c875f3e51e138f6d1668df88eb7361a35ca63da76823c566.
+
+## Backend queue driver check 2027-01-01 03:36 MST [qdriver-20270101-0336]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams unchanged: formal-research HEAD 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb, rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 (git ls-remote rc 0 both).
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0336-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 103,604 B sha 955d5c86867c2934ee15acb50190519f707096b927827f9cbd6f362a2645bf86.
+
+## Backend queue driver check 2027-01-01 03:46 MST [qdriver-20270101-0346]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams unchanged: formal-research HEAD 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb, rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 (git ls-remote rc 0 both).
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0346-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 104,972 B sha ac4aabde7327d34aac985696cdf22aa18f92d2526fbe45636be3b8c8a69dff4c.
+
+## Backend queue driver check 2027-01-01 03:56 MST [qdriver-20270101-0356]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- Upstreams: rationalhodge HEAD c79b70bf21a3728f78e3b9567840df71f313e896 unchanged (git ls-remote rc 0). formal-research HEAD CHANGED: 6f3578b1eebb5bf9484e6d9d0bed19cc2e2e8fbb -> 5e07a47b792eb6fdcee444dcad0f3b31bb8f6538 (git ls-remote rc 0 this run). This is an upstream intake signal for the Hodge lab lane, not a backend-queue item or a Q5 trigger; no queue claim/launch arises from it in this driver.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0356-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 106,340 B sha 6a5969abe9d48212e3543fcaa941556af783a0ef75fe6d5114d62e2eef9ff2dc.
+
+## Backend queue driver check 2027-01-01 04:06 MST [qdriver-20270101-0406]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0406-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 107,939 B sha 0d863866a5c4325a09a66dd461f14b57c5420867abd39baca66bd778a03ab1e7.
+
+## Backend queue driver check 2027-01-01 04:16 MST [qdriver-20270101-0416]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0416-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 109,163 B sha 728a4517ac279ab780efc2b472b9b88112a4940f1cc29b22e811e60690535ee6.
+
+## Backend queue driver check 2027-01-01 04:26 MST [qdriver-20270101-0426]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0426-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 110,397 B sha 22e36b32c54d101cd3c2612c335e573fea4dcbe6c0e31d7f3631e27ac66e524c.
+
+## Backend queue driver check 2027-01-01 04:36 MST [qdriver-20270101-0436]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0436-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 111,631 B sha 8835c3cf1bb7a2c21dbff4c11ff297a98714420716c25b7d37760fdee5c050bc.
+
+## Backend queue driver check 2027-01-01 04:46 MST [qdriver-20270101-0446]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0446-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 112,865 B sha 38b205e20019781b03a52ced0e32e8988659b006502d2bd975ec8853450d2f4b.
+
+## Backend queue driver check 2027-01-01 04:56 MST [qdriver-20270101-0456]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0456-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 114,099 B sha 9e209400d5bfd12292981e9e8a20eb2ae1d5ce4e75ccd3217a31c6264bf10d6f.
+
+## Backend queue driver check 2027-01-01 05:06 MST [qdriver-20270101-0506]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0506-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 115,333 B sha 2aaa70b28a08369b417d469136cb13318a244d25d3a8151c09e59c89fa3bc866.
+
+## Backend queue driver check 2027-01-01 05:16 MST [qdriver-20270101-0516]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0516-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 116,567 B sha 160f96aef064bbd58734aa7a79b1eb84b28e8b8abda2d9b11ae67cc5f29d7518.
+
+## Backend queue driver check 2027-01-01 05:26 MST [qdriver-20270101-0526]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0526-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 117,801 B sha f59277c2347c69ae79dc84cff21567facf09ccbdf33a9a35532cf5bb6e1aa60a.
+
+## Backend queue driver check 2027-01-01 05:36 MST [qdriver-20270101-0536]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0536-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 119,035 B sha 8d3daf16873e8589e8baedff02e5d78a4de215a9079ebe23a19308941c39a2a5.
+
+## Backend queue driver check 2027-01-01 05:46 MST [qdriver-20270101-0546]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0546-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 120,269 B sha bee8462687ecac4cb698885f766f10d368e9f9c54563f61d9426a5570774827f.
+
+## Backend queue driver check 2027-01-01 05:56 MST [qdriver-20270101-0556]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0556-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 121,503 B sha 7daf38660fa8f9b05c54162b4b0a6b086532410909b41bd0ecf7a7e6e24b85e8.
+
+## Backend queue driver check 2027-01-01 06:06 MST [qdriver-20270101-0606]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0606-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 122,737 B sha 51f5a8733772aefbe203584a016b282a23a398ce5f0178d474c4aa5ea84d6e98.
+
+## Backend queue driver check 2027-01-01 06:16 MST [qdriver-20270101-0616]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0616-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 123,971 B sha b569c9dcdbaf19f17618e9c418698ddd3104b15f7ec8c7d92b5cd5b01f973f38.
+
+## Backend queue driver check 2027-01-01 06:26 MST [qdriver-20270101-0626]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0626-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check2 read (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 125,205 B sha 25b20aa6c89cc0b151b77718e4c0d2dd44d93d6771c58feb132d5cbac4f1694a.
+
+## Backend queue driver check 2027-01-01 06:36 MST [qdriver-20270101-0636]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands meanwhile. vm1 shows no q1_driver process (only the check's own pgrep).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0636-main returned rc 0 this run; queue/tasklist/Q5/STATE verified by effect via the separate small check3 read (rc 0; the chk0636-main2 check2 attempt returned 'operation was not replayed' twice under its original id and was not resubmitted under that id — the distinct check3 read verified the same facts by effect).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 126,439 B sha ef74cef742f5fb5a5e6d21b41ef9a060f3acfba365e599325d0b7ae417211a1d.
+
+## Backend queue driver check 2027-01-01 06:46 MST [qdriver-20270101-0646]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy partial=false.
+- Main prod4 check qdriver-20270101-0646-main returned rc 0 this run; queue/tasklist/Q5 verified by effect via separate small reads (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 127,917 B sha 5cf5ae097fd138be4e9a462cc12b7338f4c19bb2c738b7fcd3da50a631848ed0.
+
+## Backend queue driver check 2027-01-01 06:56 MST [qdriver-20270101-0656]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy partial=false.
+- Main prod4 check chk0656-main returned rc 0 this run; queue/tasklist/Q5 verified by effect via separate small reads (rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 129,121 B sha 13c9ed45caa865eb1ad1c13db49379629eecb35003d7dc22507d3502ae27f793.
+
+## Backend queue driver check 2027-01-01 07:06 MST [qdriver-20270101-0706]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 130,311 B sha f3fffb9a698e42d7c91216d23745f9bb3f77d74830b8cf7b47d51a6d2f7aa965.
+
+## Backend queue driver check 2027-01-01 07:16 MST [qdriver-20270101-0716]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 131,332 B sha 75fa359b460407296999da4f32c6e687269ff25fa5efca9ad60bb985d3bdc510.
+
+## Backend queue driver check 2027-01-01 07:26 MST [qdriver-20270101-0726]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 132,353 B sha 22d76c93c93df4c5abe6f0f2f2e3f945ccd34f4c3bc41ad5aa0786f498f5540c.
+
+## Backend queue driver check 2027-01-01 07:36 MST [qdriver-20270101-0736]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 133,374 B sha 1c456cb983a62814381521b102b7c776368e3351d7f1aabea5b84d591b496b35.
+
+## Backend queue driver check 2027-01-01 07:46 MST [qdriver-20270101-0746]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 134,395 B sha 62ad52278435449c5389f3d5e90cfaab0871381a3caf74d6b48c070ae5291968.
+
+## Backend queue driver check 2027-01-01 07:56 MST [qdriver-20270101-0756]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 135,416 B sha b994742bc36330f40c088910787945081372303c1165d74d2bd367be83d4230b.
+
+## Backend queue driver check 2027-01-01 08:06 MST [qdriver-20270101-0806]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 136,437 B sha 14627b53e3b2c93affc5c620e50e5fcd76ed7cdd71ccbe473f4cf86d6d5cf6c9.
+
+## Backend queue driver check 2027-01-01 08:16 MST [qdriver-20270101-0816]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 137,458 B sha 4c8df7ce6227408ec9d2aa9ecedae175ab9dad1a17c5c95ed69c185bdd84f1cd.
+
+## Backend queue driver check 2027-01-01 08:26 MST [qdriver-20270101-0826]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 138,479 B sha 1c1590861265e8a869d1ef4be40e9a61a8f4397f23e0f5975a722ad38eb56bef.
+
+## Backend queue driver check 2027-01-01 08:36 MST [qdriver-20270101-0836]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 139,500 B sha f56f3f3244697d6abbb930c4541a8bbbde43bc2dfb0469881044f656d3c2b6c0.
+
+## Backend queue driver check 2027-01-01 08:46 MST [qdriver-20270101-0846]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 140,521 B sha 75aee5eb37a01267b914cbae328245f04026e7c1982acf6ec88c44f9087b208a.
+
+## Backend queue driver check 2027-01-01 08:56 MST [qdriver-20270101-0856]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict (DONE 2026-12-30 23:47 -0700, FU44 claims CONFIRMED, cross-node sha 3718a6db) stands meanwhile. vm1 shows no q1_driver process.
+- Q8 part (b) wave-2: compile receipts unchanged on carrier lts-wave2-20261231/ (DONE-compile-shard0/1 present, compile-results-shard0.json 39,783 B / shard1.json 38,339 B, mtimes Dec 31 03:49/03:30). No audit results and no new wave-2 ledger have landed in the tree yet — ledger generation remains owned by the claiming lane.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions.
+- coordination.sync healthy partial=false.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: sha256 3b70873d312f10dd5340ccc1584e5b6914632b80c7a947c73a38b9f30d5b9c20.
+
+## Backend queue driver check 2027-01-01 09:06 MST [qdriver-20270101-0906]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 143,032 B sha 6c948fa21a7d1366cdb5d544fcb897f409710ce3ae7e30e06426fea5a4e35f25.
+
+## Backend queue driver check 2027-01-01 09:16 MST [qdriver-20270101-0916]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- Coordination sync parse flags this run: healthy=False / partial=False strings not found in the (truncated) sync payload — host_command lanes on prod4/prod3/vm1 all returned rc 0, so no lane fault was established; recorded as a parse note only, not a completion or kill.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 144,080 B sha f90ba146d9eea8a5e0c855250d5ebf0154b61acb18b9d1ef3af9aac6b6e6d1dc.
+
+## Backend queue driver check 2027-01-01 09:26 MST [qdriver-20270101-0926]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- Coordination sync parse flags this run: healthy=False / partial=False strings not found in the (truncated) sync payload — host_command lanes on prod4/prod3/vm1 all returned rc 0, so no lane fault was established; recorded as a parse note only, not a completion or kill.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 145,402 B sha e6ad21c070f678071610ed1194cdd9233040bac49fd5f5df0094984986055a57.
+
+## Backend queue driver check 2027-01-01 09:36 MST [qdriver-20270101-0936]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- Coordination sync parse flags this run: healthy=False / partial=False strings not found in the (truncated) sync payload — host_command lanes on prod4/prod3/vm1 all returned rc 0, so no lane fault was established; recorded as a parse note only, not a completion or kill.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 146,724 B sha c3fcc9ab519a0aa1166e5d1228789fc8f6c14adbe26ee7a02c40f7bed5dc4396.
+
+## Backend queue driver check 2027-01-01 09:46 MST [qdriver-20270101-0946]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 148,046 B sha b1b13c370c083ff6815b3510b1483050ddf6253cdad538d4f755ada09111c6ec.
+
+## Backend queue driver check 2027-01-01 09:56 MST [qdriver-20270101-0956]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process.
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 149,152 B sha 3303dc791bf010a690676660d79ce3b841a33347fc113939a86e89f7b79e5f49.
+
+## Backend queue driver check 2027-01-01 10:06 MST [qdriver-20270101-1006]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process (pgrep matched only the host-command wrapper itself).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual).
+- Note: the prod4 main read host_command this run returned "operation was not replayed" (read-only, no writes); queue/TASK-LIST/Q5 state was recovered by effect via the separate targeted read (rc 0), which confirmed the queue at its expected 09:56 after-state.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 150,316 B sha 7a7e0848ce2b6fd27b4b9c042baf79462b817e4638c7b374fb24c958748931a9.
+
+## Backend queue driver check 2027-01-01 10:16 MST [qdriver-20270101-1016]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process (pgrep matched only the host-command wrapper itself).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Nothing UNCLAIMED fits a launch. Queue before this amendment: 151,794 B sha 6a5354ed47622cdf787024c088453fcb4d27ad75cfb5b91d64ce20a144a52d1f.
+
+## Backend queue driver check 2027-01-01 10:26 MST [qdriver-20270101-1026]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process (pgrep matched only the host-command wrapper itself).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- Full-queue scan this run: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST check: sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged (8,129 B); no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual). Upstream HEADs unchanged: formal-research 60981fd48b0b129633dacbf6651e229642beec28, rationalhodge 25494e20372d9cb807324e911f54b15d8f757532.
+- Note: the prod4 main read host_command this run returned "operation was not replayed" (read-only, no writes); queue/TASK-LIST/Q5 state was recovered by effect via separate targeted reads (rc 0), which confirmed the queue at its expected 10:16 after-state.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Queue before this amendment: 153,011 B sha b2136e8ea9ad325db62af3bfeeba769b9e1e76d71625fc1417e09d9e96af3908.
+
+## Backend queue driver check 2027-01-01 10:36 MST [qdriver-20270101-1036]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process (pgrep matched only the host-command wrapper itself).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- Full-queue scan carried from the verified tail this run: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST check: 8,129 B sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual). Upstream HEADs unchanged: formal-research 60981fd48b0b129633dacbf6651e229642beec28, rationalhodge 25494e20372d9cb807324e911f54b15d8f757532 (git ls-remote rc 0).
+- Note: the prod4 main read host_command this run timed out (rc 124, read-only, no writes); queue/TASK-LIST/Q5 state was recovered by effect via separate targeted reads (rc 0), which confirmed the queue at its expected 10:26 after-state.
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Queue before this amendment: 154,722 B sha 08461771dac6a527fd78ea6b5e34d8897c9468b9fd1cdfad7625f8a90aae966d.
+
+## Backend queue driver check 2027-01-01 10:46 MST [qdriver-20270101-1046]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process (pgrep matched only the host-command wrapper itself).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- Full-queue scan carried from the verified tail this run: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST check: 8,129 B sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual). Upstream HEADs unchanged: formal-research 60981fd48b0b129633dacbf6651e229642beec28, rationalhodge 25494e20372d9cb807324e911f54b15d8f757532 (git ls-remote rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Queue before this amendment: 156,463 B sha 39d91cf2230fec21026a674fae5715f649915927d6abad5b81aad3d2b2c6bd21.
+
+## Backend queue driver check 2027-01-01 10:56 MST [qdriver-20270101-1056]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process (pgrep matched only the host-command wrapper itself).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- Full-queue scan verified this run: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST check: 8,129 B sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions (existing entry: Q1 RUNNING).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual). Upstream HEADs unchanged: formal-research 60981fd48b0b129633dacbf6651e229642beec28, rationalhodge 25494e20372d9cb807324e911f54b15d8f757532 (git ls-remote rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Queue before this amendment: 157,966 B sha e46cc8819665df8a76148e0fe76f8a4d56e1269d8340605d56aa822056c8e10b.
+
+## Backend queue driver check 2027-01-01 11:06 MST [qdriver-20270101-1106]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — job still LIVE on prod3 (pid 1631966, q1_driver.py, pgrep rc 0 this run; carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed). Claim left in place under the live-job rule; recorded Q1 verdict stands. vm1: no q1_driver process (pgrep matched only the host-command wrapper itself).
+- Q5 trigger re-verified absent this run: find -iname *pairing*cert* over the Hodge lab tree returned empty (rc 0). Q5 remains STANDBY, UNCLAIMED.
+- Full-queue scan verified this run: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST check: 8,129 B sha256 b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming hodge-backend-queue-driver sub-functions (existing entries: Q1 RUNNING, Q5 STANDBY).
+- coordination.sync healthy=true, partial=false this run (preview; sync payload truncated at 6,000 chars as usual). Upstream HEADs unchanged: formal-research 60981fd48b0b129633dacbf6651e229642beec28, rationalhodge 25494e20372d9cb807324e911f54b15d8f757532 (git ls-remote rc 0).
+- No new claims or launches this run: every item is DONE, CLAIMED-live (Q1 second verification), or STANDBY (Q5). Queue before this amendment: 159,433 B sha 6baa2ba820228c0bb038edf9a02c30d700136381ce2aa56c50635be889f5132b.
+
+---
+## Backend queue driver check — 2027-01-01 11:16 AM America/Whitehorse (qdriver-20270101-1116)
+
+- Queue before: 160,914 B sha 14778b16d830c06147f5c8b4da26c9d6a672d685974e489e82828c1dd6ca9306 (1106 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); no pairing/Q1 result file landed in lab tree (find rc 0, empty). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan verified this run (rc 0): Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+---
+## Backend queue driver check — 2027-01-01 11:26 AM America/Whitehorse (qdriver-20270101-1126)
+
+- Queue before: 162,085 B sha b964eca52ef95e61e99ad0aec6454df84d853e69acb0f68e320556e0342254f4 (1116 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); no pairing/Q1 result file landed in lab tree (find rc 0, empty). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan verified this run (rc 0): Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 11:36 AM America/Whitehorse (qdriver-20270101-1136)
+
+- Queue before: 163,256 B sha 102849af79602b2798b3566cfbce73dace7becde742f6cbdb2d7a5431507abfb (1126 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); no pairing/Q1 result file landed in lab tree (find rc 0, empty). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan verified this run (rc 0): Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 11:46 AM America/Whitehorse (qdriver-20270101-1146)
+
+- Queue before: 164,423 B sha 207448b9c2acb499109eff7734e27577ded394d9d091c51391e951e0da329468 (1136 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); no pairing/Q1 result file landed in lab tree (find rc 0, empty). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan verified this run (rc 0): Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 11:56 AM America/Whitehorse (qdriver-20270101-1156)
+
+- Queue before: 165,590 B sha 51ee097b854414edab3cfff6fd65780dde796d5370b2587eaf0e994d4e072990 (1146 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); no pairing/Q1 result file landed in lab tree (find rc 0, empty). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan verified this run (rc 0): Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 12:06 PM America/Whitehorse (qdriver-20270101-1206)
+
+- Queue before: 166,757 B sha d370fb4e15c1f452aef4347f6dee5d69fe4b6d8023b3a6d9d6401ce62a7ff156 (1156 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); no pairing/Q1 result file landed in lab tree (find rc 0, empty). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan verified this run (rc 0): Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 12:16 PM America/Whitehorse (qdriver-20270101-1216)
+
+- Queue before: 167,924 B sha b21d5bc2b5d30c9f2a70138975b3edc2ba280902dea931f939e48b5550287294 (1206 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0, ps elapsed 1-11:08:44); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 12:26 PM America/Whitehorse (qdriver-20270101-1226)
+
+- Queue before: 169,101 B sha 6d8ed718ab85e388bcef9fa77d7c7e33a254515342bf91725c4db38bd4058c87 (1216 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0, ps elapsed 1-11:16:53); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7 DONE; Q1 CLAIMED-live; Q5 STANDBY; remaining items DONE/claimed as recorded in queue. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync returned (truncated preview as usual).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 12:36 PM America/Whitehorse (qdriver-20270101-1236)
+
+- Queue before: 170,311 B sha fc663d44b140858e3d37eb282446192257200fb592181c67b31b193dc3dae926 (1226 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0, ps elapsed 1-11:29:37); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7 DONE; Q1 CLAIMED-live; Q5 STANDBY; remaining items DONE/claimed as recorded in queue. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync returned (truncated preview as usual).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 12:46 PM America/Whitehorse (qdriver-20270101-1246)
+
+- Queue before: 171,521 B sha e83ce96976bf3beb808773a752940e202206b944365dacaf613cda97b6b8408e (1236 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview; truncated at 6,000 chars as usual).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 12:56 PM America/Whitehorse (qdriver-20270101-1256)
+
+- Queue before: 172,710 B sha 2a7811d324a0dac6828750127fa654612ea656d1e325aba583dcf8f6f395b3db (1246 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- coordination.sync healthy=true, partial=false (preview; truncated at 6,000 chars as usual).
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 1:06 PM America/Whitehorse (qdriver-20270101-1306)
+
+- Queue before: 173,972 B sha 463777e9c695b0cb7d8789fdd1aa75d3f348eb9799dd1e9f05e9c0175149e662 (1256 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0, ps elapsed 1-11:58:36); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 1:16 PM America/Whitehorse (qdriver-20270101-1316)
+
+- Queue before: 175,162 B sha d4465a0fa250acc8053707096a08560248a6e1a817d5fc74dd2769ca54e72ee4 (1306 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-12:06:52); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 1:26 PM America/Whitehorse (qdriver-20270101-1326)
+
+- Queue before: 176,340 B sha fbc6486e4c02d512300f1be2d9a795ee5974057f46195434086aff6ab16fa35a (1316 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-12:16:50); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 1:36 PM America/Whitehorse (qdriver-20270101-1336)
+
+- Queue before: 177,518 B sha a0d61249205a9fdc0dc06677640348413c7f58cf51dfd891cf82752aa6204465 (1326 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-12:27:16); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 1:46 PM America/Whitehorse (qdriver-20270101-1346)
+
+- Queue before: 178,696 B sha 8e2ec543e96bcf1beac8919e58f0dfa10f8024e026e8e4cb96d7ce86c048305c (1336 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-12:36:50); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 1:56 PM America/Whitehorse (qdriver-20270101-1356)
+
+- Queue before: 179,874 B sha feb673d8b52d4af2670ab81f947ada0e7feadffd5727bc557de58a9b462c62ed (1346 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-12:47:20); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 2:06 PM America/Whitehorse (qdriver-20270101-1406)
+
+- Queue before: 181,052 B sha 52e6f82c6d5c8c2c887c149866c7c31001db43b3ffc64e7357f371fc31a863c0 (1356 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-12:56:49); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 2:16 PM America/Whitehorse (qdriver-20270101-1416)
+
+- Queue before: 182,230 B sha 1798dff0d569bfd6a6324167695e8c6ab279e088c7df64d3919332f6e7c12318 (1406 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-13:07:11); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 2:26 PM America/Whitehorse (qdriver-20270101-1426)
+
+- Queue before: 183,408 B sha daae0da9a1cddd87e390df794efd88e0e041540bd98cf7957cdca7795a480ecb (1416 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-13:17:28); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver check — 2027-01-01 2:36 PM America/Whitehorse (qdriver-20270101-1436)
+
+- Queue before: 184,586 B sha ae9786baf4cd3624cb4608f3f84c345dfa7dc90080bab73ce53dc1b47481fb0c (1426 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-13:31:56); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 14:46 MST (America/Whitehorse schedule) [qdriver-20270101-1446]
+
+- Queue before: 185,764 B sha e70b8f09e13e3fa7d524b0a73a635d13e474a979d0f9808e4991a30c9100f904 (1436 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-13:37:54); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; entries for this driver: Q1 RUNNING, Q5 STANDBY — no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 14:56 MST (America/Whitehorse schedule) [qdriver-20270101-1456]
+
+- Queue before: 186,968 B sha 1c0ac07f2f7cb2829420182e57414d19416879cd637d9f94c5f3ddca734bfdd9 (1446 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale — still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-13:47:53); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process. Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 15:06 MST (America/Whitehorse schedule) [qdriver-20270101-1506]
+
+- Queue before: 188,074 B sha 397abe08f53f149e8b0c188192b8966bb73832b379527bfd03129eb057ccf786 (1456 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, pgrep rc 0 this run); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 15:16 MST (America/Whitehorse schedule) [qdriver-20270101-1516]
+
+- Queue before: 189,149 B sha c4256d0becba7e0192ce3d4f1406238ae671b223c61d7c818fdc161a96394eb6 (1506 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-14:06:34); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 15:26 MST (America/Whitehorse schedule) [qdriver-20270101-1526]
+
+- Queue before: 190,299 B sha fe5cc88446ebdce9ab907b5e59e1c848bb302ce9ec35562e49f45a04ee37aca0 (1516 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-14:16:42); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 15:36 MST (America/Whitehorse schedule) [qdriver-20270101-1536]
+
+- Queue before: 191,449 B sha df9be843fc784cc610fe2a7adf8555dd975a1836e1b43a95ae31bfa27f2d513d (1526 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-14:26:53); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 15:46 MST (America/Whitehorse schedule) [qdriver-20270101-1546]
+
+- Queue before: 192,599 B sha e7a7f4f88d69aa16cb1219f754a94afb1fd8a74fe789ac727b3724cf124b0f81 (1536 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-14:36:35); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 15:56 MST (America/Whitehorse schedule) [qdriver-20270101-1556]
+
+- Queue before: 193,749 B sha 64ba697ea0d6294df023d5d52a7864e009e7e337575b8913bc435fa709fdb30b (1546 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-14:48:56, pgrep rc 0 this run); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 16:06 MST (America/Whitehorse schedule) [qdriver-20270101-1606]
+
+- Queue before: 194,783 B sha 744644ce8dc9a3f2fb1b586283870302e08791a066cba4a4e0caca868cba723c (1556 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-14:57:16); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Driver amendment - backend queue driver run 2027-01-01 16:16 MST (America/Whitehorse schedule) [qdriver-20270101-1616]
+
+- Queue before: 195,933 B sha d969bffe1707e7630da3a1badfca35349e7f7b3d751a0b55261fdac802792fa2 (1606 after-state, verified this run rc 0).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-15:06:41); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Diagnosis amendment - Q1 FU44 second verification liveness - main-chat directed run 2027-01-01 16:26 MST (America/Whitehorse) [q1fu44-diag-20270101]
+
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST), prod3 pid 1631966: diagnosed GENUINELY PROGRESSING - left running, claim left in place, not duplicated, no relaunch, not returned to UNCLAIMED.
+- Evidence (two reads, prod3, 2027-01-01 ~16:24-16:26 MST): ps STAT Rsl at both reads; CPU TIME 1-13:57:45 -> 1-13:59:06 (+81 s CPU over +82 s elapsed wall, etimes 141234 -> 141316; cumulative %CPU 96.7, %MEM 8.2, ppid 1); /proc/1631966/io read_bytes 1,043,087,360 -> 1,046,642,688 (+3,555,328 B in the same interval), write_bytes 0. cmdline: /usr/bin/python3 /mnt/store/.xavi-nfs/xavi-recurrence-vm1-prepare-v1/lts-q1fu44-20261231/q1_driver.py <share dir> prod3; cwd <share dir>/src; stdout+stderr -> run-prod3.log.
+- The 0-byte carrier log is by driver design, not a hang signature: q1_driver.py (3,885 B) emits no output before its single terminal write of q1-result-prod3.json into the share dir; no result JSON has landed yet. The computation is finite (Part A module audit(); Part B from-scratch dict/Fraction sparse-polynomial re-verification of the annihilator and pairing certificates), but its remaining runtime is not bounded by any external receipt; exact-Fraction coefficient growth in the naive polynomial multiplication is the plausible cost driver.
+- Verdict: NOT dead, NOT hung - a live CPU-bound exact computation at ~1 full core. The recorded Q1 CONFIRMED verdict (bhattacharjee-gamma-extraction-20261230, 2026-12-30 23:47 -0700) stands meanwhile, as the Q1 status already provides.
+
+## Driver amendment - backend queue driver run 2027-01-01 16:26 MST (America/Whitehorse schedule) [qdriver-20270101-1626]
+
+- Queue before: 198,770 B sha 17004678f40f5fef6d18e6a4f6abbc774a0894a4cd030ac0f4747818ba03dd66 (1616 after-state plus main-chat Q1 diagnosis amendment q1fu44-diag-20270101, verified this run rc 0 by python hashlib read-back; an earlier wc read 197,083 B pre-diag).
+- Q1 second verification (CLAIMED lts-qualify-r1-wave1-20261230 2026-12-31 01:16 MST): NOT stale - still LIVE on prod3 pid 1631966 (q1_driver.py, ps elapsed 1-15:18:43); carrier lts-q1fu44-20261231/ run-prod3.log still 0 B, no result JSON landed. vm1: no q1_driver process (pgrep matched only the host-command wrapper). Claim left in place, not duplicated, not returned to UNCLAIMED.
+- Q5 STANDBY UNCLAIMED; pairing-cert trigger absent (find -iname *pairing*cert* over lab tree empty, rc 0).
+- Full-queue scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c unchanged; no new CALL naming this driver's sub-functions.
+- No new claims, launches, completions, or kills this run. No handoff (no verdict/KILL), no STATE pointer (no completed item).
+
+## Backend queue driver — 2027-01-01 16:36 MST [qdriver-20270101-1636]
+
+- Queue before: 200,046 B sha 0c3b369e06203e9363cf1eee966885e05217235c5c4b3cfc489bbee6883749e4.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-15:35:15, 96.7% CPU, staging dir lts-q1fu44-20261231/ has run-prod3.log 0 B and no result JSON. Claim left in place, not stale, no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0).
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST at check start: 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c; its Hodge entries are the known Q1 RUNNING and Q5 STANDBY CALLs; no new CALL for this driver.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 16:46 MST [qdriver-20270101-1646]
+
+- Queue before: 200,949 B sha 83e8333e76144305bca7ceb30ca60f7d1583ed8ed13cd29fed33a4346a309453.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-15:38:21, staging dir lts-q1fu44-20261231/ has run-prod3.log 0 B and no result JSON. Claim left in place, not stale, no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0).
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST at check start: 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c; its Hodge entries are the known Q1 RUNNING and Q5 STANDBY CALLs; no new CALL for this driver.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 16:56 MST [qdriver-20270101-1656]
+
+- Queue before: 201,841 B sha a76c13f8a0cec0cce675acaa2e688f9822a1701580360898d3028b6fbc728d09.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-15:47:37, no result JSON landed in staging/results this run. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0).
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c; its Hodge entries are the known Q1 RUNNING and Q5 STANDBY CALLs; no new CALL for this driver. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 17:06 MST [qdriver-20270101-1706]
+
+- Queue before: 202,760 B sha 2535d2fc6ececfa198747113f1468bb9ff50a48214ba2b5fb4436ba17a6353a4.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-15:56:46, no result JSON landed in staging/results this run. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0).
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c; its Hodge entries are the known Q1 RUNNING and Q5 STANDBY CALLs; no new CALL for this driver. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 17:16 MST [qdriver-20270101-1716]
+
+- Queue before: 203,679 B sha 0077aec3fe76b1bf64b0f33acf0d5628089fa7837037fb0a1b1db807706f5934.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-16:07:43, no result JSON landed in staging/results this run. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0).
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c; its Hodge entries are the known Q1 RUNNING and Q5 STANDBY CALLs; no new CALL for this driver. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 17:26 MST [qdriver-20270101-1726]
+
+- Queue before: 204,598 B sha acf86aa1fbe9391781eb780c974160bd4d6086481fb3a7f72f37f91a8342a0e8.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-16:17:42, no result JSON landed in staging/results this run. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0).
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 8,129 B sha b77368590886708bc307e219ac644b4bb18e5f6e523abfcf0e75e4bf218a1c1c; its Hodge entries are the known Q1 RUNNING and Q5 STANDBY CALLs; no new CALL for this driver. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 17:36 MST [qdriver-20270101-1736]
+
+- Queue before: 205,517 B sha 7881ab651fdf52ec57afc131d01e867b27b4e6022ae4a1a3a9448418d340dea0.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-16:27:17; staging dir lts-q1fu44-20261231 on prod3 holds only q1_driver.py and a 0-byte run-prod3.log (Dec 31 01:10) — no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0).
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 15,320 B sha 7aa629a42c362c05330f9cf1880fe0c2d210e970fdb9180ba21181b9c7e338a9 — grew since 17:26 by the main Hodge lane's three hodge-wcas CALLs to WCAS (incl. the pairing-cert manufacture feeding the Q5 watch; handoffs QUEUED under their original ids per the list's own note); grep for hodge-backend-queue-driver still returns exactly the 2 known entries (Q1 RUNNING, Q5 STANDBY) — no new CALL for this driver. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 17:46 MST [qdriver-20270101-1746]
+
+- Queue before: 206,763 B sha 2d4a277849aa73f44c60b43d362bab2e883290676fdc830ab2830b13af8a3256.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-16:38:19; staging dir lts-q1fu44-20261231 on prod3 holds only q1_driver.py and a 0-byte run-prod3.log (Dec 31 01:10) — no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0). The WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da — grew since 17:36; TASK-LIST lines 16-17 still carry exactly the 2 known hodge-backend-queue-driver entries (Q1 RUNNING, Q5 STANDBY) — no new CALL for this driver. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 17:56 MST [qdriver-20270101-1756]
+
+- Queue before: 207,948 B sha 1c9a2bc6811c4daac2ff9ee1dbb86be0f54c723de9179edd7f98208da8d60867.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-16:49:08, staging dir lts-q1fu44-20261231/ has run-prod3.log 0 B and no result JSON. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY UNCLAIMED: pairing-cert trigger absent (find -iname *pairing*cert* over Hodge lab tree empty, rc 0). Trigger manufacture is in flight under WCAS: TASK-LIST CLAIMED hodge-wcas-pairing-cert-20270101 wcas-arithmetic-synthesis 2027-01-01 5:38 PM America/Whitehorse. Q5 launches only when that certificate lands in the tree.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED fits a launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da; its three new Jan 1 5:35 PM CALLs (hodge-wcas-pairing-cert / proper-support-extrap / leaf92-research) are addressed to wcas-arithmetic-synthesis and already CLAIMED by WCAS at 5:38 PM — no new CALL naming hodge-backend-queue-driver sub-functions.
+- No claims/launches/completions/kills this run; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 18:06 MST [qdriver-20270101-1806]
+
+- Queue before: 209,256 B sha f8641caa89f189c53eece94edb45ba69da579d2b1b1461e1e184ad94f1ee036a.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-16:57:39; staging dir lts-q1fu44-20261231 holds only q1_driver.py and a 0-byte run-prod3.log — no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find *pairing*cert* in Hodge tree empty, rc 0). The WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da; lines 16-17 still carry exactly the 2 known hodge-backend-queue-driver entries (Q1 RUNNING, Q5 STANDBY) — no new CALL for this driver. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 18:16 MST [qdriver-20270101-1816]
+
+- Queue before: 210,386 B sha 6e67669700a3d827e68454075f5ecd427771e4096ff417c410c41a1e2e1e5a74.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-17:07:45 (Rsl); carrier dir lts-q1fu44-20261231 holds q1_driver.py + 0-byte run-prod3.log, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find -iname *pairing*cert* in Hodge tree empty, rc 0). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 18:26 MST [qdriver-20270101-1826]
+
+- Queue before: 211,401 B sha 41d7df4ce5a2b5e69d14b4913506188ece524cf2b2f477424c3f413a79939363.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-17:18:24 (Rsl); carrier dir lts-q1fu44-20261231 holds q1_driver.py (3,885 B) + 0-byte run-prod3.log, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (glob *pairing*cert* over the Hodge tree empty). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 18:36 MST [qdriver-20270101-1836]
+
+- Queue before: 212,419 B sha 7dabb3fdc658544c6a90ab3bb0106f2cd34f3aaee99f7bb319406c443fbbd98a.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-17:32:54; carrier dir lts-q1fu44-20261231 holds q1_driver.py (3,885 B) + 0-byte run-prod3.log, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find -iname *pairing*cert* in Hodge tree empty, rc 0). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 18:46 MST [qdriver-20270101-1846]
+
+- Queue before: 213,484 B sha 83beab1beb4341135a9cc16262af914d97f1703bfa3d05b5716fe394dadb92c0.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-17:40:00; staging dir lts-q1fu44-20261231 holds q1_driver.py (3,885 B) + 0-byte run-prod3.log, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find -iname *pairing*cert* in Hodge tree empty, rc 0). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 18:56 MST [qdriver-20270101-1856]
+
+- Queue before: 214,549 B sha 2fa1dddba23cd8897d1d923e17a2631c46e15bf74d576f41ba0f79c0f9b0b1aa.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-17:48:35; staging dir lts-q1fu44-20261231 holds q1_driver.py (3,885 B) + 0-byte run-prod3.log, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find -iname *pairing*cert* in Hodge tree empty, rc 0). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 19:06 MST [qdriver-20270101-1906]
+
+- Queue before: 215,614 B sha 2ff66666b68f40a35436a2ad07417e523372c6f5bd601e458cbc9f35e1e1f5df.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-17:57:14; staging dir lts-q1fu44-20261231 holds q1_driver.py (3,885 B) + 0-byte run-prod3.log, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find -iname *pairing*cert* in Hodge tree empty, rc 0). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 19:16 MST [qdriver-20270101-1916]
+
+- Queue before: 216,679 B sha 18fe81f0dfb2dd15d3dd280e907ac9619ded296e8406e0f2bbbbcc75b61530a5.
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-18:08:05; staging dir lts-q1fu44-20261231 holds q1_driver.py (3,885 B) + 0-byte run-prod3.log, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (find -iname *pairing*cert* in Hodge tree empty, rc 0). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains the tasked manufacture; not landed yet.
+- Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
