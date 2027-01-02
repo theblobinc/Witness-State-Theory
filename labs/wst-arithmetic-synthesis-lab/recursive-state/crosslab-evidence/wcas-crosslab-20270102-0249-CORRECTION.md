@@ -1,0 +1,7 @@
+# CORRECTION — batch 20270102-0249 desk-awareness note (issued by batch 20270102-0310, 2027-01-02 3:10 AM America/Whitehorse)
+
+- Batch 0249's note (`wcas-crosslab-20270102-0249-desk-awareness.md`) reported "NO CHANGE in either tree. Collatz 779/139/329, byte-identical JSONs". That was incorrect: the batch's analyze step ran on the pre-fetch snapshot file. Its fetch (fetch-20270102-0249.log) actually wrote Collatz 792 steps / 141 solved / 334 open leaves (collatz.json sha cae7e08ff21a61fafeddda6ef964c6eba1bc1f8626f1755b69f75384254664b9).
+- True delta, batch 0207 (779/139/329) → batch 0249 fetch (792/141/334), Collatz only: +13 new steps (all open, 1 pt each, reduction_by adavidzh); 2 flipped solved (both adavidzh, 1 pt): `CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1` and `CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1`; open leaves +13 new / −8 lost (net +5).
+- Hodge batch 0207 → 0249: counts and step content identical (root retrieval metadata only).
+- Batch 0310 (this run) diffed against the TRUE 0249 snapshot: no step change in either tree; anchors 19 / all-four 11 unchanged; R3.H2 233/149/30 unchanged.
+- The belated 0207 → 0249 delta was handed off to the Collatz lab (coordination.handoff, topic wst-collatz-lab) by batch 0310. Batch 0249's landed files are not overwritten; this correction lands as a new dated file per protocol.
