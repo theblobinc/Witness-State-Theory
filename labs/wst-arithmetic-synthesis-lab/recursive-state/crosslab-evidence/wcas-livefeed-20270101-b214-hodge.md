@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b214 hodge captured 2027-01-01 8:48 PM America/Whitehorse run wcas-20270101-2048. Pairing CONDITIONAL, driver2 fanned to q1-q5 workers, no certificate yet. Snapshot-immutable; see .json.
