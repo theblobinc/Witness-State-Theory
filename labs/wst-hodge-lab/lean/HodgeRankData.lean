@@ -1,4 +1,3 @@
-import Lean
 namespace WST.Hodge.RankData
 structure Block where
   dim : Nat
@@ -7,9 +6,52 @@ structure Block where
   c : Int
   d : Int
   den : Nat
+-- Note: `decide (... ≠ 0)` on `Int` resolves directly through `Int.decEq` (`[]` axioms),
+-- avoiding Lean 4.35.0's `BEq Int` (`Int.instLinearOrderPackage`) `[propext, Classical.choice, Quot.sound]`.
 def Block.valid (b : Block) : Bool :=
-  decide (b.den > 0) && (if b.dim == 1 then b.a != 0 else b.dim == 2 && b.a*b.d-b.b*b.c != 0)
-def blocks : List Block := [
+  decide (b.den > 0) && (if b.dim == 1 then decide (b.a ≠ 0) else b.dim == 2 && decide (b.a*b.d-b.b*b.c ≠ 0))
+private theorem all_append_true (xs ys : List Block)
+    (hx : xs.all Block.valid = true) (hy : ys.all Block.valid = true) :
+    (xs ++ ys).all Block.valid = true := by
+  induction xs with
+  | nil => exact hy
+  | cons b bs ih =>
+    cases h : Block.valid b with
+    | false =>
+      have hf : (b :: bs).all Block.valid = false := by
+        show (Block.valid b && bs.all Block.valid) = false
+        rw [h]; rfl
+      exact Bool.noConfusion (hx.symm.trans hf)
+    | true =>
+      have hbs : bs.all Block.valid = true := by
+        have hcons : (Block.valid b && bs.all Block.valid) = true := hx
+        rw [h] at hcons
+        exact hcons
+      show (Block.valid b && (bs ++ ys).all Block.valid) = true
+      rw [h, ih hbs]
+      rfl
+
+private theorem foldl_map_append (xs ys : List Block) (acc acc' total : Nat)
+    (hx : (xs.map Block.dim).foldl (· + ·) acc = acc')
+    (hy : (ys.map Block.dim).foldl (· + ·) acc' = total) :
+    ((xs ++ ys).map Block.dim).foldl (· + ·) acc = total := by
+  induction xs generalizing acc with
+  | nil =>
+    cases hx
+    exact hy
+  | cons b bs ih =>
+    exact ih (acc + b.dim) hx
+
+private theorem length_append_eq (xs ys : List Block) (m n total : Nat)
+    (hx : xs.length = m) (hy : ys.length = n) (hsum : n + m = total) :
+    (xs ++ ys).length = total := by
+  cases hx
+  cases hy
+  cases hsum
+  induction xs with
+  | nil => rfl
+  | cons _ _ ih => exact congrArg Nat.succ ih
+private def chunk00 : List Block := [
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
@@ -73,7 +115,12 @@ def blocks : List Block := [
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩
+]
+private theorem chunk00_valid : chunk00.all Block.valid = true := rfl
+private theorem chunk00_rank : (chunk00.map Block.dim).foldl (· + ·) 0 = 128 := rfl
+private theorem chunk00_len : chunk00.length = 64 := rfl
+private def chunk01 : List Block := [
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
@@ -137,7 +184,12 @@ def blocks : List Block := [
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩
+]
+private theorem chunk01_valid : chunk01.all Block.valid = true := rfl
+private theorem chunk01_rank : (chunk01.map Block.dim).foldl (· + ·) 128 = 256 := rfl
+private theorem chunk01_len : chunk01.length = 64 := rfl
+private def chunk02 : List Block := [
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
@@ -152,27 +204,6 @@ def blocks : List Block := [
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 12, 6, 6, 12, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
@@ -183,30 +214,11 @@ def blocks : List Block := [
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 12, 6, 6, 12, 1⟩,
@@ -215,6 +227,51 @@ def blocks : List Block := [
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩
+]
+private theorem chunk02_valid : chunk02.all Block.valid = true := rfl
+private theorem chunk02_rank : (chunk02.map Block.dim).foldl (· + ·) 256 = 384 := rfl
+private theorem chunk02_len : chunk02.length = 64 := rfl
+private def chunk03 : List Block := [
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 12, 6, 6, 12, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
@@ -265,7 +322,12 @@ def blocks : List Block := [
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩
+]
+private theorem chunk03_valid : chunk03.all Block.valid = true := rfl
+private theorem chunk03_rank : (chunk03.map Block.dim).foldl (· + ·) 384 = 512 := rfl
+private theorem chunk03_len : chunk03.length = 64 := rfl
+private def chunk04 : List Block := [
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
@@ -329,7 +391,12 @@ def blocks : List Block := [
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩
+]
+private theorem chunk04_valid : chunk04.all Block.valid = true := rfl
+private theorem chunk04_rank : (chunk04.map Block.dim).foldl (· + ·) 512 = 640 := rfl
+private theorem chunk04_len : chunk04.length = 64 := rfl
+private def chunk05 : List Block := [
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
@@ -393,7 +460,12 @@ def blocks : List Block := [
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩
+]
+private theorem chunk05_valid : chunk05.all Block.valid = true := rfl
+private theorem chunk05_rank : (chunk05.map Block.dim).foldl (· + ·) 640 = 768 := rfl
+private theorem chunk05_len : chunk05.length = 64 := rfl
+private def chunk06 : List Block := [
   ⟨2, 12, -6, -6, 12, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
@@ -457,65 +529,13 @@ def blocks : List Block := [
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩
+]
+private theorem chunk06_valid : chunk06.all Block.valid = true := rfl
+private theorem chunk06_rank : (chunk06.map Block.dim).foldl (· + ·) 768 = 896 := rfl
+private theorem chunk06_len : chunk06.length = 64 := rfl
+private def chunk07 : List Block := [
   ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
@@ -527,24 +547,11 @@ def blocks : List Block := [
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
@@ -582,10 +589,90 @@ def blocks : List Block := [
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩
+]
+private theorem chunk07_valid : chunk07.all Block.valid = true := rfl
+private theorem chunk07_rank : (chunk07.map Block.dim).foldl (· + ·) 896 = 1024 := rfl
+private theorem chunk07_len : chunk07.length = 64 := rfl
+private def chunk08 : List Block := [
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩
+]
+private theorem chunk08_valid : chunk08.all Block.valid = true := rfl
+private theorem chunk08_rank : (chunk08.map Block.dim).foldl (· + ·) 1024 = 1152 := rfl
+private theorem chunk08_len : chunk08.length = 64 := rfl
+private def chunk09 : List Block := [
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
@@ -649,7 +736,12 @@ def blocks : List Block := [
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩
+]
+private theorem chunk09_valid : chunk09.all Block.valid = true := rfl
+private theorem chunk09_rank : (chunk09.map Block.dim).foldl (· + ·) 1152 = 1280 := rfl
+private theorem chunk09_len : chunk09.length = 64 := rfl
+private def chunk10 : List Block := [
   ⟨2, 12, -6, -6, 12, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
@@ -713,21 +805,12 @@ def blocks : List Block := [
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 2, 1, 1, 2, 6⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
-  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩
+]
+private theorem chunk10_valid : chunk10.all Block.valid = true := rfl
+private theorem chunk10_rank : (chunk10.map Block.dim).foldl (· + ·) 1280 = 1408 := rfl
+private theorem chunk10_len : chunk10.length = 64 := rfl
+private def chunk11 : List Block := [
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
@@ -735,6 +818,20 @@ def blocks : List Block := [
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 6, 3, 3, 6, 1⟩,
+  ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
   ⟨2, 6, 3, 3, 6, 1⟩,
@@ -777,7 +874,12 @@ def blocks : List Block := [
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
-  ⟨2, 2, -1, -1, 2, 6⟩,
+  ⟨2, 2, -1, -1, 2, 6⟩
+]
+private theorem chunk11_valid : chunk11.all Block.valid = true := rfl
+private theorem chunk11_rank : (chunk11.map Block.dim).foldl (· + ·) 1408 = 1536 := rfl
+private theorem chunk11_len : chunk11.length = 64 := rfl
+private def chunk12 : List Block := [
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
@@ -841,7 +943,12 @@ def blocks : List Block := [
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, -1, -1, 2, 6⟩,
-  ⟨2, 6, -3, -3, 6, 1⟩,
+  ⟨2, 6, -3, -3, 6, 1⟩
+]
+private theorem chunk12_valid : chunk12.all Block.valid = true := rfl
+private theorem chunk12_rank : (chunk12.map Block.dim).foldl (· + ·) 1536 = 1664 := rfl
+private theorem chunk12_len : chunk12.length = 64 := rfl
+private def chunk13 : List Block := [
   ⟨2, 6, -3, -3, 6, 1⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
   ⟨2, 2, 1, 1, 2, 6⟩,
@@ -887,14 +994,64 @@ def blocks : List Block := [
   ⟨2, 2, -1, -1, 2, 6⟩,
   ⟨1, 1, 0, 0, 0, 6⟩
 ]
-set_option maxRecDepth 20000 in
-set_option maxHeartbeats 5000000 in
-theorem blocksNonzero : blocks.all Block.valid = true := by native_decide
-set_option maxRecDepth 20000 in
-set_option maxHeartbeats 5000000 in
-theorem blockRankTotal : (blocks.map Block.dim).foldl (· + ·) 0 = 1751 := by native_decide
-set_option maxRecDepth 20000 in
-theorem blockCount : blocks.length = 876 := by native_decide
+private theorem chunk13_valid : chunk13.all Block.valid = true := rfl
+private theorem chunk13_rank : (chunk13.map Block.dim).foldl (· + ·) 1664 = 1751 := rfl
+private theorem chunk13_len : chunk13.length = 44 := rfl
+private def tree_0_0 : List Block := chunk00 ++ chunk01
+private theorem tree_0_0_valid : tree_0_0.all Block.valid = true := all_append_true chunk00 chunk01 chunk00_valid chunk01_valid
+private theorem tree_0_0_rank : (tree_0_0.map Block.dim).foldl (· + ·) 0 = 256 := foldl_map_append chunk00 chunk01 0 128 256 chunk00_rank chunk01_rank
+private theorem tree_0_0_len : tree_0_0.length = 128 := length_append_eq chunk00 chunk01 64 64 128 chunk00_len chunk01_len rfl
+private def tree_0_1 : List Block := chunk02 ++ chunk03
+private theorem tree_0_1_valid : tree_0_1.all Block.valid = true := all_append_true chunk02 chunk03 chunk02_valid chunk03_valid
+private theorem tree_0_1_rank : (tree_0_1.map Block.dim).foldl (· + ·) 256 = 512 := foldl_map_append chunk02 chunk03 256 384 512 chunk02_rank chunk03_rank
+private theorem tree_0_1_len : tree_0_1.length = 128 := length_append_eq chunk02 chunk03 64 64 128 chunk02_len chunk03_len rfl
+private def tree_0_2 : List Block := chunk04 ++ chunk05
+private theorem tree_0_2_valid : tree_0_2.all Block.valid = true := all_append_true chunk04 chunk05 chunk04_valid chunk05_valid
+private theorem tree_0_2_rank : (tree_0_2.map Block.dim).foldl (· + ·) 512 = 768 := foldl_map_append chunk04 chunk05 512 640 768 chunk04_rank chunk05_rank
+private theorem tree_0_2_len : tree_0_2.length = 128 := length_append_eq chunk04 chunk05 64 64 128 chunk04_len chunk05_len rfl
+private def tree_0_3 : List Block := chunk06 ++ chunk07
+private theorem tree_0_3_valid : tree_0_3.all Block.valid = true := all_append_true chunk06 chunk07 chunk06_valid chunk07_valid
+private theorem tree_0_3_rank : (tree_0_3.map Block.dim).foldl (· + ·) 768 = 1024 := foldl_map_append chunk06 chunk07 768 896 1024 chunk06_rank chunk07_rank
+private theorem tree_0_3_len : tree_0_3.length = 128 := length_append_eq chunk06 chunk07 64 64 128 chunk06_len chunk07_len rfl
+private def tree_0_4 : List Block := chunk08 ++ chunk09
+private theorem tree_0_4_valid : tree_0_4.all Block.valid = true := all_append_true chunk08 chunk09 chunk08_valid chunk09_valid
+private theorem tree_0_4_rank : (tree_0_4.map Block.dim).foldl (· + ·) 1024 = 1280 := foldl_map_append chunk08 chunk09 1024 1152 1280 chunk08_rank chunk09_rank
+private theorem tree_0_4_len : tree_0_4.length = 128 := length_append_eq chunk08 chunk09 64 64 128 chunk08_len chunk09_len rfl
+private def tree_0_5 : List Block := chunk10 ++ chunk11
+private theorem tree_0_5_valid : tree_0_5.all Block.valid = true := all_append_true chunk10 chunk11 chunk10_valid chunk11_valid
+private theorem tree_0_5_rank : (tree_0_5.map Block.dim).foldl (· + ·) 1280 = 1536 := foldl_map_append chunk10 chunk11 1280 1408 1536 chunk10_rank chunk11_rank
+private theorem tree_0_5_len : tree_0_5.length = 128 := length_append_eq chunk10 chunk11 64 64 128 chunk10_len chunk11_len rfl
+private def tree_0_6 : List Block := chunk12 ++ chunk13
+private theorem tree_0_6_valid : tree_0_6.all Block.valid = true := all_append_true chunk12 chunk13 chunk12_valid chunk13_valid
+private theorem tree_0_6_rank : (tree_0_6.map Block.dim).foldl (· + ·) 1536 = 1751 := foldl_map_append chunk12 chunk13 1536 1664 1751 chunk12_rank chunk13_rank
+private theorem tree_0_6_len : tree_0_6.length = 108 := length_append_eq chunk12 chunk13 64 44 108 chunk12_len chunk13_len rfl
+private def tree_1_0 : List Block := tree_0_0 ++ tree_0_1
+private theorem tree_1_0_valid : tree_1_0.all Block.valid = true := all_append_true tree_0_0 tree_0_1 tree_0_0_valid tree_0_1_valid
+private theorem tree_1_0_rank : (tree_1_0.map Block.dim).foldl (· + ·) 0 = 512 := foldl_map_append tree_0_0 tree_0_1 0 256 512 tree_0_0_rank tree_0_1_rank
+private theorem tree_1_0_len : tree_1_0.length = 256 := length_append_eq tree_0_0 tree_0_1 128 128 256 tree_0_0_len tree_0_1_len rfl
+private def tree_1_1 : List Block := tree_0_2 ++ tree_0_3
+private theorem tree_1_1_valid : tree_1_1.all Block.valid = true := all_append_true tree_0_2 tree_0_3 tree_0_2_valid tree_0_3_valid
+private theorem tree_1_1_rank : (tree_1_1.map Block.dim).foldl (· + ·) 512 = 1024 := foldl_map_append tree_0_2 tree_0_3 512 768 1024 tree_0_2_rank tree_0_3_rank
+private theorem tree_1_1_len : tree_1_1.length = 256 := length_append_eq tree_0_2 tree_0_3 128 128 256 tree_0_2_len tree_0_3_len rfl
+private def tree_1_2 : List Block := tree_0_4 ++ tree_0_5
+private theorem tree_1_2_valid : tree_1_2.all Block.valid = true := all_append_true tree_0_4 tree_0_5 tree_0_4_valid tree_0_5_valid
+private theorem tree_1_2_rank : (tree_1_2.map Block.dim).foldl (· + ·) 1024 = 1536 := foldl_map_append tree_0_4 tree_0_5 1024 1280 1536 tree_0_4_rank tree_0_5_rank
+private theorem tree_1_2_len : tree_1_2.length = 256 := length_append_eq tree_0_4 tree_0_5 128 128 256 tree_0_4_len tree_0_5_len rfl
+private def tree_2_0 : List Block := tree_1_0 ++ tree_1_1
+private theorem tree_2_0_valid : tree_2_0.all Block.valid = true := all_append_true tree_1_0 tree_1_1 tree_1_0_valid tree_1_1_valid
+private theorem tree_2_0_rank : (tree_2_0.map Block.dim).foldl (· + ·) 0 = 1024 := foldl_map_append tree_1_0 tree_1_1 0 512 1024 tree_1_0_rank tree_1_1_rank
+private theorem tree_2_0_len : tree_2_0.length = 512 := length_append_eq tree_1_0 tree_1_1 256 256 512 tree_1_0_len tree_1_1_len rfl
+private def tree_2_1 : List Block := tree_1_2 ++ tree_0_6
+private theorem tree_2_1_valid : tree_2_1.all Block.valid = true := all_append_true tree_1_2 tree_0_6 tree_1_2_valid tree_0_6_valid
+private theorem tree_2_1_rank : (tree_2_1.map Block.dim).foldl (· + ·) 1024 = 1751 := foldl_map_append tree_1_2 tree_0_6 1024 1536 1751 tree_1_2_rank tree_0_6_rank
+private theorem tree_2_1_len : tree_2_1.length = 364 := length_append_eq tree_1_2 tree_0_6 256 108 364 tree_1_2_len tree_0_6_len rfl
+def blocks : List Block := tree_2_0 ++ tree_2_1
+theorem blocksNonzero : blocks.all Block.valid = true :=
+  all_append_true tree_2_0 tree_2_1 tree_2_0_valid tree_2_1_valid
+theorem blockRankTotal : (blocks.map Block.dim).foldl (· + ·) 0 = 1751 :=
+  foldl_map_append tree_2_0 tree_2_1 0 1024 1751 tree_2_0_rank tree_2_1_rank
+theorem blockCount : blocks.length = 876 :=
+  length_append_eq tree_2_0 tree_2_1 512 364 876 tree_2_0_len tree_2_1_len rfl
 #print axioms blocksNonzero
 #print axioms blockRankTotal
 #print axioms blockCount
