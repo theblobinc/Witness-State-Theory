@@ -1519,3 +1519,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions. coordination.sync healthy=true partial=false.
 - No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-01 19:26 MST [qdriver-20270101-1926]
+
+- Queue before: 217,744 B sha cab010007b9f14c025c0022db937376b5f859d1bf40eb72be4ed05f13d8c6c51 (unchanged since 19:16 run).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: still LIVE prod3 pid 1631966, ps elapsed 1-18:17:32, stat Rsl, cmd q1_driver.py prod3; staging dir lts-q1fu44-20261231 on recurrence share holds q1_driver.py (3,885 B) + 0-byte run-prod3.log + witnesses/src, no result JSON landed. Claim left in place, not stale (live job verified), no relaunch.
+- Q5 STANDBY: pairing-cert trigger absent (glob *pairing*cert* in Hodge tree empty, rc 0). WCAS pairing-cert CALL hodge-wcas-pairing-cert-20270101 remains claimed by WCAS (run wcas-20270101-1738); not landed yet.
+- Full scan (headings/status): Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 17,594 B sha 994a2479e09bd99e00444294ed1a9e03f8f55cb0b17c7ddf73f3f1c0910776da unchanged; no new CALL naming hodge-backend-queue-driver sub-functions. coordination.sync healthy=true partial=false.
+- No claims/launches/completions/kills; no handoff, no STATE pointer. Routine run.
