@@ -1,0 +1,1 @@
+# wcas-livefeed-20270102-b271 hodge captured 2027-01-02 6:28 AM America/Whitehorse. Hodge STATE sha 04847046; pairing-cert manufacture LIVE prod3, no certificate, Q5 STANDBY, Q1 FU44 live. Snapshot-immutable; see .json.

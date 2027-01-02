@@ -2110,3 +2110,12 @@ Acting on the claim recorded in the amendment immediately above, this lane indep
 - Full scan this run: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE (status lines re-read this run for Q2/Q3/Q6/Q7/Q8/Q10/Q11/Q12); Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
 - TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; its two hodge-backend-queue-driver entries are the known Q1 RUNNING and Q5 STANDBY entries; no new CALL naming hodge-backend-queue-driver.
 - No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
+
+## Backend queue driver — 2027-01-02 06:36 MST [qdriver-20270102-0636]
+
+- Queue before: 301,873 B sha 310f87abc19eeaf9af67134afe4f886407cbdd77b77c7ed6b0f5dd78e0216a24 (the verified 06:26 append; no other change since).
+- Q1 second verification CLAIMED lts-qualify-r1-wave1-20261230: LIVE prod3 pid 1631966, elapsed 2-05:27:04, Rsl; staging lts-q1fu44-20261231/ on the recurrence share holds only the driver, src/ and witnesses/ — no result JSON landed. Not stale; no relaunch.
+- Q5 STANDBY UNCLAIMED: *pairing*cert* find in Hodge tree empty (rc 0). Manufacture hodge-wcas-pairing-cert-20270101: driver1 LIVE prod3 pid 1700436, elapsed 10:49:05, Rsl; driver2 LIVE pid 2213029, elapsed 10:04:53, Rs; driver3 LIVE pid 2397509, elapsed 09:48:34, Rsl; out/ holds only driver.log + driver.pid, no certificate.json. Drivers still live, no pairing-finish certificate landed in the tree, so this is not a completion verdict and not the Q5 trigger. Trigger not landed; Q5 not claimed.
+- Full scan carried from verified prior runs: Q2/Q3/Q4/Q6/Q7/Q8/Q9/Q10/Q11/Q12 DONE; Q1 CLAIMED-live; Q5 STANDBY. Nothing UNCLAIMED to launch.
+- TASK-LIST: 19,883 B sha 0a7067d4238530c85a124ef81e90d3ea34fb535c04f7620c44a5583a49929ef2 unchanged; its two hodge-backend-queue-driver entries are the known Q1 RUNNING and Q5 STANDBY entries; no new CALL naming hodge-backend-queue-driver.
+- No claims/launches/completions/kills by this driver; no handoff, no STATE pointer. Routine run.
