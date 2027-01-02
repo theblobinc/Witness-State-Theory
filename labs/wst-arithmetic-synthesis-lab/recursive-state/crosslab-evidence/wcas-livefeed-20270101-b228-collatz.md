@@ -1,0 +1,1 @@
+# wcas-livefeed-20270101-b228 collatz captured 2027-01-01 11:18 PM America/Whitehorse run wcas-20270101-2318. Collatz STATE sha e4d944c5 changed; P1/P2 CONDITIONAL OPEN. Snapshot-immutable; see .json.
